@@ -42,6 +42,7 @@ const UI = {
   'home.statDrinks': ['ค็อกเทล', 'cocktails'],
   'home.statExpr': ['รุ่นที่ขายในไทย', 'expressions'],
   'home.basics': ['พื้นฐานรัม 101', 'Rum basics 101'],
+  'home.install': ['ติดตั้งแอป', 'Install app'],
   'home.allRums': ['ทั้ง 12 ขวด', 'All twelve bottles'],
   'home.cardHint': ['แตะที่ขวดเพื่อเปิดหน้าเต็ม', 'Tap a bottle for the full page'],
 
@@ -357,7 +358,10 @@ function viewHome() {
       <div class="stat"><b>${nExpr}</b><span>${esc(u('home.statExpr'))}</span></div>
     </div>
   </div>
-  <a class="chip gold" href="#/basics" style="display:inline-block;margin-bottom:18px">${esc(u('home.basics'))} →</a>
+  <div class="heroacts">
+    <a class="chip gold" href="#/basics">${esc(u('home.basics'))} →</a>
+    <button type="button" class="chip gold installbtn" id="installbtn">${esc(u('home.install'))}</button>
+  </div>
   <div class="sec-head" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
   <div class="cards">${cards}</div>
   <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v1</footer>`;
@@ -955,6 +959,7 @@ function render() {
   else if (seg[0] === 'basics') html = viewBasics();
   else html = viewHome();
   v.innerHTML = html;
+  wireInstall();
   $$('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
   window.scrollTo(0, 0);
   if (q.get('only')) {
@@ -1025,6 +1030,29 @@ function onInput(e) {
   const q = e.target.value;
   const box = $('#results');
   if (box) box.innerHTML = searchResults(q);
+}
+
+/* ---------------- install prompt ---------------- */
+let installEvt = null;
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  installEvt = e;
+  document.body.classList.add('can-install');
+});
+window.addEventListener('appinstalled', () => {
+  installEvt = null;
+  document.body.classList.remove('can-install');
+});
+function wireInstall() {
+  const btn = document.getElementById('installbtn');
+  if (!btn) return;
+  btn.addEventListener('click', async () => {
+    if (!installEvt) return;
+    installEvt.prompt();
+    try { await installEvt.userChoice; } catch (e) { }
+    installEvt = null;
+    document.body.classList.remove('can-install');
+  });
 }
 
 /* ---------------- boot ---------------- */
