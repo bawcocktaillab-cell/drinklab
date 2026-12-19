@@ -479,3 +479,6 @@ table.cmp tbody th{min-width:140px}
 .drink .line b{color:var(--gold);opacity:.9}
 table.cmp td{max-width:210px}
 table.cmp td.num{max-width:none}
+td.abvcell b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:14px}
+td.abvcell .abvth{font-size:10px;color:var(--muted)}
+td.abvcell .abveu{font-size:11px;color:var(--muted)}
