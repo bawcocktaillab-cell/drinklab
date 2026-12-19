@@ -482,3 +482,7 @@ table.cmp td.num{max-width:none}
 td.abvcell b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:14px}
 td.abvcell .abvth{font-size:10px;color:var(--muted)}
 td.abvcell .abveu{font-size:11px;color:var(--muted)}
+.heroacts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;align-items:center}
+.heroacts .chip{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:8px 14px;font-size:14px;cursor:pointer;background:transparent;font-family:var(--sans)}
+.installbtn{display:none!important}
+body.can-install .installbtn{display:inline-flex!important}
