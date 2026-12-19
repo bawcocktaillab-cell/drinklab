@@ -1,0 +1,1038 @@
+'use strict';
+/* ============================================================
+   DRINKLAB — rum edition
+   Static app: data/rum-en.json + rum-th.json (Thai overlay).
+   No build step, no framework.
+   ============================================================ */
+
+const S = {
+  lang: 'th',
+  en: null,
+  th: { fields: {}, drinks: {}, methods: {}, glasses: {} },
+  mixer: { dir: 'sweet', strength: 'medium', count: 2 },
+  built: false,
+  mixerHash: '',
+  mixerResults: null,
+  idx: []
+};
+
+const $  = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const isTH = () => S.lang === 'th';
+
+/* ---------------- UI strings ---------------- */
+const UI = {
+  'nav.rums': ['รัม', 'Rums'],
+  'nav.compare': ['เทียบ', 'Compare'],
+  'nav.mixer': ['มิกซ์', 'Mixer'],
+  'nav.search': ['ค้นหา', 'Search'],
+
+  'common.back': ['กลับ', 'Back'],
+  'common.sources': ['แหล่งที่มา', 'Sources'],
+  'common.confidence': ['ระดับความมั่นใจของข้อมูล', 'Confidence'],
+  'common.notPublished': ['ไม่เปิดเผย', 'Not published'],
+  'common.optional': ['ไม่บังคับ', 'optional'],
+
+  'home.eyebrow': ['RUM · คลังความรู้', 'RUM · KNOWLEDGE BASE'],
+  'home.title': ['รู้จักรัมให้ลึก<br>ถึงก้นขวด', 'Know rum<br>to the bottom of the bottle'],
+  'home.lead': ['สิบสองขวดที่คุณเจอบ่อยที่สุดในไทย พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
+                'Twelve bottles you meet most often in Thailand: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
+  'home.statBrands': ['แบรนด์', 'brands'],
+  'home.statDrinks': ['ค็อกเทล', 'cocktails'],
+  'home.statExpr': ['รุ่นที่ขายในไทย', 'expressions'],
+  'home.basics': ['พื้นฐานรัม 101', 'Rum basics 101'],
+  'home.allRums': ['ทั้ง 12 ขวด', 'All twelve bottles'],
+  'home.cardHint': ['แตะที่ขวดเพื่อเปิดหน้าเต็ม', 'Tap a bottle for the full page'],
+
+  'basics.title': ['พื้นฐานรัม', 'Rum basics'],
+  'basics.overview': ['รัมคืออะไร', 'What rum is'],
+  'basics.production': ['วิธีทำรัม', 'How rum is made'],
+  'basics.styles': ['สไตล์หลัก', 'The main styles'],
+  'basics.thaiMarket': ['ตลาดรัมไทย', 'The Thai market'],
+  'basics.pairing': ['หลักการจับคู่รส', 'Pairing principles'],
+  'basics.est': ['มีหลักฐาน/สูตรคลาสสิก', 'Established'],
+  'basics.practice': ['ประสบการณ์บาร์', 'Practice'],
+  'basics.avoid': ['หลีกเลี่ยง', 'Avoid'],
+
+  'brand.guest': ['พูดกับแขก', 'Guest script'],
+  'brand.intensity': ['โปรไฟล์รส 0-5', 'Intensity 0-5'],
+  'brand.tasting': ['กลิ่นและรส', 'Nose and palate'],
+  'brand.deep': ['ชิมละเอียด', 'Deep tasting'],
+  'brand.howToTaste': ['วิธีชิม', 'How to taste'],
+  'brand.production': ['การผลิต', 'Production'],
+  'brand.distillation': ['รายละเอียดการกลั่น', 'Distillation detail'],
+  'brand.fermentation': ['การหมักและถังไม้', 'Fermentation and cask'],
+  'brand.history': ['ประวัติ', 'History'],
+  'brand.timeline': ['ไทม์ไลน์', 'Timeline'],
+  'brand.rivals': ['เทียบกับคู่แข่ง 3 ตัว', 'Three rivals'],
+  'brand.expressions': ['รุ่นที่ขายในไทย', 'Expressions in Thailand'],
+  'brand.cocktails': ['ค็อกเทลที่ใช้รัมนี้', 'Cocktails for this rum'],
+  'brand.recipes': ['สูตรที่ต้องรู้', 'Must-know recipes'],
+  'brand.pairing': ['จับคู่อาหาร', 'Food pairing'],
+  'brand.pairingSpirits': ['จับคู่ในแก้ว', 'In-glass pairings'],
+  'brand.glossary': ['คำบนฉลาก', 'Label glossary'],
+  'brand.selection': ['คู่มือการเลือกซื้อ', 'Selection guide'],
+  'brand.availability': ['หาได้ที่ไหนในไทย', 'Availability in Thailand'],
+  'brand.sources': ['แหล่งที่มาและความมั่นใจ', 'Sources and confidence'],
+
+  'labels.abv': ['ดีกรี', 'ABV'],
+  'labels.country': ['ประเทศ', 'Country'],
+  'labels.region': ['แหล่งผลิต', 'Region'],
+  'labels.base': ['วัตถุดิบ', 'Base'],
+  'labels.style': ['สไตล์', 'Style'],
+  'labels.phonetic': ['คำอ่าน', 'Say it'],
+  'labels.ratio': ['สัดส่วน', 'Ratio'],
+  'labels.method': ['วิธีทำ', 'Method'],
+  'labels.glass': ['แก้ว', 'Glass'],
+  'labels.adjust': ['ปรับสำหรับขวดนี้', 'Adjustment for this rum'],
+  'labels.why': ['ทำไมต้องสูตรนี้', 'Why this drink'],
+  'labels.mistake': ['มือใหม่พลาดตรงไหน', 'Beginner mistake'],
+  'labels.when': ['ใช้เมื่อไหร่', 'When to use'],
+  'labels.prodDiff': ['ต่างกันที่การผลิต', 'Production difference'],
+  'labels.tasteDiff': ['ต่างกันที่รส', 'Taste difference'],
+  'labels.age': ['อายุ', 'Age'],
+  'labels.shared': ['ที่เหมือนกัน', 'Shared'],
+  'labels.different': ['ที่ต่างกัน', 'Different'],
+  'labels.substitute': ['ใช้แทนกันได้ไหม', 'Substitute'],
+  'labels.note': ['เพิ่มเติม', 'Note'],
+  'labels.term': ['คำ', 'Term'],
+  'labels.meaning': ['ความหมาย', 'Meaning'],
+  'labels.worksWith': ['เข้ากับ', 'Works with'],
+  'labels.avoid': ['เลี่ยง', 'Avoid'],
+  'labels.labelChecks': ['เช็กฉลาก', 'Label checks'],
+  'labels.goodVsBad': ['ของดีกับของกลาง ๆ', 'Good vs mediocre'],
+  'labels.misconceptions': ['ความเชื่อที่ผิด', 'Misconceptions'],
+  'labels.barValue': ['ควรมีติดบาร์ไหม', 'Bar value'],
+  'labels.nose': ['กลิ่น', 'Nose'],
+  'labels.palate': ['รสในปาก', 'Palate'],
+  'labels.finish': ['ท้ายลิ้น', 'Finish'],
+  'labels.overall': ['ภาพรวม', 'Overall'],
+  'labels.texture': ['เนื้อสัมผัส', 'Texture'],
+  'labels.sweetness': ['ความหวาน', 'Sweetness'],
+  'labels.acidity': ['ความเปรี้ยว', 'Acidity'],
+  'labels.bitterness': ['ความขม', 'Bitterness'],
+  'labels.astringency': ['ฝาด', 'Astringency'],
+  'labels.finishLength': ['ความยาวท้ายลิ้น', 'Finish length'],
+  'labels.aromaInitial': ['กลิ่นแรก', 'First aroma'],
+  'labels.aromaMid': ['กลิ่นกลาง', 'Mid aroma'],
+  'labels.aromaLate': ['กลิ่นท้าย', 'Late aroma'],
+  'labels.foundedBy': ['ผู้ก่อตั้ง', 'Founded by'],
+  'labels.year': ['ปี', 'Year'],
+  'labels.place': ['ที่ตั้ง', 'Place'],
+  'labels.whyFounded': ['ทำไมถึงเกิด', 'Why it started'],
+  'labels.stills': ['หม้อกลั่น', 'Stills'],
+  'labels.distillations': ['กลั่นกี่ครั้ง', 'Distillations'],
+  'labels.cuts': ['ตัดหัวตัดท้าย', 'Heads and tails'],
+  'labels.water': ['น้ำที่ใช้', 'Water'],
+  'labels.rawMat': ['วัตถุดิบละเอียด', 'Raw material'],
+  'labels.fermentation': ['การหมัก', 'Fermentation'],
+  'labels.yeast': ['ยีสต์', 'Yeast'],
+  'labels.caskWood': ['ไม้ถัง', 'Cask wood'],
+  'labels.caskSize': ['ขนาดถัง', 'Cask size'],
+  'labels.charToast': ['เผา/อบถัง', 'Char and toast'],
+  'labels.yearsCask': ['เวลาบ่ม', 'Years in cask'],
+  'labels.finishing': ['ถัง finishing', 'Finishing cask'],
+  'labels.chillFilt': ['กรองเย็น', 'Chill filtration'],
+  'labels.bottling': ['ดีกรีบรรจุ', 'Bottling strength'],
+  'labels.established': ['หลักฐานยืนยัน', 'Established'],
+  'labels.practice': ['จากการทำงานจริง', 'Practice'],
+  'labels.basis': ['ที่มาของข้อมูล', 'Basis'],
+  'labels.servedAs': ['วิธีดื่ม', 'How it is served'],
+
+  'intensity.sweet': ['หวาน', 'Sweet'],
+  'intensity.sour': ['เปรี้ยว', 'Sour'],
+  'intensity.bitter': ['ขม', 'Bitter'],
+  'intensity.smoky': ['รมควัน', 'Smoky'],
+  'intensity.spicy': ['เผ็ด/เครื่องเทศ', 'Spicy'],
+  'intensity.floral': ['ดอกไม้', 'Floral'],
+  'intensity.fruity': ['ผลไม้', 'Fruity'],
+  'intensity.woody': ['ไม้/โอ๊ก', 'Woody'],
+  'intensity.earthy': ['กลิ่นดิน', 'Earthy'],
+  'intensity.alcohol_heat': ['ความร้อนแอลกอฮอล์', 'Alcohol heat'],
+
+  'mixer.taste': ['อยากได้รสแนวไหน', 'Which direction'],
+  'mixer.strength': ['แรงแค่ไหน', 'How strong'],
+  'mixer.count': ['กี่แก้ว', 'How many drinks'],
+  'mixer.build': ['สร้างสูตร', 'Build the drinks'],
+  'mixer.honest': ['เครื่องมือนี้เลือกจากค็อกเทล 129 สูตรที่อยู่ในคลังของแอป ไม่ได้คิดสูตรใหม่ขึ้นมา และเลือกจากคะแนนรสของรัมแต่ละขวดกับวัตถุดิบในสูตร ไม่ได้สุ่ม',
+                   'This picks from the 129 cocktails already in the library. It does not invent new drinks, and it chooses from each rum\'s taste scores and the ingredients in the spec, not at random.'],
+  'mixer.results': ['สูตรที่เข้ากับที่เลือก', 'Drinks that fit'],
+  'mixer.why': ['เลือกเพราะ', 'Chosen because'],
+  'mixer.empty': ['ยังไม่มีผล ลองเลือกแล้วกดสร้างสูตร', 'Nothing yet. Pick and press build.'],
+  'mixer.none': ['ไม่พบสูตรที่ตรงพอ ลองเปลี่ยนความแรงหรือรส', 'No close match. Try another strength or direction.'],
+  'mixer.dir.sweet': ['หวาน', 'Sweet'],
+  'mixer.dir.sour': ['เปรี้ยว', 'Sour'],
+  'mixer.dir.bitter': ['ขม', 'Bitter'],
+  'mixer.dir.smoky': ['รมควัน', 'Smoky'],
+  'mixer.dir.spicy': ['เผ็ด', 'Spicy'],
+  'mixer.dir.fruity': ['ผลไม้', 'Fruity'],
+  'mixer.dir.spirit': ['เข้มกลิ่นเหล้า', 'Spirit-forward'],
+  'mixer.str.light': ['เบา', 'Light'],
+  'mixer.str.medium': ['กลาง', 'Medium'],
+  'mixer.str.strong': ['แรง', 'Strong'],
+  'mixer.est': ['ประมาณ', 'about'],
+
+  'search.placeholder': ['ชื่อแบรนด์ ชื่อไทย รส หรือชื่อค็อกเทล', 'Brand, Thai name, tasting word or cocktail'],
+  'search.brands': ['แบรนด์', 'Brands'],
+  'search.drinks': ['ค็อกเทล', 'Cocktails'],
+  'search.none': ['ไม่พบ ลองคำอื่น เช่น "ฟังก์" "น้ำผึ้ง" "Mai Tai"', 'Nothing found. Try another word.'],
+  'search.hint': ['พิมพ์เพื่อค้นหาทั่วทั้ง 12 ขวดและ 129 สูตร', 'Type to search all 12 bottles and 129 drinks'],
+
+  'compare.title': ['เทียบ 12 ขวดในตารางเดียว', 'All twelve bottles, side by side'],
+  'compare.lead': ['เลื่อนซ้ายขวาได้ ชื่อขวดจะอยู่ติดขอบซ้ายตลอด', 'Scroll sideways; the brand column stays pinned on the left.'],
+  'compare.howToRead': ['วิธีอ่านตาราง', 'How to read it'],
+  'compare.colNotes': ['คำอธิบายคอลัมน์', 'Column notes'],
+  'compare.selGuide': ['คู่มือเลือกรัมทั้งหมวด', 'Category selection guide'],
+  'compare.scrollHint': ['เลื่อนตารางไปทางขวา →', 'Scroll the table →'],
+  'compare.col.brand': ['ขวด', 'Brand'],
+  'compare.col.style': ['สไตล์', 'Style'],
+  'compare.col.abv': ['ดีกรี', 'ABV'],
+  'compare.col.base': ['วัตถุดิบ', 'Base'],
+  'compare.col.still': ['หม้อกลั่น', 'Still'],
+  'compare.col.age': ['อายุ', 'Age'],
+  'compare.col.sweet_0_5': ['หวาน', 'Sweet'],
+  'compare.col.funk_0_5': ['ฟังก์', 'Funk'],
+  'compare.col.smoke_0_5': ['ควัน', 'Smoke'],
+  'compare.col.oak_0_5': ['โอ๊ก', 'Oak'],
+  'compare.col.heat_0_5': ['ความร้อน', 'Heat'],
+  'compare.col.best_use': ['ใช้ทำอะไร', 'Best use'],
+  'compare.col.substitute_for': ['แทนกันได้', 'Substitute for'],
+
+  'short.sweet': ['หวาน', 'sweet'],
+  'short.fruity': ['ผลไม้', 'fruity'],
+  'short.alcohol_heat': ['แรง', 'heat'],
+  'misc.noImage': ['ไม่มีภาพจากผู้ผลิต', 'No producer image'],
+  'misc.viewBrand': ['เปิดหน้าแบรนด์', 'Open brand'],
+  'misc.bottle': ['ขวด', 'Bottle'],
+  'misc.readMore': ['อ่านต่อ', 'More'],
+  'misc.thisRum': ['รัมขวดนี้', 'This rum']
+};
+
+function u(k) { const v = UI[k]; return v ? (isTH() ? v[0] : v[1]) : k; }
+function biU(k, cls = '') {
+  const v = UI[k] || [k, k];
+  return `<span class="bi ${cls}"><span class="th">${v[0]}</span><span class="en">${esc(v[1])}</span></span>`;
+}
+
+/* ---------------- translated data field ---------------- */
+function fld(path, en, tag = 'div', cls = 'f') {
+  const t = S.th.fields[path];
+  if (!t) return `<${tag} class="bi en-fallback ${cls}"><span class="en">${esc(en)}</span></${tag}>`;
+  return `<${tag} class="bi ${cls}"><span class="th">${esc(t)}</span><span class="en">${esc(en)}</span></${tag}>`;
+}
+function np(path, en) {                       // not-published aware text
+  if (en == null || en === '') return `<span class="np">— ${esc(u('common.notPublished'))}</span>`;
+  return fld(path, en, 'span', '');
+}
+
+/* ---------------- ingredient lexicon for Thai ratios ---------------- */
+const LEX = {
+  'sugar syrup': 'น้ำเชื่อม', 'rich syrup': 'น้ำเชื่อมเข้มข้น', 'simple syrup': 'น้ำเชื่อม',
+  'demerara syrup': 'น้ำเชื่อมดีเมอรารา', 'cane sugar': 'น้ำตาลอ้อย', 'palm sugar': 'น้ำตาลปี๊บ',
+  'sugar': 'น้ำตาล', 'honey': 'น้ำผึ้ง', 'maple': 'น้ำเชื่อมเมเปิล', 'grenadine': 'เกรนาดีน',
+  'orgeat': 'ออร์เจียต', 'maraschino': 'มาราสคีโน', 'curaçao': 'กูราโซ', 'curacao': 'กูราโซ',
+  'triple sec': 'ทริปเปิลเซก', 'apricot liqueur': 'ลิเคียวแอปริคอต', 'peach schnapps': 'พีชชแนปส์',
+  'coffee liqueur': 'ลิเคียวคอฟฟี่', 'green chartreuse': 'ชาร์ทรูสเขียว', 'chartreuse': 'ชาร์ทรูส',
+  'campari': 'คัมปารี', 'dry vermouth': 'เวอร์มุตแห้ง', 'sweet vermouth': 'เวอร์มุตหวาน',
+  'bianco vermouth': 'เวอร์มุตเบียงโก', 'vermouth': 'เวอร์มุต', 'bitters': 'บิตเทอร์ส',
+  'angostura': 'แองโกสตูรา', 'allspice dram': 'ออลสไปซ์แดรม', 'falernum': 'ฟาเลอร์นัม',
+  'saline': 'น้ำเกลือ', 'soda': 'โซดา', 'sparkling water': 'น้ำอัดลม', 'tonic': 'โทนิก',
+  'cola': 'โคล่า', 'ginger beer': 'จินเจอร์เบียร์', 'ginger': 'ขิง', 'mint': 'สะระแหน่',
+  'basil': 'โหระพา', 'kaffir': 'มะกรูด', 'lemongrass': 'ตะไคร้', 'cinnamon': 'อบเชย',
+  'clove': 'กานพลู', 'nutmeg': 'จันทน์เทศ', 'allspice': 'ออลสไปซ์', 'chilli': 'พริก',
+  'vanilla': 'วานิลลา', 'egg white': 'ไข่ขาว', 'condensed milk': 'นมข้นหวาน', 'milk': 'นม',
+  'cream': 'ครีม', 'coconut cream': 'ครีมมะพร้าว', 'coconut': 'มะพร้าว', 'espresso': 'เอสเปรสโซ',
+  'cold brew': 'โคลด์บรู', 'coffee': 'กาแฟ', 'thai tea': 'ชาไทย', 'tea': 'ชา',
+  'hot water': 'น้ำร้อน', 'water': 'น้ำ', 'ice': 'น้ำแข็ง', 'tahini': 'ทาฮินี',
+  'lime': 'มะนาว', 'lemon': 'เลมอน', 'grapefruit': 'เกรปฟรุต', 'pineapple': 'สับปะรด',
+  'orange': 'ส้ม', 'cranberry': 'แครนเบอร์รี', 'passion fruit': 'เสาวรส', 'tamarind': 'มะขาม',
+  'vodka': 'วอดก้า', 'overproof': 'โอเวอร์พรูฟ', 'blackstrap': 'แบล็คสแตรป',
+  'black rum': 'รัมดำ', 'white rum': 'รัมขาว', 'navy rum': 'รัมเนวี', 'rhum': 'รัม',
+  'martinique rhum': 'รัมมาร์ตินีก', 'spiced': 'สไปซ์', 'aged': 'บ่ม',
+  'orange peel': 'ผิวส้ม', 'lime wedge': 'มะนาวฝาน', 'mint sprigs': 'ยอดสะระแหน่',
+  'carta blanca': 'คาร์ตา บลังกา', 'havana 3': 'ฮาวานา 3', 'appleton': 'แอปเปิลตัน',
+  'eclipse': 'อีคลิปส์', 'reserva exclusiva': 'เรเซอร์วา เอ็กซ์คลูซีวา', 'zacapa': 'ซากาปา',
+  'wray': 'เรย์', 'chalong bay': 'ฉลองเบย์', 'sangsom': 'แสงโสม', 'phraya': 'พระยา',
+  'malibu': 'มาลิบู', 'captain morgan': 'กัปตัน มอร์แกน',
+  'floated': 'ลอยหน้า', 'rinse': 'ล้างแก้ว', 'to taste': 'ตามชอบ', 'optional': 'ไม่บังคับ'
+};
+const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
+const UNITS = {
+  ml: 'มล.', tsp: 'ชช.', tbsp: 'ชซ.', dash: 'แดช', dashes: 'แดช', drop: 'หยด', drops: 'หยด',
+  oz: 'ออนซ์', part: 'ส่วน', parts: 'ส่วน', sprig: 'ยอด', sprigs: 'ยอด', wedge: 'ชิ้น',
+  peel: 'ผิว', slice: 'แว่น', cup: 'ถ้วย'
+};
+function ingTH(txt) {
+  let out = txt;
+  for (const k of LEX_KEYS) {
+    const re = new RegExp('\\b' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'gi');
+    out = out.replace(re, LEX[k]);
+  }
+  return out;
+}
+function ratioTH(ratio) {
+  return ratio.split(/,\s*/).map(part => {
+    const m = part.match(/^\s*([\d.]+)\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*(.*)$/i);
+    if (!m) return ingTH(part.trim());
+    const qty = m[1], unit = (m[2] || '').toLowerCase(), rest = m[3].trim();
+    const un = UNITS[unit] || unit;
+    const name = ingTH(rest);
+    return (name + ' ' + qty + ' ' + un).trim();
+  }).join(' · ');
+}
+
+/* ---------------- components ---------------- */
+const DIMS = ['sweet', 'sour', 'bitter', 'smoky', 'spicy', 'floral', 'fruity', 'woody', 'earthy', 'alcohol_heat'];
+const COUNTRY = {
+  'Puerto Rico': 'เปอร์โตริโก', 'Cuba': 'คิวบา', 'Barbados': 'บาร์เบโดส', 'Jamaica': 'จาเมกา',
+  'Venezuela': 'เวเนซุเอลา', 'Guatemala': 'กัวเตมาลา', 'Thailand': 'ไทย',
+  'Caribbean blend': 'คาริบเบียน (ผสม)', 'Produced for Pernod Ricard': 'ผลิตให้เปอร์โนด์ ริคาร์'
+};
+const countryTH = c => COUNTRY[c] || c;
+const shortCountry = c => String(c).replace(/\(.*?\)/g, '').split(',')[0].trim();
+
+function brandById(id) { return S.en.brands.find(b => b.id === id); }
+function initials(name) {
+  const clean = name.replace(/\(.*?\)/g, ' ').trim();
+  const parts = clean.split(/\s+/).filter(Boolean);
+  return (parts[0] || '?').slice(0, 1) + (parts[1] ? parts[1].slice(0, 1) : '');
+}
+function thName(b) { return S.th.fields['b.' + b.id + '.name_th'] || ''; }
+
+function shelf(b, big = false) {
+  const url = b.images && b.images.bottle_image_url;
+  const mono = `<div class="mono">${esc(initials(b.name))}<small>${esc(b.style_family ? b.style_family.split(' ')[0].toUpperCase() : 'RUM')}</small></div>`;
+  return `<div class="shelf ${big ? 'big' : ''}">${mono}${url
+    ? `<img src="${esc(url)}" alt="${esc(b.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`;
+}
+
+function bars(b) {
+  const s = b.intensity_scores || {};
+  const rows = DIMS.map(d => {
+    const v = Math.max(0, Math.min(5, Number(s[d] || 0)));
+    const dots = [1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'on' : ''}"></i>`).join('');
+    return `<div class="bar"><span class="bl">${esc(u('intensity.' + d))}${isTH() ? `<em>${d.replace('_', ' ')}</em>` : ''}</span><span class="track">${dots}</span><b>${v}</b></div>`;
+  }).join('');
+  const note = s.basis ? `<div class="bar-note">${fld('b.' + b.id + '.intensity_scores.basis', s.basis, 'span')}</div>` : '';
+  return `<div class="bars">${rows}</div>${note}`;
+}
+
+function sec(id, labelEn, titleKey, body) {
+  return `<section class="sec" id="s-${id}">
+  <div class="sec-head"><span class="sec-label">${esc(labelEn)}</span><h2>${biU(titleKey)}</h2>
+  <button class="en-chip" type="button" data-toggle-en aria-label="English">EN</button></div>
+  ${body}</section>`;
+}
+function kv(labelKey, html) {
+  return `<div class="kv"><div class="k">${biU(labelKey)}</div><div class="v">${html}</div></div>`;
+}
+function list(items, cls = 'clean') {
+  return `<ul class="${cls}">${items.filter(Boolean).map(i => `<li>${i}</li>`).join('')}</ul>`;
+}
+
+/* ---------------- views: home ---------------- */
+function viewHome() {
+  const d = S.en;
+  const nDrinks = d.brands.reduce((a, b) => a + b.cocktails.length, 0);
+  const nExpr = d.brands.reduce((a, b) => a + b.all_expressions.length, 0);
+  const cards = d.brands.map(b => card(b)).join('');
+  return `
+  <div class="hero">
+    <div class="eyebrow">${esc(u('home.eyebrow'))}</div>
+    <h1>${u('home.title')}</h1>
+    <p>${esc(u('home.lead'))}</p>
+    <div class="stats">
+      <div class="stat"><b>${d.brands.length}</b><span>${esc(u('home.statBrands'))}</span></div>
+      <div class="stat"><b>${nDrinks}</b><span>${esc(u('home.statDrinks'))}</span></div>
+      <div class="stat"><b>${nExpr}</b><span>${esc(u('home.statExpr'))}</span></div>
+    </div>
+  </div>
+  <a class="chip gold" href="#/basics" style="display:inline-block;margin-bottom:18px">${esc(u('home.basics'))} →</a>
+  <div class="sec-head" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
+  <div class="cards">${cards}</div>
+  <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v1</footer>`;
+}
+
+function card(b) {
+  const t = thName(b);
+  const mini = ['sweet', 'fruity', 'alcohol_heat'].map(k => {
+    const v = Math.max(0, Math.min(5, Number((b.intensity_scores || {})[k] || 0)));
+    const dots = [1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'on' : ''}"></i>`).join('');
+    return `<span class="minibar">${esc(u('short.' + k))}<span class="track">${dots}</span></span>`;
+  }).join('');
+  return `<a class="card" href="#/brand/${b.id}">
+    ${shelf(b)}
+    <div class="body">
+      <h3>${esc(b.name)}</h3>
+      ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
+      <div class="meta"><b>${esc(b.abv)}</b> · ${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</div>
+      <div class="style">${fld('b.' + b.id + '.style_family', b.style_family, 'span')}</div>
+      <div class="minibars">${mini}</div>
+    </div>
+  </a>`;
+}
+
+/* ---------------- views: basics ---------------- */
+function viewBasics() {
+  const d = S.en;
+  const pp = d.pairing_principles;
+  return `<div class="crumbs"><a href="#/">← ${esc(u('common.back'))}</a></div>
+  <div class="hero" style="padding-top:10px"><h1 style="font-size:30px">${biU('basics.title')}</h1></div>
+  ${sec('overview', 'OVERVIEW', 'basics.overview', fld('c.overview', d.overview, 'p', 'f lead'))}
+  ${sec('production', 'PRODUCTION', 'basics.production', fld('c.production_basics', d.production_basics, 'p', 'f lead'))}
+  ${sec('styles', 'STYLES', 'basics.styles', list(d.style_map.map((s, i) => fld('c.style_map[' + i + ']', s, 'span', ''))))}
+  ${sec('thai', 'THAILAND', 'basics.thaiMarket', fld('c.thai_market_note', d.thai_market_note, 'p', 'f lead'))}
+  ${sec('pairing', 'PAIRING', 'basics.pairing', `
+      <div class="subsec-label">${esc(u('basics.est'))}</div>
+      ${list(pp.established.map((s, i) => fld('c.pairing_principles.established[' + i + ']', s, 'span', '')))}
+      <div class="subsec-label">${esc(u('basics.practice'))}</div>
+      ${list(pp.practice.map((s, i) => fld('c.pairing_principles.practice[' + i + ']', s, 'span', '')))}
+      <div class="subsec-label">${esc(u('basics.avoid'))}</div>
+      ${list(pp.avoid.map((s, i) => fld('c.pairing_principles.avoid[' + i + ']', s, 'span', '')), 'clean avoid')}`)}`;
+}
+
+/* ---------------- views: brand ---------------- */
+const DIST_KEYS = [['stills', 'labels.stills'], ['distillations', 'labels.distillations'],
+  ['heads_tails_cut', 'labels.cuts'], ['water_source', 'labels.water'],
+  ['raw_material_detail', 'labels.rawMat'], ['mash_bill', 'labels.rawMat']];
+const FERM_KEYS = [['fermentation', 'labels.fermentation'], ['yeast', 'labels.yeast'],
+  ['cask_wood', 'labels.caskWood'], ['cask_size', 'labels.caskSize'], ['char_toast', 'labels.charToast'],
+  ['years_in_cask', 'labels.yearsCask'], ['finishing_casks', 'labels.finishing'],
+  ['chill_filtration', 'labels.chillFilt'], ['bottling_strength', 'labels.bottling']];
+const DEEP_KEYS = [['aroma_initial', 'labels.aromaInitial'], ['aroma_mid', 'labels.aromaMid'],
+  ['aroma_late', 'labels.aromaLate'], ['texture_body', 'labels.texture'], ['sweetness', 'labels.sweetness'],
+  ['acidity', 'labels.acidity'], ['bitterness', 'labels.bitterness'], ['astringency', 'labels.astringency'],
+  ['finish_length', 'labels.finishLength']];
+
+function npList(items) {
+  if (!items || !items.length) return '';
+  return `<div class="subsec-label">${esc(u('common.notPublished'))}</div>
+    <div class="src-list">${items.map(i => esc(i)).join(' · ')}</div>`;
+}
+function sourcesBlock(list) {
+  if (!list || !list.length) return '';
+  const rows = list.map(s => `<div>${esc(s.publisher || '')} — <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>${s.supports ? ' · ' + esc(s.supports) : ''}</div>`).join('');
+  return `<div class="subsec-label">${esc(u('common.sources'))}</div><div class="src-list">${rows}</div>`;
+}
+
+function brandHero(b) {
+  const t = thName(b);
+  return `<div class="crumbs"><a href="#/">← ${esc(u('common.back'))}</a></div>
+  <div class="brand-hero">
+    ${shelf(b, true)}
+    <div>
+      <h1>${esc(b.name)}</h1>
+      ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
+      <div class="chips">
+        <span class="chip gold">${esc(b.abv)}</span>
+        <span class="chip">${esc(isTH() ? countryTH(b.country) : b.country)}</span>
+        <span class="chip">${fld('b.' + b.id + '.style_family', b.style_family, 'span', '')}</span>
+      </div>
+    </div>
+  </div>
+  <div class="jump">
+    <button type="button" data-jump="s-script">${esc(u('brand.guest'))}</button>
+    <button type="button" data-jump="s-intensity">${esc(u('brand.intensity'))}</button>
+    <button type="button" data-jump="s-tasting">${esc(u('brand.tasting'))}</button>
+    <button type="button" data-jump="s-production">${esc(u('brand.production'))}</button>
+    <button type="button" data-jump="s-history">${esc(u('brand.history'))}</button>
+    <button type="button" data-jump="s-rivals">${esc(u('brand.rivals'))}</button>
+    <button type="button" data-jump="s-cocktails">${esc(u('brand.cocktails'))}</button>
+    <button type="button" data-jump="s-selection">${esc(u('brand.selection'))}</button>
+  </div>`;
+}
+
+function brandScript(b) {
+  const gs = b.guest_script || {};
+  return `<div class="script">
+    <div class="sec-label">GUEST SCRIPT · ${esc(u('brand.guest'))}</div>
+    <div style="font-size:17.5px;line-height:1.75;margin-top:8px">${esc(gs.thai || '')}</div>
+    ${gs.phonetic ? `<div class="phon">${esc(gs.phonetic)}</div>` : ''}
+    ${gs.note ? `<div class="note">${fld('b.' + b.id + '.guest_script.note', gs.note, 'span')}</div>` : ''}
+  </div>`;
+}
+
+function brandIntensity(b) {
+  return sec('intensity', 'INTENSITY 0-5', 'brand.intensity', bars(b));
+}
+
+function brandTasting(b) {
+  const t = b.tasting || {}, td = b.tasting_deep || {}, ht = td.how_to_taste || {};
+  const deep = DEEP_KEYS.filter(([k]) => td[k] != null)
+    .map(([k, l]) => kv(l, fld('b.' + b.id + '.tasting_deep.' + k, td[k]))).join('');
+  const how = ['glass', 'temperature', 'water'].filter(k => ht[k])
+    .map(k => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.tasting_deep.how_to_taste.' + k, ht[k], 'span')}</div></div>`).join('');
+  return sec('tasting', 'TASTING', 'brand.tasting', `
+    ${fld('b.' + b.id + '.what_makes_it_different', b.what_makes_it_different, 'p', 'f lead')}
+    ${['nose', 'palate', 'finish', 'overall'].filter(k => t[k]).map(k => kv('labels.' + k, fld('b.' + b.id + '.tasting.' + k, t[k]))).join('')}
+    <div class="subsec-label">${esc(u('brand.deep'))}</div>
+    ${deep}
+    ${how ? `<div class="subsec-label">${esc(u('brand.howToTaste'))}</div>${how}` : ''}
+    ${td.basis ? `<div class="bar-note">${fld('b.' + b.id + '.tasting_deep.basis', td.basis, 'span')}</div>` : ''}`);
+}
+
+function brandProduction(b) {
+  const p = b.production || {}, dd = b.distillation_detail || {}, fc = b.fermentation_and_cask || {};
+  const dist = DIST_KEYS.filter(([k]) => dd[k] !== undefined)
+    .map(([k, l]) => kv(l, dd[k] == null ? np('b.' + b.id + '.distillation_detail.' + k, '') : fld('b.' + b.id + '.distillation_detail.' + k, dd[k]))).join('');
+  const ferm = FERM_KEYS.filter(([k]) => fc[k] !== undefined)
+    .map(([k, l]) => kv(l, fc[k] == null ? np('b.' + b.id + '.fermentation_and_cask.' + k, '') : fld('b.' + b.id + '.fermentation_and_cask.' + k, fc[k]))).join('');
+  return sec('production', 'PRODUCTION', 'brand.production', `
+    ${p.method ? kv('labels.method', fld('b.' + b.id + '.production.method', p.method)) : ''}
+    ${p.ageing ? kv('labels.age', fld('b.' + b.id + '.production.ageing', p.ageing)) : ''}
+    ${p.defining_step ? kv('labels.note', fld('b.' + b.id + '.production.defining_step', p.defining_step)) : ''}
+    <div class="subsec-label">${esc(u('brand.distillation'))}</div>
+    ${dist}
+    ${npList(dd.not_published)}
+    ${sourcesBlock(dd.sources)}
+    <div class="subsec-label">${esc(u('brand.fermentation'))}</div>
+    ${ferm}
+    ${npList(fc.not_published)}
+    ${sourcesBlock(fc.sources)}`);
+}
+
+const PAIRLABEL = {
+  fruit: ['ผลไม้', 'Fruit'], botanicals_herbs: ['สมุนไพร/พฤกษชาติ', 'Herbs'],
+  spices: ['เครื่องเทศ', 'Spices'], sweet_syrups: ['ของหวาน/น้ำเชื่อม', 'Sweet'],
+  bitters: ['บิทเทอร์ส', 'Bitters'], other_spirits: ['เหล้าอื่น', 'Other spirits'],
+  mixers: ['มิกเซอร์', 'Mixers']
+};
+const CONF = {
+  verified: ['ยืนยันจากแหล่งอ้างอิง', 'verified'], partial: ['ข้อมูลบางส่วน', 'partial'],
+  unverified: ['ไม่พบแหล่งอ้างอิง', 'unverified'], practice: ['จากประสบการณ์บาร์', 'practice'],
+  mixed: ['ผสมทั้งสองแบบ', 'mixed'], inferred: ['อนุมานจากโน้ตชิม', 'inferred'],
+  none: ['ไม่มี', 'none'], 'agent-written Thai': ['เอเจนต์เขียนเป็นไทย', 'agent-written Thai']
+};
+const confTH = c => (CONF[c] ? CONF[c][isTH() ? 0 : 1] : c);
+
+function biText(th, en, cls = '') {
+  if (!th) return `<span class="bi en-fallback ${cls}"><span class="en">${esc(en)}</span></span>`;
+  return `<span class="bi ${cls}"><span class="th">${esc(th)}</span><span class="en">${esc(en)}</span></span>`;
+}
+function drinkBlock(b, c, i, base) {
+  const nm = S.th.drinks[c.name];
+  const mth = S.th.methods[c.method];
+  const gth = S.th.glasses[c.glass];
+  return `<div class="drink">
+    <h4>${esc(c.name)}</h4>
+    ${nm ? `<div class="dth">${esc(nm)}</div>` : ''}
+    <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
+    <div class="line"><b>${esc(u('labels.method'))}</b>${biText(mth, c.method)}</div>
+    ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(gth, c.glass)}</div>` : ''}
+    ${c.adjustment ? `<div class="adj"><b style="display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px">${esc(u('labels.adjust'))}</b>${fld(base + '.adjustment', c.adjustment, 'span')}</div>` : ''}
+    ${c.source && /^https?:/.test(c.source) ? `<div class="src"><a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.source.replace(/^https?:\/\//, '').slice(0, 52))}</a></div>` : ''}
+  </div>`;
+}
+
+function brandHistory(b) {
+  const h = b.history || {};
+  const tl = (b.history_timeline || []).map((e, i) => `
+    <div class="kv"><div class="k">${esc(e.year)}</div><div class="v">${fld('b.' + b.id + '.history_timeline[' + i + '].event', e.event)}</div></div>`).join('');
+  return sec('history', 'HISTORY', 'brand.history', `
+    ${h.founded_by ? kv('labels.foundedBy', fld('b.' + b.id + '.history.founded_by', h.founded_by)) : ''}
+    ${h.year ? kv('labels.year', fld('b.' + b.id + '.history.year', h.year)) : ''}
+    ${h.place ? kv('labels.place', fld('b.' + b.id + '.history.place', h.place)) : ''}
+    ${h.why ? kv('labels.whyFounded', fld('b.' + b.id + '.history.why', h.why)) : ''}
+    <div class="subsec-label">${esc(u('brand.timeline'))}</div>${tl}`);
+}
+
+function brandRivals(b) {
+  const rows = (b.category_comparison || []).map((r, i) => {
+    const other = brandById(r.vs);
+    const nm = other ? other.name : r.vs;
+    return `<div class="rival">
+      <h4>vs ${esc(nm)}</h4>
+      <div class="row"><span>${esc(u('labels.shared'))}</span><div>${fld('b.' + b.id + '.category_comparison[' + i + '].shared', r.shared, 'span')}</div></div>
+      <div class="row"><span>${esc(u('labels.different'))}</span><div>${fld('b.' + b.id + '.category_comparison[' + i + '].different', r.different, 'span')}</div></div>
+      <div class="row"><span>${esc(u('labels.substitute'))}</span><div>${fld('b.' + b.id + '.category_comparison[' + i + '].substitute', r.substitute, 'span')}</div></div>
+      ${r.note ? `<div class="row"><span>${esc(u('labels.note'))}</span><div>${fld('b.' + b.id + '.category_comparison[' + i + '].note', r.note, 'span')}</div></div>` : ''}
+    </div>`;
+  }).join('');
+  return sec('rivals', 'RIVALS', 'brand.rivals', rows);
+}
+
+function brandExpressions(b) {
+  const rows = (b.all_expressions || []).map((e, i) => `
+    <div class="expr">
+      <h4>${esc(e.name)}</h4>
+      <div class="meta">${esc(e.abv || '')}${e.age ? ' · ' + esc(e.age) : ''}</div>
+      ${e.production_difference ? `<div class="f"><span class="lbl">${esc(u('labels.prodDiff'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].production_difference', e.production_difference, 'span')}</div>` : ''}
+      ${e.taste_difference ? `<div class="f"><span class="lbl">${esc(u('labels.tasteDiff'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].taste_difference', e.taste_difference, 'span')}</div>` : ''}
+      ${e.when_to_use ? `<div class="f"><span class="lbl">${esc(u('labels.when'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].when_to_use', e.when_to_use, 'span')}</div>` : ''}
+      ${e.thai_availability ? `<div class="f"><span class="lbl">${esc(u('brand.availability'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].thai_availability', e.thai_availability, 'span')}</div>` : ''}
+    </div>`).join('');
+  return sec('expressions', 'EXPRESSIONS', 'brand.expressions', rows);
+}
+
+function brandCocktails(b) {
+  const rows = (b.cocktails || []).map((c, i) => drinkBlock(b, c, i, 'b.' + b.id + '.cocktails[' + i + ']')).join('');
+  return sec('cocktails', 'COCKTAILS', 'brand.cocktails', rows);
+}
+
+function brandRecipes(b) {
+  const rows = (b.must_know_recipes || []).map((c, i) => {
+    const nm = S.th.drinks[c.name];
+    return `<div class="drink">
+      <h4>${esc(c.name)}</h4>${nm ? `<div class="dth">${esc(nm)}</div>` : ''}
+      <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
+      <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.methods[c.method], c.method)}</div>
+      ${c.why ? `<div class="line"><b>${esc(u('labels.why'))}</b>${fld('b.' + b.id + '.must_know_recipes[' + i + '].why', c.why, 'span')}</div>` : ''}
+      ${c.beginner_mistake ? `<div class="line"><b>${esc(u('labels.mistake'))}</b>${fld('b.' + b.id + '.must_know_recipes[' + i + '].beginner_mistake', c.beginner_mistake, 'span')}</div>` : ''}
+    </div>`;
+  }).join('');
+  return sec('recipes', 'RECIPES', 'brand.recipes', rows);
+}
+
+function brandPairing(b) {
+  const fp = b.food_pairing || {}, pr = b.pairings || {};
+  const est = pr.established || {}, prac = pr.practice || {};
+  const chipsFor = (obj, prefix, base) => Object.keys(PAIRLABEL).map(k => {
+    const arr = obj[k] || [];
+    if (!arr.length) return '';
+    const items = arr.map((x, i) => {
+      const path = base + '.' + prefix + '.' + k + '[' + i + ']';
+      return biText(S.th.fields[path] || ingTH(x), x);
+    }).join(' · ');
+    return `<div class="kv"><div class="k">${esc(isTH() ? PAIRLABEL[k][0] : PAIRLABEL[k][1])}</div><div class="v">${items}</div></div>`;
+  }).join('');
+  return sec('pairing', 'PAIRING', 'brand.pairing', `
+    ${(fp.works_with || []).length ? `<div class="subsec-label">${esc(u('labels.worksWith'))}</div>
+      ${list(fp.works_with.map((x, i) => fld('b.' + b.id + '.food_pairing.works_with[' + i + ']', x, 'span', '')), 'clean ok')}` : ''}
+    ${(fp.avoid || []).length ? `<div class="subsec-label">${esc(u('labels.avoid'))}</div>
+      ${list(fp.avoid.map((x, i) => fld('b.' + b.id + '.food_pairing.avoid[' + i + ']', x, 'span', '')), 'clean avoid')}` : ''}
+    <div class="subsec-label">${esc(u('brand.pairingSpirits'))}</div>
+    <div class="subsec-label" style="color:var(--muted)">${esc(u('labels.established'))}</div>
+    ${chipsFor(est, 'established', 'b.' + b.id + '.pairings')}
+    <div class="subsec-label" style="color:var(--muted)">${esc(u('labels.practice'))}</div>
+    ${chipsFor(prac, 'practice', 'b.' + b.id + '.pairings')}
+    ${(pr.avoid || []).length ? `<div class="subsec-label">${esc(u('labels.avoid'))}</div>
+      ${list(pr.avoid.map((x, i) => fld('b.' + b.id + '.pairings.avoid[' + i + ']', x, 'span', '')), 'clean avoid')}` : ''}
+    ${pr.note ? `<div class="bar-note">${fld('b.' + b.id + '.pairings.note', pr.note, 'span')}</div>` : ''}`);
+}
+
+function brandGlossary(b) {
+  const rows = (b.label_glossary || []).map((g, i) => `
+    <dt>${esc(g.term)}</dt>
+    <dd>${fld('b.' + b.id + '.label_glossary[' + i + '].meaning', g.meaning, 'span')}</dd>`).join('');
+  return sec('glossary', 'LABELS', 'brand.glossary', `<dl class="gloss">${rows}</dl>`);
+}
+
+function brandSelection(b) {
+  const g = b.selection_guide || {};
+  const blk = (arr, key, cls) => (arr || []).length
+    ? `${list(arr.map((x, i) => fld('b.' + b.id + '.selection_guide.' + key + '[' + i + ']', x, 'span', '')), cls)}` : '';
+  return sec('selection', 'BUYING', 'brand.selection', `
+    <div class="subsec-label">${esc(u('labels.labelChecks'))}</div>${blk(g.label_checks, 'label_checks')}
+    <div class="subsec-label">${esc(u('labels.goodVsBad'))}</div>${blk(g.good_vs_mediocre, 'good_vs_mediocre', 'clean ok')}
+    <div class="subsec-label">${esc(u('labels.misconceptions'))}</div>${blk(g.misconceptions, 'misconceptions', 'clean avoid')}
+    ${g.bar_value ? `<div class="subsec-label">${esc(u('labels.barValue'))}</div>
+      <div class="note-block">${fld('b.' + b.id + '.selection_guide.bar_value', g.bar_value, 'p', 'f')}</div>` : ''}`);
+}
+
+function brandExtras(b) {
+  const av = b.thai_availability || {};
+  const conf = b.confidence || {};
+  const confRows = Object.keys(conf).map(k => `<div>${esc(k)}: <span style="color:var(--gold-2)">${esc(confTH(conf[k]))}</span></div>`).join('');
+  return sec('extras', 'MORE', 'brand.availability', `
+    ${av.note ? fld('b.' + b.id + '.thai_availability.note', av.note, 'p', 'f') : ''}
+    ${av.verified_listing ? `<div class="src-list"><a href="${esc(av.verified_listing)}" target="_blank" rel="noopener">${esc(av.verified_listing)}</a></div>` : ''}
+    ${b.images && b.images.note ? `<div class="bar-note">${fld('b.' + b.id + '.images.note', b.images.note, 'span')}</div>` : ''}
+    <details><summary>${esc(u('common.confidence'))}</summary><div class="dbody src-list">${confRows}</div></details>
+    ${sourcesBlock(b.sources)}`);
+}
+
+function viewBrand(id) {
+  const b = brandById(id);
+  if (!b) return `<div class="empty">${esc(u('search.none'))}</div>`;
+  return brandHero(b)
+    + sec('script', 'SCRIPT', 'brand.guest', brandScript(b))
+    + brandIntensity(b)
+    + brandTasting(b)
+    + brandProduction(b)
+    + brandHistory(b)
+    + brandRivals(b)
+    + brandExpressions(b)
+    + brandCocktails(b)
+    + brandRecipes(b)
+    + brandPairing(b)
+    + brandGlossary(b)
+    + brandSelection(b)
+    + brandExtras(b);
+}
+
+/* ---------------- views: compare ---------------- */
+function viewCompare() {
+  const d = S.en, t = d.category_comparison_table, g = d.category_selection_guide;
+  const numCols = ['sweet_0_5', 'funk_0_5', 'smoke_0_5', 'oak_0_5', 'heat_0_5'];
+  const cols = t.columns;
+  const head = cols.map(c => `<th>${esc(u('compare.col.' + c))}</th>`).join('');
+  const body = t.rows.map((r, ri) => {
+    const cells = cols.map(c => {
+      if (c === 'brand') return `<th scope="row">${esc(r.brand)}</th>`;
+      if (numCols.includes(c)) {
+        const v = Number(r[c] || 0);
+        const dots = [1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'on' + (v >= 4 ? ' hi' : '') : ''}"></i>`).join('');
+        return `<td class="num"><span class="dots">${dots}</span><b>${v}</b></td>`;
+      }
+      return `<td>${fld('t.rows[' + ri + '].' + c, r[c], 'span', '')}</td>`;
+    }).join('');
+    return `<tr>${cells}</tr>`;
+  }).join('');
+  const notes = Object.keys(t.column_notes).map(k => `<div class="kv"><div class="k">${esc(k.replace('_0_5', ''))}</div><div class="v" style="font-size:14px">${fld('t.column_notes.' + k, t.column_notes[k], 'span')}</div></div>`).join('');
+  const gl = (arr, key, cls) => (arr || []).length ? list(arr.map((x, i) => fld('c.category_selection_guide.' + key + '[' + i + ']', x, 'span', '')), cls) : '';
+  return `<div class="hero" style="padding:22px 0 6px">
+      <div class="eyebrow">COMPARE · ${esc(d.brands.length)} RUMS</div>
+      <h1 style="font-size:30px">${biU('compare.title')}</h1>
+      <p>${esc(u('compare.lead'))}</p>
+    </div>
+    <div class="tablewrap"><table class="cmp"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
+    <div class="scrollhint">↔ ${esc(u('compare.scrollHint'))}</div>
+    ${sec('howto', 'HOW TO READ', 'compare.howToRead', fld('t.how_to_read', t.how_to_read, 'p', 'f lead') + `<div class="subsec-label">${esc(u('compare.colNotes'))}</div>` + notes)}
+    ${sec('catguide', 'BUYING', 'compare.selGuide', `
+      <div class="subsec-label">${esc(u('labels.labelChecks'))}</div>${gl(g.label_checks, 'label_checks')}
+      <div class="subsec-label">${esc(u('labels.goodVsBad'))}</div>${gl(g.good_vs_mediocre, 'good_vs_mediocre', 'clean ok')}
+      <div class="subsec-label">${esc(u('labels.misconceptions'))}</div>${gl(g.misconceptions, 'misconceptions', 'clean avoid')}
+      ${g.small_bar_value ? `<div class="note-block">${fld('c.category_selection_guide.small_bar_value', g.small_bar_value, 'p', 'f')}</div>` : ''}
+      ${g.which_to_drop_first ? `<div class="note-block">${fld('c.category_selection_guide.which_to_drop_first', g.which_to_drop_first, 'p', 'f')}</div>` : ''}`)}`;
+}
+
+/* ---------------- mixer engine ---------------- */
+const FEAT = {
+  sweet: ['syrup', 'sugar', 'grenadine', 'orgeat', 'honey', 'liqueur', 'coconut cream', 'cola', 'tonic', 'maple', 'falernum', 'curaçao', 'curacao', 'cordial', 'condensed milk', 'peach', 'apricot', 'maraschino', 'schnapps', 'chartreuse', 'demerara'],
+  sour: ['lime', 'lemon', 'grapefruit', 'tamarind', 'cranberry', 'passion', 'juice'],
+  bitter: ['bitters', 'campari', 'tonic', 'angostura', 'vermouth', 'chinato'],
+  smoky: ['mezcal', 'smoked', 'charred', 'toasted', 'roasted', 'peat'],
+  spicy: ['ginger', 'chilli', 'cinnamon', 'clove', 'allspice', 'nutmeg', 'kaffir', 'lemongrass', 'pepper', 'sriracha'],
+  fruity: ['pineapple', 'passion', 'orange', 'mango', 'banana', 'coconut', 'cranberry', 'peach', 'apricot', 'grapefruit', 'tamarind', 'berry', 'juice', 'apple', 'guava', 'cherry']
+};
+const SPIRIT_WORDS = ['rum', 'carta blanca', 'havana', 'appleton', 'eclipse', 'reserva', 'zacapa', 'wray', 'chalong', 'sangsom', 'phraya', 'malibu', 'captain morgan', 'martinique', 'overproof', 'blackstrap', 'navy', 'rhum', 'vodka'];
+const DIRS = ['sweet', 'sour', 'bitter', 'smoky', 'spicy', 'fruity', 'spirit'];
+const UNITML = { ml: 1, tsp: 5, tbsp: 15, dash: 1, dashes: 1, drop: 0.5, drops: 0.5, part: 30, parts: 30, oz: 30, sprig: 0, sprigs: 0, wedge: 0, slice: 0, peel: 0, cup: 240 };
+
+function parseParts(ratio) {
+  const partsStyle = !/\bml\b/i.test(ratio);
+  return ratio.split(/,\s*/).map(raw => {
+    const m = raw.match(/^\s*([\d.]+)\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*(.*)$/i);
+    if (!m) return { ml: 0, name: raw.trim().toLowerCase(), raw };
+    const q = parseFloat(m[1]) || 0;
+    const unit = (m[2] || (partsStyle ? 'part' : 'ml')).toLowerCase();
+    return { ml: q * (UNITML[unit] === undefined ? 1 : UNITML[unit]), name: (m[3] || '').trim().toLowerCase(), raw };
+  });
+}
+function brandAbv(b) { const n = parseFloat(String(b.abv).replace(',', '.')); return isFinite(n) ? n : 40; }
+
+function analyse(b, c) {
+  const parts = parseParts(c.ratio);
+  const total = parts.reduce((a, p) => a + p.ml, 0) || 1;
+  const spiritMl = parts.filter(p => SPIRIT_WORDS.some(w => p.name.includes(w))).reduce((a, p) => a + p.ml, 0);
+  const spirit = spiritMl || Math.max.apply(null, parts.map(p => p.ml).concat([0]));
+  const f = { sweet: 0, sour: 0, bitter: 0, smoky: 0, spicy: 0, fruity: 0 };
+  const share = { sweet: 0, sour: 0, bitter: 0, smoky: 0, spicy: 0, fruity: 0 };
+  const hits = {};
+  Object.keys(FEAT).forEach(k => {
+    let ml = 0; const found = [];
+    parts.forEach(p => {
+      if (FEAT[k].some(w => p.name.includes(w))) { ml += p.ml; found.push(p.name); }
+    });
+    f[k] = Math.min(1, ml / total * 1.35);
+    share[k] = ml / total;
+    hits[k] = found;
+  });
+  const dil = /shake/i.test(c.method) ? 1.22 : /stir/i.test(c.method) ? 1.18 : /blend/i.test(c.method) ? 1.25 : /build/i.test(c.method) ? 1.06 : 1.1;
+  const abv = brandAbv(b) * spirit / (total * dil);
+  const spiritShare = spirit / total;
+  return { parts, total, f, share, hits, abv, spiritShare };
+}
+function pairingHit(b, a) {
+  const lists = [];
+  const pr = b.pairings || {};
+  ['established', 'practice'].forEach(sec2 => {
+    const o = pr[sec2] || {};
+    Object.keys(o).forEach(k => (o[k] || []).forEach(x => lists.push(String(x).toLowerCase())));
+  });
+  const names = a.parts.map(p => p.name).join(' ');
+  return lists.filter(x => x.length > 3 && names.includes(x.slice(0, 6))).slice(0, 2);
+}
+function scoreDrink(b, c, dir, strength) {
+  const s = b.intensity_scores || {};
+  const a = analyse(b, c);
+  let rumPart, mixPart, dimUsed;
+  if (dir === 'spirit') {
+    rumPart = ((Number(s.alcohol_heat || 0) + Number(s.woody || 0)) / 10);
+    mixPart = Math.min(1, Math.max(0, (a.spiritShare - 0.5) * 2.2));
+    dimUsed = 'alcohol_heat';
+  } else {
+    rumPart = Number(s[dir] || 0) / 5;
+    mixPart = a.f[dir] || 0;
+    dimUsed = dir;
+  }
+  const pair = pairingHit(b, a);
+  const dirScore = Math.min(1, 0.44 * rumPart + 0.46 * mixPart + (pair.length ? 0.12 : 0));
+  const target = strength === 'light' ? 9 : strength === 'medium' ? 17 : 27;
+  const strScore = Math.max(0, 1 - Math.abs(a.abv - target) / 11);
+  const total = 0.62 * dirScore + 0.38 * strScore;
+  return { b, c, a, total, dirScore, strScore, rumPart, mixPart, dimUsed, pair, mixShare: (dir === 'spirit' ? 0 : (a.share[dir] || 0)) };
+}
+function generate() {
+  const dir = S.mixer.dir, strength = S.mixer.strength, n = S.mixer.count;
+  const pool = [];
+  S.en.brands.forEach(b => b.cocktails.forEach(c => {
+    if (/not recommended|^neat/i.test(c.name)) return;
+    pool.push(scoreDrink(b, c, dir, strength));
+  }));
+  pool.sort((x, y) => y.total - x.total);
+  const seen = new Set(), first = [], rest = [], usedB = new Set();
+  for (const s of pool) {
+    const k = s.c.name.toLowerCase().replace(/\s*\(.*?\)/g, '');
+    if (seen.has(k)) continue;
+    seen.add(k);
+    if (!usedB.has(s.b.id)) { usedB.add(s.b.id); first.push(s); } else rest.push(s);
+  }
+  const out = first.slice(0, n);
+  while (out.length < n && rest.length) out.push(rest.shift());
+  return out;
+}
+function whyText(r) {
+  const dir = S.mixer.dir;
+  const dimTH = u('intensity.' + r.dimUsed);
+  const pct = Math.min(100, Math.round((r.mixShare || 0) * 100));
+  if (isTH()) {
+    const bits = [];
+    if (r.mixPart >= 0.35) bits.push(`ส่วนผสมในสูตรดึงรส${dimTH}อยู่แล้ว (ราว ${pct}% ของแก้ว)`);
+    if (r.rumPart >= 0.4) bits.push(`รัมขวดนี้ได้คะแนน${dimTH} ${Math.round(r.rumPart * 5)}/5`);
+    if (r.pair) bits.push(`วัตถุดิบ ${r.pair.map(ingTH).join(', ')} อยู่ในคู่จับคู่ที่บันทึกไว้ของขวดนี้`);
+    if (!bits.length) bits.push(`คะแนนรวมใกล้ที่สุดในบรรดาสูตรที่เหลือ`);
+    return bits.join(' · ');
+  }
+  const bits = [];
+  if (r.mixPart >= 0.35) bits.push(`the spec already pulls ${dimTH} (about ${pct}% of the glass)`);
+  if (r.rumPart >= 0.4) bits.push(`this rum scores ${Math.round(r.rumPart * 5)}/5 on ${dimTH}`);
+  if (r.pair) bits.push(`${r.pair.join(', ')} is a recorded pairing for this bottle`);
+  if (!bits.length) bits.push('closest overall score among the remaining drinks');
+  return bits.join(' · ');
+}
+function resultCard(r, i) {
+  const b = r.b, c = r.c;
+  const nm = S.th.drinks[c.name];
+  return `<div class="result">
+    <div class="rank"><span>#${i + 1} · ${esc(u('mixer.why'))} ${esc(u('intensity.' + r.dimUsed))}</span>
+      <span class="abvtag">~${r.a.abv.toFixed(0)}% ABV</span></div>
+    <h3>${esc(c.name)}</h3>
+    ${nm ? `<div class="dth">${esc(nm)}</div>` : ''}
+    <div class="by"><a href="#/brand/${b.id}" style="color:var(--gold-2)">${esc(b.name)}</a>${thName(b) ? ' · ' + esc(thName(b)) : ''}</div>
+    <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
+    <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.methods[c.method], c.method)}</div>
+    ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(S.th.glasses[c.glass], c.glass)}</div>` : ''}
+    ${c.adjustment ? `<div class="adj">${fld('b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment', c.adjustment, 'span')}</div>` : ''}
+    <div class="why"><b>${esc(u('mixer.why'))}:</b> ${esc(whyText(r))}</div>
+  </div>`;
+}
+function viewMixer() {
+  const dirs = DIRS.map(d => `<button type="button" class="opt ${S.mixer.dir === d ? 'on' : ''}" data-dir="${d}">${esc(u('mixer.dir.' + d))}<span class="en">${esc((UI['mixer.dir.' + d] || ['', ''])[1])}</span></button>`).join('');
+  const strs = ['light', 'medium', 'strong'].map(k => `<button type="button" class="opt ${S.mixer.strength === k ? 'on' : ''}" data-str="${k}">${esc(u('mixer.str.' + k))}</button>`).join('');
+  const results = S.mixerResults
+    ? (S.mixerResults.length ? S.mixerResults.map(resultCard).join('') : `<div class="empty">${esc(u('mixer.none'))}</div>`)
+    : `<div class="empty">${esc(u('mixer.empty'))}</div>`;
+  return `<div class="hero" style="padding:22px 0 6px">
+      <div class="eyebrow">MIXER</div>
+      <h1 style="font-size:30px">${biU('nav.mixer')}</h1>
+    </div>
+    <div class="mixer-panel">
+      <div class="pick-label">${esc(u('mixer.taste'))}</div>
+      <div class="opts">${dirs}</div>
+      <div class="pick-label">${esc(u('mixer.strength'))}</div>
+      <div class="opts">${strs}</div>
+      <div class="pick-label">${esc(u('mixer.count'))}</div>
+      <div class="stepper">
+        <button type="button" data-step="-1" aria-label="less">−</button>
+        <output>${S.mixer.count}</output>
+        <button type="button" data-step="1" aria-label="more">+</button>
+      </div>
+      <button type="button" class="go" id="build">${esc(u('mixer.build'))}</button>
+      <div class="honest">${esc(u('mixer.honest'))}</div>
+    </div>
+    <div class="sec-head" style="margin-top:26px"><span class="sec-label">RESULTS</span><h2>${biU('mixer.results')}</h2></div>
+    <div class="results">${results}</div>`;
+}
+
+/* ---------------- search ---------------- */
+function buildIndex() {
+  const idx = [];
+  S.en.brands.forEach(b => {
+    const thAll = Object.keys(S.th.fields).filter(k => k.indexOf('b.' + b.id + '.') === 0).map(k => S.th.fields[k]).join(' ');
+    const hay = [b.name, thName(b), b.style_family, b.country, countryTH(b.country), b.base_material,
+      b.tasting.nose, b.tasting.palate, b.tasting.finish, b.tasting.overall, b.what_makes_it_different,
+      (b.bartender_use || {}).role, (b.guest_script || {}).phonetic, (b.guest_script || {}).thai, thAll,
+      (b.label_glossary || []).map(g => g.term).join(' '),
+      ((b.food_pairing || {}).works_with || []).join(' '),
+      ((b.bartender_use || {}).classic_drinks || []).join(' ')].join(' ').toLowerCase();
+    idx.push({ type: 'brand', brand: b, name: b.name, th: thName(b), hay });
+    (b.cocktails || []).forEach(c => {
+      const th = S.th.drinks[c.name] || '';
+      idx.push({
+        type: 'drink', brand: b, name: c.name, th,
+        hay: (c.name + ' ' + th + ' ' + b.name + ' ' + thName(b) + ' ' + c.ratio).toLowerCase()
+      });
+    });
+  });
+  S.idx = idx;
+}
+function searchResults(q) {
+  const n = q.trim().toLowerCase();
+  if (!n) return `<div class="empty">${esc(u('search.hint'))}</div>`;
+  const hits = S.idx.filter(x => x.hay.includes(n)).map(x => {
+    let rank = 2;
+    if (x.name.toLowerCase().startsWith(n) || (x.th && x.th.startsWith(n))) rank = 0;
+    else if (x.name.toLowerCase().includes(n)) rank = 1;
+    return { x, rank: rank + (x.type === 'brand' ? 0 : 0.5) };
+  }).sort((a, b) => a.rank - b.rank).slice(0, 40).map(h => h.x);
+  if (!hits.length) return `<div class="empty">${esc(u('search.none'))}</div>`;
+  const brands = hits.filter(h => h.type === 'brand');
+  const drinks = hits.filter(h => h.type === 'drink');
+  const item = h => `<a class="res-item" href="#/brand/${h.brand.id}">
+      ${shelf(h.brand)}
+      <div><h4>${esc(h.name)}</h4>
+      <div class="sub">${h.th ? esc(h.th) : ''}${h.type === 'drink' ? (h.th ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
+    </a>`;
+  return `${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
+    ${drinks.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length}</div>${drinks.map(item).join('')}</div>` : ''}`;
+}
+function viewSearch(q) {
+  q = q || '';
+  return `<div class="hero" style="padding:22px 0 4px"><div class="eyebrow">SEARCH</div>
+      <h1 style="font-size:30px">${biU('nav.search')}</h1></div>
+    <div class="searchbox">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--muted)"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" value="${esc(q)}" placeholder="${esc(u('search.placeholder'))}">
+    </div>
+    <div id="results">${q ? searchResults(q) : `<div class="empty">${esc(u('search.hint'))}</div>`}</div>`;
+}
+
+/* ---------------- router ---------------- */
+function parseHash() {
+  const raw = location.hash.replace(/^#\/?/, '');
+  const [path, qs] = raw.split('?');
+  return { seg: path.split('/').filter(Boolean), q: new URLSearchParams(qs || '') };
+}
+function render() {
+  if (!S.en) return;
+  const { seg, q } = parseHash();
+  const v = $('#view');
+  let html = '', tab = 'home';
+  if (seg[0] === 'brand') html = viewBrand(seg[1]);
+  else if (seg[0] === 'compare') { html = viewCompare(); tab = 'compare'; }
+  else if (seg[0] === 'mixer') {
+    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('str') || q.get('n'))) {
+      S.mixerHash = location.hash;
+      if (q.get('dir')) S.mixer.dir = q.get('dir');
+      if (q.get('str')) S.mixer.strength = q.get('str');
+      if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 2));
+      S.mixerResults = generate();
+    }
+    html = viewMixer(); tab = 'mixer';
+  }
+  else if (seg[0] === 'search') { html = viewSearch(q.get('q') || ''); tab = 'search'; }
+  else if (seg[0] === 'basics') html = viewBasics();
+  else html = viewHome();
+  v.innerHTML = html;
+  $$('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
+  window.scrollTo(0, 0);
+  if (q.get('only')) {
+    const id = q.get('only').indexOf('s-') === 0 ? q.get('only') : 's-' + q.get('only');
+    const keep = document.getElementById(id);
+    if (keep) {
+      $$('.sec').forEach(x => { if (x !== keep) x.style.display = 'none'; });
+      const j = $('.jump'); if (j) j.style.display = 'none';
+    }
+  }
+  if (q.get('at')) {
+    const el = document.getElementById(q.get('at'));
+    if (el) {
+      const y = el.getBoundingClientRect().top + window.pageYOffset - 64;
+      window.scrollTo(0, Math.max(0, y));
+      setTimeout(() => window.scrollTo(0, Math.max(0, y)), 350);
+    }
+  }
+}
+function applyLang(l) {
+  S.lang = l;
+  document.body.dataset.lang = l;
+  document.documentElement.lang = l;
+  $$('[data-lang-btn]').forEach(b => b.classList.toggle('on', b.dataset.langBtn === l));
+  try { localStorage.setItem('dl-lang', l); } catch (e) { }
+  if (S.en) { S.mixerResults = null; render(); }
+}
+
+/* ---------------- events ---------------- */
+function onClick(e) {
+  const t = e.target;
+  const langBtn = t.closest('[data-lang-btn]');
+  if (langBtn) { applyLang(langBtn.dataset.langBtn); return; }
+
+  const enChip = t.closest('[data-toggle-en]');
+  if (enChip) {
+    const s = enChip.closest('.sec');
+    if (s) { s.classList.toggle('show-en'); enChip.classList.toggle('on'); }
+    return;
+  }
+  const jump = t.closest('[data-jump]');
+  if (jump) {
+    e.preventDefault();
+    const el = document.getElementById(jump.dataset.jump);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
+  const dirBtn = t.closest('[data-dir]');
+  if (dirBtn) { S.mixer.dir = dirBtn.dataset.dir; S.mixerResults = null; render(); return; }
+  const strBtn = t.closest('[data-str]');
+  if (strBtn) { S.mixer.strength = strBtn.dataset.str; S.mixerResults = null; render(); return; }
+  const step = t.closest('[data-step]');
+  if (step) {
+    S.mixer.count = Math.max(1, Math.min(5, S.mixer.count + Number(step.dataset.step)));
+    render();
+    return;
+  }
+  if (t.closest('#build')) {
+    S.mixerResults = generate();
+    render();
+    const el = $('.results');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
+}
+function onInput(e) {
+  if (e.target.id !== 'q') return;
+  const q = e.target.value;
+  const box = $('#results');
+  if (box) box.innerHTML = searchResults(q);
+}
+
+/* ---------------- boot ---------------- */
+async function boot() {
+  let saved = null;
+  try { saved = localStorage.getItem('dl-lang'); } catch (e) { }
+  if (saved === 'en' || saved === 'th') S.lang = saved;
+  try {
+    const [enRes, thRes] = await Promise.all([
+      fetch('rum-en.json', { cache: 'no-cache' }),
+      fetch('rum-th.json', { cache: 'no-cache' }).catch(() => null)
+    ]);
+    if (!enRes.ok) throw new Error('rum-en.json HTTP ' + enRes.status);
+    S.en = await enRes.json();
+    if (thRes && thRes.ok) {
+      const th = await thRes.json();
+      S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, th);
+    }
+    const qp = parseHash().q.get('lang');
+    if (qp === 'en' || qp === 'th') S.lang = qp;
+    buildIndex();
+    document.addEventListener('click', onClick);
+    document.addEventListener('input', onInput);
+    window.addEventListener('hashchange', render);
+    applyLang(S.lang);
+  } catch (err) {
+    $('#view').innerHTML = `<div class="empty">โหลดข้อมูลไม่สำเร็จ / Could not load data<br><span style="font-size:12px">${esc(err.message)}</span></div>`;
+  }
+}
+boot();
