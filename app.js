@@ -290,6 +290,15 @@ const COUNTRY = {
   'Caribbean blend': 'คาริบเบียน (ผสม)', 'Produced for Pernod Ricard': 'ผลิตให้เปอร์โนด์ ริคาร์'
 };
 const countryTH = c => COUNTRY[c] || c;
+/* Where the source's abv_note records a different Thai-market strength, that figure leads
+   and the export figure moves to the note. Values come from each brand's abv_note. */
+const ABV_TH = {
+  'bacardi-carta-blanca': '40%',
+  'havana-club-3': '40%',
+  'captain-morgan-original-spiced': '40%'
+};
+const abvMain = b => ABV_TH[b.id] || b.abv;
+const abvAlt = b => (ABV_TH[b.id] ? b.abv : '');
 const shortCountry = c => String(c).replace(/\(.*?\)/g, '').split(',')[0].trim();
 
 function brandById(id) { return S.en.brands.find(b => b.id === id); }
@@ -366,7 +375,7 @@ function card(b) {
     <div class="body">
       <h3>${esc(b.name)}</h3>
       ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
-      <div class="meta"><b>${esc(b.abv)}</b> · ${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</div>
+      <div class="meta"><b>${esc(abvMain(b))}</b> · ${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</div>
       <div class="style">${fld('b.' + b.id + '.style_family', b.style_family, 'span')}</div>
       <div class="minibars">${mini}</div>
     </div>
@@ -425,10 +434,12 @@ function brandHero(b) {
       <h1>${esc(b.name)}</h1>
       ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
       <div class="chips">
-        <span class="chip gold">${esc(b.abv)}</span>
+        <span class="chip gold">${esc(abvMain(b))}</span>
+        ${abvAlt(b) ? `<span class="chip">${esc(abvAlt(b))}</span>` : ''}
         <span class="chip">${esc(isTH() ? countryTH(b.country) : b.country)}</span>
         <span class="chip">${fld('b.' + b.id + '.style_family', b.style_family, 'span', '')}</span>
       </div>
+      ${b.abv_note ? `<div class="bar-note" style="margin-top:8px">${fld('b.' + b.id + '.abv_note', b.abv_note, 'span')}</div>` : ''}
     </div>
   </div>
   <div class="jump">
