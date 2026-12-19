@@ -477,3 +477,5 @@ table.cmp td{min-width:116px}
 table.cmp td.num{min-width:82px}
 table.cmp tbody th{min-width:140px}
 .drink .line b{color:var(--gold);opacity:.9}
+table.cmp td{max-width:210px}
+table.cmp td.num{max-width:none}
