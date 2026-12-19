@@ -2,10 +2,12 @@
    - precaches the shell and both data files so the app opens with no connection
    - navigation is network-first, so a new deploy is picked up the next time the app opens online
    - assets are stale-while-revalidate: served instantly from cache, refreshed in the background
+   - every network read here bypasses the HTTP cache (cache: 'no-cache' / 'reload'), so a deploy
+     lands on the next open instead of being re-cached from GitHub Pages' 10-minute CDN cache
    - the cache is versioned and the previous one is deleted on activate
    Bump VERSION whenever you ship a change you want every phone to pick up immediately. */
 
-const VERSION = 'drinklab-v1';
+const VERSION = 'drinklab-v2';
 const SHELL = [
   './',
   './index.html',
@@ -23,7 +25,7 @@ const SHELL = [
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(VERSION)
-      .then(cache => cache.addAll(SHELL))
+      .then(cache => cache.addAll(SHELL.map(u => new Request(u, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
 });
@@ -46,7 +48,7 @@ self.addEventListener('fetch', event => {
 
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-cache' })
         .then(res => {
           const copy = res.clone();
           caches.open(VERSION).then(cache => cache.put('./index.html', copy));
@@ -59,7 +61,7 @@ self.addEventListener('fetch', event => {
 
   event.respondWith(
     caches.match(req).then(hit => {
-      const network = fetch(req).then(res => {
+      const network = fetch(req, { cache: 'no-cache' }).then(res => {
         if (res && res.ok) {
           const copy = res.clone();
           caches.open(VERSION).then(cache => cache.put(req, copy));
