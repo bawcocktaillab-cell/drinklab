@@ -681,6 +681,14 @@ function viewCompare() {
   const body = t.rows.map((r, ri) => {
     const cells = cols.map(c => {
       if (c === 'brand') return `<th scope="row">${esc(r.brand)}</th>`;
+      if (c === 'abv') {
+        const bb = d.brands[ri];
+        const th = bb && ABV_TH[bb.id];
+        if (th && isTH()) {
+          return `<td class="abvcell"><b>${esc(th)}</b> <span class="abvth">ไทย</span><br><span class="abveu">${esc(r[c])}</span></td>`;
+        }
+        return `<td class="abvcell">${esc(r[c])}</td>`;
+      }
       if (numCols.includes(c)) {
         const v = Number(r[c] || 0);
         const dots = [1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'on' + (v >= 4 ? ' hi' : '') : ''}"></i>`).join('');
