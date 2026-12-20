@@ -1,0 +1,8 @@
+{
+ "version": "1.0",
+ "note": "Every cocktail file the app merges into one searchable index. Add a type's file here when its data lands; nothing else in the app needs to change.",
+ "files": [
+  {"file": "data/drinks-extra.json", "type": "mixed"},
+  {"file": "data/cats/eau-de-vie-cocktails.json", "type": "eau-de-vie"}
+ ]
+}
