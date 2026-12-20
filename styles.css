@@ -433,7 +433,7 @@ td.num b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:
 /* ---------- tabbar ---------- */
 .tabbar{
   position:fixed;left:0;right:0;bottom:0;z-index:50;
-  display:grid;grid-template-columns:repeat(5,1fr);
+  display:grid;grid-template-columns:repeat(6,1fr);
   background:rgba(16,12,10,.94);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
   border-top:1px solid var(--line);
@@ -527,3 +527,11 @@ a.rowlink{display:block;text-decoration:none}
 .drinkrow .dmeta{font-size:11.5px;color:var(--muted)}
 .drinkrow:active{opacity:.75}
 .stat{text-decoration:none}
+
+/* other spirits scaffold */
+.catrow .body{padding:14px 16px}
+.chip.coming{opacity:.75;border-style:dashed}
+.catrow h3{font-size:17px}
+.chip.era-classic{border-color:rgba(212,175,55,.55)}
+.chip.era-modern{border-color:rgba(120,180,220,.5)}
+.chip.era-contemporary{border-color:rgba(140,200,150,.45)}
