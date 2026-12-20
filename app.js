@@ -1346,14 +1346,15 @@ function viewDrink(id) {
   if (!d) return `<div class="empty">—</div>`;
   const th = (S.th.drinks && S.th.drinks[d.name]) || '';
   const parts = String(d.ratio || '').split(/,\s*/).filter(Boolean);
-  const rows = parts.map(p => `<div class="kv"><div class="k">${esc(ingTH(p.replace(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*/i, '')))}</div><div class="v"><b>${esc((p.match(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?/i) || [''])[0])}</b></div></div>`).join('');
+  const rows = parts.map(p => `<div class="kv"><div class="k">${esc(ingTH(p.replace(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*/i, '').replace(/^fresh\s+/i, '')))}</div><div class="v"><b>${esc((p.match(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?/i) || [''])[0])}</b></div></div>`).join('');
+  const mshort = /shake/i.test(d.method || '') ? g2('เขย่า', 'Shake') : /stir/i.test(d.method || '') ? g2('กวน', 'Stir') : /build/i.test(d.method || '') ? g2('เสิร์ฟในแก้ว', 'Build') : g2('วิธี', 'Method');
   const brands = (d.brands || []).map(b => `<a class="kv rowlink" href="#/brand/${esc(b.id)}"><div class="k">${esc(b.name)}</div><div class="v" style="font-size:13px">${esc(b.adjustment || '')}</div></a>`).join('');
   return `<div class="hero" style="padding:18px 0 4px">
     <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
     <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
     <h1 style="font-size:30px">${esc(d.name)}</h1>
     ${th ? `<div class="th-name" style="font-size:16px">${esc(th)}</div>` : ''}
-    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc((d.method || '').slice(0, 40))}</span><span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span></div>
+    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span><span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span></div>
   </div>
   ${sec('dring', 'RECIPE', 'drink.recipe', rows + (d.variants && d.variants.length ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
   ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div><div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${esc(g2('ไม่มีในข้อมูลสูตรที่เก็บไว้', 'not recorded in the recipe data'))}</div></div><div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${esc(g2('ยังไม่มีข้อมูลอ้างอิงที่ตรวจแล้วสำหรับสูตรนี้', 'no grounded history recorded for this recipe yet'))}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
