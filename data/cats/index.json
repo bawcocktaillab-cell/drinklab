@@ -1,0 +1,206 @@
+{
+ "version": "1.0",
+ "note": "Scaffolding only: style taxonomy from the brief. No brands, no tasting notes, no legal text until the research data lands.",
+ "categories": [
+  {
+   "id": "eau-de-vie",
+   "name": "Eau de vie",
+   "name_th": "โอ เดอ วี",
+   "axis_en": "Fruit",
+   "axis_th": "ชนิดผลไม้",
+   "status": "coming",
+   "brands": 0,
+   "groups": [
+    {
+     "id": "kirsch",
+     "name": "Kirsch",
+     "name_th": "เคียร์ช"
+    },
+    {
+     "id": "poire-williams",
+     "name": "Poire Williams",
+     "name_th": "ปัวร์ วิลเลียมส์"
+    },
+    {
+     "id": "mirabelle",
+     "name": "Mirabelle",
+     "name_th": "มิราบเอล"
+    },
+    {
+     "id": "framboise",
+     "name": "Framboise",
+     "name_th": "ฟรองบวซ"
+    },
+    {
+     "id": "calvados",
+     "name": "Calvados",
+     "name_th": "กาลวาโดส",
+     "note": "apple brandy: confirm whether it sits here or in its own section"
+    }
+   ],
+   "subgroups": []
+  },
+  {
+   "id": "vermouth",
+   "name": "Vermouth",
+   "name_th": "เวอร์มุธ",
+   "axis_en": "Style",
+   "axis_th": "สไตล์",
+   "status": "coming",
+   "brands": 0,
+   "groups": [
+    {
+     "id": "dry",
+     "name": "Dry",
+     "name_th": "ดราย"
+    },
+    {
+     "id": "bianco",
+     "name": "Bianco",
+     "name_th": "เบียงโก"
+    },
+    {
+     "id": "rosso",
+     "name": "Rosso (sweet)",
+     "name_th": "รอสโซ (หวาน)"
+    }
+   ],
+   "subgroups": []
+  },
+  {
+   "id": "grappa",
+   "name": "Grappa",
+   "name_th": "กราปปา",
+   "axis_en": "Age and treatment",
+   "axis_th": "อายุและการปรุงแต่ง",
+   "status": "coming",
+   "brands": 0,
+   "groups": [
+    {
+     "id": "young",
+     "name": "Young (bianca)",
+     "name_th": "ยัง ไม่ผ่านบาร์ริก"
+    },
+    {
+     "id": "barrique",
+     "name": "Barrique-aged",
+     "name_th": "บ่มในบาร์ริก"
+    },
+    {
+     "id": "aromatised",
+     "name": "Aromatised",
+     "name_th": "ปรุงกลิ่น"
+    }
+   ],
+   "subgroups": [
+    {
+     "id": "single-grape",
+     "name": "Single grape",
+     "name_th": "องุ่นพันธุ์เดียว"
+    },
+    {
+     "id": "blended",
+     "name": "Blended",
+     "name_th": "ผสมหลายพันธุ์"
+    }
+   ]
+  },
+  {
+   "id": "shochu",
+   "name": "Shochu",
+   "name_th": "โชจู",
+   "axis_en": "Distillation",
+   "axis_th": "วิธีกลั่น",
+   "status": "coming",
+   "brands": 0,
+   "groups": [
+    {
+     "id": "korui",
+     "name": "Korui (multiple distilled)",
+     "name_th": "โครุย กลั่นซ้ำ"
+    },
+    {
+     "id": "otsurui",
+     "name": "Otsurui (single distilled)",
+     "name_th": "โอสึรุย กลั่นครั้งเดียว"
+    }
+   ],
+   "subgroups": [
+    {
+     "id": "satsuma",
+     "name": "Sweet potato",
+     "name_th": "มันหวาน"
+    },
+    {
+     "id": "mugi",
+     "name": "Barley",
+     "name_th": "ข้าวบาร์เลย์"
+    },
+    {
+     "id": "kome",
+     "name": "Rice",
+     "name_th": "ข้าว"
+    },
+    {
+     "id": "soba",
+     "name": "Buckwheat",
+     "name_th": "บักวีต"
+    },
+    {
+     "id": "kokuto",
+     "name": "Kokuto (brown sugar)",
+     "name_th": "น้ำตาลทรายแดง"
+    }
+   ]
+  },
+  {
+   "id": "soju",
+   "name": "Soju",
+   "name_th": "โซจู",
+   "axis_en": "Type",
+   "axis_th": "ชนิด",
+   "status": "coming",
+   "brands": 0,
+   "groups": [
+    {
+     "id": "distilled",
+     "name": "Distilled",
+     "name_th": "กลั่น"
+    },
+    {
+     "id": "diluted",
+     "name": "Diluted",
+     "name_th": "เจือจาง"
+    }
+   ],
+   "subgroups": []
+  },
+  {
+   "id": "sake",
+   "name": "Sake",
+   "name_th": "สาเก",
+   "axis_en": "Grade",
+   "axis_th": "เกรด",
+   "status": "coming",
+   "brands": 0,
+   "groups": [
+    {
+     "id": "junmai",
+     "name": "Junmai",
+     "name_th": "จุนไม"
+    },
+    {
+     "id": "ginjo",
+     "name": "Ginjo",
+     "name_th": "กินโจ"
+    },
+    {
+     "id": "daiginjo",
+     "name": "Daiginjo",
+     "name_th": "ไดกินโจ"
+    }
+   ],
+   "subgroups": []
+  }
+ ]
+}
