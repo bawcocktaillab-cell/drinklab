@@ -1346,7 +1346,13 @@ async function ensureCat(slug) {
   let j = null;
   try { j = await ensureJSON('data/cats/' + slug + '.json'); } catch (e) { j = null; }
   CATS.files[slug] = j || { meta: {}, styles: { groups: [] }, brands: [] };
-  if (j && j.th) mergeTH(j.th);
+  if (j) {
+    (CATS.files[slug].brands || []).forEach(b => {
+      if (!b.name) b.name = isTH() ? (b.name_th || b.name_en || b.id) : (b.name_en || b.name_th || b.id);
+    });
+    if (Array.isArray(j.styles) && !(j.styles.groups)) CATS.files[slug].styles = { intro: j.category_basics && (j.category_basics.intro || j.category_basics.what_it_is) || '', legal_key: j.legal_key || {}, groups: j.styles };
+    if (j.th) mergeTH(j.th);
+  }
   return CATS.files[slug];
 }
 function catChunkFor(slug, id) {
@@ -1443,7 +1449,7 @@ function viewCatStyles(slug) {
   const body = groups.map(g => {
     const full = g.what_it_is || g.legal_position || g.drink_consequence;
     return `<section class="sec" id="cs-${esc(g.id)}">
-      <div class="sec-head"><span class="sec-label">${esc(g2('สไตล์', 'STYLE'))}</span><h2>${esc(g.name)}</h2></div>
+      <div class="sec-head"><span class="sec-label">${esc(g2('สไตล์', 'STYLE'))}</span><h2>${esc(isTH() ? (g.name_th || g.name) : (g.name_en || g.name))}</h2></div>
       ${full ? `${g.what_it_is ? `<p class="f">${esc(g.what_it_is)}</p>` : ''}
         ${g.legal_position ? `<div class="kv"><div class="k">${esc(g2('กฎหมาย', 'Legal'))}</div><div class="v">${esc(g.legal_position)}</div></div>` : ''}
         ${g.drink_consequence ? `<div class="kv"><div class="k">${esc(g2('ผลในแก้ว', 'In the glass'))}</div><div class="v">${esc(g.drink_consequence)}</div></div>` : ''}`
