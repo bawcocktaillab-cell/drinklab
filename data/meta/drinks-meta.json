@@ -1,0 +1,1455 @@
+{
+ "generated": "2026-12-20",
+ "scope": "data/drinks.json, 102 recipes",
+ "era_rule": "Classic: in the canon before roughly 1950 (pre-Prohibition, Prohibition and the Savoy era). Modern classic: created 1950-2009 and now standard repertoire, which covers the tiki era and the 1980s-2009 revival. Contemporary: 2010 or later, or undated and not part of any canon. Where a row is a named variant or house riff of a documented cocktail, the era is inherited from that drink and marked in era_note; the variant's own year and creator stay not established.",
+ "era_labels_th": {
+  "Classic": "คลาสสิก",
+  "Modern classic": "โมเดิร์นคลาสสิก",
+  "Contemporary": "ร่วมสมัย",
+  "not established": "ไม่ทราบที่มา"
+ },
+ "garnish_basis_values": {
+  "documented": "a source states this garnish",
+  "documented (inherited from the parent drink)": "the parent drink's documented garnish",
+  "not established": "no documented garnish"
+ },
+ "general_source": "https://www.diffordsguide.com/encyclopedia/4005/bars/cocktails-in-bars-and-cocktail-menus",
+ "drinks": {
+  "ti-punch": {
+   "era": "Classic",
+   "year": "1890",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "Martinique and Guadeloupe",
+   "garnish": "lime disc cut in the build; no other garnish",
+   "garnish_basis": "documented",
+   "history": "The small rum punch of the French Caribbean, 'petit' in Creole; first written mention is Lafcadio Hearn's 1890 Two Years in the West Indies.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1952/ti-punch",
+    "https://en.wikipedia.org/wiki/Ti%27_punch"
+   ],
+   "name": "Ti' Punch"
+  },
+  "daiquiri": {
+   "era": "Classic",
+   "year": "1898",
+   "year_precision": "exact",
+   "creator": "Jennings Cox",
+   "bar": "Daiquiri iron mine, Santiago de Cuba",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Named for the iron mine and beach near Santiago de Cuba where the American engineer Jennings Cox mixed it in 1898; the 1934 El Floridita menu lists the first numbered Daiquiris.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/611/daiquiri-diffords-recipe",
+    "https://en.wikipedia.org/wiki/Daiquiri",
+    "https://iba-world.com/iba-cocktail/daiquiri"
+   ],
+   "name": "Daiquiri"
+  },
+  "mojito": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "Havana, Cuba",
+   "garnish": "mint sprigs",
+   "garnish_basis": "documented",
+   "history": "Havana is the agreed birthplace and the exact origin is debated, from the Draque story to a Havana highball of rum, lime, sugar and mint; now an IBA standard.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1341/mojito-cocktail",
+    "https://en.wikipedia.org/wiki/Mojito",
+    "https://iba-world.com/iba-cocktail/mojito"
+   ],
+   "name": "Mojito"
+  },
+  "canchanchara": {
+   "era": "Classic",
+   "year": "1868-1878",
+   "year_precision": "period",
+   "creator": "not established",
+   "bar": "Cuba",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Honey, lime and cane spirit drunk by Cuban independence fighters in the Ten Years War; the forerunner of the Daiquiri.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/570/canchanchara"
+   ],
+   "name": "Canchanchara"
+  },
+  "hemingway-daiquiri": {
+   "era": "Classic",
+   "year": "1930s",
+   "year_precision": "decade",
+   "creator": "Constantino 'Constante' Ribalaigua",
+   "bar": "El Floridita, Havana",
+   "garnish": "maraschino cherry and/or lime wedge",
+   "garnish_basis": "documented",
+   "history": "Constante's no-sugar, double-rum Daiquiri for Hemingway; maraschino and grapefruit came later, added by Antonio Meilan, and sugar is now usual.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/954/hemingway-special-daiquiri-papa-doble",
+    "https://en.wikipedia.org/wiki/Hemingway_special"
+   ],
+   "name": "Hemingway Daiquiri"
+  },
+  "hotel-nacional-special": {
+   "era": "Classic",
+   "year": "1930",
+   "year_precision": "exact",
+   "creator": "Wil P. Taylor (credit disputed)",
+   "bar": "Hotel Nacional, Havana",
+   "garnish": "pineapple wedge or lime wedge",
+   "garnish_basis": "documented",
+   "history": "The flagship cocktail of Havana's Hotel Nacional, created around its 1930 opening; three bartenders are credited and Charles H. Baker credits Wil P. Taylor.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1383/hotel-nacional-special"
+   ],
+   "name": "Hotel Nacional Special"
+  },
+  "el-presidente": {
+   "era": "Classic",
+   "year": "1910s",
+   "year_precision": "decade",
+   "creator": "Constantino Ribalaigua (credit disputed)",
+   "bar": "Havana, Cuba",
+   "garnish": "orange twist",
+   "garnish_basis": "documented",
+   "history": "Havana's answer to the Manhattan; the earliest recipe is in Escalante's 1915 Manual del Cantinero and Wondrich credits Constantino Ribalaigua.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/701/el-presidente"
+   ],
+   "name": "El Presidente"
+  },
+  "rum-collins": {
+   "era": "Classic",
+   "year": "1932",
+   "year_precision": "exact",
+   "creator": "not established",
+   "bar": "Sloppy Joe's Bar, Havana",
+   "garnish": "lemon slice and maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "A rum Collins taken from the 1932 Sloppy Joe's menu in Havana, the same family as the Tom Collins.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/23036/rum-collins"
+   ],
+   "name": "Rum Collins"
+  },
+  "mary-pickford": {
+   "era": "Classic",
+   "year": "1920s",
+   "year_precision": "decade",
+   "creator": "Fred Kaufman",
+   "bar": "Hotel Nacional, Havana",
+   "garnish": "maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "Created in Prohibition-era Havana for the silent film star; Basil Woon's 1928 book records pineapple juice, Bacardi and grenadine, and the maraschino came later.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1268/mary-pickford-cocktail"
+   ],
+   "name": "Mary Pickford"
+  },
+  "thai-basil-highball": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A house highball spec from the Thai bar list, no documented origin.",
+   "sources": [],
+   "name": "Thai Basil Highball"
+  },
+  "coconut-daiquiri": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Daiquiri; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/451/coconut-daiquiri"
+   ],
+   "era_note": "Era inherited from Daiquiri.",
+   "name": "Coconut Daiquiri"
+  },
+  "rum-old-fashioned": {
+   "era": "Modern classic",
+   "year": "2009",
+   "year_precision": "exact",
+   "creator": "Goncalo de Sousa Monteiro",
+   "bar": "Berlin, Germany",
+   "garnish": "orange or lime twist",
+   "garnish_basis": "documented",
+   "history": "The rum version Difford's documents was adapted in 2009 in Berlin; rum, sugar and bitters is otherwise just an Old Fashioned built on rum.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2845/rum-old-fashioned"
+   ],
+   "name": "Rum Old Fashioned"
+  },
+  "rum-manhattan": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "maraschino cherry",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Manhattan; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/29698/rum-manhattan"
+   ],
+   "era_note": "Era inherited from Manhattan.",
+   "name": "Rum Manhattan"
+  },
+  "rum-punch": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange slice and maraschino cherry",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Rum punch tradition; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1712/rum-punch"
+   ],
+   "era_note": "Era inherited from Rum punch tradition.",
+   "name": "Rum Punch"
+  },
+  "rum-and-soda": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A generic rum and soda serve, no documented origin.",
+   "sources": [],
+   "name": "Rum and Soda"
+  },
+  "painkiller": {
+   "era": "Modern classic",
+   "year": "1970s",
+   "year_precision": "decade",
+   "creator": "Daphne Henderson (credit disputed)",
+   "bar": "Soggy Dollar Bar, Jost Van Dyke, British Virgin Islands",
+   "garnish": "grated nutmeg",
+   "garnish_basis": "documented",
+   "history": "Born at the Soggy Dollar on Jost Van Dyke, where sailors swim ashore to pay with wet dollars; Pusser's trademarked the name and recipe in 1989.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1454/painkiller",
+    "https://en.wikipedia.org/wiki/Painkiller_(cocktail)"
+   ],
+   "name": "Painkiller"
+  },
+  "kingston-negroni": {
+   "era": "Modern classic",
+   "year": "2009",
+   "year_precision": "exact",
+   "creator": "Joaquin Simo",
+   "bar": "Death & Co., New York",
+   "garnish": "orange slice",
+   "garnish_basis": "documented",
+   "history": "A Jamaican-rum Negroni Simo made at Death & Co. when a bottle of Smith & Cross arrived at the bar; Difford's dates it 2013 at Pouring Ribbons, the rest of the trade press 2009 at Death & Co.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3475/kingston-negroni",
+    "https://punchdrink.com/articles/best-ultimate-kingston-negroni-cocktail-recipe/",
+    "https://vinepair.com/cocktail-recipe/kingston-negroni/"
+   ],
+   "name": "Kingston Negroni"
+  },
+  "mai-tai": {
+   "era": "Classic",
+   "year": "1944",
+   "year_precision": "exact",
+   "creator": "Victor 'Trader Vic' Bergeron",
+   "bar": "Trader Vic's, Oakland, California",
+   "garnish": "lime shell, mint sprigs and a fruit stick",
+   "garnish_basis": "documented",
+   "history": "Bergeron's 1944 Oakland drink; Donn Beach later claimed a 1933 version, which his own colleagues doubted. It reached Hawaii in 1953 and became the tiki standard.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1221/mai-tai-diffords-recipe",
+    "https://en.wikipedia.org/wiki/Mai_Tai",
+    "https://iba-world.com/iba-cocktail/mai-tai"
+   ],
+   "name": "Mai Tai"
+  },
+  "between-the-sheets": {
+   "era": "Classic",
+   "year": "1921",
+   "year_precision": "exact",
+   "creator": "'Mr Polly' of the Berkeley Hotel (credit disputed)",
+   "bar": "London",
+   "garnish": "lemon twist",
+   "garnish_basis": "documented",
+   "history": "A Prohibition-era gin, rum and Cointreau sour that moved to Europe and picked up brandy; first in print in Frank Shay's 1929 Drawn From The Wood.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/209/between-the-sheets"
+   ],
+   "name": "Between the Sheets"
+  },
+  "grog": {
+   "era": "Classic",
+   "year": "1740",
+   "year_precision": "exact",
+   "creator": "Admiral Edward Vernon",
+   "bar": "Royal Navy",
+   "garnish": "none",
+   "garnish_basis": "documented",
+   "history": "Vernon ordered the navy's half-pint of neat rum diluted four to one with water in 1740; the sailors called him Old Grogram and the mix became grog.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/920/grog",
+    "https://en.wikipedia.org/wiki/Grog"
+   ],
+   "name": "Grog"
+  },
+  "jungle-bird-style": {
+   "era": "Modern classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "pineapple wedge and maraschino cherry",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Jungle Bird; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1082/jungle-bird"
+   ],
+   "era_note": "Era inherited from Jungle Bird.",
+   "name": "Jungle Bird-style"
+  },
+  "corn-n-oil": {
+   "era": "Classic",
+   "year": "20th century",
+   "year_precision": "century",
+   "creator": "not established",
+   "bar": "Barbados",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "A traditional Barbadian planters' drink of blackstrap rum, falernum and bitters that settled into its modern form over the twentieth century.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3029/corn-n-oil"
+   ],
+   "name": "Corn 'n' Oil"
+  },
+  "rum-punch-1-2-3-4": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange slice and maraschino cherry",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Rum punch tradition; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1712/rum-punch"
+   ],
+   "era_note": "Era inherited from Rum punch tradition.",
+   "name": "Rum Punch 1:2:3:4"
+  },
+  "navy-grog": {
+   "era": "Classic",
+   "year": "1940",
+   "year_precision": "circa",
+   "creator": "Donn Beach",
+   "bar": "Don the Beachcomber, Hollywood",
+   "garnish": "ice cone, lime wedge, mint sprigs and a flag",
+   "garnish_basis": "documented",
+   "history": "Donn Beach's circa 1940 tiki take on navy grog, later reworked by Trader Vic; the ice cone around the straw is the Beach touch.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/4866/navy-grog"
+   ],
+   "name": "Navy Grog"
+  },
+  "ancient-mariner": {
+   "era": "Modern classic",
+   "year": "1994",
+   "year_precision": "exact",
+   "creator": "Jeff 'Beachbum' Berry",
+   "bar": "Los Angeles",
+   "garnish": "scored lime wedge and mint sprigs",
+   "garnish_basis": "documented",
+   "history": "Berry's attempt to recreate Trader Vic's Navy Grog, published in his 1998 Grog Log and still the standard modern tiki sour.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/4853/ancient-mariner"
+   ],
+   "name": "Ancient Mariner"
+  },
+  "jungle-bird": {
+   "era": "Modern classic",
+   "year": "1973",
+   "year_precision": "exact",
+   "creator": "Jeffrey Ong",
+   "bar": "Kuala Lumpur Hilton, Malaysia",
+   "garnish": "pineapple wedge and maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "Created as the welcome drink for the Kuala Lumpur Hilton's opening in 1973 by its beverage manager; the Campari-and-pineapple tiki sour was rescued by later tiki revival books.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1082/jungle-bird",
+    "https://en.wikipedia.org/wiki/Jungle_Bird"
+   ],
+   "name": "Jungle Bird"
+  },
+  "tradewinds": {
+   "era": "Modern classic",
+   "year": "1970s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "Caribbean",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A Caribbean resort tiki sour of aged rum, apricot liqueur and lime, contested in origin and preserved in Jeff Berry's Remixed; Difford's carries no history for it.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/29254/tradewinds",
+    "https://www.wayward-spirits.com/blog/featured-recipe-tradewinds"
+   ],
+   "name": "Tradewinds"
+  },
+  "eclipse-and-soda": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A brand serve of Mount Gay Eclipse with soda, not a named cocktail.",
+   "sources": [],
+   "name": "Eclipse and Soda"
+  },
+  "dark-n-stormy": {
+   "era": "Classic",
+   "year": "1920s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "Bermuda",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Bermuda's national drink of dark rum and ginger beer, said to have started with British sailors after the First World War; Gosling's has held the US trademark since 1991.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/619/dark-n-stormy-diffords-recipe",
+    "https://en.wikipedia.org/wiki/Dark_%27n%27_Stormy"
+   ],
+   "name": "Dark n Stormy"
+  },
+  "rum-mule": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Moscow Mule; the variant itself has no documented origin.",
+   "sources": [],
+   "era_note": "Era inherited from Moscow Mule.",
+   "name": "Rum Mule"
+  },
+  "rum-and-cola": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Cuba Libre; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre"
+   ],
+   "era_note": "Era inherited from Cuba Libre.",
+   "name": "Rum and Cola"
+  },
+  "zombie": {
+   "era": "Classic",
+   "year": "1934",
+   "year_precision": "exact",
+   "creator": "Donn Beach",
+   "bar": "Don the Beachcomber, Hollywood",
+   "garnish": "mint sprigs",
+   "garnish_basis": "documented",
+   "history": "Beach's 1934 Hollywood drink, so strong he limited customers to two; his coded recipe was copied at the 1939 New York World's Fair.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2131/zombie",
+    "https://en.wikipedia.org/wiki/Zombie_(cocktail)"
+   ],
+   "name": "Zombie"
+  },
+  "espresso-rum": {
+   "era": "Modern classic",
+   "year": "1983",
+   "year_precision": "parent drink",
+   "creator": "Dick Bradsell (parent drink)",
+   "bar": "Soho Brasserie, London",
+   "garnish": "three coffee beans",
+   "garnish_basis": "documented",
+   "history": "A rum-built take on Bradsell's Espresso Martini of about 1983; the rum version itself is undocumented beyond the bar spec.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/6234/espresso-rumtini"
+   ],
+   "name": "Espresso Rum"
+  },
+  "cuba-libre": {
+   "era": "Classic",
+   "year": "1900",
+   "year_precision": "circa",
+   "creator": "not established",
+   "bar": "Havana, Cuba",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Rum and cola with lime, which took hold in Havana just after 1900 when Coca-Cola first reached Cuba; the name was the independence slogan.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre",
+    "https://en.wikipedia.org/wiki/Cuba_libre",
+    "https://iba-world.com/iba-cocktail/cuba-libre"
+   ],
+   "name": "Cuba Libre"
+  },
+  "dark-n-stormy-style": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Dark n Stormy; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/619/dark-n-stormy-diffords-recipe"
+   ],
+   "era_note": "Era inherited from Dark n Stormy.",
+   "name": "Dark n Stormy-style"
+  },
+  "float": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A technique row, not a cocktail: a spirit floated on a finished drink.",
+   "sources": [],
+   "name": "Float"
+  },
+  "caipirinha": {
+   "era": "Classic",
+   "year": "1918",
+   "year_precision": "exact",
+   "creator": "not established",
+   "bar": "Piracicaba, Sao Paulo, Brazil",
+   "garnish": "none (served with a stirrer)",
+   "garnish_basis": "documented",
+   "history": "Brazil's national drink, agreed to have come from the interior of Sao Paulo around 1918 out of a lime, garlic and honey remedy for colds and flu.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/354/caipirinha",
+    "https://en.wikipedia.org/wiki/Caipirinha"
+   ],
+   "name": "Caipirinha"
+  },
+  "pi-a-colada": {
+   "era": "Modern classic",
+   "year": "1954",
+   "year_precision": "exact",
+   "creator": "Ramon 'Monchito' Marrero (credit disputed)",
+   "bar": "Caribe Hilton, San Juan, Puerto Rico",
+   "garnish": "pineapple wedge and a paper parasol",
+   "garnish_basis": "documented",
+   "history": "The Caribe Hilton claims Marrero blended it in 1954 once Coco Lopez cream of coconut existed; Ricardo Garcia claims 1953 and Barrachina claims Ramon Portas Mingot in 1963.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1526/pina-colada",
+    "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
+    "https://iba-world.com/iba-cocktail/pina-colada"
+   ],
+   "name": "Pina Colada"
+  },
+  "hemingway-daiquiri-papa-doble": {
+   "era": "Classic",
+   "year": "1930s",
+   "year_precision": "decade",
+   "creator": "Constantino 'Constante' Ribalaigua",
+   "bar": "El Floridita, Havana",
+   "garnish": "maraschino cherry and/or lime wedge",
+   "garnish_basis": "documented",
+   "history": "The Papa Doble is El Floridita's name for the doubled, sugarless Hemingway Daiquiri, served frozen in the bar where he drank them.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/954/hemingway-special-daiquiri-papa-doble",
+    "https://en.wikipedia.org/wiki/Hemingway_special"
+   ],
+   "name": "Hemingway Daiquiri Papa Doble"
+  },
+  "bacardi-cocktail-daiquiri-with-grenadine": {
+   "era": "Classic",
+   "year": "1917",
+   "year_precision": "exact",
+   "creator": "not established",
+   "bar": "Cuba",
+   "garnish": "maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "A Daiquiri with grenadine that became 'the Bacardi'; in 1936 a New York court ruled a Bacardi Cocktail must be made with Bacardi.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/143/bacardi-cocktail"
+   ],
+   "name": "Bacardi Cocktail"
+  },
+  "rum-and-tonic": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A generic rum and tonic serve, no documented origin.",
+   "sources": [],
+   "name": "Rum and Tonic"
+  },
+  "black-russian-rum": {
+   "era": "Classic",
+   "year": "1949",
+   "year_precision": "parent drink",
+   "creator": "Gustave Tops (parent drink)",
+   "bar": "Metropolitan Hotel, Brussels",
+   "garnish": "lemon slice and maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "A rum-built Black Russian; the original was created in 1949 in Brussels for the American ambassador Perle Mesta.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/236/black-russian"
+   ],
+   "name": "Black Russian"
+  },
+  "neat-with-coffee": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A serve, not a cocktail: the rum alongside a coffee.",
+   "sources": [],
+   "name": "Neat with coffee"
+  },
+  "daiquiri-not-recommended": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Daiquiri; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/611/daiquiri-diffords-recipe"
+   ],
+   "era_note": "Era inherited from Daiquiri.",
+   "name": "Daiquiri"
+  },
+  "neat-water-on-the-side": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A serve, not a cocktail: spirit straight, water beside it.",
+   "sources": [],
+   "name": "Neat"
+  },
+  "test-pilot": {
+   "era": "Classic",
+   "year": "1941",
+   "year_precision": "circa",
+   "creator": "Donn Beach",
+   "bar": "Don the Beachcomber, Hollywood",
+   "garnish": "lime twist",
+   "garnish_basis": "documented",
+   "history": "A circa 1941 Donn Beach tiki sour of two rums, falernum and Cointreau, kept alive through Trader Vic's 1972 guide.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1940/test-pilot"
+   ],
+   "name": "Test Pilot"
+  },
+  "planter-s-punch": {
+   "era": "Classic",
+   "year": "1878",
+   "year_precision": "first written mention",
+   "creator": "Fred L. Myers (credit disputed)",
+   "bar": "Jamaica",
+   "garnish": "orange slice and mint sprigs",
+   "garnish_basis": "documented",
+   "history": "Jamaica's planter's punch, printed in the London magazine Fun in September 1878; Myers's put the 1:2:3:4 formula on its bottles.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1566/planters-punch",
+    "https://en.wikipedia.org/wiki/Planter%27s_punch",
+    "https://iba-world.com/iba-cocktail/planters-punch"
+   ],
+   "name": "Planter's Punch"
+  },
+  "missionary-s-downfall": {
+   "era": "Classic",
+   "year": "1930s",
+   "year_precision": "decade",
+   "creator": "Donn Beach",
+   "bar": "Don the Beachcomber, Hollywood",
+   "garnish": "mint sprigs and lime",
+   "garnish_basis": "documented",
+   "history": "A late-1930s Beach drink of rum, peach, lime, honey and mint, blended with crushed ice before blenders were common behind bars.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1334/missionarys-downfall"
+   ],
+   "name": "Missionary's Downfall"
+  },
+  "nuclear-daiquiri": {
+   "era": "Modern classic",
+   "year": "2005",
+   "year_precision": "exact",
+   "creator": "Gregor de Gruyther",
+   "bar": "LAB, London",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "A modern classic born at LAB in London: overproof Jamaican rum, green Chartreuse and falernum, now the reference Chartreuse sour.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2719/nuclear-daiquiri",
+    "https://punchdrink.com/recipes/nuclear-daiquiri/"
+   ],
+   "name": "Nuclear Daiquiri"
+  },
+  "jamaican-rum-punch-1-2-3-4": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange slice and maraschino cherry",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Rum punch tradition; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1712/rum-punch"
+   ],
+   "era_note": "Era inherited from Rum punch tradition.",
+   "name": "Jamaican Rum Punch"
+  },
+  "wray-daiquiri-split-base": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Daiquiri; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/611/daiquiri-diffords-recipe"
+   ],
+   "era_note": "Era inherited from Daiquiri.",
+   "name": "Wray Daiquiri"
+  },
+  "wray-and-ginger": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A Jamaican serve of overproof Wray & Nephew with ginger ale, no documented origin.",
+   "sources": [],
+   "name": "Wray and Ginger"
+  },
+  "rum-punch-party-batch": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange slice and maraschino cherry",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Rum punch tradition; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1712/rum-punch"
+   ],
+   "era_note": "Era inherited from Rum punch tradition.",
+   "name": "Rum Punch"
+  },
+  "overproof-float": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A technique row, not a cocktail: an overproof rum floated on a drink.",
+   "sources": [],
+   "name": "Overproof Float"
+  },
+  "spiced-rum-punch": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wheel, cherry and mint sprigs",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Rum punch tradition; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1566/planters-punch"
+   ],
+   "era_note": "Era inherited from Rum punch tradition.",
+   "name": "Spiced Rum Punch"
+  },
+  "hot-toddy": {
+   "era": "Classic",
+   "year": "1786",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "Britain",
+   "garnish": "lemon slice and a cinnamon stick",
+   "garnish_basis": "documented",
+   "history": "The hot whiskey, sugar and spice drink of Britain and Ireland; the term is recorded from 1786 and Difford's cites a 1741 reference.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/987/hot-toddy-hot-scotch-and-lemon",
+    "https://en.wikipedia.org/wiki/Hot_toddy"
+   ],
+   "name": "Hot Toddy"
+  },
+  "spiced-rum-and-ginger": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A spiced rum and ginger serve, no documented origin.",
+   "sources": [],
+   "name": "Spiced Rum and Ginger"
+  },
+  "mojito-spiced": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "mint sprigs",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Mojito; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1341/mojito-cocktail"
+   ],
+   "era_note": "Era inherited from Mojito.",
+   "name": "Mojito"
+  },
+  "spiced-daiquiri": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Daiquiri; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/611/daiquiri-diffords-recipe"
+   ],
+   "era_note": "Era inherited from Daiquiri.",
+   "name": "Spiced Daiquiri"
+  },
+  "rum-and-cola-long": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Cuba Libre; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre"
+   ],
+   "era_note": "Era inherited from Cuba Libre.",
+   "name": "Rum and Cola"
+  },
+  "spiced-coffee": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A house hot serve on spiced rum, no documented origin.",
+   "sources": [],
+   "name": "Spiced Coffee"
+  },
+  "malibu-and-cola": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Cuba Libre; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre"
+   ],
+   "era_note": "Era inherited from Cuba Libre.",
+   "name": "Malibu and Cola"
+  },
+  "bay-breeze": {
+   "era": "Contemporary",
+   "year": "1980s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "pineapple wedge",
+   "garnish_basis": "documented",
+   "history": "Vodka, cranberry and pineapple, the tropical sibling of the Cape Codder and Sea Breeze from the cranberry-marketing highballs; in print since at least 1985.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/183/bay-breeze",
+    "https://barrypopik.com/blog/bay_breeze_cocktail",
+    "https://www.liquor.com/bay-breeze-cocktail-recipe-5181821"
+   ],
+   "name": "Bay Breeze"
+  },
+  "malibu-mojito": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "mint sprigs",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Mojito; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1341/mojito-cocktail"
+   ],
+   "era_note": "Era inherited from Mojito.",
+   "name": "Malibu Mojito"
+  },
+  "malibu-pineapple": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A Malibu brand serve of coconut rum and pineapple juice.",
+   "sources": [],
+   "name": "Malibu Pineapple"
+  },
+  "coconut-rum-sour": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A house sour spec on coconut rum, no documented origin.",
+   "sources": [],
+   "name": "Coconut Rum Sour"
+  },
+  "malibu-coffee-dessert": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A house dessert serve built on Malibu, no documented origin.",
+   "sources": [],
+   "name": "Malibu Coffee"
+  },
+  "coconut-highball": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A house highball spec on coconut rum, no documented origin.",
+   "sources": [],
+   "name": "Coconut Highball"
+  },
+  "afterglow-talab-s-own": {
+   "era": "Contemporary",
+   "year": "2026",
+   "year_precision": "exact",
+   "creator": "Talab (the owner of this app)",
+   "bar": "Sontaya, Thailand",
+   "garnish": "roasted coconut flakes rimmed on the glass, no sesame",
+   "garnish_basis": "documented",
+   "history": "His own signature for the Sontaya menu: vodka, Malibu, tamarind cordial, tahini syrup, maple and egg white, kept as a low-ABV option on his list.",
+   "sources": [
+    "local:his"
+   ],
+   "name": "Afterglow"
+  },
+  "spiced-and-cola": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Cuba Libre; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre"
+   ],
+   "era_note": "Era inherited from Cuba Libre.",
+   "name": "Spiced and Cola"
+  },
+  "ginger-highball": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A generic ginger highball spec, no documented origin.",
+   "sources": [],
+   "name": "Ginger Highball"
+  },
+  "old-fashioned": {
+   "era": "Classic",
+   "year": "1880",
+   "year_precision": "exact",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange twist",
+   "garnish_basis": "documented",
+   "history": "Whiskey, bitters, sugar and water, the original cocktail; the name dates to 1880 and the earliest known recipe is Proulx's of Chicago in 1888.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1427/old-fashioned-cocktail-diffords-recipe",
+    "https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)"
+   ],
+   "name": "Old Fashioned"
+  },
+  "highball": {
+   "era": "Classic",
+   "year": "1890s-1900s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "fruit slice to suit the spirit",
+   "garnish_basis": "documented",
+   "history": "A drink family rather than a single cocktail: the highball, standardised in the 1890s-1900s and still the template for the whole category.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2179/highball-generic-name"
+   ],
+   "era_note": "A family entry, so the date is the family, not one drink.",
+   "name": "Highball"
+  },
+  "white-negroni": {
+   "era": "Modern classic",
+   "year": "2001",
+   "year_precision": "exact",
+   "creator": "Wayne Collins",
+   "bar": "VinExpo, Bordeaux, France",
+   "garnish": "pink grapefruit twist",
+   "garnish_basis": "documented",
+   "history": "Collins built it for Plymouth Gin at VinExpo in 2001; Simon Ford carried it to Audrey Saunders' Pegu Club, where it broke into the canon.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3420/white-negroni"
+   ],
+   "name": "White Negroni"
+  },
+  "sour": {
+   "era": "Classic",
+   "year": "1860s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lemon slice and maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "A drink family rather than a single cocktail: the sour, standardised in the 1860s and still the template for the whole category.",
+   "sources": [],
+   "era_note": "A family entry, so the date is the family, not one drink.",
+   "name": "Sour"
+  },
+  "cane-highball": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A cane-spirit highball spec, no documented origin.",
+   "sources": [],
+   "name": "Cane Highball"
+  },
+  "sangsom-soda": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "The standard Thai bar serve of SangSom and soda, no documented origin.",
+   "sources": [],
+   "name": "SangSom Soda"
+  },
+  "sangsom-and-coke": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Cuba Libre; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre"
+   ],
+   "era_note": "Era inherited from Cuba Libre.",
+   "name": "SangSom and Coke"
+  },
+  "thai-rum-punch": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange slice and maraschino cherry",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Rum punch tradition; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1566/planters-punch"
+   ],
+   "era_note": "Era inherited from Rum punch tradition.",
+   "name": "Thai Rum Punch"
+  },
+  "mojito-thai-style": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "mint sprigs",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Mojito; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1341/mojito-cocktail"
+   ],
+   "era_note": "Era inherited from Mojito.",
+   "name": "Mojito Thai style"
+  },
+  "sangsom-ginger": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A Thai bar serve of SangSom and ginger ale, no documented origin.",
+   "sources": [],
+   "name": "SangSom Ginger"
+  },
+  "thai-tea-highball": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A Thai house highball on Thai tea, no documented origin.",
+   "sources": [],
+   "name": "Thai Tea Highball"
+  },
+  "rum-old-fashioned-thai": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange or lime twist",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Rum Old Fashioned / Old Fashioned; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2845/rum-old-fashioned"
+   ],
+   "era_note": "Era inherited from Rum Old Fashioned / Old Fashioned.",
+   "name": "Rum Old Fashioned Thai"
+  },
+  "phraya-thai-tea-highball": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A Thai house serve pairing Phraya rum with Thai tea, no documented origin.",
+   "sources": [],
+   "name": "Phraya Thai Tea Highball"
+  },
+  "neat": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A serve, not a cocktail: the spirit poured straight with nothing added.",
+   "sources": [],
+   "name": "Neat"
+  },
+  "phraya-soda": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A brand serve of Phraya rum and soda, no documented origin.",
+   "sources": [],
+   "name": "Phraya Soda"
+  },
+  "mekhong-soda": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "The standard Thai bar serve of Mekhong and soda, no documented origin.",
+   "sources": [],
+   "name": "Mekhong Soda"
+  },
+  "mekhong-and-cola": {
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented (inherited from the parent drink)",
+   "history": "A named variant or house riff of the Cuba Libre; the variant itself has no documented origin.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre"
+   ],
+   "era_note": "Era inherited from Cuba Libre.",
+   "name": "Mekhong and Cola"
+  },
+  "thai-herbal-highball": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A Thai house highball, no documented origin.",
+   "sources": [],
+   "name": "Thai Herbal Highball"
+  },
+  "mekhong-mule": {
+   "era": "not established",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "not established",
+   "garnish_basis": "not established",
+   "history": "A house mule built on Mekhong, no documented origin.",
+   "sources": [],
+   "name": "Mekhong Mule"
+  },
+  "gin-tonic": {
+   "era": "Classic",
+   "year": "1850s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "British India (army and colonial service)",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Gin and quinine tonic came together where malaria prophylaxis met the gin ration; carbonated Indian Tonic Water dates from Schweppes in 1870.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/835/gin-and-tonic",
+    "https://en.wikipedia.org/wiki/Gin_and_tonic"
+   ],
+   "name": "Gin and Tonic"
+  },
+  "dry-martini": {
+   "era": "Classic",
+   "year": "1880s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "green olive or lemon twist",
+   "garnish_basis": "documented",
+   "history": "Gin and dry vermouth settled into the recognizable 2:1 Martini by 1922; the olive or twist became the drinker's choice, and 5:1 or drier became the norm later.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/676/dry-martini-preferred-51-ratio",
+    "https://en.wikipedia.org/wiki/Martini_(cocktail)"
+   ],
+   "name": "Dry Martini"
+  },
+  "negroni": {
+   "era": "Classic",
+   "year": "1919",
+   "year_precision": "exact",
+   "creator": "Fosco Scarselli (for Count Camillo Negroni)",
+   "bar": "Caffe Casoni, Florence, Italy",
+   "garnish": "orange slice or orange twist",
+   "garnish_basis": "documented",
+   "history": "The Florence origin story is a 1919 Count Negroni asking for a stiffer Americano; the first printed recipes close to the modern drink are French, from 1929, and the name appears in print in 1947.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1392/negroni-cocktail",
+    "https://en.wikipedia.org/wiki/Negroni"
+   ],
+   "name": "Negroni"
+  },
+  "tom-collins": {
+   "era": "Classic",
+   "year": "1882",
+   "year_precision": "exact",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "orange slice and maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "The gin Collins named for Old Tom gin, printed by Harry Johnson in 1882; Wondrich traces the name to an 1870s London waiter joke.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1972/tom-collins",
+    "https://en.wikipedia.org/wiki/Tom_Collins"
+   ],
+   "name": "Tom Collins"
+  },
+  "gimlet": {
+   "era": "Classic",
+   "year": "1928",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "not established",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Gin and lime cordial, first described in 1928 and fixed at half and half by the Savoy Cocktail Book in 1930; the naval-surgeon naming story is unproven.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/831/gimlet-diffords-recipe",
+    "https://en.wikipedia.org/wiki/Gimlet_(cocktail)"
+   ],
+   "name": "Gimlet"
+  },
+  "bee-s-knees": {
+   "era": "Classic",
+   "year": "1920s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "Paris, France",
+   "garnish": "orange twist",
+   "garnish_basis": "documented",
+   "history": "A gin sour sweetened with honey that Difford's places in Paris in the 1920s, not in Prohibition America as Embury's book long had it.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2144/bees-knees"
+   ],
+   "name": "Bee's Knees"
+  },
+  "aviation": {
+   "era": "Classic",
+   "year": "1916",
+   "year_precision": "exact",
+   "creator": "Hugo R. Ensslin",
+   "bar": "New York",
+   "garnish": "lemon twist (optional sugar rim)",
+   "garnish_basis": "documented",
+   "history": "Ensslin's 1916 Recipes for Mixed Drinks sets gin, maraschino and creme de violette; the violette vanished for decades and the drink returned with the 2000s revival.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/127/aviation-diffords-recipe",
+    "https://en.wikipedia.org/wiki/Aviation_(cocktail)"
+   ],
+   "name": "Aviation"
+  },
+  "last-word": {
+   "era": "Classic",
+   "year": "1916",
+   "year_precision": "exact",
+   "creator": "not established",
+   "bar": "Detroit Athletic Club, Detroit",
+   "garnish": "lime twist and maraschino cherries",
+   "garnish_basis": "documented",
+   "history": "A Detroit Athletic Club drink, listed on the club's 1916 menu at 35 cents; it survived through Ted Saucier's 1951 Bottoms Up! and the 2000s revival.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1133/last-word",
+    "https://en.wikipedia.org/wiki/Last_Word_(cocktail)"
+   ],
+   "name": "Last Word"
+  },
+  "french-75": {
+   "era": "Classic",
+   "year": "1922",
+   "year_precision": "exact",
+   "creator": "Harry MacElhone (first in print)",
+   "bar": "Harry's New York Bar, Paris",
+   "garnish": "lemon twist",
+   "garnish_basis": "documented",
+   "history": "Named for the French 75mm field gun; MacElhone printed a '75' in 1922, the gin, lemon, sugar and champagne form was fixed in 1927 and the Savoy took it wider in 1930.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/790/french-75",
+    "https://en.wikipedia.org/wiki/French_75_(cocktail)"
+   ],
+   "name": "French 75"
+  },
+  "white-lady": {
+   "era": "Classic",
+   "year": "1920s",
+   "year_precision": "decade",
+   "creator": "Victor Cabrin (credit disputed)",
+   "bar": "Grosvenor House, London",
+   "garnish": "lemon twist",
+   "garnish_basis": "documented",
+   "history": "The gin, Cointreau and lemon version dates to the late 1920s and was popularized by Craddock's 1930 Savoy book; MacElhone's 1919 White Lady was a different, minty drink.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2091/white-lady"
+   ],
+   "name": "White Lady"
+  },
+  "clover-club": {
+   "era": "Classic",
+   "year": "1901",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "Philadelphia",
+   "garnish": "raspberry and lemon twist",
+   "garnish_basis": "documented",
+   "history": "Named for an 1882 Philadelphia press club that met at the Hotel Bellevue; the first printed reference is a June 1901 New York Press piece.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2344/clover-club",
+    "https://en.wikipedia.org/wiki/Clover_Club"
+   ],
+   "name": "Clover Club"
+  },
+  "corpse-reviver-no-2": {
+   "era": "Classic",
+   "year": "1930",
+   "year_precision": "exact",
+   "creator": "Harry Craddock",
+   "bar": "Savoy Hotel, London",
+   "garnish": "lemon twist",
+   "garnish_basis": "documented",
+   "history": "Craddock's Savoy Cocktail Book of 1930 carries No. 2 with a warning to drink no more than two; the Corpse Reviver family of pick-me-ups is older, from the 1860s.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/593/corpse-reviver-no2-savoy-recipe"
+   ],
+   "name": "Corpse Reviver No. 2"
+  }
+ }
+}
