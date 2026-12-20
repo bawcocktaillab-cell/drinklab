@@ -1407,6 +1407,7 @@ function viewSpirits() {
     <p>${esc(g2('โอ เดอ วี เวอร์มุธ กราปปา โชจู โซจู และสาเก แต่ละชนิดมีหน้าของตัวเอง แบ่งกลุ่มตามแกนที่สำคัญจริงของมัน และจะค่อย ๆ เติมขวดลงไปเมื่อข้อมูลผ่านการตรวจแล้ว',
       'Eau de vie, vermouth, grappa, shochu, soju and sake. Each has its own page, grouped by the axis that actually matters for that spirit, and bottles land in as the researched data arrives.'))}</p>
   </div>
+  <div class="heroacts"><a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a></div>
   <div class="cards">${rows}</div>`;
 }
 function viewCat(slug) {
@@ -1487,6 +1488,54 @@ function viewCatBrand(slug, id) {
   ${secBlock(g2('วิธีใช้', 'HOW TO USE'), kvrow(g2('บทบาท', 'Role'), use.role) + ((use.classic_drinks || []).length ? `<div class="chips">${use.classic_drinks.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : '') + kvrow(g2('ในไทย', 'In Thailand'), use.thai_bar_note))}
   ${(b.cocktails || []).length ? secBlock('COCKTAILS', b.cocktails.map(x => `<div class="kv"><div class="k">${drinkLink(x.name, 'dl')}</div><div class="v">${esc(x.ratio || '')}</div></div>`).join('')) : ''}
   ${(b.sources || []).length ? secBlock(g2('ที่มา', 'SOURCES'), `<div class="src-list">${b.sources.map(x => `<div><a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a></div>`).join('')}</div>`) : ''}`;
+}
+
+/* ---------------- bottles with no image ---------------- */
+const TYPELABEL = {
+  rum: ['รัม', 'Rum'], gin: ['จิน', 'Gin'], thai: ['เหล้าไทย', 'Thai spirits'],
+  'eau-de-vie': ['โอ เดอ วี', 'Eau de vie'], vermouth: ['เวอร์มุธ', 'Vermouth'],
+  grappa: ['กราปปา', 'Grappa'], shochu: ['โชจู', 'Shochu'], soju: ['โซจู', 'Soju'], sake: ['สาเก', 'Sake']
+};
+const THAI_IDS = ['sikaew', 'rueabaingoen', 'chaiyaphum', 'erawan'];
+function bottleHasImage(b) { return !!(IMGX[b.id] || (b.images && b.images.bottle_image_url)); }
+function typeLabel(k) { const t = TYPELABEL[k] || [k, k]; return isTH() ? t[0] : t[1]; }
+function noPhotoBuckets() {
+  const out = [];
+  const rumAll = (S.en.brands || []);
+  const thai = rumAll.filter(b => THAI_IDS.indexOf(b.id) >= 0);
+  const rum = rumAll.filter(b => THAI_IDS.indexOf(b.id) < 0);
+  out.push(['rum', rum]);
+  out.push(['gin', (GIN.idx && GIN.idx.brands) || []]);
+  out.push(['thai', thai]);
+  catList().forEach(c => {
+    const d = CATS.files[c.id] || {};
+    out.push([c.id, d.brands || []]);
+  });
+  return out.map(([k, list]) => {
+    const miss = (list || []).filter(b => b && !bottleHasImage(b));
+    return { key: k, total: (list || []).length, missing: miss };
+  }).filter(g => g.total > 0);
+}
+function viewNoPhoto() {
+  const groups = noPhotoBuckets();
+  const total = groups.reduce((n, g) => n + g.missing.length, 0);
+  const blocks = groups.map(g => {
+    const head = `<div class="group-head" id="np-${esc(g.key)}">
+      <h2>${esc(typeLabel(g.key))}</h2>
+      <div class="group-meta"><span class="group-count">${g.missing.length} / ${g.total} ${esc(g2('ขวด', 'bottles'))}</span></div>
+    </div>`;
+    if (!g.missing.length) return head + `<div class="empty">${esc(g2('มีรูปครบแล้ว', 'Every bottle has an image'))}</div>`;
+    return head + `<div class="drinklist">${g.missing.map(b => `<div class="drinkrow plain">
+      <b>${esc(isTH() ? (b.name_th || b.name || b.name_en) : (b.name || b.name_en || b.name_th))}</b>
+      <span class="dmeta">${esc(typeLabel(g.key))}</span></div>`).join('')}</div>`;
+  }).join('');
+  return `<div class="hero" style="padding:18px 0 4px">
+    <a href="#/spirits" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
+    <div class="eyebrow" style="margin-top:14px">${esc(g2('ยังไม่มีรูป', 'NO IMAGE YET'))} · ${total}</div>
+    <h1 style="font-size:30px">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image'))}</h1>
+    <p>${esc(g2('ถ่ายขวดที่บาร์แล้วส่งรูปมาได้เลย รายการนี้จะสั้นลงเองเมื่อรูปเข้าคลัง', 'Photograph these at the bar and send them in; this list shortens as images land.'))}</p>
+  </div>
+  ${blocks}`;
 }
 
 /* ---------------- drinks ---------------- */
@@ -1711,6 +1760,7 @@ async function render() {
     else if (seg0[0] === 'mixer') await ensureMixer();
     else if (seg0[0] === 'gin') { await ensureGin(); if (seg0[1] === 'brand' && seg0[2]) await ensureGinBrand(seg0[2]); }
     else if (seg0[0] === 'spirits') { await ensureCats(); }
+    else if (seg0[0] === 'nophoto') { await ensureGin(); await ensureCats(); for (const c of catList()) { await ensureCat(c.id); } }
     else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
     else if (seg0[0] === 'drink' || seg0[0] === 'drinks') await ensureDrinks();
     else if (seg0[0] === 'search') await ensureDrinks();
@@ -1741,6 +1791,7 @@ function renderNow() {
   }
   else if (seg[0] === 'search') { html = viewSearch(q.get('q') || ''); tab = 'search'; }
   else if (seg[0] === 'spirits') { html = viewSpirits(); tab = 'spirits'; }
+  else if (seg[0] === 'nophoto') { html = viewNoPhoto(); tab = 'spirits'; }
   else if (seg[0] === 'cat' && seg[1]) {
     if (seg[2] === 'styles') html = viewCatStyles(seg[1]);
     else if (seg[2] === 'brand' && seg[3]) html = viewCatBrand(seg[1], seg[3]);
