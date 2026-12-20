@@ -530,7 +530,7 @@ function srcURLs(urls) {
 function viewHome() {
   const d = S.en;
   const st = d.stats || {};
-  const nDrinks = st.drinks || 0;
+  const nDrinks = DR.idx ? Object.keys(DR.idx).length : (st.drinks || 0);
   const nExpr = st.expr || 0;
   const gs = regionGroups();
   const blocks = gs.map((g, gi) => {
@@ -552,7 +552,7 @@ function viewHome() {
     <p>${esc(u('home.lead'))}</p>
     <div class="stats">
       <a class="stat" href="#/" onclick="var e=document.getElementById('shelfTop');if(e){e.scrollIntoView({behavior:'smooth',block:'start'});return false}"><b>${d.brands.length}</b><span>${esc(u('home.statBrands'))}</span></a>
-      <a class="stat" href="#/drinks"><b>${nDrinks}</b><span>${esc(u('home.statDrinks'))}</span></a>
+      <a class="stat" href="#/drinks"><b id="statDrinks">${nDrinks}</b><span>${esc(u('home.statDrinks'))}</span></a>
       <a class="stat" href="#/" onclick="var e=document.getElementById('g-thai')||document.getElementById('g-thai-craft');if(e){e.scrollIntoView({behavior:'smooth',block:'start'});return false}"><b>${nExpr}</b><span>${esc(u('home.statExpr'))}</span></a>
     </div>
   </div>
@@ -818,7 +818,7 @@ function brandExpressions(b) {
 }
 
 function brandCocktails(b) {
-  ensureDrinks().catch(() => { });
+  ensureDrinks().then(() => { const e = document.getElementById('statDrinks'); if (e && DR.idx) e.textContent = Object.keys(DR.idx).length; }).catch(() => { });
   const rows = (b.cocktails || []).map((c, i) => drinkBlock(b, c, i, 'b.' + b.id + '.cocktails[' + i + ']')).join('');
   return sec('cocktails', 'COCKTAILS', 'brand.cocktails', rows);
 }
