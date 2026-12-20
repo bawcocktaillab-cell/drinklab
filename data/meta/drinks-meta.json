@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-20",
- "scope": "data/drinks.json, 102 recipes",
+ "scope": "data/drinks.json (102 recipes) plus data/drinks-extra.json (46 new cocktails with documented origins)",
  "era_rule": "Classic: in the canon before roughly 1950 (pre-Prohibition, Prohibition and the Savoy era). Modern classic: created 1950-2009 and now standard repertoire, which covers the tiki era and the 1980s-2009 revival. Contemporary: 2010 or later, or undated and not part of any canon. Where a row is a named variant or house riff of a documented cocktail, the era is inherited from that drink and marked in era_note; the variant's own year and creator stay not established.",
  "era_labels_th": {
   "Classic": "คลาสสิก",
@@ -1450,6 +1450,697 @@
     "https://www.diffordsguide.com/cocktails/recipe/593/corpse-reviver-no2-savoy-recipe"
    ],
    "name": "Corpse Reviver No. 2"
+  },
+  "americano": {
+   "name": "Americano",
+   "era": "Classic",
+   "year": "1860s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "Milan, Italy",
+   "garnish": "orange slice wheel",
+   "garnish_basis": "documented",
+   "history": "The bittersweet long aperitivo of Milan, grown out of vermouth with bitters added and soda lengthening it; the parent of the Negroni.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/61/americano"
+   ]
+  },
+  "boulevardier": {
+   "name": "Boulevardier",
+   "era": "Classic",
+   "year": "1927",
+   "year_precision": "exact",
+   "creator": "Erskine Gwynne (credit disputed)",
+   "bar": "Harry's New York Bar, Paris",
+   "garnish": "orange twist",
+   "garnish_basis": "documented",
+   "history": "A bourbon Negroni first printed in Harry MacElhone's 1927 Barflies and Cocktails, named for the American expatriate Erskine Gwynne and his Paris column.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2955/boulevardier"
+   ],
+   "era_note": "1927 is the first print appearance; Erskine Gwynne is the usual credit."
+  },
+  "aperol-spritz": {
+   "name": "Aperol Spritz",
+   "era": "Classic",
+   "year": "1920",
+   "year_precision": "spritz base",
+   "creator": "not established",
+   "bar": "Veneto, Italy",
+   "garnish": "orange slice",
+   "garnish_basis": "documented",
+   "history": "The Venetian spritz, prosecco and soda with a bitter; Aperol dates from Padua in 1919 and the spritz from Venice in 1920, and the Aperol version is now an IBA cocktail.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2908/aperol-spritz-aperitivo-spritz",
+    "https://en.wikipedia.org/wiki/Spritz_(cocktail)"
+   ],
+   "era_note": "The Aperol Spritz itself is undated: the Venetian spritz is 1920 and Aperol 1919, so the era is taken from the spritz."
+  },
+  "negroni-sbagliato": {
+   "name": "Negroni Sbagliato",
+   "era": "Modern classic",
+   "year": "1980s",
+   "year_precision": "decade",
+   "creator": "Mirko Stocchetti",
+   "bar": "Bar Basso, Milan",
+   "garnish": "orange slice wheel",
+   "garnish_basis": "documented",
+   "history": "Bar Basso's 'mistaken' Negroni, made with spumante instead of gin; still served there today and still made with spumante rather than prosecco.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2515/negroni-sbagliato"
+   ],
+   "era_note": "Difford's dates it to the late 1980s; other accounts put it in 1972, both at Bar Basso."
+  },
+  "garibaldi": {
+   "name": "Garibaldi",
+   "era": "Classic",
+   "year": "not established",
+   "year_precision": "not established",
+   "creator": "not established",
+   "bar": "Italy",
+   "garnish": "orange wedge on the rim",
+   "garnish_basis": "documented",
+   "history": "The Italian aperitivo of Campari and fluffy orange juice, named for the general who unified Italy and brought back onto lists by Dante in New York in 2015.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/825/garibaldi"
+   ],
+   "era_note": "Undated Italian aperitivo; dated by its place in the Italian bar repertoire, revived at Dante in New York in 2015."
+  },
+  "milano-torino": {
+   "name": "Milano-Torino",
+   "era": "Classic",
+   "year": "1860s",
+   "year_precision": "decade",
+   "creator": "Gaspare Campari",
+   "bar": "Caffe Campari, Milan",
+   "garnish": "orange slice or wedge",
+   "garnish_basis": "documented",
+   "history": "Campari from Milan and rosso vermouth from Turin, mixed at Caffe Campari on Piazza del Duomo; add soda for an Americano, add gin for a Negroni.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3495/milano-torino-mi-to"
+   ]
+  },
+  "moscow-mule": {
+   "name": "Moscow Mule",
+   "era": "Classic",
+   "year": "1941",
+   "year_precision": "circa",
+   "creator": "John G. Martin and Jack Morgan",
+   "bar": "Cock'n'Bull, Hollywood (credit disputed)",
+   "garnish": "lime slice and mint sprigs",
+   "garnish_basis": "documented",
+   "history": "The vodka and ginger beer buck that launched Smirnoff in America, born of a distributor and a Hollywood bar owner pushing their own products; the date and place are disputed.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1366/moscow-mule"
+   ]
+  },
+  "gin-fizz": {
+   "name": "Gin Fizz",
+   "era": "Classic",
+   "year": "1876",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "United States",
+   "garnish": "half a lemon slice on the rim",
+   "garnish_basis": "documented",
+   "history": "The gin fizz, printed by Jerry Thomas in 1876 but a mid-19th-century drink; the shaken sour topped with soda that the whole fizz family descends from.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/840/gin-fizz"
+   ]
+  },
+  "ramos-gin-fizz": {
+   "name": "Ramos Gin Fizz",
+   "era": "Classic",
+   "year": "1888",
+   "year_precision": "exact",
+   "creator": "Henry C. Ramos",
+   "bar": "Imperial Cabinet Saloon, New Orleans",
+   "garnish": "quarter orange wheel on the rim",
+   "garnish_basis": "documented",
+   "history": "New Orleans' famously laborious fizz of gin, cream, egg white, citrus and orange flower water, shaken by relays of barbacks in Ramos' day.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1628/ramos-gin-fizz"
+   ]
+  },
+  "gin-rickey": {
+   "name": "Gin Rickey",
+   "era": "Classic",
+   "year": "1880",
+   "year_precision": "circa",
+   "creator": "George A. Williamson",
+   "bar": "Shoemaker's Bar, Washington DC",
+   "garnish": "long ribbon of lime peel",
+   "garnish_basis": "documented",
+   "history": "A lobbyist's habit of squeezing lime into his whiskey and soda turned into the Rickey family at Shoemaker's in Washington; the gin version is the survivor.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1676/gin-rickey"
+   ]
+  },
+  "pimms-cup": {
+   "name": "Pimm's Cup",
+   "era": "Classic",
+   "year": "1823",
+   "year_precision": "exact",
+   "creator": "James Pimm",
+   "bar": "London, England",
+   "garnish": "mint sprigs, with cucumber, strawberry and citrus in the glass",
+   "garnish_basis": "documented",
+   "history": "James Pimm's 1823 gin-based fruit cup, served long with lemonade or ginger ale over fruit and cucumber; the English summer drink.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1523/pimms-cup-or-classic-pimms"
+   ],
+   "era_note": "1823 is the year of Pimm's liqueur, not of the cup serve."
+  },
+  "bloody-mary": {
+   "name": "Bloody Mary",
+   "era": "Classic",
+   "year": "1921",
+   "year_precision": "exact",
+   "creator": "Fernand Petiot",
+   "bar": "New York Bar (later Harry's), Paris",
+   "garnish": "celery stalk and skewered tomato, gherkin and cocktail onion",
+   "garnish_basis": "documented",
+   "history": "Vodka and tomato juice with spice, claimed by Fernand Petiot at the Paris New York Bar in 1921 and later refined at the St Regis in New York.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/251/bloody-mary",
+    "https://en.wikipedia.org/wiki/Bloody_Mary_(cocktail)"
+   ]
+  },
+  "irish-coffee": {
+   "name": "Irish Coffee",
+   "era": "Classic",
+   "year": "1944",
+   "year_precision": "circa",
+   "creator": "Joe Sheridan",
+   "bar": "Foynes flying-boat terminal, Ireland",
+   "garnish": "grated nutmeg",
+   "garnish_basis": "documented",
+   "history": "Whiskey, brown sugar, hot coffee and a float of lightly whipped cream, made by Joe Sheridan for cold, wet passengers at Foynes in the winter of 1944.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1021/irish-coffee"
+   ],
+   "era_note": "Late 1944 or early 1945 at Foynes."
+  },
+  "mimosa": {
+   "name": "Mimosa",
+   "era": "Classic",
+   "year": "1925",
+   "year_precision": "circa",
+   "creator": "Frank Meier",
+   "bar": "Ritz Hotel, Paris",
+   "garnish": "orange slice wheel",
+   "garnish_basis": "documented",
+   "history": "Champagne and orange juice, credited to Frank Meier at the Ritz in the 1920s and first printed in his 1936 Artistry of Mixing Drinks.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1324/mimosa"
+   ]
+  },
+  "bellini": {
+   "name": "Bellini",
+   "era": "Classic",
+   "year": "1945",
+   "year_precision": "exact",
+   "creator": "Giuseppe Cipriani",
+   "bar": "Harry's Bar, Venice",
+   "garnish": "peach wedge on the rim",
+   "garnish_basis": "documented",
+   "history": "Prosecco and white peach puree, which Cipriani created at Harry's Bar in 1945 and named for the painter and his pinks.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/202/bellini-diffords-recipe"
+   ]
+  },
+  "whiskey-sour": {
+   "name": "Whiskey Sour",
+   "era": "Classic",
+   "year": "1862",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "United States",
+   "garnish": "lemon slice and a cherry",
+   "garnish_basis": "documented",
+   "history": "Whiskey, lemon, sugar, and in the modern bar a little egg white; in print since Jerry Thomas in 1862 and the template for the whole sour family.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2083/whiskey-sour-diffords-recipe"
+   ]
+  },
+  "pisco-sour": {
+   "name": "Pisco Sour",
+   "era": "Classic",
+   "year": "1920s",
+   "year_precision": "decade",
+   "creator": "Victor Vaughen Morris",
+   "bar": "Morris' Bar, Lima, Peru",
+   "garnish": "dashes of Angostura bitters on the foam",
+   "garnish_basis": "documented",
+   "history": "Pisco, lime, sugar, egg white and bitters, made by the American bartender Victor Morris in Lima in the early 1920s; Peru's national drink.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1563/pisco-sour-diffords-recipe",
+    "https://en.wikipedia.org/wiki/Pisco_sour"
+   ],
+   "era_note": "Early 1920s in Lima."
+  },
+  "margarita": {
+   "name": "Margarita",
+   "era": "Classic",
+   "year": "1938",
+   "year_precision": "circa",
+   "creator": "Carlos 'Danny' Herrera (credit disputed)",
+   "bar": "Rancho La Gloria, Baja California, Mexico",
+   "garnish": "lime wedge, salt rim optional",
+   "garnish_basis": "documented",
+   "history": "Tequila, triple sec and lime; the most-cited account has Herrera mixing it in 1938 for a dancer allergic to other spirits, and several other claims exist.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1255/margarita",
+    "https://en.wikipedia.org/wiki/Margarita"
+   ],
+   "era_note": "Dated by the most-cited 1938 account; several competing claims exist."
+  },
+  "tommy-s-margarita": {
+   "name": "Tommy's Margarita",
+   "era": "Modern classic",
+   "year": "1987",
+   "year_precision": "circa",
+   "creator": "Julio Bermejo",
+   "bar": "Tommy's, San Francisco",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Bermejo's agave-syrup Margarita at his family's restaurant, the drink that made 100% agave tequila a bar standard.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1975/tommys-margarita"
+   ],
+   "era_note": "c.1987/88 per Difford's and Bermejo's own account."
+  },
+  "sidecar": {
+   "name": "Sidecar",
+   "era": "Classic",
+   "year": "1918",
+   "year_precision": "circa",
+   "creator": "not established",
+   "bar": "Paris, France",
+   "garnish": "lemon twist, sugar rim optional",
+   "garnish_basis": "documented",
+   "history": "Brandy, orange liqueur and lemon, a WWI-era Paris drink named for the motorcycle sidecar its inventor arrived in; the bar and creator are still argued over.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/4791/sidecar"
+   ]
+  },
+  "pink-lady": {
+   "name": "Pink Lady",
+   "era": "Classic",
+   "year": "1913",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "United States",
+   "garnish": "maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "Gin, applejack, lemon and grenadine with egg white, first printed by Jacques Straub in 1913 and named for the actress Hazel Dawn.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1548/pink-lady"
+   ]
+  },
+  "southside": {
+   "name": "Southside",
+   "era": "Classic",
+   "year": "1920s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "United States",
+   "garnish": "mint leaf",
+   "garnish_basis": "documented",
+   "history": "A gin sour with mint, the straight-up form of the older South Side Fizz, associated with Prohibition-era clubs and Al Capone's Chicago.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2200/southside"
+   ]
+  },
+  "three-dots-and-a-dash": {
+   "name": "Three Dots and a Dash",
+   "era": "Classic",
+   "year": "1940s",
+   "year_precision": "decade",
+   "creator": "Donn Beach",
+   "bar": "Don the Beachcomber, Hollywood",
+   "garnish": "skewered fruit (cherry, pineapple and lime)",
+   "garnish_basis": "documented",
+   "history": "Don Beach's wartime tiki drink, named for the Morse code for V for victory, made with three rums, falernum, allspice and honey.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/4792/three-dots-and-a-dash"
+   ]
+  },
+  "saturn": {
+   "name": "Saturn",
+   "era": "Modern classic",
+   "year": "1969",
+   "year_precision": "exact",
+   "creator": "Jose 'Popo' Galsini",
+   "bar": "Palms In The Jungle, Anaheim, California",
+   "garnish": "cherry 'planet' inside a lemon zest ring",
+   "garnish_basis": "documented",
+   "history": "Galsini's gin tiki drink, originally called X-15 after the rocket plane and renamed after the Saturn; it won the 1969 IBA world championship.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/4885/saturn"
+   ]
+  },
+  "hurricane": {
+   "name": "Hurricane",
+   "era": "Classic",
+   "year": "1939",
+   "year_precision": "circa",
+   "creator": "not established",
+   "bar": "New Orleans, Louisiana",
+   "garnish": "pineapple wedge and maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "The tall rum, passion fruit and citrus drink of New Orleans, named for its hurricane-lamp glass and made famous at Pat O'Brien's.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/993/hurricane"
+   ],
+   "era_note": "Date and place disputed between a 1939 New York bar and Pat O'Brien's in New Orleans."
+  },
+  "fog-cutter": {
+   "name": "Fog Cutter",
+   "era": "Classic",
+   "year": "1946",
+   "year_precision": "exact",
+   "creator": "Victor 'Trader Vic' Bergeron",
+   "bar": "Trader Vic's, Oakland, California",
+   "garnish": "mint sprigs",
+   "garnish_basis": "documented",
+   "history": "Trader Vic's triple-threat tiki drink of rum, gin, brandy and sherry, first printed in his 1946 Book of Food and Drink.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/778/fog-cutter"
+   ]
+  },
+  "doctor-funk": {
+   "name": "Doctor Funk",
+   "era": "Modern classic",
+   "year": "1950s",
+   "year_precision": "decade",
+   "creator": "Donn Beach",
+   "bar": "Don the Beachcomber, Palm Springs",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Don Beach's early-1950s tiki drink, built on a medicinal absinthe limeade once prescribed by Dr Bernard Funk in Samoa.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/657/doctor-funk"
+   ]
+  },
+  "espresso-martini": {
+   "name": "Espresso Martini",
+   "era": "Modern classic",
+   "year": "1983",
+   "year_precision": "circa",
+   "creator": "Dick Bradsell",
+   "bar": "Soho Brasserie, London",
+   "garnish": "three coffee beans",
+   "garnish_basis": "documented",
+   "history": "Bradsell's vodka, coffee liqueur and espresso, made at the Soho Brasserie for a model who wanted something to wake her up; the drink behind the modern coffee cocktail boom.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/725/espresso-martini",
+    "https://en.wikipedia.org/wiki/Espresso_martini"
+   ],
+   "era_note": "c.1983 at the Soho Brasserie; the recipe spread as the Espresso Martini later."
+  },
+  "cosmopolitan": {
+   "name": "Cosmopolitan",
+   "era": "Modern classic",
+   "year": "1990s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "New York City",
+   "garnish": "orange twist",
+   "garnish_basis": "documented",
+   "history": "Vodka, triple sec, cranberry and lime, grown out of 1970s American bar culture and fixed in 1990s New York, then made famous by Sex and the City.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/472/cosmopolitan"
+   ]
+  },
+  "penicillin": {
+   "name": "Penicillin",
+   "era": "Modern classic",
+   "year": "2005",
+   "year_precision": "exact",
+   "creator": "Sam Ross",
+   "bar": "Milk & Honey, New York City",
+   "garnish": "candied ginger on a skewer",
+   "garnish_basis": "documented",
+   "history": "Sam Ross's Scotch, lemon, honey and ginger sour with a peated float, the defining drink of the 2000s New York bar revival.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2539/penicillin-cocktail"
+   ]
+  },
+  "paper-plane": {
+   "name": "Paper Plane",
+   "era": "Modern classic",
+   "year": "2007",
+   "year_precision": "exact",
+   "creator": "Sam Ross",
+   "bar": "The Violet Hour, Chicago",
+   "garnish": "a paper plane on a skewer, or a lemon twist",
+   "garnish_basis": "documented",
+   "history": "Ross's bourbon, amaro, aperitivo and lemon riff on the Last Word, named after the M.I.A. song and written for The Violet Hour.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3630/paper-plane"
+   ]
+  },
+  "naked-and-famous": {
+   "name": "Naked and Famous",
+   "era": "Contemporary",
+   "year": "2011",
+   "year_precision": "exact",
+   "creator": "Joaquin Simo",
+   "bar": "Death & Co., New York City",
+   "garnish": "lime wedge",
+   "garnish_basis": "documented",
+   "history": "Simo's mezcal, yellow Chartreuse, aperitivo and lime equal-parts drink, an IBA New Era cocktail and a fixture of the 2010s bar canon.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3640/naked-and-famous"
+   ]
+  },
+  "gold-rush": {
+   "name": "Gold Rush",
+   "era": "Modern classic",
+   "year": "2001",
+   "year_precision": "exact",
+   "creator": "T.J. Siegel (idea), Sasha Petraske (first made)",
+   "bar": "Milk & Honey, New York City",
+   "garnish": "lemon wedge",
+   "garnish_basis": "documented",
+   "history": "A bourbon, honey and lemon sour devised at Milk & Honey in 2001, the modern template for the honey sour.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3629/gold-rush"
+   ]
+  },
+  "bramble": {
+   "name": "Bramble",
+   "era": "Modern classic",
+   "year": "1988",
+   "year_precision": "circa",
+   "creator": "Dick Bradsell",
+   "bar": "Fred's Club, Soho, London",
+   "garnish": "blackberry and lemon slice dusted with icing sugar",
+   "garnish_basis": "documented",
+   "history": "Bradsell's mid-1980s Soho drink, a gin sour over crushed ice with creme de mure drizzled through the cap.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/305/bramble"
+   ],
+   "era_note": "Mid-1980s per its creator; often given as 1988."
+  },
+  "manhattan": {
+   "name": "Manhattan",
+   "era": "Classic",
+   "year": "1884",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "New York City",
+   "garnish": "maraschino cherry (orange twist optional)",
+   "garnish_basis": "documented",
+   "history": "Whiskey, sweet vermouth and bitters, in print by 1884 in Byron's Modern Bartender's Guide and O.H. Byron's contemporaries; the template for the vermouth cocktail.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1247/manhattan-sweet"
+   ],
+   "era_note": "Dated by its first print appearance in 1884; the drink itself is older and its creator is unknown."
+  },
+  "sazerac": {
+   "name": "Sazerac",
+   "era": "Classic",
+   "year": "1870s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "New Orleans, Louisiana",
+   "garnish": "lemon twist",
+   "garnish_basis": "documented",
+   "history": "Rye, sugar, Peychaud's bitters and an absinthe-washed glass, New Orleans' own cocktail; the brandy-house story is the famous one, the bottled-cocktail origin the researched one.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3390/sazerac-new-orleans-style"
+   ],
+   "era_note": "Dated to the 1870s; the brandy-house origin story is older and contested by Wondrich's research."
+  },
+  "vieux-carre": {
+   "name": "Vieux Carre",
+   "era": "Classic",
+   "year": "1938",
+   "year_precision": "exact",
+   "creator": "Walter Bergeron",
+   "bar": "Monteleone Hotel, New Orleans",
+   "garnish": "lemon twist",
+   "garnish_basis": "documented",
+   "history": "Bergeron's rye, cognac, vermouth, Benedictine and bitters, named for the French Quarter and printed in 1938.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2048/vieux-carre-cocktail"
+   ]
+  },
+  "rob-roy": {
+   "name": "Rob Roy",
+   "era": "Classic",
+   "year": "1894",
+   "year_precision": "exact",
+   "creator": "not established",
+   "bar": "Waldorf Astoria, New York City",
+   "garnish": "maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "A Scotch Manhattan created for the 1894 Broadway operetta about Rob Roy MacGregor, in the hotel near the theatre.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1681/rob-roy"
+   ]
+  },
+  "mint-julep": {
+   "name": "Mint Julep",
+   "era": "Classic",
+   "year": "1803",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "United States",
+   "garnish": "mint sprigs dusted with icing sugar",
+   "garnish_basis": "documented",
+   "history": "Spirit, sugar and mint over crushed ice, in print in London in 1803 and the Kentucky Derby's drink today.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/1330/mint-julep",
+    "https://en.wikipedia.org/wiki/Mint_julep"
+   ],
+   "era_note": "First in print in London in 1803; the drink predates it."
+  },
+  "singapore-sling": {
+   "name": "Singapore Sling",
+   "era": "Classic",
+   "year": "1915",
+   "year_precision": "circa",
+   "creator": "Ngiam Tong Boon",
+   "bar": "Long Bar, Raffles Hotel, Singapore",
+   "garnish": "pineapple wedge skewered with a maraschino cherry",
+   "garnish_basis": "documented",
+   "history": "The Raffles Long Bar's gin sling with cherry brandy, Benedictine, pineapple and lime, mixed by Ngiam Tong Boon sometime before 1915.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/4627/singapore-sling"
+   ],
+   "era_note": "Dated somewhere between 1899 and 1915 at the Raffles Long Bar."
+  },
+  "brandy-alexander": {
+   "name": "Brandy Alexander",
+   "era": "Classic",
+   "year": "1922",
+   "year_precision": "circa",
+   "creator": "Harry MacElhone",
+   "bar": "Ciro's, London",
+   "garnish": "grated nutmeg",
+   "garnish_basis": "documented",
+   "history": "MacElhone's brandy version of the older gin Alexander, brandy, creme de cacao and cream, in his 1923 ABC of Mixing Cocktails.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/307/brandy-alexander"
+   ]
+  },
+  "grasshopper": {
+   "name": "Grasshopper",
+   "era": "Classic",
+   "year": "1919",
+   "year_precision": "circa",
+   "creator": "Philibert Guichet",
+   "bar": "Tujague's, New Orleans",
+   "garnish": "mint leaf floated on the surface",
+   "garnish_basis": "documented",
+   "history": "Equal parts creme de menthe, creme de cacao and cream, the Tujague's signature that won a New York cocktail competition in 1919.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2674/grasshopper"
+   ]
+  },
+  "amaretto-sour": {
+   "name": "Amaretto Sour",
+   "era": "Modern classic",
+   "year": "1980s",
+   "year_precision": "decade",
+   "creator": "not established",
+   "bar": "United States",
+   "garnish": "bitters spray and a lemon and cherry sail",
+   "garnish_basis": "documented",
+   "history": "A 1980s disco-era drink that Jeffrey Morgenthaler's bourbon-laced version turned into a bar standard in the 2000s.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/53/amaretto-sour"
+   ]
+  },
+  "white-russian": {
+   "name": "White Russian",
+   "era": "Modern classic",
+   "year": "1965",
+   "year_precision": "first written mention",
+   "creator": "not established",
+   "bar": "United States",
+   "garnish": "grated nutmeg",
+   "garnish_basis": "documented",
+   "history": "Vodka, coffee liqueur and a cream float, first seen in a 1965 Boston Globe advertisement; who created it is unknown.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/2093/white-russian-cocktail"
+   ],
+   "era_note": "First in print in a 1965 Boston Globe advertisement; who created it is unknown."
+  },
+  "trinidad-sour": {
+   "name": "Trinidad Sour",
+   "era": "Modern classic",
+   "year": "2009",
+   "year_precision": "exact",
+   "creator": "Giuseppe Gonzalez",
+   "bar": "Clover Club, Brooklyn, New York",
+   "garnish": "none, served without garnish",
+   "garnish_basis": "documented",
+   "history": "Angostura bitters used as the base spirit, with rye, orgeat and lemon; Gonzalez built it at the Clover Club in 2009.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3328/trinidad-sour"
+   ]
+  },
+  "division-bell": {
+   "name": "Division Bell",
+   "era": "Modern classic",
+   "year": "2009",
+   "year_precision": "exact",
+   "creator": "Phil Ward",
+   "bar": "Mayahuel, New York City",
+   "garnish": "grapefruit twist",
+   "garnish_basis": "documented",
+   "history": "Ward's mezcal, maraschino, aperitivo and lime, a Last Word variation from his agave bar in the East Village.",
+   "sources": [
+    "https://www.diffordsguide.com/cocktails/recipe/3634/division-bell"
+   ]
   }
+ },
+ "counts": {
+  "total": 148,
+  "classic": 94,
+  "modern_classic": 25,
+  "contemporary": 3,
+  "not_established": 26,
+  "year_established": 96,
+  "garnish_given": 121,
+  "with_sources": 120
+ },
+ "unit_note": "Volumes converted from Difford's fl oz to ml at 1 fl oz = 30 ml, Difford's own metric convention; dashes, drops, slices and leaves are left in the source's own unit.",
+ "schema_note": "Same per-drink keys as data/drinks.json, plus base. brands is always empty and n_brands 0: these cocktails have no brand-specific recipe rows. Fallback for the app: when brands is empty, show the base spirit as the bottle line instead of a bottle list.",
+ "base_labels_th": {
+  "Rum": "รัม",
+  "Gin": "จิน",
+  "Vodka": "วอดก้า",
+  "Whisky": "วิสกี้",
+  "Tequila": "เตกีลา",
+  "Brandy": "บรั่นดี",
+  "Bitter": "บิตเทอร์ / อะเปอริทิโว",
+  "Wine": "ไวน์",
+  "Liqueur": "ลิเคียว",
+  "Thai spirit": "เหล้าไทย"
  }
 }
