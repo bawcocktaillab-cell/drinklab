@@ -1,0 +1,4254 @@
+{
+ "meta": {
+  "category": "eau-de-vie",
+  "category_th": "โอเดอวี (เหล้าผลไม้กลั่น)",
+  "language": "th",
+  "version": "1.0",
+  "brand_count": 14,
+  "style_count": 6,
+  "standard": "โครงเดียวกับ rum และ gin ในแอป: ต่อแบรนด์มีที่มาและผู้ผลิต วัตถุดิบ วิธีกลั่น การหมัก/การบ่ม tasting เชิงลึก (nose/palate/finish) ข้อแตกต่างจากเพื่อนบ้าน กฎหมายที่กำหนดชื่อ วิธีเก็บและเสิร์ฟ ค็อกเทลพร้อมส่วนปรับ และคำพูดกับลูกค้า",
+  "no_pricing": "ไม่มีข้อมูลราคาในไฟล์นี้",
+  "honesty": "tasting ทุกบรรทัดมาจากแหล่งที่อ้างอิงใน records เดียวกัน ถ้าผู้ผลิตไม่เปิดข้อมูล (จำนวนครั้งที่กลั่น จุดตัดหัวท้าย ชนิดถัง) จะเขียนว่าไม่เปิดเผย ไม่เติมให้เต็ม",
+  "coverage_note": "ชุดนี้เป็นแบตช์แรกของหมวดโอเดอวี: 14 ขวด/สไตล์ เน้นฝรั่งเศส-เยอรมันที่บาร์ไทยมีโอกาสเจอ และมีมาร์ก 1 ขวดเพื่อให้เห็นกลุ่มกากองุ่น ยังไม่ได้ใส่: Gölles Marille, Ziegler Williams, Purkhart Williams, Reisetbauer Marille, Panyolai pálinka, Badel Šljivovica — จะตามในแบตช์ถัดไปของหมวดนี้",
+  "cocktails_file": "EauDeVie_Cocktails_TH.json"
+ },
+ "category_basics": {
+  "what_it_is": "โอเดอวีคือเหล้าที่กลั่นจากผลไม้ที่ไม่ใช่องุ่น (หรือจากกากองุ่นในกรณี marc) คำว่า eau-de-vie แปลว่า 'น้ำแห่งชีวิต' เป็นคำฝรั่งเศส ใช้เรียกเหล้าผลไม้ที่ใส ไม่ผ่านถังไม้ และ โดยทั่วไป 40-45% โดยทั่วไปคือการเอาผลไม้ไปหมักให้เป็นไวน์ผลไม้ก่อน แล้วกลั่นสองรอบในหม้อทองแดง ตัดหัวตัดท้าย เก็บแต่น้ำกลาง จากนั้นลดดีกรีด้วยน้ำ",
+  "production_overview": [
+   "ผลไม้สุก (หรือสุกเกิน) ถูกบดทั้งลูก ทั้งเมล็ดหรือไม่ทั้งเมล็ด แล้วหมักด้วยยีสต์ 2-6 สัปดาห์ จนได้ไวน์ผลไม้ดีกรีต่ำ",
+   "กลั่นในหม้อทองแดง (alambic) สองครั้ง ครั้งแรกได้ดีกรีราว 25-30% ครั้งที่สองแยกหัว (méthanol, อะซีโตน) และท้าย (น้ำมันหนัก) ทิ้ง เก็บแต่น้ำกลาง",
+   " distillation ต้องต่ำกว่า 86% vol. ตามกฎหมาย EU เพื่อให้กลิ่นและรสยังมาจากผลไม้จริง ไม่ใช่แอลกอฮอล์กลาง",
+   "ไม่บ่มในถังไม้ (หรือบ่มในถังสเตนเลสเพื่อให้กลิ่นนิ่ง) เพราะกลิ่นไม้จะกลบกลิ่นผลไม้ จากนั้นลดดีกรีด้วยน้ำจนถึง 40-45%",
+   "ผลไม้เปลือกนุ่มที่น้ำตาลน้อย (ราสเบอร์รี่ สตรอว์เบอร์รี่) หมักเองไม่พอจึงใช้วิธี macerate ในแอลกอฮอล์กลางก่อนแล้วกลั่น เรียกว่า Geist"
+  ],
+  "history_overview": "การกลั่นผลไม้เกิดขึ้นในยุโรปกลางราวศตวรรษที่ 16-18 ในฐานะวิธีเก็บผลไม้ไว้ข้ามปี ครอบครัวชาวสวนใน Alsace, Black Forest และเทือกเขาแอลป์กลั่นเองในโรงกลั่นเล็กประจำหมู่บ้าน ระบบ 'Brenngerechtigkeit' ของเยอรมันให้สิทธิ์ชาวสวนกลั่นได้เอง จึงมีโรงกลั่นครอบครัวจำนวนมากที่ยังทำอยู่ถึงวันนี้ ฝรั่งเศสยกให้เป็นสินค้าควบคุมชื่อ (AOC) ตั้งแต่กลางศตวรรษที่ 20 เช่น Marc de Bourgogne และ Fine de Bourgogne (1946)",
+  "thai_market": "ในบาร์ไทย โอเดอวีไม่ใช่ขวดที่ขายเป็นแก้ว แต่เป็นขวดที่หยิบมาใช้ตอนอยากได้กลิ่นผลไม้จริงในค็อกเทล หรือเสิร์ฟปิดท้ายอาหารฝรั่งเศส Massenez มีตัวแทนในไทย (พบสินค้า Massenez ขายที่ thebottlesbkk.com) แต่ตัว eau de vie แต่ละรุ่นไม่ยืนยันว่ามีสต็อก"
+ },
+ "legal_key": {
+  "eu_fruit_spirit": "EU Regulation 2019/787 Annex I ประเภท 'Fruit spirit': กลั่นจากผลไม้สดเนื้อนุ่ม (รวมกล้วย) หรือมัสต์ของผลไม้/เบอร์รี่/ผัก ที่หมักแล้วเท่านั้น ทุกครั้งที่กลั่นต้องต่ำกว่า 86% vol. ต้องมี volatile substances อย่างน้อย 200 กรัมต่อเฮกโตลิตรแอลกอฮอล์ 100% และแอลกอฮอล์ขั้นต่ำ 37.5%",
+  "eu_maceration_spirit": "'Spirit (ตามด้วยชื่อผลไม้/เบอร์รี่/ถั่ว)' คือการ macerate วัตถุดิบใน ethyl alcohol ของการเกษตรแล้วกลั่น ขั้นต่ำ 37.5% — ใช้กับผลไม้ที่หมักเองไม่ไหว",
+  "eu_geist": "'Geist (ตามด้วยชื่อผลไม้หรือวัตถุดิบ)' คือ macerate ผลไม้สดที่ยังไม่หมัก (หรือสมุนไพร ดอกไม้ เห็ด) ใน ethyl alcohol แล้วกลั่นที่ต่ำกว่า 86% vol. ขั้นต่ำ 37.5% — Himbeergeist คือตัวอย่างตรงตัว และ Schwarzwälder Himbeergeist มี PGI",
+  "eu_grape_marc": "'Grape marc spirit / grape marc': กลั่นจากกากองุ่นที่หมักแล้ว ทุกครั้งต่ำกว่า 86% vol. การกลั่นครั้งแรกต้องมีกากอยู่ด้วย ขั้นต่ำ 37.5% ไม่เติมแอลกอฮอล์ ไม่ปรุงกลิ่น",
+  "eu_fruit_marc": "'Fruit marc spirit': กลั่นจากกากผลไม้อื่นที่ไม่ใช่องุ่น กลั่นครั้งแรกกับกาก ขั้นต่ำ 37.5% (ในเยอรมันเรียกว่า Trester)",
+  "eu_wine_spirit": "'Wine spirit': กลั่นจากไวน์ ขั้นต่ำ 37.5% ห้ามเติมแอลกอฮอล์ ห้ามปรุงกลิ่น — Fine de Bourgogne คือไวน์กลั่นที่บ่มในถังไม้ ซึ่งต่างจาก marc ที่กลั่นจากกาก",
+  "stone_fruit_legal": "ผลไม้เมล็ดแข็ง (เชอร์รี่ พลัม แอปริคอท) มี amygdalin ในเมล็ด ซึ่งแตกตัวเป็นไฮโดรเจนไซยาไนด์ กฎหมาย EU จำกัดกรดไฮโดรไซยานิกใน fruit spirit ที่ไม่เกิน 7 กรัมต่อเฮกโตลิตรแอลกอฮอล์ 100% และห้ามบดเมล็ด (ถ้าใส่เมล็ดต้องทั้งลูก)",
+  "naming_note": "คำว่า 'eau-de-vie' เป็นการใช้ของฝรั่งเศส ไม่ใช่ชื่อประเภทในกฎหมาย EU ซึ่งเรียกประเภทนี้ว่า fruit spirit บนฉลากฝรั่งเศสมักเขียน Eau-de-vie de poire / de framboise / de kirsch",
+  "palinka_note": "Pálinka เป็นสิ่งบ่งชี้ทางภูมิศาสตร์ของฮังการี: กลั่นจากผลไม้ที่ปลูกในฮังการี ไม่เติมน้ำตาลและไม่เจือจางหลังกลั่น และ กฎเฉพาะของฮังการี",
+  "slivovica_note": "Šljivovica / slivovitz / slivovica เป็นชื่อท้องถิ่นของ plum brandy ในคาบสมุทรบอลข่าน ไม่มีกฎหมาย EU กำหนดชื่อเดียว แต่ละประเทศมีข้อกำหนดของตัวเอง",
+  "pisco_note": "Pisco (เปรู/ชิลี) เป็นเหล้าองุ่นกลั่นที่มี GI ของตัวเอง ไม่ได้อยู่ในประเภท fruit spirit และไม่ได้อยู่ในไฟล์นี้ — ถ้าจะเพิ่มเป็นประเภทใหม่ในแอปควรแยกหน้า"
+ },
+ "styles": [
+  {
+   "id": "fruit-eau-de-vie",
+   "name_th": "โอเดอวีผลไม้ (หมักผลไม้แล้วกลั่น)",
+   "name_en": "Fruit eau-de-vie / Obstbrand",
+   "what_it_is": "ผลไม้สดถูกบด หมักเป็นไวน์ผลไม้ แล้วกลั่นสองครั้งในหม้อทองแดง เก็บแต่น้ำกลาง บรรจุใสไม่บ่มถังไม้ — ลูกแพร์ (Williams/Birne), ราสเบอร์รี่, แอปริคอท (Marille) และผลไม้ผสม (Obstler/Obstwasser) อยู่ในกลุ่มนี้",
+   "law": "EU 2019/787 ประเภท Fruit spirit: หมักและกลั่นจากผลไม้สดเท่านั้น กลั่นทุกครั้งต่ำกว่า 86% vol. มี volatile substances ≥200 g/hl และขั้นต่ำ 37.5% ห้ามแต่งสี",
+   "mechanism": "น้ำตาลในผลไม้ถูกยีสต์เปลี่ยนเป็นแอลกอฮอล์ก่อน แล้วจึงกลั่น กลิ่นจึงมาจากการหมัก ไม่ใช่จากการแช่ กลิ่นผลไม้จะออกมาที่ปลายหางของ distillation จึงต้องตัดหัวตัดท้ายแม่น",
+   "drink_consequence": "กลิ่นผลไม้ชัดและแห้งกว่าเหล้าผลไม้เชื่อม ใช้แทนลิเคียวร์ผลไม้ในค็อกเทลได้เมื่ออยากได้กลิ่นโดยไม่เพิ่มน้ำตาล และใช้เป็น base ของ sour ได้เลย",
+   "tell_in_the_glass": "กลิ่นผลไม้สุกจริงตามด้วยพริกไทยขาวและแอลกอฮอล์สะอาด ปลายแห้ง ไม่หวานค้าง",
+   "brands_in_file": [
+    "massenez-poire-williams",
+    "massenez-framboise-sauvage",
+    "schladerer-williams",
+    "schladerer-obstwasser",
+    "reisetbauer-williams"
+   ],
+   "sources": [
+    {
+     "url": "https://lawplayer.com/eu/article/32019R0787/anx_I",
+     "publisher": "Regulation (EU) 2019/787 Annex I",
+     "supports": "นิยาม Fruit spirit และข้อกำหนดการกลั่น/ดีกรี"
+    }
+   ]
+  },
+  {
+   "id": "kirsch",
+   "name_th": "เคียร์ช (เชอร์รี่)",
+   "name_en": "Kirsch / Kirschwasser",
+   "what_it_is": "โอเดอวีเชอร์รี่ กลิ่นเชอร์รี่สดกับอัลมอนด์จากเมล็ด เป็นเหล้าผลไม้ที่เก่าแก่ที่สุดชนิดหนึ่งของยุโรปกลาง",
+   "law": "อยู่ในประเภท Fruit spirit (ผลไม้เมล็ดแข็ง) จึงติดเพดานกรดไฮโดรไซยานิก 7 g/hl และห้ามบดเมล็ด — Schwarzwälder Kirschwasser มี GI เฉพาะถิ่น Black Forest",
+   "mechanism": "เชอร์รี่พันธุ์เปรี้ยว-หวานเล็ก (guigne, Dollenseppler) หมักทั้งลูกโดยไม่เด็ดก้านนาน 4-5 สัปดาห์ กลั่นในหม้อทองแดง เมล็ดที่ไม่บดให้กลิ่นอัลมอนด์อ่อน ๆ ต้องใช้ผลไม้ราว 18 กิโลกรัมต่อแอลกอฮอล์บริสุทธิ์ 1 ลิตร",
+   "drink_consequence": "แห้งและคมกว่า liqueur เชอร์รี่มาก ใส่ในค็อกเทลแล้วได้กลิ่นเชอร์รี่โดยไม่หวาน ใช้แทน maraschino ไม่ได้เพราะคนละเนื้อกลิ่น",
+   "tell_in_the_glass": "เปลือกเชอร์รี่ กลิ่นอัลมอนด์บาง ๆ และพริกไทยดำ ปลายอุ่น",
+   "brands_in_file": [
+    "massenez-kirsch-vieux",
+    "trimbach-kirsch",
+    "schladerer-kirsch"
+   ],
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/category/809/kirschwasser-cherry-eaux-de-vie",
+     "publisher": "Difford's Guide",
+     "supports": "วิธีทำ kirschwasser และการใส่เมล็ด"
+    }
+   ]
+  },
+  {
+   "id": "stone-plum",
+   "name_th": "กลุ่มพลัม (Quetsch / Mirabelle / Zwetschgen / Šljivovica / Pálinka)",
+   "name_en": "Plum and stone-fruit eau-de-vie",
+   "what_it_is": "โอเดอวีจากผลไม้เมล็ดแข็งตระกูลพลัมและแอปริคอท: quetsch (พลัมม่วงยาว), mirabelle (พลัมเหลืองเล็ก), zwetschgenwasser (เยอรมัน), šljivovica (บอลข่าน), pálinka (ฮังการี)",
+   "law": "Fruit spirit ตามกฎ EU ทุกตัว; pálinka มี GI ฮังการี (ผลไม้ต้องปลูกในฮังการี ไม่เติมน้ำตาล) และห้ามบดเมล็ดเพราะ amygdalin",
+   "mechanism": "ผลไม้สุกจัดหมักทั้งลูก บางถิ่นเติมเมล็ดทั้งลูกจำนวนเล็กน้อยเพื่อกลิ่นอัลมอนด์ กลั่นสองครั้ง ปลายมีกลิ่นอัลมอนด์และมาร์ซิปันจากเมล็ด ถ้าบดเมล็ดจะขมและเสี่ยงกรดไฮโดรไซยานิก",
+   "drink_consequence": "กลิ่นพลัมสุกกับอัลมอนด์ ทำให้ค็อกเทลที่ฐานเป็น plum หรือ apricot มีความลึกโดยไม่ต้องใส่น้ำเชื่อม ใช้แทน liqueur พลัมได้ถ้าลดน้ำตาลในสูตร",
+   "tell_in_the_glass": "พลัมสุก มะเดื่อ อัลมอนด์ และพริกไทย ปลายยาวและแห้ง",
+   "brands_in_file": [
+    "massenez-mirabelle",
+    "massenez-quetsche-prestige",
+    "trimbach-mirabelle",
+    "schladerer-zwetschgenwasser"
+   ],
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/category/365/plum-brandy-and-slivovitz",
+     "publisher": "Difford's Guide",
+     "supports": "วิธีทำ slivovitz และข้อจำกัดเมล็ด"
+    }
+   ]
+  },
+  {
+   "id": "geist",
+   "name_th": "ไกสท์ (แช่ผลไม้ในแอลกอฮอล์แล้วกลั่น)",
+   "name_en": "Geist",
+   "what_it_is": "ผลไม้สดที่ยังไม่หมักถูกแช่ในแอลกอฮอล์กลางแล้วกลั่น — Himbeergeist (ราสเบอร์รี่) คือตัวอย่างที่พบมากที่สุด ใช้กับผลไม้ที่น้ำตาลน้อยจนหมักเองไม่พอ",
+   "law": "EU 2019/787 มีประเภท 'Geist (ตามด้วยชื่อผลไม้)' แยกจาก Fruit spirit: ต้อง macerate ผลไม้สดที่ยังไม่หมักแล้วกลั่นต่ำกว่า 86% vol. ขั้นต่ำ 37.5% และห้ามปรุงกลิ่น",
+   "mechanism": "ราสเบอร์รี่ป่าถูกแช่ในแอลกอฮอล์กลางหลายสัปดาห์ให้สีและกลิ่นออกมา แล้วกลั่น กลิ่นจึงสดและคมกว่าผลไม้หมัก เพราะไม่ผ่านการหมักที่มีกลิ่นรอง",
+   "drink_consequence": "กลิ่นผลไม้คมชัดแต่เนื้อบางกว่า eau de vie ที่หมักเอง เหมาะกับค็อกเทลที่ต้องการกลิ่นผลไม้สด ๆ และไม่ต้องการแทนที่ base spirit ทั้งแก้ว",
+   "tell_in_the_glass": "ราสเบอร์รี่สดและแยม ตามด้วยกลิ่นเขียวและพริกไทย ปลายสะอาด",
+   "brands_in_file": [
+    "schladerer-himbeergeist"
+   ],
+   "sources": [
+    {
+     "url": "https://lawplayer.com/eu/article/32019R0787/anx_I",
+     "publisher": "Regulation (EU) 2019/787 Annex I",
+     "supports": "นิยาม Geist และขั้นต่ำ 37.5%"
+    }
+   ]
+  },
+  {
+   "id": "marc",
+   "name_th": "มาร์ก (กากองุ่นกลั่น)",
+   "name_en": "Marc / grape marc spirit",
+   "what_it_is": "กลั่นจากกากองุ่น (เปลือก เมล็ด ก้าน) ที่หมักแล้วหลังคั้นไวน์ — ของฝรั่งเศสเรียกว่า marc, ของอิตาลีคือ grappa, ของกรีซคือ tsipouro",
+   "law": "EU 2019/787 ประเภท Grape marc spirit: กลั่นจากกากที่หมักแล้ว กลั่นทุกครั้งต่ำกว่า 86% vol. ครั้งแรกต้องมีกากอยู่ด้วย ขั้นต่ำ 37.5% ห้ามเติมแอลกอฮอล์ ห้ามปรุงกลิ่น — Marc de Bourgogne เป็น AOC ตั้งแต่ปี 1943 และ Marc Champenois มี IG",
+   "mechanism": "กากยังมีแอลกอฮอล์และน้ำมันหอมจากเปลือกอยู่ กลั่นทันทีหรือหมักต่อสั้น ๆ ก่อนกลั่น กลิ่นจึงเป็นองุ่นแห้ง เปลือกและเมล็ด หนักกว่า fruit spirit มาก",
+   "drink_consequence": "ใช้เป็นฐานของ digestif หรือผสมกับ crème de cassis แบบเบอร์กันดี (marc 1 ส่วน ต่อ cassis 4 ส่วน) ให้ค็อกเทลที่มีแทนนินและความขมจากเมล็ด",
+   "tell_in_the_glass": "ใบซิการ์ ไม้ วานิลลา (ถ้าบ่มถัง) และพริกไทย ปลายยาวและอบอุ่น",
+   "brands_in_file": [],
+   "sources": [
+    {
+     "url": "https://lawplayer.com/eu/article/32019R0787/anx_I",
+     "publisher": "Regulation (EU) 2019/787 Annex I",
+     "supports": "นิยาม grape marc spirit"
+    },
+    {
+     "url": "https://www.inao.gouv.fr/produit/fine-de-bourgogne-24569",
+     "publisher": "INAO",
+     "supports": "Fine de Bourgogne AOC 1946 และความต่างจาก marc"
+    }
+   ]
+  },
+  {
+   "id": "fine",
+   "name_th": "ฟีน (ไวน์กลั่นบ่มถัง)",
+   "name_en": "Fine / wine spirit",
+   "what_it_is": "ไวน์กลั่น (ไม่ใช่กาก) แล้วบ่มในถังไม้ — Fine de Bourgogne คือ AOC ที่กลั่นจากไวน์ Bourgogne และต้องบ่มใต้ถังไม้",
+   "law": "EU 2019/787 ประเภท Wine spirit: กลั่นจากไวน์ ขั้นต่ำ 37.5% ห้ามเติมแอลกอฮอล์ ห้ามปรุงกลิ่น — Fine de Bourgogne ได้ AOC ตั้งแต่ปี 1946 และต้องผลิต กลั่น และบ่มในพื้นที่เดียวกัน",
+   "mechanism": "ไวน์กลั่นแล้วบ่มถังไม้ทำให้ได้สีอำพันและกลิ่นวานิลลา/รมควันเบา ๆ ซึ่ง fruit spirit ไม่มี เพราะ fruit spirit ตั้งใจไม่บ่มถัง",
+   "drink_consequence": "ดื่มเดี่ยวเป็น digestif หรือผสม crème de cassis เป็น apéritif — ไม่ใช่ของที่ใช้ในค็อกเทลที่มีส่วนผสมเยอะ",
+   "tell_in_the_glass": "เหลืองอำพัน หวานอ่อนและรมควันบาง ๆ นุ่มกว่า marc",
+   "brands_in_file": [],
+   "sources": [
+    {
+     "url": "https://www.inao.gouv.fr/produit/fine-de-bourgogne-24569",
+     "publisher": "INAO",
+     "supports": "นิยาม AOC Fine de Bourgogne"
+    }
+   ]
+  }
+ ],
+ "category_selection_guide": {
+  "how_to_build_a_bar_shelf": [
+   "เริ่มจาก 1 ขวดที่ใช้บ่อยที่สุดในบาร์ของคุณ: ถ้าทำค็อกเทลผลไม้และ sour บ่อย ให้เริ่มที่ Poire Williams หรือ Marille เพราะกลิ่นชัดและใช้แทนกันได้ในหลายสูตร",
+   "เพิ่ม 1 ขวด kirsch เพราะเป็นกลิ่นที่ไม่มีทางแทนด้วยลิเคียวร์ (แห้งกว่า maraschino มาก) และเป็นส่วนผสมของขนมและค็อกเทลคลาสสิกฝรั่งเศส",
+   "เพิ่ม 1 ขวดกลุ่มพลัม (quetsch หรือ mirabelle) เมื่อเมนูมี drink ที่ต้องกลิ่นพลัมจริง ไม่ใช่แค่ syrup",
+   "เพิ่ม marc 1 ขวดถ้าบาร์เสิร์ฟ digestif หรืออาหารฝรั่งเศส เพราะ marc ใช้ทั้งดื่มเดี่ยวและผสม cassis",
+   "ขวด Geist (Himbeergeist) ซื้อเมื่อมีที่ว่างและมีเมนูราสเบอร์รี่: กลิ่นดีแต่ใช้งานแคบกว่าตัวอื่น"
+  ],
+  "label_checks": [
+   "ดีกรี: ขั้นต่ำตามกฎหมาย 37.5% แต่ของที่ดื่มเดี่ยวส่วนใหญ่อยู่ 40-45% ถ้าเห็น 35% มักเป็นของที่เจือจางมาแล้ว",
+   "คำบนฉลาก: 'Eau-de-vie de fruit' / 'Obstbrand' = หมักผลไม้แล้วกลั่น; 'Geist' หรือ '-geist' = แช่ในแอลกอฮอล์แล้วกลั่น; 'Marc' = กากองุ่น",
+   "ระบุพันธุ์ผลไม้: Williams, Marille, Zwetschgen, Quetsche — ถ้าเขียนแค่ 'fruit brandy' มักเป็นของผสมและกลิ่นจะกว้างแต่ไม่ลึก",
+   "คำว่า 'Vieux' หรือ 'Alte' แปลว่าบ่มในถังไม้ ซึ่งจะเปลี่ยนสีเป็นอำพันและเพิ่มวานิลลา — fruit spirit ที่ดีส่วนใหญ่ตั้งใจไม่บ่ม",
+   "ดูปีหรือล็อต: ผลไม้แต่ละปีต่างกัน โรงกลั่นเล็กที่ระบุปีหรือล็อตคือคนที่กล้าส่งของจริงให้ตรวจ"
+  ],
+  "good_vs_mediocre": [
+   "ดี: กลิ่นผลไม้สุกจริงตามด้วยพริกไทยขาว และปลายแห้งสะอาด ไม่มีกลิ่นแอลกอฮอล์ดิบ",
+   "ธรรมดา: กลิ่นผลไม้เหมือนน้ำหอมหรือลูกอม ไม่มีกลิ่นเปลือก/เมล็ด และปลายสั้น",
+   "ดี: กลิ่นอัลมอนด์บาง ๆ จากเมล็ดในผลไม้เมล็ดแข็ง — ถ้าไม่มีเลยอาจใช้ผลไม้คุณภาพต่ำหรือตัดหัวท้ายขาด",
+   "แย่: กลิ่นฉุนแอลกอฮอล์นำหน้าและคันจมูก เป็นอาการของจุดตัดหัวท้ายไม่ดี ไม่ใช่เพราะดีกรีสูง"
+  ],
+  "misconceptions": [
+   "'โอเดอวีคือบรั่นดี' — บรั่นดีคือเหล้าองุ่นกลั่น โอเดอวีคือผลไม้ที่ไม่ใช่องุ่น (ยกเว้น marc ที่มาจากกากองุ่น)",
+   "'ยิ่งดีกรีสูงยิ่งดี' — ดีกรีที่สูงเกินไปจะกลบกลิ่นผลไม้ ส่วนใหญ่ 40-43% คือช่วงที่กลิ่นกับเนื้อสมดุล",
+   "'Geist กับ eau de vie เหมือนกัน' — Geist แช่ผลไม้ดิบในแอลกอฮอล์แล้วกลั่น ส่วน eau de vie หมักผลไม้ก่อน กลิ่นต่างกันชัด",
+   "'Marc กับ grappa คือของเดียวกัน' — วิธีทำเดียวกัน แต่ชื่อและกฎหมายคนละประเทศ Marc de Bourgogne เป็น AOC",
+   "'ผลไม้ยิ่งเยอะยิ่งเข้มข้น' — จำนวนกิโลกรัมต่อลิตรบอกความเข้มข้นของวัตถุดิบ แต่คุณภาพการตัดหัวท้ายสำคัญกว่า",
+   "'โอเดอวีเสิร์ฟเย็นจัด' — ความเย็นจัดกลบกลิ่น ควรเสิร์ฟ 16-20°C ในแก้ว tulip หรือ copita"
+  ],
+  "thai_bar_note": "ในบาร์ไทย โอเดอวีเป็นขวดที่ลูกค้าไม่ค่อยสั่งเอง แต่เป็นเครื่องมือของบาร์เทนเดอร์: 2-3 หยดในค็อกเทลผลไม้ทำให้กลิ่นผลไม้ชัดขึ้นโดยไม่เพิ่มความหวาน และการเสิร์ฟเป็น digestif พร้อมอธิบายว่ามาจากผลไม้อะไร ทำให้ขวดที่ดูเงียบขายได้"
+ },
+ "brands": [
+  {
+   "id": "massenez-poire-williams",
+   "name_th": "มาเซอแนซ์ ปัวร์ วิลเลียมส์ (VRP)",
+   "name_en": "G.E. Massenez Poire Williams VRP",
+   "abv": "40%",
+   "abv_note": "40% ตามฉลากชุด VRP",
+   "country": "ฝรั่งเศส",
+   "region": "Villé แคว้นอาลซัส",
+   "base_material": "ลูกแพร์ Williams 100% ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "โอเดอวีผลไม้",
+   "style_key": "fruit-eau-de-vie",
+   "what_makes_it_different": "ใช้ลูกแพร์ถึง 14 กิโลกรัมต่อขวด ทำให้กลิ่นแพร์สุกหนากว่าคู่แข่งในระดับเดียวกัน และเป็นสูตรที่ตั้งไว้ตั้งแต่ปี 1913 ไม่ได้ปรับตามแฟชั่น",
+   "production": {
+    "method": "บดลูกแพร์ทั้งลูก หมักจนเป็นไวน์แพร์ แล้วกลั่นในหม้อทองแดงแบบอาลซัส ตัดหัวตัดท้าย เก็บแต่น้ำกลาง",
+    "ageing": "ไม่บ่มถังไม้ (Unaged)",
+    "defining_step": "ปริมาณผลไม้ 14 กก. ต่อขวด และสูตร VRP (Vieille Réserve Personnelle Sélectionnée) ที่ยูจีน มาเซอแนซ์ ตั้งไว้ปี 1913"
+   },
+   "tasting": {
+    "nose": "กลิ่นแพร์สุกทั้งเปลือกและเนื้อ ชัดและฉุน ตามด้วยพริกไทยขาวบาง ๆ",
+    "palate": "เนื้อแพร์สุกงอมเกือบมัน เคลือบปาก ตามด้วยพริกไทยดำที่ทำให้สด สะอาดมาก",
+    "finish": "ยาว เปลือกแพร์ค้างและพริกไทยอ่อน ๆ",
+    "overall": "โอเดอวีแพร์แบบฝรั่งเศสดั้งเดิมที่สะอาดมาก กลิ่นแพร์ชัดเต็มปาก"
+   },
+   "bartender_use": {
+    "role": "ขวดกลิ่นแพร์สำหรับค็อกเทลผลไม้และ digestif",
+    "classic_drinks": [
+     "Poire Sour",
+     "Pear Martini (ดัดแปลง)",
+     "Bellini แพร์"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรงกว่า เช่น สโมกี้หรือสมุนไพรเข้ม เพราะจะกลบแพร์จนหาย"
+    ],
+    "thai_bar_note": "เสิร์ฟเป็น digestif แก้วเล็กอธิบายว่าใช้แพร์ 14 กก. ต่อขวด เป็นเรื่องที่ลูกค้าจำได้"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "แพร์",
+      "เลมอน"
+     ],
+     "spices": [
+      "พริกไทยขาว"
+     ],
+     "other_spirits": [
+      "วอดก้า",
+      "ดรายเวอร์มุธ"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "แอปเปิ้ลเขียว"
+     ],
+     "botanicals_herbs": [
+      "โรสแมรี่",
+      "วานิลลา"
+     ],
+     "spices": [
+      "อบเชย"
+     ]
+    },
+    "avoid": [
+     "ครีม",
+     "ช็อกโกแลตหนัก"
+    ],
+    "note": "กลิ่นแพร์และพริกไทยมาจาก tasting note ที่อ้างอิง ส่วนคู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันตัว eau de vie ในไทย พบสินค้า Massenez (ลิเคียวร์) ขายที่ thebottlesbkk.com จึงมีโอกาสที่ตัวแทนจะสั่งได้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie",
+     "publisher": "Difford's Guide",
+     "supports": "ดีกรี 14 กก. ต่อขวด ปี 1913 และ tasting note"
+    },
+    {
+     "url": "https://www.diffordsguide.com/producers/1549/ge-massenez-distillery",
+     "publisher": "Difford's Guide (producer page)",
+     "supports": "โรงกลั่นตั้งปี 1870 ที่ Villé"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ฌ็อง-บาติสต์ มาเซอแนซ์ เริ่มกลั่นที่บ้านใน Urbeis ต่อมาครอบครัวย้ายมาที่ Villé",
+    "year": "โรงกลั่น 1870; สูตร VRP 1913",
+    "place": "Villé แคว้นอาลซัส",
+    "why": "ครอบครัวชาวสวนในอาลซัสกลั่นผลไม้ leftover จากสวนของตัวเอง สูตร VRP คือสูตรที่ยูจีน มาเซอแนซ์ คัดไว้เองและยังใช้จนถึงวันนี้",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie",
+     "https://www.diffordsguide.com/producers/1549/ge-massenez-distillery"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดง (ไม่ระบุขนาด)",
+    "distillations": "ไม่เปิดเผยจำนวนครั้ง",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "ลูกแพร์ Williams สุก 14 กก. ต่อขวด",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักผลไม้ก่อนกลั่น (ไม่ระบุระยะเวลาและอุณหภูมิ)",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "40%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เปลือกแพร์สุก",
+    "aroma_mid": "เนื้อแพร์งอม",
+    "aroma_late": "พริกไทยขาวบาง ๆ",
+    "texture_body": "กลาง ค่อนข้างมัน",
+    "sweetness": "ต่ำ-กลาง (ความหวานอ่านที่กลิ่น ไม่ใช่น้ำตาล)",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก note เดียวกัน ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "schladerer-williams",
+     "shared": "ทั้งคู่เป็นโอเดอวีแพร์ Williams ไม่บ่มถัง",
+     "different": "มาเซอแนซ์หวานกลิ่นกว่าและเนื้อมันกว่า Schladerer ซึ่งแห้งและมี tannin ไม้บาง ๆ",
+     "substitute": "แทนกันได้ในค็อกเทล แต่ไม่ใช่ในแก้ว digestif",
+     "note": ""
+    },
+    {
+     "vs": "reisetbauer-williams",
+     "shared": "วัตถุดิบพันธุ์เดียวกัน",
+     "different": "Reisetbauer กลิ่นสะอาดและคมกว่าจากการกลั่นสองครั้งในหม้อ Christian Carl และพักในสเตนเลส 3 ปี",
+     "substitute": "Reisetbauer แพงกว่า ใช้เมื่ออยากได้ความสะอาดเป็นหลัก",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Poire Sour",
+     "ratio": "โอเดอวีแพร์ 50 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล. ไข่ขาว 15 มล. เชคแห้งแล้วเชคเย็น",
+     "method": "Shake",
+     "why": "กลิ่นแพร์มีเนื้ออยู่แล้ว จึงใช้น้ำเชื่อมน้อย",
+     "beginner_mistake": "ใส่น้ำเชื่อมตามสูตรวิสกี้ sour ทำให้หวานกลบแพร์",
+     "source": "practice"
+    },
+    {
+     "name": "Pear & Tonic",
+     "ratio": "โอเดอวีแพร์ 50 มล. โทนิก 120 มล. แพร์สไลด์ 1 ชิ้น",
+     "method": "Build",
+     "why": "กลิ่นแพร์กับความขมของโทนิกเข้ากันโดยไม่ต้องเติมอะไร",
+     "beginner_mistake": "ใช้โทนิกหวานจัด",
+     "source": "practice"
+    },
+    {
+     "name": "Williams Martini",
+     "ratio": "โอเดอวีแพร์ 50 มล. ดรายเวอร์มุธ 15 มล. ออเรนจ์บิทเทอร์ 1 dash คนเย็น",
+     "method": "Stir",
+     "why": "เป็น Martini ที่กลิ่นผลไม้ชัด เหมาะเปิดมื้อ",
+     "beginner_mistake": "คนนานเกินจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Poire Sour",
+     "ratio": "50/20/10 + ไข่ขาว",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ลดน้ำเชื่อมเหลือ 10 มล. เพราะกลิ่นแพร์หวานอยู่แล้ว",
+     "source": "practice"
+    },
+    {
+     "name": "Pear & Tonic",
+     "ratio": "50 มล. + โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล. คือกำลังดี ถ้าเพิ่มเป็น 60 มล. จะกลบโทนิก",
+     "source": "practice"
+    },
+    {
+     "name": "Williams Martini",
+     "ratio": "50 มล. + ดรายเวอร์มุธ 15 มล.",
+     "method": "Stir",
+     "glass": "Coupe แช่เย็น",
+     "adjustment": "เวอร์มุธ 15 มล. ไม่ใช่ 10 เพราะโอเดอวีไม่มี juniper ให้ยึด",
+     "source": "practice"
+    },
+    {
+     "name": "Pear Ginger Highball",
+     "ratio": "45 มล. + จินเจอร์เบียร์ 100 มล. + เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "เติมเลมอน 10 มล. เพื่อตัดความหวานของจินเจอร์เบียร์",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ของหวานผลไม้",
+     "บลูชีส"
+    ],
+    "avoid": [
+     "สเต็กหนัก",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "VRP",
+     "meaning": "Vieille Réserve Personnelle Sélectionnée — ชื่อชุดสูตรที่ยูจีน มาเซอแนซ์ คัดเลือกเอง",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie"
+    },
+    {
+     "term": "Poire Williams",
+     "meaning": "ชื่อพันธุ์ลูกแพร์ที่ใช้ (Williams = Bartlett) ไม่ใช่ชื่อแบรนด์",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Poire Williams VRP",
+     "abv": "40%",
+     "age": "ไม่บ่ม",
+     "production_difference": "สูตร VRP",
+     "taste_difference": "แพร์สุกหนา พริกไทยขาว",
+     "when_to_use": "digestif, sour",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1870",
+     "event": "ฌ็อง-บาติสต์ มาเซอแนซ์ ตั้งโรงกลั่นที่ Villé",
+     "source": "https://www.diffordsguide.com/producers/1549/ge-massenez-distillery"
+    },
+    {
+     "year": "1913",
+     "event": "ยูจีน มาเซอแนซ์ ตั้งสูตร VRP",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie"
+    },
+    {
+     "year": "วันนี้",
+     "event": "ยังผลิตในอาลซัสและส่งออกหลายประเทศ",
+     "source": "https://www.diffordsguide.com/producers/1549/ge-massenez-distillery"
+    }
+   ],
+   "guest_script": {
+    "thai": "ปัวร์ วิลเลียมส์ ของมาเซอแนซ์ครับ กลั่นจากลูกแพร์วิลเลียมส์ 14 กิโลกรัมต่อขวด กลิ่นแพร์สุกชัด ปลายมีพริกไทยขาวนิด ๆ ไม่หวานครับ",
+    "phonetic": "Poire Williams: pwua wi-leeam",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% และคำ VRP บนฉลาก",
+     "ระบุ Poire Williams ชัด ไม่ใช่แค่ fruit brandy",
+     "ขวดทรงสูงบางคือชุด VRP มาตรฐาน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: กลิ่นแพร์สุกทั้งเปลือกและเนื้อ ปลายแห้ง",
+     "ธรรมดา: กลิ่นเหมือนลูกอมแพร์และปลายสั้น"
+    ],
+    "misconceptions": [
+     "'แพร์ยิ่งหวานยิ่งดี' — โอเดอวีที่ดีปลายแห้ง",
+     "'ใช้แทนลิเคียวร์แพร์ได้' — แห้งกว่ามาก ต้องเพิ่มน้ำตาลถ้าทำของหวาน"
+    ],
+    "bar_value": "ขวดกลิ่นแพร์ที่ใช้ได้ทั้ง digestif และ sour คุ้มหนึ่งขวด"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนเป็นแนวปฏิบัติ ส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5378/g-e-massenez-poire-williams-eau-de-vie",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้ แอปใช้การ์ดอักษรย่อ"
+   },
+   "hay": "massenez poire williams eau de vie pear alsace france 40% แพร์ ลูกแพร์ โอเดอวี"
+  },
+  {
+   "id": "massenez-framboise-sauvage",
+   "name_th": "มาเซอแนซ์ ฟร็องบวซ โซวาฌ",
+   "name_en": "G.E. Massenez Framboise Sauvage VRP",
+   "abv": "40%",
+   "abv_note": "40% ตามฉลากชุด VRP",
+   "country": "ฝรั่งเศส",
+   "region": "Villé แคว้นอาลซัส",
+   "base_material": "ราสเบอร์รี่ป่า (framboise sauvage) ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "โอเดอวีผลไม้",
+   "style_key": "fruit-eau-de-vie",
+   "what_makes_it_different": "ใช้ราสเบอร์รี่ป่าแทนราสเบอร์รี่ปลูก กลิ่นจึงเข้มและมีโน้ตหนังกับน้ำมันลินสีดที่ผลไม้สวนไม่มี และอยู่ในชุดสูตรปี 1913 เดียวกับปัวร์",
+   "production": {
+    "method": "บดผลไม้ หมักเป็นไวน์ราสเบอร์รี่แล้วกลั่นในหม้อทองแดง ตัดหัวตัดท้าย เก็บแต่น้ำกลาง",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "ผลไม้ป่าและสูตร VRP ปี 1913"
+   },
+   "tasting": {
+    "nose": "แยมราสเบอร์รี่กับราสเบอร์รี่สด ตามด้วยกลิ่นน้ำมันลินสีดและหนังอ่อน ๆ",
+    "palate": "แยมราสเบอร์รี่ ราสเบอร์รี่สด และโน้ตบลูเบอร์รี่ เครื่องเทศพริกไทยขาวเบา ๆ สะอาดมาก",
+    "finish": "ยาว แยมราสเบอร์รี่ เปลือกบลูเบอร์รี่ และพริกไทยดำอ่อน",
+    "overall": "โอเดอวีราสเบอร์รี่ป่าที่สะอาด กลิ่นผลไม้มาจากผลจริง ไม่ใช่กลิ่นสังเคราะห์"
+   },
+   "bartender_use": {
+    "role": "ขวดกลิ่นราสเบอร์รี่สำหรับค็อกเทลผลไม้และของหวาน",
+    "classic_drinks": [
+     "Framboise Sour",
+     "Clover Club (ดัดแปลง)",
+     "Raspberry Royale"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่มีลิเคียวร์ราสเบอร์รี่อยู่แล้ว จะซ้ำกลิ่น"
+    ],
+    "thai_bar_note": "ใช้ 10-15 มล. แทนลิเคียวร์ราสเบอร์รี่ใน Clover Club เพื่อลดน้ำตาล"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "ราสเบอร์รี่",
+      "เลมอน"
+     ],
+     "spices": [
+      "พริกไทยขาว"
+     ],
+     "other_spirits": [
+      "จิน",
+      "วอดก้า"
+     ],
+     "mixers": [
+      "โซดา",
+      "สปาร์กลิงไวน์"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "บลูเบอร์รี่"
+     ],
+     "botanicals_herbs": [
+      "สะระแหน่"
+     ],
+     "spices": [
+      "วานิลลา"
+     ]
+    },
+    "avoid": [
+     "ครีมหนัก",
+     "ช็อกโกแลต"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันตัว eau de vie ในไทย พบสินค้า Massenez ขายที่ thebottlesbkk.com"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie",
+     "publisher": "Difford's Guide",
+     "supports": "ดีกรี ชุด VRP และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัวมาเซอแนซ์",
+    "year": "1913 (สูตร VRP); โรงกลั่น 1870",
+    "place": "Villé อาลซัส",
+    "why": "สูตร VRP รวมโอเดอวีผลไม้หลายตัวที่ยูจีน มาเซอแนซ์ คัดเอง รวมถึงราสเบอร์รี่ป่าตัวนี้",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "ไม่เปิดเผย",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "ราสเบอร์รี่ป่า (ไม่ระบุแหล่ง)",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักผลไม้ก่อนกลั่น (ไม่ระบุระยะเวลา)",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "40%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แยมราสเบอร์รี่",
+    "aroma_mid": "ราสเบอร์รี่สด",
+    "aroma_late": "ลินสีดและหนังอ่อน",
+    "texture_body": "กลาง ค่อนข้างนุ่ม",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "schladerer-himbeergeist",
+     "shared": "กลิ่นราสเบอร์รี่ทั้งคู่",
+     "different": "ตัวนี้หมักผลไม้ก่อนกลั่น กลิ่นเป็นแยมและผลสุก ส่วน Himbeergeist แช่ผลดิบในแอลกอฮอล์ กลิ่นสดกว่าและเนื้อบางกว่า",
+     "substitute": "แทนกันได้ถ้าลดน้ำตาลในสูตร",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Framboise Sour",
+     "ratio": "โอเดอวี 50 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล. ไข่ขาว 15 มล.",
+     "method": "Shake",
+     "why": "กลิ่นราสเบอร์รี่มีกรดธรรมชาติอยู่แล้ว",
+     "beginner_mistake": "ใส่น้ำเชื่อมเท่าสูตรปกติจนหวานกลบผลไม้",
+     "source": "practice"
+    },
+    {
+     "name": "Raspberry Royale",
+     "ratio": "โอเดอวี 15 มล. ในฟลูต เติมสปาร์กลิงไวน์ 100 มล.",
+     "method": "Build",
+     "why": "เป็น apéritif ที่กลิ่นผลไม้ชัดและแห้ง",
+     "beginner_mistake": "เทสปาร์กลิงไวน์แรงจนฟองหาย",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Framboise Sour",
+     "ratio": "50/20/10 + ไข่ขาว",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "น้ำเชื่อม 10 มล. ไม่ใช่ 15",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club แบบแห้ง",
+     "ratio": "จิน 40 มล. โอเดอวีราสเบอร์รี่ 15 มล. เลมอน 20 มล. น้ำเชื่อม 5 มล. ไข่ขาว",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ตัดลิเคียวร์ราสเบอร์รี่ออก ใช้น้ำเชื่อมแค่ 5 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Raspberry Highball",
+     "ratio": "โอเดอวี 40 มล. โซดา 120 มล. เลมอน 1 ชิ้น",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 มล. พอ ถ้าเพิ่มจะเป็นน้ำหอม",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ของหวานราสเบอร์รี่",
+     "ชีสขาว"
+    ],
+    "avoid": [
+     "อาหารรสจัด"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Framboise sauvage",
+     "meaning": "ราสเบอร์รี่ป่า ไม่ใช่ราสเบอร์รี่ปลูก",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 5,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Framboise Sauvage VRP",
+     "abv": "40%",
+     "age": "ไม่บ่ม",
+     "production_difference": "สูตร VRP",
+     "taste_difference": "แยมราสเบอร์รี่และลินสีด",
+     "when_to_use": "sour, royale",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1870",
+     "event": "ตั้งโรงกลั่นที่ Villé",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/producers/1549/ge-massenez-distillery"
+    },
+    {
+     "year": "1913",
+     "event": "สูตร VRP",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie"
+    }
+   ],
+   "guest_script": {
+    "thai": "ฟร็องบวซ ของมาเซอแนซ์ครับ กลั่นจากราสเบอร์รี่ป่า กลิ่นแยมราสเบอร์รี่ชัด ปลายมีพริกไทยอ่อน ๆ ครับ",
+    "phonetic": "Framboise: frong-bwaz",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% และคำ VRP",
+     "คำว่า sauvage แปลว่าผลไม้ป่า",
+     "ขวดทรงสูงชุดเดียวกับปัวร์"
+    ],
+    "good_vs_mediocre": [
+     "ดี: กลิ่นแยมกับผลสดชัดทั้งสองชั้น ปลายสะอาด",
+     "ธรรมดา: กลิ่นเหมือนน้ำหวานราสเบอร์รี่"
+    ],
+    "misconceptions": [
+     "'ราสเบอร์รี่ป่ากับปลูกให้ผลเหมือนกัน' — ป่ากลิ่นเข้มและมีโน้ตหนัง"
+    ],
+    "bar_value": "ขวดกลิ่นราสเบอร์รี่ที่ใช้แทนลิเคียวร์เพื่อลดน้ำตาล"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5376/g-e-massenez-framboise-sauvage-eau-de-vie",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "massenez framboise sauvage raspberry eau de vie alsace ราสเบอร์รี่ ฟร็องบวซ"
+  },
+  {
+   "id": "massenez-kirsch-vieux",
+   "name_th": "มาเซอแนซ์ เคียร์ช เวอเยอ",
+   "name_en": "G.E. Massenez Kirsch Vieux",
+   "abv": "40%",
+   "abv_note": "40% ตามฉลาก",
+   "country": "ฝรั่งเศส",
+   "region": "Villé แคว้นอาลซัส",
+   "base_material": "เชอร์รี่ (guigne) ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "เคียร์ช",
+   "style_key": "kirsch",
+   "what_makes_it_different": "ขวดทรง Flûte Distillateur แบบดั้งเดิม และเป็นเคียร์ชที่กลิ่นเชอร์รี่ออกเป็นแยมมากกว่าเคียร์ชเยอรมันที่คมและแห้งกว่า",
+   "production": {
+    "method": "บดเชอร์รี่ทั้งลูก หมักแล้วกลั่นในหม้อทองแดง ตัดหัวตัดท้าย เก็บแต่น้ำกลาง",
+    "ageing": "ไม่บ่มถังไม้ (แม้ชื่อ Vieux)",
+    "defining_step": "ขวดทรงสูงแบบ Flûte Distillateur และสูตรเคียร์ชอาลซัสดั้งเดิม"
+   },
+   "tasting": {
+    "nose": "เชอร์รี่หอมเป็นแยม ตามด้วยอัลมอนด์จากเมล็ดเชอร์รี่",
+    "palate": "เชอร์รี่เข้มแบบไส้โดนัท เนื้อมีน้ำมันเคลือบปากเล็กน้อย พริกไทยดำเบา ๆ",
+    "finish": "เชอร์รี่อ่อน ๆ และพริกไทยดำค้าง มีกลิ่นขนมปังอ่อน ๆ",
+    "overall": "เคียร์ชที่สะอาดและทำดี กลิ่นเชอร์รี่มาจากผลจริงพร้อมอัลมอนด์จากเมล็ด"
+   },
+   "bartender_use": {
+    "role": "ขวดกลิ่นเชอร์รี่แห้งสำหรับค็อกเทลและของหวาน",
+    "classic_drinks": [
+     "Kirsch Sour",
+     "Kirsch Collins",
+     "Black Forest Highball"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่ใช้มาราสคิโนอยู่แล้ว เพราะกลิ่นอัลมอนด์จะซ้ำ"
+    ],
+    "thai_bar_note": "ใช้แทนมาราสคิโนในสูตรที่ไม่อยากได้ความหวาน ต้องลดน้ำตาลในสูตร"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "เชอร์รี่",
+      "เลมอน"
+     ],
+     "spices": [
+      "พริกไทยดำ"
+     ],
+     "other_spirits": [
+      "จิน",
+      "วอดก้า"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "แบล็กเบอร์รี่"
+     ],
+     "botanicals_herbs": [
+      "ลาเวนเดอร์"
+     ],
+     "spices": [
+      "โกโก้"
+     ]
+    },
+    "avoid": [
+     "นม",
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie",
+     "publisher": "Difford's Guide",
+     "supports": "ดีกรี ขวด Flûte Distillateur และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัวมาเซอแนซ์",
+    "year": "1913 (ชุด VRP); โรงกลั่น 1870",
+    "place": "Villé อาลซัส",
+    "why": "เคียร์ชเป็นโอเดอวีที่เก่าแก่ที่สุดของยุโรปกลาง อาลซัสผลิตมาตั้งแต่ศตวรรษที่ 18",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "ไม่เปิดเผย",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "เชอร์รี่ (ไม่ระบุพันธุ์)",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักผลไม้ก่อนกลั่น (ไม่ระบุระยะเวลา)",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "40%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เชอร์รี่แยม",
+    "aroma_mid": "อัลมอนด์จากเมล็ด",
+    "aroma_late": "พริกไทยดำ",
+    "texture_body": "กลาง มีน้ำมันเล็กน้อย",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ-กลาง (จากเมล็ด)",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง-ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "schladerer-kirsch",
+     "shared": "เคียร์ชเชอร์รี่ทั้งคู่",
+     "different": "มาเซอแนซ์กลิ่นแยมหวานกว่า Schladerer ที่แห้งและมีพริกไทยชัดกว่า",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Kirsch Sour",
+     "ratio": "เคียร์ช 50 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "เคียร์ชแห้งพอที่จะรับเลมอนเต็มที่",
+     "beginner_mistake": "ใส่น้ำตาลมากเพราะคิดว่าเชอร์รี่ต้องหวาน",
+     "source": "practice"
+    },
+    {
+     "name": "Kirsch Collins",
+     "ratio": "เคียร์ช 45 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล. โซดา",
+     "method": "Build",
+     "glass": "Collins",
+     "why": "กลิ่นเชอร์รี่ในเครื่องดื่มยาว",
+     "beginner_mistake": "ไม่คนให้เข้ากันก่อนเติมโซดา",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Kirsch Sour",
+     "ratio": "50/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "น้ำเชื่อม 10 มล. ไม่ใช่ 15 เพราะกลิ่นเชอร์รี่อ่านเป็นความหวานอยู่แล้ว",
+     "source": "practice"
+    },
+    {
+     "name": "Black Forest Highball",
+     "ratio": "เคียร์ช 40 มล. โกโก้บิทเทอร์ 2 dash โซดา 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "ใช้โกโก้บิทเทอร์แทนช็อกโกแลตเหลวเพื่อไม่ให้หวาน",
+     "source": "practice"
+    },
+    {
+     "name": "Kirsch Royale",
+     "ratio": "เคียร์ช 15 มล. สปาร์กลิงไวน์ 100 มล.",
+     "method": "Build",
+     "glass": "Flute",
+     "adjustment": "15 มล. พอ เกินกว่านี้จะกลบไวน์",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "เค้กแบล็กฟอเรสต์",
+     "ชีสแก่"
+    ],
+    "avoid": [
+     "ปลาดิบ"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Vieux",
+     "meaning": "โดยปกติแปลว่าบ่มไม้ แต่ในเคียร์ชรุ่นนี้ใช้เป็นชื่อรุ่น ไม่ได้บ่มถัง",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie"
+    },
+    {
+     "term": "Flûte Distillateur",
+     "meaning": "ขวดทรงสูงแบบดั้งเดิมของอาลซัส",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Kirsch Vieux",
+     "abv": "40%",
+     "age": "ไม่บ่ม",
+     "production_difference": "สูตรอาลซัส",
+     "taste_difference": "เชอร์รี่แยมและอัลมอนด์",
+     "when_to_use": "sour, ของหวาน",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1870",
+     "event": "ตั้งโรงกลั่นที่ Villé",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/producers/1549/ge-massenez-distillery"
+    },
+    {
+     "year": "ศตวรรษที่ 18",
+     "event": "เคียร์ชเป็นโอเดอวีผลไม้ที่เก่าแก่ที่สุดของยุโรปกลาง",
+     "source": "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    }
+   ],
+   "guest_script": {
+    "thai": "เคียร์ช ของมาเซอแนซ์ครับ กลั่นจากเชอร์รี่ กลิ่นเชอร์รี่กับอัลมอนด์จากเมล็ด ปลายมีพริกไทยดำ ไม่หวานครับ",
+    "phonetic": "Kirsch: kia-ch",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% และคำ Kirsch ชัด",
+     "คำ Vieux ไม่ได้แปลว่าบ่มถังในรุ่นนี้",
+     "ขวดทรงสูง Flûte Distillateur"
+    ],
+    "good_vs_mediocre": [
+     "ดี: เชอร์รี่และอัลมอนด์ชัด ปลายสะอาด",
+     "ธรรมดา: กลิ่นเหมือนน้ำเชื่อมเชอร์รี่"
+    ],
+    "misconceptions": [
+     "'เคียร์ชคือลิเคียวร์เชอร์รี่' — เป็นโอเดอวีแห้ง ไม่มีน้ำตาล",
+     "'Vieux แปลว่าบ่มถัง' — รุ่นนี้ไม่บ่ม"
+    ],
+    "bar_value": "ขวดกลิ่นเชอร์รี่แห้งที่ทดแทนมาราสคิโนได้ในบางสูตร"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5375/g-e-massenez-kirsch-vieux-eau-de-vie",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "massenez kirsch vieux cherry eau de vie alsace เคียร์ช เชอร์รี่"
+  },
+  {
+   "id": "massenez-mirabelle",
+   "name_th": "มาเซอแนซ์ มิราเบล",
+   "name_en": "G.E. Massenez Mirabelle VRP",
+   "abv": "40%",
+   "abv_note": "40% ตามฉลากชุด VRP",
+   "country": "ฝรั่งเศส",
+   "region": "Villé แคว้นอาลซัส",
+   "base_material": "พลัมเหลืองมิราเบล (mirabelle) ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "กลุ่มพลัม",
+   "style_key": "stone-plum",
+   "what_makes_it_different": "มิราเบลเป็นพลัมเหลืองลูกเล็กที่หอมกว่ารส ตัวนี้จึงกลิ่นดอกและผลไม้มากกว่าพลัมม่วง และมีโน้ตอัลมอนด์จากเมล็ด",
+   "production": {
+    "method": "บดผลไม้ทั้งลูก หมักแล้วกลั่นในหม้อทองแดง ตัดหัวตัดท้าย",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "ใช้มิราเบลทั้งลูกและสูตร VRP ปี 1913"
+   },
+   "tasting": {
+    "nose": "กลิ่นพลัมสุกและผลไม้เขียวคล้ายเฟยจัว มีอะซีโตนบาง ๆ และพริกไทยขาว",
+    "palate": "พลัมชัด มีอัลมอนด์คั่วและเฟยจัว เครื่องเทศพริกไทยขาว",
+    "finish": "พลัมสุกและอัลมอนด์ค้าง แยมพลัมและพริกไทยดำ",
+    "overall": "โอเดอวีพลัมเหลืองที่กลิ่นผลไม้ดี มีอัลมอนด์อ่อน ๆ จากเมล็ด"
+   },
+   "bartender_use": {
+    "role": "ขวดกลิ่นพลัมสำหรับค็อกเทลผลไม้และ digestif",
+    "classic_drinks": [
+     "Mirabelle Sour",
+     "Plum Highball",
+     "Mirabelle Spritz"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่ใส่ลิเคียวร์พลัมอยู่แล้ว"
+    ],
+    "thai_bar_note": "กลิ่นพลัมเหลืองเข้ากับชาไทยและน้ำผึ้งได้ดีกว่าพลัมม่วง"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "พลัม",
+      "เลมอน"
+     ],
+     "spices": [
+      "อบเชย",
+      "พริกไทยขาว"
+     ],
+     "other_spirits": [
+      "จิน",
+      "อาร์มักญัก"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "ลูกพีช"
+     ],
+     "botanicals_herbs": [
+      "ลาเวนเดอร์"
+     ],
+     "spices": [
+      "วานิลลา"
+     ]
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie",
+     "publisher": "Difford's Guide",
+     "supports": "ดีกรี ชุด VRP และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัวมาเซอแนซ์",
+    "year": "1913 (สูตร VRP)",
+    "place": "Villé อาลซัส",
+    "why": "มิราเบลเป็นผลไม้ประจำถิ่นลอแรนและอาลซัสที่กลั่นเป็นโอเดอวีกันมานาน",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "ไม่เปิดเผย",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "พลัมเหลืองมิราเบล",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักผลไม้ก่อนกลั่น (ไม่ระบุระยะเวลา)",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "40%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พลัมสุก",
+    "aroma_mid": "เฟยจัวและผลไม้เขียว",
+    "aroma_late": "อะซีโตนบาง ๆ และพริกไทยขาว",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง-ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-quetsche-prestige",
+     "shared": "โอเดอวีพลัมตระกูลเดียวกัน",
+     "different": "มิราเบลหวานกลิ่นกว่าและดอกกว่า เควตช์เข้มกว่าและอัลมอนด์ชัดกว่าที่ดีกรีสูงกว่า",
+     "substitute": "แทนกันได้ถ้าปรับน้ำตาล",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Mirabelle Sour",
+     "ratio": "โอเดอวี 50 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "กรดเลมอนทำให้กลิ่นพลัมชัดขึ้น",
+     "beginner_mistake": "ใส่น้ำเชื่อมมากจนกลายเป็นน้ำหวานพลัม",
+     "source": "practice"
+    },
+    {
+     "name": "Mirabelle Spritz",
+     "ratio": "โอเดอวี 40 มล. โซดา 60 มล. สปาร์กลิงไวน์ 60 มล.",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "40 มล. พอ ถ้าเพิ่มจะกลบไวน์",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Mirabelle Sour",
+     "ratio": "50/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "น้ำเชื่อม 10 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Plum & Thai Tea Highball",
+     "ratio": "โอเดอวี 40 มล. ชาไทยไม่หวาน 60 มล. โซดา 60 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "ใช้ชาไทยไม่หวานเพื่อไม่ให้ซ้อนความหวาน",
+     "source": "practice"
+    },
+    {
+     "name": "Mirabelle Spritz",
+     "ratio": "40/60/60",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "เพิ่มเลมอน 1 ชิ้นถ้าไวน์หวาน",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ของหวานพลัม",
+     "ตับบด"
+    ],
+    "avoid": [
+     "อาหารทะเลรสอ่อน"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Mirabelle",
+     "meaning": "พลัมเหลืองลูกเล็กของลอแรน กลิ่นหอมกว่ารส",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Mirabelle VRP",
+     "abv": "40%",
+     "age": "ไม่บ่ม",
+     "production_difference": "สูตร VRP",
+     "taste_difference": "พลัมเหลืองและอัลมอนด์",
+     "when_to_use": "sour, spritz",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1870",
+     "event": "ตั้งโรงกลั่นที่ Villé",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/producers/1549/ge-massenez-distillery"
+    },
+    {
+     "year": "1913",
+     "event": "สูตร VRP",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie"
+    }
+   ],
+   "guest_script": {
+    "thai": "มิราเบล ของมาเซอแนซ์ครับ กลั่นจากพลัมเหลืองลูกเล็ก กลิ่นพลัมสุกกับอัลมอนด์อ่อน ๆ ปลายมีพริกไทยครับ",
+    "phonetic": "Mirabelle: mi-ra-bel",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% และ VRP",
+     "คำ Mirabelle ไม่ใช่ Plum เฉย ๆ"
+    ],
+    "good_vs_mediocre": [
+     "ดี: พลัมสุกจริงและอัลมอนด์",
+     "ธรรมดา: กลิ่นเหมือนน้ำพลัม"
+    ],
+    "misconceptions": [
+     "'มิราเบลคือพลัมธรรมดา' — คนละพันธุ์ กลิ่นดอกกว่า"
+    ],
+    "bar_value": "ขวดกลิ่นพลัมเหลืองที่ใช้กับชาและของหวานได้"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5377/g-e-massenez-mirabelle-eau-de-vie",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "massenez mirabelle plum eau de vie alsace มิราเบล พลัม"
+  },
+  {
+   "id": "massenez-quetsche-prestige",
+   "name_th": "มาเซอแนซ์ เควตช์ เพรสทีจ",
+   "name_en": "Massenez Eau-de-Vie de Quetsche Prestige",
+   "abv": "46%",
+   "abv_note": "46% ตามหน้าสินค้าของผู้จัดจำหน่าย",
+   "country": "ฝรั่งเศส",
+   "region": "แคว้นอาลซัส",
+   "base_material": "พลัมเควตช์ (quetsche) ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "กลุ่มพลัม",
+   "style_key": "stone-plum",
+   "what_makes_it_different": "ดีกรี 46% สูงกว่าชุด VRP และเป็นสไตล์อาลซัสแท้ที่เน้นโน้ตอัลมอนด์จากเมล็ดพลัมชัด",
+   "production": {
+    "method": "บดพลัมทั้งลูก หมักแล้วกลั่นแบบอาลซัส",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "ดีกรี 46% และโน้ตอัลมอนด์ที่เป็นเอกลักษณ์ของเควตช์"
+   },
+   "tasting": {
+    "nose": "กลิ่น intense แบบพลัมสุกกับอัลมอนด์จากเมล็ดชัด",
+    "palate": "ไม่เปิดเผยในแหล่งที่ตรวจ",
+    "finish": "ไม่เปิดเผยในแหล่งที่ตรวจ",
+    "overall": "ผู้ผลิตและผู้จัดจำหน่ายระบุเพียงกลิ่นอัลมอนด์ที่ชัด รสและปลายไม่มีการเผยแพร่เป็นทางการ"
+   },
+   "bartender_use": {
+    "role": "ขวดพลัมดีกรีสูงสำหรับค็อกเทลที่ต้องการความเข้ม",
+    "classic_drinks": [
+     "Quetsch Sour",
+     "Plum Old Fashioned",
+     "Quetsch Tonic"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลเบา ๆ ที่กลิ่นพลัมจะกลบทุกอย่าง"
+    ],
+    "thai_bar_note": "46% ทำให้ใช้ปริมาณน้อยกว่า 40% ได้ 10-15% ในสูตรเดิม"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "พลัม",
+      "ส้ม"
+     ],
+     "spices": [
+      "อบเชย",
+      "กานพลู"
+     ],
+     "other_spirits": [
+      "วิสกี้",
+      "คอนยัค"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "แอปเปิ้ล"
+     ],
+     "botanicals_herbs": [
+      "ไทม์"
+     ],
+     "spices": [
+      "พริกไทยดำ"
+     ]
+    },
+    "avoid": [
+     "นม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez",
+     "publisher": "Distilleries Peureux-Massenez",
+     "supports": "ดีกรี 46% และโน้ตอัลมอนด์"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัวมาเซอแนซ์ (ปัจจุบันอยู่ในกลุ่ม Peureux)",
+    "year": "1870",
+    "place": "Villé อาลซัส",
+    "why": "เควตช์เป็นพลัมม่วงยาวที่อาลซัสใช้กลั่นเป็นโอเดอวีประจำถิ่นมานาน",
+    "sources": [
+     "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "ไม่เปิดเผย",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "พลัมเควตช์",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักผลไม้ก่อนกลั่น (ไม่ระบุรายละเอียด)",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "46%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พลัมสุก",
+    "aroma_mid": "อัลมอนด์",
+    "aroma_late": "ไม่เปิดเผย",
+    "texture_body": "ไม่เปิดเผย",
+    "sweetness": "ไม่เปิดเผย",
+    "acidity": "ไม่เปิดเผย",
+    "bitterness": "ไม่เปิดเผย",
+    "astringency": "ไม่เปิดเผย",
+    "finish_length": "ไม่เปิดเผย",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "ผู้ผลิตไม่ได้เผยแพร่ tasting note เต็ม จึงบันทึกเฉพาะสิ่งที่เผยแพร่",
+    "sources": [
+     "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-mirabelle",
+     "shared": "โอเดอวีพลัมตระกูลเดียวกัน",
+     "different": "เควตช์ดีกรี 46% เข้มกว่าและอัลมอนด์ชัดกว่า มิราเบลดอกกว่าและเบากว่า",
+     "substitute": "แทนกันได้ถ้าลดปริมาณลง 10%",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Quetsch Sour",
+     "ratio": "โอเดอวี 45 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ดีกรี 46% รับเลมอนได้เต็มที่",
+     "beginner_mistake": "ใช้ 50 มล. เท่าสูตร 40% แล้วกลบเลมอน",
+     "source": "practice"
+    },
+    {
+     "name": "Plum Old Fashioned",
+     "ratio": "โอเดอวี 50 มล. น้ำเชื่อม 5 มล. บิทเทอร์ 2 dash",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "น้ำเชื่อมแค่ 5 มล. เพราะพลัมให้ความหวานเอง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Quetsch Sour",
+     "ratio": "45/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ลดปริมาณลงจาก 50 เป็น 45 มล. เพราะ 46%",
+     "source": "practice"
+    },
+    {
+     "name": "Quetsch Tonic",
+     "ratio": "40 มล. + โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 มล. เพราะดีกรีสูง",
+     "source": "practice"
+    },
+    {
+     "name": "Plum Old Fashioned",
+     "ratio": "50 มล. + น้ำเชื่อม 5 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "ไม่ใส่ออเรนจ์ เพราะส้มจะกลบพลัม",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "เป็ด",
+     "ชีสแก่"
+    ],
+    "avoid": [
+     "ของหวานเบา"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Quetsche",
+     "meaning": "พลัมม่วงยาวที่ใช้ทำโอเดอวีในอาลซัส",
+     "source": "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Quetsche Prestige",
+     "abv": "46%",
+     "age": "ไม่บ่ม",
+     "production_difference": "สไตล์อาลซัส ดีกรีสูง",
+     "taste_difference": "พลัมและอัลมอนด์",
+     "when_to_use": "sour, old fashioned",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1870",
+     "event": "โรงกลั่น Massenez ที่ Villé",
+     "source": "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez"
+    }
+   ],
+   "guest_script": {
+    "thai": "เควตช์ เพรสทีจ ครับ กลั่นจากพลัมม่วงยาวของอาลซัส 46% กลิ่นพลัมกับอัลมอนด์ชัด ใช้ปริมาณน้อยกว่าตัวอื่นครับ",
+    "phonetic": "Quetsche: kwetch",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "46% ไม่ใช่ 40%",
+     "คำ Quetsche ไม่ใช่ Mirabelle"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อัลมอนด์กับพลัมชัดและปลายสะอาด",
+     "ธรรมดา: กลิ่นพลัมอย่างเดียว"
+    ],
+    "misconceptions": [
+     "'พลัมทุกตัวเหมือนกัน' — เควตช์เข้มและอัลมอนด์ชัดกว่ามิราเบล"
+    ],
+    "bar_value": "ขวดพลัมดีกรีสูงที่ใช้ปริมาณน้อยแต่ได้กลิ่นเต็ม"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.distilleriespeureux.com/eau-de-vie-de-quetsche-prestige-massenez",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "massenez quetsche prestige plum eau de vie 46% เควตช์ พลัม"
+  },
+  {
+   "id": "trimbach-kirsch",
+   "name_th": "ทริมบัค เคียร์ช",
+   "name_en": "Maison Trimbach Kirsch (Vieux Kirsch)",
+   "abv": "45%",
+   "abv_note": "45% ตามหน้าสินค้าผู้จำหน่าย",
+   "country": "ฝรั่งเศส",
+   "region": "Ribeauvillé แคว้นอาลซัส",
+   "base_material": "เชอร์รี่พันธุ์ guigne 100% ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "เคียร์ช",
+   "style_key": "kirsch",
+   "what_makes_it_different": "ใช้เชอร์รี่ guigne จากต้นที่ต่อกิ่งบนเชอร์รี่ป่า หมักนาน 4-5 สัปดาห์โดยคนทุกวัน และไม่บดเมล็ดเลย จึงได้อัลมอนด์อ่อน ๆ โดยไม่ขม",
+   "production": {
+    "method": "เก็บเชอร์รี่โดยไม่เอาก้าน คัดแล้วหมักในถัง 4-5 สัปดาห์ คนทุกวัน อุณหภูมิ 22-25°C แล้วกลั่นในหม้อทองแดงได้ราว 70% ก่อนลดดีกรี",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "ใช้เชอร์รี่ราว 18 กก. ต่อแอลกอฮอล์บริสุทธิ์ 1 ลิตร และไม่บดเมล็ด"
+   },
+   "tasting": {
+    "nose": "เชอร์รี่สุกหอมกับอัลมอนด์จากเมล็ด",
+    "palate": "เชอร์รี่สดและแห้ง เนื้อสะอาด",
+    "finish": "เชอร์รี่ยาวและอุ่น",
+    "overall": "เคียร์ชอาลซัสที่สะอาด กลิ่นเชอร์รี่จริงพร้อมอัลมอนด์จากเมล็ดโดยไม่ขม"
+   },
+   "bartender_use": {
+    "role": "ขวดกลิ่นเชอร์รี่สำหรับค็อกเทลคลาสสิกและของหวาน",
+    "classic_drinks": [
+     "Kirsch Sour",
+     "Kirsch Royale",
+     "Black Forest Sour"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่ใส่มาราสคิโน"
+    ],
+    "thai_bar_note": "45% ทำให้ใช้ 30-40 มล. ก็ได้กลิ่นชัด ประหยัดกว่าตัว 40%"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "เชอร์รี่",
+      "เลมอน"
+     ],
+     "spices": [
+      "อัลมอนด์"
+     ],
+     "other_spirits": [
+      "จิน"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "แบล็กเบอร์รี่"
+     ],
+     "botanicals_herbs": [
+      "ลาเวนเดอร์"
+     ],
+     "spices": [
+      "โกโก้"
+     ]
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie",
+     "publisher": "Claudio Vins (หน้าสินค้า Trimbach)",
+     "supports": "45% พันธุ์ guigne 18 กก. ต่อลิตร และวิธีหมัก 4-5 สัปดาห์"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัวทริมบัค",
+    "year": "1626 (ครอบครัว); รุ่นที่ 12-13 ทำอยู่ในปัจจุบัน",
+    "place": "Ribeauvillé อาลซัส",
+    "why": "ตระกูลทริมบัคทำไวน์และโอเดอวีมาหลายรุ่น เคียร์ชเป็นผลิตภัณฑ์ดั้งเดิมของอาลซัสที่คู่กับไวน์ของที่นี่",
+    "sources": [
+     "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "หม้อกลั่นทองแดง (alambic)",
+    "distillations": "กลั่นได้ราว 70% แล้วลดดีกรี",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "เชอร์รี่ guigne ราว 18 กก. ต่อแอลกอฮอล์บริสุทธิ์ 1 ลิตร",
+    "not_published": [
+     "จุดตัดหัวท้าย",
+     "ยีสต์"
+    ],
+    "sources": [
+     "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักในถัง 4-5 สัปดาห์ คนทุกวัน อุณหภูมิ 22-25°C",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "45%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เชอร์รี่สุก",
+    "aroma_mid": "อัลมอนด์จากเมล็ด",
+    "aroma_late": "แอลกอฮอล์อุ่น",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "ชั้นกลิ่นอ่านจากคำอธิบายผู้จำหน่าย ไม่ใช่ note การชิมเต็มรูปแบบ",
+    "sources": [
+     "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "schladerer-kirsch",
+     "shared": "เคียร์ชเชอร์รี่",
+     "different": "Trimbach ดีกรี 45% และหมักนานกว่า กลิ่นเชอร์รี่สุกกว่า Schladerer ที่ 42% และคมกว่า",
+     "substitute": "แทนกันได้ถ้าปรับปริมาณ",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Kirsch Sour",
+     "ratio": "เคียร์ช 40 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "40 มล. เพราะ 45%",
+     "source": "practice"
+    },
+    {
+     "name": "Kirsch Royale",
+     "ratio": "เคียร์ช 15 มล. สปาร์กลิงไวน์ 100 มล.",
+     "method": "Build",
+     "glass": "Flute",
+     "adjustment": "15 มล. พอ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Kirsch Sour",
+     "ratio": "40/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ลดจาก 50 เป็น 40 มล. เพราะดีกรี 45%",
+     "source": "practice"
+    },
+    {
+     "name": "Black Forest Sour",
+     "ratio": "เคียร์ช 35 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล. โกโก้บิทเทอร์ 2 dash",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "โกโก้บิทเทอร์แทนช็อกโกแลตเหลว",
+     "source": "practice"
+    },
+    {
+     "name": "Kirsch Highball",
+     "ratio": "เคียร์ช 35 มล. โซดา 120 มล. เลมอน 1 ชิ้น",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "35 มล. เพราะกลิ่นเข้ม",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "เค้กเชอร์รี่",
+     "ชีสแก่"
+    ],
+    "avoid": [
+     "ปลา"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Guigne",
+     "meaning": "เชอร์รี่พันธุ์เล็กที่ต่อกิ่งบนเชอร์รี่ป่า ใช้ทำเคียร์ช",
+     "source": "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    },
+    {
+     "term": "Vieux Kirsch",
+     "meaning": "ชื่อรุ่น ไม่ได้แปลว่าบ่มถัง",
+     "source": "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Vieux Kirsch",
+     "abv": "45%",
+     "age": "ไม่บ่ม",
+     "production_difference": "เชอร์รี่ guigne หมัก 4-5 สัปดาห์",
+     "taste_difference": "เชอร์รี่สุกและอัลมอนด์",
+     "when_to_use": "sour, royale",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1626",
+     "event": "ครอบครัวทริมบัคเริ่มทำไวน์ที่ Ribeauvillé",
+     "source": "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    },
+    {
+     "year": "วันนี้",
+     "event": "รุ่นที่ 12-13 ยังทำไวน์และโอเดอวีในครอบครัว",
+     "source": "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie"
+    }
+   ],
+   "guest_script": {
+    "thai": "เคียร์ช ของทริมบัคครับ 45% กลั่นจากเชอร์รี่ guigne หมักสี่ถึงห้าสัปดาห์ ไม่บดเมล็ด จึงได้อัลมอนด์อ่อน ๆ ครับ",
+    "phonetic": "Trimbach Kirsch: trim-bak kia-ch",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "45%",
+     "คำ Kirsch และ guigne",
+     "ขวดของ Maison Trimbach"
+    ],
+    "good_vs_mediocre": [
+     "ดี: เชอร์รี่สุกและอัลมอนด์ ปลายยาว",
+     "ธรรมดา: กลิ่นแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เคียร์ชยิ่งแก่ยิ่งดี' — ไม่บ่ม จึงไม่มีความหมายเรื่องอายุขวด"
+    ],
+    "bar_value": "เคียร์ชดีกรีสูงที่ใช้ปริมาณน้อยแต่กลิ่นเต็ม"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://vinsclaudio.com/fr/produit/1478-vieux-kirsch-eau-de-vie",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "trimbach kirsch 45% alsace เคียร์ช เชอร์รี่"
+  },
+  {
+   "id": "trimbach-mirabelle",
+   "name_th": "ทริมบัค มิราเบล กร็องด์เรแซร์ฟ",
+   "name_en": "Maison Trimbach Mirabelle Grande Reserve",
+   "abv": "45%",
+   "abv_note": "45% ตามหน้าสินค้าผู้จำหน่าย",
+   "country": "ฝรั่งเศส",
+   "region": "Ribeauvillé แคว้นอาลซัส",
+   "base_material": "พลัมเหลืองมิราเบล ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "กลุ่มพลัม",
+   "style_key": "stone-plum",
+   "what_makes_it_different": "หมักผลไม้ที่ควบคุมอุณหภูมิ 21-25°C แล้วกลั่นในหม้อทองแดงแบบไอน้ำ กลั่นครั้งเดียวต่อเนื่อง ตัดหัวตัดท้ายชัดเจน จึงสะอาดและกลิ่นพลัมชัด",
+   "production": {
+    "method": "บดผลไม้ หมักที่อุณหภูมิควบคุม 21-25°C กลั่นในหม้อทองแดงให้ไอน้ำความร้อนต่ำสุด 60°C กลั่นต่อเนื่องครั้งเดียว ตัดหัวตัดท้าย เก็บแต่น้ำกลาง",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "กลั่นต่อเนื่องครั้งเดียวในหม้อทองแดงแบบไอน้ำ และคัดเฉพาะน้ำกลาง"
+   },
+   "tasting": {
+    "nose": "พลัมเหลืองสุกหอมชัด มีเครื่องเทศอบอบอุ่นเล็กน้อย",
+    "palate": "พลัมสะอาดและคม กลิ่นผลไม้แท้",
+    "finish": "ยาว สะอาด ปลายเป็นพลัม",
+    "overall": "สะอาดมาก กลิ่นพลัมเหลืองชัดและปลายยาว"
+   },
+   "bartender_use": {
+    "role": "ขวดพลัมสำหรับค็อกเทลผลไม้และ digestif",
+    "classic_drinks": [
+     "Mirabelle Sour",
+     "Mirabelle Royale",
+     "Plum Collins"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรงกว่า"
+    ],
+    "thai_bar_note": "45% ทำให้เสิร์ฟ neat ในแก้วเล็กได้โดยไม่ต้องแช่เย็น"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "พลัม",
+      "เลมอน"
+     ],
+     "spices": [
+      "อบเชย"
+     ],
+     "other_spirits": [
+      "จิน"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "ลูกพีช"
+     ],
+     "botanicals_herbs": [
+      "ลาเวนเดอร์"
+     ],
+     "spices": [
+      "วานิลลา"
+     ]
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/",
+     "publisher": "Palm Bay (หน้าสินค้า Trimbach)",
+     "supports": "วิธีหมัก/กลั่น 45% และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัวทริมบัค",
+    "year": "1626",
+    "place": "Ribeauvillé อาลซัส",
+    "why": "ตระกูลทริมบัคเป็นหนึ่งในเจ้าของแกรนด์ครูที่ใหญ่ที่สุดในอาลซัส และกลั่นโอเดอวีจากผลไม้ในสวนของตน",
+    "sources": [
+     "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดงแบบไอน้ำ",
+    "distillations": "กลั่นต่อเนื่องครั้งเดียว",
+    "heads_tails_cut": "ตัดหัวและท้ายทิ้ง เก็บแต่น้ำกลาง",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "พลัมเหลืองมิราเบลจากสวนคุณภาพ",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิกลั่นที่แน่นอน"
+    ],
+    "sources": [
+     "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักที่อุณหภูมิควบคุม 21-25°C",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "45%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พลัมเหลืองสุก",
+    "aroma_mid": "เครื่องเทศอบ",
+    "aroma_late": "พลัมสะอาด",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-mirabelle",
+     "shared": "มิราเบลทั้งคู่",
+     "different": "Trimbach 45% และสะอาดคมกว่า Massenez 40% ที่กลิ่นแยมกว่า",
+     "substitute": "แทนกันได้ถ้าปรับปริมาณ",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Mirabelle Sour",
+     "ratio": "โอเดอวี 40 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "40 มล. เพราะ 45%",
+     "source": "practice"
+    },
+    {
+     "name": "Mirabelle Royale",
+     "ratio": "โอเดอวี 15 มล. สปาร์กลิงไวน์ 100 มล.",
+     "method": "Build",
+     "glass": "Flute",
+     "adjustment": "15 มล.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Mirabelle Sour",
+     "ratio": "40/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ลดจาก 50 เป็น 40 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Plum Collins",
+     "ratio": "โอเดอวี 40 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล. โซดา",
+     "method": "Build",
+     "glass": "Collins",
+     "adjustment": "น้ำเชื่อม 10 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Mirabelle Royale",
+     "ratio": "15 มล. + สปาร์กลิงไวน์ 100 มล.",
+     "method": "Build",
+     "glass": "Flute",
+     "adjustment": "15 มล. พอ",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ของหวานพลัม",
+     "ตับ"
+    ],
+    "avoid": [
+     "ปลา"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Grande Reserve",
+     "meaning": "ชื่อรุ่น ไม่ได้แปลว่าบ่มถัง",
+     "source": "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Mirabelle Grande Reserve",
+     "abv": "45%",
+     "age": "ไม่บ่ม",
+     "production_difference": "กลั่นต่อเนื่องครั้งเดียว",
+     "taste_difference": "พลัมสะอาดและยาว",
+     "when_to_use": "sour, royale",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1626",
+     "event": "ครอบครัวทริมบัคเริ่มทำไวน์",
+     "source": "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/"
+    }
+   ],
+   "guest_script": {
+    "thai": "มิราเบล กร็องด์เรแซร์ฟ ของทริมบัคครับ 45% กลิ่นพลัมเหลืองสะอาด ปลายยาวครับ",
+    "phonetic": "Mirabelle Grande Reserve: mi-ra-bel grong re-zerv",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "45%",
+     "Mirabelle ไม่ใช่ Plum",
+     "Grande Reserve ไม่ได้หมายถึงบ่มถัง"
+    ],
+    "good_vs_mediocre": [
+     "ดี: พลัมสะอาดและปลายยาว",
+     "ธรรมดา: กลิ่นพลัมจาง"
+    ],
+    "misconceptions": [
+     "'Reserve แปลว่าบ่ม' — โอเดอวีผลไม้ไม่บ่มถัง"
+    ],
+    "bar_value": "ขวดมิราเบลดีกรีสูงที่เสิร์ฟ neat ได้"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.palmbay.com/wines/maison-trimbach/mirabelle-grande-reserve-plum-brandy-375-ml/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "trimbach mirabelle grande reserve 45% plum eau de vie มิราเบล"
+  },
+  {
+   "id": "schladerer-kirsch",
+   "name_th": "ชลาเดอเรอร์ ชวาร์ซวัลเดอร์ เคียร์ชวาสเซอร์",
+   "name_en": "Schladerer Schwarzwälder Kirschwasser",
+   "abv": "42%",
+   "abv_note": "42% ตามฉลาก",
+   "country": "เยอรมนี",
+   "region": "ป่าดำ (Schwarzwald) รัฐบาเดิน-เวือร์ทเทมแบร์ก",
+   "base_material": "เชอร์รี่หวานพันธุ์ Dollenseppler, Schwarze Schüttler และ Benjaminler จากตีนเขาป่าดำ",
+   "style_family": "เคียร์ช",
+   "style_key": "kirsch",
+   "what_makes_it_different": "เป็นเคียร์ชที่กลิ่นเชอร์รี่สดและอัลมอนด์คมกว่าเคียร์ชฝรั่งเศส เพราะหม้อทองแดงเล็กและคัดพันธุ์เชอร์รี่หวานเฉพาะถิ่น",
+   "production": {
+    "method": "หมักเชอร์รี่ทั้งลูกกับเมล็ด (ไม่บด) แล้วกลั่นในหม้อทองแดงขนาดเล็ก",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "เชอร์รี่สามพันธุ์จากตีนเขาป่าดำและกลั่นในหม้อทองแดง"
+   },
+   "tasting": {
+    "nose": "เปลือกเชอร์รี่สะอาดและอัลมอนด์จากเมล็ด มีกลิ่นน้ำมันลินสีด",
+    "palate": "สะอาดมาก พริกไทยดำ เชอร์รี่และเมล็ดเชอร์รี่ เนื้อไหม ๆ",
+    "finish": "เชอร์รี่กับพริกไทยดำ",
+    "overall": "เชอร์รี่เข้มและสดพร้อมอัลมอนด์และความเนียนแบบน้ำมันลินสีด"
+   },
+   "bartender_use": {
+    "role": "เคียร์ชมาตรฐานสำหรับค็อกเทลและของหวาน",
+    "classic_drinks": [
+     "Kirsch Sour",
+     "Kirsch Collins",
+     "Black Forest Highball"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่ใส่มาราสคิโน"
+    ],
+    "thai_bar_note": "42% ใช้ 35-40 มล. ใน sour ก็เพียงพอ"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "เชอร์รี่",
+      "เลมอน"
+     ],
+     "spices": [
+      "พริกไทยดำ"
+     ],
+     "other_spirits": [
+      "จิน"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "แบล็กเบอร์รี่"
+     ],
+     "botanicals_herbs": [
+      "ลาเวนเดอร์"
+     ],
+     "spices": [
+      "โกโก้"
+     ]
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser",
+     "publisher": "Difford's Guide",
+     "supports": "42% พันธุ์เชอร์รี่ หม้อทองแดง และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "อัลเฟรด ชลาเดอเรอร์ (ครอบครัว)",
+    "year": "ไม่ระบุปีตั้งในแหล่งที่ตรวจ",
+    "place": "ป่าดำ เยอรมนี",
+    "why": "ครอบครัวในป่าดำกลั่นเชอร์รี่จากสวนของตัวเองมาหลายรุ่น และเป็นชื่อที่รู้จักที่สุดของเชอร์รี่กลั่นเยอรมัน",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดง",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "เชอร์รี่หวานสามพันธุ์จากตีนเขาป่าดำ",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักเชอร์รี่ทั้งลูกกับเมล็ด",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "42%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เปลือกเชอร์รี่",
+    "aroma_mid": "อัลมอนด์จากเมล็ด",
+    "aroma_late": "ลินสีด",
+    "texture_body": "กลาง เนียน",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง-ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-kirsch-vieux",
+     "shared": "เคียร์ชเชอร์รี่",
+     "different": "Schladerer แห้งและพริกไทยชัดกว่า Massenez ที่กลิ่นแยมกว่า",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Kirsch Sour",
+     "ratio": "เคียร์ช 40 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "40 มล. เพราะ 42%",
+     "source": "practice"
+    },
+    {
+     "name": "Kirsch Collins",
+     "ratio": "เคียร์ช 40 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล. โซดา",
+     "method": "Build",
+     "glass": "Collins",
+     "adjustment": "น้ำเชื่อม 10 มล.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Kirsch Sour",
+     "ratio": "40/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ลดจาก 50 เป็น 40 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Black Forest Highball",
+     "ratio": "เคียร์ช 35 มล. โกโก้บิทเทอร์ 2 dash โซดา 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "35 มล. เพราะกลิ่นเข้ม",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "เค้กเชอร์รี่",
+     "ชีสแก่"
+    ],
+    "avoid": [
+     "ปลา"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Schwarzwälder Kirschwasser",
+     "meaning": "เคียร์ชจากป่าดำ มี GI เยอรมัน",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Schwarzwälder Kirschwasser",
+     "abv": "42%",
+     "age": "ไม่บ่ม",
+     "production_difference": "เชอร์รี่สามพันธุ์ป่าดำ",
+     "taste_difference": "เชอร์รี่และพริกไทย",
+     "when_to_use": "sour, ของหวาน",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "วันนี้",
+     "event": "ยังเป็นเคียร์ชเยอรมันที่รู้จักที่สุด",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser"
+    }
+   ],
+   "guest_script": {
+    "thai": "ชวาร์ซวัลเดอร์ เคียร์ชวาสเซอร์ ของชลาเดอเรอร์ครับ 42% กลั่นจากเชอร์รี่หวานสามพันธุ์ของป่าดำ กลิ่นเชอร์รี่กับอัลมอนด์ครับ",
+    "phonetic": "Schladerer Kirschwasser: chla-de-ror kia-ch-va-ser",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42%",
+     "คำ Schwarzwälder Kirschwasser",
+     "ขวด Schladerer"
+    ],
+    "good_vs_mediocre": [
+     "ดี: เชอร์รี่สดและอัลมอนด์",
+     "ธรรมดา: กลิ่นแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เคียร์ชเยอรมันกับฝรั่งเศสเหมือนกัน' — เยอรมันคมและแห้งกว่า"
+    ],
+    "bar_value": "เคียร์ชมาตรฐานที่ราคาไม่สูง"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/4023/schladerer-schwarzwalder-kirschwasser",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "schladerer kirschwasser 42% black forest เคียร์ช เยอรมนี"
+  },
+  {
+   "id": "schladerer-williams",
+   "name_th": "ชลาเดอเรอร์ วิลเลียมส์-เบียร์เนอ",
+   "name_en": "Schladerer Williams-Birne",
+   "abv": "40%",
+   "abv_note": "40% ตามฉลาก",
+   "country": "เยอรมนี",
+   "region": "ป่าดำ (Schwarzwald) รัฐบาเดิน-เวือร์ทเทมแบร์ก",
+   "base_material": "ลูกแพร์ Williams จาก Markgräflerland, Breisgau, Kaiserstuhl, ฝรั่งเศส (Ardèche, Drôme, Isère, Savoie) และอิตาลี (Trentino, Lombardy)",
+   "style_family": "โอเดอวีผลไม้",
+   "style_key": "fruit-eau-de-vie",
+   "what_makes_it_different": "เก็บแพร์ก่อนสุกเล็กน้อยเพื่อไม่ให้ช้ำระหว่างขนส่ง แล้วบดภายใน 3-4 วันหลังถึงโรงกลั่น กลิ่นจึงสดและเปลือกชัด",
+   "production": {
+    "method": "บดลูกแพร์ทั้งลูก หมักแล้วกลั่นในหม้อทองแดง",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "แพร์จากพื้นที่สูง 300-800 เมตร เก็บก่อนสุกและบดภายใน 3-4 วัน"
+   },
+   "tasting": {
+    "nose": "เนื้อแพร์สุกหอมกับเปลือกแพร์เขียว",
+    "palate": "เปลือกแพร์มากกว่าเนื้อฉ่ำ แห้ง สะอาด สด มีพริกไทยเบา ๆ",
+    "finish": "ยาว น้ำแพร์และเปลือกแพร์ แห้ง มี tannin ไม้บาง ๆ",
+    "overall": "แห้งและซับซ้อน หอมมากและสะอาดมาก ปลายแห้งสนิท"
+   },
+   "bartender_use": {
+    "role": "โอเดอวีแพร์สำหรับ digestif และค็อกเทลที่ต้องการความแห้ง",
+    "classic_drinks": [
+     "Poire Sour",
+     "Pear Martini",
+     "Pear & Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ของหวานที่ต้องการความหวานนำ"
+    ],
+    "thai_bar_note": "ตัวนี้แห้งกว่า Massenez จึงเหมาะเป็น base ของ sour มากกว่าเป็นของหวาน"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "เชอร์รี่",
+      "เลมอน"
+     ],
+     "spices": [
+      "พริกไทยดำ"
+     ],
+     "other_spirits": [
+      "จิน"
+     ],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "แบล็กเบอร์รี่"
+     ],
+     "botanicals_herbs": [
+      "ลาเวนเดอร์"
+     ],
+     "spices": [
+      "โกโก้"
+     ]
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear",
+     "publisher": "Difford's Guide",
+     "supports": "40% แหล่งผลไม้ ปี 1957 และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "อัลเฟรด ชลาเดอเรอร์",
+    "year": "1957 (รุ่นวิลเลียมส์)",
+    "place": "ป่าดำ เยอรมนี",
+    "why": "ผลิตครั้งแรกปี 1957 และกลายเป็นสินค้าหลักของโรงกลั่น เพราะแพร์จากพื้นที่สูงให้กลิ่นเข้ม",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดง",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "แพร์ Williams จากเยอรมนี ฝรั่งเศส และอิตาลี",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "บดผลไม้ 3-4 วันหลังถึงโรงกลั่นแล้วหมัก",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "40%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เนื้อแพร์สุก",
+    "aroma_mid": "เปลือกแพร์เขียว",
+    "aroma_late": "พริกไทยและแทนนินไม้",
+    "texture_body": "กลาง แห้ง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ-กลาง",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-poire-williams",
+     "shared": "แพร์ Williams ทั้งคู่",
+     "different": "Schladerer แห้งและเปลือกชัดกว่า Massenez ที่หวานกลิ่นและมันกว่า",
+     "substitute": "แทนกันได้ในค็อกเทล แต่ไม่ใช่ในแก้ว digestif",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Poire Sour",
+     "ratio": "โอเดอวี 50 มล. เลมอน 20 มล. น้ำเชื่อม 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "น้ำเชื่อม 15 มล. เพราะตัวนี้แห้ง",
+     "source": "practice"
+    },
+    {
+     "name": "Pear & Soda",
+     "ratio": "โอเดอวี 50 มล. โซดา 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "ไม่ต้องเติมอะไร",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Poire Sour",
+     "ratio": "50/20/15",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "น้ำเชื่อม 15 มล. (มากกว่าปกติ) เพราะปลายแห้ง",
+     "source": "practice"
+    },
+    {
+     "name": "Pear Martini",
+     "ratio": "โอเดอวี 50 มล. ดรายเวอร์มุธ 15 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "เวอร์มุธ 15 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ชีสแก่",
+     "ของหวานแพร์"
+    ],
+    "avoid": [
+     "ช็อกโกแลต"
+    ],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Williams-Birne",
+     "meaning": "ลูกแพร์พันธุ์ Williams (Bartlett)",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Williams-Birne",
+     "abv": "40%",
+     "age": "ไม่บ่ม",
+     "production_difference": "แพร์หลายแหล่ง เก็บก่อนสุก",
+     "taste_difference": "เปลือกแพร์แห้ง",
+     "when_to_use": "sour, martini",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1957",
+     "event": "เริ่มผลิตรุ่นวิลเลียมส์",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear"
+    }
+   ],
+   "guest_script": {
+    "thai": "วิลเลียมส์-เบียร์เนอ ของชลาเดอเรอร์ครับ 40% กลิ่นแพร์สุกกับเปลือกแพร์ ปลายแห้ง มี tannin เบา ๆ ครับ",
+    "phonetic": "Williams-Birne: wi-leeams-bia-ne",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "คำ Williams-Birne",
+     "แหล่งผลไม้หลายประเทศบนฉลาก"
+    ],
+    "good_vs_mediocre": [
+     "ดี: เปลือกแพร์และปลายแห้ง",
+     "ธรรมดา: กลิ่นแพร์หวานอย่างเดียว"
+    ],
+    "misconceptions": [
+     "'แพร์ต้องหวาน' — ตัวนี้ปลายแห้ง"
+    ],
+    "bar_value": "โอเดอวีแพร์ที่แห้งที่สุดในกลุ่ม ใช้เป็น base ของ sour"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5070/schladerer-williams-birne-williams-pear",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "schladerer williams birne pear 40% แพร์"
+  },
+  {
+   "id": "schladerer-himbeergeist",
+   "name_th": "ชลาเดอเรอร์ ฮิมบีร์ไกสท์",
+   "name_en": "Schladerer Himbeergeist",
+   "abv": "42%",
+   "abv_note": "42% ตามแหล่งที่อ้างอิง",
+   "country": "เยอรมนี",
+   "region": "ป่าดำ (วัตถุดิบจากเทือกเขาคาร์เพเทียน)",
+   "base_material": "ราสเบอร์รี่ป่าจากที่สูงเทือกเขาคาร์เพเทียน (แถบชายแดนมอลโดวา-ยูเครน) แช่ในแอลกอฮอล์กลางแล้วกลั่น",
+   "style_family": "ไกสท์",
+   "style_key": "geist",
+   "what_makes_it_different": "เป็น Geist ไม่ใช่ eau de vie: แช่ผลดิบในแอลกอฮอล์แล้วกลั่น ไม่ได้หมักผลไม้ก่อน กลิ่นจึงสดกว่าและเนื้อบางกว่า",
+   "production": {
+    "method": "แช่ราสเบอร์รี่ป่าในแอลกอฮอล์กลางให้กลิ่นและสีออกมา แล้วกลั่นซ้ำ",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "ผลไม้ป่าคาร์เพเทียนและวิธี macerate-distill"
+   },
+   "tasting": {
+    "nose": "ราสเบอร์รี่สดและแยม ตามด้วยกลิ่นใบโหระพาอ่อน ๆ",
+    "palate": "ราสเบอร์รี่และแยมเนื้อข้น มีกลิ่นใบเขียว สะอาดและสดมาก",
+    "finish": "ราสเบอร์รี่ ผลไม้เมล็ดแข็งแบบถั่ว และพริกไทยดำอ่อน",
+    "overall": "ราสเบอร์รี่สดและสุกค้างยาว มีพริกไทยเบา ๆ"
+   },
+   "bartender_use": {
+    "role": "ขวดกลิ่นราสเบอร์รี่สำหรับค็อกเทลที่ต้องการความสด",
+    "classic_drinks": [
+     "Himbeergeist Sour",
+     "Raspberry Collins",
+     "Himbeergeist Royale"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่มีลิเคียวร์ราสเบอร์รี่อยู่แล้ว"
+    ],
+    "thai_bar_note": "10-15 มล. ก็ได้กลิ่นชัด ใช้แทนลิเคียวร์เพื่อลดน้ำตาล"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5082/schladerer-himbeergeist",
+     "publisher": "Difford's Guide",
+     "supports": "42% วัตถุดิบคาร์เพเทียน วิธี macerate และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "อัลเฟรด ชลาเดอเรอร์",
+    "year": "ไม่ระบุปีที่เริ่มรุ่นนี้",
+    "place": "ป่าดำ เยอรมนี",
+    "why": "ราสเบอร์รี่ป่าในคาร์เพเทียนกลิ่นเข้มและเก็บได้จำกัด โรงกลั่นเยอรมันจึงซื้อผลจากที่นั่นมาแช่และกลั่น",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5082/schladerer-himbeergeist"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดง",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "ราสเบอร์รี่ป่าคาร์เพเทียน",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5082/schladerer-himbeergeist"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "ไม่หมัก: แช่ผลดิบในแอลกอฮอล์กลางแล้วกลั่น",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "42%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5082/schladerer-himbeergeist"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ราสเบอร์รี่สด",
+    "aroma_mid": "แยมราสเบอร์รี่",
+    "aroma_late": "ใบโหระพาและพริกไทย",
+    "texture_body": "กลาง ค่อนข้างเนียน",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5082/schladerer-himbeergeist"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-framboise-sauvage",
+     "shared": "กลิ่นราสเบอร์รี่",
+     "different": "ตัวนี้แช่ผลดิบ กลิ่นสดกว่าและเนื้อบางกว่า Massenez ที่หมักผลไม้จึงเป็นแยมกว่า",
+     "substitute": "แทนกันได้ถ้าลดน้ำตาล",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Himbeergeist Sour",
+     "ratio": "ไกสท์ 45 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "กลิ่นสดรับเลมอนได้ดี",
+     "beginner_mistake": "ใส่น้ำเชื่อมมากจนกลบความสด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Himbeergeist Sour",
+     "ratio": "45/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "น้ำเชื่อม 10 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Himbeergeist Royale",
+     "ratio": "15 มล. + สปาร์กลิงไวน์ 100 มล.",
+     "method": "Build",
+     "glass": "Flute",
+     "adjustment": "15 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ของหวานราสเบอร์รี่",
+     "ชีสขาว"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 5,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Schladerer Himbeergeist",
+     "abv": "42%",
+     "age": "ไม่บ่ม",
+     "production_difference": "ผลไม้ป่าคาร์เพเทียนและวิธี macerate-distill",
+     "taste_difference": "ราสเบอร์รี่สด",
+     "when_to_use": "ขวดกลิ่นราสเบอร์รี่สำหรับค็อกเทลที่ต้องการความสด",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ฮิมบีร์ไกสท์ ของชลาเดอเรอร์ครับ 42% เป็นไกสท์ คือแช่ราสเบอร์รี่ป่าในแอลกอฮอล์แล้วกลั่น กลิ่นราสเบอร์รี่สดครับ",
+    "phonetic": "Himbeergeist: him-bia-geist",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42%",
+     "คำ Himbeergeist ไม่ใช่ Framboise"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ราสเบอร์รี่สดและใบเขียว",
+     "ธรรมดา: กลิ่นหวานอย่างเดียว"
+    ],
+    "misconceptions": [
+     "'ไกสท์กับโอเดอวีเหมือนกัน' — ไกสท์แช่ผลดิบ ไม่หมัก"
+    ],
+    "bar_value": "ขวดกลิ่นราสเบอร์รี่สดที่ใช้ปริมาณน้อย"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5082/schladerer-himbeergeist",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "schladerer himbeergeist raspberry 42% ฮิมบีร์ไกสท์ ราสเบอร์รี่"
+  },
+  {
+   "id": "schladerer-zwetschgenwasser",
+   "name_th": "ชลาเดอเรอร์ ซเวทช์เกนวาสเซอร์",
+   "name_en": "Schladerer Zwetschgenwasser",
+   "abv": "42%",
+   "abv_note": "42% ตามแหล่งที่อ้างอิง",
+   "country": "เยอรมนี",
+   "region": "บาเดิน (ป่าดำ)",
+   "base_material": "พลัมพันธุ์ Zwetschgen จากบาเดิน ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "กลุ่มพลัม",
+   "style_key": "stone-plum",
+   "what_makes_it_different": "ใช้พลัมพื้นเมืองที่สุกช้า รสเปรี้ยวหวานและหอมละเอียด เมล็ดให้กลิ่นมาราสคิโนและอัลมอนด์ชัดกว่าพลัมอื่น",
+   "production": {
+    "method": "บดพลัมทั้งลูก หมักแล้วกลั่นในหม้อทองแดง",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "พลัมพื้นเมืองบาเดินและเมล็ดที่ให้กลิ่นมาราสคิโน"
+   },
+   "tasting": {
+    "nose": "พลัมสุกงอม มะเดื่อ แกเลียเมลอน เชอร์รี่มาราสคิโน และพริกไทยขาว",
+    "palate": "พลัมสุก เชอร์รี่มาราสคิโนเล็กน้อย อัลมอนด์ย่าง และเครื่องเทศแอลกอฮอล์เบา ๆ",
+    "finish": "ยาว พลัม มาราสคิโน และอัลมอนด์",
+    "overall": "เมล็ดพลัมให้กลิ่นมาราสคิโนและอัลมอนด์ ทำให้ตัวนี้ซับซ้อนและหอม"
+   },
+   "bartender_use": {
+    "role": "ขวดพลัมที่ให้กลิ่นมาราสคิโนโดยไม่ต้องใช้ลิเคียวร์",
+    "classic_drinks": [
+     "Zwetschgen Sour",
+     "Plum Old Fashioned",
+     "Zwetschgen Highball"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่ใส่มาราสคิโนอยู่แล้ว"
+    ],
+    "thai_bar_note": "ใช้แทนมาราสคิโน 10-20 มล. ในสูตรที่ไม่อยากได้น้ำตาล"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5080/schladerer-zwetschgenwasser",
+     "publisher": "Difford's Guide",
+     "supports": "42% พลัมบาเดิน และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "อัลเฟรด ชลาเดอเรอร์",
+    "year": "ไม่ระบุ",
+    "place": "ป่าดำ เยอรมนี",
+    "why": "พลัม Zwetschgen เป็นผลไม้พื้นเมืองที่สุกช้าและหอม ใช้กลั่นเป็น Wasser ประจำถิ่นมาหลายรุ่น",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5080/schladerer-zwetschgenwasser"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดง",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "พลัม Zwetschgen จากบาเดิน",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5080/schladerer-zwetschgenwasser"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักผลไม้ทั้งลูกก่อนกลั่น",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "42%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5080/schladerer-zwetschgenwasser"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พลัมสุกงอม",
+    "aroma_mid": "มะเดื่อและมาราสคิโน",
+    "aroma_late": "อัลมอนด์และพริกไทย",
+    "texture_body": "กลาง",
+    "sweetness": "กลาง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5080/schladerer-zwetschgenwasser"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-quetsche-prestige",
+     "shared": "โอเดอวีพลัม",
+     "different": "ตัวนี้มีกลิ่นมาราสคิโนและมะเดื่อชัดกว่า ดีกรี 42%",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Zwetschgen Sour",
+     "ratio": "โอเดอวี 45 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "กลิ่นมาราสคิโนในตัวทำหน้าที่เป็นมิติที่สอง",
+     "beginner_mistake": "ใส่มาราสคิโนเพิ่มจนซ้ำ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Zwetschgen Sour",
+     "ratio": "45/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ไม่ใส่มาราสคิโน",
+     "source": "practice"
+    },
+    {
+     "name": "Plum Old Fashioned",
+     "ratio": "50 มล. + น้ำเชื่อม 5 มล. + บิทเทอร์ 2 dash",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "น้ำเชื่อม 5 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "เป็ด",
+     "ชีสแก่"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Schladerer Zwetschgenwasser",
+     "abv": "42%",
+     "age": "ไม่บ่ม",
+     "production_difference": "พลัมพื้นเมืองบาเดินและเมล็ดที่ให้กลิ่นมาราสคิโน",
+     "taste_difference": "พลัมสุกงอม",
+     "when_to_use": "ขวดพลัมที่ให้กลิ่นมาราสคิโนโดยไม่ต้องใช้ลิเคียวร์",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ซเวทช์เกนวาสเซอร์ ของชลาเดอเรอร์ครับ 42% กลั่นจากพลัมพื้นเมืองบาเดิน กลิ่นพลัมกับมาราสคิโนและอัลมอนด์ครับ",
+    "phonetic": "Zwetschgenwasser: tsvetch-gen-va-ser",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42%",
+     "คำ Zwetschgenwasser"
+    ],
+    "good_vs_mediocre": [
+     "ดี: พลัมและมาราสคิโน",
+     "ธรรมดา: กลิ่นพลัมแบน"
+    ],
+    "misconceptions": [
+     "'ทุกตัวที่ชื่อ Wasser คือไกสท์' — ตัวนี้หมักผลไม้จริง"
+    ],
+    "bar_value": "ขวดพลัมที่ใช้แทนมาราสคิโนได้"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5080/schladerer-zwetschgenwasser",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "schladerer zwetschgenwasser plum 42% พลัม ซเวทช์เกน"
+  },
+  {
+   "id": "schladerer-obstwasser",
+   "name_th": "ชลาเดอเรอร์ อบสท์วาสเซอร์",
+   "name_en": "Schladerer Obstwasser",
+   "abv": "38%",
+   "abv_note": "38% ตามแหล่งที่อ้างอิง",
+   "country": "เยอรมนี",
+   "region": "Markgräflerland ป่าดำ และทะเลสาบคอนสแตนซ์",
+   "base_material": "แอปเปิ้ลและลูกแพร์หมักแล้วกลั่น (Obstler/Obstwasser)",
+   "style_family": "โอเดอวีผลไม้",
+   "style_key": "fruit-eau-de-vie",
+   "what_makes_it_different": "เป็นโอเดอวีผลไม้ผสมแอปเปิ้ลกับแพร์ ไม่ใช่ผลเดียว ดีกรี 38% เบากว่า และราคาเข้าถึงง่าย",
+   "production": {
+    "method": "หมักแอปเปิ้ลและแพร์จากสามแหล่งแล้วกลั่นในหม้อทองแดง",
+    "ageing": "ไม่บ่มถังไม้",
+    "defining_step": "ผลไม้ผสมจากสามภูมิภาคและดีกรี 38%"
+   },
+   "tasting": {
+    "nose": "เนื้อและเปลือกแพร์สุก แอปเปิ้ลแดง และพริกไทยขาว",
+    "palate": "เปลือกแพร์ เนื้อแพร์ แอปเปิ้ลแดง พริกไทยแอลกอฮอล์ และไวโอเล็ตพาร์มาจากเมล็ด",
+    "finish": "แพร์และแอปเปิ้ลแดงเครื่องเทศอ่อน ๆ ค้าง",
+    "overall": "แพร์นำ ตามด้วยแอปเปิ้ลแดงและไวโอเล็ตอ่อน ๆ"
+   },
+   "bartender_use": {
+    "role": "โอเดอวีผลไม้ผสมสำหรับ highball และงานที่ต้องการกลิ่นผลไม้ไม่แรง",
+    "classic_drinks": [
+     "Obstler Highball",
+     "Apple & Pear Sour",
+     "Obstwasser Tonic"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่ต้องการกลิ่นผลไม้คมชัด"
+    ],
+    "thai_bar_note": "38% ดื่มง่าย เหมาะเป็นขวดเริ่มต้นสำหรับลูกค้าที่ไม่คุ้นโอเดอวี"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/5081/schladerer-obstwasser",
+     "publisher": "Difford's Guide",
+     "supports": "38% ผลไม้สามแหล่ง และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "อัลเฟรด ชลาเดอเรอร์",
+    "year": "ไม่ระบุ",
+    "place": "ป่าดำ เยอรมนี",
+    "why": "Obstler เป็นเครื่องดื่มประจำบ้านของชาวสวนเยอรมันที่เอาผลไม้เหลือจากสวนมากลั่นรวมกัน",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5081/schladerer-obstwasser"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดง",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "แอปเปิ้ลและแพร์จาก Markgräflerland ป่าดำ และทะเลสาบคอนสแตนซ์",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5081/schladerer-obstwasser"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมักผลไม้รวมกันก่อนกลั่น",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "38%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5081/schladerer-obstwasser"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แพร์สุก",
+    "aroma_mid": "แอปเปิ้ลแดง",
+    "aroma_late": "พริกไทยและไวโอเล็ต",
+    "texture_body": "เบา-กลาง",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/5081/schladerer-obstwasser"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "schladerer-williams",
+     "shared": "มีแพร์เป็นแกน",
+     "different": "ตัวนี้มีแอปเปิ้ลผสมและดีกรีต่ำกว่า เบากว่าและซับซ้อนน้อยกว่า",
+     "substitute": "แทนกันได้ใน highball",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Obstler Highball",
+     "ratio": "โอเดอวี 50 มล. โซดา 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "38% ทำให้ดื่มยาวได้",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจางเร็ว",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Obstler Highball",
+     "ratio": "50 มล. + โซดา 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล. เพราะดีกรีต่ำ",
+     "source": "practice"
+    },
+    {
+     "name": "Apple & Pear Sour",
+     "ratio": "50/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "น้ำเชื่อม 10 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ชีส",
+     "ของหวานแอปเปิ้ล"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Schladerer Obstwasser",
+     "abv": "38%",
+     "age": "ไม่บ่ม",
+     "production_difference": "ผลไม้ผสมจากสามภูมิภาคและดีกรี 38%",
+     "taste_difference": "แพร์สุก",
+     "when_to_use": "โอเดอวีผลไม้ผสมสำหรับ highball และงานที่ต้องการกลิ่นผลไม้ไม่แรง",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "อบสท์วาสเซอร์ ของชลาเดอเรอร์ครับ 38% กลั่นจากแอปเปิ้ลและแพร์ กลิ่นแพร์นำตามด้วยแอปเปิ้ลแดงครับ",
+    "phonetic": "Obstwasser: obst-va-ser",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "38%",
+     "คำ Obstwasser"
+    ],
+    "good_vs_mediocre": [
+     "ดี: แพร์และแอปเปิ้ลชัด",
+     "ธรรมดา: กลิ่นผลไม้กว้าง ๆ"
+    ],
+    "misconceptions": [
+     "'Obstler คือของถูก' — เป็นสไตล์ประจำถิ่น ไม่เกี่ยวกับราคา"
+    ],
+    "bar_value": "ขวดเริ่มต้นที่ลูกค้าดื่มง่าย"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/5081/schladerer-obstwasser",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "schladerer obstwasser obstler apple pear 38% อบสท์วาสเซอร์"
+  },
+  {
+   "id": "reisetbauer-williams",
+   "name_th": "ไรเซทเบาเออร์ วิลเลียมส์",
+   "name_en": "Hans Reisetbauer Williams Pear Eau-de-Vie",
+   "abv": "41.5%",
+   "abv_note": "41.5% ตามแหล่งที่อ้างอิง",
+   "country": "ออสเตรีย",
+   "region": "Axberg รัฐอัปเปอร์ออสเตรีย",
+   "base_material": "ลูกแพร์ Williams ออร์แกนิกจากสวนของครอบครัว (ต้นราว 17,000 ต้น) ผลไม้สดหมักแล้วกลั่น",
+   "style_family": "โอเดอวีผลไม้",
+   "style_key": "fruit-eau-de-vie",
+   "what_makes_it_different": "เก็บแพร์สามระดับความสุก (ดิบ สุก สุกเกิน) มาหมักรวมกัน กลิ่นจึงครบทั้งเปลือกและเนื้อ และพักในสเตนเลส 3 ปีก่อนบรรจุ",
+   "production": {
+    "method": "เก็บมือ สามระยะความสุก พัก 2 วัน บด หมัก 16-17°C นาน 8-10 วัน กลั่นสองครั้งในหม้อทองแดง Christian Carl แล้วพักในสเตนเลสอย่างน้อย 3 ปี",
+    "ageing": "พักในถังสเตนเลสอย่างน้อย 3 ปี (ไม่ใช้ถังไม้)",
+    "defining_step": "แพร์สามระดับความสุกและ 12.2 กก. ต่อลิตร"
+   },
+   "tasting": {
+    "nose": "ลูกแพร์สุกเต็มที่ เนื้อเนียนและหอมหวานตามธรรมชาติ",
+    "palate": "แพร์สุกเต็มปาก เนื้อครีม มีกรดเล็กน้อยที่ทำให้สด",
+    "finish": "ยาว กลิ่นแพร์ค้างและอุ่น",
+    "overall": "กลิ่นแพร์ชัดที่สุดตัวหนึ่ง เนื้อครีมและสมดุล"
+   },
+   "bartender_use": {
+    "role": "โอเดอวีแพร์ระดับบนสำหรับ digestif และค็อกเทลที่ต้องการความสะอาด",
+    "classic_drinks": [
+     "Poire Sour",
+     "Pear Martini",
+     "Williams Highball"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรงกว่า"
+    ],
+    "thai_bar_note": "ราคาสูง เสิร์ฟ neat ในแก้ว tulip อธิบายเรื่องสามระดับความสุกได้"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.skurnik.com/sku/williams-pear-eau-de-vie-hans-reisetbauer-2/",
+     "publisher": "Skurnik Wines (ผู้นำเข้า)",
+     "supports": "41.5% วิธีหมัก/กลั่น การพัก 3 ปี และ 12.2 กก. ต่อลิตร"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ฮานส์ ไรเซทเบาเออร์",
+    "year": "ไม่ระบุปีเริ่ม",
+    "place": "Axberg ออสเตรีย",
+    "why": "ครอบครัวทำสวนแพร์และกลั่นเอง ใช้ผลจากสวนของตัวเองทั้งหมดเพื่อควบคุมความสุก",
+    "sources": [
+     "https://www.skurnik.com/sku/williams-pear-eau-de-vie-hans-reisetbauer-2/"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "หม้อทองแดง Christian Carl",
+    "distillations": "สองครั้ง",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "แพร์ Williams ออร์แกนิก 12.2 กก. ต่อลิตร",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.skurnik.com/sku/williams-pear-eau-de-vie-hans-reisetbauer-2/"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "หมัก 16-17°C นาน 8-10 วันในสเตนเลส",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "41.5%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.skurnik.com/sku/williams-pear-eau-de-vie-hans-reisetbauer-2/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แพร์สุกเต็มที่",
+    "aroma_mid": "เนื้อครีม",
+    "aroma_late": "กรดสดและแอลกอฮอล์อุ่น",
+    "texture_body": "กลาง ค่อนข้างครีม",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.skurnik.com/sku/williams-pear-eau-de-vie-hans-reisetbauer-2/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-poire-williams",
+     "shared": "แพร์ Williams",
+     "different": "ตัวนี้หมักจากสามระดับความสุกและพัก 3 ปี กลิ่นครบและสะอาดกว่า",
+     "substitute": "แทนกันได้ ราคาต่างกันชัด",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Poire Sour",
+     "ratio": "โอเดอวี 50 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "เนื้อครีมทำให้ไม่ต้องใช้ไข่ขาว",
+     "beginner_mistake": "ใส่ไข่ขาวทั้งที่เนื้อครีมอยู่แล้ว",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Poire Sour",
+     "ratio": "50/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ไม่ต้องใช้ไข่ขาว",
+     "source": "practice"
+    },
+    {
+     "name": "Williams Highball",
+     "ratio": "45 มล. + โซดา 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล. เพราะกลิ่นเข้ม",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ชีสแก่",
+     "ของหวานแพร์"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 5,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Hans Reisetbauer Williams Pear Eau-de-Vie",
+     "abv": "41.5%",
+     "age": "ไม่บ่ม",
+     "production_difference": "แพร์สามระดับความสุกและ 12.2 กก. ต่อลิตร",
+     "taste_difference": "แพร์สุกเต็มที่",
+     "when_to_use": "โอเดอวีแพร์ระดับบนสำหรับ digestif และค็อกเทลที่ต้องการความสะอาด",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "วิลเลียมส์ ของไรเซทเบาเออร์ครับ 41.5% เก็บแพร์สามระดับความสุกมาหมักรวมกัน พักสามปีในสเตนเลส กลิ่นแพร์ครบและเนียนครับ",
+    "phonetic": "Reisetbauer: rai-set-bao-er",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "41.5%",
+     "คำ Williams Pear",
+     "ชื่อ Hans Reisetbauer"
+    ],
+    "good_vs_mediocre": [
+     "ดี: แพร์ครบทั้งเปลือกและเนื้อ",
+     "ธรรมดา: กลิ่นแพร์ชั้นเดียว"
+    ],
+    "misconceptions": [
+     "'พัก 3 ปีคือบ่มไม้' — พักในสเตนเลส ไม่ได้กลิ่นไม้"
+    ],
+    "bar_value": "ขวดระดับบนที่ใช้โชว์ความรู้ของบาร์"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.skurnik.com/sku/williams-pear-eau-de-vie-hans-reisetbauer-2/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "reisetbauer williams pear eau de vie austria 41.5% แพร์"
+  },
+  {
+   "id": "briottet-vieux-marc-de-bourgogne",
+   "name_th": "บริออเต้ เวอเยอ มาร์ก เดอ บูร์กอญ",
+   "name_en": "Edmond Briottet Vieux Marc de Bourgogne",
+   "abv": "43%",
+   "abv_note": "43% ตามแหล่งที่อ้างอิง",
+   "country": "ฝรั่งเศส",
+   "region": "โกตเดอนุยต์และโกตเดอโบน แคว้นบูร์กอญ",
+   "base_material": "กากองุ่น (เปลือก เมล็ด ก้าน) จากไร่ในโกตเดอนุยต์และโกตเดอโบน หมักแล้วกลั่น",
+   "style_family": "มาร์ก",
+   "style_key": "marc",
+   "what_makes_it_different": "บ่มในถังไม้อย่างน้อย 5 ปี ซึ่งไม่เหมือน fruit spirit ที่ตั้งใจไม่บ่ม จึงได้วานิลลาและความกลมจากไม้",
+   "production": {
+    "method": "กลั่นกากองุ่นหลังคั้นไวน์ แล้วบ่มในถังไม้อย่างน้อย 5 ปี",
+    "ageing": "ถังไม้นานอย่างน้อย 5 ปี",
+    "defining_step": "บ่มไม้ 5 ปีขึ้นไปและกากจากสองเขตชั้นดี"
+   },
+   "tasting": {
+    "nose": "กลิ่นฉุน ใบซิการ์ ไม้ และวานิลลา",
+    "palate": "เครื่องเทศพริกไทยที่ถูกทำให้กลมด้วยวานิลลาจากไม้ มีรสผลไม้องุ่นชัด",
+    "finish": "ยาว เครื่องเทศ ไม้ และวานิลลา",
+    "overall": "วัตถุดิบค็อกเทลที่น่าสนใจ และควรลองผสมกับ crème de cassis แบบเบอร์กันดี หรือจิบกับซิการ์"
+   },
+   "bartender_use": {
+    "role": "มาร์กสำหรับ digestif และผสม cassis แบบเบอร์กันดี",
+    "classic_drinks": [
+     "Marc & Cassis (Burgundy style)",
+     "Marc Old Fashioned",
+     "Marc Sour"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นเบาและผลไม้นำ"
+    ],
+    "thai_bar_note": "ผสมกับ crème de cassis อัตรา marc 1 ส่วน ต่อ cassis 4 ส่วน ตามคำแนะนำของ Difford's"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [
+     "ครีม"
+    ],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne",
+     "publisher": "Difford's Guide",
+     "supports": "43% บ่ม 5 ปี แหล่งกาก และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "เอ็ดมง บริออเต้",
+    "year": "ไม่ระบุปีตั้งในแหล่งที่ตรวจ",
+    "place": "ดีฌง แคว้นบูร์กอญ",
+    "why": "มาร์กเป็นวิธีใช้กากองุ่นไม่ให้เสียเปล่าในภูมิภาคไวน์ และการบ่มไม้ทำให้กลมขึ้น",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "ไม่เปิดเผย",
+    "distillations": "ไม่เปิดเผย",
+    "heads_tails_cut": "ไม่เปิดเผย",
+    "water_source": "ไม่เปิดเผย",
+    "raw_material_detail": "กากองุ่นจากโกตเดอนุยต์และโกตเดอโบน",
+    "not_published": [
+     "ขนาดหม้อกลั่น",
+     "จำนวนครั้งที่กลั่น",
+     "จุดตัดหัวท้าย"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "กากองุ่นหมักแล้วกลั่น",
+    "yeast": "ไม่เปิดเผย",
+    "cask_wood": "ไม่ใช้",
+    "cask_size": "ไม่ใช้",
+    "years_in_cask": "ไม่บ่ม",
+    "finishing_casks": "ไม่มี",
+    "chill_filtration": "ไม่เปิดเผย",
+    "bottling_strength": "43%",
+    "not_published": [
+     "ยีสต์",
+     "อุณหภูมิหมัก",
+     "การกรอง"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ใบซิการ์และไม้",
+    "aroma_mid": "วานิลลา",
+    "aroma_late": "พริกไทยและผลไม้องุ่น",
+    "texture_body": "กลาง-หนัก",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "กลาง",
+    "astringency": "กลาง",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "tulip หรือ copita",
+     "temperature": "18-20°C ไม่แช่เย็นจัด",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง ไม่ใช่ข้อความของผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "massenez-poire-williams",
+     "shared": "เป็นเหล้าผลไม้/องุ่นกลั่นที่ดื่มเดี่ยวได้",
+     "different": "มาร์กหนักกว่า มีแทนนินและไม้จากกากและถัง ไม่ใช่กลิ่นผลสด",
+     "substitute": "แทนกันไม่ได้ คนละอารมณ์",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Marc & Cassis",
+     "ratio": "มาร์ก 1 ส่วน crème de cassis 4 ส่วน เสิร์ฟเย็น",
+     "method": "Build",
+     "glass": "Rocks หรือแก้วเล็ก",
+     "why": "สูตรเบอร์กันดีดั้งเดิม",
+     "beginner_mistake": "ใช้สัดส่วนเท่ากันจนหวาน",
+     "source": "practice (อัตราตาม Difford's)"
+    },
+    {
+     "name": "Marc Old Fashioned",
+     "ratio": "มาร์ก 50 มล. น้ำเชื่อม 5 มล. บิทเทอร์ 2 dash",
+     "method": "Stir",
+     "glass": "Rocks",
+     "why": "ไม้และวานิลลารับบิทเทอร์ได้",
+     "beginner_mistake": "ใส่น้ำตาลมาก",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Marc & Cassis",
+     "ratio": "20 มล. มาร์ก + 80 มล. cassis",
+     "method": "Build",
+     "glass": "Rocks",
+     "adjustment": "อัตรา 1:4 ตามแหล่งอ้างอิง ไม่ใช่ 1:1",
+     "source": "Difford's Guide (อัตรา) / practice (การเสิร์ฟ)"
+    },
+    {
+     "name": "Marc Old Fashioned",
+     "ratio": "50 มล. + น้ำเชื่อม 5 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "น้ำเชื่อม 5 มล. เพราะไม้ให้ความหวานอยู่แล้ว",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ซิการ์",
+     "ชีสแก่",
+     "เนื้อแดง"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 3,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Edmond Briottet Vieux Marc de Bourgogne",
+     "abv": "43%",
+     "age": "ไม่บ่ม",
+     "production_difference": "บ่มไม้ 5 ปีขึ้นไปและกากจากสองเขตชั้นดี",
+     "taste_difference": "ใบซิการ์และไม้",
+     "when_to_use": "มาร์กสำหรับ digestif และผสม cassis แบบเบอร์กันดี",
+     "thai_availability": "ไม่ยืนยัน"
+    }
+   ],
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "มาร์ก เดอ บูร์กอญ ของบริออเต้ครับ 43% กลั่นจากกากองุ่นแล้วบ่มไม้ห้าปี กลิ่นซิการ์กับวานิลลา ใช้ผสม cassis แบบเบอร์กันดีครับ",
+    "phonetic": "Marc de Bourgogne: mark de boor-go-ny",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43%",
+     "คำ Vieux Marc de Bourgogne",
+     "ระบุบ่มไม้ 5 ปี"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ซิการ์ ไม้ และผลไม้องุ่น",
+     "ธรรมดา: กลิ่นแอลกอฮอล์ดิบ"
+    ],
+    "misconceptions": [
+     "'มาร์กคือ grappa' — วิธีเดียวกันแต่คนละชื่อและกฎหมาย",
+     "'fruit spirit ต้องไม่บ่ม' — มาร์กบ่มไม้ได้"
+    ],
+    "bar_value": "ขวดเดียวที่ทำได้ทั้ง digestif และค็อกเทล"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "อนุมาน",
+    "all_expressions": "ตามแหล่งที่อ้างอิง",
+    "cocktails": "อัตราส่วนและส่วนปรับเป็นแนวปฏิบัติ",
+    "history_timeline": "ตามแหล่งที่อ้างอิง",
+    "guest_script": "ผู้ช่วยเขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+    "images": "ไม่มี URL ภาพที่ยืนยันได้",
+    "selection_guide": "แนวปฏิบัติ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "briottet vieux marc de bourgogne 43% มาร์ก กากองุ่น"
+  }
+ ],
+ "stats": {
+  "brands": 14,
+  "styles": 6,
+  "cocktails": 14,
+  "sources": 15
+ }
+}
