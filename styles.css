@@ -537,3 +537,6 @@ a.rowlink{display:block;text-decoration:none}
 .chip.era-contemporary{border-color:rgba(140,200,150,.45)}
 .chip.warn{border-color:rgba(230,160,90,.6);color:#e6a05a}
 .na{color:var(--muted);font-style:italic}
+
+.cards .catrow{grid-column:1/-1}
+.catrow .body{min-width:0}
