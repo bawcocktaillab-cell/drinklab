@@ -1350,10 +1350,11 @@ async function boot() {
     const enRes = await fetch('data/index.json', { cache: 'no-cache' });
     if (!enRes.ok) throw new Error('data/index.json HTTP ' + enRes.status);
     S.en = await enRes.json();
-    S.chunks = S.en.chunks || {};
     S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, S.en.th || {});
     mergeTH(S.en.th);
     syncCounts();
+    try { S.chunks = await ensureJSON('data/meta/chunks.json'); } catch (e) { S.chunks = S.en.chunks || {}; }
+    try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
     const qp = parseHash().q.get('lang');
     if (qp === 'en' || qp === 'th') S.lang = qp;
     buildIndex();
