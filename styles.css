@@ -511,3 +511,8 @@ body.can-install .installbtn{display:inline-flex!important}
 /* keep the brand column visible while the wide comparison scrolls */
 .cmp tbody th[scope="row"]{position:sticky;left:0;z-index:2;background:var(--panel);box-shadow:1px 0 0 var(--line-soft)}
 .cmp thead th:first-child{position:sticky;left:0;z-index:3;background:var(--panel-2)}
+
+/* ---------- cocktail links ---------- */
+a.dl,a.drinklink{color:var(--gold-2);text-decoration:none;border-bottom:1px solid rgba(200,160,90,.35)}
+a.dl:active,a.drinklink:active{opacity:.7}
+a.rowlink{display:block;text-decoration:none}
