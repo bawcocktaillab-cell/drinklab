@@ -1,0 +1,21 @@
+{
+ "version": "0.1-scaffold",
+ "note": "Standalone cocktails that have no brand recipe rows behind them. The app merges these into the cocktail library: they appear in the list, in search, and get their own page. Nothing here yet.",
+ "accepted_shapes": "either an array of drink objects, or {\"drinks\": [...]}, or {\"drinks\": {\"<id>\": {...}}}. id defaults to a slug of name.",
+ "fields": {
+  "id": "optional slug; defaults to slug(name)",
+  "name": "required, English cocktail name",
+  "ratio": "recipe string, same style as data/drinks.json (ml, dashes, parts)",
+  "method": "free text, e.g. 'Shake and double strain'",
+  "glass": "free text",
+  "base": "rum | gin | vodka | tequila | whisky | brandy | wine | thai | sake | soju | shochu | vermouth | eau de vie | grappa. Shown when no bottle is linked.",
+  "era": "classic | modern | contemporary (see data/meta/era.json for the rule)",
+  "year": "integer, when grounded",
+  "creator": "person, when grounded",
+  "venue": "bar, when grounded",
+  "source": "URL backing the recipe",
+  "variants": "optional array of alternative ratios",
+  "note": "optional free text shown on the page"
+ },
+ "drinks": []
+}
