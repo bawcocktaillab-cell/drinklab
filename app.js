@@ -1357,6 +1357,15 @@ async function boot() {
     mergeTH(S.en.th);
     syncCounts();
     try { S.chunks = await ensureJSON('data/meta/chunks.json'); } catch (e) { S.chunks = S.en.chunks || {}; }
+    try {
+      const ex = await ensureJSON('data/meta/extra.json');
+      (ex.groups || []).forEach(g => { if (!(S.en.groups || []).some(x => x.id === g.id)) S.en.groups.push(g); });
+      (ex.brands || []).forEach(b => { if (!S.en.brands.some(x => x.id === b.id)) S.en.brands.push(b); });
+      Object.keys(ex.chunks || {}).forEach(k => { S.chunks[k] = ex.chunks[k]; });
+      if (ex.stats) ['brands', 'drinks', 'expr', 'sources'].forEach(k => { if (ex.stats[k]) S.en.stats[k] = (S.en.stats[k] || 0) + ex.stats[k]; });
+      mergeTH(ex.th);
+      syncCounts();
+    } catch (e) { }
     try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
     const qp = parseHash().q.get('lang');
     if (qp === 'en' || qp === 'th') S.lang = qp;
