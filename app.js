@@ -1328,12 +1328,14 @@ function viewGinBrand(id) {
 
 
 /* ---------------- drinks ---------------- */
-const DR = { idx: null };
+const DR = { idx: null, base: null };
 function drinkSlug(n) { return String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 async function ensureDrinks() {
   if (DR.idx) return DR.idx;
-  const j = await ensureJSON('data/drinks.json');
-  DR.idx = j || {};
+  const p = [ensureJSON('data/drinks.json'), ensureJSON('data/meta/base.json').catch(() => null)];
+  const r = await Promise.all(p);
+  DR.idx = r[0] || {};
+  DR.base = r[1] || null;
   return DR.idx;
 }
 function drinkLink(name, cls) {
@@ -1364,23 +1366,24 @@ function viewDrink(id) {
 
 /* ---------------- cocktail list ---------------- */
 function drinkBase(d) {
+  if (DR.base && d && DR.base[d.id]) return DR.base[d.id];
   const t = ((d.ratio || '') + ' ' + (d.name || '')).toLowerCase();
-  if (/gin|negroni|martini|gimlet/.test(t)) return 'Gin';
-  if (/vodka|moscow|cosmo/.test(t)) return 'Vodka';
-  if (/tequila|mezcal|margarita/.test(t)) return 'Tequila';
-  if (/whisk|scotch|bourbon|rye/.test(t)) return 'Whisky';
-  if (/cognac|brandy|sidecar/.test(t)) return 'Brandy';
+  if (/\bgin\b|negroni|martini|gimlet/.test(t)) return 'Gin';
+  if (/\bvodka\b|moscow|cosmo/.test(t)) return 'Vodka';
+  if (/\btequila\b|mezcal|margarita/.test(t)) return 'Tequila';
+  if (/\bwhisk(e)?y\b|scotch|bourbon|\brye\b/.test(t)) return 'Whisky';
+  if (/\bcognac\b|brandy|sidecar/.test(t)) return 'Brandy';
   if (/champagne|prosecco|sparkling/.test(t)) return 'Wine';
-  if (/rum|rhum|cachaca|cachaça|mai tai|mojito|daiquiri/.test(t)) return 'Rum';
+  if (/\brum\b|rhum|cachaca|cachaça|mai tai|mojito|daiquiri/.test(t)) return 'Rum';
   return 'Other';
 }
-const DRBASE_TH = { Rum: 'รัม', Gin: 'จิน', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Other: 'อื่น ๆ' };
+const DRBASE_TH = { Rum: 'รัม', Gin: 'จิน', Thai: 'เหล้าไทย', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Other: 'อื่น ๆ' };
 function viewDrinks(q, base) {
   if (!DR.idx) return `<div class="empty">…</div>`;
   const all = Object.keys(DR.idx).map(k => DR.idx[k]);
   const bases = {};
   all.forEach(d => { const b = drinkBase(d); bases[b] = (bases[b] || 0) + 1; });
-  const order = ['Rum', 'Gin', 'Vodka', 'Tequila', 'Whisky', 'Brandy', 'Wine', 'Other'].filter(b => bases[b]);
+  const order = ['Rum', 'Gin', 'Thai', 'Vodka', 'Tequila', 'Whisky', 'Brandy', 'Wine', 'Other'].filter(b => bases[b]);
   const term = (q || '').toLowerCase();
   const chips = [`<a class="chip ${!base ? 'gold' : ''}" href="#/drinks">${esc(g2('ทั้งหมด', 'All'))} · ${all.length}</a>`]
     .concat(order.map(b => `<a class="chip ${base === b ? 'gold' : ''}" href="#/drinks?base=${esc(b)}">${esc(g2(DRBASE_TH[b] || b, b))} · ${bases[b]}</a>`)).join('');
