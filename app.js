@@ -1189,7 +1189,7 @@ function searchResults(q) {
       <div class="sub">${h.th ? esc(h.th) : ''}${h.type === 'drink' ? (h.th ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
     </a>`;
   return `${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
-    ${(drinks.length + stand.length) ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length + stand.length}</div>${drinks.map(item).join('')}${stand.map(h => `<a class="res-item" href="#/drink/${esc(h.id)}"><div><h4>${esc(h.name)}</h4><div class="sub">${esc(baseLabel(baseKeyOf(h)))}${h.type ? ' · ' + esc(typeLabel(h.type)) : ''} · ${esc(eraLabel(eraOf(h)))}${h.glass ? ' · ' + esc(h.glass) : ''}</div></div></a>`).join('')}</div>` : ''}`;
+    ${(drinks.length + stand.length) ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length + stand.length}</div>${drinks.map(item).join('')}${stand.map(h => `<a class="res-item" href="#/drink/${esc(h.id)}"><div><h4>${esc(h.name)}</h4><div class="sub">${esc(baseLabel(baseKeyOf(h)))}${(h.type && baseLabel(baseKeyOf(h)) !== typeLabel(h.type)) ? ' · ' + esc(typeLabel(h.type)) : ''} · ${esc(eraLabel(eraOf(h)))}${h.glass ? ' · ' + esc(h.glass) : ''}</div></div></a>`).join('')}</div>` : ''}`;
 }
 function viewSearch(q) {
   q = q || '';
