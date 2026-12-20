@@ -1,0 +1,23 @@
+{
+ "buckets": {
+  "classic": {
+   "th": "คลาสสิก",
+   "en": "Classic",
+   "rule_en": "In the canon before roughly the 1950s: pre-Prohibition and Savoy-era drinks.",
+   "rule_th": "อยู่ในตำราก่อนราวทศวรรษ 1950 ทั้งยุคก่อนห้ามเหล้าและยุค Savoy"
+  },
+  "modern": {
+   "th": "โมเดิร์นคลาสสิก",
+   "en": "Modern classic",
+   "rule_en": "The 1980s-2000s revival canon.",
+   "rule_th": "ตำรายุคฟื้นฟู ราวทศวรรษ 1980-2000"
+  },
+  "contemporary": {
+   "th": "ร่วมสมัย",
+   "en": "Contemporary",
+   "rule_en": "Created recently enough not to be canon yet.",
+   "rule_th": "สร้างใหม่พอที่ยังไม่นับเป็นตำรา"
+  }
+ },
+ "drinks": {}
+}
