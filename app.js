@@ -1495,6 +1495,16 @@ async function ensureDrinks() {
   DR.era = (r[2] && r[2].drinks) || {};
   DR.eraRule = (r[2] && r[2].buckets) || {};
   try {
+    const mt = await ensureJSON('data/meta/drinks-meta.json').catch(() => null);
+    if (mt && mt.drinks) {
+      DR.era = mt.drinks;
+      DR.eraLabelsTh = mt.era_labels_th || {};
+      DR.eraRuleText = mt.era_rule || '';
+      DR.generalSource = mt.general_source || '';
+      DR.garnishBasis = mt.garnish_basis_values || {};
+    }
+  } catch (e) { }
+  try {
     const ex = normExtra(await ensureJSON('data/drinks-extra.json').catch(() => null));
     Object.keys(ex).forEach(k => {
       if (!DR.idx[k]) DR.idx[k] = ex[k];
@@ -1525,20 +1535,82 @@ function baseKeyOf(d) {
   if (raw) { for (const k in BASE_KEYS) if (raw.indexOf(k) >= 0) return BASE_KEYS[k]; }
   return drinkBase(d);
 }
-function eraOf(d) { return (DR.era && DR.era[d && d.id]) || (d && d.era ? { era: d.era, year: d.year, creator: d.creator, venue: d.venue } : null); }
-function eraLabel(key) {
-  const b = (DR.eraRule || {})[key] || {};
-  if (isTH()) return b.th || (key === 'classic' ? 'คลาสสิก' : key === 'modern' ? 'โมเดิร์นคลาสสิก' : key === 'contemporary' ? 'ร่วมสมัย' : key || '');
-  return b.en || (key === 'classic' ? 'Classic' : key === 'modern' ? 'Modern classic' : key === 'contemporary' ? 'Contemporary' : key || '');
+function eraOf(d) {
+  const m = (DR.era && DR.era[d && d.id]) || null;
+  if (m) return m;
+  if (d && d.era) return { era: d.era, year: d.year, creator: d.creator, bar: d.venue };
+  return null;
 }
-function eraBadge(d, short) {
+function eraKeyOf(e) {
+  const v = String((e && e.era) || '').toLowerCase();
+  if (!v) return 'none';
+  if (v.indexOf('modern') === 0) return 'modern';
+  if (v.indexOf('contemporary') === 0) return 'contemporary';
+  if (v.indexOf('classic') === 0) return 'classic';
+  return 'none';
+}
+function eraLabel(e) {
+  const raw = String((e && e.era) || '');
+  if (!raw || eraKeyOf(e) === 'none') return g2('ไม่ทราบที่มา', 'not established');
+  if (isTH()) { const t = (DR.eraLabelsTh || {})[raw]; if (t) return t; }
+  return raw;
+}
+function eraBadge(d) {
   const e = eraOf(d);
-  if (!e || !e.era) return `<span class="chip coming">${esc(g2('ยุคยังไม่ระบุ', 'era not established'))}</span>`;
-  const bits = [eraLabel(e.era)];
-  if (e.year) bits.push(String(e.year));
-  const txt = bits.join(' · ');
-  return `<span class="chip era-${esc(e.era)}">${esc(txt)}</span>`;
+  const k = eraKeyOf(e);
+  const txt = eraLabel(e) + ((e && e.year && e.year !== 'not established') ? ' · ' + e.year : '');
+  return `<span class="chip era-${esc(k)}">${esc(txt)}</span>`;
 }
+const PRECISION = {
+  'exact': ['ระบุปีได้', 'exact'],
+  'decade': ['ระดับทศวรรษ', 'decade'],
+  'circa': ['ราว', 'circa'],
+  'period': ['ช่วงเวลา', 'period'],
+  'first written mention': ['หลักฐานลายลักษณ์ครั้งแรก', 'first written mention'],
+  'parent drink': ['สืบทอดจากสูตรต้นทาง', 'inherited from the parent drink'],
+  'century': ['ระดับศตวรรษ', 'century'],
+  'not established': ['ไม่ทราบ', 'not established']
+};
+function precisionLabel(p) {
+  const v = PRECISION[String(p || '').trim()];
+  if (!v) return g2('ไม่ทราบ', 'not established');
+  return g2(v[0], v[1]);
+}
+function naVal(v, fallbackTh, fallbackEn) {
+  const s = String(v == null ? '' : v).trim();
+  if (!s || s.toLowerCase() === 'not established') return `<span class="na">${esc(g2(fallbackTh || 'ไม่ทราบ', fallbackEn || 'not established'))}</span>`;
+  return esc(s);
+}
+function garnishChip(basis) {
+  const b = String(basis || '').trim();
+  if (b === 'documented') return `<span class="chip gold">${esc(g2('มีหลักฐาน', 'documented'))}</span>`;
+  if (b.indexOf('inherited') >= 0) return `<span class="chip warn">${esc(g2('สืบทอดจากสูตรต้นทาง', 'inherited from the parent drink'))}</span>`;
+  return `<span class="chip coming">${esc(g2('ไม่มีหลักฐาน', 'not established'))}</span>`;
+}
+function eraSection(d) {
+  const e = eraOf(d);
+  const rule = String((DR.eraRuleText || '') || '');
+  const legend = ['classic', 'modern', 'contemporary'].map(k => {
+    const b = (DR.eraRule || {})[k] || {};
+    return `<div class="kv"><div class="k">${esc(g2(b.th || k, b.en || k))}</div><div class="v" style="font-size:13px">${esc(isTH() ? (b.rule_th || '') : (b.rule_en || ''))}</div></div>`;
+  }).join('');
+  const srcs = (e && e.sources && e.sources.length) ? e.sources : [];
+  const body = e
+    ? `<div class="kv"><div class="k">${esc(g2('ยุค', 'Era'))}</div><div class="v">${esc(eraLabel(e))}</div></div>
+       <div class="kv"><div class="k">${esc(g2('ปี', 'Year'))}</div><div class="v">${(e.year && e.year !== 'not established') ? `<b>${esc(e.year)}</b> · ${esc(precisionLabel(e.year_precision))}` : naVal(e.year, 'ไม่ทราบปี', 'not established')}</div></div>
+       <div class="kv"><div class="k">${esc(g2('ผู้สร้าง', 'Creator'))}</div><div class="v">${naVal(e.creator, 'ไม่ทราบผู้สร้าง', 'not established')}</div></div>
+       <div class="kv"><div class="k">${esc(g2('บาร์ / ที่มา', 'Bar / origin'))}</div><div class="v">${naVal(e.bar, 'ไม่ทราบที่มา', 'not established')}</div></div>
+       ${e.era_note ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุยุค', 'Era note'))}</div><div class="v" style="font-size:13px">${esc(e.era_note)}</div></div>` : ''}`
+    : `<p class="f">${esc(g2('ยังไม่มีข้อมูลยุคของสูตรนี้', 'No era recorded for this recipe.'))}</p>`;
+  const garnish = e
+    ? `<div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${naVal(e.garnish, 'ไม่มีข้อมูลเครื่องตกแต่ง', 'not established')} ${garnishChip(e.garnish_basis)}</div></div>
+       ${e.garnish_note ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุเครื่องตกแต่ง', 'Garnish note'))}</div><div class="v" style="font-size:13px">${esc(e.garnish_note)}</div></div>` : ''}`
+    : '';
+  const history = e && e.history ? `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v" style="font-size:14px">${esc(e.history)}</div></div>` : `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${naVal('', 'ยังไม่มีข้อมูลที่ตรวจแล้ว', 'not established')}</div></div>`;
+  const sourceRow = (srcs.length || (e && e.source)) ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Sources'))}</div><div class="v src-list">${(srcs.length ? srcs : [e.source]).map(u2 => `<div><a href="${esc(u2)}" target="_blank" rel="noopener">${esc(u2)}</a></div>`).join('')}</div></div>` : '';
+  return sec('drera', 'ERA AND GARNISH', 'drink.era', body + garnish + history + sourceRow + `<div class="subsec-label">${esc(g2('เกณฑ์ที่ใช้', 'The rule used'))}</div>${legend}${DR.generalSource ? `<div class="kv"><div class="k">${esc(g2('แหล่งอ้างอิงหลัก', 'General source'))}</div><div class="v src-list"><a href="${esc(DR.generalSource)}" target="_blank" rel="noopener">${esc(DR.generalSource)}</a></div></div>` : ''}`);
+}
+
 function drinkLink(name, cls) {
   const sl = drinkSlug(name);
   if (!sl) return esc(name);
@@ -1560,7 +1632,7 @@ function viewDrink(id) {
     <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span><span class="chip">${d.n_brands ? d.n_brands + ' ' + esc(g2('ขวดที่ใช้ได้', 'bottles')) : esc(g2('ยังไม่ผูกขวด', 'no bottle linked'))}</span>${eraBadge(d)}</div>
   </div>
   ${sec('dring', 'RECIPE', 'drink.recipe', rows + (d.variants && d.variants.length ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
-  ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div><div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${esc(g2('ไม่มีในข้อมูลสูตรที่เก็บไว้', 'not recorded in the recipe data'))}</div></div><div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${esc(g2('ยังไม่มีข้อมูลอ้างอิงที่ตรวจแล้วสำหรับสูตรนี้', 'no grounded history recorded for this recipe yet'))}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
+  ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
   ${eraSection(d)}
   ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : sec('drbrands', 'WHICH BOTTLE', 'drink.brands', `<p class="f">${esc(g2('สูตรนี้ยังไม่มีขวดผูกไว้ในคลัง — เหล้าหลักที่ต้องใช้คือ', 'No bottle is linked to this recipe yet. The base spirit it needs is'))}</p><div class="chips"><a class="chip gold" href="#/drinks?base=${esc(baseKeyOf(d))}">${esc(g2((DRBASE_TH[baseKeyOf(d)] || baseKeyOf(d)), baseKeyOf(d)))}</a></div>`)}`;
 }
@@ -1611,7 +1683,7 @@ function viewDrinks(q, base) {
     return `<div class="group-head"><h2>${esc(g2(DRBASE_TH[b] || b, b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
       <div class="drinklist">${list.map(d => `<a class="drinkrow" href="#/drink/${esc(d.id)}">
         <b>${esc(d.name)}</b>${(S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
-        <span class="dmeta">${esc(d.glass || '')}${d.n_brands ? ' · ' + d.n_brands + ' ' + esc(g2('ขวด', 'bottles')) : ''} · ${esc((eraOf(d) && eraOf(d).era) ? eraLabel(eraOf(d).era) + (eraOf(d).year ? ' ' + eraOf(d).year : '') : g2('ยุคยังไม่ระบุ', 'era not established'))}</span></a>`).join('')}</div>`;
+        <span class="dmeta">${esc(d.glass || '')}${d.n_brands ? ' · ' + d.n_brands + ' ' + esc(g2('ขวด', 'bottles')) : ''} · ${esc(eraLabel(eraOf(d)) + ((eraOf(d) && eraOf(d).year && eraOf(d).year !== 'not established') ? ' ' + eraOf(d).year : ''))}</span></a>`).join('')}</div>`;
   }).join('');
   return `<div class="hero" style="padding:18px 0 4px">
     <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
