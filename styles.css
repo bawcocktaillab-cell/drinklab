@@ -535,3 +535,5 @@ a.rowlink{display:block;text-decoration:none}
 .chip.era-classic{border-color:rgba(212,175,55,.55)}
 .chip.era-modern{border-color:rgba(120,180,220,.5)}
 .chip.era-contemporary{border-color:rgba(140,200,150,.45)}
+.chip.warn{border-color:rgba(230,160,90,.6);color:#e6a05a}
+.na{color:var(--muted);font-style:italic}
