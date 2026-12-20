@@ -13,6 +13,7 @@ const S = {
   built: false,
   mixerHash: '',
   mixerResults: null,
+  cmpAll: false,
   idx: []
 };
 
@@ -36,15 +37,41 @@ const UI = {
 
   'home.eyebrow': ['RUM · คลังความรู้', 'RUM · KNOWLEDGE BASE'],
   'home.title': ['รู้จักรัมให้ลึก<br>ถึงก้นขวด', 'Know rum<br>to the bottom of the bottle'],
-  'home.lead': ['สิบสองขวดที่คุณเจอบ่อยที่สุดในไทย พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
-                'Twelve bottles you meet most often in Thailand: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
+  'home.lead': ['สามสิบเก้าขวดที่คุณเจอบ่อยที่สุดในไทย จัดกลุ่มตามสไตล์การผลิต พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
+                'Thirty-nine bottles you meet most often in Thailand, grouped by how they are made: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
   'home.statBrands': ['แบรนด์', 'brands'],
   'home.statDrinks': ['ค็อกเทล', 'cocktails'],
   'home.statExpr': ['รุ่นที่ขายในไทย', 'expressions'],
   'home.basics': ['พื้นฐานรัม 101', 'Rum basics 101'],
   'home.install': ['ติดตั้งแอป', 'Install app'],
-  'home.allRums': ['ทั้ง 12 ขวด', 'All twelve bottles'],
+  'home.allRums': ['ทั้ง 39 ขวด', 'All 39 bottles'],
+  'home.bottles': ['ขวด', 'bottles'],
+  'home.regions': ['พื้นที่ผลิต 7 กลุ่ม', 'Seven regions'],
   'home.cardHint': ['แตะที่ขวดเพื่อเปิดหน้าเต็ม', 'Tap a bottle for the full page'],
+
+  'regions.title': ['พื้นที่ผลิต', 'Regions'],
+  'regions.lead': ['สไตล์ของรัมไม่ได้มาจากประเทศใดประเทศหนึ่ง แต่มาจากวัตถุดิบ หม้อกลั่น การหมัก ถังไม้ และสิ่งที่กฎหมายกำหนด อ่านกลไกก่อน แล้วค่อยอ่านผลที่ได้ในแก้ว',
+                   'Rum style is not a single origin rule: it comes from the raw material, the still, the fermentation, the cask, and what the local law fixes. Read the mechanism first, then the taste it produces.'],
+  'regions.mechanism': ['กลไกที่ทำให้เกิดสไตล์', 'The mechanism behind the style'],
+  'regions.howto': ['วิธีใช้หน้านี้', 'How to use this page'],
+  'regions.where': ['อยู่ที่ไหน', 'Where'],
+  'regions.raw': ['วัตถุดิบ', 'Raw material'],
+  'regions.stills': ['หม้อกลั่น', 'Stills'],
+  'regions.fermentation': ['การหมักและยีสต์', 'Fermentation and yeast'],
+  'regions.ester': ['ระดับเอสเทอร์', 'Ester level'],
+  'regions.law': ['กฎหมายกำหนดอะไร', 'What the law fixes'],
+  'regions.taste': ['ผลต่อรส', 'What it does to flavour'],
+  'regions.glass': ['ดูออกได้อย่างไรในแก้ว', 'How to tell in the glass'],
+  'regions.brands': ['ขวดในไฟล์นี้', 'Bottles in this file'],
+  'regions.k.pot_still': ['หม้อกลั่น (pot still)', 'Pot still'],
+  'regions.k.column_still': ['คอลัมน์กลั่น (column still)', 'Column still'],
+  'regions.k.fermentation': ['การหมัก', 'Fermentation'],
+  'regions.k.ester': ['เอสเทอร์', 'Esters'],
+  'regions.k.law': ['กฎหมาย/GI', 'Law and GI'],
+
+  'compare.byGroup': ['แยกตามกลุ่มสไตล์', 'By style group'],
+  'compare.all': ['เทียบทั้ง 39 ขวดในตารางเดียว', 'Compare all 39 in one table'],
+  'compare.allHide': ['ย่อตารางรวม', 'Collapse the full table'],
 
   'basics.title': ['พื้นฐานรัม', 'Rum basics'],
   'basics.overview': ['รัมคืออะไร', 'What rum is'],
@@ -180,7 +207,7 @@ const UI = {
   'search.none': ['ไม่พบ ลองคำอื่น เช่น "ฟังก์" "น้ำผึ้ง" "Mai Tai"', 'Nothing found. Try another word.'],
   'search.hint': ['พิมพ์เพื่อค้นหาทั่วทั้ง 12 ขวดและ 129 สูตร', 'Type to search all 12 bottles and 129 drinks'],
 
-  'compare.title': ['เทียบ 12 ขวดในตารางเดียว', 'All twelve bottles, side by side'],
+  'compare.title': ['เทียบ 39 ขวด แยกตามกลุ่ม', 'Thirty-nine bottles, group by group'],
   'compare.lead': ['เลื่อนซ้ายขวาได้ ชื่อขวดจะอยู่ติดขอบซ้ายตลอด', 'Scroll sideways; the brand column stays pinned on the left.'],
   'compare.howToRead': ['วิธีอ่านตาราง', 'How to read it'],
   'compare.colNotes': ['คำอธิบายคอลัมน์', 'Column notes'],
@@ -188,6 +215,7 @@ const UI = {
   'compare.scrollHint': ['เลื่อนตารางไปทางขวา →', 'Scroll the table →'],
   'compare.col.brand': ['ขวด', 'Brand'],
   'compare.col.style': ['สไตล์', 'Style'],
+  'compare.col.group': ['กลุ่ม', 'Group'],
   'compare.col.abv': ['ดีกรี', 'ABV'],
   'compare.col.base': ['วัตถุดิบ', 'Base'],
   'compare.col.still': ['หม้อกลั่น', 'Still'],
@@ -296,10 +324,52 @@ const countryTH = c => COUNTRY[c] || c;
 const ABV_TH = {
   'bacardi-carta-blanca': '40%',
   'havana-club-3': '40%',
-  'captain-morgan-original-spiced': '40%'
+  'captain-morgan-original-spiced': '40%',
+  'mount-gay-xo': '40%'
 };
 const abvMain = b => ABV_TH[b.id] || b.abv;
 const abvAlt = b => (ABV_TH[b.id] ? b.abv : '');
+const ROW_BRAND = {
+ "Bacardi Carta Blanca": "bacardi-carta-blanca",
+ "Havana Club Anejo 3": "havana-club-3",
+ "Captain Morgan Original Spiced Gold": "captain-morgan-original-spiced",
+ "Malibu": "malibu",
+ "Mount Gay Eclipse": "mount-gay-eclipse",
+ "Appleton Estate Signature Blend": "appleton-estate-signature",
+ "Diplomatico Reserva Exclusiva": "diplomatico-reserva-exclusiva",
+ "Ron Zacapa Centenario 23": "ron-zacapa-23",
+ "Wray & Nephew White Overproof": "wray-and-nephew-overproof",
+ "Chalong Bay Pure Series": "chalong-bay-pure-series",
+ "SangSom Rum": "sangsom",
+ "Phraya Deep Matured Gold": "phraya",
+ "Havana Club Añejo 7 Años": "havana-club-7",
+ "Bacardi Reserva Ocho": "bacardi-reserva-ocho",
+ "Flor de Caña Gran Reserva 7": "flor-de-cana-7",
+ "Flor de Caña 12 Year": "flor-de-cana-12",
+ "Santa Teresa 1796": "santa-teresa-1796",
+ "Matusalem Gran Reserva 15": "matusalem-gran-reserva-15",
+ "Smith & Cross Traditional Jamaica Rum": "smith-and-cross",
+ "Appleton Estate 12 Year Old Rare Casks": "appleton-estate-12",
+ "Hampden Estate HLCF Classic (Overproof)": "hampden-hlcf",
+ "Rum-Bar Gold": "rum-bar-gold",
+ "Mount Gay XO": "mount-gay-xo",
+ "Pusser's British Navy Rum (Blue Label, 40%)": "pussers",
+ "Gosling's Black Seal": "goslings-black-seal",
+ "Myers's Original Dark Rum": "myerss",
+ "Lamb's Navy Rum": "lambs-navy",
+ "El Dorado 12 Year Old": "el-dorado-12",
+ "El Dorado 15 Year Old": "el-dorado-15",
+ "Lemon Hart 151": "lemon-hart-151",
+ "Rhum Clément V.S.O.P.": "clement-vsop",
+ "Trois Rivières VSOP Réserve Spéciale": "trois-rivieres-vsop",
+ "Le Rhum Vieux par Neisson": "neisson-vieux",
+ "Rhum J.M V.S.O.P.": "rhum-jm-vsop",
+ "The Kraken Black Spiced Rum": "kraken",
+ "Sailor Jerry Spiced Rum": "sailor-jerry",
+ "Dead Man's Fingers Spiced Rum": "dead-mans-fingers",
+ "Bumbu The Original": "bumbu",
+ "Mekhong Thai Spirit (Thai Flavoured Rum)": "mekhong"
+};
 const shortCountry = c => String(c).replace(/\(.*?\)/g, '').split(',')[0].trim();
 
 function brandById(id) { return S.en.brands.find(b => b.id === id); }
@@ -341,12 +411,37 @@ function list(items, cls = 'clean') {
   return `<ul class="${cls}">${items.filter(Boolean).map(i => `<li>${i}</li>`).join('')}</ul>`;
 }
 
+/* ---------------- style groups ---------------- */
+function regionGroups() { return (S.en.regions && S.en.regions.groups) || []; }
+function groupIdxFor(b) {
+  const gs = regionGroups();
+  for (let i = 0; i < gs.length; i++) if (gs[i].name.indexOf(b.rum_group || '') === 0) return i;
+  return -1;
+}
+function groupLabel(gi, g) { return fld('r.groups[' + gi + '].name', g.name, 'span', 'glabel'); }
+function srcURLs(urls) {
+  if (!urls || !urls.length) return '';
+  return `<div class="subsec-label">${esc(u('common.sources'))}</div><div class="src-list">${urls.map(x => `<div><a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a></div>`).join('')}</div>`;
+}
+
 /* ---------------- views: home ---------------- */
 function viewHome() {
   const d = S.en;
   const nDrinks = d.brands.reduce((a, b) => a + b.cocktails.length, 0);
   const nExpr = d.brands.reduce((a, b) => a + b.all_expressions.length, 0);
-  const cards = d.brands.map(b => card(b)).join('');
+  const gs = regionGroups();
+  const blocks = gs.map((g, gi) => {
+    const blist = d.brands.filter(b => groupIdxFor(b) === gi);
+    if (!blist.length) return '';
+    return `<div class="group-head" id="g-${esc(g.id)}">
+      <h2>${groupLabel(gi, g)}</h2>
+      <div class="group-meta">
+        <span class="group-count">${blist.length} ${esc(u('home.bottles'))}</span>
+        <a class="group-link" href="#/regions/${esc(g.id)}">${esc(u('regions.title'))} →</a>
+      </div>
+    </div>
+    <div class="cards">${blist.map(card).join('')}</div>`;
+  }).join('');
   return `
   <div class="hero">
     <div class="eyebrow">${esc(u('home.eyebrow'))}</div>
@@ -360,11 +455,12 @@ function viewHome() {
   </div>
   <div class="heroacts">
     <a class="chip gold" href="#/basics">${esc(u('home.basics'))} →</a>
+    <a class="chip gold" href="#/regions">${esc(u('home.regions'))} →</a>
     <button type="button" class="chip gold installbtn" id="installbtn">${esc(u('home.install'))}</button>
   </div>
   <div class="sec-head" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
-  <div class="cards">${cards}</div>
-  <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v1</footer>`;
+  ${blocks}
+  <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v2 · RUM DEEP v4</footer>`;
 }
 
 function card(b) {
@@ -384,6 +480,44 @@ function card(b) {
       <div class="minibars">${mini}</div>
     </div>
   </a>`;
+}
+
+/* ---------------- views: regions ---------------- */
+function viewRegions(focus) {
+  const r = S.en.regions;
+  if (!r) return `<div class="empty">—</div>`;
+  const mk = Object.keys(r.mechanism_key || {});
+  const legend = mk.map(k => `<div class="kv"><div class="k">${esc(u('regions.k.' + k))}</div><div class="v">${fld('r.mechanism_key.' + k, r.mechanism_key[k], 'span')}</div></div>`).join('');
+  const body = r.groups.map((g, gi) => {
+    const chips = (g.brands_in_file || []).map(id => {
+      const b = brandById(id);
+      return b ? `<a class="chip" href="#/brand/${esc(b.id)}">${esc(b.name)}</a>` : '';
+    }).join('');
+    const row = (labelKey, field, path) => `<div class="kv"><div class="k">${esc(u(labelKey))}</div><div class="v">${fld('r.groups[' + gi + '].' + path, field, 'span')}</div></div>`;
+    return `<section class="sec region" id="r-${esc(g.id)}">
+      <div class="sec-head"><span class="sec-label">REGION</span><h2>${groupLabel(gi, g)}</h2></div>
+      ${row('regions.where', g.where, 'where')}
+      ${row('regions.raw', g.raw_material, 'raw_material')}
+      ${row('regions.stills', g.stills, 'stills')}
+      ${row('regions.fermentation', g.fermentation_and_yeast, 'fermentation_and_yeast')}
+      ${row('regions.ester', g.ester_level, 'ester_level')}
+      ${row('regions.law', g.law, 'law')}
+      <div class="note-block mech"><div class="subsec-label">${esc(u('regions.taste'))}</div>${fld('r.groups[' + gi + '].what_it_does_to_flavour', g.what_it_does_to_flavour, 'p', 'f')}</div>
+      <div class="note-block"><div class="subsec-label">${esc(u('regions.glass'))}</div>${fld('r.groups[' + gi + '].how_to_tell_in_the_glass', g.how_to_tell_in_the_glass, 'p', 'f')}</div>
+      <div class="subsec-label">${esc(u('regions.brands'))}</div>
+      <div class="chips">${chips}</div>
+      ${srcURLs(g.sources)}
+    </section>`;
+  }).join('');
+  return `<div class="crumbs"><a href="#/">← ${esc(u('common.back'))}</a></div>
+    <div class="hero" style="padding-top:10px">
+      <div class="eyebrow">TERROIR · ${r.groups.length}</div>
+      <h1 style="font-size:30px">${biU('regions.title')}</h1>
+      <p>${fld('r.intro', r.intro, 'span', 'f lead')}</p>
+    </div>
+    ${sec('mechanism', 'MECHANISM', 'regions.mechanism', legend)}
+    ${sec('howto', 'HOW TO USE', 'regions.howto', fld('r.how_to_use_this', r.how_to_use_this, 'p', 'f lead'))}
+    ${body}`;
 }
 
 /* ---------------- views: basics ---------------- */
@@ -677,40 +811,74 @@ function viewBrand(id) {
 }
 
 /* ---------------- views: compare ---------------- */
-function viewCompare() {
-  const d = S.en, t = d.category_comparison_table, g = d.category_selection_guide;
-  const numCols = ['sweet_0_5', 'funk_0_5', 'smoke_0_5', 'oak_0_5', 'heat_0_5'];
-  const cols = t.columns;
+const CMP_NUM = ['sweet_0_5', 'funk_0_5', 'smoke_0_5', 'oak_0_5', 'heat_0_5'];
+function cmpRowIdx() {
+  const m = new Map();
+  S.en.category_comparison_table.rows.forEach((r, i) => m.set(r.brand, i));
+  return m;
+}
+function cmpTable(rows, ri) {
+  const t = S.en.category_comparison_table, cols = t.columns;
   const head = cols.map(c => `<th>${esc(u('compare.col.' + c))}</th>`).join('');
-  const body = t.rows.map((r, ri) => {
+  const body = rows.map(r => {
+    const i = ri.get(r.brand);
     const cells = cols.map(c => {
-      if (c === 'brand') return `<th scope="row">${esc(r.brand)}</th>`;
+      if (c === 'brand') {
+        const b = brandById(ROW_BRAND[r.brand] || '');
+        return `<th scope="row">${b ? `<a href="#/brand/${esc(b.id)}">${esc(r.brand)}</a>` : esc(r.brand)}</th>`;
+      }
       if (c === 'abv') {
-        const bb = d.brands[ri];
-        const th = bb && ABV_TH[bb.id];
+        const bid = ROW_BRAND[r.brand];
+        const th = bid && ABV_TH[bid];
         if (th && isTH()) {
           return `<td class="abvcell"><b>${esc(th)}</b> <span class="abvth">ไทย</span><br><span class="abveu">${esc(r[c])}</span></td>`;
         }
         return `<td class="abvcell">${esc(r[c])}</td>`;
       }
-      if (numCols.includes(c)) {
+      if (CMP_NUM.indexOf(c) >= 0) {
         const v = Number(r[c] || 0);
-        const dots = [1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'on' + (v >= 4 ? ' hi' : '') : ''}"></i>`).join('');
+        const dots = [1, 2, 3, 4, 5].map(n => `<i class="${n <= v ? 'on' + (v >= 4 ? ' hi' : '') : ''}"></i>`).join('');
         return `<td class="num"><span class="dots">${dots}</span><b>${v}</b></td>`;
       }
-      return `<td>${fld('t.rows[' + ri + '].' + c, r[c], 'span', '')}</td>`;
+      return `<td>${fld('t.rows[' + i + '].' + c, r[c], 'span', '')}</td>`;
     }).join('');
     return `<tr>${cells}</tr>`;
   }).join('');
+  return `<div class="tablewrap"><table class="cmp"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+
+function viewCompare() {
+  const d = S.en, t = d.category_comparison_table, g = d.category_selection_guide;
+  const ri = cmpRowIdx();
+  const gs = regionGroups();
+  const gOf = r => {
+    for (let i = 0; i < gs.length; i++) if (gs[i].name.indexOf(r.group || '') === 0) return i;
+    return -1;
+  };
+  const sections = gs.map((grp, gi) => {
+    const rows = t.rows.filter(r => gOf(r) === gi);
+    if (!rows.length) return '';
+    return `<section class="sec" id="c-${esc(grp.id)}">
+      <div class="sec-head"><span class="sec-label">${rows.length} RUMS</span><h2>${groupLabel(gi, grp)}</h2></div>
+      ${cmpTable(rows, ri)}
+    </section>`;
+  }).join('');
+  const toggle = `<button type="button" class="chip gold cmptoggle" data-toggle-all>${esc(S.cmpAll ? u('compare.allHide') : u('compare.all'))} · ${t.rows.length}</button>`;
+  const all = S.cmpAll ? `<section class="sec" id="cmpall">
+      <div class="sec-head"><span class="sec-label">ALL ${t.rows.length}</span><h2>${biU('compare.all')}</h2></div>
+      ${cmpTable(t.rows, ri)}
+      <div class="scrollhint">↔ ${esc(u('compare.scrollHint'))}</div>
+    </section>` : '';
   const notes = Object.keys(t.column_notes).map(k => `<div class="kv"><div class="k">${esc(k.replace('_0_5', ''))}</div><div class="v" style="font-size:14px">${fld('t.column_notes.' + k, t.column_notes[k], 'span')}</div></div>`).join('');
   const gl = (arr, key, cls) => (arr || []).length ? list(arr.map((x, i) => fld('c.category_selection_guide.' + key + '[' + i + ']', x, 'span', '')), cls) : '';
   return `<div class="hero" style="padding:22px 0 6px">
       <div class="eyebrow">COMPARE · ${esc(d.brands.length)} RUMS</div>
       <h1 style="font-size:30px">${biU('compare.title')}</h1>
       <p>${esc(u('compare.lead'))}</p>
+      <div class="heroacts" style="margin-top:14px">${toggle}</div>
     </div>
-    <div class="tablewrap"><table class="cmp"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
-    <div class="scrollhint">↔ ${esc(u('compare.scrollHint'))}</div>
+    ${sections}
+    ${all}
     ${sec('howto', 'HOW TO READ', 'compare.howToRead', fld('t.how_to_read', t.how_to_read, 'p', 'f lead') + `<div class="subsec-label">${esc(u('compare.colNotes'))}</div>` + notes)}
     ${sec('catguide', 'BUYING', 'compare.selGuide', `
       <div class="subsec-label">${esc(u('labels.labelChecks'))}</div>${gl(g.label_checks, 'label_checks')}
@@ -720,6 +888,7 @@ function viewCompare() {
       ${g.which_to_drop_first ? `<div class="note-block">${fld('c.category_selection_guide.which_to_drop_first', g.which_to_drop_first, 'p', 'f')}</div>` : ''}`)}`;
 }
 
+/* ---------------- mixer engine ---------------- */
 /* ---------------- mixer engine ---------------- */
 const FEAT = {
   sweet: ['syrup', 'sugar', 'grenadine', 'orgeat', 'honey', 'liqueur', 'coconut cream', 'cola', 'tonic', 'maple', 'falernum', 'curaçao', 'curacao', 'cordial', 'condensed milk', 'peach', 'apricot', 'maraschino', 'schnapps', 'chartreuse', 'demerara'],
@@ -944,6 +1113,7 @@ function render() {
   const v = $('#view');
   let html = '', tab = 'home';
   if (seg[0] === 'brand') html = viewBrand(seg[1]);
+  else if (seg[0] === 'regions') html = viewRegions(seg[1]);
   else if (seg[0] === 'compare') { html = viewCompare(); tab = 'compare'; }
   else if (seg[0] === 'mixer') {
     if (location.hash !== S.mixerHash && (q.get('dir') || q.get('str') || q.get('n'))) {
@@ -994,6 +1164,14 @@ function onClick(e) {
   const langBtn = t.closest('[data-lang-btn]');
   if (langBtn) { applyLang(langBtn.dataset.langBtn); return; }
 
+  const cmpBtn = t.closest('[data-toggle-all]');
+  if (cmpBtn) {
+    S.cmpAll = !S.cmpAll;
+    render();
+    const box = document.getElementById('cmpall');
+    if (box && S.cmpAll) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
   const enChip = t.closest('[data-toggle-en]');
   if (enChip) {
     const s = enChip.closest('.sec');
@@ -1062,8 +1240,8 @@ async function boot() {
   if (saved === 'en' || saved === 'th') S.lang = saved;
   try {
     const [enRes, thRes] = await Promise.all([
-      fetch('rum-en.json', { cache: 'no-cache' }),
-      fetch('rum-th.json', { cache: 'no-cache' }).catch(() => null)
+      fetch('rum-v4-en.json', { cache: 'no-cache' }),
+      fetch('rum-v4-th.json', { cache: 'no-cache' }).catch(() => null)
     ]);
     if (!enRes.ok) throw new Error('rum-en.json HTTP ' + enRes.status);
     S.en = await enRes.json();
