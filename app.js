@@ -1455,6 +1455,9 @@ function renderNow() {
   else html = viewHome();
   v.innerHTML = html;
   wireInstall();
+  if (!DR.idx && document.getElementById('statDrinks')) {
+    ensureDrinks().then(() => { const e = document.getElementById('statDrinks'); if (e && DR.idx) e.textContent = Object.keys(DR.idx).length; }).catch(() => { });
+  }
   $$('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
   window.scrollTo(0, 0);
   if (q.get('only')) {
