@@ -8,7 +8,8 @@
    "classic": "ก่อนราวปี 1950",
    "modern-classic": "1950-2009",
    "contemporary": "2010 ขึ้นไป"
-  }
+  },
+  "needs_bottles_policy": "needs_bottles เป็น array ของ id ขวดในไฟล์ EauDeVie_Deep_TH.json; needs_bottles_th คือชื่อไทยของขวดเดียวกัน; needs_category_th บอกประเภทที่ต้องใช้เมื่อไม่มีขวดในชุดนี้; works_with_any_eau_de_vie=true หมายถึงใช้โอเดอวีผลไม้ใดก็ได้"
  },
  "cocktails": {
   "jack-rose": {
@@ -41,13 +42,17 @@
    "ice": "ไม่ใส่หรือน้ำแข็งก้อนเดียว",
    "garnish": "เปลือกเลมอน",
    "notes_th": "คลาสสิกที่ดื่มได้ทุกยุค ใช้แอปเปิ้ลแบรนดี ซึ่งเป็นเหล้าผลไม้กลั่นแบบเดียวกับโอเดอวี ต้องมีขวดแอปเปิ้ลแบรนดีเพิ่ม",
-   "needs_bottles": "",
+   "needs_bottles": [],
    "source": {
     "type": "cited",
     "url": "https://www.diffordsguide.com/cocktails/recipe/1013/jack-rose",
     "note": ""
    },
-   "confidence": "verified"
+   "confidence": "verified",
+   "needs_bottles_th": [],
+   "needs_category_th": "แอปเปิ้ลแบรนดี (applejack) — ไม่อยู่ในชุดขวดนี้",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "สูตรคลาสสิกกำหนดแอปเปิ้ลแบรนดี ใช้โอเดอวีผลไม้อื่นแทนไม่ได้เพราะกลิ่นแอปเปิ้ลคือตัว drink; ต้องเพิ่มขวดแอปเปิ้ลแบรนดีก่อน"
   },
   "fish-house-punch": {
    "id": "fish-house-punch",
@@ -94,13 +99,17 @@
    "ice": "ก้อนน้ำแข็งใหญ่",
    "garnish": "สไลซ์เลมอน",
    "notes_th": "สูตรดั้งเดิมปี 1732 ใช้พีชแบรนดี ซึ่งเป็นโอเดอวีลูกพีชแบบอเมริกัน ต้องมีขวดพีชแบรนดี",
-   "needs_bottles": "",
+   "needs_bottles": [],
    "source": {
     "type": "cited",
     "url": "https://www.diffordsguide.com/cocktails/recipe/748/fish-house-punch",
     "note": ""
    },
-   "confidence": "verified"
+   "confidence": "verified",
+   "needs_bottles_th": [],
+   "needs_category_th": "พีชแบรนดี + คอนยัค + รัม — พีชแบรนดีไม่อยู่ในชุดขวดนี้",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "สูตรปี 1732 ใช้พีชแบรนดีเป็นแกน ตัวอื่นในชุดนี้แทนไม่ได้; ต้องมีขวดพีชแบรนดี (หรือโอเดอวีลูกพีช) ก่อน"
   },
   "marc-and-cassis": {
    "id": "marc-and-cassis",
@@ -127,13 +136,21 @@
    "ice": "น้ำแข็งก้อนใหญ่",
    "garnish": "ไม่มี",
    "notes_th": "อัตรา 1:4 ตามที่ Difford's ระบุว่าเป็นวิธีดื่มแบบเบอร์กันดี ต่างจาก Kir ที่ใช้ไวน์ขาว",
-   "needs_bottles": "briottet-vieux-marc-de-bourgogne",
+   "needs_bottles": [
+    "briottet-vieux-marc-de-bourgogne"
+   ],
    "source": {
     "type": "cited",
     "url": "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne",
     "note": ""
    },
-   "confidence": "verified"
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "บริออเต้ เวอเยอ มาร์ก เดอ บูร์กอญ"
+   ],
+   "needs_category_th": "มาร์กจากกากองุ่น",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "ใช้ Briottet Vieux Marc de Bourgogne 43% ซึ่งเป็นมาร์กที่บ่มไม้ 5 ปี; มาร์กที่ไม่มีไม้จะคมและกลบ cassis น้อยกว่า"
   },
   "poire-sour": {
    "id": "poire-sour",
@@ -170,13 +187,25 @@
    "ice": "ไม่ใส่",
    "garnish": "เปลือกแพร์หรือเชอร์รี่หนึ่งลูก",
    "notes_th": "ใช้แพร์ที่หวานกลิ่นอย่าง Massenez ต้องลดน้ำเชื่อม ถ้าใช้ Schladerer ที่แห้งให้เพิ่มเป็น 15 มล.",
-   "needs_bottles": "massenez-poire-williams,schladerer-williams,reisetbauer-williams",
+   "needs_bottles": [
+    "massenez-poire-williams",
+    "schladerer-williams",
+    "reisetbauer-williams"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป สร้างจากข้อมูล tasting ของขวดในชุดนี้ ไม่ได้อ้างที่มา"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "มาเซอแนซ์ ปัวร์ วิลเลียมส์ (VRP)",
+    "ชลาเดอเรอร์ วิลเลียมส์-เบียร์เนอ",
+    "ไรเซทเบาเออร์ วิลเลียมส์"
+   ],
+   "needs_category_th": "โอเดอวีแพร์ (Williams / Williams-Birne)",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "Massenez ให้กลิ่นหวานมัน (น้ำเชื่อม 10 มล.); Schladerer ปลายแห้ง (เพิ่มเป็น 15 มล.); Reisetbauer เนื้อครีม (ไม่ต้องใช้ไข่ขาว)"
   },
   "pear-martini": {
    "id": "pear-martini",
@@ -208,13 +237,25 @@
    "ice": "ไม่ใส่",
    "garnish": "เปลือกแพร์",
    "notes_th": "เวอร์มุธ 15 มล. เพราะโอเดอวีไม่มี juniper ให้ยึดเหมือนจิน",
-   "needs_bottles": "reisetbauer-williams,massenez-poire-williams",
+   "needs_bottles": [
+    "reisetbauer-williams",
+    "massenez-poire-williams",
+    "schladerer-williams"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "ไรเซทเบาเออร์ วิลเลียมส์",
+    "มาเซอแนซ์ ปัวร์ วิลเลียมส์ (VRP)",
+    "ชลาเดอเรอร์ วิลเลียมส์-เบียร์เนอ"
+   ],
+   "needs_category_th": "โอเดอวีแพร์",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "Reisetbauer สะอาดที่สุดจึงเข้ากับเวอร์มุธ; Schladerer แห้งและมี tannin ไม้จะคมขึ้นเล็กน้อย"
   },
   "mirabelle-sour": {
    "id": "mirabelle-sour",
@@ -246,13 +287,23 @@
    "ice": "ไม่ใส่",
    "garnish": "เปลือกส้มหรือพลัมสไลด์",
    "notes_th": "ถ้าใช้ Trimbach 45% ให้ลดเป็น 40 มล.",
-   "needs_bottles": "massenez-mirabelle,trimbach-mirabelle",
+   "needs_bottles": [
+    "massenez-mirabelle",
+    "trimbach-mirabelle"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "มาเซอแนซ์ มิราเบล",
+    "ทริมบัค มิราเบล กร็องด์เรแซร์ฟ"
+   ],
+   "needs_category_th": "โอเดอวีมิราเบล (พลัมเหลือง)",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "Massenez 40% ใช้ 50 มล.; Trimbach 45% ใช้ 40 มล. เพื่อไม่ให้แอลกอฮอล์กลบเลมอน"
   },
   "kirsch-sour": {
    "id": "kirsch-sour",
@@ -284,13 +335,25 @@
    "ice": "ไม่ใส่",
    "garnish": "เชอร์รี่สดหรือเปลือกเลมอน",
    "notes_th": "เคียร์ช 40-42% ใช้ 40 มล. ตัว 45% ใช้ 35 มล.",
-   "needs_bottles": "schladerer-kirsch,massenez-kirsch-vieux,trimbach-kirsch",
+   "needs_bottles": [
+    "schladerer-kirsch",
+    "massenez-kirsch-vieux",
+    "trimbach-kirsch"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "ชลาเดอเรอร์ ชวาร์ซวัลเดอร์ เคียร์ชวาสเซอร์",
+    "มาเซอแนซ์ เคียร์ช เวอเยอ",
+    "ทริมบัค เคียร์ช"
+   ],
+   "needs_category_th": "เคียร์ช (โอเดอวีเชอร์รี่)",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "Schladerer 42% และ Massenez 40% ใช้ 40 มล.; Trimbach 45% ใช้ 35 มล. ไม่งั้นเลมอนจะถูกกลบ"
   },
   "himbeergeist-collins": {
    "id": "himbeergeist-collins",
@@ -327,13 +390,21 @@
    "ice": "น้ำแข็งเต็มแก้ว",
    "garnish": "ราสเบอร์รี่และเปลือกเลมอน",
    "notes_th": "ไกสท์เบากว่าโอเดอวี จึงใช้ 40 มล. ไม่ใช่ 45",
-   "needs_bottles": "schladerer-himbeergeist",
+   "needs_bottles": [
+    "schladerer-himbeergeist"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "ชลาเดอเรอร์ ฮิมบีร์ไกสท์"
+   ],
+   "needs_category_th": "ไกสท์ราสเบอร์รี่ (Geist)",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "ต้องเป็น Geist คือแช่ผลดิบแล้วกลั่น ถ้าใช้ Massenez Framboise Sauvage ซึ่งหมักผลไม้ก่อน กลิ่นจะหนักเป็นแยมและไม่สดแบบคอลลินส์"
   },
   "quetsch-old-fashioned": {
    "id": "quetsch-old-fashioned",
@@ -365,13 +436,21 @@
    "ice": "น้ำแข็งก้อนใหญ่",
    "garnish": "เปลือกส้ม",
    "notes_th": "ดีกรี 46% ใช้ 50 มล. ได้ น้ำเชื่อมแค่ 5 มล. เพราะพลัมให้ความหวานเอง",
-   "needs_bottles": "massenez-quetsche-prestige",
+   "needs_bottles": [
+    "massenez-quetsche-prestige"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "มาเซอแนซ์ เควตช์ เพรสทีจ"
+   ],
+   "needs_category_th": "โอเดอวีพลัม (Quetsch)",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "46% และกลิ่นอัลมอนด์ชัดรับบิทเทอร์ได้; ใช้มิราเบลแทนได้แต่จะเบาลงและต้องลดน้ำเชื่อมเหลือ 0"
   },
   "plum-highball": {
    "id": "plum-highball",
@@ -403,13 +482,25 @@
    "ice": "น้ำแข็งเต็มแก้ว",
    "garnish": "สไลซ์พลัม",
    "notes_th": "เติมเลมอน 10 มล. เพื่อตัดความหวานของผลไม้",
-   "needs_bottles": "massenez-mirabelle,massenez-quetsche-prestige,trimbach-mirabelle",
+   "needs_bottles": [
+    "massenez-mirabelle",
+    "massenez-quetsche-prestige",
+    "trimbach-mirabelle"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "มาเซอแนซ์ มิราเบล",
+    "มาเซอแนซ์ เควตช์ เพรสทีจ",
+    "ทริมบัค มิราเบล กร็องด์เรแซร์ฟ"
+   ],
+   "needs_category_th": "โอเดอวีพลัม (มิราเบล / เควตช์)",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "เควตช์ 46% ให้กลิ่นพลัมเข้มที่สุด; มิราเบลทั้งสองเบากว่าและดื่มยาวได้ง่ายกว่า"
   },
   "obstler-highball": {
    "id": "obstler-highball",
@@ -436,13 +527,21 @@
    "ice": "น้ำแข็งเต็มแก้ว",
    "garnish": "สไลซ์แอปเปิ้ล",
    "notes_th": "ดีกรี 38% จึงใช้ 50 มล. และไม่ต้องเติมน้ำเชื่อม",
-   "needs_bottles": "schladerer-obstwasser",
+   "needs_bottles": [
+    "schladerer-obstwasser"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "ชลาเดอเรอร์ อบสท์วาสเซอร์"
+   ],
+   "needs_category_th": "โอเดอวีผลไม้ผสม (Obstler)",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "38% และแอปเปิ้ล-แพร์ผสมคือสไตล์ Obstler; ใช้แพร์เดี่ยวแทนได้แต่จะขาดแอปเปิ้ลแดง"
   },
   "raspberry-royale": {
    "id": "raspberry-royale",
@@ -469,13 +568,23 @@
    "ice": "ไม่ใส่",
    "garnish": "ราสเบอร์รี่หนึ่งลูก",
    "notes_th": "15 มล. พอ เกินกว่านี้จะกลบไวน์",
-   "needs_bottles": "massenez-framboise-sauvage,schladerer-himbeergeist",
+   "needs_bottles": [
+    "massenez-framboise-sauvage",
+    "schladerer-himbeergeist"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "มาเซอแนซ์ ฟร็องบวซ โซวาฌ",
+    "ชลาเดอเรอร์ ฮิมบีร์ไกสท์"
+   ],
+   "needs_category_th": "โอเดอวีผลไม้แดงใดก็ได้",
+   "works_with_any_eau_de_vie": true,
+   "needs_note_th": "รอยัลใช้โอเดอวีผลไม้แดงได้ทุกตัวในชุดนี้ (ราสเบอร์รี่ป่า สดจากไกสท์); ถ้าใช้มิราเบลหรือแพร์จะเป็นคนละอารมณ์แต่ยังทำงานได้"
   },
   "marc-old-fashioned": {
    "id": "marc-old-fashioned",
@@ -507,13 +616,21 @@
    "ice": "น้ำแข็งก้อนใหญ่",
    "garnish": "เปลือกส้ม",
    "notes_th": "ไม้และวานิลลาให้ความหวานอยู่แล้ว จึงใช้น้ำเชื่อม 5 มล.",
-   "needs_bottles": "briottet-vieux-marc-de-bourgogne",
+   "needs_bottles": [
+    "briottet-vieux-marc-de-bourgogne"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "บริออเต้ เวอเยอ มาร์ก เดอ บูร์กอญ"
+   ],
+   "needs_category_th": "มาร์กจากกากองุ่นที่บ่มไม้",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "ไม้และวานิลลาคือเหตุผลที่ drink นี้ทำงาน; มาร์กไม่บ่มถังจะคมและต้องการน้ำเชื่อมมากกว่า 5 มล."
   },
   "pear-and-tonic": {
    "id": "pear-and-tonic",
@@ -540,13 +657,23 @@
    "ice": "น้ำแข็งเต็มแก้ว",
    "garnish": "สไลซ์แพร์",
    "notes_th": "ใช้โทนิกแห้ง ไม่ใช้โทนิกหวานจัด",
-   "needs_bottles": "massenez-poire-williams,schladerer-williams",
+   "needs_bottles": [
+    "massenez-poire-williams",
+    "schladerer-williams"
+   ],
    "source": {
     "type": "practice",
     "url": null,
     "note": "สูตรของแอป"
    },
-   "confidence": "practice"
+   "confidence": "practice",
+   "needs_bottles_th": [
+    "มาเซอแนซ์ ปัวร์ วิลเลียมส์ (VRP)",
+    "ชลาเดอเรอร์ วิลเลียมส์-เบียร์เนอ"
+   ],
+   "needs_category_th": "โอเดอวีแพร์",
+   "works_with_any_eau_de_vie": false,
+   "needs_note_th": "Massenez ให้กลิ่นแพร์หวานชัดกับโทนิก; Schladerer ให้ความแห้งและเปลือกแพร์ที่ตัดความขมของโทนิกได้ดีกว่า"
   }
  }
 }
