@@ -1502,6 +1502,7 @@ async function ensureDrinks() {
       DR.eraRuleText = mt.era_rule || '';
       DR.generalSource = mt.general_source || '';
       DR.garnishBasis = mt.garnish_basis_values || {};
+      DR.baseLabelsTh = mt.base_labels_th || {};
     }
   } catch (e) { }
   try {
@@ -1519,6 +1520,7 @@ function normExtra(j) {
   if (Array.isArray(j)) arr = j;
   else if (Array.isArray(j.drinks)) arr = j.drinks;
   else if (j.drinks && typeof j.drinks === 'object') arr = Object.keys(j.drinks).map(k => Object.assign({ id: k }, j.drinks[k]));
+  else if (typeof j === 'object') arr = Object.keys(j).filter(k => j[k] && j[k].name).map(k => Object.assign({ id: k }, j[k]));
   const out = {};
   arr.forEach(d => {
     if (!d || !d.name) return;
@@ -1548,6 +1550,11 @@ function eraKeyOf(e) {
   if (v.indexOf('contemporary') === 0) return 'contemporary';
   if (v.indexOf('classic') === 0) return 'classic';
   return 'none';
+}
+function baseLabel(k) {
+  const t = (DR.baseLabelsTh || {})[k];
+  if (isTH()) return t || DRBASE_TH[k] || k;
+  return k;
 }
 function eraLabel(e) {
   const raw = String((e && e.era) || '');
@@ -1590,10 +1597,7 @@ function garnishChip(basis) {
 function eraSection(d) {
   const e = eraOf(d);
   const rule = String((DR.eraRuleText || '') || '');
-  const legend = ['classic', 'modern', 'contemporary'].map(k => {
-    const b = (DR.eraRule || {})[k] || {};
-    return `<div class="kv"><div class="k">${esc(g2(b.th || k, b.en || k))}</div><div class="v" style="font-size:13px">${esc(isTH() ? (b.rule_th || '') : (b.rule_en || ''))}</div></div>`;
-  }).join('');
+  const legend = rule ? `<p class="f" style="font-size:13px">${esc(rule)}</p>` : '';
   const srcs = (e && e.sources && e.sources.length) ? e.sources : [];
   const body = e
     ? `<div class="kv"><div class="k">${esc(g2('ยุค', 'Era'))}</div><div class="v">${esc(eraLabel(e))}</div></div>
@@ -1629,12 +1633,12 @@ function viewDrink(id) {
     <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
     <h1 style="font-size:30px">${esc(d.name)}</h1>
     ${th ? `<div class="th-name" style="font-size:16px">${esc(th)}</div>` : ''}
-    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span><span class="chip">${d.n_brands ? d.n_brands + ' ' + esc(g2('ขวดที่ใช้ได้', 'bottles')) : esc(g2('ยังไม่ผูกขวด', 'no bottle linked'))}</span>${eraBadge(d)}</div>
+    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span>${d.n_brands ? `<span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span>` : `<span class="chip gold">${esc(g2('ใช้' + baseLabel(baseKeyOf(d)) + 'อะไรก็ได้', 'works with any ' + baseKeyOf(d).toLowerCase()))}</span>`}${eraBadge(d)}</div>
   </div>
-  ${sec('dring', 'RECIPE', 'drink.recipe', rows + (d.variants && d.variants.length ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
+  ${sec('dring', 'RECIPE', 'drink.recipe', rows + ((d.n_brands !== 0 && d.variants && d.variants.length) ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
   ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
   ${eraSection(d)}
-  ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : sec('drbrands', 'WHICH BOTTLE', 'drink.brands', `<p class="f">${esc(g2('สูตรนี้ยังไม่มีขวดผูกไว้ในคลัง — เหล้าหลักที่ต้องใช้คือ', 'No bottle is linked to this recipe yet. The base spirit it needs is'))}</p><div class="chips"><a class="chip gold" href="#/drinks?base=${esc(baseKeyOf(d))}">${esc(g2((DRBASE_TH[baseKeyOf(d)] || baseKeyOf(d)), baseKeyOf(d)))}</a></div>`)}`;
+  ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : `<p class="f">${esc(g2('สูตรนี้ใช้' + baseLabel(baseKeyOf(d)) + 'ได้ทุกขวด', 'This recipe works with any ' + baseKeyOf(d).toLowerCase()))} · <a href="#/drinks?base=${esc(baseKeyOf(d))}">${esc(baseLabel(baseKeyOf(d)))} →</a></p>`}`;
 }
 
 
@@ -1653,7 +1657,7 @@ function drinkBase(d) {
   if (/\brum\b|rhum|cachaca|cachaça|mai tai|mojito|daiquiri/.test(t)) return 'Rum';
   return 'Other';
 }
-const DRBASE_TH = { Rum: 'รัม', Gin: 'จิน', Thai: 'เหล้าไทย', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Other: 'อื่น ๆ' };
+const DRBASE_TH = { Rum: 'รัม', Gin: 'จิน', Thai: 'เหล้าไทย', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Bitter: 'บิตเทอร์ / อะเปอริทิโว', Liqueur: 'ลิเคียว', Other: 'อื่น ๆ' };
 function eraSection(d) {
   const e = eraOf(d);
   const rule = (DR.eraRule || {});
@@ -1672,15 +1676,15 @@ function viewDrinks(q, base) {
   const all = Object.keys(DR.idx).map(k => DR.idx[k]);
   const bases = {};
   all.forEach(d => { const b = drinkBase(d); bases[b] = (bases[b] || 0) + 1; });
-  const order = ['Rum', 'Gin', 'Thai', 'Vodka', 'Tequila', 'Whisky', 'Brandy', 'Wine', 'Other'].filter(b => bases[b]);
+  const order = ['Rum', 'Gin', 'Whisky', 'Bitter', 'Vodka', 'Tequila', 'Brandy', 'Liqueur', 'Wine', 'Thai', 'Other'].filter(b => bases[b]);
   const term = (q || '').toLowerCase();
   const chips = [`<a class="chip ${!base ? 'gold' : ''}" href="#/drinks">${esc(g2('ทั้งหมด', 'All'))} · ${all.length}</a>`]
-    .concat(order.map(b => `<a class="chip ${base === b ? 'gold' : ''}" href="#/drinks?base=${esc(b)}">${esc(g2(DRBASE_TH[b] || b, b))} · ${bases[b]}</a>`)).join('');
+    .concat(order.map(b => `<a class="chip ${base === b ? 'gold' : ''}" href="#/drinks?base=${esc(b)}">${esc(baseLabel(b))} · ${bases[b]}</a>`)).join('');
   const groups = order.filter(b => !base || b === base).map(b => {
     const list = all.filter(d => drinkBase(d) === b && (!term || (d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(term) >= 0))
       .sort((x, y) => x.name.localeCompare(y.name));
     if (!list.length) return '';
-    return `<div class="group-head"><h2>${esc(g2(DRBASE_TH[b] || b, b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
+    return `<div class="group-head"><h2>${esc(baseLabel(b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
       <div class="drinklist">${list.map(d => `<a class="drinkrow" href="#/drink/${esc(d.id)}">
         <b>${esc(d.name)}</b>${(S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
         <span class="dmeta">${esc(d.glass || '')}${d.n_brands ? ' · ' + d.n_brands + ' ' + esc(g2('ขวด', 'bottles')) : ''} · ${esc(eraLabel(eraOf(d)) + ((eraOf(d) && eraOf(d).year && eraOf(d).year !== 'not established') ? ' ' + eraOf(d).year : ''))}</span></a>`).join('')}</div>`;
