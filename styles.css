@@ -516,3 +516,14 @@ body.can-install .installbtn{display:inline-flex!important}
 a.dl,a.drinklink{color:var(--gold-2);text-decoration:none;border-bottom:1px solid rgba(200,160,90,.35)}
 a.dl:active,a.drinklink:active{opacity:.7}
 a.rowlink{display:block;text-decoration:none}
+
+/* ---------- cocktail list ---------- */
+.drinksearch{margin:14px 0 10px}
+.drinksearch input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--cream);font-size:15px}
+.drinklist{display:flex;flex-direction:column;gap:2px}
+.drinkrow{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line-soft);border-radius:12px;text-decoration:none;color:var(--cream);background:rgba(255,255,255,.012)}
+.drinkrow b{font-size:15.5px;color:var(--gold-2)}
+.drinkrow .dth{font-size:13px;color:var(--muted)}
+.drinkrow .dmeta{font-size:11.5px;color:var(--muted)}
+.drinkrow:active{opacity:.75}
+.stat{text-decoration:none}
