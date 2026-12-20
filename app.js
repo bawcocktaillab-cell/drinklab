@@ -1914,6 +1914,17 @@ async function boot() {
       });
     } catch (e) { }
     try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
+    try {
+      const ib = await ensureJSON('data/img-brands.json');
+      Object.keys(ib || {}).forEach(id => {
+        const v = ib[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (S.en.brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source: v.source || '', image_kind: v.kind || '' });
+      });
+    } catch (e) { }
     const qp = parseHash().q.get('lang');
     if (qp === 'en' || qp === 'th') S.lang = qp;
     buildIndex();
