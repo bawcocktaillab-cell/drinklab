@@ -215,6 +215,7 @@ const UI = {
   'drink.recipe': ['สูตร', 'Recipe'],
   'drink.method': ['วิธีทำ', 'Method'],
   'drink.brands': ['ขวดที่ใช้ทำได้', 'Bottles that work'],
+  'drink.era': ['คลาสสิกหรือโมเดิร์น', 'Classic or modern'],
   'gin.legal': ['กฎหมายก่อน', 'The law first'],
   'gin.how': ['วิธีใช้หน้านี้', 'How to use this page'],
   'gin.botanicals': ['botanicals', 'Botanicals'],
@@ -1486,11 +1487,27 @@ const DR = { idx: null, base: null };
 function drinkSlug(n) { return String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 async function ensureDrinks() {
   if (DR.idx) return DR.idx;
-  const p = [ensureJSON('data/drinks.json'), ensureJSON('data/meta/base.json').catch(() => null)];
+  const p = [ensureJSON('data/drinks.json'), ensureJSON('data/meta/base.json').catch(() => null), ensureJSON('data/meta/era.json').catch(() => null)];
   const r = await Promise.all(p);
   DR.idx = r[0] || {};
   DR.base = r[1] || null;
+  DR.era = (r[2] && r[2].drinks) || {};
+  DR.eraRule = (r[2] && r[2].buckets) || {};
   return DR.idx;
+}
+function eraOf(d) { return (DR.era && DR.era[d && d.id]) || (d && d.era ? { era: d.era, year: d.year, creator: d.creator, venue: d.venue } : null); }
+function eraLabel(key) {
+  const b = (DR.eraRule || {})[key] || {};
+  if (isTH()) return b.th || (key === 'classic' ? 'คลาสสิก' : key === 'modern' ? 'โมเดิร์นคลาสสิก' : key === 'contemporary' ? 'ร่วมสมัย' : key || '');
+  return b.en || (key === 'classic' ? 'Classic' : key === 'modern' ? 'Modern classic' : key === 'contemporary' ? 'Contemporary' : key || '');
+}
+function eraBadge(d, short) {
+  const e = eraOf(d);
+  if (!e || !e.era) return `<span class="chip coming">${esc(g2('ยุคยังไม่ระบุ', 'era not established'))}</span>`;
+  const bits = [eraLabel(e.era)];
+  if (e.year) bits.push(String(e.year));
+  const txt = bits.join(' · ');
+  return `<span class="chip era-${esc(e.era)}">${esc(txt)}</span>`;
 }
 function drinkLink(name, cls) {
   const sl = drinkSlug(name);
@@ -1510,10 +1527,11 @@ function viewDrink(id) {
     <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
     <h1 style="font-size:30px">${esc(d.name)}</h1>
     ${th ? `<div class="th-name" style="font-size:16px">${esc(th)}</div>` : ''}
-    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span><span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span></div>
+    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span><span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span>${eraBadge(d)}</div>
   </div>
   ${sec('dring', 'RECIPE', 'drink.recipe', rows + (d.variants && d.variants.length ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
   ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div><div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${esc(g2('ไม่มีในข้อมูลสูตรที่เก็บไว้', 'not recorded in the recipe data'))}</div></div><div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${esc(g2('ยังไม่มีข้อมูลอ้างอิงที่ตรวจแล้วสำหรับสูตรนี้', 'no grounded history recorded for this recipe yet'))}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
+  ${eraSection(d)}
   ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : ''}`;
 }
 
@@ -1532,6 +1550,19 @@ function drinkBase(d) {
   return 'Other';
 }
 const DRBASE_TH = { Rum: 'รัม', Gin: 'จิน', Thai: 'เหล้าไทย', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Other: 'อื่น ๆ' };
+function eraSection(d) {
+  const e = eraOf(d);
+  const rule = (DR.eraRule || {});
+  const legend = ['classic', 'modern', 'contemporary'].map(k => `<div class="kv"><div class="k">${esc(eraLabel(k))}</div><div class="v" style="font-size:13px">${esc(isTH() ? (rule[k] || {}).rule_th || '' : (rule[k] || {}).rule_en || '')}</div></div>`).join('');
+  const body = e && e.era
+    ? `<div class="kv"><div class="k">${esc(g2('ยุค', 'Era'))}</div><div class="v">${esc(eraLabel(e.era))}</div></div>
+       <div class="kv"><div class="k">${esc(g2('ปี', 'Year'))}</div><div class="v">${e.year ? esc(String(e.year)) : esc(g2('ยังไม่ยืนยัน', 'not established'))}</div></div>
+       <div class="kv"><div class="k">${esc(g2('ผู้สร้าง / บาร์', 'Creator / bar'))}</div><div class="v">${esc([e.creator, e.venue].filter(Boolean).join(' · ') || g2('ยังไม่ยืนยัน', 'not established'))}</div></div>
+       ${e.note ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุ', 'Note'))}</div><div class="v" style="font-size:13px">${esc(e.note)}</div></div>` : ''}
+       ${e.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(e.source)}" target="_blank" rel="noopener">${esc(e.source)}</a></div></div>` : ''}`
+    : `<p class="f">${esc(g2('ยังไม่มีข้อมูลยุคของสูตรนี้ — กำลังจัดทำ', 'No era recorded for this recipe yet; the metadata is being prepared.'))}</p>`;
+  return sec('drera', 'CLASSIC OR MODERN', 'drink.era', body + `<div class="subsec-label">${esc(g2('เกณฑ์ที่ใช้', 'The rule used'))}</div>${legend}`);
+}
 function viewDrinks(q, base) {
   if (!DR.idx) return `<div class="empty">…</div>`;
   const all = Object.keys(DR.idx).map(k => DR.idx[k]);
@@ -1548,7 +1579,7 @@ function viewDrinks(q, base) {
     return `<div class="group-head"><h2>${esc(g2(DRBASE_TH[b] || b, b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
       <div class="drinklist">${list.map(d => `<a class="drinkrow" href="#/drink/${esc(d.id)}">
         <b>${esc(d.name)}</b>${(S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
-        <span class="dmeta">${esc(d.glass || '')} · ${d.n_brands} ${esc(g2('ขวด', 'bottles'))}</span></a>`).join('')}</div>`;
+        <span class="dmeta">${esc(d.glass || '')} · ${d.n_brands} ${esc(g2('ขวด', 'bottles'))} · ${esc((eraOf(d) && eraOf(d).era) ? eraLabel(eraOf(d).era) + (eraOf(d).year ? ' ' + eraOf(d).year : '') : g2('ยุคยังไม่ระบุ', 'era not established'))}</span></a>`).join('')}</div>`;
   }).join('');
   return `<div class="hero" style="padding:18px 0 4px">
     <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
