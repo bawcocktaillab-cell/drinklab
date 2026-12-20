@@ -1189,7 +1189,7 @@ function searchResults(q) {
       <div class="sub">${h.th ? esc(h.th) : ''}${h.type === 'drink' ? (h.th ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
     </a>`;
   return `${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
-    ${(drinks.length + stand.length) ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length + stand.length}</div>${drinks.map(item).join('')}${stand.map(h => `<a class="res-item" href="#/drink/${esc(h.id)}"><div><h4>${esc(h.name)}</h4><div class="sub">${esc(g2((DRBASE_TH[baseKeyOf(h)] || baseKeyOf(h)), baseKeyOf(h)))}${h.glass ? ' · ' + esc(h.glass) : ''}</div></div></a>`).join('')}</div>` : ''}`;
+    ${(drinks.length + stand.length) ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length + stand.length}</div>${drinks.map(item).join('')}${stand.map(h => `<a class="res-item" href="#/drink/${esc(h.id)}"><div><h4>${esc(h.name)}</h4><div class="sub">${esc(baseLabel(baseKeyOf(h)))}${h.type ? ' · ' + esc(typeLabel(h.type)) : ''} · ${esc(eraLabel(eraOf(h)))}${h.glass ? ' · ' + esc(h.glass) : ''}</div></div></a>`).join('')}</div>` : ''}`;
 }
 function viewSearch(q) {
   q = q || '';
@@ -1561,33 +1561,62 @@ async function ensureDrinks() {
     }
   } catch (e) { }
   try {
-    const ex = normExtra(await ensureJSON('data/drinks-extra.json').catch(() => null));
-    Object.keys(ex).forEach(k => {
-      if (!DR.idx[k]) DR.idx[k] = ex[k];
-      else DR.idx[k] = Object.assign({}, ex[k], DR.idx[k]);
-    });
+    const list = await ensureJSON('data/drinks-index.json').catch(() => null);
+    const files = (list && list.files) || [{ file: 'data/drinks-extra.json', type: 'mixed' }];
+    for (const f of files) {
+      let j = null;
+      try { j = await ensureJSON(f.file); } catch (e) { j = null; }
+      const ex = normExtra(j, f.type);
+      Object.keys(ex).forEach(k => {
+        if (!DR.idx[k]) DR.idx[k] = ex[k];
+        else DR.idx[k] = Object.assign({}, ex[k], DR.idx[k]);
+      });
+    }
   } catch (e) { }
   return DR.idx;
 }
-function normExtra(j) {
+function normExtra(j, type) {
   if (!j) return {};
   let arr = [];
   if (Array.isArray(j)) arr = j;
   else if (Array.isArray(j.drinks)) arr = j.drinks;
   else if (j.drinks && typeof j.drinks === 'object') arr = Object.keys(j.drinks).map(k => Object.assign({ id: k }, j.drinks[k]));
-  else if (typeof j === 'object') arr = Object.keys(j).filter(k => j[k] && j[k].name).map(k => Object.assign({ id: k }, j[k]));
+  else if (j.cocktails && typeof j.cocktails === 'object') arr = Object.keys(j.cocktails).map(k => Object.assign({ id: k }, j.cocktails[k]));
+  else if (typeof j === 'object') arr = Object.keys(j).filter(k => j[k] && (j[k].name || j[k].name_en || j[k].name_th)).map(k => Object.assign({ id: k }, j[k]));
   const out = {};
-  arr.forEach(d => {
-    if (!d || !d.name) return;
-    const id = d.id || drinkSlug(d.name);
+  arr.forEach(raw => {
+    if (!raw) return;
+    const d = Object.assign({}, raw);
+    const nm = d.name || d.name_en || d.name_th;
+    if (!nm) return;
+    const id = d.id || drinkSlug(nm);
     if (!id) return;
-    out[id] = Object.assign({}, d, { id: id, ext: true });
+    d.id = id;
+    d.name = nm;
+    if (!d.ratio && Array.isArray(d.ingredients)) {
+      d.ratio = d.ingredients.map(x => [x.ml ? x.ml + ' ml' : '', (isTH() ? (x.item_th || x.item_en) : (x.item_en || x.item_th)) || ''].filter(Boolean).join(' ')).join(', ');
+    }
+    if (d.source && typeof d.source === 'object') {
+      if (!d.garnish_basis) d.garnish_basis = d.source.type === 'cited' ? 'documented' : 'house convention';
+      d.source_note = d.source.note || '';
+      d.source_type = d.source.type || '';
+      d.source = d.source.url || '';
+    }
+    if (d.era) {
+      const k = String(d.era).toLowerCase();
+      d.era = k.indexOf('modern') === 0 ? 'Modern classic' : k.indexOf('contemporary') === 0 ? 'Contemporary' : k.indexOf('classic') === 0 ? 'Classic' : d.era;
+    }
+    d.ext = true;
+    d.type = (j && j.meta && j.meta.category) || type || d.type || '';
+    if (d.n_brands == null) d.n_brands = 0;
+    if (!Array.isArray(d.brands)) d.brands = [];
+    out[id] = d;
   });
   return out;
 }
-const BASE_KEYS = { rum: 'Rum', gin: 'Gin', vodka: 'Vodka', tequila: 'Tequila', whisky: 'Whisky', whiskey: 'Whisky', brandy: 'Brandy', cognac: 'Brandy', wine: 'Wine', thai: 'Thai', sake: 'Sake', soju: 'Soju', shochu: 'Shochu', vermouth: 'Vermouth', 'eau de vie': 'EauDeVie', grappa: 'Grappa', 'อื่น ๆ': 'Other' };
+const BASE_KEYS = { 'eau-de-vie': 'EauDeVie', 'eau de vie': 'EauDeVie', 'thai-spirit': 'Thai', rum: 'Rum', gin: 'Gin', vodka: 'Vodka', tequila: 'Tequila', whisky: 'Whisky', whiskey: 'Whisky', brandy: 'Brandy', cognac: 'Brandy', wine: 'Wine', thai: 'Thai', sake: 'Sake', soju: 'Soju', shochu: 'Shochu', vermouth: 'Vermouth', 'eau de vie': 'EauDeVie', grappa: 'Grappa', 'อื่น ๆ': 'Other' };
 function baseKeyOf(d) {
-  const raw = String((d && (d.base || d.base_spirit || d.spirit)) || '').trim().toLowerCase();
+  const raw = String((d && (d.base || d.base_spirit || d.spirit || (BASE_KEYS[d && d.type] ? d.type : ''))) || '').trim().toLowerCase();
   if (raw && BASE_KEYS[raw]) return BASE_KEYS[raw];
   if (raw) { for (const k in BASE_KEYS) if (raw.indexOf(k) >= 0) return BASE_KEYS[k]; }
   return drinkBase(d);
@@ -1614,7 +1643,11 @@ function baseLabel(k) {
 function eraLabel(e) {
   const raw = String((e && e.era) || '');
   if (!raw || eraKeyOf(e) === 'none') return g2('ไม่ทราบที่มา', 'not established');
-  if (isTH()) { const t = (DR.eraLabelsTh || {})[raw]; if (t) return t; }
+  if (isTH()) {
+    const m = DR.eraLabelsTh || {};
+    const hit = Object.keys(m).find(k => k.toLowerCase() === raw.toLowerCase());
+    if (hit) return m[hit];
+  }
   return raw;
 }
 function eraBadge(d) {
@@ -1647,6 +1680,7 @@ function garnishChip(basis) {
   const b = String(basis || '').trim();
   if (b === 'documented') return `<span class="chip gold">${esc(g2('มีหลักฐาน', 'documented'))}</span>`;
   if (b.indexOf('inherited') >= 0) return `<span class="chip warn">${esc(g2('สืบทอดจากสูตรต้นทาง', 'inherited from the parent drink'))}</span>`;
+  if (b.indexOf('house') >= 0) return `<span class="chip warn">${esc(g2('ธรรมเนียมของร้าน ไม่ใช่ตำรา', 'house convention, not documented'))}</span>`;
   return `<span class="chip coming">${esc(g2('ไม่มีหลักฐาน', 'not established'))}</span>`;
 }
 function eraSection(d) {
@@ -1688,7 +1722,7 @@ function viewDrink(id) {
     <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
     <h1 style="font-size:30px">${esc(d.name)}</h1>
     ${th ? `<div class="th-name" style="font-size:16px">${esc(th)}</div>` : ''}
-    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span>${d.n_brands ? `<span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span>` : `<span class="chip gold">${esc(g2('ใช้' + baseLabel(baseKeyOf(d)) + 'อะไรก็ได้', 'works with any ' + baseKeyOf(d).toLowerCase()))}</span>`}${eraBadge(d)}</div>
+    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span>${d.n_brands ? `<span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span>` : `<span class="chip gold">${esc(g2('ใช้' + baseLabel(baseKeyOf(d)) + 'อะไรก็ได้', 'works with any ' + baseKeyOf(d).toLowerCase()))}</span>`}${d.type && d.type !== 'mixed' ? `<span class="chip">${esc(typeLabel(d.type))}</span>` : ''}${eraBadge(d)}</div>
   </div>
   ${sec('dring', 'RECIPE', 'drink.recipe', rows + ((d.n_brands !== 0 && d.variants && d.variants.length) ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
   ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
@@ -1712,13 +1746,13 @@ function drinkBase(d) {
   if (/\brum\b|rhum|cachaca|cachaça|mai tai|mojito|daiquiri/.test(t)) return 'Rum';
   return 'Other';
 }
-const DRBASE_TH = { Rum: 'รัม', Gin: 'จิน', Thai: 'เหล้าไทย', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Bitter: 'บิตเทอร์ / อะเปอริทิโว', Liqueur: 'ลิเคียว', Other: 'อื่น ๆ' };
+const DRBASE_TH = { EauDeVie: 'โอ เดอ วี', Rum: 'รัม', Gin: 'จิน', Thai: 'เหล้าไทย', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Bitter: 'บิตเทอร์ / อะเปอริทิโว', Liqueur: 'ลิเคียว', Other: 'อื่น ๆ' };
 function viewDrinks(q, base) {
   if (!DR.idx) return `<div class="empty">…</div>`;
   const all = Object.keys(DR.idx).map(k => DR.idx[k]);
   const bases = {};
   all.forEach(d => { const b = drinkBase(d); bases[b] = (bases[b] || 0) + 1; });
-  const order = ['Rum', 'Gin', 'Whisky', 'Bitter', 'Vodka', 'Tequila', 'Brandy', 'Liqueur', 'Wine', 'Thai', 'Other'].filter(b => bases[b]);
+  const order = ['Rum', 'Gin', 'EauDeVie', 'Whisky', 'Bitter', 'Vodka', 'Tequila', 'Brandy', 'Liqueur', 'Wine', 'Thai', 'Other'].filter(b => bases[b]);
   const term = (q || '').toLowerCase();
   const chips = [`<a class="chip ${!base ? 'gold' : ''}" href="#/drinks">${esc(g2('ทั้งหมด', 'All'))} · ${all.length}</a>`]
     .concat(order.map(b => `<a class="chip ${base === b ? 'gold' : ''}" href="#/drinks?base=${esc(b)}">${esc(baseLabel(b))} · ${bases[b]}</a>`)).join('');
