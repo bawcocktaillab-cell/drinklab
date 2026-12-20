@@ -212,6 +212,13 @@ const UI = {
   'search.none': ['ไม่พบ ลองคำอื่น เช่น "ฟังก์" "น้ำผึ้ง" "Mai Tai"', 'Nothing found. Try another word.'],
   'search.hint': ['พิมพ์เพื่อค้นหาทั่วทั้ง 12 ขวดและ 129 สูตร', 'Type to search all 12 bottles and 129 drinks'],
 
+  'gin.legal': ['กฎหมายก่อน', 'The law first'],
+  'gin.how': ['วิธีใช้หน้านี้', 'How to use this page'],
+  'gin.botanicals': ['botanicals', 'Botanicals'],
+  'gin.production': ['การผลิต', 'Production'],
+  'gin.tasting': ['กลิ่นและรส', 'Tasting'],
+  'gin.use': ['ใช้ยังไง', 'How to use'],
+  'gin.cocktails': ['ค็อกเทล', 'Cocktails'],
   'compare.title': ['เทียบขวด แยกตามกลุ่ม', 'Bottles, group by group'],
   'compare.lead': ['เลื่อนซ้ายขวาได้ ชื่อขวดจะอยู่ติดขอบซ้ายตลอด', 'Scroll sideways; the brand column stays pinned on the left.'],
   'compare.howToRead': ['วิธีอ่านตาราง', 'How to read it'],
