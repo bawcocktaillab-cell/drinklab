@@ -540,3 +540,5 @@ a.rowlink{display:block;text-decoration:none}
 
 .cards .catrow{grid-column:1/-1}
 .catrow .body{min-width:0}
+
+.cards .catrow{display:block}
