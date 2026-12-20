@@ -1733,7 +1733,7 @@ function viewDrink(id) {
 
 /* ---------------- cocktail list ---------------- */
 function drinkBase(d) {
-  const raw = String((d && (d.base || d.base_spirit || d.spirit)) || '').trim().toLowerCase();
+  const raw = String((d && (d.base || d.base_spirit || d.spirit || (BASE_KEYS[d && d.type] ? d.type : ''))) || '').trim().toLowerCase();
   if (raw && BASE_KEYS[raw]) return BASE_KEYS[raw];
   if (DR.base && d && DR.base[d.id]) return DR.base[d.id];
   const t = ((d.ratio || '') + ' ' + (d.name || '')).toLowerCase();
