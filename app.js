@@ -1234,6 +1234,14 @@ function wireInstall() {
 }
 
 /* ---------------- boot ---------------- */
+function syncCounts() {
+  const nB = S.en.brands.length;
+  const nD = S.en.brands.reduce((a, b) => a + (b.cocktails || []).length, 0);
+  UI['mixer.honest'] = ['เครื่องมือนี้เลือกจากค็อกเทล ' + nD + ' สูตรที่อยู่ในคลังของแอป ไม่ได้คิดสูตรใหม่ขึ้นมา และเลือกจากคะแนนรสของรัมแต่ละขวดกับวัตถุดิบในสูตร ไม่ได้สุ่ม',
+                        'This picks from the ' + nD + ' cocktails already in the library. It does not invent new drinks, and it chooses from each rum\'s taste scores and the ingredients in the spec, not at random.'];
+  UI['search.hint'] = ['พิมพ์เพื่อค้นหาทั่วทั้ง ' + nB + ' ขวดและ ' + nD + ' สูตร', 'Type to search all ' + nB + ' bottles and ' + nD + ' drinks'];
+}
+
 async function boot() {
   let saved = null;
   try { saved = localStorage.getItem('dl-lang'); } catch (e) { }
@@ -1245,6 +1253,7 @@ async function boot() {
     ]);
     if (!enRes.ok) throw new Error('rum-en.json HTTP ' + enRes.status);
     S.en = await enRes.json();
+    syncCounts();
     if (thRes && thRes.ok) {
       const th = await thRes.json();
       S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, th);
