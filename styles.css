@@ -433,7 +433,7 @@ td.num b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:
 /* ---------- tabbar ---------- */
 .tabbar{
   position:fixed;left:0;right:0;bottom:0;z-index:50;
-  display:grid;grid-template-columns:repeat(4,1fr);
+  display:grid;grid-template-columns:repeat(5,1fr);
   background:rgba(16,12,10,.94);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
   border-top:1px solid var(--line);
@@ -441,9 +441,9 @@ td.num b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:
 }
 .tabbar a{
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
-  padding:9px 0 10px;color:var(--muted);font-size:11px;letter-spacing:.02em;
+  padding:9px 0 10px;color:var(--muted);font-size:10.5px;letter-spacing:.01em;
 }
-.tabbar svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tabbar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .tabbar a.active{color:var(--gold-2)}
 .tabbar a.active svg{stroke:var(--gold-2)}
 
