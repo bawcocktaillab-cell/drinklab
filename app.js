@@ -434,6 +434,7 @@ async function loadChunk(slug) {
   (j.en || []).forEach(b => { S.full[b.id] = b; });
   mergeTH(j.th);
   S.loaded[slug] = true;
+  try { mergeTH(await ensureJSON('data/th/' + slug + '.json')); } catch (e) { }
 }
 async function ensureBrand(id) {
   const s0 = summaryById(id);
@@ -449,6 +450,7 @@ async function ensureRegions() {
   if (S.en.regions) return;
   const j = await ensureJSON('data/meta/regions.json');
   S.en.regions = j.en; mergeTH(j.th);
+  try { mergeTH(await ensureJSON('data/th/regions.json')); } catch (e) { }
 }
 async function ensureCompare() {
   if (S.cmp) return;
