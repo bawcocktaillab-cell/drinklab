@@ -14,7 +14,12 @@ const S = {
   mixerHash: '',
   mixerResults: null,
   cmpAll: false,
-  idx: []
+  idx: [],
+  full: {},
+  chunks: {},
+  loaded: {},
+  cmp: null,
+  mix: null
 };
 
 const $  = (s, r = document) => r.querySelector(s);
@@ -331,17 +336,17 @@ const abvMain = b => ABV_TH[b.id] || b.abv;
 const abvAlt = b => (ABV_TH[b.id] ? b.abv : '');
 const ROW_BRAND = {
  "Bacardi Carta Blanca": "bacardi-carta-blanca",
- "Havana Club Anejo 3": "havana-club-3",
+ "Havana Club Anejo 3": "",
  "Captain Morgan Original Spiced Gold": "captain-morgan-original-spiced",
- "Malibu": "malibu",
+ "Malibu": "",
  "Mount Gay Eclipse": "mount-gay-eclipse",
  "Appleton Estate Signature Blend": "appleton-estate-signature",
  "Diplomatico Reserva Exclusiva": "diplomatico-reserva-exclusiva",
  "Ron Zacapa Centenario 23": "ron-zacapa-23",
- "Wray & Nephew White Overproof": "wray-and-nephew-overproof",
+ "Wray & Nephew White Overproof": "",
  "Chalong Bay Pure Series": "chalong-bay-pure-series",
  "SangSom Rum": "sangsom",
- "Phraya Deep Matured Gold": "phraya",
+ "Phraya Deep Matured Gold": "",
  "Havana Club Añejo 7 Años": "havana-club-7",
  "Bacardi Reserva Ocho": "bacardi-reserva-ocho",
  "Flor de Caña Gran Reserva 7": "flor-de-cana-7",
@@ -368,11 +373,93 @@ const ROW_BRAND = {
  "Sailor Jerry Spiced Rum": "sailor-jerry",
  "Dead Man's Fingers Spiced Rum": "dead-mans-fingers",
  "Bumbu The Original": "bumbu",
- "Mekhong Thai Spirit (Thai Flavoured Rum)": "mekhong"
+ "Mekhong Thai Spirit (Thai Flavoured Rum)": "mekhong",
+ "Ron Abuelo 7 Años": "ron-abuelo-7",
+ "Ron Abuelo 12 Años": "ron-abuelo-12",
+ "Pampero Aniversario": "pampero-aniversario",
+ "Brugal 1888": "brugal-1888",
+ "Ron Barceló Imperial": "barcelo-imperial",
+ "Ron Zacapa XO": "zacapa-xo",
+ "Ron del Barrilito 3 Stars": "ron-del-barrilito-3-stars",
+ "Flor de Caña 18 Year": "flor-de-cana-18",
+ "Appleton Estate 21 Year Old": "appleton-estate-21",
+ "Worthy Park 109": "worthy-park-109",
+ "Doorly's 12 Year Old": "doorlys-12",
+ "Rum Fire White Overproof": "rum-fire",
+ "Rum-Bar White Overproof": "rum-bar-white-overproof",
+ "St Nicholas Abbey 5 Year Old": "saint-nicholas-abbey-5",
+ "Pusser's Gunpowder Proof (54.5%)": "pussers-gunpowder-proof",
+ "Hamilton 151 Overproof Demerara Rum": "hamilton-151",
+ "Wood's 100 Old Navy Rum": "woods-100",
+ "Angostura 1919": "angostura-1919",
+ "Angostura 1824": "angostura-1824",
+ "Scarlet Ibis Trinidad Rum": "scarlet-ibis",
+ "Cockspur VSOR 12 Year Old": "cockspur-vsor",
+ "Mount Gay Black Barrel": "mount-gay-black-barrel",
+ "Barbancourt 5 Star (8 Year Old)": "barbancourt-5-star",
+ "Rhum J.M X.O.": "rhum-jm-xo",
+ "Le Rhum Blanc par Neisson (55%)": "neisson-blanc-55",
+ "Damoiseau V.S.O.P. 4 Ans": "damoiseau-vsop",
+ "Saint James Cuvée 1765": "saint-james-cuvee-1765",
+ "Leblon Cachaça": "leblon-cachaca",
+ "Novo Fogo Silver Cachaça": "novo-fogo-silver",
+ "Don Papa Rum": "don-papa",
+ "Planteray Original Dark": "planteray-original-dark",
+ "Planteray O.F.T.D.": "planteray-oftd",
+ "Plantation Original Dark Overproof": "plantation-original-dark-overproof",
+ "Havana Club Selección de Maestros": "havana-club-seleccion-de-maestros",
+ "El Dorado Special Reserve 21 Year Old": "el-dorado-21"
 };
 const shortCountry = c => String(c).replace(/\(.*?\)/g, '').split(',')[0].trim();
 
-function brandById(id) { return S.en.brands.find(b => b.id === id); }
+function brandById(id) { return S.full[id] || S.en.brands.find(b => b.id === id); }
+function summaryById(id) { return S.en.brands.find(b => b.id === id); }
+function mergeTH(th) {
+  if (!th) return;
+  Object.assign(S.th.fields, th.fields || {});
+  Object.assign(S.th.drinks, th.drinks || {});
+  Object.assign(S.th.methods, th.methods || {});
+  Object.assign(S.th.glasses, th.glasses || {});
+}
+function chunkFor(id) {
+  const c = S.chunks || {};
+  for (const k in c) if (c[k].brands.indexOf(id) >= 0) return k;
+  return null;
+}
+async function loadChunk(slug) {
+  if (!slug || S.loaded[slug]) return;
+  const res = await fetch('data/brands/' + slug + '.json', { cache: 'no-cache' });
+  if (!res.ok) return;
+  const j = await res.json();
+  (j.en || []).forEach(b => { S.full[b.id] = b; });
+  mergeTH(j.th);
+  S.loaded[slug] = true;
+}
+async function ensureBrand(id) {
+  const s0 = summaryById(id);
+  if (!S.full[id]) await loadChunk(chunkFor(id));
+  return S.full[id] || s0;
+}
+async function ensureJSON(url) {
+  const res = await fetch(url, { cache: 'no-cache' });
+  if (!res.ok) throw new Error(res.status + ' ' + url);
+  return res.json();
+}
+async function ensureRegions() {
+  if (S.en.regions) return;
+  const j = await ensureJSON('data/regions.json');
+  S.en.regions = j.en; mergeTH(j.th);
+}
+async function ensureCompare() {
+  if (S.cmp) return;
+  const j = await ensureJSON('data/compare.json');
+  S.cmp = j.en; mergeTH(j.th);
+}
+async function ensureMixer() {
+  if (S.mix) return;
+  const j = await ensureJSON('data/mixer.json');
+  S.mix = j.en; mergeTH(j.th);
+}
 function initials(name) {
   const clean = name.replace(/\(.*?\)/g, ' ').trim();
   const parts = clean.split(/\s+/).filter(Boolean);
@@ -412,7 +499,7 @@ function list(items, cls = 'clean') {
 }
 
 /* ---------------- style groups ---------------- */
-function regionGroups() { return (S.en.regions && S.en.regions.groups) || []; }
+function regionGroups() { return (S.en.regions && S.en.regions.groups) || S.en.groups || []; }
 function groupIdxFor(b) {
   const gs = regionGroups();
   for (let i = 0; i < gs.length; i++) if (gs[i].name.indexOf(b.rum_group || '') === 0) return i;
@@ -427,8 +514,9 @@ function srcURLs(urls) {
 /* ---------------- views: home ---------------- */
 function viewHome() {
   const d = S.en;
-  const nDrinks = d.brands.reduce((a, b) => a + b.cocktails.length, 0);
-  const nExpr = d.brands.reduce((a, b) => a + b.all_expressions.length, 0);
+  const st = d.stats || {};
+  const nDrinks = st.drinks || 0;
+  const nExpr = st.expr || 0;
   const gs = regionGroups();
   const blocks = gs.map((g, gi) => {
     const blist = d.brands.filter(b => groupIdxFor(b) === gi);
@@ -460,7 +548,7 @@ function viewHome() {
   </div>
   <div class="sec-head" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
   ${blocks}
-  <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v2 · RUM DEEP v4</footer>`;
+  <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v8 · RUM DEEP v8</footer>`;
 }
 
 function card(b) {
@@ -848,7 +936,8 @@ function cmpTable(rows, ri) {
 }
 
 function viewCompare() {
-  const d = S.en, t = d.category_comparison_table, g = d.category_selection_guide;
+  const d = S.en, t = S.cmp, g = d.category_selection_guide;
+  if (!t) return `<div class="empty">—</div>`;
   const ri = cmpRowIdx();
   const gs = regionGroups();
   const gOf = r => {
@@ -969,7 +1058,7 @@ function scoreDrink(b, c, dir, strength) {
 function generate() {
   const dir = S.mixer.dir, strength = S.mixer.strength, n = S.mixer.count;
   const pool = [];
-  S.en.brands.forEach(b => b.cocktails.forEach(c => {
+  (S.mix || []).forEach(b => (b.cocktails || []).forEach(c => {
     if (/not recommended|^neat/i.test(c.name)) return;
     pool.push(scoreDrink(b, c, dir, strength));
   }));
@@ -1052,19 +1141,11 @@ function viewMixer() {
 function buildIndex() {
   const idx = [];
   S.en.brands.forEach(b => {
-    const thAll = Object.keys(S.th.fields).filter(k => k.indexOf('b.' + b.id + '.') === 0).map(k => S.th.fields[k]).join(' ');
-    const hay = [b.name, thName(b), b.style_family, b.country, countryTH(b.country), b.base_material,
-      b.tasting.nose, b.tasting.palate, b.tasting.finish, b.tasting.overall, b.what_makes_it_different,
-      (b.bartender_use || {}).role, (b.guest_script || {}).phonetic, (b.guest_script || {}).thai, thAll,
-      (b.label_glossary || []).map(g => g.term).join(' '),
-      ((b.food_pairing || {}).works_with || []).join(' '),
-      ((b.bartender_use || {}).classic_drinks || []).join(' ')].join(' ').toLowerCase();
-    idx.push({ type: 'brand', brand: b, name: b.name, th: thName(b), hay });
-    (b.cocktails || []).forEach(c => {
-      const th = S.th.drinks[c.name] || '';
+    idx.push({ type: 'brand', brand: b, name: b.name, th: thName(b), hay: b.hay || b.name.toLowerCase() });
+    (b.drinks || []).forEach(d => {
       idx.push({
-        type: 'drink', brand: b, name: c.name, th,
-        hay: (c.name + ' ' + th + ' ' + b.name + ' ' + thName(b) + ' ' + c.ratio).toLowerCase()
+        type: 'drink', brand: b, name: d.name, th: d.th || '',
+        hay: (d.name + ' ' + (d.th || '') + ' ' + b.name + ' ' + thName(b)).toLowerCase()
       });
     });
   });
@@ -1107,7 +1188,21 @@ function parseHash() {
   const [path, qs] = raw.split('?');
   return { seg: path.split('/').filter(Boolean), q: new URLSearchParams(qs || '') };
 }
-function render() {
+let ROUTE_TOKEN = 0;
+async function render() {
+  if (!S.en) return;
+  const token = ++ROUTE_TOKEN;
+  const seg0 = parseHash().seg;
+  try {
+    if (seg0[0] === 'brand' && seg0[1]) await ensureBrand(seg0[1]);
+    else if (seg0[0] === 'regions') await ensureRegions();
+    else if (seg0[0] === 'compare') await ensureCompare();
+    else if (seg0[0] === 'mixer') await ensureMixer();
+  } catch (err) { /* view renders with what it has */ }
+  if (token !== ROUTE_TOKEN) return;
+  renderNow();
+}
+function renderNow() {
   if (!S.en) return;
   const { seg, q } = parseHash();
   const v = $('#view');
@@ -1247,17 +1342,13 @@ async function boot() {
   try { saved = localStorage.getItem('dl-lang'); } catch (e) { }
   if (saved === 'en' || saved === 'th') S.lang = saved;
   try {
-    const [enRes, thRes] = await Promise.all([
-      fetch('rum-v4-en.json', { cache: 'no-cache' }),
-      fetch('rum-v4-th.json', { cache: 'no-cache' }).catch(() => null)
-    ]);
-    if (!enRes.ok) throw new Error('rum-en.json HTTP ' + enRes.status);
+    const enRes = await fetch('data/index.json', { cache: 'no-cache' });
+    if (!enRes.ok) throw new Error('data/index.json HTTP ' + enRes.status);
     S.en = await enRes.json();
+    S.chunks = S.en.chunks || {};
+    S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, S.en.th || {});
+    mergeTH(S.en.th);
     syncCounts();
-    if (thRes && thRes.ok) {
-      const th = await thRes.json();
-      S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, th);
-    }
     const qp = parseHash().q.get('lang');
     if (qp === 'en' || qp === 'th') S.lang = qp;
     buildIndex();
