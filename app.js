@@ -559,6 +559,7 @@ function viewHome() {
   <div class="heroacts">
     <a class="chip gold" href="#/basics">${esc(u('home.basics'))} →</a>
     <a class="chip gold" href="#/regions">${esc(u('home.regions'))} →</a>
+    <a class="chip gold" href="#/spirits">${esc(g2('เหล้าอีก 6 ชนิด', 'Six more spirits'))} →</a>
     <button type="button" class="chip gold installbtn" id="installbtn">${esc(u('home.install'))}</button>
   </div>
   <div class="sec-head" id="shelfTop" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
@@ -1327,6 +1328,159 @@ function viewGinBrand(id) {
 }
 
 
+/* ---------------- other spirit categories (scaffold: eau de vie, vermouth, grappa, shochu, soju, sake) ---------------- */
+const CATS = { idx: null, files: {}, full: {}, loaded: {} };
+function catList() { return ((CATS.idx || {}).categories || []); }
+function catMeta(slug) { return catList().find(c => c.id === slug) || null; }
+async function ensureCats() {
+  if (CATS.idx) return CATS.idx;
+  const j = await ensureJSON('data/cats/index.json').catch(() => null);
+  CATS.idx = j || { categories: [] };
+  return CATS.idx;
+}
+async function ensureCat(slug) {
+  await ensureCats();
+  if (CATS.files[slug]) return CATS.files[slug];
+  let j = null;
+  try { j = await ensureJSON('data/cats/' + slug + '.json'); } catch (e) { j = null; }
+  CATS.files[slug] = j || { meta: {}, styles: { groups: [] }, brands: [] };
+  if (j && j.th) mergeTH(j.th);
+  return CATS.files[slug];
+}
+function catChunkFor(slug, id) {
+  const d = CATS.files[slug] || {};
+  const c = d.chunks || {};
+  for (const k in c) if ((c[k].brands || []).indexOf(id) >= 0) return k;
+  return null;
+}
+async function ensureCatBrand(slug, id) {
+  await ensureCat(slug);
+  if (CATS.full[slug + '/' + id]) return CATS.full[slug + '/' + id];
+  const base = ((CATS.files[slug] || {}).brands || []).find(b => b.id === id) || null;
+  const chunk = catChunkFor(slug, id);
+  if (!chunk || CATS.loaded[slug + '/' + chunk]) return base;
+  try {
+    const res = await fetch('data/cats/' + slug + '/' + chunk + '.json', { cache: 'no-cache' });
+    if (!res.ok) return base;
+    const j = await res.json();
+    (j.en || []).forEach(b => { CATS.full[slug + '/' + b.id] = b; });
+    if (j.th) mergeTH(j.th);
+    CATS.loaded[slug + '/' + chunk] = true;
+    try { mergeTH(await ensureJSON('data/th/' + slug + '-' + chunk + '.json')); } catch (e) { }
+  } catch (e) { }
+  return CATS.full[slug + '/' + id] || base;
+}
+function comingChip() { return `<span class="chip coming">${esc(g2('ข้อมูลกำลังมา', 'coming'))}</span>`; }
+function catCard(b, slug) {
+  const t = S.th.fields['b.' + b.id + '.name_th'] || '';
+  return `<a class="card" href="#/cat/${esc(slug)}/brand/${esc(b.id)}">
+    ${shelf(b)}
+    <div class="body">
+      <h3>${esc(b.name)}</h3>
+      ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
+      <div class="meta"><b>${esc(b.abv || '')}</b>${b.country ? ' · ' + esc(shortCountry(b.country)) : ''}</div>
+      <div class="style">${fld('b.' + b.id + '.style_family', b.style_family || b.style_group || '', 'span')}</div>
+    </div>
+  </a>`;
+}
+function viewSpirits() {
+  const list = catList();
+  const rows = list.map(c => `<a class="card catrow" href="#/cat/${esc(c.id)}">
+    <div class="body">
+      <h3>${esc(isTH() ? (c.name_th || c.name) : c.name)}</h3>
+      <div class="th-name">${esc(isTH() ? c.name : (c.name_th || ''))}</div>
+      <div class="meta">${esc(g2(c.axis_th || '', c.axis_en || ''))} · ${(c.groups || []).length} ${esc(g2('กลุ่ม', 'groups'))}</div>
+      <div class="style">${c.brands ? esc(c.brands + ' ' + g2('ขวด', 'bottles')) : comingChip()}</div>
+    </div>
+  </a>`).join('');
+  return `<div class="hero">
+    <div class="eyebrow">${esc(g2('เหล้าอื่น', 'OTHER SPIRITS'))} · ${list.length}</div>
+    <h1>${esc(g2('เหล้าหกชนิดที่กำลังเพิ่ม', 'Six more spirits'))}</h1>
+    <p>${esc(g2('โอ เดอ วี เวอร์มุธ กราปปา โชจู โซจู และสาเก แต่ละชนิดมีหน้าของตัวเอง แบ่งกลุ่มตามแกนที่สำคัญจริงของมัน และจะค่อย ๆ เติมขวดลงไปเมื่อข้อมูลผ่านการตรวจแล้ว',
+      'Eau de vie, vermouth, grappa, shochu, soju and sake. Each has its own page, grouped by the axis that actually matters for that spirit, and bottles land in as the researched data arrives.'))}</p>
+  </div>
+  <div class="cards">${rows}</div>`;
+}
+function viewCat(slug) {
+  const c = catMeta(slug);
+  const d = CATS.files[slug] || {};
+  if (!c) return `<div class="empty">—</div>`;
+  const brands = d.brands || [];
+  const groups = c.groups || [];
+  const blocks = groups.map(g => {
+    const list = brands.filter(b => b.style_key === g.id || b.style_group === g.id);
+    const head = `<div class="group-head" id="cg-${esc(g.id)}">
+      <h2>${esc(isTH() ? (g.name_th || g.name) : g.name)}</h2>
+      <div class="group-meta"><span class="group-count">${list.length ? list.length + ' ' + esc(g2('ขวด', 'bottles')) : esc(g2('ยังไม่มีข้อมูล', 'no entries yet'))}</span>
+      <a class="group-link" href="#/cat/${esc(slug)}/styles">${esc(g2('สไตล์', 'styles'))} →</a></div>
+    </div>`;
+    if (!list.length) return head + `<div class="empty">${esc(g2('ช่องนี้ว่างอยู่ — ข้อมูลกำลังจัดทำ', 'This shelf is empty for now — the data is being prepared'))}</div>`;
+    return head + `<div class="cards">${list.map(b => catCard(b, slug)).join('')}</div>`;
+  }).join('');
+  return `<div class="hero">
+    <div class="eyebrow">${esc((c.name || '').toUpperCase())} · ${esc(g2('คลังความรู้', 'KNOWLEDGE'))}</div>
+    <h1>${esc(isTH() ? (c.name_th || c.name) : c.name)}</h1>
+    <p>${esc((d.styles || {}).intro || g2('ส่วนนี้กำลังจัดทำ: โครงสร้างพร้อมแล้ว และจะแสดงข้อมูลทันทีที่ผ่านการตรวจ', 'This section is being prepared. The structure is ready and fills in as verified data arrives.'))}</p>
+    <div class="stats">
+      <div class="stat"><b>${brands.length}</b><span>${esc(g2('แบรนด์', 'brands'))}</span></div>
+      <div class="stat"><b>${groups.length}</b><span>${esc(g2('กลุ่ม', 'groups'))}</span></div>
+      <div class="stat"><b>${((d.styles || {}).groups || []).length}</b><span>${esc(g2('สไตล์', 'styles'))}</span></div>
+    </div>
+  </div>
+  <div class="heroacts"><a class="chip gold" href="#/cat/${esc(slug)}/styles">${esc(g2('อ่านสไตล์และการผลิต', 'Styles and production'))} →</a></div>
+  ${blocks}`;
+}
+function viewCatStyles(slug) {
+  const c = catMeta(slug);
+  const d = CATS.files[slug] || {};
+  if (!c) return `<div class="empty">—</div>`;
+  const st = d.styles || {};
+  const legal = st.legal_key || {};
+  const legalRows = Object.keys(legal).map(k => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(legal[k]))}</div></div>`).join('');
+  const groups = (st.groups && st.groups.length) ? st.groups : (c.groups || []).map(g => ({ id: g.id, name: (isTH() ? (g.name_th || g.name) : g.name) }));
+  const body = groups.map(g => {
+    const full = g.what_it_is || g.legal_position || g.drink_consequence;
+    return `<section class="sec" id="cs-${esc(g.id)}">
+      <div class="sec-head"><span class="sec-label">${esc(g2('สไตล์', 'STYLE'))}</span><h2>${esc(g.name)}</h2></div>
+      ${full ? `${g.what_it_is ? `<p class="f">${esc(g.what_it_is)}</p>` : ''}
+        ${g.legal_position ? `<div class="kv"><div class="k">${esc(g2('กฎหมาย', 'Legal'))}</div><div class="v">${esc(g.legal_position)}</div></div>` : ''}
+        ${g.drink_consequence ? `<div class="kv"><div class="k">${esc(g2('ผลในแก้ว', 'In the glass'))}</div><div class="v">${esc(g.drink_consequence)}</div></div>` : ''}`
+      : `<p class="f">${esc(g2('หน้านี้จะอธิบายความต่างด้านกฎหมายและการผลิตของสไตล์นี้ก่อน แล้วจึงพูดถึงรส — ข้อมูลกำลังจัดทำ', 'This page will explain the legal and production difference for this style before flavour. The data is being prepared.'))}</p>${comingChip()}`}
+      <a class="chip" href="#/cat/${esc(slug)}">${esc(g2('ดูขวดในกลุ่มนี้', 'Bottles in this group'))} →</a>
+    </section>`;
+  }).join('');
+  const subs = (c.subgroups || []);
+  return `<div class="hero" style="padding:22px 0 6px">
+    <div class="eyebrow">STYLES · ${groups.length}</div>
+    <h1 style="font-size:30px">${esc(isTH() ? (c.name_th || c.name) : c.name)} · ${esc(g2('สไตล์', 'styles'))}</h1>
+    <p>${esc(st.intro || g2('แกนที่ใช้แบ่ง: ' + (c.axis_th || '') + ' — คำอธิบายด้านกฎหมายและการผลิตจะลงที่นี่ก่อนเรื่องรส', 'Grouping axis: ' + (c.axis_en || '') + '. The legal and production explanation lands here before flavour.'))}</p>
+  </div>
+  ${legalRows ? `<section class="sec" id="s-catlegal"><div class="sec-head"><span class="sec-label">${esc(g2('กฎหมายก่อน', 'THE LAW FIRST'))}</span><h2>${esc(g2('กฎและคำจำกัดความ', 'Rules and definitions'))}</h2></div>${legalRows}</section>` : ''}
+  ${subs.length ? `<div class="chips">${subs.map(s => `<span class="chip">${esc(isTH() ? (s.name_th || s.name) : s.name)}</span>`).join('')}</div>` : ''}
+  ${body || `<div class="empty">${esc(g2('ยังไม่มีข้อมูล', 'No entries yet'))}</div>`}`;
+}
+function viewCatBrand(slug, id) {
+  const c = catMeta(slug);
+  const b = CATS.full[slug + '/' + id] || (((CATS.files[slug] || {}).brands) || []).find(x => x.id === id);
+  if (!b || !c) return `<div class="empty">—</div>`;
+  const pr = b.production || {};
+  const t = b.tasting || {};
+  const use = b.bartender_use || {};
+  const secBlock = (label, inner) => inner ? `<section class="sec"><div class="sec-head"><span class="sec-label">${esc(label)}</span><h2></h2></div>${inner}</section>` : '';
+  const kvrow = (k, v) => v ? `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>` : '';
+  return `<div class="brandhead">${shelf(b, true)}
+    <div>
+      <div class="eyebrow">${esc(b.style_family || b.style_group || c.name || '')}</div>
+      <h1>${esc(b.name)}</h1>
+      <div class="tags"><span class="chip gold">${esc(b.abv || '')}</span>${b.country ? `<span class="chip">${esc(shortCountry(b.country))}</span>` : ''}</div>
+    </div></div>
+  ${secBlock(g2('การผลิต', 'PRODUCTION'), kvrow(g2('วัตถุดิบ', 'Raw material'), pr.raw_material || b.raw_material) + kvrow(g2('วิธี', 'Method'), pr.method) + kvrow(g2('จุดที่ทำให้ต่าง', 'What sets it apart'), pr.defining_step))}
+  ${secBlock(g2('การชิม', 'TASTING'), kvrow(g2('กลิ่น', 'Nose'), t.nose) + kvrow(g2('รส', 'Palate'), t.palate) + kvrow(g2('ท้าย', 'Finish'), t.finish))}
+  ${secBlock(g2('วิธีใช้', 'HOW TO USE'), kvrow(g2('บทบาท', 'Role'), use.role) + ((use.classic_drinks || []).length ? `<div class="chips">${use.classic_drinks.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : '') + kvrow(g2('ในไทย', 'In Thailand'), use.thai_bar_note))}
+  ${(b.cocktails || []).length ? secBlock('COCKTAILS', b.cocktails.map(x => `<div class="kv"><div class="k">${drinkLink(x.name, 'dl')}</div><div class="v">${esc(x.ratio || '')}</div></div>`).join('')) : ''}
+  ${(b.sources || []).length ? secBlock(g2('ที่มา', 'SOURCES'), `<div class="src-list">${b.sources.map(x => `<div><a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a></div>`).join('')}</div>`) : ''}`;
+}
+
 /* ---------------- drinks ---------------- */
 const DR = { idx: null, base: null };
 function drinkSlug(n) { return String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
@@ -1424,6 +1578,8 @@ async function render() {
     else if (seg0[0] === 'compare') await ensureCompare();
     else if (seg0[0] === 'mixer') await ensureMixer();
     else if (seg0[0] === 'gin') { await ensureGin(); if (seg0[1] === 'brand' && seg0[2]) await ensureGinBrand(seg0[2]); }
+    else if (seg0[0] === 'spirits') { await ensureCats(); }
+    else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
     else if (seg0[0] === 'drink' || seg0[0] === 'drinks') await ensureDrinks();
   } catch (err) { /* view renders with what it has */ }
   if (token !== ROUTE_TOKEN) return;
@@ -1451,6 +1607,13 @@ function renderNow() {
     html = viewMixer(); tab = 'mixer';
   }
   else if (seg[0] === 'search') { html = viewSearch(q.get('q') || ''); tab = 'search'; }
+  else if (seg[0] === 'spirits') { html = viewSpirits(); tab = 'spirits'; }
+  else if (seg[0] === 'cat' && seg[1]) {
+    if (seg[2] === 'styles') html = viewCatStyles(seg[1]);
+    else if (seg[2] === 'brand' && seg[3]) html = viewCatBrand(seg[1], seg[3]);
+    else html = viewCat(seg[1]);
+    tab = 'spirits';
+  }
   else if (seg[0] === 'basics') html = viewBasics();
   else html = viewHome();
   v.innerHTML = html;
