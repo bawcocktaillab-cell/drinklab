@@ -457,8 +457,9 @@ async function ensureCompare() {
 }
 async function ensureMixer() {
   if (S.mix) return;
-  const j = await ensureJSON('data/meta/mixer.json');
-  S.mix = j.en; mergeTH(j.th);
+  const parts = await Promise.all([ensureJSON('data/meta/mixer-1.json'), ensureJSON('data/meta/mixer-2.json')]);
+  S.mix = [];
+  parts.forEach(j => { S.mix = S.mix.concat(j.en || []); mergeTH(j.th); });
 }
 function initials(name) {
   const clean = name.replace(/\(.*?\)/g, ' ').trim();
@@ -1330,8 +1331,12 @@ function wireInstall() {
 
 /* ---------------- boot ---------------- */
 function syncCounts() {
-  const nB = S.en.brands.length;
-  const nD = S.en.brands.reduce((a, b) => a + (b.cocktails || []).length, 0);
+  const st = S.en.stats || {};
+  const nB = st.brands || S.en.brands.length;
+  const nD = st.drinks || 0;
+  const nG = (S.en.groups || []).filter(g => g.count > 0).length;
+  UI['home.allRums'] = ['ทั้ง ' + nB + ' ขวด', 'All ' + nB + ' bottles'];
+  UI['home.regions'] = ['พื้นที่ผลิต ' + nG + ' กลุ่ม', nG + ' production groups'];
   UI['mixer.honest'] = ['เครื่องมือนี้เลือกจากค็อกเทล ' + nD + ' สูตรที่อยู่ในคลังของแอป ไม่ได้คิดสูตรใหม่ขึ้นมา และเลือกจากคะแนนรสของรัมแต่ละขวดกับวัตถุดิบในสูตร ไม่ได้สุ่ม',
                         'This picks from the ' + nD + ' cocktails already in the library. It does not invent new drinks, and it chooses from each rum\'s taste scores and the ingredients in the spec, not at random.'];
   UI['search.hint'] = ['พิมพ์เพื่อค้นหาทั่วทั้ง ' + nB + ' ขวดและ ' + nD + ' สูตร', 'Type to search all ' + nB + ' bottles and ' + nD + ' drinks'];
