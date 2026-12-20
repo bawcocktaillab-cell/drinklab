@@ -42,7 +42,7 @@ const UI = {
 
   'home.eyebrow': ['RUM · คลังความรู้', 'RUM · KNOWLEDGE BASE'],
   'home.title': ['รู้จักรัมให้ลึก<br>ถึงก้นขวด', 'Know rum<br>to the bottom of the bottle'],
-  'home.lead': ['เจ็ดสิบสี่ขวดที่คุณเจอบ่อยที่สุดในไทย จัดกลุ่มตามสไตล์การผลิต พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
+  'home.lead': ['ขวดที่คุณเจอบ่อยที่สุดในไทย จัดกลุ่มตามสไตล์การผลิต พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
                 'Thirty-nine bottles you meet most often in Thailand, grouped by how they are made: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
   'home.statBrands': ['แบรนด์', 'brands'],
   'home.statDrinks': ['ค็อกเทล', 'cocktails'],
@@ -75,7 +75,7 @@ const UI = {
   'regions.k.law': ['กฎหมาย/GI', 'Law and GI'],
 
   'compare.byGroup': ['แยกตามกลุ่มสไตล์', 'By style group'],
-  'compare.all': ['เทียบทั้ง 74 ขวดในตารางเดียว', 'Compare all 74 in one table'],
+  'compare.all': ['เทียบทุกขวดในตารางเดียว', 'Compare every bottle in one table'],
   'compare.allHide': ['ย่อตารางรวม', 'Collapse the full table'],
 
   'basics.title': ['พื้นฐานรัม', 'Rum basics'],
@@ -212,7 +212,7 @@ const UI = {
   'search.none': ['ไม่พบ ลองคำอื่น เช่น "ฟังก์" "น้ำผึ้ง" "Mai Tai"', 'Nothing found. Try another word.'],
   'search.hint': ['พิมพ์เพื่อค้นหาทั่วทั้ง 12 ขวดและ 129 สูตร', 'Type to search all 12 bottles and 129 drinks'],
 
-  'compare.title': ['เทียบ 74 ขวด แยกตามกลุ่ม', 'Seventy-four bottles, group by group'],
+  'compare.title': ['เทียบขวด แยกตามกลุ่ม', 'Bottles, group by group'],
   'compare.lead': ['เลื่อนซ้ายขวาได้ ชื่อขวดจะอยู่ติดขอบซ้ายตลอด', 'Scroll sideways; the brand column stays pinned on the left.'],
   'compare.howToRead': ['วิธีอ่านตาราง', 'How to read it'],
   'compare.colNotes': ['คำอธิบายคอลัมน์', 'Column notes'],
