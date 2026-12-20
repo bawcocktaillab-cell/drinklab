@@ -1179,7 +1179,8 @@ function searchResults(q) {
     else if (x.name.toLowerCase().includes(n)) rank = 1;
     return { x, rank: rank + (x.type === 'brand' ? 0 : 0.5) };
   }).sort((a, b) => a.rank - b.rank).slice(0, 40).map(h => h.x);
-  if (!hits.length) return `<div class="empty">${esc(u('search.none'))}</div>`;
+  const stand = Object.keys(DR.idx || {}).map(k => DR.idx[k]).filter(d => !(d.brands || []).length && (d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(n) >= 0).slice(0, 24);
+  if (!hits.length && !stand.length) return `<div class="empty">${esc(u('search.none'))}</div>`;
   const brands = hits.filter(h => h.type === 'brand');
   const drinks = hits.filter(h => h.type === 'drink');
   const item = h => `<a class="res-item" href="#/brand/${h.brand.id}">
@@ -1188,7 +1189,7 @@ function searchResults(q) {
       <div class="sub">${h.th ? esc(h.th) : ''}${h.type === 'drink' ? (h.th ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
     </a>`;
   return `${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
-    ${drinks.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length}</div>${drinks.map(item).join('')}</div>` : ''}`;
+    ${(drinks.length + stand.length) ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length + stand.length}</div>${drinks.map(item).join('')}${stand.map(h => `<a class="res-item" href="#/drink/${esc(h.id)}"><div><h4>${esc(h.name)}</h4><div class="sub">${esc(g2((DRBASE_TH[baseKeyOf(h)] || baseKeyOf(h)), baseKeyOf(h)))}${h.glass ? ' · ' + esc(h.glass) : ''}</div></div></a>`).join('')}</div>` : ''}`;
 }
 function viewSearch(q) {
   q = q || '';
@@ -1493,7 +1494,36 @@ async function ensureDrinks() {
   DR.base = r[1] || null;
   DR.era = (r[2] && r[2].drinks) || {};
   DR.eraRule = (r[2] && r[2].buckets) || {};
+  try {
+    const ex = normExtra(await ensureJSON('data/drinks-extra.json').catch(() => null));
+    Object.keys(ex).forEach(k => {
+      if (!DR.idx[k]) DR.idx[k] = ex[k];
+      else DR.idx[k] = Object.assign({}, ex[k], DR.idx[k]);
+    });
+  } catch (e) { }
   return DR.idx;
+}
+function normExtra(j) {
+  if (!j) return {};
+  let arr = [];
+  if (Array.isArray(j)) arr = j;
+  else if (Array.isArray(j.drinks)) arr = j.drinks;
+  else if (j.drinks && typeof j.drinks === 'object') arr = Object.keys(j.drinks).map(k => Object.assign({ id: k }, j.drinks[k]));
+  const out = {};
+  arr.forEach(d => {
+    if (!d || !d.name) return;
+    const id = d.id || drinkSlug(d.name);
+    if (!id) return;
+    out[id] = Object.assign({}, d, { id: id, ext: true });
+  });
+  return out;
+}
+const BASE_KEYS = { rum: 'Rum', gin: 'Gin', vodka: 'Vodka', tequila: 'Tequila', whisky: 'Whisky', whiskey: 'Whisky', brandy: 'Brandy', cognac: 'Brandy', wine: 'Wine', thai: 'Thai', sake: 'Sake', soju: 'Soju', shochu: 'Shochu', vermouth: 'Vermouth', 'eau de vie': 'EauDeVie', grappa: 'Grappa', 'อื่น ๆ': 'Other' };
+function baseKeyOf(d) {
+  const raw = String((d && (d.base || d.base_spirit || d.spirit)) || '').trim().toLowerCase();
+  if (raw && BASE_KEYS[raw]) return BASE_KEYS[raw];
+  if (raw) { for (const k in BASE_KEYS) if (raw.indexOf(k) >= 0) return BASE_KEYS[k]; }
+  return drinkBase(d);
 }
 function eraOf(d) { return (DR.era && DR.era[d && d.id]) || (d && d.era ? { era: d.era, year: d.year, creator: d.creator, venue: d.venue } : null); }
 function eraLabel(key) {
@@ -1527,17 +1557,19 @@ function viewDrink(id) {
     <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
     <h1 style="font-size:30px">${esc(d.name)}</h1>
     ${th ? `<div class="th-name" style="font-size:16px">${esc(th)}</div>` : ''}
-    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span><span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span>${eraBadge(d)}</div>
+    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span><span class="chip">${d.n_brands ? d.n_brands + ' ' + esc(g2('ขวดที่ใช้ได้', 'bottles')) : esc(g2('ยังไม่ผูกขวด', 'no bottle linked'))}</span>${eraBadge(d)}</div>
   </div>
   ${sec('dring', 'RECIPE', 'drink.recipe', rows + (d.variants && d.variants.length ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
   ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div><div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${esc(g2('ไม่มีในข้อมูลสูตรที่เก็บไว้', 'not recorded in the recipe data'))}</div></div><div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${esc(g2('ยังไม่มีข้อมูลอ้างอิงที่ตรวจแล้วสำหรับสูตรนี้', 'no grounded history recorded for this recipe yet'))}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
   ${eraSection(d)}
-  ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : ''}`;
+  ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : sec('drbrands', 'WHICH BOTTLE', 'drink.brands', `<p class="f">${esc(g2('สูตรนี้ยังไม่มีขวดผูกไว้ในคลัง — เหล้าหลักที่ต้องใช้คือ', 'No bottle is linked to this recipe yet. The base spirit it needs is'))}</p><div class="chips"><a class="chip gold" href="#/drinks?base=${esc(baseKeyOf(d))}">${esc(g2((DRBASE_TH[baseKeyOf(d)] || baseKeyOf(d)), baseKeyOf(d)))}</a></div>`)}`;
 }
 
 
 /* ---------------- cocktail list ---------------- */
 function drinkBase(d) {
+  const raw = String((d && (d.base || d.base_spirit || d.spirit)) || '').trim().toLowerCase();
+  if (raw && BASE_KEYS[raw]) return BASE_KEYS[raw];
   if (DR.base && d && DR.base[d.id]) return DR.base[d.id];
   const t = ((d.ratio || '') + ' ' + (d.name || '')).toLowerCase();
   if (/\bgin\b|negroni|martini|gimlet/.test(t)) return 'Gin';
@@ -1579,7 +1611,7 @@ function viewDrinks(q, base) {
     return `<div class="group-head"><h2>${esc(g2(DRBASE_TH[b] || b, b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
       <div class="drinklist">${list.map(d => `<a class="drinkrow" href="#/drink/${esc(d.id)}">
         <b>${esc(d.name)}</b>${(S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
-        <span class="dmeta">${esc(d.glass || '')} · ${d.n_brands} ${esc(g2('ขวด', 'bottles'))} · ${esc((eraOf(d) && eraOf(d).era) ? eraLabel(eraOf(d).era) + (eraOf(d).year ? ' ' + eraOf(d).year : '') : g2('ยุคยังไม่ระบุ', 'era not established'))}</span></a>`).join('')}</div>`;
+        <span class="dmeta">${esc(d.glass || '')}${d.n_brands ? ' · ' + d.n_brands + ' ' + esc(g2('ขวด', 'bottles')) : ''} · ${esc((eraOf(d) && eraOf(d).era) ? eraLabel(eraOf(d).era) + (eraOf(d).year ? ' ' + eraOf(d).year : '') : g2('ยุคยังไม่ระบุ', 'era not established'))}</span></a>`).join('')}</div>`;
   }).join('');
   return `<div class="hero" style="padding:18px 0 4px">
     <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
@@ -1612,6 +1644,7 @@ async function render() {
     else if (seg0[0] === 'spirits') { await ensureCats(); }
     else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
     else if (seg0[0] === 'drink' || seg0[0] === 'drinks') await ensureDrinks();
+    else if (seg0[0] === 'search') await ensureDrinks();
   } catch (err) { /* view renders with what it has */ }
   if (token !== ROUTE_TOKEN) return;
   renderNow();
