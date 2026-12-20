@@ -432,7 +432,7 @@ async function loadChunk(slug) {
   const res = await fetch('data/groups/' + slug + '.json', { cache: 'no-cache' });
   if (!res.ok) return;
   const j = await res.json();
-  (j.en || []).forEach(b => { S.full[b.id] = b; });
+  (j.en || []).forEach(b => { if (IMGX[b.id]) b.images = Object.assign({}, b.images, { bottle_image_url: IMGX[b.id] }); S.full[b.id] = b; });
   mergeTH(j.th);
   S.loaded[slug] = true;
   try { mergeTH(await ensureJSON('data/th/' + slug + '.json')); } catch (e) { }
@@ -471,8 +471,9 @@ function initials(name) {
 }
 function thName(b) { return S.th.fields['b.' + b.id + '.name_th'] || ''; }
 
+const IMGX = {};
 function shelf(b, big = false) {
-  const url = b.images && b.images.bottle_image_url;
+  const url = IMGX[b.id] || (b.images && b.images.bottle_image_url);
   const mono = `<div class="mono">${esc(initials(b.name))}<small>${esc(b.style_family ? b.style_family.split(' ')[0].toUpperCase() : 'RUM')}</small></div>`;
   return `<div class="shelf ${big ? 'big' : ''}">${mono}${url
     ? `<img src="${esc(url)}" alt="${esc(b.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`;
@@ -1495,6 +1496,14 @@ async function boot() {
       if (ex.stats) ['brands', 'drinks', 'expr', 'sources'].forEach(k => { if (ex.stats[k]) S.en.stats[k] = (S.en.stats[k] || 0) + ex.stats[k]; });
       mergeTH(ex.th);
       syncCounts();
+    } catch (e) { }
+    try {
+      const im = await ensureJSON('data/img-thai.json');
+      Object.keys(im).forEach(id => {
+        IMGX[id] = im[id];
+        const sm = S.en.brands.find(b => b.id === id);
+        if (sm) sm.images = { bottle_image_url: im[id], source: 'his own photo, cropped and converted' };
+      });
     } catch (e) { }
     try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
     const qp = parseHash().q.get('lang');
