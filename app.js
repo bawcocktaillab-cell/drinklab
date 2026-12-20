@@ -428,7 +428,7 @@ function chunkFor(id) {
 }
 async function loadChunk(slug) {
   if (!slug || S.loaded[slug]) return;
-  const res = await fetch('data/brands/' + slug + '.json', { cache: 'no-cache' });
+  const res = await fetch('data/groups/' + slug + '.json', { cache: 'no-cache' });
   if (!res.ok) return;
   const j = await res.json();
   (j.en || []).forEach(b => { S.full[b.id] = b; });
@@ -447,17 +447,17 @@ async function ensureJSON(url) {
 }
 async function ensureRegions() {
   if (S.en.regions) return;
-  const j = await ensureJSON('data/regions.json');
+  const j = await ensureJSON('data/meta/regions.json');
   S.en.regions = j.en; mergeTH(j.th);
 }
 async function ensureCompare() {
   if (S.cmp) return;
-  const j = await ensureJSON('data/compare.json');
+  const j = await ensureJSON('data/meta/compare.json');
   S.cmp = j.en; mergeTH(j.th);
 }
 async function ensureMixer() {
   if (S.mix) return;
-  const j = await ensureJSON('data/mixer.json');
+  const j = await ensureJSON('data/meta/mixer.json');
   S.mix = j.en; mergeTH(j.th);
 }
 function initials(name) {
