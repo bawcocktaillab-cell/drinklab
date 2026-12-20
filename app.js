@@ -43,7 +43,7 @@ const UI = {
   'home.eyebrow': ['RUM · คลังความรู้', 'RUM · KNOWLEDGE BASE'],
   'home.title': ['รู้จักรัมให้ลึก<br>ถึงก้นขวด', 'Know rum<br>to the bottom of the bottle'],
   'home.lead': ['ขวดที่คุณเจอบ่อยที่สุดในไทย จัดกลุ่มตามสไตล์การผลิต พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
-                'Thirty-nine bottles you meet most often in Thailand, grouped by how they are made: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
+                'The bottles you meet most often in Thailand, grouped by how they are made: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
   'home.statBrands': ['แบรนด์', 'brands'],
   'home.statDrinks': ['ค็อกเทล', 'cocktails'],
   'home.statExpr': ['รุ่นที่ขายในไทย', 'expressions'],
@@ -551,9 +551,9 @@ function viewHome() {
     <h1>${u('home.title')}</h1>
     <p>${esc(u('home.lead'))}</p>
     <div class="stats">
-      <div class="stat"><b>${d.brands.length}</b><span>${esc(u('home.statBrands'))}</span></div>
-      <div class="stat"><b>${nDrinks}</b><span>${esc(u('home.statDrinks'))}</span></div>
-      <div class="stat"><b>${nExpr}</b><span>${esc(u('home.statExpr'))}</span></div>
+      <a class="stat" href="#/" onclick="var e=document.getElementById('shelfTop');if(e){e.scrollIntoView({behavior:'smooth',block:'start'});return false}"><b>${d.brands.length}</b><span>${esc(u('home.statBrands'))}</span></a>
+      <a class="stat" href="#/drinks"><b>${nDrinks}</b><span>${esc(u('home.statDrinks'))}</span></a>
+      <a class="stat" href="#/" onclick="var e=document.getElementById('g-thai')||document.getElementById('g-thai-craft');if(e){e.scrollIntoView({behavior:'smooth',block:'start'});return false}"><b>${nExpr}</b><span>${esc(u('home.statExpr'))}</span></a>
     </div>
   </div>
   <div class="heroacts">
@@ -561,7 +561,7 @@ function viewHome() {
     <a class="chip gold" href="#/regions">${esc(u('home.regions'))} →</a>
     <button type="button" class="chip gold installbtn" id="installbtn">${esc(u('home.install'))}</button>
   </div>
-  <div class="sec-head" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
+  <div class="sec-head" id="shelfTop" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
   ${blocks}
   <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v8 · RUM DEEP v8</footer>`;
 }
@@ -1361,6 +1361,49 @@ function viewDrink(id) {
   ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : ''}`;
 }
 
+
+/* ---------------- cocktail list ---------------- */
+function drinkBase(d) {
+  const t = ((d.ratio || '') + ' ' + (d.name || '')).toLowerCase();
+  if (/gin|negroni|martini|gimlet/.test(t)) return 'Gin';
+  if (/vodka|moscow|cosmo/.test(t)) return 'Vodka';
+  if (/tequila|mezcal|margarita/.test(t)) return 'Tequila';
+  if (/whisk|scotch|bourbon|rye/.test(t)) return 'Whisky';
+  if (/cognac|brandy|sidecar/.test(t)) return 'Brandy';
+  if (/champagne|prosecco|sparkling/.test(t)) return 'Wine';
+  if (/rum|rhum|cachaca|cachaça|mai tai|mojito|daiquiri/.test(t)) return 'Rum';
+  return 'Other';
+}
+const DRBASE_TH = { Rum: 'รัม', Gin: 'จิน', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Other: 'อื่น ๆ' };
+function viewDrinks(q, base) {
+  if (!DR.idx) return `<div class="empty">…</div>`;
+  const all = Object.keys(DR.idx).map(k => DR.idx[k]);
+  const bases = {};
+  all.forEach(d => { const b = drinkBase(d); bases[b] = (bases[b] || 0) + 1; });
+  const order = ['Rum', 'Gin', 'Vodka', 'Tequila', 'Whisky', 'Brandy', 'Wine', 'Other'].filter(b => bases[b]);
+  const term = (q || '').toLowerCase();
+  const chips = [`<a class="chip ${!base ? 'gold' : ''}" href="#/drinks">${esc(g2('ทั้งหมด', 'All'))} · ${all.length}</a>`]
+    .concat(order.map(b => `<a class="chip ${base === b ? 'gold' : ''}" href="#/drinks?base=${esc(b)}">${esc(g2(DRBASE_TH[b] || b, b))} · ${bases[b]}</a>`)).join('');
+  const groups = order.filter(b => !base || b === base).map(b => {
+    const list = all.filter(d => drinkBase(d) === b && (!term || (d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(term) >= 0))
+      .sort((x, y) => x.name.localeCompare(y.name));
+    if (!list.length) return '';
+    return `<div class="group-head"><h2>${esc(g2(DRBASE_TH[b] || b, b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
+      <div class="drinklist">${list.map(d => `<a class="drinkrow" href="#/drink/${esc(d.id)}">
+        <b>${esc(d.name)}</b>${(S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
+        <span class="dmeta">${esc(d.glass || '')} · ${d.n_brands} ${esc(g2('ขวด', 'bottles'))}</span></a>`).join('')}</div>`;
+  }).join('');
+  return `<div class="hero" style="padding:18px 0 4px">
+    <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
+    <div class="eyebrow" style="margin-top:14px">COCKTAILS · ${all.length}</div>
+    <h1 style="font-size:30px">${esc(g2('ค็อกเทลทั้งหมด', 'Every cocktail'))}</h1>
+    <p>${esc(g2('ทุกสูตรที่อยู่ในคลัง แยกตามเหล้าหลัก แตะชื่อเพื่อเปิดสูตรเต็ม', 'Every recipe in the library, grouped by base spirit. Tap a name for the full recipe.'))}</p>
+  </div>
+  <div class="drinksearch"><input type="search" id="drinkq" placeholder="${esc(g2('ค้นหาชื่อค็อกเทล', 'Search a cocktail'))}" value="${esc(q || '')}" autocomplete="off"></div>
+  <div class="chips">${chips}</div>
+  ${groups || `<div class="empty">${esc(g2('ไม่พบสูตรที่ตรงกับคำค้น', 'No recipe matches that search'))}</div>`}`;
+}
+
 /* ---------------- router ---------------- */
 function parseHash() {
   const raw = location.hash.replace(/^#\/?/, '');
@@ -1378,7 +1421,7 @@ async function render() {
     else if (seg0[0] === 'compare') await ensureCompare();
     else if (seg0[0] === 'mixer') await ensureMixer();
     else if (seg0[0] === 'gin') { await ensureGin(); if (seg0[1] === 'brand' && seg0[2]) await ensureGinBrand(seg0[2]); }
-    else if (seg0[0] === 'drink') await ensureDrinks();
+    else if (seg0[0] === 'drink' || seg0[0] === 'drinks') await ensureDrinks();
   } catch (err) { /* view renders with what it has */ }
   if (token !== ROUTE_TOKEN) return;
   renderNow();
@@ -1388,7 +1431,8 @@ function renderNow() {
   const { seg, q } = parseHash();
   const v = $('#view');
   let html = '', tab = 'home';
-  if (seg[0] === 'drink' && seg[1]) html = viewDrink(seg[1]);
+  if (seg[0] === 'drinks') html = viewDrinks(q.get('q') || '', q.get('base') || '');
+  else if (seg[0] === 'drink' && seg[1]) html = viewDrink(seg[1]);
   else if (seg[0] === 'gin') { if (seg[1] === 'brand' && seg[2]) html = viewGinBrand(seg[2]); else if (seg[1] === 'styles') html = viewGinStyles(); else html = viewGin(); }
   else if (seg[0] === 'brand') html = viewBrand(seg[1]);
   else if (seg[0] === 'regions') html = viewRegions(seg[1]);
@@ -1482,6 +1526,20 @@ function onClick(e) {
   }
 }
 function onInput(e) {
+  if (e.target.id === 'drinkq') {
+    const term = e.target.value.toLowerCase().trim();
+    document.querySelectorAll('#view .drinkrow').forEach(a => {
+      a.style.display = (!term || a.textContent.toLowerCase().indexOf(term) >= 0) ? '' : 'none';
+    });
+    document.querySelectorAll('#view .group-head').forEach(h => {
+      const list = h.nextElementSibling;
+      if (!list) return;
+      const any = [...list.querySelectorAll('.drinkrow')].some(a => a.style.display !== 'none');
+      h.style.display = list.style.display = any ? '' : 'none';
+      list.style.display = any ? '' : 'none';
+    });
+    return;
+  }
   if (e.target.id !== 'q') return;
   const q = e.target.value;
   const box = $('#results');
