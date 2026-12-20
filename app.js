@@ -42,14 +42,14 @@ const UI = {
 
   'home.eyebrow': ['RUM · คลังความรู้', 'RUM · KNOWLEDGE BASE'],
   'home.title': ['รู้จักรัมให้ลึก<br>ถึงก้นขวด', 'Know rum<br>to the bottom of the bottle'],
-  'home.lead': ['สามสิบเก้าขวดที่คุณเจอบ่อยที่สุดในไทย จัดกลุ่มตามสไตล์การผลิต พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
+  'home.lead': ['เจ็ดสิบสี่ขวดที่คุณเจอบ่อยที่สุดในไทย จัดกลุ่มตามสไตล์การผลิต พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
                 'Thirty-nine bottles you meet most often in Thailand, grouped by how they are made: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
   'home.statBrands': ['แบรนด์', 'brands'],
   'home.statDrinks': ['ค็อกเทล', 'cocktails'],
   'home.statExpr': ['รุ่นที่ขายในไทย', 'expressions'],
   'home.basics': ['พื้นฐานรัม 101', 'Rum basics 101'],
   'home.install': ['ติดตั้งแอป', 'Install app'],
-  'home.allRums': ['ทั้ง 39 ขวด', 'All 39 bottles'],
+  'home.allRums': ['ทั้ง 74 ขวด', 'All 74 bottles'],
   'home.bottles': ['ขวด', 'bottles'],
   'home.regions': ['พื้นที่ผลิต 7 กลุ่ม', 'Seven regions'],
   'home.cardHint': ['แตะที่ขวดเพื่อเปิดหน้าเต็ม', 'Tap a bottle for the full page'],
@@ -75,7 +75,7 @@ const UI = {
   'regions.k.law': ['กฎหมาย/GI', 'Law and GI'],
 
   'compare.byGroup': ['แยกตามกลุ่มสไตล์', 'By style group'],
-  'compare.all': ['เทียบทั้ง 39 ขวดในตารางเดียว', 'Compare all 39 in one table'],
+  'compare.all': ['เทียบทั้ง 74 ขวดในตารางเดียว', 'Compare all 74 in one table'],
   'compare.allHide': ['ย่อตารางรวม', 'Collapse the full table'],
 
   'basics.title': ['พื้นฐานรัม', 'Rum basics'],
@@ -212,7 +212,7 @@ const UI = {
   'search.none': ['ไม่พบ ลองคำอื่น เช่น "ฟังก์" "น้ำผึ้ง" "Mai Tai"', 'Nothing found. Try another word.'],
   'search.hint': ['พิมพ์เพื่อค้นหาทั่วทั้ง 12 ขวดและ 129 สูตร', 'Type to search all 12 bottles and 129 drinks'],
 
-  'compare.title': ['เทียบ 39 ขวด แยกตามกลุ่ม', 'Thirty-nine bottles, group by group'],
+  'compare.title': ['เทียบ 74 ขวด แยกตามกลุ่ม', 'Seventy-four bottles, group by group'],
   'compare.lead': ['เลื่อนซ้ายขวาได้ ชื่อขวดจะอยู่ติดขอบซ้ายตลอด', 'Scroll sideways; the brand column stays pinned on the left.'],
   'compare.howToRead': ['วิธีอ่านตาราง', 'How to read it'],
   'compare.colNotes': ['คำอธิบายคอลัมน์', 'Column notes'],
@@ -905,11 +905,12 @@ function viewBrand(id) {
 const CMP_NUM = ['sweet_0_5', 'funk_0_5', 'smoke_0_5', 'oak_0_5', 'heat_0_5'];
 function cmpRowIdx() {
   const m = new Map();
-  S.en.category_comparison_table.rows.forEach((r, i) => m.set(r.brand, i));
+  const src = (S.cmp && S.cmp.rows) || (S.en.category_comparison_table && S.en.category_comparison_table.rows) || [];
+  src.forEach((r, i) => m.set(r.brand, i));
   return m;
 }
 function cmpTable(rows, ri) {
-  const t = S.en.category_comparison_table, cols = t.columns;
+  const t = S.cmp || S.en.category_comparison_table, cols = t.columns;
   const head = cols.map(c => `<th>${esc(u('compare.col.' + c))}</th>`).join('');
   const body = rows.map(r => {
     const i = ri.get(r.brand);
@@ -940,7 +941,7 @@ function cmpTable(rows, ri) {
 
 function viewCompare() {
   const d = S.en, t = S.cmp, g = d.category_selection_guide;
-  if (!t) return `<div class="empty">—</div>`;
+  if (!t || !t.rows) return `<div class="empty">—</div>`;
   const ri = cmpRowIdx();
   const gs = regionGroups();
   const gOf = r => {
