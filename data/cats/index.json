@@ -8,37 +8,42 @@
    "name_th": "โอ เดอ วี",
    "axis_en": "Fruit",
    "axis_th": "ชนิดผลไม้",
-   "status": "coming",
-   "brands": 0,
+   "status": "ready",
+   "brands": 14,
    "groups": [
     {
+     "id": "fruit-eau-de-vie",
+     "name": "Fruit eau-de-vie / Obstbrand",
+     "name_th": "โอเดอวีผลไม้ (หมักผลไม้แล้วกลั่น)"
+    },
+    {
      "id": "kirsch",
-     "name": "Kirsch",
-     "name_th": "เคียร์ช"
+     "name": "Kirsch / Kirschwasser",
+     "name_th": "เคียร์ช (เชอร์รี่)"
     },
     {
-     "id": "poire-williams",
-     "name": "Poire Williams",
-     "name_th": "ปัวร์ วิลเลียมส์"
+     "id": "stone-plum",
+     "name": "Plum and stone-fruit eau-de-vie",
+     "name_th": "กลุ่มพลัม (Quetsch / Mirabelle / Zwetschgen / Šljivovica / Pálinka)"
     },
     {
-     "id": "mirabelle",
-     "name": "Mirabelle",
-     "name_th": "มิราบเอล"
+     "id": "geist",
+     "name": "Geist",
+     "name_th": "ไกสท์ (แช่ผลไม้ในแอลกอฮอล์แล้วกลั่น)"
     },
     {
-     "id": "framboise",
-     "name": "Framboise",
-     "name_th": "ฟรองบวซ"
+     "id": "marc",
+     "name": "Marc / grape marc spirit",
+     "name_th": "มาร์ก (กากองุ่นกลั่น)"
     },
     {
-     "id": "calvados",
-     "name": "Calvados",
-     "name_th": "กาลวาโดส",
-     "note": "apple brandy: confirm whether it sits here or in its own section"
+     "id": "fine",
+     "name": "Fine / wine spirit",
+     "name_th": "ฟีน (ไวน์กลั่นบ่มถัง)"
     }
    ],
-   "subgroups": []
+   "subgroups": [],
+   "cocktails": 14
   },
   {
    "id": "vermouth",
