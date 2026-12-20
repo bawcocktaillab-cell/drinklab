@@ -1,0 +1,552 @@
+{
+ "meta": {
+  "category": "eau-de-vie",
+  "language": "th",
+  "count": 14,
+  "source_policy": "drink ที่มีที่มาใช้ source.type=cited พร้อม URL; drink ที่แอปสร้างเองใช้ source.type=practice และระบุชัดว่าไม่ได้อ้างว่าเป็นคลาสสิก",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "jack-rose": {
+   "id": "jack-rose",
+   "name_th": "แจ็ค โรส",
+   "name_en": "Jack Rose",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s (ไม่ยืนยันปีและผู้สร้าง)",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "แอปเปิ้ลแบรนดี (applejack)",
+     "item_en": "applejack",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon juice",
+     "ml": 20
+    },
+    {
+     "item_th": "เกรนาดีน",
+     "item_en": "grenadine",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่หรือน้ำแข็งก้อนเดียว",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "คลาสสิกที่ดื่มได้ทุกยุค ใช้แอปเปิ้ลแบรนดี ซึ่งเป็นเหล้าผลไม้กลั่นแบบเดียวกับโอเดอวี ต้องมีขวดแอปเปิ้ลแบรนดีเพิ่ม",
+   "needs_bottles": "",
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/1013/jack-rose",
+    "note": ""
+   },
+   "confidence": "verified"
+  },
+  "fish-house-punch": {
+   "id": "fish-house-punch",
+   "name_th": "ฟิชเฮาส์ พั้นช์",
+   "name_en": "Fish House Punch",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1732",
+   "creator": "Schuylkill Fishing Company, Philadelphia",
+   "ingredients": [
+    {
+     "item_th": "พีชแบรนดี",
+     "item_en": "peach brandy",
+     "ml": 60
+    },
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 60
+    },
+    {
+     "item_th": "รัมดำ",
+     "item_en": "dark rum",
+     "ml": 60
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon juice",
+     "ml": 90
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 60
+    },
+    {
+     "item_th": "น้ำ",
+     "item_en": "water",
+     "ml": 120
+    }
+   ],
+   "method": "Build ในโถ punch แช่เย็น 1-2 ชม.",
+   "glass": "Punch bowl",
+   "ice": "ก้อนน้ำแข็งใหญ่",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "สูตรดั้งเดิมปี 1732 ใช้พีชแบรนดี ซึ่งเป็นโอเดอวีลูกพีชแบบอเมริกัน ต้องมีขวดพีชแบรนดี",
+   "needs_bottles": "",
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/748/fish-house-punch",
+    "note": ""
+   },
+   "confidence": "verified"
+  },
+  "marc-and-cassis": {
+   "id": "marc-and-cassis",
+   "name_th": "มาร์ก แอนด์ คาสสิส (เบอร์กันดีสไตล์)",
+   "name_en": "Marc & Cassis",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "ไม่ยืนยันปี (การเสิร์ฟประจำถิ่นบูร์กอญ)",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "มาร์ก เดอ บูร์กอญ",
+     "item_en": "marc de Bourgogne",
+     "ml": 20
+    },
+    {
+     "item_th": "แครม เดอ คาสสิส",
+     "item_en": "creme de cassis",
+     "ml": 80
+    }
+   ],
+   "method": "Build",
+   "glass": "Rocks หรือแก้วเล็ก",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "ไม่มี",
+   "notes_th": "อัตรา 1:4 ตามที่ Difford's ระบุว่าเป็นวิธีดื่มแบบเบอร์กันดี ต่างจาก Kir ที่ใช้ไวน์ขาว",
+   "needs_bottles": "briottet-vieux-marc-de-bourgogne",
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/7042/briottet-vieux-marc-de-bourgogne",
+    "note": ""
+   },
+   "confidence": "verified"
+  },
+  "poire-sour": {
+   "id": "poire-sour",
+   "name_th": "ปัวร์ ซาวเออร์",
+   "name_en": "Poire Sour",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป (ไม่ได้อ้างว่าเป็นคลาสสิก)",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีแพร์",
+     "item_en": "pear eau-de-vie",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon juice",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    },
+    {
+     "item_th": "ไข่ขาว (ไม่บังคับ)",
+     "item_en": "egg white (optional)",
+     "ml": 15
+    }
+   ],
+   "method": "Shake (แห้งก่อนถ้าใส่ไข่ขาว)",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกแพร์หรือเชอร์รี่หนึ่งลูก",
+   "notes_th": "ใช้แพร์ที่หวานกลิ่นอย่าง Massenez ต้องลดน้ำเชื่อม ถ้าใช้ Schladerer ที่แห้งให้เพิ่มเป็น 15 มล.",
+   "needs_bottles": "massenez-poire-williams,schladerer-williams,reisetbauer-williams",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป สร้างจากข้อมูล tasting ของขวดในชุดนี้ ไม่ได้อ้างที่มา"
+   },
+   "confidence": "practice"
+  },
+  "pear-martini": {
+   "id": "pear-martini",
+   "name_th": "แพร์ มาร์ตินี",
+   "name_en": "Pear Martini",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีแพร์",
+     "item_en": "pear eau-de-vie",
+     "ml": 50
+    },
+    {
+     "item_th": "ดรายเวอร์มุธ",
+     "item_en": "dry vermouth",
+     "ml": 15
+    },
+    {
+     "item_th": "ออเรนจ์บิทเทอร์",
+     "item_en": "orange bitters",
+     "ml": 0.5
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe แช่เย็น",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกแพร์",
+   "notes_th": "เวอร์มุธ 15 มล. เพราะโอเดอวีไม่มี juniper ให้ยึดเหมือนจิน",
+   "needs_bottles": "reisetbauer-williams,massenez-poire-williams",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "mirabelle-sour": {
+   "id": "mirabelle-sour",
+   "name_th": "มิราเบล ซาวเออร์",
+   "name_en": "Mirabelle Sour",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีมิราเบล",
+     "item_en": "mirabelle eau-de-vie",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon juice",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้มหรือพลัมสไลด์",
+   "notes_th": "ถ้าใช้ Trimbach 45% ให้ลดเป็น 40 มล.",
+   "needs_bottles": "massenez-mirabelle,trimbach-mirabelle",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "kirsch-sour": {
+   "id": "kirsch-sour",
+   "name_th": "เคียร์ช ซาวเออร์",
+   "name_en": "Kirsch Sour",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เคียร์ช",
+     "item_en": "kirsch",
+     "ml": 40
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon juice",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เชอร์รี่สดหรือเปลือกเลมอน",
+   "notes_th": "เคียร์ช 40-42% ใช้ 40 มล. ตัว 45% ใช้ 35 มล.",
+   "needs_bottles": "schladerer-kirsch,massenez-kirsch-vieux,trimbach-kirsch",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "himbeergeist-collins": {
+   "id": "himbeergeist-collins",
+   "name_th": "ฮิมบีร์ไกสท์ คอลลินส์",
+   "name_en": "Himbeergeist Collins",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "ฮิมบีร์ไกสท์",
+     "item_en": "himbeergeist",
+     "ml": 40
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon juice",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 80
+    }
+   ],
+   "method": "Build",
+   "glass": "Collins",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "ราสเบอร์รี่และเปลือกเลมอน",
+   "notes_th": "ไกสท์เบากว่าโอเดอวี จึงใช้ 40 มล. ไม่ใช่ 45",
+   "needs_bottles": "schladerer-himbeergeist",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "quetsch-old-fashioned": {
+   "id": "quetsch-old-fashioned",
+   "name_th": "เควตช์ โอลด์แฟชั่น",
+   "name_en": "Quetsch Old Fashioned",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีเควตช์",
+     "item_en": "quetsch eau-de-vie",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "ดีกรี 46% ใช้ 50 มล. ได้ น้ำเชื่อมแค่ 5 มล. เพราะพลัมให้ความหวานเอง",
+   "needs_bottles": "massenez-quetsche-prestige",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "plum-highball": {
+   "id": "plum-highball",
+   "name_th": "พลัม ไฮบอล",
+   "name_en": "Plum Highball",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีพลัม",
+     "item_en": "plum eau-de-vie",
+     "ml": 40
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์พลัม",
+   "notes_th": "เติมเลมอน 10 มล. เพื่อตัดความหวานของผลไม้",
+   "needs_bottles": "massenez-mirabelle,massenez-quetsche-prestige,trimbach-mirabelle",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "obstler-highball": {
+   "id": "obstler-highball",
+   "name_th": "อบสท์เลอร์ ไฮบอล",
+   "name_en": "Obstler Highball",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีผลไม้ผสม",
+     "item_en": "obstler",
+     "ml": 50
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์แอปเปิ้ล",
+   "notes_th": "ดีกรี 38% จึงใช้ 50 มล. และไม่ต้องเติมน้ำเชื่อม",
+   "needs_bottles": "schladerer-obstwasser",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "raspberry-royale": {
+   "id": "raspberry-royale",
+   "name_th": "ราสเบอร์รี่ รอยัล",
+   "name_en": "Raspberry Royale",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีราสเบอร์รี่",
+     "item_en": "raspberry eau-de-vie",
+     "ml": 15
+    },
+    {
+     "item_th": "สปาร์กลิงไวน์",
+     "item_en": "sparkling wine",
+     "ml": 100
+    }
+   ],
+   "method": "Build",
+   "glass": "Flute",
+   "ice": "ไม่ใส่",
+   "garnish": "ราสเบอร์รี่หนึ่งลูก",
+   "notes_th": "15 มล. พอ เกินกว่านี้จะกลบไวน์",
+   "needs_bottles": "massenez-framboise-sauvage,schladerer-himbeergeist",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "marc-old-fashioned": {
+   "id": "marc-old-fashioned",
+   "name_th": "มาร์ก โอลด์แฟชั่น",
+   "name_en": "Marc Old Fashioned",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "มาร์ก เดอ บูร์กอญ",
+     "item_en": "marc de Bourgogne",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "ไม้และวานิลลาให้ความหวานอยู่แล้ว จึงใช้น้ำเชื่อม 5 มล.",
+   "needs_bottles": "briottet-vieux-marc-de-bourgogne",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  },
+  "pear-and-tonic": {
+   "id": "pear-and-tonic",
+   "name_th": "แพร์ แอนด์ โทนิก",
+   "name_en": "Pear & Tonic",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โอเดอวีแพร์",
+     "item_en": "pear eau-de-vie",
+     "ml": 50
+    },
+    {
+     "item_th": "โทนิก",
+     "item_en": "tonic water",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์แพร์",
+   "notes_th": "ใช้โทนิกแห้ง ไม่ใช้โทนิกหวานจัด",
+   "needs_bottles": "massenez-poire-williams,schladerer-williams",
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป"
+   },
+   "confidence": "practice"
+  }
+ }
+}
