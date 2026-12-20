@@ -1187,6 +1187,133 @@ function viewSearch(q) {
     <div id="results">${q ? searchResults(q) : `<div class="empty">${esc(u('search.hint'))}</div>`}</div>`;
 }
 
+
+/* ---------------- gin ---------------- */
+const GIN = { idx: null, full: {}, loaded: {} };
+function g2(th, en) { return isTH() ? th : en; }
+async function ensureGin() {
+  if (GIN.idx) return GIN.idx;
+  const j = await ensureJSON('data/gin/index.json');
+  GIN.idx = j;
+  mergeTH(j.th);
+  return j;
+}
+function ginChunkFor(id) {
+  const c = (GIN.idx && GIN.idx.chunks) || {};
+  for (const k in c) if ((c[k].brands || []).indexOf(id) >= 0) return k;
+  return null;
+}
+async function ensureGinBrand(id) {
+  const idx = await ensureGin();
+  if (GIN.full[id]) return GIN.full[id];
+  const slug = ginChunkFor(id);
+  if (!slug || GIN.loaded[slug]) return GIN.full[id] || idx.brands.find(b => b.id === id);
+  const res = await fetch('data/gin/groups/' + slug + '.json', { cache: 'no-cache' });
+  if (!res.ok) return idx.brands.find(b => b.id === id);
+  const j = await res.json();
+  (j.en || []).forEach(b => { GIN.full[b.id] = b; });
+  mergeTH(j.th);
+  GIN.loaded[slug] = true;
+  try { mergeTH(await ensureJSON('data/th/gin-' + slug + '.json')); } catch (e) { }
+  return GIN.full[id] || idx.brands.find(b => b.id === id);
+}
+function ginCard(b) {
+  const t = S.th.fields['b.' + b.id + '.name_th'] || '';
+  const mini = ['sweet', 'fruity', 'alcohol_heat'].map(k => {
+    const v = Math.max(0, Math.min(5, Number((b.intensity_scores || {})[k] || 0)));
+    const dots = [1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'on' : ''}"></i>`).join('');
+    return `<span class="minibar">${esc(u('short.' + k))}<span class="track">${dots}</span></span>`;
+  }).join('');
+  return `<a class="card" href="#/gin/brand/${b.id}">
+    ${shelf(b)}
+    <div class="body">
+      <h3>${esc(b.name)}</h3>
+      ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
+      <div class="meta"><b>${esc(b.abv || '')}</b> · ${esc(shortCountry(b.country || ''))}</div>
+      <div class="style">${fld('b.' + b.id + '.style_family', b.style_family || '', 'span')}</div>
+      <div class="minibars">${mini}</div>
+    </div>
+  </a>`;
+}
+function viewGin() {
+  const d = GIN.idx;
+  if (!d) return `<div class="empty">—</div>`;
+  const st = d.stats || {};
+  const groups = d.groups || [];
+  const blocks = groups.map(g => {
+    const list = d.brands.filter(b => b.style_key === g.id);
+    if (!list.length) return '';
+    return `<div class="group-head" id="gg-${esc(g.id)}">
+      <h2>${esc(g.name)}</h2>
+      <div class="group-meta"><span class="group-count">${list.length} ${esc(g2('ขวด', 'bottles'))}</span>
+      <a class="group-link" href="#/gin/styles">${esc(g2('สไตล์จิน', 'Gin styles'))} →</a></div>
+    </div>
+    <div class="cards">${list.map(ginCard).join('')}</div>`;
+  }).join('');
+  return `
+  <div class="hero">
+    <div class="eyebrow">GIN · ${esc(g2('คลังความรู้', 'KNOWLEDGE'))}</div>
+    <h1>${g2('จิน ทุกสไตล์', 'Gin, style by style')}</h1>
+    <p>${esc(g2('จินคือสุราที่มีกลิ่นจูนิเปอร์เป็นแกน และสิ่งที่แยกขวดหนึ่งออกจากอีกขวดเกือบทั้งหมดอยู่ที่บัญชี botanicals กับกฎหมายที่กำหนดว่าจินแบบไหนเรียกว่าอะไร',
+      'Gin is a juniper-flavoured spirit, and almost everything that separates one bottle from another sits in the botanical bill and in the legal definitions of each style.'))}</p>
+    <div class="stats">
+      <div class="stat"><b>${(d.brands || []).length}</b><span>${esc(g2('แบรนด์', 'brands'))}</span></div>
+      <div class="stat"><b>${st.drinks || 0}</b><span>${esc(g2('ค็อกเทล', 'cocktails'))}</span></div>
+      <div class="stat"><b>${groups.length}</b><span>${esc(g2('สไตล์', 'styles'))}</span></div>
+    </div>
+  </div>
+  <div class="heroacts"><a class="chip gold" href="#/gin/styles">${esc(g2('สไตล์จิน 6 แบบ', 'The six gin styles'))} →</a></div>
+  ${blocks}`;
+}
+function viewGinStyles() {
+  const d = GIN.idx;
+  if (!d) return `<div class="empty">—</div>`;
+  const gs = d.gin_styles || {};
+  const legal = gs.legal_key || {};
+  const legalRows = Object.keys(legal).map(k => `<div class="kv"><div class="k">${esc(k)}</div><div class="v" style="font-size:14px">${esc(String(legal[k]))}</div></div>`).join('');
+  const groups = (gs.groups || []).map(g => `<section class="sec" id="gs-${esc(g.id)}">
+    <div class="sec-head"><span class="sec-label">STYLE</span><h2>${esc(g.name)}</h2></div>
+    ${g.what_it_is ? `<p class="f">${esc(g.what_it_is)}</p>` : ''}
+    ${g.legal_position ? `<div class="kv"><div class="k">${esc(g2('กฎหมาย', 'Legal'))}</div><div class="v">${esc(g.legal_position)}</div></div>` : ''}
+    ${g.drink_consequence ? `<div class="kv"><div class="k">${esc(g2('ผลในแก้ว', 'In the glass'))}</div><div class="v">${esc(g.drink_consequence)}</div></div>` : ''}
+    ${g.botanicals ? `<div class="kv"><div class="k">botanicals</div><div class="v">${esc(g.botanicals)}</div></div>` : ''}
+    ${g.examples ? `<div class="kv"><div class="k">${esc(g2('ตัวอย่าง', 'Examples'))}</div><div class="v">${esc(Array.isArray(g.examples) ? g.examples.join(' · ') : g.examples)}</div></div>` : ''}
+    <a class="chip" href="#/gin">${esc(g2('ดูขวดในสไตล์นี้', 'Bottles in this style'))} →</a>
+  </section>`).join('');
+  return `<div class="hero" style="padding:22px 0 6px">
+    <div class="eyebrow">STYLES · ${(gs.groups || []).length}</div>
+    <h1 style="font-size:30px">${esc(g2('สไตล์จิน', 'Gin styles'))}</h1>
+    <p>${esc(gs.intro || '')}</p>
+  </div>
+  ${sec('ginlegal', 'THE LAW FIRST', 'gin.legal', legalRows)}
+  ${groups}
+  ${gs.how_to_use_this ? sec('ginhow', 'HOW TO USE', 'gin.how', `<p class="f">${esc(gs.how_to_use_this)}</p>`) : ''}`;
+}
+function viewGinBrand(id) {
+  const b = GIN.full[id] || ((GIN.idx || {}).brands || []).find(x => x.id === id);
+  if (!b) return `<div class="empty">—</div>`;
+  const full = GIN.full[id] || b;
+  const bot = full.botanicals || {};
+  const botList = bot.full_list && bot.full_list.length
+    ? `<div class="chips">${bot.full_list.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>`
+    : `<p class="f">${esc(g2('ผู้ผลิตไม่เปิดเผยรายการเต็ม', 'The producer does not publish the full list'))} — ${esc(bot.note || '')}</p>`;
+  const t = full.tasting || {};
+  const pr = full.production || {};
+  const use = full.bartender_use || {};
+  return `<div class="brandhead">${shelf(full, true)}
+    <div>
+      <div class="eyebrow">${esc(full.gin_style_group || '')}</div>
+      <h1>${esc(full.name)}</h1>
+      <div class="tags"><span class="chip gold">${esc(full.abv || '')}</span><span class="chip">${esc(shortCountry(full.country || ''))}</span></div>
+      <div class="style">${fld('b.' + id + '.style_family', full.style_family || '', 'span')}</div>
+    </div></div>
+  ${sec('ginbot', 'BOTANICALS', 'gin.botanicals', botList + `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v" style="font-size:12px">${esc(bot.source || '')}</div></div>`)}
+  ${sec('ginprod', 'PRODUCTION', 'gin.production', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(pr.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('จุดที่ทำให้ต่าง', 'What sets it apart'))}</div><div class="v">${esc(pr.defining_step || '')}</div></div>`)}
+  ${sec('gintaste', 'TASTING', 'gin.tasting', `<div class="kv"><div class="k">${esc(g2('กลิ่น', 'Nose'))}</div><div class="v">${esc(t.nose || '')}</div></div><div class="kv"><div class="k">${esc(g2('รส', 'Palate'))}</div><div class="v">${esc(t.palate || '')}</div></div><div class="kv"><div class="k">${esc(g2('ท้าย', 'Finish'))}</div><div class="v">${esc(t.finish || '')}</div></div>`)}
+  ${sec('ginuse', 'HOW TO USE', 'gin.use', `<div class="kv"><div class="k">${esc(g2('บทบาท', 'Role'))}</div><div class="v">${esc(use.role || '')}</div></div>${(use.classic_drinks || []).length ? `<div class="chips">${use.classic_drinks.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : ''}<div class="kv"><div class="k">${esc(g2('ในไทย', 'In Thailand'))}</div><div class="v">${esc(use.thai_bar_note || '')}</div></div>`)}
+  ${(full.cocktails || []).length ? sec('gincock', 'COCKTAILS', 'gin.cocktails', full.cocktails.map(c => `<div class="kv"><div class="k">${esc(c.name)}</div><div class="v">${esc(c.ratio || '')}${c.adjustment ? ' — ' + esc(c.adjustment) : ''}</div></div>`).join('')) : ''}`;
+}
+
 /* ---------------- router ---------------- */
 function parseHash() {
   const raw = location.hash.replace(/^#\/?/, '');
@@ -1203,6 +1330,7 @@ async function render() {
     else if (seg0[0] === 'regions') await ensureRegions();
     else if (seg0[0] === 'compare') await ensureCompare();
     else if (seg0[0] === 'mixer') await ensureMixer();
+    else if (seg0[0] === 'gin') { await ensureGin(); if (seg0[1] === 'brand' && seg0[2]) await ensureGinBrand(seg0[2]); }
   } catch (err) { /* view renders with what it has */ }
   if (token !== ROUTE_TOKEN) return;
   renderNow();
@@ -1212,7 +1340,8 @@ function renderNow() {
   const { seg, q } = parseHash();
   const v = $('#view');
   let html = '', tab = 'home';
-  if (seg[0] === 'brand') html = viewBrand(seg[1]);
+  if (seg[0] === 'gin') { if (seg[1] === 'brand' && seg[2]) html = viewGinBrand(seg[2]); else if (seg[1] === 'styles') html = viewGinStyles(); else html = viewGin(); }
+  else if (seg[0] === 'brand') html = viewBrand(seg[1]);
   else if (seg[0] === 'regions') html = viewRegions(seg[1]);
   else if (seg[0] === 'compare') { html = viewCompare(); tab = 'compare'; }
   else if (seg[0] === 'mixer') {
