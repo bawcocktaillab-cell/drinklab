@@ -542,3 +542,5 @@ a.rowlink{display:block;text-decoration:none}
 .catrow .body{min-width:0}
 
 .cards .catrow{display:block}
+
+.drinkrow.plain{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
