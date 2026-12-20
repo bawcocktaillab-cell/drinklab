@@ -306,7 +306,8 @@ function ingTH(txt) {
   return out;
 }
 function ratioTH(ratio) {
-  return ratio.split(/,\s*/).map(part => {
+  if (!ratio) return '';
+  return String(ratio).split(/,\s*/).map(part => {
     const m = part.match(/^\s*([\d.]+)\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*(.*)$/i);
     if (!m) return ingTH(part.trim());
     const qty = m[1], unit = (m[2] || '').toLowerCase(), rest = m[3].trim();
