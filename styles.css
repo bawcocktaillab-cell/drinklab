@@ -486,3 +486,28 @@ td.abvcell .abveu{font-size:11px;color:var(--muted)}
 .heroacts .chip{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:8px 14px;font-size:14px;cursor:pointer;background:transparent;font-family:var(--sans)}
 .installbtn{display:none!important}
 body.can-install .installbtn{display:inline-flex!important}
+
+/* ---------------- style groups on the home list ---------------- */
+.group-head{
+  display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
+  gap:4px 12px;margin:30px 0 12px;padding-top:16px;border-top:1px solid var(--line);
+}
+.group-head h2{margin:0;font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:.01em}
+.group-head h2 .glabel .en{display:none}
+.group-meta{display:flex;align-items:baseline;gap:12px;font-size:12px;letter-spacing:.06em}
+.group-count{color:var(--muted);text-transform:uppercase}
+.group-link{color:var(--gold);white-space:nowrap}
+
+/* ---------------- regions page ---------------- */
+.region{padding-top:6px}
+.region .kv .k{color:var(--gold);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.region .mech{border-left:2px solid var(--gold);padding-left:12px;background:linear-gradient(90deg,rgba(199,154,63,.07),transparent 70%)}
+.region .chips{margin-top:8px}
+
+/* ---------------- compare: group tables + full table toggle ---------------- */
+.cmptoggle{font-size:13px}
+#cmpall{margin-top:8px}
+#cmpall .tablewrap{max-height:none}
+/* keep the brand column visible while the wide comparison scrolls */
+.cmp tbody th[scope="row"]{position:sticky;left:0;z-index:2;background:var(--panel);box-shadow:1px 0 0 var(--line-soft)}
+.cmp thead th:first-child{position:sticky;left:0;z-index:3;background:var(--panel-2)}
