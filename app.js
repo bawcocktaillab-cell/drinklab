@@ -1334,7 +1334,7 @@ function syncCounts() {
   const st = S.en.stats || {};
   const nB = st.brands || S.en.brands.length;
   const nD = st.drinks || 0;
-  const nG = (S.en.groups || []).filter(g => g.count > 0).length;
+  const nG = (S.en.groups || []).length;
   UI['home.allRums'] = ['ทั้ง ' + nB + ' ขวด', 'All ' + nB + ' bottles'];
   UI['home.regions'] = ['พื้นที่ผลิต ' + nG + ' กลุ่ม', nG + ' production groups'];
   UI['mixer.honest'] = ['เครื่องมือนี้เลือกจากค็อกเทล ' + nD + ' สูตรที่อยู่ในคลังของแอป ไม่ได้คิดสูตรใหม่ขึ้นมา และเลือกจากคะแนนรสของรัมแต่ละขวดกับวัตถุดิบในสูตร ไม่ได้สุ่ม',
