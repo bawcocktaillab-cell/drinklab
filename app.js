@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11g";
+const BUILD = "11h";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -732,7 +732,8 @@ function brandScript(b) {
 
 function brandStorage(b) {
   const st = b.storage || {};
-  if (!st.opened && !st.unopened && !st.note) return '';
+  const sv = b.serve || {};
+  if (!st.opened && !st.unopened && !st.note && !sv.temperature && !sv.vessel) return '';
   const row = (k, v) => v ? `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.storage.' + k, v, 'span')}</div></div>` : '';
   return sec('storage', 'STORAGE', 'brand.storage', `
     <div class="script" style="margin-bottom:12px">
@@ -740,6 +741,9 @@ function brandStorage(b) {
       <div style="font-size:17px;line-height:1.7;margin-top:6px">${fld('b.' + b.id + '.storage.opened', st.opened || '', 'span')}</div>
       ${st.write_date ? `<div class="phon">${fld('b.' + b.id + '.storage.write_date', st.write_date, 'span')}</div>` : ''}
     </div>
+    ${(sv.temperature || sv.vessel) ? `<div class="subsec-label">${esc(g2('การเสิร์ฟ', 'How to serve'))}</div>
+      ${sv.temperature ? `<div class="kv"><div class="k">${esc(g2('อุณหภูมิ', 'Temperature'))}</div><div class="v">${fld('b.' + b.id + '.serve.temperature', sv.temperature, 'span')}</div></div>` : ''}
+      ${sv.vessel ? `<div class="kv"><div class="k">${esc(g2('ภาชนะ', 'Vessel'))}</div><div class="v">${fld('b.' + b.id + '.serve.vessel', sv.vessel, 'span')}</div></div>` : ''}` : ''}
     ${row('unopened', st.unopened)}
     ${st.note ? `<div class="bar-note">${fld('b.' + b.id + '.storage.note', st.note, 'span')}</div>` : ''}`);
 }
@@ -1616,6 +1620,20 @@ function catBrandHero(slug, c, b) {
 }
 function catSpec(b) {
   const sp = b.whisky_spec || b.whiskey_spec || null;
+  if (!sp && (b.polishing_ratio || b.specs || b.brewery)) {
+    const sk = b.specs || {};
+    const rows = [
+      [g2('โรงกลั่น', 'Brewery'), b.brewery],
+      [g2('ข้าว', 'Rice'), sk.rice || b.base_material],
+      [g2('อัตราการขัด', 'Polishing ratio'), b.polishing_ratio || sk.seimaibuai],
+      [g2('ยีสต์', 'Yeast'), sk.yeast],
+      [g2('น้ำ', 'Water'), sk.water],
+      ['SMV', sk.smv],
+      [g2('กรด', 'Acidity'), sk.acidity],
+    ].filter(([, v]) => v != null && String(v).trim() !== '');
+    return `<div class="subsec-label">${esc(g2('สเปกขวดนี้', 'This bottle in numbers'))}</div>`
+      + rows.map(([k, v]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.specs', String(v), 'span')}</div></div>`).join('');
+  }
   if (!sp) return '';
   const rows = SPEC_ROWS.filter(([k]) => sp[k]).map(([k, th, en]) => `<div class="kv"><div class="k">${esc(g2(th, en))}</div><div class="v">${esc(String(sp[k]))}</div></div>`).join('');
   return `<div class="subsec-label">${esc(g2('ข้อเท็จจริงบนฉลาก', 'What the label states'))}</div>${rows}`;
@@ -2255,6 +2273,18 @@ async function boot() {
       });
     } catch (e) { }
     try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
+    try {
+      const isk = await ensureJSON('data/img-sake.json');
+      Object.keys(isk || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = isk[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).sake || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
     try {
       const iv = await ensureJSON('data/img-vermouth.json');
       Object.keys(iv || {}).forEach(id => {
