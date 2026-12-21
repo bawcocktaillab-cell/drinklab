@@ -288,47 +288,37 @@
    "id": "shochu",
    "name": "Shochu",
    "name_th": "โชจู",
-   "axis_en": "Distillation",
-   "axis_th": "วิธีกลั่น",
-   "status": "coming",
-   "brands": 0,
+   "axis_en": "Distillation and base material",
+   "axis_th": "วิธีกลั่นและวัตถุดิบ",
+   "status": "ready",
+   "brands": 9,
+   "cocktails": 8,
+   "subgroups": [],
    "groups": [
     {
+     "id": "honkaku",
+     "name": "Honkaku shochu",
+     "name_th": "ฮงคาคุ โชจุ (กลั่นครั้งเดียว)"
+    },
+    {
      "id": "korui",
-     "name": "Korui (multiple distilled)",
-     "name_th": "โครุย กลั่นซ้ำ"
+     "name": "Korui shochu",
+     "name_th": "โคไร โชจุ (กลั่นต่อเนื่อง)"
     },
     {
-     "id": "otsurui",
-     "name": "Otsurui (single distilled)",
-     "name_th": "โอสึรุย กลั่นครั้งเดียว"
-    }
-   ],
-   "subgroups": [
-    {
-     "id": "satsuma",
-     "name": "Sweet potato",
-     "name_th": "มันหวาน"
+     "id": "imo",
+     "name": "Imo shochu",
+     "name_th": "อิโม โชจุ (มันหวาน)"
     },
     {
-     "id": "mugi",
-     "name": "Barley",
-     "name_th": "ข้าวบาร์เลย์"
+     "id": "grain",
+     "name": "Mugi and kome shochu",
+     "name_th": "มุกิ/คาเมะ โชจุ (บาร์เลย์/ข้าว)"
     },
     {
-     "id": "kome",
-     "name": "Rice",
-     "name_th": "ข้าว"
-    },
-    {
-     "id": "soba",
-     "name": "Buckwheat",
-     "name_th": "บักวีต"
-    },
-    {
-     "id": "kokuto",
-     "name": "Kokuto (brown sugar)",
-     "name_th": "น้ำตาลทรายแดง"
+     "id": "awamori",
+     "name": "Awamori",
+     "name_th": "อาวาโมริ"
     }
    ]
   },
