@@ -1,0 +1,3219 @@
+{
+ "meta": {
+  "category": "vermouth",
+  "category_th": "เวอร์มุธ",
+  "language": "th",
+  "version": "1.0",
+  "brand_count": 7,
+  "style_count": 6,
+  "standard": "โครงเดียวกับ rum/gin/eau de vie: ต่อขวดมีที่มา ผู้ผลิต วัตถุดิบ วิธีทำ สมุนไพรที่เปิดเผย น้ำตาล tasting เชิงลึก การใช้ในบาร์ ค็อกเทล และคำพูดกับลูกค้า",
+  "no_pricing": "ไม่มีข้อมูลราคา",
+  "honesty": "น้ำตาลต่อลิตรและรายการสมุนไพรบันทึกเฉพาะที่ผู้ผลิตหรือแหล่งอ้างอิงเปิดเผย ที่ไม่เปิดเผยเขียนว่าไม่เปิดเผย",
+  "coverage_note": "แบตช์นี้ 7 ขวด: Martini Rosso/Bianco/Extra Dry, Cinzano Rosso, Carpano Antica, Punt e Mes, Dolin Rouge. ยังไม่ใส่: Dolin Blanc, Dolin Dry, Noilly Prat Original Dry/Rouge, Cocchi Storico Vermouth di Torino, Cocchi Americano (ข้อมูลดิบครบแล้ว จะตามในแบตช์ถัดไปของหมวดนี้)"
+ },
+ "category_basics": {
+  "what_it_is": "เวอร์มุธคือไวน์ที่ถูกปรุงกลิ่นด้วยสมุนไพร (ต้องมี Artemisia ตามกฎหมาย EU) เติมแอลกอฮอล์และน้ำตาล เป็นสินค้าประเภท 'aromatised wine' ไม่ใช่สุรา distillation จึงมีดีกรี 14.5-22% และเน่าเสียได้หลังเปิดขวด",
+  "production_overview": [
+   "เลือกไวน์ฐาน (ส่วนใหญ่ไวน์ขาวกลาง เช่น Ugni-Blanc, Picpoul, Clairette)",
+   "หมัก/แช่สมุนไพรในไวน์หรือแอลกอฮอล์ แยกสกัดแล้วผสม",
+   "เติมแอลกอฮอล์ถึงดีกรีที่กำหนด และน้ำตาลตามสไตล์",
+   "กรองและบรรจุ บางแบรนด์บ่มในถังหรือโอ๊กก่อนบรรจุ"
+  ],
+  "history_overview": "เวอร์มุธเกิดในตูรินปลายศตวรรษที่ 18 เมื่อ Benedetto Carpano ผสมสมุนไพรลงในไวน์หวานเพื่อขายในร้านของเขา ต่อมาชองเบรีของฝรั่งเศสพัฒนาเวอร์มุธแห้งและกลายเป็นวัตถุดิบของมาร์ตินีในศตวรรษที่ 20",
+  "thai_market": "บาร์ไทยแทบทุกที่มี Martini หรือ Cinzano อย่างน้อยหนึ่งขวด และเป็นขวดที่หมดเร็วที่สุดเพราะใช้ทั้งในเนโกรนีและมาร์ตินี ปัญหาที่เจอบ่อยคือเก็บในตู้ไม่แช่เย็นจนกลิ่นสมุนไพรแบน"
+ },
+ "legal_key": {
+  "eu_aromatized_wine": "Regulation (EU) 251/2014: 'aromatised wine' ต้องมีดีกรีจริงตั้งแต่ 14.5% ถึงต่ำกว่า 22% และดีกรีรวมอย่างน้อย 17.5%",
+  "eu_vermouth": "กฎหมาย EU กำหนดเวอร์มุธว่าเป็น aromatised wine ที่รสเฉพาะมาจาก Artemisia species",
+  "sugar_terms": "ฉลากบอกความหวานได้: extra-dry น้ำตาลต่ำกว่า 30 ก./ล. (ดีกรีรวมอย่างน้อย 15%), dry ต่ำกว่า 50 ก./ล. (อย่างน้อย 16%), semi-dry 50 ถึงต่ำกว่า 90 ก./ล., sweet 90 ก./ล. ขึ้นไป",
+  "torino_pgi": "'Vermut/Vermouth di Torino' เป็นสิ่งบ่งชี้ทางภูมิศาสตร์ของอิตาลี: ผลิตในปีเอมอนเต ใช้วัตถุ่องุ่นอิตาลีอย่างน้อย 75% ของปริมาตร ดีกรีจริง 16% ถึงต่ำกว่า 22% ต้องใช้ Artemisia (wormwood) อย่างน้อย 0.5 กรัมยอดแห้งต่อลิตร และถ้าใช้คำ 'Superiore' ต้อง 17% ขึ้นไปและไวน์ปีเอมอนเตอย่างน้อย 50%",
+  "chambery": "Vermouth de Chambéry เป็นถิ่นเวอร์มุธของฝรั่งเศสในซาวอย (รายละเอียดกฎ IGP ไม่ได้ตรวจในรอบนี้)"
+ },
+ "styles": [
+  {
+   "id": "rosso",
+   "name_th": "เวอร์มุธแดง (Rosso/Rouge)",
+   "name_en": "Sweet red vermouth",
+   "what_it_is": "เวอร์มุธแดงหวาน 14-16.5% กลิ่นเครื่องเทศ ผลไม้แห้ง และสมุนไพรขม",
+   "law": "อยู่ในประเภท aromatised wine ตาม Reg 251/2014; น้ำตาลเกิน 90 ก./ล. จึงเป็น 'sweet'",
+   "mechanism": "ไวน์แดงหรือไวน์ขาวผสมสมุนไพร เติมน้ำตาลมากและแอลกอฮอล์ กลิ่นหนักจากเครื่องเทศและราก",
+   "drink_consequence": "เป็นตัวให้ความหวานและเนื้อในเนโกรนีและแมนฮัตตัน ถ้าไม่มี ต้องเติมน้ำเชื่อมและบิทเทอร์แทน",
+   "tell_in_the_glass": "สีแดงอิฐ กลิ่นอบเชย ใบยาสูบ และผลไม้แห้ง ปลายขมเบา ๆ",
+   "brands_in_file": [
+    "martini-rosso",
+    "cinzano-rosso",
+    "carpano-antica-formula",
+    "dolin-rouge"
+   ],
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0251-20260318",
+     "publisher": "Regulation (EU) 251/2014",
+     "supports": "นิยาม aromatised wine และคำบอกความหวาน"
+    }
+   ]
+  },
+  {
+   "id": "bianco",
+   "name_th": "เวอร์มุธขาว (Bianco/Blanc)",
+   "name_en": "White sweet vermouth",
+   "what_it_is": "เวอร์มุธขาวหวาน 15-16% ไวน์ขาวกรองหรือไม่กรอง กลิ่นดอกไม้และวานิลลา",
+   "law": "aromatised wine; มักอยู่ในกลุ่ม sweet หรือ semi-dry",
+   "mechanism": "ไวน์ขาวกรองถ่าน (บางแบรนด์) แล้วปรุงกลิ่น เติมน้ำตาลมากกว่าสไตล์แห้ง",
+   "drink_consequence": "ใช้ในค็อกเทลเบาและดื่มกับโซดา แทนเวอร์มุธแดงไม่ได้เพราะหวานและขาด tannin",
+   "tell_in_the_glass": "สีเหลืองอ่อน กลิ่นแอปเปิ้ลอบ ดอกไม้ และวานิลลา",
+   "brands_in_file": [
+    "martini-bianco"
+   ],
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0251-20260318",
+     "publisher": "Regulation (EU) 251/2014",
+     "supports": "ประเภท aromatised wine"
+    }
+   ]
+  },
+  {
+   "id": "dry",
+   "name_th": "เวอร์มุธแห้ง (Dry/Extra Dry)",
+   "name_en": "Dry vermouth",
+   "what_it_is": "เวอร์มุธไวน์ขาวน้ำตาลต่ำ 15-18% กลิ่นสมุนไพรและเปลือกแอปเปิ้ล",
+   "law": "extra-dry ต่ำกว่า 30 ก./ล. และ dry ต่ำกว่า 50 ก./ล. ตาม Reg 251/2014",
+   "mechanism": "ไวน์ขาวกรดสูงผสมสมุนไพร เติมน้ำตาลน้อยและแอลกอฮอล์สูงกว่าเวอร์มุธหวาน",
+   "drink_consequence": "ทำหน้าที่ปรับเนื้อและความแห้งของมาร์ตินี ไม่ใช่ให้ความหวาน",
+   "tell_in_the_glass": "ใส กลิ่นเปลือกแอปเปิ้ล สมุนไพร และ minerality ปลายแห้ง",
+   "brands_in_file": [
+    "martini-extra-dry"
+   ],
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0251-20260318",
+     "publisher": "Regulation (EU) 251/2014",
+     "supports": "คำ extra-dry/dry และเพดานน้ำตาล"
+    }
+   ]
+  },
+  {
+   "id": "vermouth-amaro",
+   "name_th": "เวอร์มุธอมาโร",
+   "name_en": "Vermouth amaro",
+   "what_it_is": "เวอร์มุธที่ขมขึ้นจากควินินและสมุนไพรเพิ่ม เช่น Punt e Mes",
+   "law": "ยังเป็น aromatised wine แต่ความขมสูงจนใช้งานกึ่งอมารอ",
+   "mechanism": "เติมควินินและสมุนไพรขมกว่าเวอร์มุธแดงปกติ",
+   "drink_consequence": "ใช้แทนเวอร์มุธแดงในเนโกรนีได้ แต่ต้องลดคัมปารี",
+   "tell_in_the_glass": "ขมนำ ตามด้วยผลไม้ตุ๋นและอบเชย",
+   "brands_in_file": [
+    "punt-e-mes"
+   ],
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes",
+     "publisher": "Difford's Guide",
+     "supports": "คำอธิบาย vermouth amaro"
+    }
+   ]
+  },
+  {
+   "id": "torino-pgi",
+   "name_th": "เวอร์มุธ ตูริน (PGI)",
+   "name_en": "Vermouth di Torino",
+   "what_it_is": "เวอร์มุธที่ผลิตในปีเอมอนเตตามข้อกำหนด PGI",
+   "law": "วัตถุ่องุ่นอิตาลีอย่างน้อย 75% ดีกรี 16-22% wormwood อย่างน้อย 0.5 ก./ล. และ 'Superiore' ต้อง 17% ขึ้นไป",
+   "mechanism": "ข้อกำหนดบังคับถิ่นและวัตถุดิบ ทำให้เวอร์มุธตูรินมีกลิ่นสมุนไพรแอลป์ที่ระบุถิ่นได้",
+   "drink_consequence": "ไม่เปลี่ยนสูตรค็อกเทล แต่เป็นเหตุผลด้านราคาและเรื่องเล่า",
+   "tell_in_the_glass": "สมุนไพรแอลป์และ wormwood ชัดกว่าเวอร์มุธอุตสาหกรรม",
+   "brands_in_file": [],
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/57622",
+     "publisher": "EU GI Register — product specification Vermut di Torino",
+     "supports": "ข้อกำหนด PGI 75% 16% wormwood 0.5 ก./ล. Superiore 17%"
+    }
+   ]
+  },
+  {
+   "id": "chambery",
+   "name_th": "เวอร์มุธ ชองเบรี",
+   "name_en": "Vermouth de Chambéry",
+   "what_it_is": "เวอร์มุธฝรั่งเศสจากซาวอย ใช้ไวน์ Ugni-Blanc และสมุนไพรแอลป์",
+   "law": "ถิ่นเวอร์มุธของฝรั่งเศส (รายละเอียด IGP ไม่ได้ตรวจในรอบนี้)",
+   "mechanism": "ไวน์ Ugni-Blanc เป็นฐานเบา ทำให้สมุนไพรเด่นและเนื้อบางกว่าเวอร์มุธอิตาลี",
+   "drink_consequence": "เหมาะกับค็อกเทลที่ต้องการความละเอียด เช่น Adonis และแมนฮัตตันเบา",
+   "tell_in_the_glass": "เบา สมุนไพรสด กลิ่นสะระแหน่และผิวส้ม",
+   "brands_in_file": [
+    "dolin-rouge"
+   ],
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery",
+     "publisher": "Difford's Guide",
+     "supports": "ไวน์ Ugni-Blanc สมุนไพร 35 ชนิด"
+    }
+   ]
+  },
+  {
+   "id": "aromatized-aperitivo",
+   "name_th": "ไวน์ปรุงกลิ่นอเปอริติโว (ไม่ใช่เวอร์มุธ)",
+   "name_en": "Aromatised wine aperitivo",
+   "what_it_is": "ไวน์ปรุงกลิ่นขาวที่ใช้เป็น aperitivo แต่ไม่มี Artemisia เป็นแกน จึงไม่ใช่เวอร์มุธตามกฎหมาย เช่น Cocchi Americano",
+   "law": "Regulation (EU) 251/2014: เป็น aromatised wine (14.5-22%) แต่ไม่เข้าเงื่อนไข vermouth เพราะรสเฉพาะไม่ได้มาจาก Artemisia",
+   "mechanism": "ไวน์ผสมสมุนไพรและเจนเชียน เติมแอลกอฮอล์และน้ำตาล หวานกว่าเวอร์มุธแห้งแต่ขมกว่าเวอร์มุธขาว",
+   "drink_consequence": "ใช้แทน Lillet ในค็อกเทลคลาสสิกอเมริกัน และใช้ใน spritz",
+   "tell_in_the_glass": "สีทองอ่อน กลิ่นผลไม้สุก น้ำผึ้ง และเจนเชียนขม",
+   "brands_in_file": [
+    "cocchi-americano"
+   ],
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0251-20260318",
+     "publisher": "Regulation (EU) 251/2014",
+     "supports": "นิยาม aromatised wine และ vermouth"
+    }
+   ]
+  }
+ ],
+ "category_selection_guide": {
+  "how_to_build_a_bar_shelf": [
+   "อย่างน้อยหนึ่งเวอร์มุธแดงสำหรับเนโกรนีและแมนฮัตตัน (Martini Rosso หรือ Cinzano)",
+   "หนึ่งเวอร์มุธแห้งสำหรับมาร์ตินี (Martini Extra Dry หรือ Noilly Prat)",
+   "เพิ่ม Carpano Antica ถ้าเมนูมีแมนฮัตตันเป็นพระเอก",
+   "เพิ่ม Punt e Mes ถ้าอยากให้เนโกรนีต่างจากบาร์อื่น",
+   "เวอร์มุธขาว (Bianco) ซื้อเมื่อมีเมนู aperitivo หรือลูกค้าดื่มกับโซดา"
+  ],
+  "label_checks": [
+   "ดีกรี 14.5-18% และคำว่า Vermouth",
+   "คำบอกความหวาน: Extra Dry/Dry/Semi-dry/Sweet และน้ำตาลต่อลิตรถ้าฉลากบอก",
+   "ถิ่น: Vermouth di Torino, Chambéry, Marseille บอกสไตล์และวัตถุดิบ",
+   "วันหมดอายุหรือเลขล็อต: เวอร์มุธเป็นไวน์ ไม่ใช่เหล้าที่เก็บได้ตลอด",
+   "ขนาดขวด: ขวดเล็กเหมาะกับบาร์ที่ใช้ช้า"
+  ],
+  "good_vs_mediocre": [
+   "ดี: กลิ่นสมุนไพรหลายชั้นและปลายขมสะอาด",
+   "ธรรมดา: หวานนำและกลิ่นแอลกอฮอล์",
+   "ดี: เปิดขวดแล้วยังหอมหลังแช่เย็น 2 สัปดาห์",
+   "แย่: กลิ่นเปรี้ยวหรือกระดาษ คือ oxidized แล้ว"
+  ],
+  "misconceptions": [
+   "'เวอร์มุธเก็บได้ตลอดเหมือนเหล้า' — เปิดแล้วต้องแช่เย็นและใช้ใน 1-2 เดือน",
+   "'เวอร์มุธคือเหล้า' — เป็นไวน์ปรุงกลิ่น ดีกรีต่ำ",
+   "'Extra Dry แปลว่าไม่มีน้ำตาล' — มีได้ถึง 30 ก./ล.",
+   "'ใช้เวอร์มุธแดงแทนกันได้ทุกตัว' — ปริมาณน้ำตาลต่างกันเกือบสองเท่า"
+  ],
+  "thai_bar_note": "ในบาร์ไทยเวอร์มุธคือขวดที่หมดเร็วและถูกเก็บผิดวิธีมากที่สุด: เก็บในตู้ไม่แช่เย็นทำให้กลิ่นแบนภายในเดือนเดียว แนะนำขวดเล็กสำหรับบาร์ที่ใช้ช้า และเขียนวันเปิดขวดไว้ที่ฉลาก"
+ },
+ "brands": [
+  {
+   "id": "martini-rosso",
+   "name_th": "มาร์ตินี รอสโซ",
+   "name_en": "Martini Rosso",
+   "abv": "15%",
+   "abv_note": "15% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "ตูริน แคว้นปีเอมอนเต",
+   "base_material": "ไวน์ขาว fortified แล้วปรุงกลิ่นสมุนไพร (wormwood, quassia, summer savory, dittany)",
+   "style_family": "เวอร์มุธแดง (rosso)",
+   "style_key": "rosso",
+   "what_makes_it_different": "สูตรของ Rossi ปี 1860 ที่สืบทอดผ่าน master herbalist ทีละรุ่น กลิ่นใบยาสูบและกาแฟชัดกว่าคู่แข่งราคาเดียวกัน",
+   "production": {
+    "method": "ไวน์ขาวผสมสมุนไพรหมักแล้วเติมแอลกอฮอล์และน้ำตาล",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "สูตรปี 1860 และสมุนไพรอิตาลีเป็นแกน"
+   },
+   "aromatics": {
+    "published": "wormwood, quassia, summer savory, dittany และสมุนไพรอิตาลีอีกหลายชนิด",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth"
+   },
+   "tasting": {
+    "nose": "ผลไม้ ใบยาสูบ ใบกระวาน และกลิ่นไม้ขีดไฟ",
+    "palate": "กลางตัว ซับซ้อน บาลานซ์ขมหวาน ใบยาสูบ เอสเปรสโซ อบเชย ชะเอม อนิสนัตเม็ก และผลไม้โคล่า",
+    "finish": "ขมหวาน เข้มข้น เครื่องเทศละเอียด",
+    "overall": "เวอร์มุธแดงมาตรฐานที่บาลานซ์ดีและราคาเข้าถึง"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแดงหลักของบาร์ ใช้ใน Negroni และ Manhattan",
+    "classic_drinks": [
+     "Negroni",
+     "Manhattan",
+     "Americano",
+     "Boulevardier"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ดื่ม neat ในฐานะของแพง"
+    ],
+    "thai_bar_note": "ขวดที่บาร์ไทยมีเกือบทุกที่และเป็นตัวที่ลูกค้าถามถึงบ่อยที่สุด"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth",
+     "publisher": "Difford's Guide",
+     "supports": "15% สูตรปี 1860 สมุนไพร และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Luigi Rossi (ต่อมาคือ Martini)",
+    "year": "1860s",
+    "place": "ตูริน",
+    "why": "Rossi เปิดร้านในตูรินและผสมเวอร์มุธสูตรของตัวเอง สูตรถูกส่งต่อผ่าน master herbalist ของบริษัท",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ขาว fortified แล้วปรุงกลิ่นสมุนไพร (wormwood, quassia, summer savory, dittany)",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "15%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผลไม้และใบยาสูบ",
+    "aroma_mid": "ใบกระวาน",
+    "aroma_late": "อบเชยและชะเอม",
+    "texture_body": "กลาง",
+    "sweetness": "กลาง-สูง",
+    "acidity": "กลาง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง-ยาว",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "cinzano-rosso",
+     "shared": "เวอร์มุธแดงอิตาลี 15% ราคาเดียวกัน",
+     "different": "Martini กลิ่นใบยาสูบและกาแฟมากกว่า Cinzano ที่เครื่องเทศและฝาดกว่า",
+     "substitute": "แทนกันได้ใน Negroni แต่ Manhattan จะต่างชัด",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni",
+     "ratio": "จิน 30 มล. คัมปารี 30 มล. เวอร์มุธแดง 30 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "why": "เวอร์มุธเป็นตัวกลางที่บาลานซ์ความขม",
+     "beginner_mistake": "คนนานเกินจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "อัตรา 1:1:1 มาตรฐาน",
+     "source": "practice"
+    },
+    {
+     "name": "Manhattan",
+     "ratio": "วิสกี้ไรย์ 50 มล. เวอร์มุธแดง 20 มล. บิทเทอร์ 2 dash",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "เวอร์มุธ 20 มล. เพราะตัวนี้ไม่หวานจัด",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ซาลามี",
+     "ชีสแก่"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Rosso",
+     "meaning": "เวอร์มุธแดงสไตล์อิตาลี",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 3,
+    "sour": 2,
+    "bitter": 3,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "มาร์ตินี รอสโซ ครับ 15% เวอร์มุธแดงสูตรปี 1860 กลิ่นใบยาสูบ กาแฟ และอบเชย ใช้ทำเนโกรนีและแมนฮัตตันครับ",
+    "phonetic": "Martini Rosso: maa-ti-nii rot-so",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "15%",
+     "คำ Rosso"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ใบยาสูบและกาแฟชัด",
+     "ธรรมดา: หวานนำและจืด"
+    ],
+    "misconceptions": [
+     "'เวอร์มุธแดงทุกตัวเหมือนกัน' — ปริมาณน้ำตาลและสมุนไพรต่างกันมาก"
+    ],
+    "bar_value": "ขวดหลักที่ขายได้ทุกวัน"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/223/martini-rosso-vermouth",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "martini rosso vermouth 15% เวอร์มุธแดง มาร์ตินี"
+  },
+  {
+   "id": "martini-bianco",
+   "name_th": "มาร์ตินี เบียงโก",
+   "name_en": "Martini Bianco",
+   "abv": "15%",
+   "abv_note": "15% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "ตูริน",
+   "base_material": "ไวน์ขาวกรองผ่านถ่านแล้วปรุงกลิ่นสมุนไพรจากเทือกเขาแอลป์ เติมน้ำตาลบีทรูทและแอลกอฮอล์",
+   "style_family": "เวอร์มุธขาว (bianco)",
+   "style_key": "bianco",
+   "what_makes_it_different": "เปิดตัวปี 1910 ในชื่อ Bianchissimo ไวน์ขาวกรองถ่านทำให้สีใสและกลิ่นนุ่มกว่าเวอร์มุธแดง",
+   "production": {
+    "method": "กรองไวน์ขาวผ่านถ่าน ปรุงกลิ่น เติมน้ำตาลและแอลกอฮอล์",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "ไวน์กรองถ่านและสมุนไพรแอลป์"
+   },
+   "aromatics": {
+    "published": "สมุนไพรและพืชจากเทือกเขาแอลป์ (ไม่ระบุรายการเต็ม)",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2878/martini-bianco-vermouth"
+   },
+   "tasting": {
+    "nose": "ซิตรัส ลูกพีช-ราสเบอร์รี่ เถ้าบุหรี่ และใบกระวานสด",
+    "palate": "ค่อนข้างเข้ม แอปเปิ้ลอบขิงอบเชย ความขมสมุนไพร น้ำผึ้ง วานิลลา และเลมอน",
+    "finish": "แอปเปิ้ลหวานและอบเชยอ่อน",
+    "overall": "เวอร์มุธขาวที่หวานนำแต่มีความขมสมุนไพรคาน"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธขาวสำหรับดื่มกับโซดาและค็อกเทลเบา ๆ",
+    "classic_drinks": [
+     "Vermouth & Soda",
+     "Americano (แบบขาว)",
+     "Tuxedo (ดัดแปลง)"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ค็อกเทลที่ต้องการความแห้ง"
+    ],
+    "thai_bar_note": "ขวดที่ลูกค้าดื่มง่ายที่สุดในกลุ่ม ใช้ปิดการขายให้คนที่ไม่ชอบขม"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2878/martini-bianco-vermouth",
+     "publisher": "Difford's Guide",
+     "supports": "15% ปี 1910 วิธีกรองถ่าน และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Martini (ตระกูล Rossi)",
+    "year": "1910",
+    "place": "ตูริน",
+    "why": "ทำเพื่อเป็นเวอร์มุธขาวที่ใสที่สุด ตั้งชื่อ Bianchissimo จากดอกวานิลลา",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2878/martini-bianco-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ขาวกรองผ่านถ่านแล้วปรุงกลิ่นสมุนไพรจากเทือกเขาแอลป์ เติมน้ำตาลบีทรูทและแอลกอฮอล์",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "15%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2878/martini-bianco-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ซิตรัสและลูกพีช",
+    "aroma_mid": "แอปเปิ้ลอบและอบเชย",
+    "aroma_late": "น้ำผึ้งและวานิลลา",
+    "texture_body": "กลาง",
+    "sweetness": "สูง",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ-กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2878/martini-bianco-vermouth"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "dolin-blanc",
+     "shared": "เวอร์มุธขาว",
+     "different": "Martini หวานกว่าและกลิ่นแอปเปิ้ลอบชัด Dolin Blanc แห้งกว่าและดอกไม้มากกว่า",
+     "substitute": "แทนกันได้ถ้าปรับน้ำตาล",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vermouth & Soda",
+     "ratio": "เวอร์มุธขาว 60 มล. โซดา 90 มล.",
+     "method": "Build",
+     "glass": "Wine glass",
+     "why": "ลดความหวานด้วยฟอง",
+     "beginner_mistake": "ใส่น้ำแข็งน้อย",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vermouth & Soda",
+     "ratio": "60/90",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "60 มล. เพราะหวาน",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ผลไม้",
+     "ชีสอ่อน"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Bianco",
+     "meaning": "เวอร์มุธขาวสไตล์อิตาลี",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/2878/martini-bianco-vermouth"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 4,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 4,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "มาร์ตินี เบียงโก ครับ 15% เวอร์มุธขาว กลิ่นซิตรัส แอปเปิ้ลอบ และวานิลลา หวานนำแต่มีขมสมุนไพรคานครับ",
+    "phonetic": "Martini Bianco: maa-ti-nii biang-go",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "15%",
+     "คำ Bianco"
+    ],
+    "good_vs_mediocre": [
+     "ดี: แอปเปิ้ลอบและสมุนไพร",
+     "ธรรมดา: หวานนำ"
+    ],
+    "misconceptions": [
+     "'เวอร์มุธขาวคือดราย' — bianco หวานกว่า dry ชัด"
+    ],
+    "bar_value": "ขวดที่ขายให้ลูกค้าที่ไม่ชอบขมได้ง่าย"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2878/martini-bianco-vermouth",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "martini bianco vermouth 15% เวอร์มุธขาว"
+  },
+  {
+   "id": "martini-extra-dry",
+   "name_th": "มาร์ตินี เอ็กซ์ตร้า ดราย",
+   "name_en": "Martini Extra Dry",
+   "abv": "15%",
+   "abv_note": "15% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "ตูริน",
+   "base_material": "ไวน์ขาวปรุงกลิ่นสมุนไพร เติมแอลกอฮอล์และน้ำตาลเล็กน้อย",
+   "style_family": "เวอร์มุธแห้ง (dry)",
+   "style_key": "dry",
+   "what_makes_it_different": "เปิดตัว 1 มกราคม 1900 ด้วยน้ำตาลเพียง 30 กรัมต่อลิตร เป็นเวอร์มุธแห้งที่บาร์ใช้ทำมาร์ตินีมากที่สุด",
+   "production": {
+    "method": "ไวน์ขาวปรุงกลิ่นแล้วเติมแอลกอฮอล์และน้ำตาล 30 ก./ล.",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "น้ำตาล 30 ก./ล. ตั้งแต่ปี 1900"
+   },
+   "aromatics": {
+    "published": "ไม่ระบุรายการเต็ม",
+    "sugar_g_per_l": 30,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2877/martini-extra-dry-vermouth"
+   },
+   "tasting": {
+    "nose": "น้ำหอมละเอียด ราสเบอร์รี่ เมลอนลูกพีช เนื้อและเปลือกแอปเปิ้ล เลมอน และน้ำผึ้งอะคาเซีย",
+    "palate": "เปลือกแอปเปิ้ลนำ มี orris ไม้บาง ๆ และกรดบาลานซ์ ปลายมีรากสมุนไพร",
+    "finish": "เบา สด อบเชยแอปเปิ้ลและลูกพีชขาว",
+    "overall": "ไม่แห้งสนิทอย่างที่ชื่อบอก แต่บาลานซ์ดีและราคาดี"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแห้งหลักสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Dry Martini",
+     "Fifty-Fifty",
+     "Vesper"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "Negroni (ต้องใช้แดง)"
+    ],
+    "thai_bar_note": "ขวดที่บาร์ไทยใช้ทำมาร์ตินีมากที่สุด และเป็นตัวที่หมดเร็วที่สุด"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2877/martini-extra-dry-vermouth",
+     "publisher": "Difford's Guide",
+     "supports": "15% ปี 1900 น้ำตาล 30 ก./ล. และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Martini (ตระกูล Rossi)",
+    "year": "1900",
+    "place": "ตูริน",
+    "why": "ลูกชาย Rossi พัฒนาสูตรแห้งตั้งแต่ 1890 และเปิดตัว Extra Dry วันปีใหม่ 1900",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2877/martini-extra-dry-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ขาวปรุงกลิ่นสมุนไพร เติมแอลกอฮอล์และน้ำตาลเล็กน้อย",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "15%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2877/martini-extra-dry-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ราสเบอร์รี่และเมลอน",
+    "aroma_mid": "เปลือกแอปเปิ้ล",
+    "aroma_late": "orris และรากสมุนไพร",
+    "texture_body": "เบา",
+    "sweetness": "ต่ำ",
+    "acidity": "สูง",
+    "bitterness": "ต่ำ-กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2877/martini-extra-dry-vermouth"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "noilly-prat",
+     "shared": "เวอร์มุธแห้ง",
+     "different": "Noilly Prat 18% และเค็มออกเชอร์รี่มันซานียา ส่วน Martini เบากว่าและผลไม้มากกว่า",
+     "substitute": "แทนกันได้ แต่มาร์ตินีจะต่าง",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "จิน 60 มล. เวอร์มุธแห้ง 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "เวอร์มุธทำหน้าที่ปรับเนื้อ ไม่ใช่ให้รส",
+     "beginner_mistake": "ไม่แช่แก้วเย็น",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "10 มล. คือ 6:1",
+     "source": "practice"
+    },
+    {
+     "name": "Fifty-Fifty",
+     "ratio": "จิน 45 มล. เวอร์มุธแห้ง 45 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "1:1 เพราะเวอร์มุธไม่แห้งสนิท",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "มะกอก",
+     "อาหารทะเล"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Extra Dry",
+     "meaning": "น้ำตาลต่ำกว่า 30 ก./ล. ตามกฎ EU",
+     "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0251-20260318"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 1,
+    "sour": 3,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "มาร์ตินี เอ็กซ์ตร้า ดราย ครับ 15% เวอร์มุธแห้ง น้ำตาล 30 กรัมต่อลิตร กลิ่นเปลือกแอปเปิ้ลและสมุนไพร ใช้ทำมาร์ตินีครับ",
+    "phonetic": "Martini Extra Dry: maa-ti-nii ek-tra drai",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "15%",
+     "คำ Extra Dry"
+    ],
+    "good_vs_mediocre": [
+     "ดี: เปลือกแอปเปิ้ลและ orris",
+     "ธรรมดา: จืดและเปรี้ยว"
+    ],
+    "misconceptions": [
+     "'Extra Dry แปลว่าไม่มีน้ำตาล' — มีได้ถึง 30 ก./ล."
+    ],
+    "bar_value": "ขวดที่หมดเร็วที่สุดในบาร์"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2877/martini-extra-dry-vermouth",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "martini extra dry vermouth 15% เวอร์มุธแห้ง"
+  },
+  {
+   "id": "cinzano-rosso",
+   "name_th": "ชินซาโน รอสโซ",
+   "name_en": "Cinzano Rosso",
+   "abv": "15%",
+   "abv_note": "15% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "ตูริน",
+   "base_material": "ไวน์ปรุงกลิ่นสมุนไพร เติมแอลกอฮอล์และน้ำตาล",
+   "style_family": "เวอร์มุธแดง (rosso)",
+   "style_key": "rosso",
+   "what_makes_it_different": "บริษัทตั้งปี 1757 เก่ากว่า Martini และรสเผ็ดกว่า ฝาดกว่า ใช้ในบาร์เป็นตัวเลือกถูกกว่า",
+   "production": {
+    "method": "ไวน์ผสมสมุนไพรหมัก เติมแอลกอฮอล์และน้ำตาล",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "เครื่องเทศนำและ tannin ไวน์แดงชัด"
+   },
+   "aromatics": {
+    "published": "ไม่ระบุรายการเต็ม",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/3160/cinzano-rosso-vermouth"
+   },
+   "tasting": {
+    "nose": "กานพลู จันทน์เทศ อบเชย ใบยาสูบดอก และกลิ่นโคล่าจืด",
+    "palate": "เครื่องเทศทันที tannin ไวน์แดง ขม-หวานผลไม้",
+    "finish": "ส้มขมขึ้นมาท้าย",
+    "overall": "เวอร์มุธแดงที่เผ็ดและฝาดกว่า Martini ราคาถูกกว่า"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแดงสำหรับบาร์ที่ต้องการต้นทุนต่ำ",
+    "classic_drinks": [
+     "Negroni",
+     "Americano",
+     "Boulevardier"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "Manhattan ที่ต้องการความนุ่ม"
+    ],
+    "thai_bar_note": "ใช้เป็น well vermouth ได้ แต่ลูกค้าที่จิบ neat จะชอบ Martini มากกว่า"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/3160/cinzano-rosso-vermouth",
+     "publisher": "Difford's Guide",
+     "supports": "15% ตั้งปี 1757 และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ตระกูล Cinzano",
+    "year": "1757",
+    "place": "ตูริน",
+    "why": "Cinzano เริ่มทำเวอร์มุธในตูรินก่อน Martini และเป็นหนึ่งในแบรนด์ที่ทำให้เวอร์มุธเป็นสินค้าอุตสาหกรรม",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/3160/cinzano-rosso-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ปรุงกลิ่นสมุนไพร เติมแอลกอฮอล์และน้ำตาล",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "15%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/3160/cinzano-rosso-vermouth"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "กานพลูและจันทน์เทศ",
+    "aroma_mid": "ไวน์แดงและฝาด",
+    "aroma_late": "ส้มขม",
+    "texture_body": "กลาง",
+    "sweetness": "กลาง",
+    "acidity": "กลาง",
+    "bitterness": "กลาง-สูง",
+    "astringency": "กลาง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/3160/cinzano-rosso-vermouth"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-rosso",
+     "shared": "เวอร์มุธแดง 15%",
+     "different": "Cinzano เผ็ดและฝาดกว่า Martini ที่กลิ่นใบยาสูบและกาแฟ",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Americano",
+     "ratio": "คัมปารี 30 มล. เวอร์มุธแดง 30 มล. โซดา",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "ขมจากคัมปารีและเผ็ดจากเวอร์มุธทำงานด้วยกัน",
+     "beginner_mistake": "ใส่น้ำแข็งน้อย",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Americano",
+     "ratio": "30/30 + โซดา",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "อัตรา 1:1",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "ใช้ได้แต่จะเผ็ดกว่า",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "พิซซ่า",
+     "มะกอก"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Rosso",
+     "meaning": "เวอร์มุธแดง",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/3160/cinzano-rosso-vermouth"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 3,
+    "sour": 2,
+    "bitter": 3,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 2,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ชินซาโน รอสโซ ครับ 15% เวอร์มุธแดงที่เก่าแก่ที่สุดแบรนด์หนึ่ง กลิ่นกานพลูและอบเชย เผ็ดกว่าแบรนด์อื่นครับ",
+    "phonetic": "Cinzano Rosso: chin-saa-no rot-so",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "15%",
+     "คำ Rosso"
+    ],
+    "good_vs_mediocre": [
+     "ดี: เครื่องเทศและส้มขม",
+     "ธรรมดา: หวานแบน"
+    ],
+    "misconceptions": [
+     "'Cinzano คือของถูก' — เป็นแบรนด์เก่าแก่ที่สุดในกลุ่ม"
+    ],
+    "bar_value": "well vermouth ที่คุมต้นทุนได้"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/3160/cinzano-rosso-vermouth",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "cinzano rosso vermouth 15% เวอร์มุธแดง"
+  },
+  {
+   "id": "carpano-antica-formula",
+   "name_th": "คาร์ปาโน แอนติก้า ฟอร์มูลา",
+   "name_en": "Carpano Antica Formula",
+   "abv": "16.5%",
+   "abv_note": "16.5% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "ตูริน/มิลาน",
+   "base_material": "ไวน์ปรุงกลิ่นตามสูตรปลายทศวรรษ 1780 ของ Benedetto Carpano",
+   "style_family": "เวอร์มุธแดง (rosso) ระดับพรีเมียม",
+   "style_key": "rosso",
+   "what_makes_it_different": "สูตรจากปี 1780 ที่ค้นพบใหม่ปี 2001 กลิ่นผลไม้แห้งและวานิลลาหนักกว่าเวอร์มุธแดงทั่วไป ขวดเป่ามือมีเลขกำกับ",
+   "production": {
+    "method": "ไวน์ผสมสมุนไพรตามสูตรดั้งเดิม เติมแอลกอฮอล์และน้ำตาล",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "สูตรปี 1780 และขวดเป่ามือมีเลข"
+   },
+   "aromatics": {
+    "published": "ไม่เปิดเผยรายการเต็ม",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/322/carpano-antica-formula"
+   },
+   "tasting": {
+    "nose": "ผลไม้แห้ง ลูกพรุน อินทผลัม ลูกเกด เชอร์รี่เชื่อม วานิลลา ใบยาสูบ เครื่องเทศ และผิวส้ม",
+    "palate": "ขมหวาน ค่อนข้างข้น ผลไม้แห้ง เครื่องเทศคริสต์มาส และเค้กผลไม้ชุบแอลกอฮอล์",
+    "finish": "อบเชยขึ้นมาท้ายผลไม้",
+    "overall": "เวอร์มุธแดงที่หนักและหวานกว่า เหมาะทำแมนฮัตตัน"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแดงพรีเมียมสำหรับแมนฮัตตันและดื่มเดี่ยว",
+    "classic_drinks": [
+     "Manhattan",
+     "Boulevardier",
+     "Negroni (แบบหนัก)"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "Negroni ที่อยากได้ความสด"
+    ],
+    "thai_bar_note": "ราคาสูงกว่า 2-3 เท่า ใช้เฉพาะค็อกเทลที่เวอร์มุธเป็นพระเอก"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/322/carpano-antica-formula",
+     "publisher": "Difford's Guide",
+     "supports": "16.5% สูตรปี 1780 และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Benedetto Carpano (ปัจจุบัน Fratelli Branca)",
+    "year": "1786 (สูตร); ค้นพบใหม่ 2001",
+    "place": "ตูริน",
+    "why": "Carpano เป็นผู้คิดเวอร์มุธเชิงพาณิชย์คนแรก สูตรถูกค้นเจอในเอกสารที่ Count Niccolò Branca ได้มาหลังซื้อบริษัท",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/322/carpano-antica-formula"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ปรุงกลิ่นตามสูตรปลายทศวรรษ 1780 ของ Benedetto Carpano",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "16.5%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/322/carpano-antica-formula"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ลูกพรุนและลูกเกด",
+    "aroma_mid": "วานิลลาและใบยาสูบ",
+    "aroma_late": "อบเชยและผิวส้ม",
+    "texture_body": "กลาง-หนัก",
+    "sweetness": "สูง",
+    "acidity": "กลาง",
+    "bitterness": "กลาง",
+    "astringency": "กลาง",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/322/carpano-antica-formula"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-rosso",
+     "shared": "เวอร์มุธแดง",
+     "different": "Antica หวานและหนักกว่ามาก กลิ่นผลไม้แห้งชัด ราคาสูงกว่า",
+     "substitute": "แทนกันไม่ได้ในแมนฮัตตันที่ต้องการความเบา",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Manhattan",
+     "ratio": "ไรย์ 50 มล. Antica 20 มล. บิทเทอร์ 2 dash",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ความหวานและวานิลลาทำให้ไม่ต้องเพิ่มน้ำเชื่อม",
+     "beginner_mistake": "ใส่เวอร์มุธเท่าไรย์",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Manhattan",
+     "ratio": "50/20 + บิทเทอร์",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "20 มล. เพราะหวานกว่า",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ชีสแก่",
+     "ช็อกโกแลตดำ"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Antica Formula",
+     "meaning": "ชื่อรุ่นอ้างถึงสูตรดั้งเดิมของ Carpano",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/322/carpano-antica-formula"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 4,
+    "sour": 2,
+    "bitter": 3,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 2,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คาร์ปาโน แอนติก้า ครับ 16.5% เวอร์มุธแดงสูตรปี 1780 กลิ่นลูกพรุน ลูกเกด และวานิลลา ใช้ทำแมนฮัตตันครับ",
+    "phonetic": "Carpano Antica: kaa-paa-no an-ti-kaa",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "16.5%",
+     "ขวดมีเลขกำกับ"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและวานิลลา",
+     "ธรรมดา: หวานข้นจนกลบ"
+    ],
+    "misconceptions": [
+     "'เวอร์มุธแดงยิ่งหวานยิ่งแย่' — ใช้ในแมนฮัตตันได้ดีถ้าลดปริมาณ"
+    ],
+    "bar_value": "ขวดที่ยกระดับแมนฮัตตันชัดที่สุด"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/322/carpano-antica-formula",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "carpano antica formula vermouth 16.5% เวอร์มุธแดง"
+  },
+  {
+   "id": "punt-e-mes",
+   "name_th": "ปุนต์ เอ เมส",
+   "name_en": "Punt e Mes",
+   "abv": "16%",
+   "abv_note": "16% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "ตูริน/มิลาน",
+   "base_material": "ไวน์ขาวปรุงสมุนไพรมากกว่า 40 ชนิด รวมผิวส้มและควินิน",
+   "style_family": "เวอร์มุธอมาโร",
+   "style_key": "vermouth-amaro",
+   "what_makes_it_different": "เป็น vermouth amaro คือขมกว่าเวอร์มุธแดงทั่วไป ตั้งชื่อตามศัพท์ตลาดหุ้นมิลาน (จุดหนึ่งครึ่ง)",
+   "production": {
+    "method": "ไวน์ขาวผสมสมุนไพรและควินิน เติมแอลกอฮอล์และน้ำตาล",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "ความขมจากควินินและสมุนไพร 40 กว่าชนิด"
+   },
+   "aromatics": {
+    "published": "สมุนไพรกว่า 40 ชนิด รวมผิวส้มและควินิน",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes"
+   },
+   "tasting": {
+    "nose": "อบเชย ใบยาสูบรมควัน ต้นคริสต์มาสในห้องอุ่น และเครื่องเทศคริสต์มาส",
+    "palate": "ขมหวาน น้ำผึ้งข้น ผลไม้ตุ๋น แดมสัน สโล เชอร์รี่ ลูกพรุน วานิลลา อบเชย ใบยาสูบ พริกแดง แครนเบอร์รี่ขม และผิวส้ม",
+    "finish": "ผลไม้กลมและแทนนินขมกำลังดี",
+    "overall": "ขมกว่าเวอร์มุธแดงทั่วไปและซับซ้อนกว่า ใช้แทนได้ครึ่งทางกับอมารอ"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธอมาโรสำหรับ Negroni ที่ต้องการความขมเพิ่ม",
+    "classic_drinks": [
+     "Negroni (สูตร Punt e Mes)",
+     "Boulevardier",
+     "Punt e Mes & Soda"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ค็อกเทลที่ต้องการความหวานนำ"
+    ],
+    "thai_bar_note": "แทนเวอร์มุธแดงใน Negroni ได้ แต่จะขมขึ้นชัด ต้องลดคัมปารี"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes",
+     "publisher": "Difford's Guide",
+     "supports": "16% ปี 1870 สมุนไพร 40 กว่าชนิด และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุในแหล่งที่ตรวจ",
+    "year": "1870",
+    "place": "มิลาน/ตูริน",
+    "why": "ชื่อมาจากศัพท์ตลาดหุ้นมิลานที่หมายถึงจุดหนึ่งครึ่ง ตามดีกรีและความขมที่เพิ่มขึ้น",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ขาวปรุงสมุนไพรมากกว่า 40 ชนิด รวมผิวส้มและควินิน",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "16%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "อบเชยและใบยาสูบรมควัน",
+    "aroma_mid": "ผลไม้ตุ๋น",
+    "aroma_late": "ควินินและผิวส้ม",
+    "texture_body": "กลาง-หนัก",
+    "sweetness": "กลาง-สูง",
+    "acidity": "กลาง",
+    "bitterness": "สูง",
+    "astringency": "กลาง",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-rosso",
+     "shared": "เวอร์มุธแดงพื้นฐาน",
+     "different": "Punt e Mes ขมกว่าชัดจากควินิน",
+     "substitute": "แทนได้ครึ่งส่วนในเนโกรนี",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni แบบขม",
+     "ratio": "จิน 30 มล. Punt e Mes 30 มล. คัมปารี 20 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "why": "ลดคัมปารีเพราะ Punt e Mes ขมอยู่แล้ว",
+     "beginner_mistake": "ใช้ 1:1:1 แล้วขมเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Negroni แบบขม",
+     "ratio": "30/30/20",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "คัมปารี 20 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ซาลามี",
+     "ชีสแก่"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Amaro",
+     "meaning": "ขม มาจากสมุนไพรและราก",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 3,
+    "sour": 2,
+    "bitter": 4,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ปุนต์ เอ เมส ครับ 16% เป็นเวอร์มุธอมาโร ขมกว่าปกติ กลิ่นอบเชยและผลไม้ตุ๋น ใช้ทำเนโกรนีแบบขมขึ้นครับ",
+    "phonetic": "Punt e Mes: pun-te-mes",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "16%",
+     "คำ vermouth amaro"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ขมและผลไม้ตุ๋น",
+     "ธรรมดา: ขมแบน"
+    ],
+    "misconceptions": [
+     "'เป็นเวอร์มุธแดงธรรมดา' — ขมกว่าชัด"
+    ],
+    "bar_value": "ขวดที่ทำให้เนโกรนีต่างจากบาร์อื่น"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/194/punt-e-mes",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "punt e mes vermouth amaro 16% เวอร์มุธขม"
+  },
+  {
+   "id": "dolin-rouge",
+   "name_th": "โดแล็ง รูจ",
+   "name_en": "Dolin Rouge de Chambéry",
+   "abv": "16%",
+   "abv_note": "16% ตามแหล่งที่อ้างอิง",
+   "country": "ฝรั่งเศส",
+   "region": "ชองเบรี ซาวอย",
+   "base_material": "ไวน์ Ugni-Blanc ปรุงสมุนไพร 35 ชนิด น้ำตาล 130 ก./ล.",
+   "style_family": "เวอร์มุธแดง (rouge)",
+   "style_key": "rosso",
+   "what_makes_it_different": "บางกว่าเวอร์มุธอิตาลีและกลิ่นสะระแหน่งามกว่า น้ำตาล 130 ก./ล. เป็นสูตรชองเบรีที่บาลานซ์ขม-หวาน",
+   "production": {
+    "method": "ไวน์ Ugni-Blanc ผสมสมุนไพร 35 ชนิด เติมแอลกอฮอล์และน้ำตาล 130 ก./ล.",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "ไวน์ Ugni-Blanc และสูตรชองเบรี"
+   },
+   "aromatics": {
+    "published": "สมุนไพร 35 ชนิด",
+    "sugar_g_per_l": 130,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery"
+   },
+   "tasting": {
+    "nose": "ซาร์ซาพาริลลา ผิวส้ม ผลไม้ตุ๋น ควินซ์ และเครื่องเทศคริสต์มาส (กานพลู อบเชย)",
+    "palate": "บาลานซ์ดี ขมหวานซาร์ซาพาริลลา สมุนไพร ผิวส้ม ลูกพรุนและควินิน ใบยาสูบ",
+    "finish": "ส้มขมนำ ตามด้วยใบยาสูบและควินิน",
+    "overall": "เวอร์มุธแดงฝรั่งเศสที่เบาและสมุนไพรสดกว่า เหมาะกับค็อกเทลที่ต้องการความละเอียด"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแดงสำหรับค็อกเทลที่ต้องการความเบา",
+    "classic_drinks": [
+     "Manhattan",
+     "Boulevardier",
+     "Adonis"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "เนโกรนีที่ต้องการความหนัก"
+    ],
+    "thai_bar_note": "ราคากลาง ใช้เป็นเวอร์มุธประจำบาร์ได้ถ้าอยากได้ความเบา"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery",
+     "publisher": "Difford's Guide",
+     "supports": "16% สมุนไพร 35 ชนิด น้ำตาล 130 ก./ล. และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัว Dolin",
+    "year": "ไม่ระบุปีตั้งในแหล่งที่ตรวจ",
+    "place": "ชองเบรี",
+    "why": "ชองเบรีเป็นถิ่นเวอร์มุธของฝรั่งเศสที่ได้ชื่อว่าเป็นต้นกำเนิดเวอร์มุธสมัยใหม่",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ Ugni-Blanc ปรุงสมุนไพร 35 ชนิด น้ำตาล 130 ก./ล.",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "16%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ซาร์ซาพาริลลา",
+    "aroma_mid": "ผลไม้ตุ๋นและควินซ์",
+    "aroma_late": "ผิวส้มและควินิน",
+    "texture_body": "เบา-กลาง",
+    "sweetness": "กลาง-สูง",
+    "acidity": "กลาง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-rosso",
+     "shared": "เวอร์มุธแดง",
+     "different": "Dolin เบากว่าและสมุนไพรสดกว่า Martini หนักกว่าและใบยาสูบชัด",
+     "substitute": "แทนกันได้ในแมนฮัตตัน",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Adonis",
+     "ratio": "เชอร์รี่แห้ง 45 มล. เวอร์มุธแดง 45 มล. บิทเทอร์ 1 dash",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "เวอร์มุธเบาทำให้เชอร์รี่ไม่หนัก",
+     "beginner_mistake": "ใช้เวอร์มุธหนักเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Adonis",
+     "ratio": "45/45 + บิทเทอร์",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "1:1",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ชีสอ่อน",
+     "ผลไม้"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Chambéry",
+     "meaning": "ถิ่นเวอร์มุธของฝรั่งเศสในซาวอย",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 3,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โดแล็ง รูจ ครับ 16% เวอร์มุธแดงจากชองเบรี สมุนไพร 35 ชนิด น้ำตาล 130 กรัมต่อลิตร กลิ่นซาร์ซาพาริลลาและผิวส้มครับ",
+    "phonetic": "Dolin Rouge: do-leng ruuj",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "16%",
+     "น้ำตาล 130 ก./ล.",
+     "คำ Chambéry"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ซาร์ซาพาริลลาและผิวส้ม",
+     "ธรรมดา: เบาจนจืด"
+    ],
+    "misconceptions": [
+     "'เวอร์มุธฝรั่งเศสคือดราย' — มี rouge ที่หวานด้วย"
+    ],
+    "bar_value": "เวอร์มุธแดงที่เบาที่สุดในกลุ่ม"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/454/dolin-rouge-vermouth-de-chambery",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "dolin rouge vermouth chambery 16% เวอร์มุธแดง"
+  },
+  {
+   "id": "dolin-blanc",
+   "name_th": "โดแล็ง บลอง",
+   "name_en": "Dolin Blanc de Chambéry",
+   "abv": "16%",
+   "abv_note": "16% ตามแหล่งที่อ้างอิง",
+   "country": "ฝรั่งเศส",
+   "region": "ชองเบรี ซาวอย",
+   "base_material": "ไวน์ Ugni-Blanc ปรุงสมุนไพร 32 ชนิด รวมอาร์ทีมีเซีย เจนเชียน ฮิบิสกัส กะเพรา และอบเชย น้ำตาล 130 ก./ล.",
+   "style_family": "เวอร์มุธขาว (blanc)",
+   "style_key": "bianco",
+   "what_makes_it_different": "เป็น blanc กึ่งแห้งที่แห้งกว่า bianco อิตาลีและมีกลิ่นดอกไม้มากกว่า ใช้แทน vermouth หวานในค็อกเทลเบาได้",
+   "production": {
+    "method": "ไวน์ Ugni-Blanc ผสมสมุนไพร 32 ชนิด เติมแอลกอฮอล์และน้ำตาล 130 ก./ล.",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "สมุนไพรแอลป์และน้ำตาล 130 ก./ล."
+   },
+   "aromatics": {
+    "published": "อาร์ทีมีเซีย เจนเชียน ฮิบิสกัส กะเพรา อบเชย และสมุนไพร 32 ชนิด",
+    "sugar_g_per_l": 130,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/453/dolin-blanc-vermouth-de-chambery"
+   },
+   "tasting": {
+    "nose": "เปลือกไม้เครื่องเทศ เมนทอล เกลือทะเล สนอ่อน ๆ และกลิ่นน้ำหอมแบบเก่า",
+    "palate": "ละเอียด หวานเล็กน้อย กรดไวน์ขาวบาลานซ์ ผลไม้ขาว (องุ่น แพร์ สับปะรดสุก) สน ซิตรัส และดอกเอลเดอร์",
+    "finish": "บาลานซ์ขม-หวาน-เปรี้ยว เอลเดอร์และซิตรัสค้าง",
+    "overall": "เวอร์มุธ blanc ที่ละเอียดและดอกไม้ชัด ใช้แทน vermouth หวานในค็อกเทลเบาได้"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธ blanc สำหรับค็อกเทลเบาและดื่มกับโซดา",
+    "classic_drinks": [
+     "Vermouth & Soda",
+     "Tuxedo (แบบขาว)",
+     "Old Pal (ดัดแปลง)"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "เนโกรนีที่ต้องการ tannin แดง"
+    ],
+    "thai_bar_note": "ขวดที่ทำให้ aperitivo ของบาร์ดูต่าง และใช้แทน bianco อิตาลีได้ถ้าอยากได้ความแห้งขึ้น"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/453/dolin-blanc-vermouth-de-chambery",
+     "publisher": "Difford's Guide",
+     "supports": "16% สมุนไพร 32 ชนิด น้ำตาล 130 ก./ล. และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัว Dolin",
+    "year": "ไม่ระบุ",
+    "place": "ชองเบรี",
+    "why": "ชองเบรีเป็นถิ่นเวอร์มุธฝรั่งเศสที่ผลิตทั้ง rouge, blanc และ dry จากไวน์ Ugni-Blanc",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/453/dolin-blanc-vermouth-de-chambery"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ Ugni-Blanc ปรุงสมุนไพร 32 ชนิด รวมอาร์ทีมีเซีย เจนเชียน ฮิบิสกัส กะเพรา และอบเชย น้ำตาล 130 ก./ล.",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "16%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/453/dolin-blanc-vermouth-de-chambery"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เปลือกไม้และเมนทอล",
+    "aroma_mid": "ผลไม้ขาวและสน",
+    "aroma_late": "เอลเดอร์และซิตรัส",
+    "texture_body": "เบา-กลาง",
+    "sweetness": "กลาง",
+    "acidity": "กลาง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง-ยาว",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/453/dolin-blanc-vermouth-de-chambery"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-bianco",
+     "shared": "เวอร์มุธขาว",
+     "different": "Dolin แห้งกว่าและดอกไม้มากกว่า Martini หวานกว่าและแอปเปิ้ลอบชัด",
+     "substitute": "แทนกันได้ถ้าปรับน้ำตาล",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vermouth & Soda",
+     "ratio": "เวอร์มุธ blanc 60 มล. โซดา 90 มล.",
+     "method": "Build",
+     "glass": "Wine glass",
+     "why": "ความแห้งทำให้ดื่มได้หลายแก้ว",
+     "beginner_mistake": "แช่ไม่เย็นพอ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vermouth & Soda",
+     "ratio": "60/90",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "60 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "อาหารทะเล",
+     "มะกอก"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Blanc",
+     "meaning": "เวอร์มุธขาวกึ่งแห้งของฝรั่งเศส",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/453/dolin-blanc-vermouth-de-chambery"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 3,
+    "sour": 3,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 3,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โดแล็ง บลอง ครับ 16% เวอร์มุธขาวกึ่งแห้งจากชองเบรี สมุนไพร 32 ชนิด กลิ่นดอกเอลเดอร์และสนอ่อน ๆ ครับ",
+    "phonetic": "Dolin Blanc: do-leng blong",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "16%",
+     "น้ำตาล 130 ก./ล.",
+     "คำ Blanc"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ดอกเอลเดอร์และสน",
+     "ธรรมดา: จืดและเปรี้ยว"
+    ],
+    "misconceptions": [
+     "'Blanc คือ Bianco' — คนละสไตล์ Blanc แห้งกว่า"
+    ],
+    "bar_value": "ขวดที่ทำให้ aperitivo ต่างจากบาร์อื่น"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/453/dolin-blanc-vermouth-de-chambery",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "dolin blanc vermouth chambery 16% เวอร์มุธขาว"
+  },
+  {
+   "id": "dolin-dry",
+   "name_th": "โดแล็ง ดราย",
+   "name_en": "Dolin Dry de Chambéry",
+   "abv": "17.5%",
+   "abv_note": "17.5% ตามแหล่งที่อ้างอิง",
+   "country": "ฝรั่งเศส",
+   "region": "ชองเบรี ซาวอย",
+   "base_material": "ไวน์ Ugni-Blanc ปรุงสมุนไพร 15 ชนิด รวม wormwood, génépi, verbena, cinchona, กุหลาบ และผิวส้ม น้ำตาล 25 ก./ล.",
+   "style_family": "เวอร์มุธแห้ง (dry)",
+   "style_key": "dry",
+   "what_makes_it_different": "ดีกรี 17.5% สูงกว่าเวอร์มุธแห้งส่วนใหญ่ และน้ำตาลเพียง 25 ก./ล. ทำให้แห้งจริงและเนื้อไวน์ชัด",
+   "production": {
+    "method": "ไวน์ Ugni-Blanc ผสมสมุนไพร 15 ชนิด เติมแอลกอฮอล์และน้ำตาล 25 ก./ล.",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "ดีกรี 17.5% และน้ำตาล 25 ก./ล."
+   },
+   "aromatics": {
+    "published": "wormwood, génépi, verbena, cinchona, กุหลาบ, ผิวส้ม (15 ชนิด)",
+    "sugar_g_per_l": 25,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/452/dolin-dry-vermouth-de-chambery"
+   },
+   "tasting": {
+    "nose": "ลิ้นจี่สดและน้ำองุ่น เปลือกไม้ อัลมอนด์ ซิตรัส และป่าสน",
+    "palate": "ไวน์ขาว เจเนปี สน และสาหร่ายเค็ม",
+    "finish": "สด สะอาด เปรี้ยวเล็กน้อย เครื่องเทศ และไวน์ขาวออก oxidized",
+    "overall": "เวอร์มุธแห้งที่แห้งจริงและมีกลิ่นไวน์ชัด เหมาะกับมาร์ตินีที่ต้องการเนื้อ"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแห้งดีกรีสูงสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Dry Martini",
+     "Bamboo",
+     "El Presidente"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ค็อกเทลที่ต้องการความหวาน"
+    ],
+    "thai_bar_note": "17.5% ทำให้มาร์ตินีมีเนื้อขึ้นโดยไม่ต้องเพิ่มปริมาณ"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/452/dolin-dry-vermouth-de-chambery",
+     "publisher": "Difford's Guide",
+     "supports": "17.5% สมุนไพร 15 ชนิด น้ำตาล 25 ก./ล. และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัว Dolin",
+    "year": "ไม่ระบุ",
+    "place": "ชองเบรี",
+    "why": "สไตล์ dry ของชองเบรีเกิดจากไวน์ Ugni-Blanc ที่กรดสูงและสมุนไพรแอลป์",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/452/dolin-dry-vermouth-de-chambery"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ Ugni-Blanc ปรุงสมุนไพร 15 ชนิด รวม wormwood, génépi, verbena, cinchona, กุหลาบ และผิวส้ม น้ำตาล 25 ก./ล.",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "17.5%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/452/dolin-dry-vermouth-de-chambery"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ลิ้นจี่และองุ่น",
+    "aroma_mid": "เปลือกไม้และอัลมอนด์",
+    "aroma_late": "สาหร่ายเค็มและสน",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "สูง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/452/dolin-dry-vermouth-de-chambery"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-extra-dry",
+     "shared": "เวอร์มุธแห้ง",
+     "different": "Dolin 17.5% และแห้งกว่า Martini 15% ที่ยังมีน้ำตาล 30 ก./ล.",
+     "substitute": "แทนกันได้ แต่มาร์ตินีจะแห้งขึ้น",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "จิน 60 มล. เวอร์มุธแห้ง 12 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ดีกรีสูงทำให้ใช้ 12 มล. ได้",
+     "beginner_mistake": "ใช้ 15 มล. แล้วกลบจิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/12",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "12 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Bamboo",
+     "ratio": "เชอร์รี่แห้ง 45 มล. เวอร์มุธแห้ง 45 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "1:1",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "อาหารทะเล",
+     "มะกอก"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Dry",
+     "meaning": "น้ำตาลต่ำกว่า 50 ก./ล. ตามกฎ EU",
+     "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0251-20260318"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 1,
+    "sour": 4,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โดแล็ง ดราย ครับ 17.5% น้ำตาล 25 กรัมต่อลิตร สมุนไพร 15 ชนิด กลิ่นลิ้นจี่และสาหร่ายเค็ม ใช้ทำมาร์ตินีครับ",
+    "phonetic": "Dolin Dry: do-leng drai",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "17.5%",
+     "น้ำตาล 25 ก./ล.",
+     "คำ Dry"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ไวน์และสมุนไพรชัด",
+     "ธรรมดา: เปรี้ยวแหลม"
+    ],
+    "misconceptions": [
+     "'เวอร์มุธแห้งคือน้ำเปล่า' — ตัวนี้ 17.5% และมีเนื้อ"
+    ],
+    "bar_value": "เวอร์มุธแห้งที่ทำมาร์ตินีได้ดีที่สุดในราคากลาง"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/452/dolin-dry-vermouth-de-chambery",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "dolin dry vermouth chambery 17.5% เวอร์มุธแห้ง"
+  },
+  {
+   "id": "noilly-prat-original-dry",
+   "name_th": "นอยยี ปราต์ ออริจินัล ดราย",
+   "name_en": "Noilly Prat Original Dry",
+   "abv": "18%",
+   "abv_note": "18% ตามแหล่งที่อ้างอิง",
+   "country": "ฝรั่งเศส",
+   "region": "มาร์เซย์ (ไวน์จากลองเกอด็อก)",
+   "base_material": "ไวน์ Picpoul และ Clairette จากลองเกอด็อก บ่ม 1 ปี แล้วปรุงสมุนไพร",
+   "style_family": "เวอร์มุธแห้ง (dry)",
+   "style_key": "dry",
+   "what_makes_it_different": "บ่มไวน์ 1 ปีก่อนปรุงกลิ่น ทำให้ได้โน้ต oxidized และความเค็มแบบเชอร์รี่มันซานียา ซึ่งเวอร์มุธอิตาลีไม่มี",
+   "production": {
+    "method": "ไวน์ Picpoul/Clairette บ่ม 1 ปี ปรุงสมุนไพร เติมแอลกอฮอล์",
+    "ageing": "บ่มไวน์ 1 ปีก่อนปรุงกลิ่น",
+    "defining_step": "บ่มไวน์ 1 ปีและไวน์สองพันธุ์"
+   },
+   "aromatics": {
+    "published": "ไม่เปิดเผยรายการเต็ม",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/216/noilly-prat-original-dry"
+   },
+   "tasting": {
+    "nose": "ไวน์แบบโซแตร์น ดอกสายน้ำผึ้ง แร่หิน และเบอร์กาม็อต",
+    "palate": "แห้งแบบมันซานียา เค็มเล็กน้อย เนื้อองุ่น ส้มขม กระวาน อบเชย และกานพลู",
+    "finish": "เครื่องเทศและสมุนไพรค้าง ตามด้วยน้ำองุ่น oxidized",
+    "overall": "มีกล้ามกว่าเวอร์มุธแห้งอิตาลีส่วนใหญ่ และบางครั้งก็ต้องการกล้ามเนื้อ"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแห้งสำหรับมาร์ตินีที่ต้องการความเค็มและเนื้อ",
+    "classic_drinks": [
+     "Dry Martini",
+     "Bamboo",
+     "Vesper"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ค็อกเทลที่ต้องการความหวาน"
+    ],
+    "thai_bar_note": "18% ทำให้มาร์ตินีมีเนื้อชัด และความเค็มตัดมะกอกได้ดี"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/216/noilly-prat-original-dry",
+     "publisher": "Difford's Guide",
+     "supports": "18% ไวน์สองพันธุ์ บ่ม 1 ปี และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Joseph Noilly",
+    "year": "1813 (ตามประวัติแบรนด์ที่อ้างในอุตสาหกรรม; ไม่ได้ตรวจในรอบนี้)",
+    "place": "มาร์เซย์",
+    "why": "Noilly Prat เป็นเวอร์มุธแห้งฝรั่งเศสที่บ่มไวน์ก่อนปรุง ซึ่งเป็นเอกลักษณ์ต่างจากอิตาลี",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/216/noilly-prat-original-dry"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ Picpoul และ Clairette จากลองเกอด็อก บ่ม 1 ปี แล้วปรุงสมุนไพร",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "18%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/216/noilly-prat-original-dry"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ดอกสายน้ำผึ้ง",
+    "aroma_mid": "แร่หินและส้มขม",
+    "aroma_late": "เครื่องเทศและน้ำองุ่น oxidized",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "สูง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/216/noilly-prat-original-dry"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-extra-dry",
+     "shared": "เวอร์มุธแห้ง",
+     "different": "Noilly Prat 18% เค็มและ oxidized กว่า Martini 15% ที่เบาและผลไม้มากกว่า",
+     "substitute": "แทนกันได้ แต่มาร์ตินีจะคนละสไตล์",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "จิน 60 มล. Noilly Prat 12 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ความเค็มรับมะกอก",
+     "beginner_mistake": "ใส่เวอร์มุธมากเกินจนขม",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/12",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "12 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Vesper",
+     "ratio": "จิน 60 มล. วอดก้า 20 มล. ลิลเลต์ 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "ถ้าไม่มีลิลเลต์ ใช้ Noilly Prat 10 มล. จะแห้งกว่า",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "หอย",
+     "มะกอก"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Original Dry",
+     "meaning": "ชื่อรุ่นดั้งเดิมของ Noilly Prat",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/216/noilly-prat-original-dry"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 1,
+    "sour": 3,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "นอยยี ปราต์ ออริจินัล ดราย ครับ 18% ไวน์บ่มหนึ่งปีก่อนปรุง กลิ่นดอกไม้และแร่หิน ปลายเค็มแบบเชอร์รี่ครับ",
+    "phonetic": "Noilly Prat: noi-yii praat",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "18%",
+     "คำ Original Dry"
+    ],
+    "good_vs_mediocre": [
+     "ดี: เค็มและ oxidized สมดุล",
+     "ธรรมดา: ขมและแห้งเกิน"
+    ],
+    "misconceptions": [
+     "'เวอร์มุธแห้งทุกตัวเบา' — ตัวนี้ 18% และหนักกว่า"
+    ],
+    "bar_value": "เวอร์มุธแห้งที่ให้ความเค็มและเนื้อกับมาร์ตินี"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/216/noilly-prat-original-dry",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "noilly prat original dry vermouth 18% เวอร์มุธแห้ง"
+  },
+  {
+   "id": "noilly-prat-rouge",
+   "name_th": "นอยยี ปราต์ รูจ",
+   "name_en": "Noilly Prat Rouge",
+   "abv": "16%",
+   "abv_note": "16% ตามแหล่งที่อ้างอิง",
+   "country": "ฝรั่งเศส",
+   "region": "มาร์เซย์",
+   "base_material": "ไวน์ปรุงสมุนไพร 29 ชนิด รวมส้มหวานสเปน กานพลูมาดากัสการ์ โกโก้เวเนซุเอลา อบเชยศรีลังกา และ cinchona จากเอกวาดอร์ น้ำตาล 150 ก./ล.",
+   "style_family": "เวอร์มุธแดง (rouge)",
+   "style_key": "rosso",
+   "what_makes_it_different": "น้ำตาล 150 ก./ล. สูงกว่าเวอร์มุธแดงส่วนใหญ่ และสมุนไพร 29 ชนิดทำให้ขม-หวานสมดุลด้วยโกโก้และอบเชย",
+   "production": {
+    "method": "ไวน์ผสมสมุนไพร 29 ชนิด เติมแอลกอฮอล์และน้ำตาล 150 ก./ล.",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "สมุนไพร 29 ชนิดและน้ำตาล 150 ก./ล."
+   },
+   "aromatics": {
+    "published": "ส้มหวานสเปน กานพลูมาดากัสการ์ โกโก้เวเนซุเอลา อบเชยศรีลังกา cinchona เอกวาดอร์ (29 ชนิด)",
+    "sugar_g_per_l": 150,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/6920/noilly-prat-rouge"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note อย่างเป็นทางการในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note อย่างเป็นทางการ",
+    "finish": "ไม่มีการเผยแพร่ tasting note อย่างเป็นทางการ",
+    "overall": "บันทึกได้เฉพาะวัตถุดิบและน้ำตาลที่ประกาศ; รสชาติบรรยายไม่ได้เพราะไม่มี tasting note ที่อ้างอิงได้"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแดงสำหรับแมนฮัตตันที่ต้องการโกโก้และส้ม",
+    "classic_drinks": [
+     "Manhattan",
+     "Boulevardier",
+     "Negroni (แบบนุ่ม)"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ค็อกเทลที่ต้องการความเบา"
+    ],
+    "thai_bar_note": "น้ำตาลสูง ใช้ 15-20 มล. ในแมนฮัตตันก็พอ"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/6920/noilly-prat-rouge",
+     "publisher": "Difford's Guide",
+     "supports": "16% สมุนไพร 29 ชนิด"
+    },
+    {
+     "url": "https://www.corpserevived.com/post/noilly-prat-round-up",
+     "publisher": "Corpse Revived (บล็อก)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ครอบครัว Noilly",
+    "year": "ไม่ระบุ",
+    "place": "มาร์เซย์",
+    "why": "Rouge เป็นรุ่นหวานของ Noilly Prat ที่เพิ่มสมุนไพรและน้ำตาลเพื่อบาลานซ์ความขม",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/6920/noilly-prat-rouge",
+     "https://www.corpserevived.com/post/noilly-prat-round-up"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ปรุงสมุนไพร 29 ชนิด รวมส้มหวานสเปน กานพลูมาดากัสการ์ โกโก้เวเนซุเอลา อบเชยศรีลังกา และ cinchona จากเอกวาดอร์ น้ำตาล 150 ก./ล.",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "16%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/6920/noilly-prat-rouge",
+     "https://www.corpserevived.com/post/noilly-prat-round-up"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ส้มหวาน",
+    "aroma_mid": "โกโก้และอบเชย",
+    "aroma_late": "ควินิน",
+    "texture_body": "กลาง",
+    "sweetness": "สูง",
+    "acidity": "กลาง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/6920/noilly-prat-rouge",
+     "https://www.corpserevived.com/post/noilly-prat-round-up"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "martini-rosso",
+     "shared": "เวอร์มุธแดง",
+     "different": "Noilly Rouge หวานกว่า (150 ก./ล.) และมีโกโก้ชัด",
+     "substitute": "แทนกันได้ถ้าลดปริมาณ",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Manhattan",
+     "ratio": "ไรย์ 50 มล. Noilly Prat Rouge 15 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "น้ำตาลสูงจึงใช้ 15 มล.",
+     "beginner_mistake": "ใช้ 20 มล. แล้วหวานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Manhattan",
+     "ratio": "50/15",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "15 มล. เพราะน้ำตาล 150 ก./ล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ช็อกโกแลตดำ",
+     "ชีสแก่"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Rouge",
+     "meaning": "เวอร์มุธแดง",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/6920/noilly-prat-rouge"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 4,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "นอยยี ปราต์ รูจ ครับ 16% เวอร์มุธแดง สมุนไพร 29 ชนิด น้ำตาล 150 กรัมต่อลิตร กลิ่นส้มและโกโก้ครับ",
+    "phonetic": "Noilly Prat Rouge: noi-yii praat ruuj",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "16%",
+     "น้ำตาล 150 ก./ล.",
+     "คำ Rouge"
+    ],
+    "good_vs_mediocre": [
+     "ดี: โกโก้และส้ม",
+     "ธรรมดา: หวานข้น"
+    ],
+    "misconceptions": [
+     "'Noilly Prat คือดรายเท่านั้น' — มี Rouge ที่หวานด้วย"
+    ],
+    "bar_value": "เวอร์มุธแดงที่ให้โกโก้กับแมนฮัตตัน"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/6920/noilly-prat-rouge",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "noilly prat rouge vermouth 16% เวอร์มุธแดง"
+  },
+  {
+   "id": "cocchi-storico-vermouth-di-torino",
+   "name_th": "คอคคี สตอริโค เวอร์มุธ ดิ ตูริน",
+   "name_en": "Cocchi Storico Vermouth di Torino",
+   "abv": "16%",
+   "abv_note": "16% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "ตูริน/อัสติ ปีเอมอนเต",
+   "base_material": "ไวน์ปรุงกลิ่นตามสูตรดั้งเดิมของ Giulio Cocchi (ค.ศ. 1891) กลับมาผลิตปี 2011",
+   "style_family": "เวอร์มุธแดง ตูริน (PGI)",
+   "style_key": "torino-pgi",
+   "what_makes_it_different": "เป็น Vermouth di Torino PGI ที่กลับมาผลิตในปี 2011 ครบรอบ 120 ปี กลิ่นโกโก้และเครื่องเทศอินเดียชัดกว่าเวอร์มุธแดงทั่วไป",
+   "production": {
+    "method": "ไวน์ผสมสมุนไพรตามสูตรปี 1891 เติมแอลกอฮอล์และน้ำตาล",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "สูตรปี 1891 และถิ่นตูริน PGI"
+   },
+   "aromatics": {
+    "published": "ไม่เปิดเผยรายการเต็ม",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/451/cocchi-storico-vermouth-di-torino"
+   },
+   "tasting": {
+    "nose": "ผลไม้และเครื่องเทศ ผิวส้ม ช็อกโกแลต เครื่องเทศอินเดีย อบเชย เบคอนรมควัน และเมนทอล มีโน้ตแดนดีไลออนและเบอร์ดอก",
+    "palate": "ลูกเกด เครื่องเทศ ขมซิตรัส ชะเอม ผิวส้มและน้ำส้ม รูบาร์บ องุ่น และโกโก้",
+    "finish": "รมควันเบา ๆ ควินิน ขมหวาน และเครื่องเทศแกงอ่อน ๆ",
+    "overall": "เวอร์มุธแดงตูรินที่ซับซ้อนและมีโกโก้ชัด ใช้แทน Carpano ได้ในราคาต่ำกว่า"
+   },
+   "bartender_use": {
+    "role": "เวอร์มุธแดงตูรินสำหรับเนโกรนีและแมนฮัตตัน",
+    "classic_drinks": [
+     "Negroni",
+     "Manhattan",
+     "Boulevardier"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ค็อกเทลที่ต้องการความเบา"
+    ],
+    "thai_bar_note": "ราคากลางและกลิ่นโกโก้ทำให้เนโกรนีของบาร์ดูมีมิติ"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/451/cocchi-storico-vermouth-di-torino",
+     "publisher": "Difford's Guide",
+     "supports": "16% ปี 1891/2011 และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Giulio Cocchi",
+    "year": "1891 (สูตร); 2011 (กลับมาผลิต)",
+    "place": "ตูริน/อัสติ",
+    "why": "Cocchi เริ่มทำ aromatic wine ปี 1891 และกลับมาผลิตเวอร์มุธสูตรเดิมในปี 2011 ครบรอบ 120 ปี",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/451/cocchi-storico-vermouth-di-torino"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ปรุงกลิ่นตามสูตรดั้งเดิมของ Giulio Cocchi (ค.ศ. 1891) กลับมาผลิตปี 2011",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "16%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/451/cocchi-storico-vermouth-di-torino"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผิวส้มและช็อกโกแลต",
+    "aroma_mid": "เครื่องเทศอินเดียและอบเชย",
+    "aroma_late": "โกโก้และควินิน",
+    "texture_body": "กลาง",
+    "sweetness": "กลาง-สูง",
+    "acidity": "กลาง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/451/cocchi-storico-vermouth-di-torino"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "carpano-antica-formula",
+     "shared": "เวอร์มุธแดงพรีเมียม",
+     "different": "Cocchi เบากว่าและโกโก้ชัด Carpano หวานและวานิลลาหนักกว่า",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni",
+     "ratio": "จิน 30 มล. คัมปารี 30 มล. Cocchi 30 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "why": "โกโก้และเครื่องเทศทำให้เนโกรนีมีมิติ",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "1:1:1",
+     "source": "practice"
+    },
+    {
+     "name": "Manhattan",
+     "ratio": "ไรย์ 50 มล. Cocchi 20 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "20 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ซาลามี",
+     "ช็อกโกแลตดำ"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Storico",
+     "meaning": "ชื่อรุ่นที่อ้างถึงสูตรดั้งเดิม",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/451/cocchi-storico-vermouth-di-torino"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 3,
+    "sour": 2,
+    "bitter": 3,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คอคคี สตอริโค เวอร์มุธ ดิ ตูริน ครับ 16% สูตรปี 1891 กลิ่นผิวส้ม ช็อกโกแลต และเครื่องเทศ ใช้ทำเนโกรนีครับ",
+    "phonetic": "Cocchi Storico: khok-khii sa-tor-ri-kho",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "16%",
+     "คำ Vermouth di Torino",
+     "ชื่อ Cocchi"
+    ],
+    "good_vs_mediocre": [
+     "ดี: โกโก้และเครื่องเทศ",
+     "ธรรมดา: หวานแบน"
+    ],
+    "misconceptions": [
+     "'ตูรินทุกตัวเหมือนกัน' — สูตรและน้ำตาลต่างกัน"
+    ],
+    "bar_value": "เวอร์มุธตูรินที่ราคาเอื้อมถึง"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/451/cocchi-storico-vermouth-di-torino",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "cocchi storico vermouth di torino 16% เวอร์มุธตูริน"
+  },
+  {
+   "id": "cocchi-americano",
+   "name_th": "คอคคี อเมริกาโน เบียงโค",
+   "name_en": "Cocchi Americano Bianco",
+   "abv": "16.5%",
+   "abv_note": "16.5% ตามแหล่งที่อ้างอิง",
+   "country": "อิตาลี",
+   "region": "อัสติ ปีเอมอนเต",
+   "base_material": "ไวน์ปรุงกลิ่นแบบ aperitivo (aromatized wine) ไม่ได้เป็นเวอร์มุธเต็มตัวเพราะไม่มี Artemisia เป็นแกน",
+   "style_family": "ไวน์ปรุงกลิ่นอเปอริติโว",
+   "style_key": "aromatized-aperitivo",
+   "what_makes_it_different": "เป็น aperitivo ขาวที่ขมจากเจนเชียน ใช้แทน Lillet Blanc ได้ และเป็นส่วนผสมของ Vesper แบบดั้งเดิมกว่า",
+   "production": {
+    "method": "ไวน์ผสมสมุนไพรและเจนเชียน เติมแอลกอฮอล์และน้ำตาล",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "ขมเจนเชียนและกลิ่นผลไม้สุก"
+   },
+   "aromatics": {
+    "published": "ไม่เปิดเผยรายการเต็ม",
+    "sugar_g_per_l": null,
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/417/cocchi-americano-bianco"
+   },
+   "tasting": {
+    "nose": "แพร์ตุ๋น มะเดื่ออบน้ำผึ้ง เอลเดอร์ พีชสด พริกหยวกแดง ลูกเกดเหลือง แอปริคอทตุ๋น และมาร์มาเลดส้ม",
+    "palate": "จับลิ้น เครื่องเทศอ่อน น้ำผึ้ง แต่ซิตรัสเปรี้ยวและเจนเชียนขม",
+    "finish": "น้ำผึ้งและซิตรัส มาร์มาเลดเปรี้ยวและสน",
+    "overall": "aperitivo ขาวที่หวานและขมสมดุล ใช้แทน Lillet ในเวสเปอร์ได้"
+   },
+   "bartender_use": {
+    "role": "aperitivo ขาวสำหรับเวสเปอร์และ spritz",
+    "classic_drinks": [
+     "Vesper",
+     "Americano (แบบขาว)",
+     "Spritz"
+    ],
+    "mixing_or_sipping": "ใช้ผสมเป็นหลัก ดื่มเดี่ยวได้ถ้าแช่เย็น",
+    "avoid": [
+     "ค็อกเทลที่ต้องการความแห้ง"
+    ],
+    "thai_bar_note": "ถ้าลูกค้าถามหา Lillet ให้เสนอตัวนี้ พร้อมบอกว่าขมกว่าเล็กน้อย"
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "spices": [],
+     "other_spirits": [],
+     "mixers": [
+      "โซดา"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": []
+    },
+    "avoid": [],
+    "note": "กลิ่นและรสมาจาก tasting note ที่อ้างอิง คู่จับคู่เป็นแนวปฏิบัติ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/417/cocchi-americano-bianco",
+     "publisher": "Difford's Guide",
+     "supports": "16.5% และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "partial",
+    "aromatics": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Giulio Cocchi",
+    "year": "ไม่ระบุ",
+    "place": "อัสติ",
+    "why": "Cocchi ทำ aromatic wine มาตั้งแต่ปี 1891 และ Americano เป็นสไตล์ aperitivo ขาวที่สืบจากอิตาลี",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/417/cocchi-americano-bianco"
+    ],
+    "confidence": "partial"
+   },
+   "production_detail": {
+    "wine_base": "ไวน์ปรุงกลิ่นแบบ aperitivo (aromatized wine) ไม่ได้เป็นเวอร์มุธเต็มตัวเพราะไม่มี Artemisia เป็นแกน",
+    "fortification": "ไม่เปิดเผย",
+    "infusion": "ไม่เปิดเผย",
+    "filtration": "ไม่เปิดเผย",
+    "bottling_strength": "16.5%",
+    "not_published": [
+     "สูตรสมุนไพร",
+     "อัตราส่วนการเติมแอลกอฮอล์"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/417/cocchi-americano-bianco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แพร์ตุ๋นและมะเดื่อ",
+    "aroma_mid": "ซิตรัสและมาร์มาเลด",
+    "aroma_late": "เจนเชียนขม",
+    "texture_body": "กลาง",
+    "sweetness": "กลาง",
+    "acidity": "กลาง-สูง",
+    "bitterness": "กลาง",
+    "astringency": "ต่ำ",
+    "finish_length": "กลาง-ยาว",
+    "how_to_taste": {
+     "glass": "แก้วไวน์เล็กหรือ copita",
+     "temperature": "8-12°C แช่เย็นก่อนเสิร์ฟ",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นเป็นการอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/417/cocchi-americano-bianco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "dolin-blanc",
+     "shared": "ไวน์ขาวปรุงกลิ่น",
+     "different": "Cocchi ขมกว่าและผลไม้สุกมากกว่า Dolin Blanc ดอกไม้และแห้งกว่า",
+     "substitute": "แทนกันไม่ได้ในเวสเปอร์",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vesper",
+     "ratio": "จิน 60 มล. วอดก้า 20 มล. Cocchi Americano 10 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "แทน Kina Lillet ในสูตรเดิมได้ใกล้ที่สุด",
+     "beginner_mistake": "ใช้ลิลเลต์หวานแทนโดยไม่ลดน้ำตาล",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vesper",
+     "ratio": "60/20/10",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Cocchi 10 มล. แทน Lillet",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "prosecco 90 มล. Cocchi 60 มล. โซดา 30 มล.",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "อัตรา 3:2:1",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "มะกอก",
+     "อาหารทะเล"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [
+    {
+     "term": "Americano",
+     "meaning": "สไตล์ aperitivo ขาวขมจากอิตาลี ไม่ใช่ค็อกเทลอเมริกาโน",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/417/cocchi-americano-bianco"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note ที่อ้างอิงและปริมาณน้ำตาลที่ผู้ผลิตเปิดเผย",
+    "sweet": 3,
+    "sour": 3,
+    "bitter": 3,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 4,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คอคคี อเมริกาโน เบียงโค ครับ 16.5% เป็นไวน์ปรุงกลิ่นขาว ขมจากเจนเชียน กลิ่นแพร์ตุ๋นและส้ม ใช้แทนลิลเลต์ในเวสเปอร์ครับ",
+    "phonetic": "Cocchi Americano: khok-khii a-mee-ri-kaa-no",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "16.5%",
+     "คำ Americano",
+     "ไม่ใช่ Vermouth"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้สุกและเจนเชียน",
+     "ธรรมดา: หวานแบน"
+    ],
+    "misconceptions": [
+     "'Americano คือค็อกเทล' — ที่นี่คือชื่อสินค้า aperitivo"
+    ],
+    "bar_value": "ขวดที่ใช้แทน Lillet ได้และทำให้เวสเปอร์ใกล้สูตรเดิม"
+   },
+   "storage": {
+    "opened": "แช่เย็น 4-8°C ใช้ให้หมดใน 1-2 เดือนหลังเปิด; อากาศจะทำให้กลิ่นสมุนไพรแบนและออกเปรี้ยว",
+    "unopened": "เก็บในที่เย็นและมืด ตั้งตรง",
+    "note": "เวอร์มุธเป็นไวน์ ไม่ใช่เหล้า จึงเน่าเสียได้",
+    "write_date": "เขียนวันที่เปิดบนขวดทันทีที่เปิด (ปากกาหรือสติกเกอร์) แล้วใช้ให้หมดก่อนถึงเดือนที่สอง",
+    "images": {
+     "bottle_image_url": null,
+     "source_page": "",
+     "confidence": "none",
+     "note": "ยังไม่มีรูปที่ยืนยันได้"
+    }
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/417/cocchi-americano-bianco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "cocchi americano bianco 16.5% aperitivo ขาว"
+  }
+ ],
+ "stats": {
+  "brands": 13,
+  "styles": 7,
+  "cocktails": 20
+ }
+}
