@@ -7,13 +7,13 @@
    - the cache is versioned and the previous one is deleted on activate
    Bump VERSION whenever you ship a change you want every phone to pick up immediately. */
 
-const VERSION = 'drinklab-v11b';
+const VERSION = 'drinklab-v11c';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=11b',
+  './styles.css?v=11c',
   './app.js',
-  './app.js?v=11b',
+  './app.js?v=11c',
   './data/index.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
