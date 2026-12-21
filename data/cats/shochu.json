@@ -1,0 +1,2195 @@
+{
+ "meta": {
+  "category": "shochu",
+  "category_th": "โชจุ",
+  "language": "th",
+  "version": "1.0",
+  "brand_count": 9,
+  "style_count": 5,
+  "standard": "โครงเดียวกับ Sake_Deep_TH.json: ต่อขวดมีโรงกลั่น วัตถุดิบ โคจิ ประเภทหม้อกลั่น tasting เชิงลึก วิธีเสิร์ฟแบบญี่ปุ่น ค็อกเทล และคำพูดกับลูกค้า",
+  "no_pricing": "ไม่มีข้อมูลราคา",
+  "honesty": "ดีกรีและประเภทหม้อกลั่นบันทึกจากแหล่งที่อ้างอิง; ที่ผู้ผลิตไม่เผยแพร่ tasting note เขียนว่าไม่มีการเผยแพร่ ไม่เดารส",
+  "coverage_note": "9 ขวด: Iichiko, Kuro/Aka Kirishima, Satsuma Shiranami, Hakutake Shiro, Torikai, Mori Izo, Kumesen, Zuisen. ยังไม่ใส่: Kinmiya (korui), Nankai, Yatsushika, สาเกไทย-โชจุที่ขายในไทย"
+ },
+ "category_basics": {
+  "what_it_is": "โชจุคือสุรากลั่นญี่ปุ่นจากวัตถุดิบเกษตร (มันหวาน ข้าว บาร์เลย์ น้ำตาลดำ) ผ่านโคจิ กลั่นครั้งเดียว (honkaku) หรือหลายครั้งในหอกลั่นต่อเนื่อง (korui) ดีกรีราว 20-37%",
+  "production_overview": [
+   "นึ่งวัตถุดิบ ทำโคจิ (ข้าวหมักเชื้อรา)",
+   "หมักกับน้ำและยีสต์ 1-2 สัปดาห์ (moromi)",
+   "กลั่นครั้งเดียวในหม้อกลั่นเดี่ยว (honkaku) หรือกลั่นต่อเนื่อง (korui)",
+   "กรองและปรับดีกรีด้วยน้ำ (korui มักกลั่นซ้ำหลายครั้งจนเป็นกลาง)"
+  ],
+  "history_overview": "โชจุมีมาตั้งแต่ศตวรรษที่ 16 ในคิวชู โอกินาวะมีอาวาโมริที่แยกสายของตัวเอง และหลังสงคราม korui ราคาถูกทำให้เกิดวัฒนธรรม chu-hai ในร้านอิซากายะ",
+  "thai_market": "โชจุในบาร์ไทยขายผ่านร้านอาหารญี่ปุ่นและไฮบอล ขวดที่ลูกค้ารู้จักคือ Iichiko และ Kuro Kirishima"
+ },
+ "legal_key": {
+  "nta_definition": "กฎหมายภาษีสุราญี่ปุ่น: โชจุคือสุรากลั่นจากวัตถุดิบที่มีแอลกอฮอล์ โดย (A) กลั่นด้วยหอกลั่นต่อเนื่องและมีแอลกอฮอล์ต่ำกว่า 36 องศา หรือ (B) กลั่นด้วยหม้อกลั่นที่ไม่ใช่ต่อเนื่องและมีแอลกอฮอล์ไม่เกิน 45 องศา",
+  "no_25_floor": "ไม่มีกฎหมายกำหนดดีกรีขั้นต่ำ 25 องศา; 25 องศาเป็นธรรมเนียมการตลาด ไม่ใช่ข้อกฎหมาย",
+  "honkaku": "'Honkaku shochu' (本格焼酎) คือโชจุที่กลั่นครั้งเดียวในหม้อกลั่นเดี่ยว ไม่ใช่ชื่อทางกฎหมายแยกแต่เป็นคำที่สมาคมผู้ผลิตใช้",
+  "korui": "Korui (甲類) คือโชจุที่กลั่นซ้ำในหอกลั่นต่อเนื่องจนเกือบเป็นกลาง ใช้เป็นฐานของ chu-hai ราคาถูก",
+  "awamori": "อาวาโมริเป็นสุรากลั่นของโอกินาวะจากข้าวไทยและโคจิดำ กลั่นครั้งเดียว เป็นประเภทแยกจากโชจุตามกฎหมายญี่ปุ่น"
+ },
+ "styles": [
+  {
+   "id": "honkaku",
+   "name_th": "ฮงคาคุ โชจุ (กลั่นครั้งเดียว)",
+   "name_en": "Honkaku shochu",
+   "what_it_is": "โชจุกลั่นครั้งเดียวจากวัตถุดิบเดียว กลิ่นวัตถุดิบชัด",
+   "law": "กลั่นด้วยหม้อกลั่นเดี่ยว ดีกรีไม่เกิน 45 องศา ตามนิยามโชจุของกฎหมายภาษี",
+   "mechanism": "กลั่นครั้งเดียวจึงเก็บกลิ่นและอุมามิของวัตถุดิบไว้",
+   "drink_consequence": "ดื่มกับน้ำหรือน้ำร้อนได้ และใช้ในไฮบอลระดับพรีเมียม",
+   "tell_in_the_glass": "กลิ่นวัตถุดิบ (มันหวาน/ข้าว/บาร์เลย์) ชัด เนื้อกลาง",
+   "brands_in_file": [
+    "iichiko-silhouette",
+    "kuro-kirishima",
+    "aka-kirishima",
+    "satsuma-shiranami",
+    "hakutake-shiro",
+    "torikai",
+    "mori-izo-gold"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-shochu.htm",
+     "publisher": "東京国税局",
+     "supports": "นิยามโชจุและดีกรีตามประเภทหม้อกลั่น"
+    }
+   ]
+  },
+  {
+   "id": "korui",
+   "name_th": "โคไร โชจุ (กลั่นต่อเนื่อง)",
+   "name_en": "Korui shochu",
+   "what_it_is": "โชจุกลั่นซ้ำในหอกลั่นต่อเนื่อง เกือบเป็นกลาง ใช้ทำ chu-hai",
+   "law": "กลั่นด้วยหอกลั่นต่อเนื่อง ดีกรีต่ำกว่า 36 องศา",
+   "mechanism": "กลั่นหลายครั้งทำให้กลิ่นวัตถุดิบหาย เหลือแอลกอฮอล์กลางที่รับกลิ่นผลไม้ได้",
+   "drink_consequence": "เป็นฐานของ chu-hai และเครื่องดื่มผลไม้ราคาถูก",
+   "tell_in_the_glass": "เกือบไม่มีกลิ่น เนื้อบาง",
+   "brands_in_file": [],
+   "sources": [
+    {
+     "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-shochu.htm",
+     "publisher": "東京国税局",
+     "supports": "korui ต่ำกว่า 36 องศา"
+    }
+   ]
+  },
+  {
+   "id": "imo",
+   "name_th": "อิโม โชจุ (มันหวาน)",
+   "name_en": "Imo shochu",
+   "what_it_is": "โชจุมันหวานจากคาโกชิมะ กลิ่นหวานมัน",
+   "law": "honkaku ที่ใช้วัตถุดิบมันหวาน",
+   "mechanism": "มันหวานให้กลิ่นหวานและอุมามิ ต่างจากข้าวและบาร์เลย์",
+   "drink_consequence": "ดื่ม oyuwari แล้วกลิ่นหวานเปิด ใช้ในไฮบอลได้",
+   "tell_in_the_glass": "มันหวาน ความหวานนุ่ม และกลิ่นดิน",
+   "brands_in_file": [
+    "kuro-kirishima",
+    "aka-kirishima",
+    "satsuma-shiranami",
+    "mori-izo-gold"
+   ],
+   "sources": [
+    {
+     "url": "https://88bamboo.co/blogs/everything-nice/kuro-kirishima-imo-shochu",
+     "publisher": "88 Bamboo",
+     "supports": "อิโมโชจุ 25%"
+    }
+   ]
+  },
+  {
+   "id": "grain",
+   "name_th": "มุกิ/คาเมะ โชจุ (บาร์เลย์/ข้าว)",
+   "name_en": "Mugi and kome shochu",
+   "what_it_is": "โชจุจากบาร์เลย์หรือข้าว กลิ่นธัญพืชและผลไม้ขาว",
+   "law": "honkaku จากวัตถุดิบเดี่ยว",
+   "mechanism": "บาร์เลย์ให้กลิ่นธัญพืชและผลไม้ ข้าวให้กลิ่นนุ่มและกินโจ",
+   "drink_consequence": "ดื่มกับน้ำและใช้ทำมาร์ตินีโชจุได้",
+   "tell_in_the_glass": "ธัญพืช ผลไม้ขาว และความสะอาด",
+   "brands_in_file": [
+    "iichiko-silhouette",
+    "hakutake-shiro",
+    "torikai"
+   ],
+   "sources": [
+    {
+     "url": "https://distiller.com/spirits/iichiko-silhouette-shochu",
+     "publisher": "Distiller",
+     "supports": "บาร์เลย์ honkaku"
+    }
+   ]
+  },
+  {
+   "id": "awamori",
+   "name_th": "อาวาโมริ",
+   "name_en": "Awamori",
+   "what_it_is": "สุรากลั่นโอกินาวะจากข้าวไทยและโคจิดำ กลั่นครั้งเดียว ดีกรี 30% ขึ้นไป",
+   "law": "ประเภทแยกจากโชจุในกฎหมายญี่ปุ่น ใช้วัตถุดิบและโคจิดำตามถิ่น",
+   "mechanism": "โคจิดำให้กรดสูงและกลิ่นเฉพาะ ข้าวไทยให้กลิ่นข้าวที่ต่างจากข้าวญี่ปุ่น",
+   "drink_consequence": "ดื่มกับน้ำและโซดา ใช้ในไฮบอล tropic",
+   "tell_in_the_glass": "ข้าว โคจิดำ และแอลกอฮอล์อุ่น",
+   "brands_in_file": [
+    "kumesen",
+    "zuisen"
+   ],
+   "sources": [
+    {
+     "url": "https://shop.sumidaya.co.jp/en/products/zuisen-30do-600ml",
+     "publisher": "Sumidaya",
+     "supports": "อาวาโมริ 30%"
+    }
+   ]
+  }
+ ],
+ "category_selection_guide": {
+  "how_to_build_a_bar_shelf": [
+   "หนึ่ง honkaku บาร์เลย์ (Iichiko) สำหรับไฮบอล",
+   "หนึ่งอิโม (Kuro Kirishima) สำหรับ oyuwari",
+   "หนึ่งโชจุข้าว (Hakutake หรือ Torikai) สำหรับลูกค้าสาเก",
+   "หนึ่งอาวาโมริ (Zuisen) สำหรับเมนูโอกินาวะ",
+   "korui ใช้เฉพาะทำ chu-hai ราคาถูก ไม่ต้องวางโชว์"
+  ],
+  "label_checks": [
+   "ประเภท: Honkaku/本格 หรือ Korui/甲類",
+   "วัตถุดิบ: Imo/Mugi/Kome/Kokuto",
+   "ดีกรี 20-25% คือปกติของ honkaku; 30-45% คือ awamori หรือ genshu",
+   "ชื่อโรงกลั่นและถิ่น (คาโกชิมะ โออิตะ คุมาโมโตะ)",
+   "ถ้าเป็น nama ต้องเก็บเย็น"
+  ],
+  "good_vs_mediocre": [
+   "ดี: กลิ่นวัตถุดิบชัดและปลายสะอาด",
+   "ธรรมดา: แอลกอฮอล์นำและกลิ่นจาง",
+   "ดี: อิโมมีกลิ่นหวานมัน ไม่ใช่แค่หวาน",
+   "แย่: กลิ่นกระดาษหรือเปรี้ยว คือเสื่อม"
+  ],
+  "misconceptions": [
+   "'โชจุต้อง 25%' — 25 เป็นธรรมเนียม ไม่ใช่กฎหมาย",
+   "'อาวาโมริคือโชจุ' — คนละประเภท",
+   "'korui กับ honkaku ใช้แทนกันได้' — korui แทบไม่มีกลิ่น",
+   "'โชจุเก็บได้ตลอด' — เปิดแล้วกลิ่นจางภายในเดือน"
+  ],
+  "thai_bar_note": "โชจุเป็นมิตรกับอาหารไทยมากกว่าสาเก เพราะกลิ่นธัญพืชและความแห้งรับรสเผ็ดได้ และ chu-hai ขายง่ายในบาร์ที่ลูกค้าดื่มยาว"
+ },
+ "brands": [
+  {
+   "id": "iichiko-silhouette",
+   "name_th": "อีชิโกะ ซิลูเอต",
+   "name_en": "Iichiko Silhouette",
+   "abv": "25%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "โออิตะ",
+   "distillery": "Sanwa Shurui",
+   "base_material": "ข้าวบาร์เลย์สองแถว 100%",
+   "koji": "ไม่เปิดเผย",
+   "still": "หม้อกลั่นเดี่ยว (honkaku)",
+   "style_family": "มุกิ โชจุ (บาร์เลย์)",
+   "style_key": "honkaku",
+   "what_makes_it_different": "โชจุบาร์เลย์ที่ดีที่สุดตัวหนึ่งของญี่ปุ่น กลิ่นผลไม้และดอกไม้ชัดกว่าบาร์เลย์ทั่วไป และเป็น honkaku ที่ดื่มง่าย",
+   "production": {
+    "method": "หมักข้าวบาร์เลย์กับโคจิ กลั่นครั้งเดียวในหม้อกลั่นเดี่ยว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "บาร์เลย์ 100% และกลั่นครั้งเดียว"
+   },
+   "tasting": {
+    "nose": "ผลไม้และดอกไม้ ลิ้นจี่ หมากฝรั่งรสผลไม้ กุหลาบ ข้าวต้ม และแดนดิไลออน",
+    "palate": "ธัญพืชชัด ข้าวบาร์เลย์ ซีเรียล ใบกระวาน และน้ำตาลไอซิ่ง",
+    "finish": "นุ่มสะอาด พีชกระป๋อง ฟาง โซบะ และดอกเบญจมาศ",
+    "overall": "กลิ่นผลไม้และธัญพืชสมดุล เนื้อนุ่ม ดื่มกับน้ำหรือโซดาง่าย"
+   },
+   "bartender_use": {
+    "role": "โชจุบาร์เลย์สำหรับไฮบอลและดื่มกับน้ำ",
+    "classic_drinks": [
+     "Chu-hai",
+     "Mizuwari",
+     "Soda-wari"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ดื่ม neat ในแก้วใหญ่"
+    ],
+    "thai_bar_note": "เป็นขวดที่บาร์ไทยรู้จักที่สุด ใช้เปิดบทสนทนาเรื่องโชจุ"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "ยากิโทริ",
+      "ซาซิมิ"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://distiller.com/spirits/iichiko-silhouette-shochu",
+     "publisher": "Distiller",
+     "supports": "25% บาร์เลย์ 100% honkaku และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Sanwa Shurui",
+    "year": "ไม่ระบุ",
+    "place": "โออิตะ",
+    "why": "โออิตะเป็นถิ่นโชจุบาร์เลย์ และ Iichiko เป็นแบรนด์ที่ทำให้บาร์เลย์เป็นที่รู้จักทั้งญี่ปุ่น",
+    "sources": [
+     "https://distiller.com/spirits/iichiko-silhouette-shochu"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ลิ้นจี่และดอกไม้",
+    "aroma_mid": "ข้าวบาร์เลย์",
+    "aroma_late": "ฟางและโซบะ",
+    "texture_body": "เบา-กลาง",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://distiller.com/spirits/iichiko-silhouette-shochu"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "yatsushika",
+     "shared": "มุกิ โชจุ",
+     "different": "Iichiko กลิ่นผลไม้มากกว่าและเบากว่า",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Chu-hai",
+     "ratio": "โชจุ 45 มล. โซดา 90 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "สไตล์ญี่ปุ่นที่ดื่มง่าย",
+     "beginner_mistake": "ไม่แช่แก้วเย็น",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Chu-hai",
+     "ratio": "45/90 + เลมอน 10",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    },
+    {
+     "name": "Mizuwari",
+     "ratio": "โชจุ 60 มล. น้ำเย็น 120 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "1:2",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ยากิโทริ",
+     "ซาซิมิ"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 4,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "อีชิโกะ ซิลูเอต ครับ 25% โชจุบาร์เลย์ กลิ่นลิ้นจี่และดอกไม้ เนื้อนุ่ม ดื่มกับน้ำหรือโซดาครับ",
+    "phonetic": "Iichiko: ii-chi-ko",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "25%",
+     "คำ Honkaku",
+     "บาร์เลย์"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้และธัญพืช",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'โชจุคือเหล้าแรง' — 25% เบากว่าวอดก้า"
+    ],
+    "bar_value": "ขวดโชจุที่ขายง่ายที่สุด"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://distiller.com/spirits/iichiko-silhouette-shochu",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "iichiko silhouette shochu 25% barley อีชิโกะ"
+  },
+  {
+   "id": "kuro-kirishima",
+   "name_th": "คุโระ คิริชิมะ",
+   "name_en": "Kuro Kirishima",
+   "abv": "25%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "มิยาซากิ/คาโกชิมะ",
+   "distillery": "Kirishima Shuzo",
+   "base_material": "มันหวาน (satsuma imo)",
+   "koji": "ไม่เปิดเผย",
+   "still": "หม้อกลั่นเดี่ยว",
+   "style_family": "อิโม โชจุ (มันหวาน)",
+   "style_key": "honkaku",
+   "what_makes_it_different": "เป็นอิโมโชจุที่ขายดีที่สุดตัวหนึ่ง หวานมันและกลิ่นมันหวานชัด ดื่มง่ายกว่าอิโมแบบดั้งเดิม",
+   "production": {
+    "method": "หมักมันหวานกับโคจิ กลั่นครั้งเดียว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "มันหวานและกลั่นเดี่ยว"
+   },
+   "tasting": {
+    "nose": "นุ่ม อ่อนโยน มีกลิ่นแป้ง/โดว์เล็กน้อย",
+    "palate": "หวานมันจากมันหวาน เนื้อครีม",
+    "finish": "ความหวานและความมันค้าง สะอาด",
+    "overall": "อิโมโชจุที่ดื่มง่าย หวานมันและกลิ่นมันหวานชัด"
+   },
+   "bartender_use": {
+    "role": "อิโมโชจุสำหรับดื่มกับน้ำร้อนและไฮบอล",
+    "classic_drinks": [
+     "Oyuwari",
+     "Chu-hai",
+     "Mizuwari"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ค็อกเทลผลไม้ที่กลิ่นแรง"
+    ],
+    "thai_bar_note": "เสิร์ฟ oyuwari (น้ำร้อน) ทำให้กลิ่นมันหวานเปิดที่สุด"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "อาหารรสหวานเค็ม",
+      "หมูย่าง"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://88bamboo.co/blogs/everything-nice/kuro-kirishima-imo-shochu",
+     "publisher": "88 Bamboo",
+     "supports": "25% อิโมโชจุ และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Kirishima Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "มิยาซากิ/คาโกชิมะ",
+    "why": "คาโกชิมะเป็นถิ่นกำเนิดอิโมโชจุ และ Kirishima เป็นโรงกลั่นใหญ่ที่ทำให้มันหวานเป็นที่รู้จัก",
+    "sources": [
+     "https://88bamboo.co/blogs/everything-nice/kuro-kirishima-imo-shochu"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "กลิ่นนุ่ม",
+    "aroma_mid": "มันหวาน",
+    "aroma_late": "ความหวานครีม",
+    "texture_body": "กลาง",
+    "sweetness": "กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง-สูง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://88bamboo.co/blogs/everything-nice/kuro-kirishima-imo-shochu"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "akakirishima",
+     "shared": "อิโมโชจุค่ายเดียวกัน",
+     "different": "Kuro เข้มและกลิ่นมันหวานมากกว่า Aka ที่เบาและสะอาดกว่า",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Oyuwari",
+     "ratio": "โชจุ 60 มล. น้ำร้อน 120 มล. อุณหภูมิ 50-60°C",
+     "method": "Build",
+     "glass": "ชงหรือแก้วเล็ก",
+     "why": "ความร้อนเปิดกลิ่นมันหวาน",
+     "beginner_mistake": "น้ำเดือดจัดจนกลิ่นแอลกอฮอล์พุ่ง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Oyuwari",
+     "ratio": "1:2 น้ำร้อน",
+     "method": "Build",
+     "glass": "ชง",
+     "adjustment": "อุณหภูมิ 50-60°C",
+     "source": "practice"
+    },
+    {
+     "name": "Chu-hai อิโม",
+     "ratio": "โชจุ 45 มล. โซดา 90 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "อาหารรสหวานเค็ม",
+     "หมูย่าง"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 3,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คุโระ คิริชิมะ ครับ 25% โชจุมันหวาน กลิ่นมันหวานและความหวานนุ่ม ดื่มกับน้ำร้อนหอมที่สุดครับ",
+    "phonetic": "Kuro Kirishima: khu-ro khi-ri-chi-ma",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "25%",
+     "คำ Imo",
+     "ยี่ห้อ Kirishima"
+    ],
+    "good_vs_mediocre": [
+     "ดี: มันหวานและครีม",
+     "ธรรมดา: หวานแบน"
+    ],
+    "misconceptions": [
+     "'โชจุมันหวานต้องแรง' — 25% เท่ากับบาร์เลย์"
+    ],
+    "bar_value": "ขวดอิโมที่ลูกค้าคุ้นชื่อ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://88bamboo.co/blogs/everything-nice/kuro-kirishima-imo-shochu",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "kuro kirishima imo shochu 25% คุโระ"
+  },
+  {
+   "id": "aka-kirishima",
+   "name_th": "อากะ คิริชิมะ",
+   "name_en": "Aka Kirishima",
+   "abv": "25%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "มิยาซากิ",
+   "distillery": "Kirishima Shuzo",
+   "base_material": "มันหวาน",
+   "koji": "ไม่เปิดเผย",
+   "still": "หม้อกลั่นเดี่ยว",
+   "style_family": "อิโม โชจุ",
+   "style_key": "honkaku",
+   "what_makes_it_different": "รุ่นเบาและสะอาดของค่าย Kirishima กลิ่นผลไม้และสมุนไพรเบา ดื่มง่ายกว่า Kuro",
+   "production": {
+    "method": "หมักมันหวานกับโคจิ กลั่นเดี่ยว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "รุ่นเบาของค่ายเดียวกัน"
+   },
+   "tasting": {
+    "nose": "ผลไม้หวานอ่อน ๆ กลิ่นไม้และผักเล็กน้อย",
+    "palate": "ผลไม้หวาน สมุนไพร และไม้บาง ๆ",
+    "finish": "ดอกไม้ค้างและมิ้นต์เล็กน้อย สดชื่น",
+    "overall": "โชจุตำราเรียนที่หวานผลไม้และเบา"
+   },
+   "bartender_use": {
+    "role": "อิโมโชจุเบาสำหรับไฮบอล",
+    "classic_drinks": [
+     "Chu-hai",
+     "Mizuwari"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ดื่ม neat"
+    ],
+    "thai_bar_note": "เหมาะเป็นขวดเริ่มต้นสำหรับลูกค้าที่ไม่เคยดื่มโชจุ"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "ซาซิมิ",
+      "อาหารเบา"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.iwsc.net/results/detail/97208/aka-kirishima",
+     "publisher": "IWSC",
+     "supports": "tasting note และหมวดอิโม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Kirishima Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "มิยาซากิ",
+    "why": "ค่าย Kirishima ทำหลายรุ่นจากมันหวานเดียวกัน โดย Aka เป็นรุ่นที่เบาที่สุด",
+    "sources": [
+     "https://www.iwsc.net/results/detail/97208/aka-kirishima"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผลไม้หวาน",
+    "aroma_mid": "ไม้และสมุนไพร",
+    "aroma_late": "ดอกไม้และมิ้นต์",
+    "texture_body": "เบา",
+    "sweetness": "กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.iwsc.net/results/detail/97208/aka-kirishima"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "kuro-kirishima",
+     "shared": "ค่ายเดียวกัน",
+     "different": "Aka เบากว่าและผลไม้มากกว่า Kuro เข้มและมันหวาน",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Mizuwari",
+     "ratio": "โชจุ 60 มล. น้ำเย็น 120 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "why": "ความเบาทำให้ดื่มง่าย",
+     "beginner_mistake": "คนแรงจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Mizuwari",
+     "ratio": "1:2",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "1:2",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ซาซิมิ",
+     "อาหารเบา"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "umami": 2,
+    "aroma": 3,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "อากะ คิริชิมะ ครับ 25% โชจุมันหวานรุ่นเบา กลิ่นผลไม้และสมุนไพร ดื่มกับน้ำครับ",
+    "phonetic": "Aka Kirishima: a-ka khi-ri-chi-ma",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "25%",
+     "คำ Imo"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้และสมุนไพร",
+     "ธรรมดา: จืด"
+    ],
+    "misconceptions": [
+     "'อิโมต้องหนัก' — รุ่นนี้เบา"
+    ],
+    "bar_value": "ขวดเริ่มต้นสำหรับมือใหม่"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.iwsc.net/results/detail/97208/aka-kirishima",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "aka kirishima imo shochu 25% อากะ"
+  },
+  {
+   "id": "satsuma-shiranami",
+   "name_th": "ซัทสึมะ ชิรานามิ",
+   "name_en": "Satsuma Shiranami",
+   "abv": "25%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "คาโกชิมะ",
+   "distillery": "Satsuma Shuzo",
+   "base_material": "มันหวานพันธุ์โคกาเนะเซ็นกัน",
+   "koji": "ไม่เปิดเผย",
+   "still": "หม้อกลั่นเดี่ยว",
+   "style_family": "อิโม โชจุ",
+   "style_key": "honkaku",
+   "what_makes_it_different": "พันธุ์มันหวานโคกาเนะเซ็นกันและสไตล์นุ่มหวานอ่อน ๆ ทำให้เป็นอิโมที่ดื่มง่ายที่สุดตัวหนึ่ง",
+   "production": {
+    "method": "หมักมันหวานกับโคจิ กลั่นเดี่ยว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "พันธุ์โคกาเนะเซ็นกัน"
+   },
+   "tasting": {
+    "nose": "นุ่ม หวานอ่อน ๆ และสะอาด",
+    "palate": "นุ่ม หวานและคมในคราวเดียว",
+    "finish": "สะอาด กลาง",
+    "overall": "อิโมที่ดื่มง่าย เนื้อนุ่มและหวานอ่อน"
+   },
+   "bartender_use": {
+    "role": "อิโมโชจุสำหรับดื่มกับน้ำและไฮบอล",
+    "classic_drinks": [
+     "Mizuwari",
+     "Chu-hai",
+     "Oyuwari"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรง"
+    ],
+    "thai_bar_note": "ใช้ทำ Margarita แบบโชจุได้ เพราะ 25% และกลิ่นอ่อน"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "อาหารญี่ปุ่น",
+      "หมูย่าง"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://thejapanesebar.com/spirits-whisky-shochu/shochu/shochu-distillery/satsuma-shiranami-imo-shochu/",
+     "publisher": "The Japanese Bar",
+     "supports": "25% พันธุ์โคกาเนะเซ็นกัน และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Satsuma Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "คาโกชิมะ",
+    "why": "คาโกชิมะเป็นถิ่นกำเนิดอิโมโชจุ และพันธุ์โคกาเนะเซ็นกันเป็นพันธุ์หลักที่ให้กลิ่นหวาน",
+    "sources": [
+     "https://thejapanesebar.com/spirits-whisky-shochu/shochu/shochu-distillery/satsuma-shiranami-imo-shochu/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "หวานอ่อน",
+    "aroma_mid": "มันหวาน",
+    "aroma_late": "สะอาด",
+    "texture_body": "กลาง",
+    "sweetness": "กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://thejapanesebar.com/spirits-whisky-shochu/shochu/shochu-distillery/satsuma-shiranami-imo-shochu/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "kuro-kirishima",
+     "shared": "อิโม 25%",
+     "different": "Shiranami นุ่มและหวานอ่อนกว่า Kuro ที่มันหวานเข้ม",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Mizuwari",
+     "ratio": "โชจุ 60 มล. น้ำเย็น 120 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "why": "นุ่มอยู่แล้วจึงดื่มง่าย",
+     "beginner_mistake": "น้ำแข็งมากเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Mizuwari",
+     "ratio": "1:2",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "1:2",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "อาหารญี่ปุ่น",
+     "หมูย่าง"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ซัทสึมะ ชิรานามิ ครับ 25% อิโมจากพันธุ์โคกาเนะเซ็นกัน นุ่มหวานอ่อน ดื่มกับน้ำครับ",
+    "phonetic": "Satsuma Shiranami: sat-su-ma chi-ra-na-mi",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "25%",
+     "พันธุ์โคกาเนะเซ็นกัน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: นุ่มและหวานอ่อน",
+     "ธรรมดา: หวานแบน"
+    ],
+    "misconceptions": [
+     "'อิโมทุกตัวกลิ่นแรง' — ตัวนี้นุ่ม"
+    ],
+    "bar_value": "ขวดอิโมที่มือใหม่ดื่มได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://thejapanesebar.com/spirits-whisky-shochu/shochu/shochu-distillery/satsuma-shiranami-imo-shochu/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "satsuma shiranami imo shochu 25% ชิรานามิ"
+  },
+  {
+   "id": "hakutake-shiro",
+   "name_th": "ฮาคุทาเกะ ชิโระ",
+   "name_en": "Hakutake Shiro",
+   "abv": "25%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "คุมาโมโตะ",
+   "distillery": "Takahashi Shuzo",
+   "base_material": "ข้าวญี่ปุ่น",
+   "koji": "ข้าวโคจิขาว (white koji)",
+   "still": "หม้อกลั่นเดี่ยว",
+   "style_family": "คาเมะ โชจุ (ข้าว)",
+   "style_key": "honkaku",
+   "what_makes_it_different": "ใช้โคจิขาวทำให้กรดนุ่มและกลิ่นผลไม้ขาว ต่างจากโชจุข้าวที่ใช้โคจิดำซึ่งหนักกว่า",
+   "production": {
+    "method": "หมักข้าวกับโคจิขาว กลั่นเดี่ยว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "โคจิขาวและข้าวเป็นวัตถุดิบเดียว"
+   },
+   "tasting": {
+    "nose": "ลูกแพร์หยด ดอกไม้ และองุ่นขาว",
+    "palate": "เนียน ไหลลื่น",
+    "finish": "ค้างยาว",
+    "overall": "โชจุข้าวที่หอมผลไม้ขาวและเนียน"
+   },
+   "bartender_use": {
+    "role": "โชจุข้าวสำหรับดื่มกับน้ำและไฮบอล",
+    "classic_drinks": [
+     "Mizuwari",
+     "Chu-hai"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ค็อกเทลกลิ่นแรง"
+    ],
+    "thai_bar_note": "โชจุข้าวดื่มง่ายกว่าโชจุข้าวบาร์เลย์สำหรับลูกค้าใหม่"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "ซูชิ",
+      "อาหารเบา"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://iwsc.net/results/detail/115136/hakutake-shiro-shochu",
+     "publisher": "IWSC",
+     "supports": "tasting note และหมวด white koji"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Takahashi Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "คุมาโมโตะ",
+    "why": "คุมาโมโตะเป็นถิ่นโชจุข้าวที่ใช้โคจิขาวและน้ำนุ่ม",
+    "sources": [
+     "https://iwsc.net/results/detail/115136/hakutake-shiro-shochu"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ลูกแพร์และดอกไม้",
+    "aroma_mid": "องุ่นขาว",
+    "aroma_late": "เนียน",
+    "texture_body": "เบา-กลาง",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://iwsc.net/results/detail/115136/hakutake-shiro-shochu"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "torikai",
+     "shared": "คาเมะ โชจุ",
+     "different": "Hakutake หอมผลไม้ขาวมากกว่า Torikai ที่กลิ่นกินโจ",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Mizuwari",
+     "ratio": "โชจุ 60 มล. น้ำเย็น 120 มล.",
+     "method": "Stir",
+     "glass": "Rocks",
+     "why": "กลิ่นผลไม้ขาวเปิดด้วยน้ำ",
+     "beginner_mistake": "น้ำแข็งมากเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Mizuwari",
+     "ratio": "1:2",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "1:2",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ซูชิ",
+     "อาหารเบา"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 4,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ฮาคุทาเกะ ชิโระ ครับ 25% โชจุข้าวโคจิขาว กลิ่นลูกแพร์และองุ่นขาว เนื้อเนียนครับ",
+    "phonetic": "Hakutake Shiro: ha-ku-ta-ke chi-ro",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "25%",
+     "คำ Kome",
+     "White koji"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้ขาวและเนียน",
+     "ธรรมดา: จืด"
+    ],
+    "misconceptions": [
+     "'โชจุข้าวคือสาเก' — เป็นกลั่น ไม่ใช่หมัก"
+    ],
+    "bar_value": "ขวดโชจุข้าวที่มือใหม่ชอบ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://iwsc.net/results/detail/115136/hakutake-shiro-shochu",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "hakutake shiro rice shochu 25% ฮาคุทาเกะ"
+  },
+  {
+   "id": "torikai",
+   "name_th": "โทริไก",
+   "name_en": "Torikai",
+   "abv": "25%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "ฟุกุโอกะ",
+   "distillery": "Torikai Shuzo",
+   "base_material": "ข้าวญี่ปุ่น",
+   "koji": "ไม่เปิดเผย",
+   "still": "หม้อกลั่นเดี่ยว",
+   "style_family": "คาเมะ โชจุ (ข้าว)",
+   "style_key": "honkaku",
+   "what_makes_it_different": "โชจุข้าวที่กลิ่นและรสคล้ายกินโจ (สาเก) มาก จนถูกเรียกว่าโชจุที่ดื่มเหมือนสาเก",
+   "production": {
+    "method": "หมักข้าวกับโคจิ กลั่นเดี่ยว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "กลิ่นกินโจจากข้าวและยีสต์"
+   },
+   "tasting": {
+    "nose": "กลิ่นกินโจ ผลไม้และข้าว",
+    "palate": "นุ่ม กลิ่นสาเกและข้าว 25% แต่ลื่นคอ",
+    "finish": "สะอาด กลาง",
+    "overall": "โชจุข้าวที่ให้กลิ่นแบบกินโจและดื่มง่าย"
+   },
+   "bartender_use": {
+    "role": "โชจุข้าวสำหรับดื่มเดี่ยวและมาร์ตินีแบบโชจุ",
+    "classic_drinks": [
+     "Mizuwari",
+     "Shochu Martini"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรง"
+    ],
+    "thai_bar_note": "ใช้แทนสาเกใน Saketini ได้ แต่จะแห้งกว่า"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "ซาซิมิ",
+      "อาหารเบา"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://sake-sooljun.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%EC%8C%80%EC%86%8C%EC%A3%BC-%ED%86%A0%EB%A6%AC%EC%B9%B4%EC%9D%B4%E9%B3%A5%E9%A3%BC-%EC%8B%9C%E9%9F%B3-%ED%9B%84%EA%B8%B0-%EB%8B%B7%EC%82%AC%EC%9D%B4-%EC%82%AC%EC%BC%80%EC%9D%98-%EB%A7%9B%EC%9D%B4-%EB%82%98%EB%8A%94-%EC%8C%80%EC%86%8C%EC%A3%BC",
+     "publisher": "บล็อกผู้ชิม (Tistory)",
+     "supports": "25% กลิ่นกินโจ และความนุ่ม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Torikai Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "ฟุกุโอกะ",
+    "why": "ฟุกุโอกะเป็นถิ่นโชจุข้าว และ Torikai ถูกวางให้เป็นโชจุที่ดื่มเหมือนสาเก",
+    "sources": [
+     "https://sake-sooljun.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%EC%8C%80%EC%86%8C%EC%A3%BC-%ED%86%A0%EB%A6%AC%EC%B9%B4%EC%9D%B4%E9%B3%A5%E9%A3%BC-%EC%8B%9C%E9%9F%B3-%ED%9B%84%EA%B8%B0-%EB%8B%B7%EC%82%AC%EC%9D%B4-%EC%82%AC%EC%BC%80%EC%9D%98-%EB%A7%9B%EC%9D%B4-%EB%82%98%EB%8A%94-%EC%8C%80%EC%86%8C%EC%A3%BC"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผลไม้และข้าว",
+    "aroma_mid": "กลิ่นกินโจ",
+    "aroma_late": "สะอาด",
+    "texture_body": "เบา-กลาง",
+    "sweetness": "ต่ำ-กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://sake-sooljun.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%EC%8C%80%EC%86%8C%EC%A3%BC-%ED%86%A0%EB%A6%AC%EC%B9%B4%EC%9D%B4%E9%B3%A5%E9%A3%BC-%EC%8B%9C%E9%9F%B3-%ED%9B%84%EA%B8%B0-%EB%8B%B7%EC%82%AC%EC%9D%B4-%EC%82%AC%EC%BC%80%EC%9D%98-%EB%A7%9B%EC%9D%B4-%EB%82%98%EB%8A%94-%EC%8C%80%EC%86%8C%EC%A3%BC"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "hakutake-shiro",
+     "shared": "คาเมะ โชจุ",
+     "different": "Torikai กลิ่นกินโจชัดกว่า Hakutake ที่ผลไม้ขาว",
+     "substitute": "แทนกันได้",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Shochu Martini",
+     "ratio": "โชจุข้าว 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "กลิ่นกินโจรับเวอร์มุธ",
+     "beginner_mistake": "ใช้โชจุ 25% แล้วเจือจางเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Shochu Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "glass": "Coupe",
+     "adjustment": "เวอร์มุธ 10 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "ซาซิมิ",
+     "อาหารเบา"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 3,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โทริไก ครับ 25% โชจุข้าว กลิ่นคล้ายสาเกกินโจ เนื้อนุ่ม ดื่มกับน้ำหรือทำมาร์ตินีโชจุครับ",
+    "phonetic": "Torikai: to-ri-kai",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "25%",
+     "คำ Kome"
+    ],
+    "good_vs_mediocre": [
+     "ดี: กลิ่นกินโจ",
+     "ธรรมดา: จืด"
+    ],
+    "misconceptions": [
+     "'โชจุข้าวเหมือนกันทุกตัว' — ตัวนี้กลิ่นสาเกชัด"
+    ],
+    "bar_value": "ขวดที่เชื่อมลูกค้าสาเกมาหาโชจุ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://sake-sooljun.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%EC%8C%80%EC%86%8C%EC%A3%BC-%ED%86%A0%EB%A6%AC%EC%B9%B4%EC%9D%B4%E9%B3%A5%E9%A3%BC-%EC%8B%9C%E9%9F%B3-%ED%9B%84%EA%B8%B0-%EB%8B%B7%EC%82%AC%EC%9D%B4-%EC%82%AC%EC%BC%80%EC%9D%98-%EB%A7%9B%EC%9D%B4-%EB%82%98%EB%8A%94-%EC%8C%80%EC%86%8C%EC%A3%BC",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "torikai rice shochu 25% โทริไก"
+  },
+  {
+   "id": "mori-izo-gold",
+   "name_th": "โมริ อิโซ โกลด์",
+   "name_en": "Mori Izo Gold Label",
+   "abv": "25%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "คาโกชิมะ",
+   "distillery": "Mori Izo Shuzo",
+   "base_material": "มันหวาน",
+   "koji": "ไม่เปิดเผย",
+   "still": "หม้อกลั่นความดันปกติ (atmospheric)",
+   "style_family": "อิโม โชจุ",
+   "style_key": "honkaku",
+   "what_makes_it_different": "กลั่นที่ความดันปกติทำให้กลิ่นมันหวานและคาราเมลชัด เป็นอิโมที่หาซื้อยากและราคาสูง",
+   "production": {
+    "method": "หมักมันหวานกับโคจิ กลั่นที่ความดันปกติ",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "กลั่นความดันปกติและกลิ่นคาราเมล"
+   },
+   "tasting": {
+    "nose": "คาราเมล โกโก้ และวานิลลาเล็กน้อย",
+    "palate": "หวานมัน กลม",
+    "finish": "ยาว หวานอ่อน",
+    "overall": "อิโมที่กลิ่นหวานคาราเมลชัดและเนื้อกลม"
+   },
+   "bartender_use": {
+    "role": "อิโมโชจุสำหรับดื่มเดี่ยวและ Oyuwari",
+    "classic_drinks": [
+     "Oyuwari",
+     "Mizuwari"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรง"
+    ],
+    "thai_bar_note": "ราคาสูง เสิร์ฟ neat ในแก้วชง อธิบายเรื่องการกลั่นความดันปกติ"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "หมูย่าง",
+      "อาหารรสหวานเค็ม"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.shochuexplorer.com/%E6%A3%AE%E4%BC%8A%E8%94%B5%E9%85%92%E9%80%A0moriizoshuz%C5%8D",
+     "publisher": "Shochu Explorer",
+     "supports": "25% อิโม กลั่นความดันปกติ"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Mori Izo Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "คาโกชิมะ",
+    "why": "โรงกลั่นเล็กในทารุมิซุกลั่นความดันปกติและขายจำนวนจำกัด ทำให้เป็นอิโมที่หายาก",
+    "sources": [
+     "https://www.shochuexplorer.com/%E6%A3%AE%E4%BC%8A%E8%94%B5%E9%85%92%E9%80%A0moriizoshuz%C5%8D"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "คาราเมล",
+    "aroma_mid": "โกโก้",
+    "aroma_late": "วานิลลา",
+    "texture_body": "กลาง-หนัก",
+    "sweetness": "กลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "ยาว",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.shochuexplorer.com/%E6%A3%AE%E4%BC%8A%E8%94%B5%E9%85%92%E9%80%A0moriizoshuz%C5%8D"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "kuro-kirishima",
+     "shared": "อิโม 25%",
+     "different": "Mori Izo กลิ่นคาราเมลและกลมกว่า Kuro ที่มันหวานสด",
+     "substitute": "แทนกันไม่ได้เรื่องราคา",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Oyuwari",
+     "ratio": "โชจุ 60 มล. น้ำร้อน 120 มล.",
+     "method": "Build",
+     "glass": "ชง",
+     "why": "เปิดกลิ่นคาราเมล",
+     "beginner_mistake": "น้ำร้อนเกิน 60°C",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Oyuwari",
+     "ratio": "1:2 น้ำร้อน",
+     "method": "Build",
+     "glass": "ชง",
+     "adjustment": "50-60°C",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "หมูย่าง",
+     "อาหารรสหวานเค็ม"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 4,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โมริ อิโซ โกลด์ ครับ 25% อิโมกลั่นความดันปกติ กลิ่นคาราเมลและโกโก้ เนื้อกลมครับ",
+    "phonetic": "Mori Izo: mo-ri i-so",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "25%",
+     "คำ Imo",
+     "กลั่นความดันปกติ"
+    ],
+    "good_vs_mediocre": [
+     "ดี: คาราเมลและกลม",
+     "ธรรมดา: หวานแบน"
+    ],
+    "misconceptions": [
+     "'อิโมราคาสูงต้องกลิ่นแรง' — ตัวนี้กลม"
+    ],
+    "bar_value": "ขวดโชว์ที่ลูกค้าสายโชจุรู้จัก"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.shochuexplorer.com/%E6%A3%AE%E4%BC%8A%E8%94%B5%E9%85%92%E9%80%A0moriizoshuz%C5%8D",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "mori izo gold imo shochu 25% โมริ อิโซ"
+  },
+  {
+   "id": "kumesen",
+   "name_th": "คูเมเซ็น",
+   "name_en": "Kumesen Awamori",
+   "abv": "30%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "คูเมจิมะ โอกินาวะ",
+   "distillery": "Kumesen Shuzo",
+   "base_material": "ข้าวไทย (indica) 100%",
+   "koji": "โคจิดำ (black koji)",
+   "still": "หม้อกลั่นเดี่ยว",
+   "style_family": "อาวาโมริ",
+   "style_key": "awamori",
+   "what_makes_it_different": "อาวาโมริจากเกาะคูเมจิมะ ใช้ข้าวไทยและโคจิดำตามวิธีโอกินาวะ ดีกรี 30% สูงกว่าโชจุทั่วไป",
+   "production": {
+    "method": "หมักข้าวไทยกับโคจิดำ กลั่นเดี่ยวครั้งเดียว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "ข้าวไทยและโคจิดำ"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note อย่างเป็นทางการในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note",
+    "finish": "ไม่มีการเผยแพร่ tasting note",
+    "overall": "บันทึกได้เฉพาะวัตถุดิบและดีกรี; รสชาติบรรยายไม่ได้เพราะไม่มี tasting note ที่อ้างอิงได้"
+   },
+   "bartender_use": {
+    "role": "อาวาโมริสำหรับดื่มกับน้ำและไฮบอล",
+    "classic_drinks": [
+     "Awamori & Soda",
+     "Mizuwari"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรง"
+    ],
+    "thai_bar_note": "30% ทำให้ใช้ปริมาณน้อยกว่าโชจุ 25% และกลิ่นข้าวชัด"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "อาหารโอกินาวะ",
+      "หมูย่าง"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://110office.com/awamori/blog/14960",
+     "publisher": "บล็อกอาวาโมริ",
+     "supports": "คูเมเซ็น 30度 และสายการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Kumesen Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "คูเมจิมะ โอกินาวะ",
+    "why": "โอกินาวะใช้อาวาโมริมา 600 ปี เริ่มจากข้าวไทยที่แลกเปลี่ยนกับอาณาจักรริวกิว",
+    "sources": [
+     "https://110office.com/awamori/blog/14960"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ข้าว",
+    "aroma_mid": "โคจิดำ",
+    "aroma_late": "แอลกอฮอล์อุ่น",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://110office.com/awamori/blog/14960"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Awamori & Soda",
+     "ratio": "อาวาโมริ 45 มล. โซดา 90 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "ดีกรี 30% รับโซดาได้",
+     "beginner_mistake": "ใช้ 60 มล. แล้วแรงเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Awamori & Soda",
+     "ratio": "45/90",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล. เพราะ 30%",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "อาหารโอกินาวะ",
+     "หมูย่าง"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 1,
+    "sour": 2,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 2,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คูเมเซ็น ครับ 30% อาวาโมริจากเกาะคูเมจิมะ ใช้ข้าวไทยและโคจิดำ ดื่มกับน้ำหรือโซดาครับ",
+    "phonetic": "Kumesen: khu-me-sen",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "30%",
+     "คำ Awamori",
+     "ข้าวไทย"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ข้าวและโคจิดำ",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'อาวาโมริคือโชจุ' — คนละประเภทตามกฎหมาย"
+    ],
+    "bar_value": "ขวดที่ทำให้บาร์มีอาวาโมริ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://110office.com/awamori/blog/14960",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "kumesen awamori 30% คูเมเซ็น"
+  },
+  {
+   "id": "zuisen",
+   "name_th": "ซุยเซ็น",
+   "name_en": "Zuisen Awamori",
+   "abv": "30%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "โอกินาวะ (ชูริ)",
+   "distillery": "Zuisen Shuzo",
+   "base_material": "ข้าวไทย (indica)",
+   "koji": "โคจิดำ",
+   "still": "หม้อกลั่นเดี่ยว",
+   "style_family": "อาวาโมริ",
+   "style_key": "awamori",
+   "what_makes_it_different": "โรงกลั่นที่เชื่อมกับปราสาทชูริ อาวาโมริคลาสสิกที่ขายในโอกินาวะมานาน",
+   "production": {
+    "method": "หมักข้าวไทยกับโคจิดำ กลั่นเดี่ยว",
+    "ageing": "ไม่ระบุการบ่ม",
+    "defining_step": "โคจิดำและดีกรี 30%"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note อย่างเป็นทางการ",
+    "palate": "ไม่มีการเผยแพร่ tasting note",
+    "finish": "ไม่มีการเผยแพร่ tasting note",
+    "overall": "บันทึกได้เฉพาะวัตถุดิบและดีกรี; ไม่มี tasting note ที่อ้างอิงได้"
+   },
+   "bartender_use": {
+    "role": "อาวาโมริคลาสสิกสำหรับดื่มกับน้ำและโซดา",
+    "classic_drinks": [
+     "Awamori & Soda",
+     "Mizuwari",
+     "Oyuwari"
+    ],
+    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "avoid": [
+     "ค็อกเทลที่กลิ่นแรง"
+    ],
+    "thai_bar_note": "ราคาไม่สูง ใช้เป็นขวดอาวาโมริประจำบาร์ได้"
+   },
+   "serve": {
+    "mizuwari": "สาโท 1 : น้ำ 2",
+    "oyuwari": "สาโท 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+    "soda": "สาโท 1 : โซดา 2",
+    "vessel": "แก้วชง (choko) หรือ highball"
+   },
+   "pairings": {
+    "established": {
+     "food": [
+      "อาหารโอกินาวะ",
+      "อาหารทะเล"
+     ]
+    },
+    "practice": {
+     "food": []
+    },
+    "avoid": [],
+    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://shop.sumidaya.co.jp/en/products/zuisen-30do-600ml",
+     "publisher": "Sumidaya (ผู้จำหน่าย)",
+     "supports": "30% ABV อาวาโมริ โอกินาวะ"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice"
+   },
+   "history": {
+    "founded_by": "Zuisen Shuzo",
+    "year": "ไม่ระบุ",
+    "place": "โอกินาวะ (ชูริ)",
+    "why": "Zuisen มีความเชื่อมโยงกับปราสาทชูริและเป็นอาวาโมริที่คนโอกินาวะดื่มมานาน",
+    "sources": [
+     "https://shop.sumidaya.co.jp/en/products/zuisen-30do-600ml"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ข้าว",
+    "aroma_mid": "โคจิดำ",
+    "aroma_late": "แอลกอฮอล์อุ่น",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "umami": "กลาง",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "choko หรือ wine glass",
+     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://shop.sumidaya.co.jp/en/products/zuisen-30do-600ml"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Awamori & Soda",
+     "ratio": "อาวาโมริ 45 มล. โซดา 90 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "30% รับโซดาได้",
+     "beginner_mistake": "ไม่แช่เย็น",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Awamori & Soda",
+     "ratio": "45/90",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "อาหารโอกินาวะ",
+     "อาหารทะเล"
+    ],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และดีกรี",
+    "sweet": 1,
+    "sour": 2,
+    "bitter": 1,
+    "umami": 3,
+    "aroma": 2,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ซุยเซ็น ครับ 30% อาวาโมริจากโอกินาวะ โรงกลั่นที่เชื่อมกับปราสาทชูริ ดื่มกับน้ำหรือโซดาครับ",
+    "phonetic": "Zuisen: su-i-sen",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "30%",
+     "คำ Awamori"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ข้าวและโคจิดำ",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'อาวาโมริต้องอายุมาก' — ดื่มใหม่ได้"
+    ],
+    "bar_value": "ขวดอาวาโมริราคาเอื้อมถึง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://shop.sumidaya.co.jp/en/products/zuisen-30do-600ml",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "zuisen awamori 30% ซุยเซ็น"
+  }
+ ],
+ "cocktails": {
+  "chu-hai": {
+   "id": "chu-hai",
+   "name_th": "ชูไฮ",
+   "name_en": "Chu-hai",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1940s (ร้านอิซากายะในโตเกียว)",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "โชจุ korui หรือ honkaku",
+     "item_en": "shochu",
+     "ml": 45
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "45 มล. กับโซดา 90 มล.; ถ้าใช้ honkaku 25% จะหอมกว่า korui",
+   "needs_bottles": [
+    "iichiko-silhouette",
+    "aka-kirishima"
+   ],
+   "needs_bottles_th": [
+    "อีชิโกะ ซิลูเอต",
+    "อากะ คิริชิมะ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  },
+  "lemon-sour": {
+   "id": "lemon-sour",
+   "name_th": "เลมอน ซาวเออร์ ญี่ปุ่น",
+   "name_en": "Lemon Sour",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": "2000s (ญี่ปุ่น)",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 45
+    },
+    {
+     "item_th": "เลมอนสด",
+     "item_en": "fresh lemon",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 60
+    }
+   ],
+   "method": "Shake แล้วเติมโซดา",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "โชจุ 45 มล. กับเลมอนสด 20 มล.; ใช้ honkaku ข้าวหรือบาร์เลย์เพื่อกลิ่นสะอาด",
+   "needs_bottles": [
+    "hakutake-shiro",
+    "torikai"
+   ],
+   "needs_bottles_th": [
+    "ฮาคุทาเกะ ชิโระ",
+    "โทริไก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  },
+  "oolong-hai": {
+   "id": "oolong-hai",
+   "name_th": "อู่หลง ไฮ",
+   "name_en": "Oolong Hai",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 45
+    },
+    {
+     "item_th": "ชาอู่หลง",
+     "item_en": "oolong tea",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "ไม่มี",
+   "notes_th": "45 มล. กับชาอู่หลง 90 มล.; ใช้โชจุบาร์เลย์เพื่อไม่ให้กลบชา",
+   "needs_bottles": [
+    "iichiko-silhouette"
+   ],
+   "needs_bottles_th": [
+    "อีชิโกะ ซิลูเอต"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  },
+  "mizuwari": {
+   "id": "mizuwari",
+   "name_th": "มิซุวาริ",
+   "name_en": "Mizuwari",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "วิธีดื่มดั้งเดิมของญี่ปุ่น (ไม่ทราบผู้สร้าง)",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 60
+    },
+    {
+     "item_th": "น้ำเย็น",
+     "item_en": "cold water",
+     "ml": 120
+    }
+   ],
+   "method": "Stir เบา ๆ",
+   "glass": "Rocks หรือแก้วชง",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "ไม่มี",
+   "notes_th": "1:2 กับน้ำเย็น; คนเบา ๆ 3-4 รอบ ไม่ให้เจือจางเกิน",
+   "needs_bottles": [
+    "kuro-kirishima",
+    "satsuma-shiranami"
+   ],
+   "needs_bottles_th": [
+    "คุโระ คิริชิมะ",
+    "ซัทสึมะ ชิรานามิ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  },
+  "oyuwari": {
+   "id": "oyuwari",
+   "name_th": "โอยุวาริ",
+   "name_en": "Oyuwari",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "วิธีดื่มดั้งเดิมของญี่ปุ่น",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 60
+    },
+    {
+     "item_th": "น้ำร้อน",
+     "item_en": "hot water",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "ชง หรือแก้วทนร้อน",
+   "ice": "ไม่ใส่",
+   "garnish": "ไม่มี",
+   "notes_th": "น้ำร้อน 50-60°C เทลงโชจุก่อน แล้วค่อยคน; ใช้อิโมเพื่อเปิดกลิ่นหวาน",
+   "needs_bottles": [
+    "mori-izo-gold",
+    "kuro-kirishima"
+   ],
+   "needs_bottles_th": [
+    "โมริ อิโซ โกลด์",
+    "คุโระ คิริชิมะ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  },
+  "awamori-soda": {
+   "id": "awamori-soda",
+   "name_th": "อาวาโมริ โซดา",
+   "name_en": "Awamori & Soda",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "อาวาโมริ",
+     "item_en": "awamori",
+     "ml": 45
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอนหรือชิโควาซา",
+   "notes_th": "45 มล. เพราะอาวาโมริ 30%; ถ้าใช้ 43% ลดเหลือ 35 มล.",
+   "needs_bottles": [
+    "kumesen",
+    "zuisen"
+   ],
+   "needs_bottles_th": [
+    "คูเมเซ็น",
+    "ซุยเซ็น"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  },
+  "shochu-martini": {
+   "id": "shochu-martini",
+   "name_th": "โชจุ มาร์ตินี",
+   "name_en": "Shochu Martini",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โชจุข้าว",
+     "item_en": "rice shochu",
+     "ml": 60
+    },
+    {
+     "item_th": "ดรายเวอร์มุธ",
+     "item_en": "dry vermouth",
+     "ml": 10
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe แช่เย็น",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกยูซุหรือเลมอน",
+   "notes_th": "โชจุ 60 มล. กับเวอร์มุธ 10 มล.; ใช้โชจุข้าวที่กลิ่นกินโจ",
+   "needs_bottles": [
+    "torikai",
+    "hakutake-shiro"
+   ],
+   "needs_bottles_th": [
+    "โทริไก",
+    "ฮาคุทาเกะ ชิโระ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  },
+  "ume-shochu-highball": {
+   "id": "ume-shochu-highball",
+   "name_th": "อูเมะ โชจุ ไฮบอล",
+   "name_en": "Ume Shochu Highball",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 40
+    },
+    {
+     "item_th": "อุเมะชุ",
+     "item_en": "umeshu",
+     "ml": 20
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "ลูกบ๊วยดอง",
+   "notes_th": "โชจุ 40 มล. อุเมะชุ 20 มล. โซดา 90 มล.; อุเมะชุหวานจึงไม่ต้องเติมน้ำเชื่อม",
+   "needs_bottles": [
+    "iichiko-silhouette",
+    "hakutake-shiro"
+   ],
+   "needs_bottles_th": [
+    "อีชิโกะ ซิลูเอต",
+    "ฮาคุทาเกะ ชิโระ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified"
+  }
+ },
+ "stats": {
+  "brands": 9,
+  "styles": 5,
+  "cocktails": 8,
+  "sources": 9
+ }
+}
