@@ -424,7 +424,19 @@ const ROW_BRAND = {
 };
 const shortCountry = c => String(c).replace(/\(.*?\)/g, '').split(',')[0].trim();
 
-function brandById(id) { return S.full[id] || S.en.brands.find(b => b.id === id); }
+function brandById(id) {
+  if (S.full[id]) return S.full[id];
+  const r = S.en.brands.find(b => b.id === id);
+  if (r) return r;
+  for (const k in CATS.full) { const b = CATS.full[k]; if (b && b.id === id) return b; }
+  for (const sl in CATS.files) { const b = ((CATS.files[sl] || {}).brands || []).find(x => x.id === id); if (b) return b; }
+  return null;
+}
+function catOfBrand(id) {
+  for (const sl in CATS.files) { if (((CATS.files[sl] || {}).brands || []).some(x => x.id === id)) return sl; }
+  return null;
+}
+function brandHref(id) { const c = catOfBrand(id); return c ? '#/cat/' + c + '/brand/' + id : '#/brand/' + id; }
 function summaryById(id) { return S.en.brands.find(b => b.id === id); }
 function mergeTH(th) {
   if (!th) return;
@@ -1170,6 +1182,14 @@ function buildIndex() {
   });
   S.idx = idx;
 }
+function catSearchHits(n) {
+  const out = [];
+  (CATS.search || []).forEach(b => {
+    const hay = (b.name + ' ' + (b.name_th || '') + ' ' + (b.style || '')).toLowerCase();
+    if (hay.indexOf(n) >= 0) out.push(b);
+  });
+  return out.slice(0, 20);
+}
 function searchResults(q) {
   const n = q.trim().toLowerCase();
   if (!n) return `<div class="empty">${esc(u('search.hint'))}</div>`;
@@ -1180,7 +1200,8 @@ function searchResults(q) {
     return { x, rank: rank + (x.type === 'brand' ? 0 : 0.5) };
   }).sort((a, b) => a.rank - b.rank).slice(0, 40).map(h => h.x);
   const stand = Object.keys(DR.idx || {}).map(k => DR.idx[k]).filter(d => !(d.brands || []).length && (d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(n) >= 0).slice(0, 24);
-  if (!hits.length && !stand.length) return `<div class="empty">${esc(u('search.none'))}</div>`;
+  const cats = catSearchHits(n);
+  if (!hits.length && !stand.length && !cats.length) return `<div class="empty">${esc(u('search.none'))}</div>`;
   const brands = hits.filter(h => h.type === 'brand');
   const drinks = hits.filter(h => h.type === 'drink');
   const item = h => `<a class="res-item" href="#/brand/${h.brand.id}">
@@ -1188,7 +1209,12 @@ function searchResults(q) {
       <div><h4>${esc(h.name)}</h4>
       <div class="sub">${h.th ? esc(h.th) : ''}${h.type === 'drink' ? (h.th ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
     </a>`;
-  return `${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
+  const catRows = cats.map(b => `<a class="res-item" href="#/cat/${esc(b.cat)}/brand/${esc(b.id)}">
+      <div><h4>${esc(isTH() ? (b.name_th || b.name) : b.name)}</h4>
+      <div class="sub">${esc(isTH() ? b.name : (b.name_th || ''))}${b.abv ? ' · ' + esc(b.abv) : ''}${b.style ? ' · ' + esc(b.style) : ''}</div></div>
+    </a>`).join('');
+  return `${catRows ? `<div class="res-group"><div class="sec-label">${esc(g2('เหล้าอื่น', 'Other spirits'))} · ${cats.length}</div>${catRows}</div>` : ''}
+    ${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
     ${(drinks.length + stand.length) ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length + stand.length}</div>${drinks.map(item).join('')}${stand.map(h => `<a class="res-item" href="#/drink/${esc(h.id)}"><div><h4>${esc(h.name)}</h4><div class="sub">${esc(baseLabel(baseKeyOf(h)))}${(h.type && baseLabel(baseKeyOf(h)) !== typeLabel(h.type)) ? ' · ' + esc(typeLabel(h.type)) : ''} · ${esc(eraLabel(eraOf(h)))}${h.glass ? ' · ' + esc(h.glass) : ''}</div></div></a>`).join('')}</div>` : ''}`;
 }
 function viewSearch(q) {
@@ -1338,6 +1364,7 @@ async function ensureCats() {
   if (CATS.idx) return CATS.idx;
   const j = await ensureJSON('data/cats/index.json').catch(() => null);
   CATS.idx = j || { categories: [] };
+  try { const sx = await ensureJSON('data/cats/search.json'); CATS.search = (sx && sx.brands) || []; } catch (e) { CATS.search = []; }
   return CATS.idx;
 }
 async function ensureCat(slug) {
@@ -1379,36 +1406,57 @@ async function ensureCatBrand(slug, id) {
   return CATS.full[slug + '/' + id] || base;
 }
 function comingChip() { return `<span class="chip coming">${esc(g2('ข้อมูลกำลังมา', 'coming'))}</span>`; }
+/* a cat bottle carries name (English) and name_th; show Thai first in Thai mode */
+function catName(b) {
+  const en = b.name || b.name_en || b.id;
+  const th = b.name_th || S.th.fields['b.' + b.id + '.name_th'] || '';
+  return { en: en, th: th, show: isTH() ? (th || en) : en, sub: isTH() ? (th ? en : '') : th };
+}
 function catCard(b, slug) {
-  const t = S.th.fields['b.' + b.id + '.name_th'] || '';
+  const n = catName(b);
   return `<a class="card" href="#/cat/${esc(slug)}/brand/${esc(b.id)}">
     ${shelf(b)}
     <div class="body">
-      <h3>${esc(b.name)}</h3>
-      ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
+      <h3>${esc(n.show)}</h3>
+      ${n.sub ? `<div class="th-name">${esc(n.sub)}</div>` : ''}
       <div class="meta"><b>${esc(b.abv || '')}</b>${b.country ? ' · ' + esc(shortCountry(b.country)) : ''}</div>
       <div class="style">${fld('b.' + b.id + '.style_family', b.style_family || b.style_group || '', 'span')}</div>
     </div>
   </a>`;
 }
+function catFams(c) { return (c && c.families && c.families.length) ? c.families : null; }
+function catFam(c, id) { return (catFams(c) || []).find(f => f.id === id) || null; }
 function viewSpirits() {
   const list = catList();
-  const rows = list.map(c => `<a class="card catrow" href="#/cat/${esc(c.id)}">
+  const rows = list.map(c => {
+    const fams = catFams(c);
+    const metaLine = fams
+      ? `${fams.length} ${esc(g2('สาย', 'traditions'))} · ${(c.groups || []).length} ${esc(g2('สไตล์', 'styles'))}`
+      : `${esc(isTH() ? (c.axis_th || '') : (c.axis_en || ''))} · ${(c.groups || []).length} ${esc(g2('กลุ่ม', 'groups'))}`;
+    return `<a class="card catrow" href="#/cat/${esc(c.id)}">
     <div class="body">
       <h3>${esc(isTH() ? (c.name_th || c.name) : c.name)}</h3>
       <div class="th-name">${esc(isTH() ? c.name : (c.name_th || ''))}</div>
-      <div class="meta">${esc(g2(c.axis_th || '', c.axis_en || ''))} · ${(c.groups || []).length} ${esc(g2('กลุ่ม', 'groups'))}</div>
+      <div class="meta">${metaLine}</div>
       <div class="style">${c.brands ? esc(c.brands + ' ' + g2('ขวด', 'bottles')) : comingChip()}</div>
     </div>
-  </a>`).join('');
+  </a>`;
+  }).join('');
   return `<div class="hero">
     <div class="eyebrow">${esc(g2('เหล้าอื่น', 'OTHER SPIRITS'))} · ${list.length}</div>
-    <h1>${esc(g2('เหล้าหกชนิดที่กำลังเพิ่ม', 'Six more spirits'))}</h1>
-    <p>${esc(g2('โอ เดอ วี เวอร์มุธ กราปปา โชจู โซจู และสาเก แต่ละชนิดมีหน้าของตัวเอง แบ่งกลุ่มตามแกนที่สำคัญจริงของมัน และจะค่อย ๆ เติมขวดลงไปเมื่อข้อมูลผ่านการตรวจแล้ว',
-      'Eau de vie, vermouth, grappa, shochu, soju and sake. Each has its own page, grouped by the axis that actually matters for that spirit, and bottles land in as the researched data arrives.'))}</p>
+    <h1>${esc(g2('เหล้าหลายชนิด หนึ่งคลัง', 'Every spirit, one library'))}</h1>
+    <p>${esc(g2('แต่ละชนิดมีหน้าของตัวเอง แบ่งกลุ่มตามแกนที่สำคัญจริงของมัน พร้อมประวัติ การผลิต การชิม ค็อกเทล และคำพูดกับแขก และจะค่อย ๆ เติมขวดลงไปเมื่อข้อมูลผ่านการตรวจแล้ว',
+      'Each spirit has its own page, grouped by the axis that actually matters for it, with history, production, tasting, cocktails and the words for a guest. Bottles land in as the researched data arrives.'))}</p>
   </div>
   <div class="heroacts"><a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a></div>
   <div class="cards">${rows}</div>`;
+}
+function catGroupHead(slug, g, list) {
+  return `<div class="group-head" id="cg-${esc(g.id)}">
+      <h2>${esc(isTH() ? (g.name_th || g.name) : g.name)}</h2>
+      <div class="group-meta"><span class="group-count">${list.length ? list.length + ' ' + esc(g2('ขวด', 'bottles')) : esc(g2('ยังไม่มีข้อมูล', 'no entries yet'))}</span>
+      <a class="group-link" href="#/cat/${esc(slug)}/styles#cs-${esc(g.id)}">${esc(g2('สไตล์', 'styles'))} →</a></div>
+    </div>`;
 }
 function viewCat(slug) {
   const c = catMeta(slug);
@@ -1416,27 +1464,34 @@ function viewCat(slug) {
   if (!c) return `<div class="empty">—</div>`;
   const brands = d.brands || [];
   const groups = c.groups || [];
-  const blocks = groups.map(g => {
+  const fams = catFams(c);
+  const shelf = g => {
     const list = brands.filter(b => b.style_key === g.id || b.style_group === g.id);
-    const head = `<div class="group-head" id="cg-${esc(g.id)}">
-      <h2>${esc(isTH() ? (g.name_th || g.name) : g.name)}</h2>
-      <div class="group-meta"><span class="group-count">${list.length ? list.length + ' ' + esc(g2('ขวด', 'bottles')) : esc(g2('ยังไม่มีข้อมูล', 'no entries yet'))}</span>
-      <a class="group-link" href="#/cat/${esc(slug)}/styles">${esc(g2('สไตล์', 'styles'))} →</a></div>
-    </div>`;
-    if (!list.length) return head + `<div class="empty">${esc(g2('ช่องนี้ว่างอยู่ — ข้อมูลกำลังจัดทำ', 'This shelf is empty for now — the data is being prepared'))}</div>`;
-    return head + `<div class="cards">${list.map(b => catCard(b, slug)).join('')}</div>`;
-  }).join('');
+    return catGroupHead(slug, g, list) + (list.length
+      ? `<div class="cards">${list.map(b => catCard(b, slug)).join('')}</div>`
+      : `<div class="empty">${esc(g2('ช่องนี้ว่างอยู่ — ข้อมูลกำลังจัดทำ', 'This shelf is empty for now — the data is being prepared'))}</div>`);
+  };
+  const blocks = fams
+    ? fams.map(f => `<div class="group-head famhead" id="cf-${esc(f.id)}">
+        <h2>${esc(isTH() ? (f.name_th || f.name) : f.name)}</h2>
+        <div class="group-meta"><span class="group-count">${(brands.filter(b => b.family === f.id) || []).length} ${esc(g2('ขวด', 'bottles'))}</span>
+        <a class="group-link" href="#/cat/${esc(slug)}/styles">${esc(g2('อ่านสายนี้', 'this tradition'))} →</a></div>
+      </div>` + groups.filter(g => g.family === f.id).map(shelf).join('')).join('')
+    : groups.map(shelf).join('');
   return `<div class="hero">
     <div class="eyebrow">${esc((c.name || '').toUpperCase())} · ${esc(g2('คลังความรู้', 'KNOWLEDGE'))}</div>
     <h1>${esc(isTH() ? (c.name_th || c.name) : c.name)}</h1>
-    <p>${esc((d.styles || {}).intro || g2('ส่วนนี้กำลังจัดทำ: โครงสร้างพร้อมแล้ว และจะแสดงข้อมูลทันทีที่ผ่านการตรวจ', 'This section is being prepared. The structure is ready and fills in as verified data arrives.'))}</p>
+    <p>${esc(isTH() ? ((d.styles || {}).intro_th || (d.styles || {}).intro || '') : ((d.styles || {}).intro || ''))}</p>
     <div class="stats">
       <div class="stat"><b>${brands.length}</b><span>${esc(g2('แบรนด์', 'brands'))}</span></div>
-      <div class="stat"><b>${groups.length}</b><span>${esc(g2('กลุ่ม', 'groups'))}</span></div>
+      <div class="stat"><b>${fams ? fams.length : groups.length}</b><span>${esc(g2(fams ? 'สาย' : 'กลุ่ม', fams ? 'traditions' : 'groups'))}</span></div>
       <div class="stat"><b>${((d.styles || {}).groups || []).length}</b><span>${esc(g2('สไตล์', 'styles'))}</span></div>
     </div>
   </div>
-  <div class="heroacts"><a class="chip gold" href="#/cat/${esc(slug)}/styles">${esc(g2('อ่านสไตล์และการผลิต', 'Styles and production'))} →</a></div>
+  <div class="heroacts">
+    <a class="chip gold" href="#/cat/${esc(slug)}/styles">${esc(g2('อ่านสไตล์และการผลิต', 'Styles and production'))} →</a>
+    ${d.comparison ? `<a class="chip gold" href="#/cat/${esc(slug)}/compare">${esc(g2('ตารางเทียบทุกขวด', 'Compare every bottle'))} →</a>` : ''}
+  </div>
   ${blocks}`;
 }
 function viewCatStyles(slug) {
@@ -1444,34 +1499,109 @@ function viewCatStyles(slug) {
   const d = CATS.files[slug] || {};
   if (!c) return `<div class="empty">—</div>`;
   const st = d.styles || {};
-  const legal = st.legal_key || {};
-  const legalRows = Object.keys(legal).map(k => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(legal[k]))}</div></div>`).join('');
+  const fams = catFams(c);
   const groups = (st.groups && st.groups.length) ? st.groups : (c.groups || []).map(g => ({ id: g.id, name: (isTH() ? (g.name_th || g.name) : g.name) }));
-  const body = groups.map(g => {
-    const full = g.what_it_is || g.legal_position || g.drink_consequence;
-    return `<section class="sec" id="cs-${esc(g.id)}">
-      <div class="sec-head"><span class="sec-label">${esc(g2('สไตล์', 'STYLE'))}</span><h2>${esc(isTH() ? (g.name_th || g.name) : (g.name_en || g.name))}</h2></div>
-      ${full ? `${g.what_it_is ? `<p class="f">${esc(g.what_it_is)}</p>` : ''}
-        ${g.legal_position ? `<div class="kv"><div class="k">${esc(g2('กฎหมาย', 'Legal'))}</div><div class="v">${esc(g.legal_position)}</div></div>` : ''}
-        ${g.drink_consequence ? `<div class="kv"><div class="k">${esc(g2('ผลในแก้ว', 'In the glass'))}</div><div class="v">${esc(g.drink_consequence)}</div></div>` : ''}`
-      : `<p class="f">${esc(g2('หน้านี้จะอธิบายความต่างด้านกฎหมายและการผลิตของสไตล์นี้ก่อน แล้วจึงพูดถึงรส — ข้อมูลกำลังจัดทำ', 'This page will explain the legal and production difference for this style before flavour. The data is being prepared.'))}</p>${comingChip()}`}
-      <a class="chip" href="#/cat/${esc(slug)}">${esc(g2('ดูขวดในกลุ่มนี้', 'Bottles in this group'))} →</a>
-    </section>`;
-  }).join('');
-  const subs = (c.subgroups || []);
+  const legalRows = (fam) => {
+    const lk = fam ? (fam.legal_key || {}) : (st.legal_key || {});
+    const lkth = (fam && fam.legal_key_th) || {};
+    return Object.keys(lk).map(k => `<div class="kv"><div class="k">${esc(k.replace(/_/g, ' '))}</div><div class="v">${biText(lkth[k], lk[k])}</div></div>`).join('');
+  };
+  const claimList = (arr, arrth, cls) => (arr || []).length
+    ? `<ul class="${cls}">${arr.map((x, i) => `<li>${biText((arrth || [])[i], x)}</li>`).join('')}</ul>` : '';
+  const famBlocks = fams ? fams.map(f => `<section class="sec" id="cfam-${esc(f.id)}">
+      <div class="sec-head"><span class="sec-label">TRADITION</span><h2>${esc(isTH() ? (f.name_th || f.name) : f.name)}</h2></div>
+      ${biText(f.intro_th, f.intro, 'f')}
+      ${f.how_to_use_this ? `<div class="kv"><div class="k">${esc(g2('วิธีใช้หน้านี้', 'How to use this'))}</div><div class="v">${biText(f.how_to_use_this_th, f.how_to_use_this)}</div></div>` : ''}
+      ${Object.keys(f.legal_key || {}).length ? `<div class="subsec-label">${esc(g2('กฎหมายก่อน', 'The law first'))}</div>${legalRows(f)}` : ''}
+      ${(f.claims_meaning || []).length ? `<div class="subsec-label">${esc(g2('คำบนฉลากที่มีความหมาย', 'Label words that mean something'))}</div>${claimList(f.claims_meaning, f.claims_meaning_th, 'clean ok')}` : ''}
+      ${(f.claims_nothing || []).length ? `<div class="subsec-label">${esc(g2('คำบนฉลากที่ไม่มีความหมาย', 'Label words that mean nothing'))}</div>${claimList(f.claims_nothing, f.claims_nothing_th, 'clean avoid')}` : ''}
+      ${f.legal_note ? `<div class="bar-note">${biText(f.legal_note_th, f.legal_note)}</div>` : ''}
+    </section>`).join('') : '';
+  const body = groups.map(g => `<section class="sec" id="cs-${esc(g.id)}">
+      <div class="sec-head"><span class="sec-label">${esc(g.family ? g.family.toUpperCase() : 'STYLE')}</span><h2>${esc(isTH() ? (g.name_th || g.name) : g.name)}</h2></div>
+      ${g.what_it_is ? biText(g.what_it_is_th, g.what_it_is, 'f') : ''}
+      ${g.law ? `<div class="kv"><div class="k">${esc(g2('กฎหมาย', 'Legal'))}</div><div class="v">${biText(g.law_th, g.law)}</div></div>` : ''}
+      ${g.mechanism ? `<div class="kv"><div class="k">${esc(g2('กลไกที่ทำให้เกิดสไตล์', 'Mechanism'))}</div><div class="v">${biText(g.mechanism_th, g.mechanism)}</div></div>` : ''}
+      ${g.drink_consequence ? `<div class="kv"><div class="k">${esc(g2('ผลในแก้ว', 'In the glass'))}</div><div class="v">${biText(g.drink_consequence_th, g.drink_consequence)}</div></div>` : ''}
+      ${g.tell_in_the_glass ? `<div class="kv"><div class="k">${esc(g2('สังเกตในแก้ว', 'What to look for'))}</div><div class="v">${biText(g.tell_in_the_glass_th, g.tell_in_the_glass)}</div></div>` : ''}
+      <a class="chip" href="#/cat/${esc(slug)}#cg-${esc(g.id)}">${esc(g2('ดูขวดในกลุ่มนี้', 'Bottles in this group'))} →</a>
+    </section>`).join('');
   return `<div class="hero" style="padding:22px 0 6px">
     <div class="eyebrow">STYLES · ${groups.length}</div>
     <h1 style="font-size:30px">${esc(isTH() ? (c.name_th || c.name) : c.name)} · ${esc(g2('สไตล์', 'styles'))}</h1>
-    <p>${esc(st.intro || g2('แกนที่ใช้แบ่ง: ' + (c.axis_th || '') + ' — คำอธิบายด้านกฎหมายและการผลิตจะลงที่นี่ก่อนเรื่องรส', 'Grouping axis: ' + (c.axis_en || '') + '. The legal and production explanation lands here before flavour.'))}</p>
+    <p>${esc(isTH() ? (st.intro_th || st.intro || '') : (st.intro || ''))}</p>
   </div>
-  ${legalRows ? `<section class="sec" id="s-catlegal"><div class="sec-head"><span class="sec-label">${esc(g2('กฎหมายก่อน', 'THE LAW FIRST'))}</span><h2>${esc(g2('กฎและคำจำกัดความ', 'Rules and definitions'))}</h2></div>${legalRows}</section>` : ''}
-  ${subs.length ? `<div class="chips">${subs.map(s => `<span class="chip">${esc(isTH() ? (s.name_th || s.name) : s.name)}</span>`).join('')}</div>` : ''}
+  ${fams ? famBlocks : (Object.keys(st.legal_key || {}).length ? `<section class="sec"><div class="sec-head"><span class="sec-label">${esc(g2('กฎหมายก่อน', 'THE LAW FIRST'))}</span><h2>${esc(g2('กฎและคำจำกัดความ', 'Rules and definitions'))}</h2></div>${legalRows(null)}</section>` : '')}
   ${body || `<div class="empty">${esc(g2('ยังไม่มีข้อมูล', 'No entries yet'))}</div>`}`;
+}
+const SPEC_ROWS = [
+  ['type', 'ชนิดตามฉลาก', 'Label type'], ['age_statement', 'อายุบนฉลาก', 'Age statement'],
+  ['mash_bill', 'สูตรข้าวโพด/เมล็ด', 'Mash bill'], ['casks', 'ถังที่ใช้', 'Casks'],
+  ['new_charred_oak', 'ถังใหม่เผา', 'New charred oak'], ['filtration', 'การกรอง', 'Filtration'],
+  ['chill_filtration', 'chill filtration', 'Chill filtration'], ['colouring', 'การเติมสี', 'Colouring'],
+  ['peat', 'พีท', 'Peat'], ['bottling_strength', 'ดีกรีบรรจุ', 'Bottling strength']
+];
+function catBrandHero(slug, c, b) {
+  const n = catName(b);
+  const fam = catFam(c, b.family);
+  return `<div class="crumbs"><a href="#/cat/${esc(slug)}">← ${esc(u('common.back'))}</a></div>
+  <div class="brand-hero">
+    ${shelf(b, true)}
+    <div>
+      <h1>${esc(n.show)}</h1>
+      ${n.sub ? `<div class="th-name">${esc(n.sub)}</div>` : ''}
+      <div class="chips">
+        <span class="chip gold">${esc(b.abv || '')}</span>
+        ${b.country ? `<span class="chip">${esc(shortCountry(b.country))}</span>` : ''}
+        ${fam ? `<span class="chip">${esc(isTH() ? (fam.name_th || fam.name) : fam.name)}</span>` : ''}
+        <span class="chip">${fld('b.' + b.id + '.style_family', b.style_family || '', 'span', '')}</span>
+      </div>
+      ${b.abv_note ? `<div class="bar-note" style="margin-top:8px">${fld('b.' + b.id + '.abv_note', b.abv_note, 'span')}</div>` : ''}
+      ${b.japan_compliance ? `<div class="bar-note" style="margin-top:8px"><span class="chip ${b.japan_compliance.status === 'compliant' ? 'gold' : 'warn'}">${esc(isTH() ? b.japan_compliance.label_th : b.japan_compliance.label_en)}</span> ${biText(b.japan_compliance.note_th, b.japan_compliance.note_en)}</div>` : ''}
+    </div>
+  </div>
+  <div class="jump">
+    <button type="button" data-jump="s-script">${esc(u('brand.guest'))}</button>
+    <button type="button" data-jump="s-intensity">${esc(u('brand.intensity'))}</button>
+    <button type="button" data-jump="s-tasting">${esc(u('brand.tasting'))}</button>
+    <button type="button" data-jump="s-production">${esc(u('brand.production'))}</button>
+    <button type="button" data-jump="s-history">${esc(u('brand.history'))}</button>
+    <button type="button" data-jump="s-rivals">${esc(u('brand.rivals'))}</button>
+    <button type="button" data-jump="s-cocktails">${esc(u('brand.cocktails'))}</button>
+    <button type="button" data-jump="s-selection">${esc(u('brand.selection'))}</button>
+  </div>`;
+}
+function catSpec(b) {
+  const sp = b.whisky_spec || b.whiskey_spec || null;
+  if (!sp) return '';
+  const rows = SPEC_ROWS.filter(([k]) => sp[k]).map(([k, th, en]) => `<div class="kv"><div class="k">${esc(g2(th, en))}</div><div class="v">${esc(String(sp[k]))}</div></div>`).join('');
+  return `<div class="subsec-label">${esc(g2('ข้อเท็จจริงบนฉลาก', 'What the label states'))}</div>${rows}`;
 }
 function viewCatBrand(slug, id) {
   const c = catMeta(slug);
   const b = CATS.full[slug + '/' + id] || (((CATS.files[slug] || {}).brands) || []).find(x => x.id === id);
   if (!b || !c) return `<div class="empty">—</div>`;
+  const deep = b.tasting || b.intensity_scores || b.history || b.all_expressions || b.cocktails;
+  if (deep) {
+    const deepNote = `<div class="bar-note" style="margin:10px 0 0">${esc(g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แสดงเป็นภาษาอังกฤษตามต้นฉบับ',
+      'The deep notes on this page (history, distillation, tasting) are the English source text.'))}</div>`;
+    return catBrandHero(slug, c, b) + deepNote
+      + sec('script', 'SCRIPT', 'brand.guest', brandScript(b))
+      + (b.intensity_scores ? brandIntensity(b) : '')
+      + brandTasting(b)
+      + (b.production || b.distillation_detail || b.fermentation_and_cask
+        ? brandProduction(Object.assign({}, b, { production: Object.assign({}, b.production, {}) })) : '')
+      + catSpec(b)
+      + (b.history ? brandHistory(b) : '')
+      + ((b.category_comparison || []).length ? brandRivals(b) : '')
+      + ((b.all_expressions || []).length ? brandExpressions(b) : '')
+      + ((b.cocktails || []).length ? brandCocktails(b) : '')
+      + ((b.must_know_recipes || []).length ? brandRecipes(b) : '')
+      + (b.food_pairing || b.pairings ? brandPairing(b) : '')
+      + ((b.label_glossary || []).length ? brandGlossary(b) : '')
+      + (b.selection_guide ? brandSelection(b) : '')
+      + brandExtras(b);
+  }
   const pr = b.production || {};
   const t = b.tasting || {};
   const use = b.bartender_use || {};
@@ -1480,21 +1610,60 @@ function viewCatBrand(slug, id) {
   return `<div class="brandhead">${shelf(b, true)}
     <div>
       <div class="eyebrow">${esc(b.style_family || b.style_group || c.name || '')}</div>
-      <h1>${esc(b.name)}</h1>
+      <h1>${esc(catName(b).show)}</h1>
       <div class="tags"><span class="chip gold">${esc(b.abv || '')}</span>${b.country ? `<span class="chip">${esc(shortCountry(b.country))}</span>` : ''}</div>
     </div></div>
   ${secBlock(g2('การผลิต', 'PRODUCTION'), kvrow(g2('วัตถุดิบ', 'Raw material'), pr.raw_material || b.raw_material) + kvrow(g2('วิธี', 'Method'), pr.method) + kvrow(g2('จุดที่ทำให้ต่าง', 'What sets it apart'), pr.defining_step))}
   ${secBlock(g2('การชิม', 'TASTING'), kvrow(g2('กลิ่น', 'Nose'), t.nose) + kvrow(g2('รส', 'Palate'), t.palate) + kvrow(g2('ท้าย', 'Finish'), t.finish))}
   ${secBlock(g2('วิธีใช้', 'HOW TO USE'), kvrow(g2('บทบาท', 'Role'), use.role) + ((use.classic_drinks || []).length ? `<div class="chips">${use.classic_drinks.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : '') + kvrow(g2('ในไทย', 'In Thailand'), use.thai_bar_note))}
   ${(b.cocktails || []).length ? secBlock('COCKTAILS', b.cocktails.map(x => `<div class="kv"><div class="k">${drinkLink(x.name, 'dl')}</div><div class="v">${esc(x.ratio || '')}</div></div>`).join('')) : ''}
-  ${(b.sources || []).length ? secBlock(g2('ที่มา', 'SOURCES'), `<div class="src-list">${b.sources.map(x => `<div><a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a></div>`).join('')}</div>`) : ''}`;
+  ${(b.sources || []).length ? secBlock(g2('ที่มา', 'SOURCES'), `<div class="src-list">${b.sources.map(x => `<div><a href="${esc(x.url || x)}" target="_blank" rel="noopener">${esc(x.url || x)}</a></div>`).join('')}</div>`) : ''}`;
 }
-
+function viewCatCompare(slug) {
+  const c = catMeta(slug);
+  const d = CATS.files[slug] || {};
+  const cmp = d.comparison;
+  if (!c || !cmp) return `<div class="empty">—</div>`;
+  const fams = catFams(c);
+  const keys = fams ? fams.map(f => f.id).filter(k => cmp[k]) : Object.keys(cmp);
+  const colLabel = (t, k) => (t.columns_th && t.columns_th[k]) || u('compare.col.' + k) !== 'compare.col.' + k ? u('compare.col.' + k) : k.replace(/_/g, ' ');
+  const blocks = keys.map(k => {
+    const t = cmp[k];
+    const fam = fams ? catFam(c, k) : null;
+    const rows = t.rows.map(r => {
+      const label = r[t.columns[0]] || '';
+      const brand = (d.brands || []).find(b => b.name === label);
+      const cells = t.columns.map((col, ci) => {
+        const v = r[col];
+        if (ci === 0) return `<th scope="row">${brand ? `<a href="#/cat/${esc(slug)}/brand/${esc(brand.id)}">${esc(label)}</a>` : esc(label)}</th>`;
+        if (typeof v === 'number') {
+          const dots = [1, 2, 3, 4, 5].map(n => `<i class="${n <= v ? 'on' + (v >= 4 ? ' hi' : '') : ''}"></i>`).join('');
+          return `<td class="num"><span class="dots">${dots}</span><b>${v}</b></td>`;
+        }
+        return `<td>${esc(v == null ? '—' : v)}</td>`;
+      }).join('');
+      return `<tr>${cells}</tr>`;
+    }).join('');
+    return `<section class="sec" id="cc-${esc(k)}">
+      <div class="sec-head"><span class="sec-label">COMPARE</span><h2>${esc(fam ? (isTH() ? (fam.name_th || fam.name) : fam.name) : k)}</h2></div>
+      <div class="tablewrap"><table class="cmp"><thead><tr>${t.columns.map(col => `<th>${esc(colLabel(t, col))}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>
+    </section>`;
+  }).join('');
+  return `<div class="hero" style="padding:22px 0 6px">
+    <div class="eyebrow">COMPARE · ${(d.brands || []).length}</div>
+    <h1 style="font-size:30px">${esc(isTH() ? (c.name_th || c.name) : c.name)} · ${esc(g2('ตารางเทียบ', 'side by side'))}</h1>
+    <p>${esc(g2('ทุกขวดในหมวดนี้ เทียบกันบนแกนเดียวกัน ปัดตารางไปข้างเพื่อดูคอลัมน์ที่เหลือ ชื่อขวดจะอยู่กับที่',
+      'Every bottle in the category on the same axes. Swipe the table sideways; the bottle name stays put.'))}</p>
+  </div>
+  ${blocks}`;
+}
 /* ---------------- bottles with no image ---------------- */
 const TYPELABEL = {
   rum: ['รัม', 'Rum'], gin: ['จิน', 'Gin'], thai: ['เหล้าไทย', 'Thai spirits'],
   'eau-de-vie': ['โอ เดอ วี', 'Eau de vie'], vermouth: ['เวอร์มุธ', 'Vermouth'],
-  grappa: ['กราปปา', 'Grappa'], shochu: ['โชจู', 'Shochu'], soju: ['โซจู', 'Soju'], sake: ['สาเก', 'Sake']
+  grappa: ['กราปปา', 'Grappa'], shochu: ['โชจู', 'Shochu'], soju: ['โซจู', 'Soju'], sake: ['สาเก', 'Sake'],
+  whisky: ['วิสกี้', 'Whisky'], whiskey: ['วิสกี้', 'Whiskey'], irish: ['ไอริชวิสกี้', 'Irish whiskey'],
+  scotch: ['สก็อตช์', 'Scotch'], american: ['อเมริกันวิสกี้', 'American whiskey'], japanese: ['ญี่ปุ่นวิสกี้', 'Japanese whisky']
 };
 const THAI_IDS = ['sikaew', 'rueabaingoen', 'chaiyaphum', 'erawan'];
 function bottleHasImage(b) { return !!(IMGX[b.id] || (b.images && b.images.bottle_image_url)); }
@@ -1569,7 +1738,15 @@ async function ensureDrinks() {
       const ex = normExtra(j, f.type);
       Object.keys(ex).forEach(k => {
         if (!DR.idx[k]) DR.idx[k] = ex[k];
-        else DR.idx[k] = Object.assign({}, ex[k], DR.idx[k]);
+        else {
+          const core = DR.idx[k];
+          const merged = Object.assign({}, ex[k], core);
+          merged.brands = (core.brands || []).concat(ex[k].brands || []);
+          merged.n_brands = merged.brands.length;
+          if (!merged.type) merged.type = ex[k].type;
+          DR.idx[k] = merged;
+        }
+        if (ex[k].era_info) DR.era[k] = Object.assign({}, ex[k].era_info, DR.era[k] || {});
       });
     }
   } catch (e) { }
@@ -1737,7 +1914,7 @@ function viewDrink(id) {
   const parts = String(d.ratio || '').split(/,\s*/).filter(Boolean);
   const rows = parts.map(p => `<div class="kv"><div class="k">${esc(ingTH(p.replace(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*/i, '').replace(/^fresh\s+/i, '')))}</div><div class="v"><b>${esc((p.match(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?/i) || [''])[0])}</b></div></div>`).join('');
   const mshort = /shake/i.test(d.method || '') ? g2('เขย่า', 'Shake') : /stir/i.test(d.method || '') ? g2('กวน', 'Stir') : /build/i.test(d.method || '') ? g2('เสิร์ฟในแก้ว', 'Build') : g2('วิธี', 'Method');
-  const brands = (d.brands || []).map(b => `<a class="kv rowlink" href="#/brand/${esc(b.id)}"><div class="k">${esc(b.name)}</div><div class="v" style="font-size:13px">${esc(b.adjustment || '')}</div></a>`).join('');
+  const brands = (d.brands || []).map(b => `<a class="kv rowlink" href="${esc(brandHref(b.id))}"><div class="k">${esc(b.name)}</div><div class="v" style="font-size:13px">${esc(b.adjustment || '')}</div></a>`).join('');
   return `<div class="hero" style="padding:18px 0 4px">
     <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
     <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
@@ -1817,8 +1994,8 @@ async function render() {
     else if (seg0[0] === 'spirits') { await ensureCats(); }
     else if (seg0[0] === 'nophoto') { await ensureGin(); await ensureCats(); for (const c of catList()) { await ensureCat(c.id); } }
     else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
-    else if (seg0[0] === 'drink' || seg0[0] === 'drinks') { await ensureDrinks(); const dd = DR.idx[seg0[1]]; if (dd && dd.type && catMeta(dd.type)) { await ensureCats(); await ensureCat(dd.type); } }
-    else if (seg0[0] === 'search') await ensureDrinks();
+    else if (seg0[0] === 'drink' || seg0[0] === 'drinks') { await ensureDrinks(); const dd = DR.idx[seg0[1]]; await ensureCats(); if (dd && dd.type && catMeta(dd.type)) await ensureCat(dd.type); }
+    else if (seg0[0] === 'search') { await ensureDrinks(); await ensureCats(); }
   } catch (err) { /* view renders with what it has */ }
   if (token !== ROUTE_TOKEN) return;
   renderNow();
@@ -1849,6 +2026,7 @@ function renderNow() {
   else if (seg[0] === 'nophoto') { html = viewNoPhoto(); tab = 'spirits'; }
   else if (seg[0] === 'cat' && seg[1]) {
     if (seg[2] === 'styles') html = viewCatStyles(seg[1]);
+    else if (seg[2] === 'compare') html = viewCatCompare(seg[1]);
     else if (seg[2] === 'brand' && seg[3]) html = viewCatBrand(seg[1], seg[3]);
     else html = viewCat(seg[1]);
     tab = 'spirits';
