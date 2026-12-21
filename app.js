@@ -469,7 +469,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "10i";
+const BUILD = "10j";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -2229,6 +2229,17 @@ async function boot() {
       });
     } catch (e) { }
     try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
+    try {
+      const iw = await ensureJSON('data/img-whisky.json');
+      Object.keys(iw || {}).forEach(id => {
+        const v = iw[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = ((CATS.files || {}).whisky || {}).brands ? CATS.files.whisky.brands.find(x => x.id === id) : null;
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source: v.source || '' });
+      });
+    } catch (e) { }
     try {
       const ib = await ensureJSON('data/img-brands.json');
       Object.keys(ib || {}).forEach(id => {
