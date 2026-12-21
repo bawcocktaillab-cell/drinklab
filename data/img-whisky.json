@@ -1,528 +1,618 @@
 {
- "note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, label to camera, no glassware or scenery. Each entry was looked at before it was added. No entry = no usable image found yet; the app's no-image list picks those up.",
- "chivas-12": {
-  "url": "https://thebottlesbkk.com/cdn/shop/products/Chivas_Regal_12_Years.jpg?v=1769505723",
-  "source": "https://thebottlesbkk.com/products/chivas-regal-12-year-malt-whisky-700-ml",
-  "kind": "shop product page"
- },
- "johnnie-walker-red": {
-  "url": "https://thebottlesbkk.com/cdn/shop/products/Johnnie_Walker_Red_Label.jpg?v=1762494134",
-  "source": "https://thebottlesbkk.com/products/johnnie-walker-red-label-70",
-  "kind": "shop product page"
- },
- "johnnie-walker-black": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/v/211/31953_source_1795377037.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/johnnie-walker-black-label-12-year-old-whisky/",
-  "kind": "shop product page"
- },
- "vat-69": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/31383_source_1758882684.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/vat-69/vat-69-blended-scotch-whisky/",
-  "kind": "shop product page"
- },
- "jameson-original": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/b/501/31144_source_1795600878.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/john-jameson-and-son/jamesons-irish-whiskey/",
-  "kind": "shop product page"
- },
- "jameson-black-barrel": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/50939_source_1790778684.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/john-jameson-and-son/jameson-black-barrel-whisky/",
-  "kind": "shop product page"
- },
- "jack-daniels-old-no7": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/z/339/31286_source_1797502847.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/jack-daniels-tennessee-whiskey/",
-  "kind": "shop product page"
- },
- "famous-grouse": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/c/752/33349_source_1796630446.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/famous-grouse-blended-scotch-whisky/",
-  "kind": "shop product page"
- },
- "wild-turkey-101": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/f/231/31288_source_1797600029.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/wild-turkey-101-whiskey/",
-  "kind": "shop product page"
- },
  "100-pipers": {
-  "url": "https://img.thewhiskyexchange.com/540/blend_1007.jpg",
+  "kind": "shop product page",
   "source": "https://www.thewhiskyexchange.com/p/52044/100-pipers",
-  "kind": "shop product page"
- },
- "makers-mark": {
-  "url": "https://img.thewhiskyexchange.com/540/brbon_mak1.jpg",
-  "source": "https://www.thewhiskyexchange.com/p/1168/makers-mark",
-  "kind": "shop product page"
- },
- "buffalo-trace": {
-  "url": "https://img.thewhiskyexchange.com/540/brbon_buf11.jpg",
-  "source": "https://www.thewhiskyexchange.com/p/15620/buffalo-trace-bourbon",
-  "kind": "shop product page"
- },
- "woodford-reserve": {
-  "url": "https://img.thewhiskyexchange.com/540/brbon_woo3.jpg",
-  "source": "https://www.thewhiskyexchange.com/p/1251/woodford-reserve-distillers-select",
-  "kind": "shop product page"
- },
- "bulleit-bourbon": {
-  "url": "https://img.thewhiskyexchange.com/540/brbon_bul8.jpg",
-  "source": "https://www.thewhiskyexchange.com/p/22222/bulleit-bourbon-whiskey",
-  "kind": "shop product page"
- },
- "ballantines-finest": {
-  "url": "https://img.thewhiskyexchange.com/540/blend_bal5.jpg",
-  "source": "https://www.thewhiskyexchange.com/p/419/ballantines-finest",
-  "kind": "shop product page"
- },
- "bushmills-original": {
-  "url": "https://img.thewhiskyexchange.com/540/irish_bus1.jpg",
-  "source": "https://www.thewhiskyexchange.com/p/2824/bushmills-original",
-  "kind": "shop product page"
- },
- "grants-family-reserve": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/31654_source_1758882673.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/grants/grants-family-reserve-whisky/",
-  "kind": "shop product page"
- },
- "green-spot": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/k/644/44114_source_1797241839.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/spot-whiskey/green-spot-single-pot-still-whiskey/",
-  "kind": "shop product page"
- },
- "powers-gold-label": {
-  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/27625_source_1758883096.jpg?compression=lossy",
-  "source": "https://www.masterofmalt.com/whiskies/powers/powers-gold-label-whiskey/",
-  "kind": "shop product page"
- },
- "hibiki-harmony": {
-  "url": "https://i.pinimg.com/736x/09/c6/8d/09c68d18de6b245f13ab680e21e0a0b8.jpg",
-  "source": "https://uk.pinterest.com/pin/hibiki-japanese-harmony-blended-whisky--486318459781543923/",
-  "kind": "search result page"
- },
- "highland-park-12": {
-  "url": "https://www.wineonline.ca/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/highland-park-12.jpeg",
-  "source": "https://www.wineonline.ca/highland-park-viking-honour-12-year-old-single-malt-scotch-whisky-750ml.html",
-  "kind": "search result page"
- },
- "monkey-shoulder": {
-  "url": "https://maisonmaurice.co.uk/wp-content/uploads/Monkey_Shoulder_Blended_Malt_Scotch_Whisky_70cl.jpg",
-  "source": "https://maisonmaurice.co.uk/shop/monkey-shoulder-bottle/",
-  "kind": "search result page"
- },
- "redbreast-12": {
-  "url": "https://www.whiskyshop.com/media/catalog/product/r/e/redbreast_12yo_ss_1.jpg?width=2500&store=whiskyshop&image-type=image",
-  "source": "https://www.whiskyshop.com/redbreast-12-year-old",
-  "kind": "search result page"
- },
- "talisker-10": {
-  "url": "https://cdn11.bigcommerce.com/s-gabfv2iadd/images/stencil/original/products/14303/16595/31160045_1__50352.1758110907.jpg",
-  "source": "https://catalog.lwc.co.uk/talisker-10-years-old-single-malt-scotch-whisky-20cl/",
-  "kind": "search result page"
- },
- "tullamore-dew": {
-  "url": "https://winerelique.com/34739-large_default/tullamore-dew-irish-whiskey-700ml.jpg",
-  "source": "https://winerelique.com/29358-tullamore-dew-irish-whiskey-700ml.html",
-  "kind": "search result page"
- },
- "ardbeg-uigeadail": {
-  "url": "https://images.squarespace-cdn.com/content/v1/653932c926be691e3d9de457/f3ac7a15-c014-4481-9689-bd1fc3039535/20260123-DSC06987.jpg",
-  "source": "https://www.whiskycenturion.com/blog/ardbeg-uigeadail",
-  "kind": "search result page"
- },
- "bushmills-black-bush": {
-  "url": "https://res.cloudinary.com/tallink-shopping/image/upload/q_auto,f_auto/v1757527600/dutyfree/products/prime/packshots/0_21528_Alcohol_BushmillsBlackBush1L_1.jpg",
-  "source": "https://preorder.tallink.com/en/product/bushmills-black-bush-100-cl-2/",
-  "kind": "search result page"
- },
- "glenmorangie-10": {
-  "url": "https://www.royalbatch.com/upload/products/1/glenmorangie-original-10-years-old_RoyalBatch_c7tolJSEpisr.jpg",
-  "source": "https://www.royalbatch.com/glenmorangie-the-original-10-year-old-highland-single-malt-scotch-whisky",
-  "kind": "search result page"
- },
- "jim-beam-white": {
-  "url": "https://www.cocktailmerchant.co.nz/wp-content/uploads/wp-image-13967950151769.png",
-  "source": "https://www.cocktailmerchant.co.nz/products/jim-beam-white-label-bourbon-1l/",
-  "kind": "search result page"
- },
- "laphroaig-quarter-cask": {
-  "url": "https://liquorlib.com/cdn/shop/files/LaphroaigQuarterCask_3f506497-9afe-490a-8e32-d955139d7007.jpg?v=1696591616&width=1445",
-  "source": "https://liquorlib.com/products/laphroaig-quarter-cask-single-malt-whisky-70cl",
-  "kind": "search result page"
- },
- "chivas-18": {
-  "url": "https://media.nicks.com.au/products/2da15643/chivas-regal-18-year-old-blended-scotch-whisky-1750ml.jpg",
-  "source": "https://www.nicks.com.au/products/chivas-regal-18-year-old-blended-scotch-whisky-1750ml",
-  "kind": "search result page"
- },
- "glen-grant-10": {
-  "url": "https://media.nicks.com.au/products/d0077f1f/xglen-grant-10-no-box.jpg",
-  "source": "https://www.nicks.com.au/products/glen-grant-10-year-old-single-malt-scotch-whisky-700ml",
-  "kind": "search result page"
- },
- "glenmorangie-lasanta": {
-  "url": "https://media.nicks.com.au/products/b916c0f0/glenmorangie-the-lasanta-12-year-old-single-malt-scotch-whisky-700ml-older-43percent-bottling.jpg",
-  "source": "https://www.nicks.com.au/products/glenmorangie-the-lasanta-12-year-old-single-malt-scotch-whisky-700ml-older-43percent-bottling",
-  "kind": "search result page"
- },
- "jim-beam-black": {
-  "url": "https://winerelique.com/75444-large_default/jim-beam-black-extra-aged-bourbon-700ml.jpg",
-  "source": "https://winerelique.com/70626-jim-beam-black-extra-aged-bourbon-700ml.html",
-  "kind": "search result page"
- },
- "laphroaig-10": {
-  "url": "https://cdn.metcash.media/image/upload/w_1500,h_1500,c_pad,b_auto/alm-online/images/578613.jpg",
-  "source": "https://www.cellarbrations.com.au/celebrate-spirits",
-  "kind": "search result page"
- },
- "wild-turkey-rare-breed": {
-  "url": "https://limeliquor.ca/cdn/shop/files/Wild-Turkey-Rare-Breed.webp?v=1766566160&width=1920",
-  "source": "https://limeliquor.ca/products/wild-turkey-rare-breed-kentucky-straight-bourbon-750ml",
-  "kind": "search result page"
- },
- "glenfiddich-15": {
-  "url": "https://www.vinosociety.com.au/cdn/shop/files/15.jpg?v=1743390761&width=990",
-  "source": "https://www.vinosociety.com.au/products/glenfiddich-15-year-old-single-malt-scotch-whisky-700ml",
-  "kind": "search result page"
- },
- "glenlivet-15": {
-  "url": "https://winebros.my/wp-content/uploads/2020/09/glenlivet-15.png",
-  "source": "https://winebros.my/product/glenlivet-french-oak-15-years-700ml/",
-  "kind": "search result page"
- },
- "johnnie-walker-blue": {
-  "url": "https://www.mywineman.com/cdn/shop/files/johnnie-walker-blue-label-scotch-whisky-750ml.jpg?v=1778589508&width=1024",
-  "source": "https://www.mywineman.com/products/johnnie-walker-blue-label-scotch-whisky-750-ml",
-  "kind": "search result page"
- },
- "nikka-from-the-barrel": {
-  "url": "https://botello.sg/wp-content/uploads/2025/08/Nikka-Whisky-from-the-Barrel-500ML.png",
-  "source": "https://botello.sg/product/nikka-whisky-from-the-barrel/",
-  "kind": "search result page"
- },
- "yamazaki-12": {
-  "url": "https://botello.sg/wp-content/uploads/2025/08/Yamazaki-12-Years-Single-Malt-700ML-1748x2048.png",
-  "source": "https://botello.sg/product/yamazaki-12-years-single-malt/",
-  "kind": "search result page"
- },
- "ardbeg-10": {
-  "url": "https://www.clipartkey.com/mpngs/m/86-866717_ardbeg-single-malt-whisky-single-malt-scotch-whisky.png",
-  "source": "https://www.clipartkey.com/view/bToxmm_ardbeg-single-malt-whisky-single-malt-scotch-whisky/",
-  "kind": "search result page"
- },
- "glenfiddich-12": {
-  "url": "https://flaviar.com/cdn/shop/files/assets_2FCatalog_2FBottles_2FGlenfiddich_2FSingle_20Malt_20Scotch_2FGlenfiddich_2012_20Year_20Old_20Single_20Malt_20Scotch_20Whisky_20_28375mL_29_2FGlenfiddich-12-Year-Old-Single-Malt.png?v=1760425691&width=1946",
-  "source": "https://flaviar.com/products/glenfiddich-12-year-old-single-malt-scotch-whisky-375ml-375",
-  "kind": "search result page"
- },
- "glenlivet-12": {
-  "url": "https://thebarrel.au/cdn/shop/files/Glenlivet-12Yo.png?v=1684998954",
-  "source": "https://thebarrel.au/collections/whisky-bourbon?page=3",
-  "kind": "search result page"
- },
- "highland-park-18": {
-  "url": "https://www.garrafeiranacional.com/media/catalog/product/cache/e37fd98e323045f31cb97da19fc50468/2/0/2060614-1.jpg",
-  "source": "https://www.garrafeiranacional.com/en/highland-park-18-anos-garrafa-antiga-redonda.html",
-  "kind": "search result page"
- },
- "johnnie-walker-green": {
-  "url": "https://www.seekpng.com/png/detail/66-669048_johnnie-walker-green-label-blended-whiskey.png",
-  "source": "https://www.seekpng.com/ipng/u2q8r5q8o0r5w7y3_johnnie-walker-green-label-blended-whiskey/",
-  "kind": "search result page"
- },
- "balvenie-doublewood-12": {
-  "url": "https://www.seekpng.com/png/small/310-3106035_balvenie-double-wood.png",
-  "source": "https://www.seekpng.com/ipng/u2w7o0w7w7r5e6e6_balvenie-double-wood/",
-  "kind": "search result page"
- },
- "glendronach-12": {
-  "url": "https://images.squarespace-cdn.com/content/v1/653932c926be691e3d9de457/4328075f-ffd1-48be-9d4e-0bdea2da5bb9/20240426-DSC03268.jpg",
-  "source": "https://www.whiskycenturion.com/blog/glendronach-12",
-  "kind": "search result page"
- },
- "lagavulin-16": {
-  "url": "https://simg.nicepng.com/png/small/820-8201166_lagavulin-16-year-scotch-lagavulin-16.png",
-  "source": "https://www.nicepng.com/ourpic/u2e6i1w7u2i1o0o0_lagavulin-16-years-old-lagavulin-16-with-glasses/",
-  "kind": "search result page"
- },
- "oban-14": {
-  "url": "https://img.buzzfeed.com/buzzfeed-static/static/2024-10/24/3/asset/4aa9142fbeee/sub-buzz-3630-1729739207-1.jpg",
-  "source": "https://www.buzzfeed.com/lcbo/elevate-your-holiday-gifting-with-these-impressive-gifts",
-  "kind": "search result page"
- },
- "springbank-10": {
-  "url": "https://cdn11.bigcommerce.com/s-u9ww3di/images/stencil/640w/products/12725/18610/springbank_10_inPixio__96578.1682277317.png?c=2",
-  "source": "https://www.oldtowntequila.com/springbank-10-year-old-single-malt-whisky-700ml/",
-  "kind": "search result page"
- },
- "teachers-highland-cream": {
-  "url": "https://simg.nicepng.com/png/small/310-3106305_teachers-highland-cream-whisky-teachers-highland-cream-whisky.png",
-  "source": "https://www.nicepng.com/ourpic/u2w7o0w7w7y3e6w7_teachers-highland-cream-whisky-teachers-highland-cream-whisky/",
-  "kind": "search result page"
- },
- "bunnahabhain-12": {
-  "url": "https://www.seekpng.com/png/detail/909-9095633_bunnahabhain-12yr.png",
-  "source": "https://www.seekpng.com/ipng/u2t4o0r5y3t4w7w7_bunnahabhain-12yr/",
-  "kind": "search result page"
- },
- "dewar-12": {
-  "url": "https://d3hz9tll4wdybl.cloudfront.net/wp-content/uploads/sites/5/2025/03/18132422/FY26_Dewars_D12_New_IPX_Optimised_800x1000.png",
-  "source": "http://www.dewars.com/us/en/dewars-whiskies/dewars-12-year-old-whisky/",
-  "kind": "search result page"
- },
- "glenfarclas-105": {
-  "url": "https://shop.parkplazaliquor.com/cdn/shop/files/Glenfarclas_Cask_Strength_105_750ml__78112.1689449424.1280.1280.png?v=1750448257&width=3840",
-  "source": "https://shop.parkplazaliquor.com/products/glenfarclas-cask-strength-105-750ml",
-  "kind": "search result page"
- },
- "something-special": {
-  "url": "https://cartagoonline.com/wp-content/uploads/2023/11/image_2023-11-18_152707724.png",
-  "source": "https://cartagoonline.com/product/something-special-scotch-wisky-075-lts/",
-  "kind": "search result page"
- },
- "gentleman-jack": {
-  "url": "https://www.pngkey.com/png/detail/41-415438_gentleman-jack-rare-tennessee-whiskey-gentleman-jack-price.png",
-  "source": "https://www.pngkey.com/detail/u2q8w7t4q8t4e6y3_gentleman-jack-rare-tennessee-whiskey-gentleman-jack-price/",
-  "kind": "packshot"
- },
- "jack-daniels-single-barrel": {
-  "url": "https://www.seekpng.com/png/full/41-415322_jack-daniels-logo-png.png",
-  "source": "https://www.seekpng.com/idown/u2q8w7t4q8r5t4o0_single-barrel-select-jack-daniels-single-barrel-select/",
-  "kind": "packshot"
- },
- "makers-mark-46": {
-  "url": "https://www.pngitem.com/pimgs/m/364-3645567_makers-mark-46-png-transparent-png-download.png",
-  "source": "https://www.pngitem.com/middle/hiJToTR_makers-mark-46-png-transparent-png-download/",
-  "kind": "packshot"
- },
- "teeling-small-batch": {
-  "url": "https://www.seekpng.com/png/detail/533-5339304_teeling-small-batch-whiskey-70cl-teeling-small-batch.png",
-  "source": "https://www.seekpng.com/ipng/u2r5q8y3q8e6t4q8_teeling-small-batch-whiskey-70cl-teeling-small-batch/",
-  "kind": "packshot"
- },
- "yoichi-10": {
-  "url": "https://www.whiskynotes.be/wp-content/uploads/2024/01/nikka-yoichi-single-malt-10-years-2023.jpg",
-  "source": "https://www.whiskynotes.be/2024/japan-whisky/nikka-yoichi-10-year-old-2023/",
-  "kind": "packshot"
- },
- "angels-envy": {
-  "url": "https://www.seekpng.com/png/detail/890-8902782_angels-envy-kentucky-straight-bourbon-whiskey-angels-envy.png",
-  "source": "https://www.seekpng.com/ipng/u2t4i1u2w7q8e6a9_angels-envy-kentucky-straight-bourbon-whiskey-angels-envy/",
-  "kind": "packshot"
- },
- "eagle-rare-10": {
-  "url": "https://www.htfw.com/media/catalog/product/cache/3a0873ef8506767d420038004121027a/l/p/lp5407_2_1.jpg",
-  "source": "https://www.htfw.com/",
-  "kind": "packshot"
- },
- "four-roses-small-batch": {
-  "url": "https://simg.nicepng.com/png/small/976-9762145_four-roses-small-batch.png",
-  "source": "https://www.nicepng.com/ourpic/u2e6e6a9r5y3e6r5_four-roses-yellow-label-four-roses-small-batch/",
-  "kind": "packshot"
- },
- "weller-special-reserve": {
-  "url": "https://aem.lcbo.com/content/dam/lcbo/products/0/3/6/2/036271.jpg.thumb.1280.1280.jpg",
-  "source": "https://www.lcbo.com/en/w-l-weller-special-reserve-kentucky-straight-bourbon-whiskey-36271",
-  "kind": "packshot"
- },
- "woodford-double-oaked": {
-  "url": "https://www.pngkey.com/png/detail/459-4592636_woodford-reserve-double-oaked-bourbon.png",
-  "source": "https://www.pngkey.com/detail/u2e6u2u2u2u2u2o0_woodford-reserve-double-oaked-bourbon/",
-  "kind": "packshot"
- },
- "akashi-white-oak": {
-  "url": "https://www.ontherocksza.com/cdn/shop/products/akashi-single-malt_1024x1024_eb938f32-2841-4866-9d71-2c48668fb0da.jpg?v=1623317647",
-  "source": "https://www.ontherocksza.com/products/white-oak-akashi-single-malt",
-  "kind": "packshot"
- },
- "hakushu-12": {
-  "url": "https://www.mensjournal.com/.image/w_3840,q_auto:good,c_limit/MjExNjA0OTIyNzk2NDE5MDQ4/hakushu-single-malt.png",
-  "source": "https://www.mensjournal.com/drink/yamazaki-12-japanese-whisky-review",
-  "kind": "packshot"
- },
- "hakushu-distillers-reserve": {
-  "url": "https://www.distillersdirect.com/cdn/shop/files/Print_Commercial_flat_large-HakushuDistillersReserveFrontBottle.jpg?v=1694772360",
-  "source": "https://www.distillersdirect.com/products/suntory-hakushu-distillers-reserve-70cl",
-  "kind": "packshot"
- },
- "hibiki-21": {
-  "url": "https://www.distillersdirect.com/cdn/shop/files/Print_Commercial_flat_large-HIB-21YO-BOTTLE-SHOT-FRONT-WHITE-BGROUND-70CL-RGB.jpg?v=1692795988",
-  "source": "https://www.distillersdirect.com/products/hibiki-21-year-old-whisky-70cl",
-  "kind": "packshot"
- },
- "miyagikyo-single-malt": {
-  "url": "https://www.wine.com/product/images/w_767,c_fit,q_auto:good,fl_progressive/ztenrj6fmd3jf8bcbt1d.jpg",
-  "source": "https://www.wine.com/product/nikka-miyagikyo-single-malt-japanese-whisky/527377",
-  "kind": "packshot"
- },
- "nikka-coffey-malt": {
-  "url": "https://www.wine.com/product/images/w_767,c_fit,q_auto:good,fl_progressive/pajximdooijswutacjax.jpg",
-  "source": "https://www.wine.com/product/nikka-coffey-malt-japanese-whisky/527370",
-  "kind": "packshot"
- },
- "yoichi-single-malt": {
-  "url": "https://www.mensjournal.com/.image/t_share/MjExNjA0OTIyNzk2NDE4NTk1/yoichi-single-malt.png",
-  "source": "https://www.mensjournal.com/drink/yamazaki-12-japanese-whisky-review",
-  "kind": "packshot"
- },
- "knob-creek-9": {
-  "url": "https://www.mensjournal.com/.image/t_share/MjE0NDMwOTY3MjUzNzA2NTMy/knob-creek.png",
-  "source": "https://www.mensjournal.com/drink/knob-creek-bourbon-review",
-  "kind": "packshot"
- },
- "old-grand-dad-bonded": {
-  "url": "https://www.nicepng.com/png/full/155-1553675_old-grand-dad-bourbon-old-grand-dad-100.png",
-  "source": "https://www.nicepng.com/maxp/u2q8o0u2e6a9a9w7/",
-  "kind": "packshot"
- },
- "evan-williams-bib": {
-  "url": "https://whic-sw-prod.b-cdn.net/media/8d/5b/13/1687827194/dd45567db03544d5e2e6786fa908859d.jpg?width=3000",
-  "source": "https://whic.fr/evan-williams-bottled-in-bond-100-proof.html",
-  "kind": "packshot"
- },
- "four-roses-single-barrel": {
-  "url": "https://www.pngitem.com/pimgs/m/391-3911709_four-roses-single-barrel-four-roses-single-barrel.png",
-  "source": "https://www.pngitem.com/middle/hTRbhoi_four-roses-single-barrel-four-roses-single-barrel/",
-  "kind": "packshot"
- },
- "elijah-craig-small-batch": {
-  "url": "https://unwindbottleshop.com/cdn/shop/files/ElijahCraigBourbon.png?v=1752215949",
-  "source": "https://unwindbottleshop.com/products/elijah-craig-bourbon-1-75l",
-  "kind": "packshot"
- },
- "blantons-original": {
-  "url": "https://i.pinimg.com/originals/fc/bb/68/fcbb685ca138f836b1af34be6a9221b5.png",
-  "source": "https://www.pinterest.com/pin/blantons-original-single-barrel-bourbon-whiskey--438889926199920249/",
-  "kind": "packshot"
- },
- "mellow-corn": {
-  "url": "https://whiskeyd.com/cdn/shop/products/MellowCornBib100-v2.png?v=1704811019&width=900",
-  "source": "https://whiskeyd.com/products/mellow-corn-bib-100",
-  "kind": "packshot"
- },
- "rittenhouse-bib": {
-  "url": "https://curiada.com/cdn/shop/products/RittenhouseRyeTransp_1024x1024.png?v=1628102225",
-  "source": "https://curiada.com/products/rittenhouse-straight-rye-whisky",
-  "kind": "packshot"
- },
- "sazerac-rye": {
-  "url": "https://whiskeybaronbottleshop.com/cdn/shop/products/image_8b2e45c1-e883-40bd-b60b-9137b2c02ca6.jpg?v=1701598273",
-  "source": "https://whiskeybaronbottleshop.com/products/sazerac-rye",
-  "kind": "packshot"
- },
- "connemara-peated": {
-  "url": "https://www.vinello.eu/media/image/06/01/1b/peated-irish-single-malt-in-gp-connemara_800x800.png",
-  "source": "https://www.vinello.eu/peated-irish-single-malt-in-gp-connemara",
-  "kind": "packshot"
- },
- "yellow-spot": {
-  "url": "https://assets.liquidcommerce.co/catalog/img/cf08548e-8c52-4ee2-92ba-7486ca5ac03b.png",
-  "source": "https://www.reservebar.com/products/yellow-spot-12-year-old-irish-whiskey/GROUPING-162494",
-  "kind": "packshot"
- },
- "johnnie-walker-double-black": {
-  "url": "http://redwinefunes.com/wp-content/uploads/2025/06/Johnnie-Walker-Double-Black-Frente.png",
-  "source": "https://redwinefunes.com/producto/johnnie-walker-double-black/",
-  "kind": "packshot"
- },
- "springbank-12-cask-strength": {
-  "url": "https://whiskygallery.com.my/cdn/shop/files/Untitleddesign-2025-05-10T102130.912.png?v=1746843704&width=1946",
-  "source": "https://whiskygallery.com.my/products/springbank-12-year-old-cask-strength-2024",
-  "kind": "packshot"
- },
- "glen-scotia-15": {
-  "url": "https://dataspiritory.b-cdn.net/assets/images/skus/whisky/glen-scotia-15-years-old-rich-and-smooth.webp",
-  "source": "https://spiritory.com/glen-scotia-15-years-old-rich-and-smooth",
-  "kind": "packshot"
- },
- "kilkerran-12": {
-  "url": "https://whiskylibraryshop.co.za/cdn/shop/files/kilkerran-12yo-bottle-2025.png?v=1762603941&width=1445",
-  "source": "https://whiskylibraryshop.co.za/products/kilkerran-12-year-old-2025-single-malt-scotch-whisky",
-  "kind": "packshot"
- },
- "dalmore-12": {
-  "url": "https://ww1.valuecellars.com.au/files/2016/08/5010196111010.png",
-  "source": "https://valuecellars.com.au/shop/spirits/whisky/dalmore-12-year-old-scotch-whisky/",
-  "kind": "packshot"
- },
- "dalwhinnie-15": {
-  "url": "https://lsbqojmlgmngdusviqiy.supabase.co/storage/v1/object/public/bottle-images/dalwhinnie-15-year-old.png",
-  "source": "https://reviews.schoolofwineandspirits.com/reviews/scotch-whisky/dalwhinnie-15-year-old",
-  "kind": "packshot"
- },
- "clynelish-14": {
-  "url": "https://sf.flatiron-wines.com/cdn/shop/products/Bottle-of-Clynelish-14-Years-Old-Coastal-Highland-Single-Malt-Scotch-Whisky-Spirits-Flatiron-SF.png?v=1681769487&width=1500",
-  "source": "https://sf.flatiron-wines.com/products/clynelish-14-year-single-malt",
-  "kind": "packshot"
- },
- "talisker-18": {
-  "url": "https://kentstreetcellars.com.au/cdn/shop/files/17_06_22_gb_mal_3521_talisker18_bottle_old_jd_bd392cc71f_1000x1000.png?v=1699563529",
-  "source": "https://kentstreetcellars.com.au/products/talisker-18-year-old-single-malt-scotch-whisky-700ml",
-  "kind": "packshot"
- },
- "jura-10": {
-  "url": "https://www.twomoreglasses.com/cdn/shop/products/102839_isle_of_jura_10_years_old_07_40.jpg?v=1698771963&width=1946",
-  "source": "https://www.twomoreglasses.com/products/isle-of-jura-10-year-old-40-1x100cl",
-  "kind": "packshot"
- },
- "arran-10": {
-  "url": "https://normanbyfinewines.co.nz/cdn/shop/files/arran10.png?v=1744780019&width=1946",
-  "source": "https://normanbyfinewines.co.nz/products/arran-10-years-old-single-malt-700ml",
-  "kind": "packshot"
- },
- "bowmore-12": {
-  "url": "https://www.whiskery.com.my/cdn/shop/products/Bowmore12.png?v=1691432376&width=1946",
-  "source": "https://www.whiskery.com.my/products/bowmore-12",
-  "kind": "packshot"
- },
- "caol-ila-12": {
-  "url": "https://bottleofitaly.com/cdn/shop/products/Whisky-Caol-Ila-12-Years-Old-70-cl-bottle-of-italy.jpg?v=1662562971",
-  "source": "https://bottleofitaly.com/products/whisky-caol-ila-12-years-old-70cl",
-  "kind": "packshot"
- },
- "bruichladdich-classic-laddie": {
-  "url": "https://www.cedc.com/wp-content/uploads/2023/04/bruichladdich-the-classic-laddie.png",
-  "source": "https://www.cedc.com/en/product/bruichladdich-the-classic-laddie/",
-  "kind": "packshot"
- },
- "port-charlotte-scottish-barley": {
-  "url": "https://cdn.caskers.com/catalog/product/cache/ce56bc73870585a38310c58e499d2fd4/p/o/port-scottish02.jpg",
-  "source": "https://www.caskers.com/bruichladdich-port-charlotte-scottish-barley-heavily-peated-single-malt-scotch-whisky/",
-  "kind": "packshot"
- },
- "auchentoshan-12": {
-  "url": "https://www.omycellar.com/cdn/shop/files/Auchentoshan12YearOldWhisky.png?v=1760338878&width=1445",
-  "source": "https://www.omycellar.com/products/auchentoshan-12-year-old-whisky",
-  "kind": "packshot"
- },
- "glenkinchie-12": {
-  "url": "https://www.oakcava.gr/wp-content/uploads/2022/03/GLENKINCHIE-12.png",
-  "source": "https://www.oakcava.gr/product/glenkinchie-12-year-old-07lt/",
-  "kind": "packshot"
- },
- "auchentoshan-three-wood": {
-  "url": "https://dialabottle.com/wp-content/uploads/2024/08/720532.jpg",
-  "source": "https://dialabottle.com/shop/spirits/whisky/scotch-whisky/lowland-single-malt-scotch-whisky/auchentoshan-three-wood-lowland-single-malt-scotch-whisky-750-ml-bottle/",
-  "kind": "packshot"
- },
- "macallan-12-double-cask": {
-  "url": "https://www.totalwine.com/dynamic/x1000,sq/media/sys_master/twmmedia/hce/h62/17169392074782.png",
-  "source": "https://www.totalwine.com/spirits/scotch/single-malt/macallan-12-yr-double-cask-single-malt-scotch/p/170925750",
-  "kind": "packshot"
- },
- "macallan-12-sherry-oak": {
-  "url": "https://unwindbottleshop.com/cdn/shop/files/MacallanScotchWhiskey12YearSherryOakCask750ml.png?v=1764643689&width=1946",
-  "source": "https://unwindbottleshop.com/products/macallan-scotch-whiskey-12yr-sherry-oak-cask-750ml",
-  "kind": "packshot"
+  "url": "https://img.thewhiskyexchange.com/540/blend_1007.jpg"
  },
  "aberlour-abunadh": {
-  "url": "https://www.pngitem.com/pimgs/m/41-417375_bottle-sealing-wax-aberlour-a-bunadh-64-hd.png",
+  "kind": "packshot",
   "source": "https://www.pngitem.com/middle/TRxxmR_bottle-sealing-wax-aberlour-a-bunadh-64-hd/",
-  "kind": "packshot"
+  "url": "https://www.pngitem.com/pimgs/m/41-417375_bottle-sealing-wax-aberlour-a-bunadh-64-hd.png"
+ },
+ "akashi-white-oak": {
+  "kind": "packshot",
+  "source": "https://www.ontherocksza.com/products/white-oak-akashi-single-malt",
+  "url": "https://www.ontherocksza.com/cdn/shop/products/akashi-single-malt_1024x1024_eb938f32-2841-4866-9d71-2c48668fb0da.jpg?v=1623317647"
+ },
+ "angels-envy": {
+  "kind": "packshot",
+  "source": "https://www.seekpng.com/ipng/u2t4i1u2w7q8e6a9_angels-envy-kentucky-straight-bourbon-whiskey-angels-envy/",
+  "url": "https://www.seekpng.com/png/detail/890-8902782_angels-envy-kentucky-straight-bourbon-whiskey-angels-envy.png"
+ },
+ "ardbeg-10": {
+  "kind": "search result page",
+  "source": "https://www.clipartkey.com/view/bToxmm_ardbeg-single-malt-whisky-single-malt-scotch-whisky/",
+  "url": "https://www.clipartkey.com/mpngs/m/86-866717_ardbeg-single-malt-whisky-single-malt-scotch-whisky.png"
+ },
+ "ardbeg-uigeadail": {
+  "kind": "search result page",
+  "source": "https://www.whiskycenturion.com/blog/ardbeg-uigeadail",
+  "url": "https://images.squarespace-cdn.com/content/v1/653932c926be691e3d9de457/f3ac7a15-c014-4481-9689-bd1fc3039535/20260123-DSC06987.jpg"
+ },
+ "arran-10": {
+  "kind": "packshot",
+  "source": "https://normanbyfinewines.co.nz/products/arran-10-years-old-single-malt-700ml",
+  "url": "https://normanbyfinewines.co.nz/cdn/shop/files/arran10.png?v=1744780019&width=1946"
+ },
+ "auchentoshan-12": {
+  "kind": "packshot",
+  "source": "https://www.omycellar.com/products/auchentoshan-12-year-old-whisky",
+  "url": "https://www.omycellar.com/cdn/shop/files/Auchentoshan12YearOldWhisky.png?v=1760338878&width=1445"
+ },
+ "auchentoshan-three-wood": {
+  "kind": "packshot",
+  "source": "https://dialabottle.com/shop/spirits/whisky/scotch-whisky/lowland-single-malt-scotch-whisky/auchentoshan-three-wood-lowland-single-malt-scotch-whisky-750-ml-bottle/",
+  "url": "https://dialabottle.com/wp-content/uploads/2024/08/720532.jpg"
+ },
+ "ballantines-finest": {
+  "kind": "shop product page",
+  "source": "https://www.thewhiskyexchange.com/p/419/ballantines-finest",
+  "url": "https://img.thewhiskyexchange.com/540/blend_bal5.jpg"
+ },
+ "balvenie-doublewood-12": {
+  "kind": "search result page",
+  "source": "https://www.seekpng.com/ipng/u2w7o0w7w7r5e6e6_balvenie-double-wood/",
+  "url": "https://www.seekpng.com/png/small/310-3106035_balvenie-double-wood.png"
+ },
+ "blantons-original": {
+  "kind": "packshot",
+  "source": "https://www.pinterest.com/pin/blantons-original-single-barrel-bourbon-whiskey--438889926199920249/",
+  "url": "https://i.pinimg.com/originals/fc/bb/68/fcbb685ca138f836b1af34be6a9221b5.png"
+ },
+ "bookers-bourbon": {
+  "kind": "packshot",
+  "source": "https://flaviar.com/products/bookers-master-distillers-batch-2024-03-straight-bourbon-whiskey-750",
+  "url": "https://flaviar.com/cdn/shop/files/assets_2FCatalog_2FBottles_2FBooker_27s_2FBourbon_2FBooker_27s_20Master_20Distillers_20Batch_202024-03_20Straight_20Bourbon_20Whiskey_2Fbookers-bottle-batch-2024-03.png_5B1_5D.webp?v=1750760607"
+ },
+ "bowmore-12": {
+  "kind": "packshot",
+  "source": "https://www.whiskery.com.my/products/bowmore-12",
+  "url": "https://www.whiskery.com.my/cdn/shop/products/Bowmore12.png?v=1691432376&width=1946"
+ },
+ "bruichladdich-classic-laddie": {
+  "kind": "packshot",
+  "source": "https://www.cedc.com/en/product/bruichladdich-the-classic-laddie/",
+  "url": "https://www.cedc.com/wp-content/uploads/2023/04/bruichladdich-the-classic-laddie.png"
+ },
+ "buffalo-trace": {
+  "kind": "shop product page",
+  "source": "https://www.thewhiskyexchange.com/p/15620/buffalo-trace-bourbon",
+  "url": "https://img.thewhiskyexchange.com/540/brbon_buf11.jpg"
+ },
+ "bulleit-bourbon": {
+  "kind": "shop product page",
+  "source": "https://www.thewhiskyexchange.com/p/22222/bulleit-bourbon-whiskey",
+  "url": "https://img.thewhiskyexchange.com/540/brbon_bul8.jpg"
+ },
+ "bulleit-rye": {
+  "kind": "packshot",
+  "source": "https://bottlebarn.com/products/bulleit-rye-750ml",
+  "url": "https://cdn.shopify.com/s/files/1/0020/3164/8827/products/BulleitRye750ml.png?v=1586902904"
+ },
+ "bunnahabhain-12": {
+  "kind": "search result page",
+  "source": "https://www.seekpng.com/ipng/u2t4o0r5y3t4w7w7_bunnahabhain-12yr/",
+  "url": "https://www.seekpng.com/png/detail/909-9095633_bunnahabhain-12yr.png"
+ },
+ "bushmills-black-bush": {
+  "kind": "search result page",
+  "source": "https://preorder.tallink.com/en/product/bushmills-black-bush-100-cl-2/",
+  "url": "https://res.cloudinary.com/tallink-shopping/image/upload/q_auto,f_auto/v1757527600/dutyfree/products/prime/packshots/0_21528_Alcohol_BushmillsBlackBush1L_1.jpg"
+ },
+ "bushmills-original": {
+  "kind": "shop product page",
+  "source": "https://www.thewhiskyexchange.com/p/2824/bushmills-original",
+  "url": "https://img.thewhiskyexchange.com/540/irish_bus1.jpg"
+ },
+ "caol-ila-12": {
+  "kind": "packshot",
+  "source": "https://bottleofitaly.com/products/whisky-caol-ila-12-years-old-70cl",
+  "url": "https://bottleofitaly.com/cdn/shop/products/Whisky-Caol-Ila-12-Years-Old-70-cl-bottle-of-italy.jpg?v=1662562971"
+ },
+ "chita-single-grain": {
+  "kind": "packshot",
+  "source": "https://house.suntory.com/chita-whisky/chita-single-grain-whisky",
+  "url": "https://house.suntory.com/sites/default/files/styles/original/public/2024-11/chita-whisky-house-of-suntory.png.webp?itok=b02MYC7Z"
+ },
+ "chivas-12": {
+  "kind": "shop product page",
+  "source": "https://thebottlesbkk.com/products/chivas-regal-12-year-malt-whisky-700-ml",
+  "url": "https://thebottlesbkk.com/cdn/shop/products/Chivas_Regal_12_Years.jpg?v=1769505723"
+ },
+ "chivas-18": {
+  "kind": "search result page",
+  "source": "https://www.nicks.com.au/products/chivas-regal-18-year-old-blended-scotch-whisky-1750ml",
+  "url": "https://media.nicks.com.au/products/2da15643/chivas-regal-18-year-old-blended-scotch-whisky-1750ml.jpg"
+ },
+ "clynelish-14": {
+  "kind": "packshot",
+  "source": "https://sf.flatiron-wines.com/products/clynelish-14-year-single-malt",
+  "url": "https://sf.flatiron-wines.com/cdn/shop/products/Bottle-of-Clynelish-14-Years-Old-Coastal-Highland-Single-Malt-Scotch-Whisky-Spirits-Flatiron-SF.png?v=1681769487&width=1500"
+ },
+ "connemara-peated": {
+  "kind": "packshot",
+  "source": "https://www.vinello.eu/peated-irish-single-malt-in-gp-connemara",
+  "url": "https://www.vinello.eu/media/image/06/01/1b/peated-irish-single-malt-in-gp-connemara_800x800.png"
+ },
+ "dalmore-12": {
+  "kind": "packshot",
+  "source": "https://valuecellars.com.au/shop/spirits/whisky/dalmore-12-year-old-scotch-whisky/",
+  "url": "https://ww1.valuecellars.com.au/files/2016/08/5010196111010.png"
+ },
+ "dalwhinnie-15": {
+  "kind": "packshot",
+  "source": "https://reviews.schoolofwineandspirits.com/reviews/scotch-whisky/dalwhinnie-15-year-old",
+  "url": "https://lsbqojmlgmngdusviqiy.supabase.co/storage/v1/object/public/bottle-images/dalwhinnie-15-year-old.png"
+ },
+ "dewar-12": {
+  "kind": "search result page",
+  "source": "http://www.dewars.com/us/en/dewars-whiskies/dewars-12-year-old-whisky/",
+  "url": "https://d3hz9tll4wdybl.cloudfront.net/wp-content/uploads/sites/5/2025/03/18132422/FY26_Dewars_D12_New_IPX_Optimised_800x1000.png"
+ },
+ "eagle-rare-10": {
+  "kind": "packshot",
+  "source": "https://www.htfw.com/",
+  "url": "https://www.htfw.com/media/catalog/product/cache/3a0873ef8506767d420038004121027a/l/p/lp5407_2_1.jpg"
+ },
+ "elijah-craig-small-batch": {
+  "kind": "packshot",
+  "source": "https://unwindbottleshop.com/products/elijah-craig-bourbon-1-75l",
+  "url": "https://unwindbottleshop.com/cdn/shop/files/ElijahCraigBourbon.png?v=1752215949"
+ },
+ "evan-williams-bib": {
+  "kind": "packshot",
+  "source": "https://whic.fr/evan-williams-bottled-in-bond-100-proof.html",
+  "url": "https://whic-sw-prod.b-cdn.net/media/8d/5b/13/1687827194/dd45567db03544d5e2e6786fa908859d.jpg?width=3000"
+ },
+ "famous-grouse": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/famous-grouse-blended-scotch-whisky/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/c/752/33349_source_1796630446.jpg?compression=lossy"
+ },
+ "four-roses-single-barrel": {
+  "kind": "packshot",
+  "source": "https://www.pngitem.com/middle/hTRbhoi_four-roses-single-barrel-four-roses-single-barrel/",
+  "url": "https://www.pngitem.com/pimgs/m/391-3911709_four-roses-single-barrel-four-roses-single-barrel.png"
+ },
+ "four-roses-small-batch": {
+  "kind": "packshot",
+  "source": "https://www.nicepng.com/ourpic/u2e6e6a9r5y3e6r5_four-roses-yellow-label-four-roses-small-batch/",
+  "url": "https://simg.nicepng.com/png/small/976-9762145_four-roses-small-batch.png"
+ },
+ "gentleman-jack": {
+  "kind": "packshot",
+  "source": "https://www.pngkey.com/detail/u2q8w7t4q8t4e6y3_gentleman-jack-rare-tennessee-whiskey-gentleman-jack-price/",
+  "url": "https://www.pngkey.com/png/detail/41-415438_gentleman-jack-rare-tennessee-whiskey-gentleman-jack-price.png"
+ },
+ "george-dickel-12": {
+  "kind": "packshot",
+  "source": "https://www.totalwine.com/spirits/american-whiskey/george-dickel-bottled-in-bond-12yr/p/2126253412",
+  "url": "https://www.totalwine.com/dynamic/490x/images/2126253412/2126253412-1-fr.png"
+ },
+ "george-dickel-cascade-hollow": {
+  "kind": "packshot",
+  "source": "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky",
+  "url": "https://cdn.diffords.com/contrib/bws/2017/10/59db81db3cbdb.jpg"
+ },
+ "glen-grant-10": {
+  "kind": "search result page",
+  "source": "https://www.nicks.com.au/products/glen-grant-10-year-old-single-malt-scotch-whisky-700ml",
+  "url": "https://media.nicks.com.au/products/d0077f1f/xglen-grant-10-no-box.jpg"
+ },
+ "glen-scotia-15": {
+  "kind": "packshot",
+  "source": "https://spiritory.com/glen-scotia-15-years-old-rich-and-smooth",
+  "url": "https://dataspiritory.b-cdn.net/assets/images/skus/whisky/glen-scotia-15-years-old-rich-and-smooth.webp"
+ },
+ "glendronach-12": {
+  "kind": "search result page",
+  "source": "https://www.whiskycenturion.com/blog/glendronach-12",
+  "url": "https://images.squarespace-cdn.com/content/v1/653932c926be691e3d9de457/4328075f-ffd1-48be-9d4e-0bdea2da5bb9/20240426-DSC03268.jpg"
+ },
+ "glenfarclas-105": {
+  "kind": "search result page",
+  "source": "https://shop.parkplazaliquor.com/products/glenfarclas-cask-strength-105-750ml",
+  "url": "https://shop.parkplazaliquor.com/cdn/shop/files/Glenfarclas_Cask_Strength_105_750ml__78112.1689449424.1280.1280.png?v=1750448257&width=3840"
+ },
+ "glenfiddich-12": {
+  "kind": "search result page",
+  "source": "https://flaviar.com/products/glenfiddich-12-year-old-single-malt-scotch-whisky-375ml-375",
+  "url": "https://flaviar.com/cdn/shop/files/assets_2FCatalog_2FBottles_2FGlenfiddich_2FSingle_20Malt_20Scotch_2FGlenfiddich_2012_20Year_20Old_20Single_20Malt_20Scotch_20Whisky_20_28375mL_29_2FGlenfiddich-12-Year-Old-Single-Malt.png?v=1760425691&width=1946"
+ },
+ "glenfiddich-15": {
+  "kind": "search result page",
+  "source": "https://www.vinosociety.com.au/products/glenfiddich-15-year-old-single-malt-scotch-whisky-700ml",
+  "url": "https://www.vinosociety.com.au/cdn/shop/files/15.jpg?v=1743390761&width=990"
+ },
+ "glenkinchie-12": {
+  "kind": "packshot",
+  "source": "https://www.oakcava.gr/product/glenkinchie-12-year-old-07lt/",
+  "url": "https://www.oakcava.gr/wp-content/uploads/2022/03/GLENKINCHIE-12.png"
+ },
+ "glenlivet-12": {
+  "kind": "search result page",
+  "source": "https://thebarrel.au/collections/whisky-bourbon?page=3",
+  "url": "https://thebarrel.au/cdn/shop/files/Glenlivet-12Yo.png?v=1684998954"
+ },
+ "glenlivet-15": {
+  "kind": "search result page",
+  "source": "https://winebros.my/product/glenlivet-french-oak-15-years-700ml/",
+  "url": "https://winebros.my/wp-content/uploads/2020/09/glenlivet-15.png"
+ },
+ "glenmorangie-10": {
+  "kind": "search result page",
+  "source": "https://www.royalbatch.com/glenmorangie-the-original-10-year-old-highland-single-malt-scotch-whisky",
+  "url": "https://www.royalbatch.com/upload/products/1/glenmorangie-original-10-years-old_RoyalBatch_c7tolJSEpisr.jpg"
+ },
+ "glenmorangie-lasanta": {
+  "kind": "search result page",
+  "source": "https://www.nicks.com.au/products/glenmorangie-the-lasanta-12-year-old-single-malt-scotch-whisky-700ml-older-43percent-bottling",
+  "url": "https://media.nicks.com.au/products/b916c0f0/glenmorangie-the-lasanta-12-year-old-single-malt-scotch-whisky-700ml-older-43percent-bottling.jpg"
+ },
+ "grants-family-reserve": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/grants/grants-family-reserve-whisky/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/31654_source_1758882673.jpg?compression=lossy"
+ },
+ "green-spot": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/spot-whiskey/green-spot-single-pot-still-whiskey/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/k/644/44114_source_1797241839.jpg?compression=lossy"
+ },
+ "hakushu-12": {
+  "kind": "packshot",
+  "source": "https://www.mensjournal.com/drink/yamazaki-12-japanese-whisky-review",
+  "url": "https://www.mensjournal.com/.image/w_3840,q_auto:good,c_limit/MjExNjA0OTIyNzk2NDE5MDQ4/hakushu-single-malt.png"
+ },
+ "hakushu-distillers-reserve": {
+  "kind": "packshot",
+  "source": "https://www.distillersdirect.com/products/suntory-hakushu-distillers-reserve-70cl",
+  "url": "https://www.distillersdirect.com/cdn/shop/files/Print_Commercial_flat_large-HakushuDistillersReserveFrontBottle.jpg?v=1694772360"
+ },
+ "hibiki-21": {
+  "kind": "packshot",
+  "source": "https://www.distillersdirect.com/products/hibiki-21-year-old-whisky-70cl",
+  "url": "https://www.distillersdirect.com/cdn/shop/files/Print_Commercial_flat_large-HIB-21YO-BOTTLE-SHOT-FRONT-WHITE-BGROUND-70CL-RGB.jpg?v=1692795988"
+ },
+ "hibiki-harmony": {
+  "kind": "search result page",
+  "source": "https://uk.pinterest.com/pin/hibiki-japanese-harmony-blended-whisky--486318459781543923/",
+  "url": "https://i.pinimg.com/736x/09/c6/8d/09c68d18de6b245f13ab680e21e0a0b8.jpg"
+ },
+ "high-west-double-rye": {
+  "kind": "packshot",
+  "source": "https://kegnbottle.com/products/high-west-double-rye-whiskey-1-75ml",
+  "url": "https://kegnbottle.com/cdn/shop/files/high-west-double-rye-whiskey-175-l-keg-n-bottle-883582.png?v=1741198587&amp;width=2048"
+ },
+ "highland-park-12": {
+  "kind": "search result page",
+  "source": "https://www.wineonline.ca/highland-park-viking-honour-12-year-old-single-malt-scotch-whisky-750ml.html",
+  "url": "https://www.wineonline.ca/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/highland-park-12.jpeg"
+ },
+ "highland-park-18": {
+  "kind": "search result page",
+  "source": "https://www.garrafeiranacional.com/en/highland-park-18-anos-garrafa-antiga-redonda.html",
+  "url": "https://www.garrafeiranacional.com/media/catalog/product/cache/e37fd98e323045f31cb97da19fc50468/2/0/2060614-1.jpg"
+ },
+ "ichiros-malt": {
+  "kind": "packshot",
+  "source": "https://www.empirewine.com/liquor/chichibu-ichiro-single-malt-on-the-way-2024-h71266/",
+  "url": "https://ik.imagekit.io/empirewine/item-uuid/71266-BDC0AC03.png?tr=f-jpg,cm-pad_resize,bg-FFFFFF,h-600,w-600"
+ },
+ "jack-daniels-old-no7": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/jack-daniels-tennessee-whiskey/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/z/339/31286_source_1797502847.jpg?compression=lossy"
+ },
+ "jack-daniels-single-barrel": {
+  "kind": "packshot",
+  "source": "https://www.seekpng.com/idown/u2q8w7t4q8r5t4o0_single-barrel-select-jack-daniels-single-barrel-select/",
+  "url": "https://www.seekpng.com/png/full/41-415322_jack-daniels-logo-png.png"
+ },
+ "jameson-black-barrel": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/john-jameson-and-son/jameson-black-barrel-whisky/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/50939_source_1790778684.jpg?compression=lossy"
+ },
+ "jameson-original": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/john-jameson-and-son/jamesons-irish-whiskey/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/b/501/31144_source_1795600878.jpg?compression=lossy"
+ },
+ "jim-beam-black": {
+  "kind": "search result page",
+  "source": "https://winerelique.com/70626-jim-beam-black-extra-aged-bourbon-700ml.html",
+  "url": "https://winerelique.com/75444-large_default/jim-beam-black-extra-aged-bourbon-700ml.jpg"
+ },
+ "jim-beam-white": {
+  "kind": "search result page",
+  "source": "https://www.cocktailmerchant.co.nz/products/jim-beam-white-label-bourbon-1l/",
+  "url": "https://www.cocktailmerchant.co.nz/wp-content/uploads/wp-image-13967950151769.png"
+ },
+ "johnnie-walker-black": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/johnnie-walker-black-label-12-year-old-whisky/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/v/211/31953_source_1795377037.jpg?compression=lossy"
+ },
+ "johnnie-walker-blue": {
+  "kind": "search result page",
+  "source": "https://www.mywineman.com/products/johnnie-walker-blue-label-scotch-whisky-750-ml",
+  "url": "https://www.mywineman.com/cdn/shop/files/johnnie-walker-blue-label-scotch-whisky-750ml.jpg?v=1778589508&width=1024"
+ },
+ "johnnie-walker-double-black": {
+  "kind": "packshot",
+  "source": "https://redwinefunes.com/producto/johnnie-walker-double-black/",
+  "url": "http://redwinefunes.com/wp-content/uploads/2025/06/Johnnie-Walker-Double-Black-Frente.png"
+ },
+ "johnnie-walker-green": {
+  "kind": "search result page",
+  "source": "https://www.seekpng.com/ipng/u2q8r5q8o0r5w7y3_johnnie-walker-green-label-blended-whiskey/",
+  "url": "https://www.seekpng.com/png/detail/66-669048_johnnie-walker-green-label-blended-whiskey.png"
+ },
+ "johnnie-walker-red": {
+  "kind": "shop product page",
+  "source": "https://thebottlesbkk.com/products/johnnie-walker-red-label-70",
+  "url": "https://thebottlesbkk.com/cdn/shop/products/Johnnie_Walker_Red_Label.jpg?v=1762494134"
+ },
+ "jura-10": {
+  "kind": "packshot",
+  "source": "https://www.twomoreglasses.com/products/isle-of-jura-10-year-old-40-1x100cl",
+  "url": "https://www.twomoreglasses.com/cdn/shop/products/102839_isle_of_jura_10_years_old_07_40.jpg?v=1698771963&width=1946"
+ },
+ "kilkerran-12": {
+  "kind": "packshot",
+  "source": "https://whiskylibraryshop.co.za/products/kilkerran-12-year-old-2025-single-malt-scotch-whisky",
+  "url": "https://whiskylibraryshop.co.za/cdn/shop/files/kilkerran-12yo-bottle-2025.png?v=1762603941&width=1445"
+ },
+ "knob-creek-9": {
+  "kind": "packshot",
+  "source": "https://www.mensjournal.com/drink/knob-creek-bourbon-review",
+  "url": "https://www.mensjournal.com/.image/t_share/MjE0NDMwOTY3MjUzNzA2NTMy/knob-creek.png"
+ },
+ "kurayoshi-pure-malt": {
+  "kind": "packshot",
+  "source": "https://caskcartel.com/products/kurayoshi-pure-malt-whisky",
+  "url": "https://caskcartel.com/cdn/shop/products/kurayoshi_malt__27567.1525996412.png?v=1577692984&amp;width=1214"
+ },
+ "lagavulin-16": {
+  "kind": "search result page",
+  "source": "https://www.nicepng.com/ourpic/u2e6i1w7u2i1o0o0_lagavulin-16-years-old-lagavulin-16-with-glasses/",
+  "url": "https://simg.nicepng.com/png/small/820-8201166_lagavulin-16-year-scotch-lagavulin-16.png"
+ },
+ "laphroaig-10": {
+  "kind": "search result page",
+  "source": "https://www.cellarbrations.com.au/celebrate-spirits",
+  "url": "https://cdn.metcash.media/image/upload/w_1500,h_1500,c_pad,b_auto/alm-online/images/578613.jpg"
+ },
+ "laphroaig-quarter-cask": {
+  "kind": "search result page",
+  "source": "https://liquorlib.com/products/laphroaig-quarter-cask-single-malt-whisky-70cl",
+  "url": "https://liquorlib.com/cdn/shop/files/LaphroaigQuarterCask_3f506497-9afe-490a-8e32-d955139d7007.jpg?v=1696591616&width=1445"
+ },
+ "larceny-small-batch": {
+  "kind": "packshot",
+  "source": "https://www.larcenybourbon.com/",
+  "url": "https://larcenybourbon.com/images/bottles/small-batch.png"
+ },
+ "macallan-12-double-cask": {
+  "kind": "packshot",
+  "source": "https://www.totalwine.com/spirits/scotch/single-malt/macallan-12-yr-double-cask-single-malt-scotch/p/170925750",
+  "url": "https://www.totalwine.com/dynamic/x1000,sq/media/sys_master/twmmedia/hce/h62/17169392074782.png"
+ },
+ "macallan-12-sherry-oak": {
+  "kind": "packshot",
+  "source": "https://unwindbottleshop.com/products/macallan-scotch-whiskey-12yr-sherry-oak-cask-750ml",
+  "url": "https://unwindbottleshop.com/cdn/shop/files/MacallanScotchWhiskey12YearSherryOakCask750ml.png?v=1764643689&width=1946"
+ },
+ "makers-mark": {
+  "kind": "shop product page",
+  "source": "https://www.thewhiskyexchange.com/p/1168/makers-mark",
+  "url": "https://img.thewhiskyexchange.com/540/brbon_mak1.jpg"
+ },
+ "makers-mark-46": {
+  "kind": "packshot",
+  "source": "https://www.pngitem.com/middle/hiJToTR_makers-mark-46-png-transparent-png-download/",
+  "url": "https://www.pngitem.com/pimgs/m/364-3645567_makers-mark-46-png-transparent-png-download.png"
+ },
+ "mars-iwai-tradition": {
+  "kind": "packshot",
+  "source": "https://www.skurnik.com/sku/whisky-iwai-mars-shinshu-2/",
+  "url": "https://www.skurnik.com/wp-content/uploads/1980/06/whisky-iwai-tradition-mars-whisky.png"
+ },
+ "mars-komagatake": {
+  "kind": "packshot",
+  "source": "https://www.empirewine.com/liquor/mars-komagatake-nas-single-malt-whisky-700ml-h77857/",
+  "url": "https://ik.imagekit.io/empirewine/item-uuid/77857-3931E884.png?tr=f-jpg,cm-pad_resize,bg-FFFFFF,h-600,w-600"
+ },
+ "mellow-corn": {
+  "kind": "packshot",
+  "source": "https://whiskeyd.com/products/mellow-corn-bib-100",
+  "url": "https://whiskeyd.com/cdn/shop/products/MellowCornBib100-v2.png?v=1704811019&width=900"
+ },
+ "michters-us1-bourbon": {
+  "kind": "packshot",
+  "source": "https://www.totalwine.com/spirits/bourbon/small-batch-bourbon/michters-us1-bourbon/p/103431750",
+  "url": "https://www.totalwine.com/dynamic/x1000,sq/media/sys_master/twmmedia/he8/h95/30764035178526.png"
+ },
+ "michters-us1-rye": {
+  "kind": "packshot",
+  "source": "https://www.chathamimports.com/brands/michters/",
+  "url": "https://www.chathamimports.com/wp-content/uploads/2019/04/Michters_US1_Rye_Bottle.png"
+ },
+ "miyagikyo-single-malt": {
+  "kind": "packshot",
+  "source": "https://www.wine.com/product/nikka-miyagikyo-single-malt-japanese-whisky/527377",
+  "url": "https://www.wine.com/product/images/w_767,c_fit,q_auto:good,fl_progressive/ztenrj6fmd3jf8bcbt1d.jpg"
+ },
+ "monkey-shoulder": {
+  "kind": "search result page",
+  "source": "https://maisonmaurice.co.uk/shop/monkey-shoulder-bottle/",
+  "url": "https://maisonmaurice.co.uk/wp-content/uploads/Monkey_Shoulder_Blended_Malt_Scotch_Whisky_70cl.jpg"
+ },
+ "nikka-coffey-malt": {
+  "kind": "packshot",
+  "source": "https://www.wine.com/product/nikka-coffey-malt-japanese-whisky/527370",
+  "url": "https://www.wine.com/product/images/w_767,c_fit,q_auto:good,fl_progressive/pajximdooijswutacjax.jpg"
+ },
+ "nikka-from-the-barrel": {
+  "kind": "search result page",
+  "source": "https://botello.sg/product/nikka-whisky-from-the-barrel/",
+  "url": "https://botello.sg/wp-content/uploads/2025/08/Nikka-Whisky-from-the-Barrel-500ML.png"
+ },
+ "note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, label to camera, no glassware or scenery. Each entry was looked at before it was added. No entry = no usable image found yet; the app's no-image list picks those up.",
+ "oban-14": {
+  "kind": "search result page",
+  "source": "https://www.buzzfeed.com/lcbo/elevate-your-holiday-gifting-with-these-impressive-gifts",
+  "url": "https://img.buzzfeed.com/buzzfeed-static/static/2024-10/24/3/asset/4aa9142fbeee/sub-buzz-3630-1729739207-1.jpg"
+ },
+ "old-forester-100": {
+  "kind": "packshot",
+  "source": "https://www.oldforester.com/whiskies/",
+  "url": "https://www.oldforester.com/wp-content/uploads/2019/06/Old-Fo-100-Bottle.png"
+ },
+ "old-grand-dad-bonded": {
+  "kind": "packshot",
+  "source": "https://www.nicepng.com/maxp/u2q8o0u2e6a9a9w7/",
+  "url": "https://www.nicepng.com/png/full/155-1553675_old-grand-dad-bourbon-old-grand-dad-100.png"
+ },
+ "pikesville-rye": {
+  "kind": "packshot",
+  "source": "https://www.remedyliquor.com/products/pikesville-whiskey-straight-rye-kentucky-6yr-110pf-750ml",
+  "url": "https://www.remedyliquor.com/cdn/shop/products/image_bfec0df1-0a6b-40d2-948e-69bd7ca46b44.png?v=1680745559&amp;width=1445"
+ },
+ "port-charlotte-scottish-barley": {
+  "kind": "packshot",
+  "source": "https://www.caskers.com/bruichladdich-port-charlotte-scottish-barley-heavily-peated-single-malt-scotch-whisky/",
+  "url": "https://cdn.caskers.com/catalog/product/cache/ce56bc73870585a38310c58e499d2fd4/p/o/port-scottish02.jpg"
+ },
+ "powers-gold-label": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/powers/powers-gold-label-whiskey/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/27625_source_1758883096.jpg?compression=lossy"
+ },
+ "redbreast-12": {
+  "kind": "search result page",
+  "source": "https://www.whiskyshop.com/redbreast-12-year-old",
+  "url": "https://www.whiskyshop.com/media/catalog/product/r/e/redbreast_12yo_ss_1.jpg?width=2500&store=whiskyshop&image-type=image"
+ },
+ "rittenhouse-bib": {
+  "kind": "packshot",
+  "source": "https://curiada.com/products/rittenhouse-straight-rye-whisky",
+  "url": "https://curiada.com/cdn/shop/products/RittenhouseRyeTransp_1024x1024.png?v=1628102225"
+ },
+ "sazerac-rye": {
+  "kind": "packshot",
+  "source": "https://whiskeybaronbottleshop.com/products/sazerac-rye",
+  "url": "https://whiskeybaronbottleshop.com/cdn/shop/products/image_8b2e45c1-e883-40bd-b60b-9137b2c02ca6.jpg?v=1701598273"
+ },
+ "something-special": {
+  "kind": "search result page",
+  "source": "https://cartagoonline.com/product/something-special-scotch-wisky-075-lts/",
+  "url": "https://cartagoonline.com/wp-content/uploads/2023/11/image_2023-11-18_152707724.png"
+ },
+ "springbank-10": {
+  "kind": "search result page",
+  "source": "https://www.oldtowntequila.com/springbank-10-year-old-single-malt-whisky-700ml/",
+  "url": "https://cdn11.bigcommerce.com/s-u9ww3di/images/stencil/640w/products/12725/18610/springbank_10_inPixio__96578.1682277317.png?c=2"
+ },
+ "springbank-12-cask-strength": {
+  "kind": "packshot",
+  "source": "https://whiskygallery.com.my/products/springbank-12-year-old-cask-strength-2024",
+  "url": "https://whiskygallery.com.my/cdn/shop/files/Untitleddesign-2025-05-10T102130.912.png?v=1746843704&width=1946"
  },
  "taketsuru-pure-malt": {
-  "url": "https://maneliquor.com.au/cdn/shop/files/NikkaTaketsuru.png?v=1696988515",
+  "kind": "packshot",
   "source": "https://maneliquor.com.au/products/nikka-taketsuru",
-  "kind": "packshot"
+  "url": "https://maneliquor.com.au/cdn/shop/files/NikkaTaketsuru.png?v=1696988515"
+ },
+ "talisker-10": {
+  "kind": "search result page",
+  "source": "https://catalog.lwc.co.uk/talisker-10-years-old-single-malt-scotch-whisky-20cl/",
+  "url": "https://cdn11.bigcommerce.com/s-gabfv2iadd/images/stencil/original/products/14303/16595/31160045_1__50352.1758110907.jpg"
+ },
+ "talisker-18": {
+  "kind": "packshot",
+  "source": "https://kentstreetcellars.com.au/products/talisker-18-year-old-single-malt-scotch-whisky-700ml",
+  "url": "https://kentstreetcellars.com.au/cdn/shop/files/17_06_22_gb_mal_3521_talisker18_bottle_old_jd_bd392cc71f_1000x1000.png?v=1699563529"
+ },
+ "teachers-highland-cream": {
+  "kind": "search result page",
+  "source": "https://www.nicepng.com/ourpic/u2w7o0w7w7y3e6w7_teachers-highland-cream-whisky-teachers-highland-cream-whisky/",
+  "url": "https://simg.nicepng.com/png/small/310-3106305_teachers-highland-cream-whisky-teachers-highland-cream-whisky.png"
+ },
+ "teeling-small-batch": {
+  "kind": "packshot",
+  "source": "https://www.seekpng.com/ipng/u2r5q8y3q8e6t4q8_teeling-small-batch-whiskey-70cl-teeling-small-batch/",
+  "url": "https://www.seekpng.com/png/detail/533-5339304_teeling-small-batch-whiskey-70cl-teeling-small-batch.png"
+ },
+ "togouchi": {
+  "kind": "packshot",
+  "source": "https://togouchi.com/en/gamme-whisky-togouchi/",
+  "url": "https://togouchi.com/wp-content/uploads/2022/01/whisky-japon-togouchi-9-ans-bouteille.png"
+ },
+ "tullamore-dew": {
+  "kind": "search result page",
+  "source": "https://winerelique.com/29358-tullamore-dew-irish-whiskey-700ml.html",
+  "url": "https://winerelique.com/34739-large_default/tullamore-dew-irish-whiskey-700ml.jpg"
+ },
+ "vat-69": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/vat-69/vat-69-blended-scotch-whisky/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/31383_source_1758882684.jpg?compression=lossy"
+ },
+ "weller-special-reserve": {
+  "kind": "packshot",
+  "source": "https://www.lcbo.com/en/w-l-weller-special-reserve-kentucky-straight-bourbon-whiskey-36271",
+  "url": "https://aem.lcbo.com/content/dam/lcbo/products/0/3/6/2/036271.jpg.thumb.1280.1280.jpg"
+ },
+ "whistlepig-10": {
+  "kind": "packshot",
+  "source": "https://www.totalwine.com/spirits/american-whiskey/rye-whiskey/whistlepig-10-year-small-batch-rye-whiskey/p/116344750",
+  "url": "https://www.totalwine.com/dynamic/x1000,sq/media/sys_master/twmmedia/h49/hf1/16621236682782.png"
+ },
+ "wild-turkey-101": {
+  "kind": "shop product page",
+  "source": "https://www.masterofmalt.com/whiskies/wild-turkey-101-whiskey/",
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/f/231/31288_source_1797600029.jpg?compression=lossy"
+ },
+ "wild-turkey-rare-breed": {
+  "kind": "search result page",
+  "source": "https://limeliquor.ca/products/wild-turkey-rare-breed-kentucky-straight-bourbon-750ml",
+  "url": "https://limeliquor.ca/cdn/shop/files/Wild-Turkey-Rare-Breed.webp?v=1766566160&width=1920"
+ },
+ "woodford-double-oaked": {
+  "kind": "packshot",
+  "source": "https://www.pngkey.com/detail/u2e6u2u2u2u2u2o0_woodford-reserve-double-oaked-bourbon/",
+  "url": "https://www.pngkey.com/png/detail/459-4592636_woodford-reserve-double-oaked-bourbon.png"
+ },
+ "woodford-reserve": {
+  "kind": "shop product page",
+  "source": "https://www.thewhiskyexchange.com/p/1251/woodford-reserve-distillers-select",
+  "url": "https://img.thewhiskyexchange.com/540/brbon_woo3.jpg"
+ },
+ "yamazaki-12": {
+  "kind": "search result page",
+  "source": "https://botello.sg/product/yamazaki-12-years-single-malt/",
+  "url": "https://botello.sg/wp-content/uploads/2025/08/Yamazaki-12-Years-Single-Malt-700ML-1748x2048.png"
+ },
+ "yamazaki-18": {
+  "kind": "packshot",
+  "source": "https://www.thebottleclub.com/products/suntory-yamazaki-18yo",
+  "url": "https://www.thebottleclub.com/cdn/shop/files/suntory-yamazaki-18-year-old-70-cl-whisky-32841085124723.jpg?v=1703661541"
+ },
+ "yellow-spot": {
+  "kind": "packshot",
+  "source": "https://www.reservebar.com/products/yellow-spot-12-year-old-irish-whiskey/GROUPING-162494",
+  "url": "https://assets.liquidcommerce.co/catalog/img/cf08548e-8c52-4ee2-92ba-7486ca5ac03b.png"
+ },
+ "yoichi-10": {
+  "kind": "packshot",
+  "source": "https://www.whiskynotes.be/2024/japan-whisky/nikka-yoichi-10-year-old-2023/",
+  "url": "https://www.whiskynotes.be/wp-content/uploads/2024/01/nikka-yoichi-single-malt-10-years-2023.jpg"
+ },
+ "yoichi-single-malt": {
+  "kind": "packshot",
+  "source": "https://www.mensjournal.com/drink/yamazaki-12-japanese-whisky-review",
+  "url": "https://www.mensjournal.com/.image/t_share/MjExNjA0OTIyNzk2NDE4NTk1/yoichi-single-malt.png"
  }
 }
