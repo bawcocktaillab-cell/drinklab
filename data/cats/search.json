@@ -1255,6 +1255,78 @@
    "abv": "15%",
    "style": "กินโจ",
    "cat": "sake"
+  },
+  {
+   "id": "iichiko-silhouette",
+   "name": "Iichiko Silhouette",
+   "name_th": "อีชิโกะ ซิลูเอต",
+   "abv": "25%",
+   "style": "มุกิ โชจุ (บาร์เลย์)",
+   "cat": "shochu"
+  },
+  {
+   "id": "kuro-kirishima",
+   "name": "Kuro Kirishima",
+   "name_th": "คุโระ คิริชิมะ",
+   "abv": "25%",
+   "style": "อิโม โชจุ (มันหวาน)",
+   "cat": "shochu"
+  },
+  {
+   "id": "aka-kirishima",
+   "name": "Aka Kirishima",
+   "name_th": "อากะ คิริชิมะ",
+   "abv": "25%",
+   "style": "อิโม โชจุ",
+   "cat": "shochu"
+  },
+  {
+   "id": "satsuma-shiranami",
+   "name": "Satsuma Shiranami",
+   "name_th": "ซัทสึมะ ชิรานามิ",
+   "abv": "25%",
+   "style": "อิโม โชจุ",
+   "cat": "shochu"
+  },
+  {
+   "id": "hakutake-shiro",
+   "name": "Hakutake Shiro",
+   "name_th": "ฮาคุทาเกะ ชิโระ",
+   "abv": "25%",
+   "style": "คาเมะ โชจุ (ข้าว)",
+   "cat": "shochu"
+  },
+  {
+   "id": "torikai",
+   "name": "Torikai",
+   "name_th": "โทริไก",
+   "abv": "25%",
+   "style": "คาเมะ โชจุ (ข้าว)",
+   "cat": "shochu"
+  },
+  {
+   "id": "mori-izo-gold",
+   "name": "Mori Izo Gold Label",
+   "name_th": "โมริ อิโซ โกลด์",
+   "abv": "25%",
+   "style": "อิโม โชจุ",
+   "cat": "shochu"
+  },
+  {
+   "id": "kumesen",
+   "name": "Kumesen Awamori",
+   "name_th": "คูเมเซ็น",
+   "abv": "30%",
+   "style": "อาวาโมริ",
+   "cat": "shochu"
+  },
+  {
+   "id": "zuisen",
+   "name": "Zuisen Awamori",
+   "name_th": "ซุยเซ็น",
+   "abv": "30%",
+   "style": "อาวาโมริ",
+   "cat": "shochu"
   }
  ]
 }
