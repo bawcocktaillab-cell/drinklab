@@ -9,7 +9,7 @@
    "axis_en": "Tradition and style",
    "axis_th": "สายการผลิตและสไตล์",
    "status": "ready",
-   "brands": 113,
+   "brands": 124,
    "families": [
     {
      "id": "scotch",
@@ -31,6 +31,13 @@
      "name_th": "ญี่ปุ่นวิสกี้",
      "brands": 20,
      "styles": 4
+    },
+    {
+     "id": "irish",
+     "name": "Irish whiskey",
+     "name_th": "ไอริชวิสกี้",
+     "brands": 11,
+     "styles": 3
     }
    ],
    "groups": [
@@ -129,10 +136,28 @@
      "name": "Japanese blended malt",
      "name_th": "เบลนด์มอลต์ญี่ปุ่น",
      "family": "japanese"
+    },
+    {
+     "id": "irish-irish-blended",
+     "name": "Blended Irish whiskey",
+     "name_th": "เบลนด์ไอริช",
+     "family": "irish"
+    },
+    {
+     "id": "irish-irish-single-pot-still",
+     "name": "Single pot still Irish whiskey",
+     "name_th": "ซิงเกิลพอตสติลไอริช",
+     "family": "irish"
+    },
+    {
+     "id": "irish-irish-single-malt",
+     "name": "Single malt Irish whiskey",
+     "name_th": "ซิงเกิลมอลต์ไอริช",
+     "family": "irish"
     }
    ],
    "subgroups": [],
-   "cocktails": 14
+   "cocktails": 17
   },
   {
    "id": "eau-de-vie",
