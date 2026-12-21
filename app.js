@@ -434,7 +434,8 @@ function brandById(id) {
 }
 function catOfBrand(id) {
   for (const sl in CATS.files) { if (((CATS.files[sl] || {}).brands || []).some(x => x.id === id)) return sl; }
-  return null;
+  const hit = (CATS.search || []).find(x => x.id === id);
+  return hit ? hit.cat : null;
 }
 function brandHref(id) { const c = catOfBrand(id); return c ? '#/cat/' + c + '/brand/' + id : '#/brand/' + id; }
 function summaryById(id) { return S.en.brands.find(b => b.id === id); }
@@ -468,7 +469,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "10g";
+const BUILD = "10h";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
