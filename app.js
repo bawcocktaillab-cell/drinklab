@@ -468,7 +468,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "10f";
+const BUILD = "10g";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1646,7 +1646,11 @@ function viewCatCompare(slug) {
   if (!c || !cmp) return `<div class="empty">—</div>`;
   const fams = catFams(c);
   const keys = fams ? fams.map(f => f.id).filter(k => cmp[k]) : Object.keys(cmp);
-  const colLabel = (t, k) => (t.columns_th && t.columns_th[k]) || u('compare.col.' + k) !== 'compare.col.' + k ? u('compare.col.' + k) : k.replace(/_/g, ' ');
+  const colLabel = (t, k) => {
+    if (t.columns_th && t.columns_th[k]) return t.columns_th[k];
+    const hit = u('compare.col.' + k);
+    return hit === 'compare.col.' + k ? k.replace(/_/g, ' ') : hit;
+  };
   const blocks = keys.map(k => {
     const t = cmp[k];
     const fam = fams ? catFam(c, k) : null;
