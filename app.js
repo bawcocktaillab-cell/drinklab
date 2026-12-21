@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11f";
+const BUILD = "11g";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1442,7 +1442,7 @@ async function ensureCatBrand(slug, id) {
 function comingChip() { return `<span class="chip coming">${esc(g2('ข้อมูลกำลังมา', 'coming'))}</span>`; }
 /* a cat bottle carries name (English) and name_th; show Thai first in Thai mode */
 function catName(b) {
-  const en = b.name || b.name_en || b.id;
+  const en = b.name_en || b.name || b.id;
   const th = b.name_th || S.th.fields['b.' + b.id + '.name_th'] || '';
   return { en: en, th: th, show: isTH() ? (th || en) : en, sub: isTH() ? (th ? en : '') : th };
 }
