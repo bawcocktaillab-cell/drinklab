@@ -704,7 +704,7 @@ function brandHero(b) {
     <button type="button" data-jump="s-production">${esc(u('brand.production'))}</button>
     <button type="button" data-jump="s-history">${esc(u('brand.history'))}</button>
     <button type="button" data-jump="s-rivals">${esc(u('brand.rivals'))}</button>
-    <button type="button" data-jump="s-cocktails">${esc(u('brand.cocktails'))}</button>
+    <button type="button" data-jump="s-cocktails">${esc(g2('ค็อกเทลที่ใช้ขวดนี้', 'Cocktails with this bottle'))}</button>
     <button type="button" data-jump="s-selection">${esc(u('brand.selection'))}</button>
   </div>`;
 }
