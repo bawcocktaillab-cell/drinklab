@@ -1,0 +1,927 @@
+{
+ "meta": {
+  "category": "vermouth",
+  "language": "th",
+  "count": 14,
+  "source_policy": "drink ที่มีที่มาใช้ source.type=cited พร้อม URL ของสูตร; drink ที่แอปสร้างเองใช้ practice",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "dry-martini": {
+   "id": "dry-martini",
+   "name_th": "ดราย มาร์ตินี",
+   "name_en": "Dry Martini",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 60
+    },
+    {
+     "item_th": "เวอร์มุธแห้ง",
+     "item_en": "dry vermouth",
+     "ml": 12
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe แช่เย็น",
+   "ice": "ไม่ใส่",
+   "garnish": "มะกอกหรือเปลือกเลมอน",
+   "notes_th": "อัตรา 5:1 ตามสูตรที่ Difford's แนะนำ; ถ้าใช้ Noilly Prat 18% จะได้เนื้อมากกว่ามาร์ตินี",
+   "needs_bottles": [
+    "martini-extra-dry"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/676/dry-martini-preferred-51-ratio",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี เอ็กซ์ตร้า ดราย"
+   ],
+   "type": "vermouth"
+  },
+  "fifty-fifty": {
+   "id": "fifty-fifty",
+   "name_th": "ฟิฟตี้-ฟิฟตี้",
+   "name_en": "Fifty-Fifty Martini",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 45
+    },
+    {
+     "item_th": "เวอร์มุธแห้ง",
+     "item_en": "dry vermouth",
+     "ml": 45
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "มะกอก",
+   "notes_th": "1:1 ต้องใช้เวอร์มุธที่แห้งจริง ถ้าใช้ Martini Extra Dry จะออกหวานเล็กน้อย",
+   "needs_bottles": [
+    "martini-extra-dry"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/676/dry-martini-preferred-51-ratio",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี เอ็กซ์ตร้า ดราย"
+   ],
+   "type": "vermouth"
+  },
+  "manhattan": {
+   "id": "manhattan",
+   "name_th": "แมนฮัตตัน",
+   "name_en": "Manhattan",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1870s-1880s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วิสกี้ไรย์",
+     "item_en": "rye whiskey",
+     "ml": 50
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 20
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "Angostura bitters",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เชอร์รี่",
+   "notes_th": "เวอร์มุธ 20 มล. ใช้ Martini Rosso; ถ้าใช้ Carpano Antica ลดเหลือ 15 มล. เพราะหวานกว่า",
+   "needs_bottles": [
+    "martini-rosso",
+    "carpano-antica-formula",
+    "dolin-rouge"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/1247/manhattan-sweet",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี รอสโซ",
+    "คาร์ปาโน แอนติก้า ฟอร์มูลา",
+    "โดแล็ง รูจ"
+   ],
+   "type": "vermouth"
+  },
+  "negroni": {
+   "id": "negroni",
+   "name_th": "เนโกรนี",
+   "name_en": "Negroni",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1919",
+   "creator": "Count Camillo Negroni",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 30
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "Campari",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "1:1:1 ใช้ Martini Rosso; ถ้าใช้ Punt e Mes ลดคัมปารีเหลือ 20 มล.",
+   "needs_bottles": [
+    "martini-rosso",
+    "cinzano-rosso",
+    "punt-e-mes"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/1392/negroni-cocktail",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี รอสโซ",
+    "ชินซาโน รอสโซ",
+    "ปุนต์ เอ เมส"
+   ],
+   "type": "vermouth"
+  },
+  "boulevardier": {
+   "id": "boulevardier",
+   "name_th": "บูเลอวาร์ดิเย",
+   "name_en": "Boulevardier",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1927",
+   "creator": "Erskine Gwynne",
+   "ingredients": [
+    {
+     "item_th": "วิสกี้เบอร์เบิน",
+     "item_en": "bourbon",
+     "ml": 45
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "Campari",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "เวอร์มุธแดง 30 มล. ใช้ Cinzano หรือ Martini; Carpano Antica ทำให้หวานขึ้น",
+   "needs_bottles": [
+    "cinzano-rosso",
+    "martini-rosso"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/2955/boulevardier",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "ชินซาโน รอสโซ",
+    "มาร์ตินี รอสโซ"
+   ],
+   "type": "vermouth"
+  },
+  "americano": {
+   "id": "americano",
+   "name_th": "อเมริกาโน",
+   "name_en": "Americano",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1860s",
+   "creator": "Gaspare Campari (ตามที่อ้างกัน)",
+   "ingredients": [
+    {
+     "item_th": "คัมปารี",
+     "item_en": "Campari",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 60
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์ส้ม",
+   "notes_th": "อัตรา 1:1 กับโซดา; ถ้าใช้ Punt e Mes จะขมขึ้นชัด",
+   "needs_bottles": [
+    "cinzano-rosso",
+    "martini-rosso",
+    "punt-e-mes"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/61/americano",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "ชินซาโน รอสโซ",
+    "มาร์ตินี รอสโซ",
+    "ปุนต์ เอ เมส"
+   ],
+   "type": "vermouth"
+  },
+  "martinez": {
+   "id": "martinez",
+   "name_th": "มาร์ติเนซ",
+   "name_en": "Martinez",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1880s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 45
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    },
+    {
+     "item_th": "มาราสคิโน",
+     "item_en": "maraschino",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "orange bitters",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "เวอร์มุธแดง 30 มล.; Carpano Antica ทำให้หวานขึ้นจนต้องลดมาราสคิโน",
+   "needs_bottles": [
+    "martini-rosso",
+    "carpano-antica-formula"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/1264/martinez-diffords-recipe",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี รอสโซ",
+    "คาร์ปาโน แอนติก้า ฟอร์มูลา"
+   ],
+   "type": "vermouth"
+  },
+  "adonis": {
+   "id": "adonis",
+   "name_th": "อะโดนิส",
+   "name_en": "Adonis",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1896",
+   "creator": "ไม่ทราบผู้สร้าง (Waldorf-Astoria)",
+   "ingredients": [
+    {
+     "item_th": "เชอร์รี่แห้ง",
+     "item_en": "fino sherry",
+     "ml": 45
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 45
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "orange bitters",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "1:1 ต้องใช้เวอร์มุธเบา Dolin Rouge เหมาะที่สุด; Martini Rosso จะหนักเกิน",
+   "needs_bottles": [
+    "dolin-rouge",
+    "martini-rosso"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/18/adonis",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "โดแล็ง รูจ",
+    "มาร์ตินี รอสโซ"
+   ],
+   "type": "vermouth"
+  },
+  "bamboo": {
+   "id": "bamboo",
+   "name_th": "แบมบู",
+   "name_en": "Bamboo",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1890s",
+   "creator": "Louis Eppinger (Grand Hotel, Yokohama)",
+   "ingredients": [
+    {
+     "item_th": "เชอร์รี่แห้ง",
+     "item_en": "fino sherry",
+     "ml": 45
+    },
+    {
+     "item_th": "เวอร์มุธแห้ง",
+     "item_en": "dry vermouth",
+     "ml": 45
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "orange bitters",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "1:1 กับเวอร์มุธแห้ง; ใช้ Noilly Prat จะได้ minerality มากกว่า",
+   "needs_bottles": [
+    "martini-extra-dry"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/3388/bamboo-diffords-perfect-recipe",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี เอ็กซ์ตร้า ดราย"
+   ],
+   "type": "vermouth"
+  },
+  "el-presidente": {
+   "id": "el-presidente",
+   "name_th": "เอล เปรซิเดนเต",
+   "name_en": "El Presidente",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s",
+   "creator": "ไม่ทราบผู้สร้าง (คิวบา)",
+   "ingredients": [
+    {
+     "item_th": "รัมขาว",
+     "item_en": "white rum",
+     "ml": 45
+    },
+    {
+     "item_th": "เวอร์มุธแห้ง",
+     "item_en": "dry vermouth",
+     "ml": 20
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "orange curacao",
+     "ml": 5
+    },
+    {
+     "item_th": "เกรนาดีน",
+     "item_en": "grenadine",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "เวอร์มุธแห้ง 20 มล.; ถ้าใช้ Noilly Prat จะได้ความเค็มที่ตัดความหวานของคูราโซ",
+   "needs_bottles": [
+    "martini-extra-dry"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/701/el-presidente",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี เอ็กซ์ตร้า ดราย"
+   ],
+   "type": "vermouth"
+  },
+  "vesper": {
+   "id": "vesper",
+   "name_th": "เวสเปอร์",
+   "name_en": "Vesper Dry Martini",
+   "era": "modern-classic",
+   "era_th": "โมเดิร์นคลาสสิก (1950-2009)",
+   "year": "1953",
+   "creator": "Ian Fleming (นวนิยาย Casino Royale)",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 60
+    },
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 20
+    },
+    {
+     "item_th": "ลิลเลต์ บลอง",
+     "item_en": "Lillet Blanc",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe แช่เย็น",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "สูตรเดิมใช้ Kina Lillet ซึ่งเลิกผลิต; แทนด้วย Lillet Blanc และเพิ่มเวอร์มุธแห้ง 5 มล. ถ้าต้องการความแห้ง",
+   "needs_bottles": [
+    "martini-extra-dry"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/2597/vesper-dry-martini",
+    "note": ""
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี เอ็กซ์ตร้า ดราย"
+   ],
+   "type": "vermouth"
+  },
+  "vermouth-soda": {
+   "id": "vermouth-soda",
+   "name_th": "เวอร์มุธ โซดา",
+   "name_en": "Vermouth & Soda",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เวอร์มุธ",
+     "item_en": "vermouth",
+     "ml": 60
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Wine glass",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกส้มหรือมะกอก",
+   "notes_th": "เป็นเครื่องดื่ม aperitivo ที่ใช้เวอร์มุธแดงหรือขาวก็ได้; ถ้าใช้ขาวจะหวานกว่า",
+   "needs_bottles": [
+    "martini-bianco",
+    "dolin-rouge",
+    "cinzano-rosso"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี เบียงโก",
+    "โดแล็ง รูจ",
+    "ชินซาโน รอสโซ"
+   ],
+   "type": "vermouth"
+  },
+  "punt-e-mes-negroni": {
+   "id": "punt-e-mes-negroni",
+   "name_th": "เนโกรนี ปุนต์ เอ เมส",
+   "name_en": "Punt e Mes Negroni",
+   "era": "contemporary",
+   "era_th": "ร่วมสมัย (2010 ขึ้นไป)",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 30
+    },
+    {
+     "item_th": "ปุนต์ เอ เมส",
+     "item_en": "Punt e Mes",
+     "ml": 30
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "Campari",
+     "ml": 20
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "ลดคัมปารีเหลือ 20 มล. เพราะ Punt e Mes ขมอยู่แล้ว",
+   "needs_bottles": [
+    "punt-e-mes"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "ปุนต์ เอ เมส"
+   ],
+   "type": "vermouth"
+  },
+  "tuxedo": {
+   "id": "tuxedo",
+   "name_th": "ทักซีโด",
+   "name_en": "Tuxedo",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1880s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 45
+    },
+    {
+     "item_th": "เวอร์มุธแห้ง",
+     "item_en": "dry vermouth",
+     "ml": 45
+    },
+    {
+     "item_th": "มาราสคิโน",
+     "item_en": "maraschino",
+     "ml": 2
+    },
+    {
+     "item_th": "แอบซินธ์",
+     "item_en": "absinthe",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอนและเชอร์รี่",
+   "notes_th": "1:1 กับเวอร์มุธแห้ง; ใช้ Martini Extra Dry จะนุ่มกว่า Noilly Prat",
+   "needs_bottles": [
+    "martini-extra-dry"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "needs_bottles_th": [
+    "มาร์ตินี เอ็กซ์ตร้า ดราย"
+   ],
+   "type": "vermouth"
+  },
+  "corpse-reviver-no-2": {
+   "id": "corpse-reviver-no-2",
+   "name_th": "คอร์ปส์ รีไวเวอร์ หมายเลข 2",
+   "name_en": "Corpse Reviver No. 2",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930",
+   "creator": "ไม่ทราบผู้สร้าง (Savoy Cocktail Book)",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 25
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "orange curacao",
+     "ml": 25
+    },
+    {
+     "item_th": "ลิลเลต์/อเมริกาโน",
+     "item_en": "Lillet or Americano",
+     "ml": 25
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon juice",
+     "ml": 25
+    },
+    {
+     "item_th": "แอบซินธ์",
+     "item_en": "absinthe",
+     "ml": 1
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "สูตรเดิมใช้ Lillet; Cocchi Americano แทนได้และขมกว่าเล็กน้อย จึงลดคูราโซได้ 5 มล.",
+   "needs_bottles": [
+    "cocchi-americano"
+   ],
+   "needs_bottles_th": [
+    "คอคคี อเมริกาโน เบียงโค"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/10/corpse-reviver-no-2",
+    "note": ""
+   },
+   "confidence": "verified",
+   "type": "vermouth"
+  },
+  "old-pal": {
+   "id": "old-pal",
+   "name_th": "โอลด์ พาล",
+   "name_en": "Old Pal",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s",
+   "creator": "Harry MacElhone (ตามที่อ้างกัน)",
+   "ingredients": [
+    {
+     "item_th": "วิสกี้ไรย์",
+     "item_en": "rye whiskey",
+     "ml": 30
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "Campari",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแห้ง",
+     "item_en": "dry vermouth",
+     "ml": 30
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "1:1:1 ต้องใช้เวอร์มุธแห้งที่แห้งจริง Dolin Dry เหมาะเพราะ 17.5% และน้ำตาล 25 ก./ล.",
+   "needs_bottles": [
+    "dolin-dry"
+   ],
+   "needs_bottles_th": [
+    "โดแล็ง ดราย"
+   ],
+   "source": {
+    "type": "cited",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/1418/old-pal",
+    "note": ""
+   },
+   "confidence": "verified",
+   "type": "vermouth"
+  },
+  "vesper-cocchi": {
+   "id": "vesper-cocchi",
+   "name_th": "เวสเปอร์ คอคคี",
+   "name_en": "Vesper with Cocchi Americano",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป (ดัดแปลงจาก Vesper 1953)",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 60
+    },
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 20
+    },
+    {
+     "item_th": "คอคคี อเมริกาโน",
+     "item_en": "Cocchi Americano",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "แทน Kina Lillet ที่เลิกผลิตด้วย Cocchi Americano ซึ่งใกล้สูตรเดิมที่สุด",
+   "needs_bottles": [
+    "cocchi-americano"
+   ],
+   "needs_bottles_th": [
+    "คอคคี อเมริกาโน เบียงโค"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "vermouth"
+  },
+  "tuxedo-dolin": {
+   "id": "tuxedo-dolin",
+   "name_th": "ทักซีโด โดแล็ง",
+   "name_en": "Tuxedo with Dolin Dry",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 45
+    },
+    {
+     "item_th": "โดแล็ง ดราย",
+     "item_en": "Dolin Dry",
+     "ml": 45
+    },
+    {
+     "item_th": "มาราสคิโน",
+     "item_en": "maraschino",
+     "ml": 2
+    },
+    {
+     "item_th": "แอบซินธ์",
+     "item_en": "absinthe",
+     "ml": 1
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอนและเชอร์รี่",
+   "notes_th": "1:1 กับ Dolin Dry 17.5% จะแห้งและมีเนื้อกว่า Martini Extra Dry",
+   "needs_bottles": [
+    "dolin-dry"
+   ],
+   "needs_bottles_th": [
+    "โดแล็ง ดราย"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "vermouth"
+  },
+  "blanc-and-soda": {
+   "id": "blanc-and-soda",
+   "name_th": "บลอง แอนด์ โซดา",
+   "name_en": "Blanc & Soda",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โดแล็ง บลอง",
+     "item_en": "Dolin Blanc",
+     "ml": 60
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Wine glass",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "60 มล. กับโซดา 90 มล.; Blanc แห้งกว่า bianco จึงไม่ต้องเติมบิตเทอร์",
+   "needs_bottles": [
+    "dolin-blanc"
+   ],
+   "needs_bottles_th": [
+    "โดแล็ง บลอง"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "vermouth"
+  },
+  "americano-bianco": {
+   "id": "americano-bianco",
+   "name_th": "อเมริกาโน เบียงโค",
+   "name_en": "Americano Bianco",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "คัมปารี",
+     "item_en": "Campari",
+     "ml": 30
+    },
+    {
+     "item_th": "โดแล็ง บลอง",
+     "item_en": "Dolin Blanc",
+     "ml": 30
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 60
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์ส้ม",
+   "notes_th": "ใช้ Blanc แทนแดง จะได้อเมริกาโนที่เบาและดอกไม้มากกว่า",
+   "needs_bottles": [
+    "dolin-blanc"
+   ],
+   "needs_bottles_th": [
+    "โดแล็ง บลอง"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "vermouth"
+  }
+ }
+}
