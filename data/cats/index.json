@@ -9,7 +9,7 @@
    "axis_en": "Tradition and style",
    "axis_th": "สายการผลิตและสไตล์",
    "status": "ready",
-   "brands": 93,
+   "brands": 113,
    "families": [
     {
      "id": "scotch",
@@ -24,6 +24,13 @@
      "name_th": "อเมริกันวิสกี้",
      "brands": 37,
      "styles": 5
+    },
+    {
+     "id": "japanese",
+     "name": "Japanese whisky",
+     "name_th": "ญี่ปุ่นวิสกี้",
+     "brands": 20,
+     "styles": 4
     }
    ],
    "groups": [
@@ -98,6 +105,30 @@
      "name": "Corn whiskey",
      "name_th": "คอร์นวิสกี้",
      "family": "american"
+    },
+    {
+     "id": "japanese-japanese-whisky",
+     "name": "Japanese whisky",
+     "name_th": "วิสกี้ญี่ปุ่น (ภาพรวม)",
+     "family": "japanese"
+    },
+    {
+     "id": "japanese-japanese-single-malt",
+     "name": "Japanese single malt",
+     "name_th": "ซิงเกิลมอลต์ญี่ปุ่น",
+     "family": "japanese"
+    },
+    {
+     "id": "japanese-japanese-blended",
+     "name": "Japanese blended whisky",
+     "name_th": "เบลนด์วิสกี้ญี่ปุ่น",
+     "family": "japanese"
+    },
+    {
+     "id": "japanese-japanese-blended-malt",
+     "name": "Japanese blended malt",
+     "name_th": "เบลนด์มอลต์ญี่ปุ่น",
+     "family": "japanese"
     }
    ],
    "subgroups": [],
