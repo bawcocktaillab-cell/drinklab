@@ -468,7 +468,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = '10d';
+const BUILD = '10e';
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1578,7 +1578,7 @@ function catBrandHero(slug, c, b) {
     <button type="button" data-jump="s-production">${esc(u('brand.production'))}</button>
     <button type="button" data-jump="s-history">${esc(u('brand.history'))}</button>
     <button type="button" data-jump="s-rivals">${esc(u('brand.rivals'))}</button>
-    <button type="button" data-jump="s-cocktails">${esc(u('brand.cocktails'))}</button>
+    <button type="button" data-jump="s-cocktails">${esc(g2('ค็อกเทลที่ใช้ขวดนี้', 'Cocktails with this bottle'))}</button>
     <button type="button" data-jump="s-selection">${esc(u('brand.selection'))}</button>
   </div>`;
 }
