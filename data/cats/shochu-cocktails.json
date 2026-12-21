@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "category": "shochu",
+  "language": "th",
+  "count": 8,
+  "source_policy": "chu-hai/mizuwari/oyuwari เป็นวิธีดื่มที่อ้างอิงวัฒนธรรมญี่ปุ่น ไม่มี URL สูตรเฉพาะ; สูตรอื่นเป็นของแอป",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "chu-hai": {
+   "id": "chu-hai",
+   "name_th": "ชูไฮ",
+   "name_en": "Chu-hai",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1940s (ร้านอิซากายะในโตเกียว)",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "โชจุ korui หรือ honkaku",
+     "item_en": "shochu",
+     "ml": 45
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "45 มล. กับโซดา 90 มล.; ถ้าใช้ honkaku 25% จะหอมกว่า korui",
+   "needs_bottles": [
+    "iichiko-silhouette",
+    "aka-kirishima"
+   ],
+   "needs_bottles_th": [
+    "อีชิโกะ ซิลูเอต",
+    "อากะ คิริชิมะ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  },
+  "lemon-sour": {
+   "id": "lemon-sour",
+   "name_th": "เลมอน ซาวเออร์ ญี่ปุ่น",
+   "name_en": "Lemon Sour",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": "2000s (ญี่ปุ่น)",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 45
+    },
+    {
+     "item_th": "เลมอนสด",
+     "item_en": "fresh lemon",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 60
+    }
+   ],
+   "method": "Shake แล้วเติมโซดา",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "โชจุ 45 มล. กับเลมอนสด 20 มล.; ใช้ honkaku ข้าวหรือบาร์เลย์เพื่อกลิ่นสะอาด",
+   "needs_bottles": [
+    "hakutake-shiro",
+    "torikai"
+   ],
+   "needs_bottles_th": [
+    "ฮาคุทาเกะ ชิโระ",
+    "โทริไก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  },
+  "oolong-hai": {
+   "id": "oolong-hai",
+   "name_th": "อู่หลง ไฮ",
+   "name_en": "Oolong Hai",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 45
+    },
+    {
+     "item_th": "ชาอู่หลง",
+     "item_en": "oolong tea",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "ไม่มี",
+   "notes_th": "45 มล. กับชาอู่หลง 90 มล.; ใช้โชจุบาร์เลย์เพื่อไม่ให้กลบชา",
+   "needs_bottles": [
+    "iichiko-silhouette"
+   ],
+   "needs_bottles_th": [
+    "อีชิโกะ ซิลูเอต"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  },
+  "mizuwari": {
+   "id": "mizuwari",
+   "name_th": "มิซุวาริ",
+   "name_en": "Mizuwari",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "วิธีดื่มดั้งเดิมของญี่ปุ่น (ไม่ทราบผู้สร้าง)",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 60
+    },
+    {
+     "item_th": "น้ำเย็น",
+     "item_en": "cold water",
+     "ml": 120
+    }
+   ],
+   "method": "Stir เบา ๆ",
+   "glass": "Rocks หรือแก้วชง",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "ไม่มี",
+   "notes_th": "1:2 กับน้ำเย็น; คนเบา ๆ 3-4 รอบ ไม่ให้เจือจางเกิน",
+   "needs_bottles": [
+    "kuro-kirishima",
+    "satsuma-shiranami"
+   ],
+   "needs_bottles_th": [
+    "คุโระ คิริชิมะ",
+    "ซัทสึมะ ชิรานามิ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  },
+  "oyuwari": {
+   "id": "oyuwari",
+   "name_th": "โอยุวาริ",
+   "name_en": "Oyuwari",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "วิธีดื่มดั้งเดิมของญี่ปุ่น",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 60
+    },
+    {
+     "item_th": "น้ำร้อน",
+     "item_en": "hot water",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "ชง หรือแก้วทนร้อน",
+   "ice": "ไม่ใส่",
+   "garnish": "ไม่มี",
+   "notes_th": "น้ำร้อน 50-60°C เทลงโชจุก่อน แล้วค่อยคน; ใช้อิโมเพื่อเปิดกลิ่นหวาน",
+   "needs_bottles": [
+    "mori-izo-gold",
+    "kuro-kirishima"
+   ],
+   "needs_bottles_th": [
+    "โมริ อิโซ โกลด์",
+    "คุโระ คิริชิมะ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  },
+  "awamori-soda": {
+   "id": "awamori-soda",
+   "name_th": "อาวาโมริ โซดา",
+   "name_en": "Awamori & Soda",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "อาวาโมริ",
+     "item_en": "awamori",
+     "ml": 45
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอนหรือชิโควาซา",
+   "notes_th": "45 มล. เพราะอาวาโมริ 30%; ถ้าใช้ 43% ลดเหลือ 35 มล.",
+   "needs_bottles": [
+    "kumesen",
+    "zuisen"
+   ],
+   "needs_bottles_th": [
+    "คูเมเซ็น",
+    "ซุยเซ็น"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  },
+  "shochu-martini": {
+   "id": "shochu-martini",
+   "name_th": "โชจุ มาร์ตินี",
+   "name_en": "Shochu Martini",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โชจุข้าว",
+     "item_en": "rice shochu",
+     "ml": 60
+    },
+    {
+     "item_th": "ดรายเวอร์มุธ",
+     "item_en": "dry vermouth",
+     "ml": 10
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe แช่เย็น",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกยูซุหรือเลมอน",
+   "notes_th": "โชจุ 60 มล. กับเวอร์มุธ 10 มล.; ใช้โชจุข้าวที่กลิ่นกินโจ",
+   "needs_bottles": [
+    "torikai",
+    "hakutake-shiro"
+   ],
+   "needs_bottles_th": [
+    "โทริไก",
+    "ฮาคุทาเกะ ชิโระ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  },
+  "ume-shochu-highball": {
+   "id": "ume-shochu-highball",
+   "name_th": "อูเมะ โชจุ ไฮบอล",
+   "name_en": "Ume Shochu Highball",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โชจุ",
+     "item_en": "shochu",
+     "ml": 40
+    },
+    {
+     "item_th": "อุเมะชุ",
+     "item_en": "umeshu",
+     "ml": 20
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "ลูกบ๊วยดอง",
+   "notes_th": "โชจุ 40 มล. อุเมะชุ 20 มล. โซดา 90 มล.; อุเมะชุหวานจึงไม่ต้องเติมน้ำเชื่อม",
+   "needs_bottles": [
+    "iichiko-silhouette",
+    "hakutake-shiro"
+   ],
+   "needs_bottles_th": [
+    "อีชิโกะ ซิลูเอต",
+    "ฮาคุทาเกะ ชิโระ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "shochu"
+  }
+ }
+}
