@@ -1,4 +1,13 @@
 {
-  "note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, no glassware or scenery. Empty entry = no usable image found yet; the app's no-image list picks those up.",
-  "chivas-12": {"url": "https://thebottlesbkk.com/cdn/shop/products/Chivas_Regal_12_Years_240x.jpg?v=1769505723", "source": "https://thebottlesbkk.com/products/chivas-regal-12-year-malt-whisky-700-ml", "kind": "shop product page"}
+  "note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, label to camera, no glassware or scenery. Each entry was looked at before it was added. No entry = no usable image found yet; the app's no-image list picks those up.",
+  "chivas-12": {
+    "url": "https://thebottlesbkk.com/cdn/shop/products/Chivas_Regal_12_Years.jpg?v=1769505723",
+    "source": "https://thebottlesbkk.com/products/chivas-regal-12-year-malt-whisky-700-ml",
+    "kind": "shop product page"
+  },
+  "johnnie-walker-red": {
+    "url": "https://thebottlesbkk.com/cdn/shop/products/Johnnie_Walker_Red_Label.jpg?v=1762494134",
+    "source": "https://thebottlesbkk.com/products/johnnie-walker-red-label-70",
+    "kind": "shop product page"
+  }
 }
