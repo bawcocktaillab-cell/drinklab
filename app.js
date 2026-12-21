@@ -469,7 +469,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "10h";
+const BUILD = "10i";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1208,7 +1208,13 @@ function searchResults(q) {
     else if (x.name.toLowerCase().includes(n)) rank = 1;
     return { x, rank: rank + (x.type === 'brand' ? 0 : 0.5) };
   }).sort((a, b) => a.rank - b.rank).slice(0, 40).map(h => h.x);
-  const stand = Object.keys(DR.idx || {}).map(k => DR.idx[k]).filter(d => !(d.brands || []).length && (d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(n) >= 0).slice(0, 24);
+  /* library drinks that are not already in the rum index: either a recipe with no
+     bottle of its own, or one whose bottles live in another category (whisky, eau de vie) */
+  const stand = Object.keys(DR.idx || {}).map(k => DR.idx[k]).filter(d => {
+    if ((d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(n) < 0) return false;
+    if (!(d.brands || []).length) return true;
+    return (d.brands || []).some(b => catOfBrand(b.id));
+  }).slice(0, 24);
   const cats = catSearchHits(n);
   if (!hits.length && !stand.length && !cats.length) return `<div class="empty">${esc(u('search.none'))}</div>`;
   const brands = hits.filter(h => h.type === 'brand');
