@@ -1385,7 +1385,10 @@ async function ensureCat(slug) {
 function catChunkFor(slug, id) {
   const d = CATS.files[slug] || {};
   const c = d.chunks || {};
-  for (const k in c) if ((c[k].brands || []).indexOf(id) >= 0) return k;
+  for (const k in c) {
+    const list = Array.isArray(c[k]) ? c[k] : (c[k] && c[k].brands) || [];
+    if (list.indexOf(id) >= 0) return k;
+  }
   return null;
 }
 async function ensureCatBrand(slug, id) {
