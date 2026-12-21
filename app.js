@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11k";
+const BUILD = "11l";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -741,8 +741,11 @@ function brandStorage(b) {
       <div style="font-size:17px;line-height:1.7;margin-top:6px">${fld('b.' + b.id + '.storage.opened', st.opened || '', 'span')}</div>
       ${st.write_date ? `<div class="phon">${fld('b.' + b.id + '.storage.write_date', st.write_date, 'span')}</div>` : ''}
     </div>
-    ${(sv.temperature || sv.vessel) ? `<div class="subsec-label">${esc(g2('การเสิร์ฟ', 'How to serve'))}</div>
+    ${(sv.temperature || sv.vessel || sv.mizuwari || sv.oyuwari || sv.soda) ? `<div class="subsec-label">${esc(g2('การเสิร์ฟ', 'How to serve'))}</div>
       ${sv.temperature ? `<div class="kv"><div class="k">${esc(g2('อุณหภูมิ', 'Temperature'))}</div><div class="v">${fld('b.' + b.id + '.serve.temperature', sv.temperature, 'span')}</div></div>` : ''}
+      ${sv.mizuwari ? `<div class="kv"><div class="k">${esc(g2('มิซึวาริ (น้ำ)', 'Mizuwari (water)'))}</div><div class="v">${fld('b.' + b.id + '.serve.mizuwari', sv.mizuwari, 'span')}</div></div>` : ''}
+      ${sv.oyuwari ? `<div class="kv"><div class="k">${esc(g2('โอยุวาริ (น้ำร้อน)', 'Oyuwari (hot water)'))}</div><div class="v">${fld('b.' + b.id + '.serve.oyuwari', sv.oyuwari, 'span')}</div></div>` : ''}
+      ${sv.soda ? `<div class="kv"><div class="k">${esc(g2('โซดา (โซดะวาริ)', 'Soda-wari'))}</div><div class="v">${fld('b.' + b.id + '.serve.soda', sv.soda, 'span')}</div></div>` : ''}
       ${sv.vessel ? `<div class="kv"><div class="k">${esc(g2('ภาชนะ', 'Vessel'))}</div><div class="v">${fld('b.' + b.id + '.serve.vessel', sv.vessel, 'span')}</div></div>` : ''}` : ''}
     ${row('unopened', st.unopened)}
     ${st.note ? `<div class="bar-note">${fld('b.' + b.id + '.storage.note', st.note, 'span')}</div>` : ''}`);
@@ -1514,9 +1517,12 @@ function viewCat(slug) {
   const fams = catFams(c);
   const shelf = g => {
     const list = brands.filter(b => b.style_key === g.id || b.style_group === g.id);
+    const isStyle = ((d.styles || {}).groups || []).some(x => x.id === g.id);
     return catGroupHead(slug, g, list) + (list.length
       ? `<div class="cards">${list.map(b => catCard(b, slug)).join('')}</div>`
-      : `<div class="empty">${esc(g2('ช่องนี้ว่างอยู่ — ข้อมูลกำลังจัดทำ', 'This shelf is empty for now — the data is being prepared'))}</div>`);
+      : isStyle
+        ? `<div class="empty">${esc(g2('สไตล์นี้ไม่มีขวดในไฟล์ข้อมูล — อ่านคำอธิบายสไตล์', 'No bottle in this file for this style — read the style entry'))} <a class="group-link" href="#/cat/${esc(slug)}/styles#cs-${esc(g.id)}">${esc(g2('สไตล์', 'styles'))} →</a></div>`
+        : `<div class="empty">${esc(g2('ช่องนี้ว่างอยู่ — ข้อมูลกำลังจัดทำ', 'This shelf is empty for now — the data is being prepared'))}</div>`);
   };
   const blocks = fams
     ? fams.map(f => `<div class="group-head famhead" id="cf-${esc(f.id)}">
@@ -2273,6 +2279,18 @@ async function boot() {
       });
     } catch (e) { }
     try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
+    try {
+      const ish = await ensureJSON('data/img-shochu.json');
+      Object.keys(ish || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = ish[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).shochu || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
     try {
       const isk = await ensureJSON('data/img-sake.json');
       Object.keys(isk || {}).forEach(id => {
