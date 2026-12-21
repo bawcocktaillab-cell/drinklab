@@ -90,6 +90,8 @@ const UI = {
 
   'brand.guest': ['พูดกับแขก', 'Guest script'],
   'brand.intensity': ['โปรไฟล์รส 0-5', 'Intensity 0-5'],
+  'brand.storage': ['การเก็บรักษา', 'Storage'],
+  'brand.storageOpen': ['หลังเปิดแล้ว', 'Once opened'],
   'brand.tasting': ['กลิ่นและรส', 'Nose and palate'],
   'brand.deep': ['ชิมละเอียด', 'Deep tasting'],
   'brand.howToTaste': ['วิธีชิม', 'How to taste'],
@@ -469,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11e";
+const BUILD = "11f";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -726,6 +728,20 @@ function brandScript(b) {
     ${gs.phonetic ? `<div class="phon">${esc(gs.phonetic)}</div>` : ''}
     ${gs.note ? `<div class="note">${fld('b.' + b.id + '.guest_script.note', gs.note, 'span')}</div>` : ''}
   </div>`;
+}
+
+function brandStorage(b) {
+  const st = b.storage || {};
+  if (!st.opened && !st.unopened && !st.note) return '';
+  const row = (k, v) => v ? `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.storage.' + k, v, 'span')}</div></div>` : '';
+  return sec('storage', 'STORAGE', 'brand.storage', `
+    <div class="script" style="margin-bottom:12px">
+      <div class="sec-label">${esc(u('brand.storageOpen'))}</div>
+      <div style="font-size:17px;line-height:1.7;margin-top:6px">${fld('b.' + b.id + '.storage.opened', st.opened || '', 'span')}</div>
+      ${st.write_date ? `<div class="phon">${fld('b.' + b.id + '.storage.write_date', st.write_date, 'span')}</div>` : ''}
+    </div>
+    ${row('unopened', st.unopened)}
+    ${st.note ? `<div class="bar-note">${fld('b.' + b.id + '.storage.note', st.note, 'span')}</div>` : ''}`);
 }
 
 function brandIntensity(b) {
@@ -1446,7 +1462,7 @@ function catFams(c) { return (c && c.families && c.families.length) ? c.families
 function catFam(c, id) { return (catFams(c) || []).find(f => f.id === id) || null; }
 function viewSpirits() {
   const list = catList();
-  const rows = list.map(c => {
+  const row = c => {
     const fams = catFams(c);
     const metaLine = fams
       ? `${fams.length} ${esc(g2('สาย', 'traditions'))} · ${(c.groups || []).length} ${esc(g2('สไตล์', 'styles'))}`
@@ -1459,15 +1475,24 @@ function viewSpirits() {
       <div class="style">${c.brands ? esc(c.brands + ' ' + g2('ขวด', 'bottles')) : comingChip()}</div>
     </div>
   </a>`;
-  }).join('');
+  };
+  const spirits = list.filter(c => c.kind !== 'modifier');
+  const mods = list.filter(c => c.kind === 'modifier');
+  const rows = spirits.map(row).join('');
+  const modRows = mods.map(row).join('');
   return `<div class="hero">
-    <div class="eyebrow">${esc(g2('เหล้าอื่น', 'OTHER SPIRITS'))} · ${list.length}</div>
+    <div class="eyebrow">${esc(g2('เหล้าอื่น', 'OTHER SPIRITS'))} · ${spirits.length}</div>
     <h1>${esc(g2('เหล้าหลายชนิด หนึ่งคลัง', 'Every spirit, one library'))}</h1>
     <p>${esc(g2('แต่ละชนิดมีหน้าของตัวเอง แบ่งกลุ่มตามแกนที่สำคัญจริงของมัน พร้อมประวัติ การผลิต การชิม ค็อกเทล และคำพูดกับแขก และจะค่อย ๆ เติมขวดลงไปเมื่อข้อมูลผ่านการตรวจแล้ว',
       'Each spirit has its own page, grouped by the axis that actually matters for it, with history, production, tasting, cocktails and the words for a guest. Bottles land in as the researched data arrives.'))}</p>
   </div>
   <div class="heroacts"><a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a></div>
-  <div class="cards">${rows}</div>`;
+  <div class="cards">${rows}</div>
+  ${mods.length ? `<div class="group-head" style="margin-top:26px"><h2>${esc(g2('ตัวปรับรส ไม่ใช่เหล้า', 'Modifiers, not spirits'))}</h2>
+    <div class="group-meta"><span class="group-count">${esc(g2('ดีกรีต่ำ 15-16.5% · เก็บในตู้เย็นหลังเปิด', 'Low ABV 15-16.5% · fridge after opening'))}</span></div></div>
+    <p class="f">${esc(g2('เวอร์มุธเป็นไวน์ปรุงกลิ่น ไม่ใช่เหล้ากลั่น จึงเก็บและเสิร์ฟต่างจากขวดอื่นในหน้านี้',
+      'Vermouth is aromatised wine, not a distilled spirit, so it is stored and served differently from everything else on this page.'))}</p>
+    <div class="cards">${modRows}</div>` : ''}`;
 }
 function catGroupHead(slug, g, list) {
   return `<div class="group-head" id="cg-${esc(g.id)}">
@@ -1605,6 +1630,7 @@ function viewCatBrand(slug, id) {
       'The deep notes on this page (history, distillation, tasting) are the English source text.'))}</div>`;
     return catBrandHero(slug, c, b) + deepNote
       + sec('script', 'SCRIPT', 'brand.guest', brandScript(b))
+      + brandStorage(b)
       + (b.intensity_scores ? brandIntensity(b) : '')
       + brandTasting(b)
       + (b.production || b.distillation_detail || b.fermentation_and_cask
@@ -2229,6 +2255,18 @@ async function boot() {
       });
     } catch (e) { }
     try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
+    try {
+      const iv = await ensureJSON('data/img-vermouth.json');
+      Object.keys(iv || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = iv[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).vermouth || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
     try {
       const iw = await ensureJSON('data/img-whisky.json');
       Object.keys(iw || {}).forEach(id => {
