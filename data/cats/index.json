@@ -358,10 +358,12 @@
    "id": "sake",
    "name": "Sake",
    "name_th": "สาเก",
-   "axis_en": "Grade",
-   "axis_th": "เกรด",
-   "status": "coming",
-   "brands": 0,
+   "axis_en": "Grade (rice polishing)",
+   "axis_th": "เกรด (อัตราการขัดข้าว)",
+   "status": "ready",
+   "brands": 6,
+   "cocktails": 8,
+   "subgroups": [],
    "groups": [
     {
      "id": "junmai",
@@ -377,9 +379,13 @@
      "id": "daiginjo",
      "name": "Daiginjo",
      "name_th": "ไดกินโจ"
+    },
+    {
+     "id": "nama-genshu",
+     "name": "Nama genshu",
+     "name_th": "นามะ เก็นชุ (สด ไม่เจือจาง)"
     }
-   ],
-   "subgroups": []
+   ]
   }
  ]
 }
