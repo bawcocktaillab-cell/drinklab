@@ -9,7 +9,7 @@
    "axis_en": "Tradition and style",
    "axis_th": "สายการผลิตและสไตล์",
    "status": "ready",
-   "brands": 56,
+   "brands": 93,
    "families": [
     {
      "id": "scotch",
@@ -17,6 +17,13 @@
      "name_th": "สก็อตช์วิสกี้",
      "brands": 56,
      "styles": 7
+    },
+    {
+     "id": "american",
+     "name": "American whiskey",
+     "name_th": "อเมริกันวิสกี้",
+     "brands": 37,
+     "styles": 5
     }
    ],
    "groups": [
@@ -61,10 +68,40 @@
      "name": "Islands (not a legal region)",
      "name_th": "หมู่เกาะ (ไม่ใช่ภูมิภาคตามกฎหมาย)",
      "family": "scotch"
+    },
+    {
+     "id": "american-bourbon",
+     "name": "Bourbon",
+     "name_th": "เบอร์เบิน",
+     "family": "american"
+    },
+    {
+     "id": "american-tennessee",
+     "name": "Tennessee whiskey",
+     "name_th": "เทนเนสซีวิสกี้",
+     "family": "american"
+    },
+    {
+     "id": "american-rye",
+     "name": "Rye whiskey",
+     "name_th": "ไรย์วิสกี้",
+     "family": "american"
+    },
+    {
+     "id": "american-wheated",
+     "name": "Wheated bourbon",
+     "name_th": "วีทเต็ดเบอร์เบิน",
+     "family": "american"
+    },
+    {
+     "id": "american-corn-whiskey",
+     "name": "Corn whiskey",
+     "name_th": "คอร์นวิสกี้",
+     "family": "american"
     }
    ],
    "subgroups": [],
-   "cocktails": 12
+   "cocktails": 14
   },
   {
    "id": "eau-de-vie",
