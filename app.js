@@ -465,8 +465,16 @@ async function ensureBrand(id) {
   if (!S.full[id]) await loadChunk(chunkFor(id));
   return S.full[id] || s0;
 }
+/* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
+   minutes after a deploy, and without this a phone can pair new code with old
+   data. Bump BUILD with the asset version on every ship. */
+const BUILD = '10d';
+function stamped(url) {
+  if (!url || /^https?:/i.test(url)) return url;
+  return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
+}
 async function ensureJSON(url) {
-  const res = await fetch(url, { cache: 'no-cache' });
+  const res = await fetch(stamped(url), { cache: 'no-cache' });
   if (!res.ok) throw new Error(res.status + ' ' + url);
   return res.json();
 }
@@ -1398,7 +1406,7 @@ async function ensureCatBrand(slug, id) {
   const chunk = catChunkFor(slug, id);
   if (!chunk || CATS.loaded[slug + '/' + chunk]) return base;
   try {
-    const res = await fetch('data/cats/' + slug + '/' + chunk + '.json', { cache: 'no-cache' });
+    const res = await fetch(stamped('data/cats/' + slug + '/' + chunk + '.json'), { cache: 'no-cache' });
     if (!res.ok) return base;
     const j = await res.json();
     (j.en || []).forEach(b => { CATS.full[slug + '/' + b.id] = b; });
@@ -2176,7 +2184,7 @@ async function boot() {
   try { saved = localStorage.getItem('dl-lang'); } catch (e) { }
   if (saved === 'en' || saved === 'th') S.lang = saved;
   try {
-    const enRes = await fetch('data/index.json', { cache: 'no-cache' });
+    const enRes = await fetch(stamped('data/index.json'), { cache: 'no-cache' });
     if (!enRes.ok) throw new Error('data/index.json HTTP ' + enRes.status);
     S.en = await enRes.json();
     S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, S.en.th || {});
