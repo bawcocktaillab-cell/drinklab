@@ -9,7 +9,7 @@
    "axis_en": "Tradition and style",
    "axis_th": "สายการผลิตและสไตล์",
    "status": "ready",
-   "brands": 124,
+   "brands": 56,
    "families": [
     {
      "id": "scotch",
@@ -17,141 +17,54 @@
      "name_th": "สก็อตช์วิสกี้",
      "brands": 56,
      "styles": 7
-    },
-    {
-     "id": "american",
-     "name": "American whiskey",
-     "name_th": "อเมริกันวิสกี้",
-     "brands": 37,
-     "styles": 4
-    },
-    {
-     "id": "japanese",
-     "name": "Japanese whisky",
-     "name_th": "ญี่ปุ่นวิสกี้",
-     "brands": 20,
-     "styles": 4
-    },
-    {
-     "id": "irish",
-     "name": "Irish whiskey",
-     "name_th": "ไอริชวิสกี้",
-     "brands": 11,
-     "styles": 3
     }
    ],
    "groups": [
     {
      "id": "scotch-blended",
      "name": "Blended Scotch (a style, not a region)",
-     "name_th": "",
+     "name_th": "เบลนด์สก็อตช์ (สไตล์ ไม่ใช่ภูมิภาค)",
      "family": "scotch"
     },
     {
      "id": "scotch-speyside",
      "name": "Speyside",
-     "name_th": "",
+     "name_th": "สเปย์ไซด์",
      "family": "scotch"
     },
     {
      "id": "scotch-highland",
      "name": "Highland",
-     "name_th": "",
+     "name_th": "ไฮแลนด์",
      "family": "scotch"
     },
     {
      "id": "scotch-islay",
      "name": "Islay",
-     "name_th": "",
+     "name_th": "ไอลีย์",
      "family": "scotch"
     },
     {
      "id": "scotch-lowland",
      "name": "Lowland",
-     "name_th": "",
+     "name_th": "โลว์แลนด์",
      "family": "scotch"
     },
     {
      "id": "scotch-campbeltown",
      "name": "Campbeltown",
-     "name_th": "",
+     "name_th": "แคมเบลทาวน์",
      "family": "scotch"
     },
     {
      "id": "scotch-islands",
      "name": "Islands (not a legal region)",
-     "name_th": "",
+     "name_th": "หมู่เกาะ (ไม่ใช่ภูมิภาคตามกฎหมาย)",
      "family": "scotch"
-    },
-    {
-     "id": "american-bourbon",
-     "name": "Bourbon",
-     "name_th": "",
-     "family": "american"
-    },
-    {
-     "id": "american-tennessee",
-     "name": "Tennessee whiskey",
-     "name_th": "",
-     "family": "american"
-    },
-    {
-     "id": "american-rye",
-     "name": "Rye whiskey",
-     "name_th": "",
-     "family": "american"
-    },
-    {
-     "id": "american-wheated",
-     "name": "Wheated bourbon",
-     "name_th": "",
-     "family": "american"
-    },
-    {
-     "id": "japanese-japanese-whisky",
-     "name": "Japanese whisky",
-     "name_th": "",
-     "family": "japanese"
-    },
-    {
-     "id": "japanese-japanese-single-malt",
-     "name": "Japanese single malt",
-     "name_th": "",
-     "family": "japanese"
-    },
-    {
-     "id": "japanese-japanese-blended",
-     "name": "Japanese blended whisky",
-     "name_th": "",
-     "family": "japanese"
-    },
-    {
-     "id": "japanese-japanese-blended-malt",
-     "name": "Japanese blended malt",
-     "name_th": "",
-     "family": "japanese"
-    },
-    {
-     "id": "irish-irish-blended",
-     "name": "Blended Irish whiskey",
-     "name_th": "",
-     "family": "irish"
-    },
-    {
-     "id": "irish-irish-single-pot-still",
-     "name": "Single pot still Irish whiskey",
-     "name_th": "",
-     "family": "irish"
-    },
-    {
-     "id": "irish-irish-single-malt",
-     "name": "Single malt Irish whiskey",
-     "name_th": "",
-     "family": "irish"
     }
    ],
    "subgroups": [],
-   "cocktails": 17
+   "cocktails": 12
   },
   {
    "id": "eau-de-vie",
