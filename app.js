@@ -469,7 +469,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "10w";
+const BUILD = "10x";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
