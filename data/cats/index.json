@@ -206,28 +206,45 @@
    "id": "vermouth",
    "name": "Vermouth",
    "name_th": "เวอร์มุธ",
-   "axis_en": "Style",
-   "axis_th": "สไตล์",
-   "status": "coming",
-   "brands": 0,
+   "axis_en": "Style and sweetness",
+   "axis_th": "สไตล์และความหวาน",
+   "status": "ready",
+   "brands": 13,
    "groups": [
     {
-     "id": "dry",
-     "name": "Dry",
-     "name_th": "ดราย"
+     "id": "rosso",
+     "name": "Sweet red vermouth",
+     "name_th": "เวอร์มุธแดง (Rosso/Rouge)"
     },
     {
      "id": "bianco",
-     "name": "Bianco",
-     "name_th": "เบียงโก"
+     "name": "White sweet vermouth",
+     "name_th": "เวอร์มุธขาว (Bianco/Blanc)"
     },
     {
-     "id": "rosso",
-     "name": "Rosso (sweet)",
-     "name_th": "รอสโซ (หวาน)"
+     "id": "dry",
+     "name": "Dry vermouth",
+     "name_th": "เวอร์มุธแห้ง (Dry/Extra Dry)"
+    },
+    {
+     "id": "vermouth-amaro",
+     "name": "Vermouth amaro",
+     "name_th": "เวอร์มุธอมาโร"
+    },
+    {
+     "id": "torino-pgi",
+     "name": "Vermouth di Torino",
+     "name_th": "เวอร์มุธ ตูริน (PGI)"
+    },
+    {
+     "id": "aromatized-aperitivo",
+     "name": "Aromatised wine aperitivo",
+     "name_th": "ไวน์ปรุงกลิ่นอเปอริติโว (ไม่ใช่เวอร์มุธ)"
     }
    ],
-   "subgroups": []
+   "subgroups": [],
+   "cocktails": 20,
+   "kind": "modifier"
   },
   {
    "id": "grappa",
