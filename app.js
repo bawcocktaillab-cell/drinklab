@@ -468,7 +468,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = '10e';
+const BUILD = "10f";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1501,7 +1501,7 @@ function viewCat(slug) {
   </div>
   <div class="heroacts">
     <a class="chip gold" href="#/cat/${esc(slug)}/styles">${esc(g2('อ่านสไตล์และการผลิต', 'Styles and production'))} →</a>
-    ${d.comparison ? `<a class="chip gold" href="#/cat/${esc(slug)}/compare">${esc(g2('ตารางเทียบทุกขวด', 'Compare every bottle'))} →</a>` : ''}
+    ${(d.comparison || catFams(c)) ? `<a class="chip gold" href="#/cat/${esc(slug)}/compare">${esc(g2('ตารางเทียบทุกขวด', 'Compare every bottle'))} →</a>` : ''}
   </div>
   ${blocks}`;
 }
@@ -1630,10 +1630,19 @@ function viewCatBrand(slug, id) {
   ${(b.cocktails || []).length ? secBlock('COCKTAILS', b.cocktails.map(x => `<div class="kv"><div class="k">${drinkLink(x.name, 'dl')}</div><div class="v">${esc(x.ratio || '')}</div></div>`).join('')) : ''}
   ${(b.sources || []).length ? secBlock(g2('ที่มา', 'SOURCES'), `<div class="src-list">${b.sources.map(x => `<div><a href="${esc(x.url || x)}" target="_blank" rel="noopener">${esc(x.url || x)}</a></div>`).join('')}</div>`) : ''}`;
 }
+async function ensureCatCompare(slug) {
+  CATS.cmp = CATS.cmp || {};
+  if (CATS.cmp[slug] !== undefined) return CATS.cmp[slug];
+  try {
+    const j = await ensureJSON('data/cats/' + slug + '-compare.json');
+    CATS.cmp[slug] = (j && j.comparison) || j || null;
+  } catch (e) { CATS.cmp[slug] = null; }
+  return CATS.cmp[slug];
+}
 function viewCatCompare(slug) {
   const c = catMeta(slug);
   const d = CATS.files[slug] || {};
-  const cmp = d.comparison;
+  const cmp = d.comparison || ((CATS.cmp || {})[slug] || null);
   if (!c || !cmp) return `<div class="empty">—</div>`;
   const fams = catFams(c);
   const keys = fams ? fams.map(f => f.id).filter(k => cmp[k]) : Object.keys(cmp);
@@ -2004,7 +2013,7 @@ async function render() {
     else if (seg0[0] === 'gin') { await ensureGin(); if (seg0[1] === 'brand' && seg0[2]) await ensureGinBrand(seg0[2]); }
     else if (seg0[0] === 'spirits') { await ensureCats(); }
     else if (seg0[0] === 'nophoto') { await ensureGin(); await ensureCats(); for (const c of catList()) { await ensureCat(c.id); } }
-    else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
+    else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'compare') await ensureCatCompare(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
     else if (seg0[0] === 'drink' || seg0[0] === 'drinks') { await ensureDrinks(); const dd = DR.idx[seg0[1]]; await ensureCats(); if (dd && dd.type && catMeta(dd.type)) await ensureCat(dd.type); }
     else if (seg0[0] === 'search') { await ensureDrinks(); await ensureCats(); }
   } catch (err) { /* view renders with what it has */ }
