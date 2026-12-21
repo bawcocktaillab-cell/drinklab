@@ -1,13 +1,73 @@
 {
-  "note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, label to camera, no glassware or scenery. Each entry was looked at before it was added. No entry = no usable image found yet; the app's no-image list picks those up.",
-  "chivas-12": {
-    "url": "https://thebottlesbkk.com/cdn/shop/products/Chivas_Regal_12_Years.jpg?v=1769505723",
-    "source": "https://thebottlesbkk.com/products/chivas-regal-12-year-malt-whisky-700-ml",
-    "kind": "shop product page"
-  },
-  "johnnie-walker-red": {
-    "url": "https://thebottlesbkk.com/cdn/shop/products/Johnnie_Walker_Red_Label.jpg?v=1762494134",
-    "source": "https://thebottlesbkk.com/products/johnnie-walker-red-label-70",
-    "kind": "shop product page"
-  }
+ "note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, label to camera, no glassware or scenery. Each entry was looked at before it was added. No entry = no usable image found yet; the app's no-image list picks those up.",
+ "chivas-12": {
+  "url": "https://thebottlesbkk.com/cdn/shop/products/Chivas_Regal_12_Years.jpg?v=1769505723",
+  "source": "https://thebottlesbkk.com/products/chivas-regal-12-year-malt-whisky-700-ml",
+  "kind": "shop product page"
+ },
+ "johnnie-walker-red": {
+  "url": "https://thebottlesbkk.com/cdn/shop/products/Johnnie_Walker_Red_Label.jpg?v=1762494134",
+  "source": "https://thebottlesbkk.com/products/johnnie-walker-red-label-70",
+  "kind": "shop product page"
+ },
+ "johnnie-walker-black": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/v/211/31953_source_1795377037.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/johnnie-walker-black-label-12-year-old-whisky/",
+  "kind": "shop product page"
+ },
+ "vat-69": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/31383_source_1758882684.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/vat-69/vat-69-blended-scotch-whisky/",
+  "kind": "shop product page"
+ },
+ "jameson-original": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/b/501/31144_source_1795600878.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/john-jameson-and-son/jamesons-irish-whiskey/",
+  "kind": "shop product page"
+ },
+ "jameson-black-barrel": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/50939_source_1790778684.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/john-jameson-and-son/jameson-black-barrel-whisky/",
+  "kind": "shop product page"
+ },
+ "jack-daniels-old-no7": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/z/339/31286_source_1797502847.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/jack-daniels-tennessee-whiskey/",
+  "kind": "shop product page"
+ },
+ "famous-grouse": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/c/752/33349_source_1796630446.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/famous-grouse-blended-scotch-whisky/",
+  "kind": "shop product page"
+ },
+ "wild-turkey-101": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/f/231/31288_source_1797600029.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/wild-turkey-101-whiskey/",
+  "kind": "shop product page"
+ },
+ "100-pipers": {
+  "url": "https://img.thewhiskyexchange.com/540/blend_1007.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/52044/100-pipers",
+  "kind": "shop product page"
+ },
+ "makers-mark": {
+  "url": "https://img.thewhiskyexchange.com/540/brbon_mak1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/1168/makers-mark",
+  "kind": "shop product page"
+ },
+ "buffalo-trace": {
+  "url": "https://img.thewhiskyexchange.com/540/brbon_buf11.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/15620/buffalo-trace-bourbon",
+  "kind": "shop product page"
+ },
+ "woodford-reserve": {
+  "url": "https://img.thewhiskyexchange.com/540/brbon_woo3.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/1251/woodford-reserve-distillers-select",
+  "kind": "shop product page"
+ },
+ "bulleit-bourbon": {
+  "url": "https://img.thewhiskyexchange.com/540/brbon_bul8.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/22222/bulleit-bourbon-whiskey",
+  "kind": "shop product page"
+ }
 }
