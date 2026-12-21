@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11l";
+const BUILD = "11m";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -736,11 +736,11 @@ function brandStorage(b) {
   if (!st.opened && !st.unopened && !st.note && !sv.temperature && !sv.vessel) return '';
   const row = (k, v) => v ? `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.storage.' + k, v, 'span')}</div></div>` : '';
   return sec('storage', 'STORAGE', 'brand.storage', `
-    <div class="script" style="margin-bottom:12px">
+    ${(st.opened || st.write_date) ? `<div class="script" style="margin-bottom:12px">
       <div class="sec-label">${esc(u('brand.storageOpen'))}</div>
-      <div style="font-size:17px;line-height:1.7;margin-top:6px">${fld('b.' + b.id + '.storage.opened', st.opened || '', 'span')}</div>
+      ${st.opened ? `<div style="font-size:17px;line-height:1.7;margin-top:6px">${fld('b.' + b.id + '.storage.opened', st.opened, 'span')}</div>` : ''}
       ${st.write_date ? `<div class="phon">${fld('b.' + b.id + '.storage.write_date', st.write_date, 'span')}</div>` : ''}
-    </div>
+    </div>` : ''}
     ${(sv.temperature || sv.vessel || sv.mizuwari || sv.oyuwari || sv.soda) ? `<div class="subsec-label">${esc(g2('การเสิร์ฟ', 'How to serve'))}</div>
       ${sv.temperature ? `<div class="kv"><div class="k">${esc(g2('อุณหภูมิ', 'Temperature'))}</div><div class="v">${fld('b.' + b.id + '.serve.temperature', sv.temperature, 'span')}</div></div>` : ''}
       ${sv.mizuwari ? `<div class="kv"><div class="k">${esc(g2('มิซึวาริ (น้ำ)', 'Mizuwari (water)'))}</div><div class="v">${fld('b.' + b.id + '.serve.mizuwari', sv.mizuwari, 'span')}</div></div>` : ''}
