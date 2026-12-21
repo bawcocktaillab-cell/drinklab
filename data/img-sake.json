@@ -1,1 +1,33 @@
-{"_note":"sake bottle images: url per bottle id, plain packshot on white"}
+{
+ "hakkaisan-junmai-ginjo": {
+  "url": "https://japanstore.vtexassets.com/arquivos/ids/160753-800-auto?v=636808449446230000&width=800&height=auto&aspect=true",
+  "source": "https://www.japanstore.com.br/sake-junmai-ginjo-sparkling-awa-720ml-hakkaisan/p",
+  "w": 800,
+  "h": 799
+ },
+ "kubota-manju": {
+  "url": "https://static.wixstatic.com/media/01acda_a04a6620950c4b2196c539483ad8bf4b~mv2.png/v1/fill/w_780,h_780,al_c/file.png",
+  "source": "https://www.sakenomics101.com/products/kubota-manju",
+  "w": 780,
+  "h": 780
+ },
+ "kikusui-funaguchi": {
+  "url": "https://ozawa.ca/wp-content/uploads/2025/09/AL-4104-800x800.png",
+  "source": "https://ozawa.ca/product/kikusui-funaguchi-sparkling-sake/",
+  "w": 800,
+  "h": 800
+ },
+ "dewazakura-oka": {
+  "url": "https://www.family.co.jp/content/dam/family/goods/5512089.jpg",
+  "source": "https://www.family.co.jp/goods/alcohol/5512089.html",
+  "w": 600,
+  "h": 800
+ },
+ "dassai-45": {
+  "url": "https://dassai.com/en/files/dassai45.jpg",
+  "source": "https://dassai.com/en/product/main/45.html",
+  "w": 0,
+  "h": 0
+ },
+ "_note": "Plain packshots only; source is the page the image came from. Otokoyama Kimoto left empty: no clean packshot of that expression found."
+}
