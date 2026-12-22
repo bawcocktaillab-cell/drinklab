@@ -1599,6 +1599,126 @@
    "abv": "28-40%",
    "style": "Rice white spirit (category entry)",
    "cat": "thai-spirits"
+  },
+  {
+   "id": "chamisul-fresh",
+   "name": "Jinro Chamisul Fresh",
+   "name_th": "ชามีซึล เฟรช",
+   "abv": "16.5%",
+   "style": "โซจูเจือจาง (diluted soju)",
+   "cat": "soju"
+  },
+  {
+   "id": "chamisul-original",
+   "name": "Jinro Chamisul Original",
+   "name_th": "ชามีซึล ออริจินัล",
+   "abv": "20.1%",
+   "style": "โซจูเจือจาง",
+   "cat": "soju"
+  },
+  {
+   "id": "jinro-is-back",
+   "name": "Jinro is Back",
+   "name_th": "จินโร อิส แบ็ก",
+   "abv": "16.9%",
+   "style": "โซจูเจือจาง",
+   "cat": "soju"
+  },
+  {
+   "id": "chum-churum",
+   "name": "Chum Churum",
+   "name_th": "ช็อม ช็อรัม",
+   "abv": "16.9%",
+   "style": "โซจูเจือจาง",
+   "cat": "soju"
+  },
+  {
+   "id": "soonhari",
+   "name": "Chum Churum Soonhari",
+   "name_th": "ซุนฮารี (โซจูผลไม้)",
+   "abv": "12%",
+   "style": "โซจูผลไม้",
+   "cat": "soju"
+  },
+  {
+   "id": "hallasan-original",
+   "name": "Hallasan Original Soju",
+   "name_th": "ฮัลลาซัน ออริจินัล",
+   "abv": "21%",
+   "style": "โซจูเจือจาง",
+   "cat": "soju"
+  },
+  {
+   "id": "hwayo",
+   "name": "Hwayo Soju",
+   "name_th": "ฮวาโย",
+   "abv": "25%",
+   "style": "โซจูกลั่น (distilled soju)",
+   "cat": "soju"
+  },
+  {
+   "id": "andong-soju",
+   "name": "Andong Soju",
+   "name_th": "อันดง โซจู",
+   "abv": "45%",
+   "style": "โซจูกลั่นแบบดั้งเดิม",
+   "cat": "soju"
+  },
+  {
+   "id": "tokki-white-label",
+   "name": "Tokki Soju White Label",
+   "name_th": "ทกกี ไวต์ เลเบล",
+   "abv": "23%",
+   "style": "โซจูกลั่น (craft)",
+   "cat": "soju"
+  },
+  {
+   "id": "nonino-merlot",
+   "name": "Nonino Merlot Grappa Monovitigno",
+   "name_th": "โนนิโน เมอร์โลต์ โมโนวิตินโญ",
+   "abv": "41%",
+   "style": "กรัปปาโมโนวิตินโญ (พันธุ์เดียว)",
+   "cat": "grappa"
+  },
+  {
+   "id": "nardini-bianca",
+   "name": "Nardini Bianca 50%",
+   "name_th": "นาร์ดินี เบียงกา 50",
+   "abv": "50%",
+   "style": "กรัปปาขาว (bianca)",
+   "cat": "grappa"
+  },
+  {
+   "id": "nonino-ue",
+   "name": "Nonino Ùe Cru Moscato",
+   "name_th": "โนนิโน อูเอ ครู มอสกาโต",
+   "abv": "41%",
+   "style": "กรัปปาพันธุ์เดียว (หอม)",
+   "cat": "grappa"
+  },
+  {
+   "id": "sarpa-di-poli",
+   "name": "Sarpa di Poli",
+   "name_th": "ซาร์ปา ดิ โปลี",
+   "abv": "40%",
+   "style": "กรัปปาผสมพันธุ์",
+   "cat": "grappa"
+  },
+  {
+   "id": "marolo-barolo",
+   "name": "Marolo Grappa di Barolo",
+   "name_th": "มาโรโล กรัปปา ดิ บาโรโล",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "style": "กรัปปาพันธุ์เดียว (เนบเบียวโล)",
+   "cat": "grappa"
+  },
+  {
+   "id": "sibona-moscato",
+   "name": "Sibona Grappa di Moscato",
+   "name_th": "ซิโบนา กรัปปา ดิ มอสกาโต",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "style": "กรัปปาพันธุ์เดียว (หอม)",
+   "cat": "grappa"
   }
  ]
 }
