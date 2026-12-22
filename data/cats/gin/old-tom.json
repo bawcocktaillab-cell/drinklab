@@ -1,0 +1,471 @@
+{
+ "en": [
+  {
+   "id": "haymans-old-tom",
+   "name": "Hayman's Old Tom Gin",
+   "abv": "41.4%",
+   "abv_note": "41.4%.",
+   "country": "United Kingdom",
+   "region": "Balham, London",
+   "base_material": "Neutral grain spirit, pot still",
+   "style_family": "Old Tom",
+   "what_makes_it_different": "The only gin in this file with deliberate sweetness: it changes what a Martinez and a Collins taste like.",
+   "production": {
+    "method": "Steeped and distilled in London on the family's ten-botanical recipe from the 1860s, then lightly sweetened to make it an Old Tom.",
+    "ageing": "Unaged",
+    "defining_step": "A family recreation of an 1860s sweetened gin: juniper and liquorice with a soft, rounded sweetness."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica root",
+     "Lemon peel",
+     "Orange peel",
+     "Orris root",
+     "Cinnamon",
+     "Cassia",
+     "Nutmeg",
+     "Liquorice"
+    ],
+    "published_as": "full",
+    "note": "Ten botanicals, the same family set used across the Hayman range; the Old Tom is lightly sweetened on top of that.",
+    "source": "https://www.gin.directory/reviews/haymans-old-tom-gin"
+   },
+   "tasting": {
+    "nose": "Juniper, sweet citrus peel, liquorice root, gentle cinnamon and nutmeg warmth, with a rounded sweetness.",
+    "palate": "Gently sweet with liquorice richness, juniper authority, orange and lemon citrus, warm baking spices and a smooth rounded mouthfeel.",
+    "finish": "Medium: liquorice sweetness, gentle spice and a clean juniper close.",
+    "overall": "The bridge between sweet 18th-century gin and dry London gin: soft, sweet-edged and juniper-led.",
+    "source": "https://www.gin.directory/reviews/haymans-old-tom-gin"
+   },
+   "bartender_use": {
+    "role": "The historical gin for Martinez, Tom Collins and old recipes",
+    "classic_drinks": [
+     "Martinez",
+     "Tom Collins",
+     "Pink Gin",
+     "Gin & Tonic"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Drinks where added sugar would unbalance the recipe"
+    ],
+    "thai_bar_note": "Imported in small volumes; check specialist Bangkok retailers."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "orange",
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cinnamon",
+      "cassia",
+      "nutmeg",
+      "liquorice"
+     ],
+     "sweet_syrups": [
+      "sugar"
+     ],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "sweet vermouth",
+      "maraschino"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "clove"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Very sweet liqueurs"
+    ],
+    "note": "Botanicals and tasting are documented by a named review source; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [
+    {
+     "url": "https://www.gin.directory/reviews/haymans-old-tom-gin",
+     "publisher": "Gin.Directory",
+     "supports": "Ten botanicals, nose, palate, finish, 40-41.4%"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin",
+     "publisher": "Difford's Guide",
+     "supports": "41.4%, 1860s family recipe, ten botanicals"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "The Hayman family (fifth generation)",
+    "year": "Recipe from the 1860s; relaunched as a modern brand in the 2000s",
+    "place": "London",
+    "why": "Old Tom is the style that sat between the sweet gins of the 18th century and dry London gin, and the Haymans are one of the few families that can trace a recipe back to it. Christopher Hayman rebuilt the style from the family's own 1860s recipe.",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin",
+     "https://www.gin.directory/reviews/haymans-old-tom-gin"
+    ],
+    "confidence": "verified"
+   },
+   "distillation_detail": {
+    "stills": "Pot still.",
+    "distillations": "Single distillation after a steep.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "not_published": [
+     "cut points",
+     "sugar addition level"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "Lightly sweetened after distillation (level not published).",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "41.4%.",
+    "not_published": [
+     "sugar level",
+     "chill filtration"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper and sweet citrus peel.",
+    "aroma_mid": "Liquorice and baking spice.",
+    "aroma_late": "Nutmeg and a clean juniper close.",
+    "texture_body": "Medium, rounded.",
+    "sweetness": "Medium.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://www.gin.directory/reviews/haymans-old-tom-gin"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [
+    {
+     "vs": "plymouth-gin",
+     "shared": "Both are soft historical gins.",
+     "different": "Hayman's is lightly sweet; Plymouth is dry.",
+     "substitute": "No: different drinks.",
+     "note": ""
+    },
+    {
+     "vs": "beefeater",
+     "shared": "Both are London-made.",
+     "different": "Hayman's is sweetened and liquorice-led; Beefeater is dry and orange-led.",
+     "substitute": "Only in a Martinez.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 20 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir",
+     "method": "Stir",
+     "why": "This is the gin the Martinez was written for.",
+     "beginner_mistake": "Using a London Dry and wondering why it is sharp.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "why": "Its sweetness replaces some of the syrup.",
+     "beginner_mistake": "Adding 20 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Pink Gin",
+     "ratio": "50 ml gin, 3 dashes Angostura, chilled water to taste; stir",
+     "method": "Stir",
+     "why": "The original Old Tom serve.",
+     "beginner_mistake": "Too much bitters.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "cured ham",
+     "soft cheese",
+     "fruit cake"
+    ],
+    "avoid": [
+     "sashimi",
+     "very spicy food"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Old Tom",
+     "meaning": "A style, not a legal category: gin with a little sweetness.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin"
+    },
+    {
+     "term": "Compound gin",
+     "meaning": "Gin made by flavouring spirit without redistillation; not what this is.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Hayman's Old Tom",
+     "abv": "41.4%",
+     "age": "Unaged",
+     "production_difference": "Ten botanicals, lightly sweetened",
+     "taste_difference": "Liquorice, orange, soft sweetness",
+     "when_to_use": "Martinez, Collins",
+     "thai_availability": "Not verified in Thailand"
+    },
+    {
+     "name": "Hayman's London Dry",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Same ten botanicals, unsweetened",
+     "taste_difference": "Dry, juniper-led",
+     "when_to_use": "Martini, G&T",
+     "thai_availability": "Not verified in Thailand"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "It is already lightly sweet, so use a dry tonic and no extra garnish sweetness.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "It is the historical Martini gin: 60 ml with 10 ml vermouth, no bitters.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "Drop the vermouth to 25 ml.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Syrup to 10 ml, not 15: the gin is already sweet.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml syrup only: this gin is the reason the Gimlet was sweetened.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "15 ml honey: it doubles the sweetness, so keep it low.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "It softens the violette; 45 ml gin is right.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the maraschino to 20 ml to keep it from cloying.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "10 ml syrup at most.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the triple sec to 15 ml.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the raspberry syrup to 12.5 ml.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "It works, but cut the Lillet to 20 ml.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1860s",
+     "event": "The Hayman family recipe dates from here.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin"
+    },
+    {
+     "year": "2000s",
+     "event": "Christopher Hayman relaunches the Old Tom style from the family recipe.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin"
+    },
+    {
+     "year": "Today",
+     "event": "41.4%, ten botanicals, lightly sweetened.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin"
+    }
+   ],
+   "guest_script": {
+    "thai": "เฮย์แมนส์ โอลด์ทอม ครับ 41.4% จินโอลด์ทอมที่เติมความหวานเล็กน้อย กลิ่นชะเอมกับอบเชย เหมาะมาร์ตีเนซและทอม คอลลินส์สูตรเก่าครับ",
+    "phonetic": "Hayman's Old Tom: hee-maen-s ohl thom",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/ONeqmN/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "41.4%, lightly sweetened: this is the point of Old Tom.",
+     "Ten botanicals, the same family set as the London Dry.",
+     "It is not a sweet liqueur; the sweetness is subtle."
+    ],
+    "good_vs_mediocre": [
+     "Good: liquorice, orange, baking spice and a clean juniper finish.",
+     "Mediocre: sugary gin with no juniper."
+    ],
+    "misconceptions": [
+     "'Old Tom is a brand.' It is a style with no legal definition.",
+     "'Sweet gin is inferior.' It is what the original Martinez was written for.",
+     "'It is the same as Hayman's London Dry.' Same botanicals, sweetened."
+    ],
+    "bar_value": "Earns a place only if the bar makes historical drinks: 4-5 drinks."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "url from the cited page",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Old Tom",
+   "style_key": "old-tom",
+   "name_th": "เฮย์แมนส์ โอลด์ทอม"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
