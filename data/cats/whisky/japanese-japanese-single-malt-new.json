@@ -1,0 +1,99 @@
+{
+ "en": [
+  {
+   "id": "yamazaki-distillers-reserve",
+   "name": "Yamazaki Distiller's Reserve",
+   "abv": "43%",
+   "country": "Japan",
+   "region": "Osaka",
+   "style_family": "Japanese single malt",
+   "style_key": "japanese-japanese-single-malt",
+   "family": "japanese",
+   "what_makes_it_different": "The no-age Yamazaki, built from American oak, sherry and Mizunara casks plus a little Bordeaux wine cask: the entry to the distillery and the one Thai shops actually stock beside the 12.",
+   "production": {
+    "method": "Single malt, American oak, sherry, Mizunara and wine casks",
+    "ageing": "No age statement",
+    "defining_step": "Mizunara and wine cask in the vatting"
+   },
+   "tasting": {
+    "nose": "Peach, pineapple, candied orange and a sandalwood note",
+    "palate": "Soft and fruity: peach, honey, a light spice and Mizunara incense",
+    "finish": "Medium, sweet and gently oaky",
+    "overall": "Fruity and incense-scented: a soft introduction to Yamazaki at a lower price than the 12"
+   },
+   "history": "Released in 2013 as Suntory moved to no-age statements; it uses the same cask types as the aged Yamazaki, including Mizunara.",
+   "bartender_use": {
+    "role": "The entry Japanese single malt",
+    "classic_drinks": [
+     "Japanese Highball"
+    ],
+    "mixing_or_sipping": "Neat or with soda.",
+    "thai_bar_note": "About 5,000-5,600 baht at Thai shops; the Yamazaki a guest can actually be sold when the 12 is out of reach."
+   },
+   "thai_availability": {
+    "note": "korlaobkk about 5,000 baht, zerodutyfree 5,590 baht."
+   },
+   "guest_script": {
+    "thai": "ยามาซากิ ดิสทิลเลอร์ส รีเสิร์ฟ ครับ ไม่ระบุอายุ ผสมถังมิซูนาระกับถังไวน์ พีชกับส้มเชื่อม กลิ่นไม้หอม ๆ ครับ",
+    "phonetic": "Yamazaki Distiller's Reserve: ya-ma-za-ki dis-til-ler ri-sef",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The entry Yamazaki, about 4 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.suntory.com/",
+     "publisher": "Suntory",
+     "supports": "43%, no age statement, cask types"
+    },
+    {
+     "url": "https://korlaobkk.com/",
+     "publisher": "Kor Lao BKK",
+     "supports": "Thai listing 5,000 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "yamazaki distillers reserve 43% ยามาซากิ"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.yamazaki-distillers-reserve.name_th": "ยามาซากิ ดิสทิลเลอร์ส รีเสิร์ฟ",
+   "b.yamazaki-distillers-reserve.style_family": "ญี่ปุ่น ซิงเกิลมอลต์",
+   "b.yamazaki-distillers-reserve.what_makes_it_different": "ยามาซากิที่ไม่ระบุอายุ ผสมจากถังอเมริกันโอ๊ก เชอร์รี มิซูนาระ และถังไวน์บอร์โดเล็กน้อย เป็นประตูเข้าสู่โรงกลั่น และเป็นตัวที่ร้านไทยมีขายจริงข้างรุ่น 12",
+   "b.yamazaki-distillers-reserve.tasting.nose": "พีช สับปะรด ส้มเชื่อม และกลิ่นไม้จันทน์",
+   "b.yamazaki-distillers-reserve.tasting.palate": "นุ่มและผลไม้ พีช น้ำผึ้ง เครื่องเทศอ่อน และกลิ่นไม้มิซูนาระ",
+   "b.yamazaki-distillers-reserve.tasting.finish": "กลาง ๆ หวานและเป็นโอ๊กอ่อน",
+   "b.yamazaki-distillers-reserve.tasting.overall": "ผลไม้และกลิ่นไม้หอม เป็นทางเข้าที่นุ่มของยามาซากิในราคาต่ำกว่ารุ่น 12",
+   "b.yamazaki-distillers-reserve.bartender_use.role": "ซิงเกิลมอลต์ญี่ปุ่นตัวเริ่มต้น",
+   "b.yamazaki-distillers-reserve.bartender_use.thai_bar_note": "ราว 5,000-5,600 บาทในร้านไทย เป็นยามาซากิที่ขายแขกได้จริงเมื่อรุ่น 12 ไกลเกินเอื้อม",
+   "b.yamazaki-distillers-reserve.thai_availability.note": "korlaobkk ประมาณ 5,000 บาท zerodutyfree 5,590 บาท",
+   "b.yamazaki-distillers-reserve.selection_guide.bar_value": "ยามาซากิตัวเริ่มต้น ประมาณ 4 แก้ว"
+  }
+ }
+}
