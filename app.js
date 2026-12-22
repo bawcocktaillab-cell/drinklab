@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11o";
+const BUILD = "11p";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1411,6 +1411,13 @@ async function ensureCat(slug) {
   let j = null;
   try { j = await ensureJSON('data/cats/' + slug + '.json'); } catch (e) { j = null; }
   CATS.files[slug] = j || { meta: {}, styles: { groups: [] }, brands: [] };
+  if (j && j.brands_file && (!j.brands || !j.brands.length)) {
+    try {
+      const bf = await ensureJSON(j.brands_file);
+      j.brands = (bf && bf.brands) || [];
+      CATS.files[slug].brands = j.brands;
+    } catch (e) { }
+  }
   if (j) {
     (CATS.files[slug].brands || []).forEach(b => {
       if (!b.name) b.name = isTH() ? (b.name_th || b.name_en || b.id) : (b.name_en || b.name_th || b.id);
