@@ -1,0 +1,818 @@
+{
+ "meta": {
+  "category": "thai-spirits",
+  "category_th": "สุราไทย",
+  "language": "th",
+  "version": "1.0",
+  "brand_count": 8,
+  "style_count": 4,
+  "standard": "ต่อขวดบอกว่าจริง ๆ แล้วทําจากอะไร ดีกรีเท่าไร และคนไทยดื่มกันอย่างไร",
+  "honesty": "ดีกรีและราคาจากlisting ไทยหรือผู้ผลิต ที่ไม่เปิดเผยเขียนว่าไม่เปิดเผย"
+ },
+ "category_basics": {
+  "what_it_is": "สุราไทยคือกลุ่มเครื่องดื่มแอลกอฮอล์ที่ผลิตในประเทศไทย ซึ่งคนไทยเรียกกันติดปากว่าวิสกี้หรือบรั่นดี ทั้งที่ส่วนใหญ่ไม่ได้ทําจากข้าวบาร์เลย์และไม่ใช่วิสกี้ตามนิยาม แสงโสมกับแม่โขงทําจากกากน้ำตาล หงส์ทองกับเบลนด์ 285 เป็นสุราเบลนด์ รวงข้าวกับนิยมไทยเป็นสุราข้าว และรีเจนซี่เป็นบรั่นดีไทย",
+  "thai_market": "สุราไทยเป็นตลาดปริมาณมหาศาล ขายตั้งแต่เซเว่นไปจนถึงแม็คโคร และเป็นเครื่องดื่มหลักของโต๊ะไทย ราคาต่อขวดถูกกว่าวิสกี้นําเข้าหลายเท่า",
+  "how_drunk": "ดื่มกับโซดาและน้ำแข็งเป็นหลัก บางตัวดื่มกับน้ำแดงหรือโค้ก และเหล้าขาวใช้แช่สมุนไพรเป็นยาดอง"
+ },
+ "legal_key": {
+  "definition": "สุราไทยอยู่ใต้กฎหมายสรรพสามิต ไม่ได้อยู่ใต้กฎหมายวิสกี้สก็อตแลนด์หรือวิสกี้ไอร์แลนด์ จึงเรียกวิสกี้ไม่ได้ แม้รสและสีจะใกล้กัน",
+  "molasses": "แสงโสมและแม่โขงมีฐานเป็นกากน้ำตาลเหมือนรัม แต่ไม่ได้จดทะเบียนเป็นรัมในไทย",
+  "white_spirit": "เหล้าขาวไม่มีนิยามเดียว ดีกรีตั้งแต่ 28 ถึง 40 ขึ้นกับโรงกลั่น"
+ },
+ "styles": [
+  {
+   "id": "thai-molasses",
+   "name": "Molasses spirits (rum-style)",
+   "name_th": "สุรากากน้ำตาล (สไตล์รัม)",
+   "what_it_is": "Spirits distilled from molasses, the same base as rum, sold in Thailand as Thai spirits. SangSom and Mekhong sit here, and neither is a whisky.",
+   "law": "Thai excise classes these as distilled spirits; they are not Scotch, not whisky, and the brands do not sell them as rum in Thailand either.",
+   "mechanism": "Molasses wash, column distillation, blending and colouring; Mekhong adds a herb and spice recipe.",
+   "drink_consequence": "Sweet, soft and built for soda and ice; they cannot do the work of a whisky in a stirred drink.",
+   "tell_in_the_glass": "Amber colour from caramel, sweet vanilla nose, low grip and a short finish."
+  },
+  {
+   "id": "thai-blended",
+   "name": "Blended spirits",
+   "name_th": "สุราเบลนด์",
+   "what_it_is": "Blends of distilled spirit with molasses spirit or imported whisky, made to hit a price. Hong Thong and Blend 285 sit here.",
+   "law": "Blended spirit under Thai excise; Blend 285 contains imported whisky but is not a Scotch and cannot be labelled as one.",
+   "mechanism": "Neutral or whisky spirit cut with molasses spirit, sweetened and coloured.",
+   "drink_consequence": "Light and sweet; the whisky-shaped one is for soda, the molasses one for buckets.",
+   "tell_in_the_glass": "Pale amber, soft caramel nose, very short finish, low burn for the strength."
+  },
+  {
+   "id": "thai-rice",
+   "name": "Rice and white spirits",
+   "name_th": "สุราข้าวและสุราขาว",
+   "what_it_is": "Clear spirits distilled from rice: Ruang Khao and Niyomthai are the brands, lao khao is the category name for the small-distillery white spirit sold from 28% to 40%.",
+   "law": "Thai white spirit; strength varies by distillery and the category has no single legal definition beyond the excise rules for distilled spirits.",
+   "mechanism": "Rice wash, distillation, no ageing, no colouring.",
+   "drink_consequence": "Clean and strong: for soda, for the freezer, and as the base of infusions and ya dong.",
+   "tell_in_the_glass": "Colourless, rice sweetness on the nose, hot short finish."
+  },
+  {
+   "id": "thai-brandy",
+   "name": "Thai brandy",
+   "name_th": "บรั่นดีไทย",
+   "what_it_is": "Brandy-style spirit made in Thailand, sold cheap and drunk with soda. Regency is the bottle Thai drinkers mean when they say brandy.",
+   "law": "A spirit drink, not Cognac and not Armagnac; the VSOP on the label is a brand claim, not a French age rule.",
+   "mechanism": "Blended brandy-style spirit, coloured and sweetened.",
+   "drink_consequence": "Sweet and soft, made for soda and ice rather than a snifter.",
+   "tell_in_the_glass": "Deep amber, raisin and caramel, sweet and short."
+  }
+ ],
+ "category_selection_guide": {
+  "label_checks": [
+   "ดูว่าเขียนว่ากากน้ำตาล ข้าว หรือวิสกี้เบลนด์",
+   "ดูดีกรี: สุราไทยส่วนใหญ่ 35% ยกเว้นแสงโสม 40% และเหล้าขาว",
+   "อย่าเชื่อคําว่า whisky หรือ brandy บนฉลากว่าเป็นของนําเข้า"
+  ],
+  "misconceptions": [
+   "\"แสงโสมเป็นวิสกี้\" — เป็นสุรากากน้ำตาล",
+   "\"แม่โขงเป็นวิสกี้\" — เป็นสุราปรุงกลิ่นจากกากน้ำตาลกับข้าว",
+   "\"รีเจนซี่เป็นคอนยัค\" — เป็นบรั่นดีไทย"
+  ],
+  "bar_value": "บาร์ไทยต้องมีแสงโสมหรือหงส์ทองเป็นขวดประจําบ้าน และรู้ว่ามันคืออะไรเมื่อแขกถาม"
+ },
+ "brands": [
+  {
+   "id": "sangsom",
+   "name": "SangSom",
+   "name_th": "แสงโสม",
+   "abv": "40%",
+   "country": "Thailand",
+   "region": "Nakhon Pathom",
+   "style_family": "Molasses spirit (rum-style)",
+   "style_key": "thai-molasses",
+   "what_makes_it_different": "Thailand's best-known spirit, made from molasses in a rum-style process and coloured amber. It is not a whisky, and it is not sold as rum either: Thai law files it as a distilled spirit, and the brand itself has always called it a rum.",
+   "production": {
+    "method": "Molasses wash, column distilled, blended and coloured",
+    "ageing": "Some aged spirit in the blend, no age statement",
+    "defining_step": "Molasses base plus a sweet, vanilla-heavy house style"
+   },
+   "tasting": {
+    "nose": "Vanilla, caramel and a little coconut",
+    "palate": "Sweet and soft: caramel, vanilla, a light spice and a faint coconut note",
+    "finish": "Short and sweet",
+    "overall": "Sweet, soft and easy: the spirit Thailand drinks with soda and ice, not a sipping spirit"
+   },
+   "history": "Launched in 1977 by the SangSom company under ThaiBev; it became the volume spirit of the country and a symbol of Thai nightlife. The name means 'golden light'.",
+   "bartender_use": {
+    "role": "The Thai house spirit",
+    "classic_drinks": [
+     "SangSom Soda",
+     "SangSom Coke",
+     "Thai Bucket"
+    ],
+    "mixing_or_sipping": "Soda, ice, a squeeze of lime.",
+    "thai_bar_note": "The bottle a Thai table orders by default. Sold everywhere from 7-Eleven up; about 310 baht for 700ml."
+   },
+   "thai_availability": {
+    "note": "Everywhere: 700ml about 310 baht, 1L at Makro."
+   },
+   "guest_script": {
+    "thai": "แสงโสม ครับ 40% ทําจากกากน้ำตาล ไม่ใช่วิสกี้ หวานวานิลลา ใส่โซดากับน้ำแข็งและมะนาวคือสูตรที่คนไทยดื่มกันครับ",
+    "phonetic": "SangSom: saeng-som",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The Thai house bottle, 10+ glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 4,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 2,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/SangSom",
+     "publisher": "Wikipedia",
+     "supports": "Rum, molasses, 40%, introduced 1979 (brand launched 1977)"
+    },
+    {
+     "url": "https://www.thaibev.listedcompany.com/",
+     "publisher": "ThaiBev prospectus",
+     "supports": "Acquired Sangsom Co. in 1977"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "sangsom แสงโสม 40% thai spirit"
+  },
+  {
+   "id": "mekhong",
+   "name": "Mekhong",
+   "name_th": "แม่โขง",
+   "abv": "35%",
+   "country": "Thailand",
+   "region": "Bangkok",
+   "style_family": "Spiced molasses spirit",
+   "style_key": "thai-molasses",
+   "what_makes_it_different": "A spiced spirit of molasses and rice with herbs, unaged, from 1941. The producer calls it a premium Thai spiced rum; Difford's classes it as a Thai flavoured rum. It is the bottle most often mistaken for a whisky because of the amber colour and the name.",
+   "production": {
+    "method": "Molasses and rice spirit with a herb and spice recipe",
+    "ageing": "Unaged",
+    "defining_step": "Herb and spice recipe on a molasses-rice base"
+   },
+   "tasting": {
+    "nose": "Sweet spice, vanilla, a little liquorice and herb",
+    "palate": "Soft and sweet with caramel, herb, a light bitterness and warm spice",
+    "finish": "Medium, sweet-spicy",
+    "overall": "Sweet, spiced and smooth: a mixing spirit with more going on than SangSom"
+   },
+   "history": "Created in 1941 by the Excise Department and later produced by ThaiBev; the name comes from the Mekhong River and the bottle is one of the country's oldest brands.",
+   "bartender_use": {
+    "role": "The spiced Thai spirit",
+    "classic_drinks": [
+     "Thai Sabai",
+     "Mekhong Soda",
+     "Mekhong Coke"
+    ],
+    "mixing_or_sipping": "Soda or cola with ice; the brand's own signature drink is the Thai Sabai.",
+    "thai_bar_note": "About 465 baht for 700ml, 350ml in 7-Eleven. Guests often call it whisky; the pour is the chance to correct that."
+   },
+   "thai_availability": {
+    "note": "7-Eleven 350ml; 700ml about 465 baht."
+   },
+   "guest_script": {
+    "thai": "แม่โขง ครับ 35% ทําจากกากน้ำตาลกับข้าวและสมุนไพร ไม่ใช่วิสกี้ รสเผ็ดอ่อน ๆ หวาน ใส่โซดาหรือโค้กก็ได้ครับ",
+    "phonetic": "Mekhong: mae-khong",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The spiced Thai bottle, 6-8 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.mekhong.com/",
+     "publisher": "Mekhong",
+     "supports": "Since 1941, premium Thai spiced rum"
+    },
+    {
+     "url": "https://www.diffordsguide.com/",
+     "publisher": "Difford's Guide",
+     "supports": "35%, unaged, Thai flavoured rum"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "mekhong แม่โขง 35% thai spirit"
+  },
+  {
+   "id": "hong-thong",
+   "name": "Hong Thong",
+   "name_th": "หงส์ทอง",
+   "abv": "35%",
+   "country": "Thailand",
+   "region": "Bangkok",
+   "style_family": "Blended spirit",
+   "style_key": "thai-blended",
+   "what_makes_it_different": "A blended spirit from Bangyikhan: distilled alcohol with molasses from sugarcane, coloured amber, at 35%. It is the cheaper, sweeter cousin of SangSom and the bottle most Thai bars use for mixing.",
+   "production": {
+    "method": "Distilled alcohol blended with molasses-based spirit",
+    "ageing": "No age statement",
+    "defining_step": "Blend of neutral spirit and molasses spirit, sweetened"
+   },
+   "tasting": {
+    "nose": "Caramel, molasses and a little herb",
+    "palate": "Sweet caramel and molasses with a light herbal edge",
+    "finish": "Short and sweet",
+    "overall": "Sweet, simple and cheap: a mixing spirit, best with soda and lime"
+   },
+   "history": "Produced since 1977 at Bangyikhan Distillery in Bangkok, one of the oldest distilleries in Thailand, and one of ThaiBev's core brands.",
+   "bartender_use": {
+    "role": "The cheap Thai mixer",
+    "classic_drinks": [
+     "Thai Bucket",
+     "Hong Thong Soda"
+    ],
+    "mixing_or_sipping": "Soda, ice, lime; or in a bucket.",
+    "thai_bar_note": "About 258-290 baht for 700ml; the price bottle for a long night."
+   },
+   "thai_availability": {
+    "note": "Makro about 258 baht, freshket about 290 baht for 700ml."
+   },
+   "guest_script": {
+    "thai": "หงส์ทอง ครับ 35% เบลนด์จากสุรากลั่นกับกากน้ำตาล หวานคาราเมล ราคาเบา ใส่โซดามะนาวครับ",
+    "phonetic": "Hong Thong: hong thong",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The cheap Thai mixer, 10+ glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 4,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.hongthong.com/",
+     "publisher": "Hong Thong",
+     "supports": "Blended spirits, Bangyikhan, molasses, since 1977"
+    },
+    {
+     "url": "https://www.makro.pro/",
+     "publisher": "Makro",
+     "supports": "700ml about 258 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "hong thong หงส์ทอง 35% thai spirit"
+  },
+  {
+   "id": "blend-285",
+   "name": "Blend 285",
+   "name_th": "เบลนด์ 285",
+   "abv": "35%",
+   "country": "Thailand",
+   "region": "Nakhon Pathom",
+   "style_family": "Blended whisky-style spirit",
+   "style_key": "thai-blended",
+   "what_makes_it_different": "Produced at the Red Bull Distillery and described as a blend of malt whisky, grain whisky and spirits: it is a whisky-style blend made in Thailand, not a Scotch, and it is the cheapest bottle that tastes like a blended whisky.",
+   "production": {
+    "method": "Blend of imported malt and grain whisky with neutral spirit",
+    "ageing": "No age statement",
+    "defining_step": "Whisky blended down with spirit to hit the price"
+   },
+   "tasting": {
+    "nose": "Light malt, caramel and a faint smoke",
+    "palate": "Soft and light: caramel, malt, a little spice",
+    "finish": "Short, slightly sweet",
+    "overall": "Light and soft with a touch of smoke: a whisky-shaped drink at a spirit price"
+   },
+   "history": "Launched by ThaiBev in the 1980s and now sold as Blend 285 Signature; it is one of the biggest-selling spirits in Thailand by volume.",
+   "bartender_use": {
+    "role": "The cheap whisky-style pour",
+    "classic_drinks": [
+     "Whisky Soda",
+     "Whisky Coke"
+    ],
+    "mixing_or_sipping": "Soda or cola, lots of ice.",
+    "thai_bar_note": "About 448 baht for 1L; the bottle a guest orders when he wants whisky but is watching the bill."
+   },
+   "thai_availability": {
+    "note": "TOPS and Wine&I about 448-450 baht for 1L."
+   },
+   "guest_script": {
+    "thai": "เบลนด์ 285 ครับ 35% เบลนด์วิสกี้กับสปิริตทําในไทย รสอ่อน ๆ คาราเมลกับควันจาง ๆ ใส่โซดาครับ",
+    "phonetic": "Blend 285: blen-song-paet-haa",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The cheap whisky-style pour, 10+ glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.tops.co.th/",
+     "publisher": "TOPS",
+     "supports": "1L about 448 baht"
+    },
+    {
+     "url": "https://maltmileage.wordpress.com/",
+     "publisher": "Malt Mileage",
+     "supports": "35%, Red Bull Distillery, admix spirit"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "blend 285 เบลนด์ 285 35% thai whisky"
+  },
+  {
+   "id": "ruang-khao-35",
+   "name": "Ruang Khao 35",
+   "name_th": "รวงข้าว 35 ดีกรี",
+   "abv": "35%",
+   "country": "Thailand",
+   "region": "Bangkok",
+   "style_family": "Rice white spirit",
+   "style_key": "thai-rice",
+   "what_makes_it_different": "The white spirit brand that has been sold since the Bang Yi Khan distillery was built in 1786. Clear, rice-based and unaged: this is the bottle Thai drinkers pour when they want something clean and strong, not something sweet.",
+   "production": {
+    "method": "Rice spirit, distilled and unaged",
+    "ageing": "None",
+    "defining_step": "Rice base, clear and unaged"
+   },
+   "tasting": {
+    "nose": "Clean spirit, cooked rice and a light sweetness",
+    "palate": "Soft and clean with rice sweetness and a warm finish",
+    "finish": "Warm, dry and short",
+    "overall": "Clean and strong: a white spirit for mixing and for the freezer, not for sipping slowly"
+   },
+   "history": "ThaiBev traces Ruang Khao to the distillery built by royal endorsement in 1786 near the Bang Yi Khan canal, which made it Thailand's first branded white spirit.",
+   "bartender_use": {
+    "role": "The clean Thai white spirit",
+    "classic_drinks": [
+     "Ruang Khao Soda",
+     "Thai Bucket"
+    ],
+    "mixing_or_sipping": "Neat and cold, or with soda; it is also the base of many bar infusions.",
+    "thai_bar_note": "0.625L about 103 baht at Thai shops; the cheap clean pour behind the bar and the base for house infusions."
+   },
+   "thai_availability": {
+    "note": "TOPS and local shops: 0.625L about 103 baht."
+   },
+   "guest_script": {
+    "thai": "รวงข้าว 35 ดีกรี ครับ สุราขาวจากข้าว ใส ไม่ผ่านการบ่ม รสสะอาดและแรง ใส่โซดาหรือแช่ freezer ก็ได้ครับ",
+    "phonetic": "Ruang Khao: ruang khao",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The clean white spirit, 10+ glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "sources": [
+    {
+     "url": "https://www.ruangkhaospirits.com/",
+     "publisher": "Ruang Khao",
+     "supports": "Distillery 1786, Thailand's first white spirit"
+    },
+    {
+     "url": "https://www.tops.co.th/",
+     "publisher": "TOPS",
+     "supports": "35 degree, 0.625L about 103 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "ruang khao รวงข้าว 35 สุราขาว"
+  },
+  {
+   "id": "niyomthai-40",
+   "name": "Niyomthai 40",
+   "name_th": "นิยมไทย 40 ดีกรี",
+   "abv": "40%",
+   "country": "Thailand",
+   "region": "Bangkok",
+   "style_family": "Aromatic rice spirit",
+   "style_key": "thai-rice",
+   "what_makes_it_different": "An aromatic rice spirit sold cheap in a 625ml bottle: stronger and more fragrant than Ruang Khao, and one of the two white spirit brands ThaiBev pushes hardest.",
+   "production": {
+    "method": "Aromatic rice spirit, distilled and unaged",
+    "ageing": "None",
+    "defining_step": "Hom mali aromatic rice base"
+   },
+   "tasting": {
+    "nose": "Fragrant rice, a light floral note and clean spirit",
+    "palate": "Clean and warm with rice sweetness and a light perfume",
+    "finish": "Warm and dry",
+    "overall": "Fragrant and strong: a white spirit with more perfume than the plain rice bottles"
+   },
+   "history": "Part of ThaiBev's white spirits range, refreshed alongside Ruang Khao; it sells on price in the same shops.",
+   "bartender_use": {
+    "role": "The aromatic white spirit",
+    "classic_drinks": [
+     "Niyomthai Soda"
+    ],
+    "mixing_or_sipping": "Cold, with soda, or as an infusion base.",
+    "thai_bar_note": "625ml about 99.50 baht at Makro; the other cheap white bottle behind a Thai bar."
+   },
+   "thai_availability": {
+    "note": "Makro 625ml about 99.50 baht."
+   },
+   "guest_script": {
+    "thai": "นิยมไทย 40 ดีกรี ครับ สุราข้าวหอมมะลิ กลิ่นหอมกว่าเหล้าขาวธรรมดา แรง สะอาด ใส่โซดาครับ",
+    "phonetic": "Niyomthai: ni-yom-thai",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The second white bottle, 10 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "sources": [
+    {
+     "url": "https://www.makro.pro/",
+     "publisher": "Makro",
+     "supports": "40 degree, 625ml about 99.50 baht"
+    },
+    {
+     "url": "https://www.thaibev.com/",
+     "publisher": "ThaiBev",
+     "supports": "Niyomthai in the white spirits range"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "niyomthai นิยมไทย 40 สุราข้าว"
+  },
+  {
+   "id": "regency-vsop",
+   "name": "Regency VSOP",
+   "name_th": "รีเจนซี่ วีเอสโอพี",
+   "abv": "35%",
+   "country": "Thailand",
+   "region": "Nakhon Pathom",
+   "style_family": "Thai brandy",
+   "style_key": "thai-brandy",
+   "what_makes_it_different": "The Thai brandy behind every Thai bar and every 7-Eleven: a spirit-drink brandy, not a Cognac, sold at 35% and drunk with soda and ice the way the country drinks it.",
+   "production": {
+    "method": "Brandy-style spirit, blended and coloured",
+    "ageing": "VSOP label, no published age",
+    "defining_step": "Brandy-style blend made for mixing with soda"
+   },
+   "tasting": {
+    "nose": "Raisin, caramel and a light oak",
+    "palate": "Sweet and soft: caramel, dried fruit and a gentle spice",
+    "finish": "Short and sweet",
+    "overall": "Sweet and smooth: a brandy-shaped spirit for soda, not for a snifter"
+   },
+   "history": "Regency is one of Thailand's oldest spirit brands and is produced within ThaiBev's group; it is the bottle Thai drinkers mean when they say brandy.",
+   "bartender_use": {
+    "role": "The Thai brandy",
+    "classic_drinks": [
+     "Brandy Soda",
+     "Brandy Coke"
+    ],
+    "mixing_or_sipping": "Soda, ice, and a lot of it.",
+    "thai_bar_note": "Everywhere, including 7-Eleven; about 500ml at the low end. A guest who orders brandy usually means this."
+   },
+   "thai_availability": {
+    "note": "7-Eleven and every Thai shop; 500ml and 700ml."
+   },
+   "guest_script": {
+    "thai": "รีเจนซี่ วีเอสโอพี ครับ 35% เป็นบรั่นดีไทย ไม่ใช่คอนยัค หวานนุ่ม ราคาเบา ใส่โซดากับน้ำแข็งเป็นสูตรที่คนไทยดื่มครับ",
+    "phonetic": "Regency VSOP: ree-jen-sii vee-es-oh-pee",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The Thai brandy, 10+ glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 4,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 2,
+    "woody": 2,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://time2drink.net/",
+     "publisher": "Time2Drink",
+     "supports": "Regency VSOP 500ml 35%"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "regency vsop brandy รีเจนซี่ 35%"
+  },
+  {
+   "id": "lao-khao",
+   "name": "Lao Khao (Thai white spirit)",
+   "name_th": "เหล้าขาว",
+   "abv": "28-40%",
+   "country": "Thailand",
+   "region": "Nationwide",
+   "style_family": "Rice white spirit (category entry)",
+   "style_key": "thai-rice",
+   "what_makes_it_different": "Not one brand: lao khao is the category name for Thailand's clear rice spirit, sold from 28% up to 40%, much of it from small licensed distilleries. It is the cheapest alcohol in the country and the one most often drunk with soda or mixed with herbs.",
+   "production": {
+    "method": "Rice (and sometimes molasses) wash, distilled, unaged",
+    "ageing": "None",
+    "defining_step": "Category, not a brand: strength and quality vary by distillery"
+   },
+   "tasting": {
+    "nose": "Clean spirit with cooked rice and a little sweetness",
+    "palate": "Sharp and warm, rice sweetness, little depth",
+    "finish": "Hot and short",
+    "overall": "Cheap, clear and strong: a spirit to mix or to infuse, and the base of many Thai herbal drinks"
+   },
+   "history": "Home and small-distillery rice spirit has been made in Thailand for centuries; since the 1990s the licensed small distillery system has kept it cheap and local. It is what the words lao khao literally say: white liquor.",
+   "bartender_use": {
+    "role": "The category explanation, not a single pour",
+    "classic_drinks": [
+     "Lao Khao Soda",
+     "Herbal infusion (ya dong base)"
+    ],
+    "mixing_or_sipping": "Cold with soda, or infused with herbs; rarely sipped neat by choice.",
+    "thai_bar_note": "The bottle on the bottom shelf. Guests rarely ask for it by brand, and it is the base of ya dong and house infusions."
+   },
+   "thai_availability": {
+    "note": "Everywhere; 330ml from about 55 baht."
+   },
+   "guest_script": {
+    "thai": "เหล้าขาวครับ ไม่ใช่แบรนด์เดียว แต่เป็นชื่อเรียกรวมของสุราข้าวใสของไทย ตั้งแต่ 28 ถึง 40 ดีกรี ถูกและแรง ดื่มกับโซดาหรือใช้แช่สมุนไพรครับ",
+    "phonetic": "Lao khao: lao khao",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "Not a shelf bottle: know the category and what it costs."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sura_khao",
+     "publisher": "Wikipedia",
+     "supports": "28-40%, rice-based clear spirit"
+    },
+    {
+     "url": "https://www.tops.co.th/",
+     "publisher": "TOPS",
+     "supports": "330ml from about 55 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "หมวดหมู่ ไม่ใช่ขวดเดียว จึงไม่มีรูปขวด"
+   },
+   "hay": "lao khao เหล้าขาว สุราข้าว"
+  }
+ ],
+ "stats": {
+  "brands": 8,
+  "styles": 4
+ },
+ "th": {
+  "fields": {
+   "b.sangsom.style_family": "สุรากากน้ำตาล (สไตล์รัม)",
+   "b.sangsom.what_makes_it_different": "สุราที่คนไทยรู้จักที่สุด ทําจากกากน้ำตาลด้วยกรรมวิธีแบบรัม แล้วแต่งสีอำพัน ไม่ใช่วิสกี้ และไม่ได้ขายเป็นรัมตามกฎหมายไทย แต่แบรนด์เองเรียกตัวเองว่ารัมมาตลอด",
+   "b.sangsom.tasting.nose": "วานิลลา คาราเมล และมะพร้าวนิด ๆ",
+   "b.sangsom.tasting.palate": "หวานและนุ่ม คาราเมล วานิลลา เครื่องเทศอ่อน และมะพร้าวจาง ๆ",
+   "b.sangsom.tasting.finish": "สั้นและหวาน",
+   "b.sangsom.tasting.overall": "หวาน นุ่ม และดื่มง่าย เป็นสุราที่ไทยดื่มกับโซดาและน้ำแข็ง ไม่ใช่ของจิบ",
+   "b.sangsom.bartender_use.role": "สุราประจำบ้านของไทย",
+   "b.sangsom.bartender_use.thai_bar_note": "ขวดที่โต๊ะไทยสั่งเป็นค่าเริ่มต้น มีขายทุกที่ตั้งแต่เซเว่นขึ้นไป 700 มล. ประมาณ 310 บาท",
+   "b.sangsom.thai_availability.note": "มีทุกที่ 700 มล. ประมาณ 310 บาท 1 ลิตรมีที่แม็คโคร",
+   "b.sangsom.selection_guide.bar_value": "ขวดประจำบ้านของไทย 10 แก้วขึ้นไป",
+   "b.mekhong.style_family": "สุรากากน้ำตาลปรุงกลิ่น",
+   "b.mekhong.what_makes_it_different": "สุราปรุงกลิ่นจากกากน้ำตาลกับข้าวและสมุนไพร ไม่ผ่านการบ่ม จากปี 1941 ผู้ผลิตเรียกตัวเองว่า Thai spiced rum และดิฟฟอร์ดจัดเป็น Thai flavoured rum เป็นขวดที่คนมักเข้าใจผิดว่าเป็นวิสกี้เพราะสีอำพันกับชื่อ",
+   "b.mekhong.tasting.nose": "เครื่องเทศหวาน วานิลลา ชะเอม และสมุนไพรนิด ๆ",
+   "b.mekhong.tasting.palate": "นุ่มและหวาน คาราเมล สมุนไพร ขมปลายลิ้นเล็กน้อย และเครื่องเทศอุ่น",
+   "b.mekhong.tasting.finish": "กลาง ๆ หวานเผ็ด",
+   "b.mekhong.tasting.overall": "หวาน เผ็ด และนุ่ม เป็นสุราผสมที่มีอะไรมากกว่าแสงโสม",
+   "b.mekhong.bartender_use.role": "สุราไทยสายเครื่องเทศ",
+   "b.mekhong.bartender_use.thai_bar_note": "ราว 465 บาทต่อ 700 มล. และ 350 มล. มีในเซเว่น แขกมักเรียกขวดนี้ว่าวิสกี้ การรินจึงเป็นจังหวะที่แก้ความเข้าใจได้",
+   "b.mekhong.thai_availability.note": "เซเว่น 350 มล. 700 มล. ประมาณ 465 บาท",
+   "b.mekhong.selection_guide.bar_value": "ขวดสายเครื่องเทศของไทย 6-8 แก้ว",
+   "b.hong-thong.style_family": "สุราเบลนด์",
+   "b.hong-thong.what_makes_it_different": "สุราเบลนด์จากบางยี่ขัน เอาสุรากลั่นผสมกับสุรากากน้ำตาลจากอ้อย แล้วแต่งสีอำพัน ที่ 35% เป็นญาติที่ถูกและหวานกว่าของแสงโสม และเป็นขวดที่บาร์ไทยใช้ผสมมากที่สุด",
+   "b.hong-thong.tasting.nose": "คาราเมล กากน้ำตาล และสมุนไพรนิด ๆ",
+   "b.hong-thong.tasting.palate": "คาราเมลและกากน้ำตาลหวาน มีขอบสมุนไพรอ่อน ๆ",
+   "b.hong-thong.tasting.finish": "สั้นและหวาน",
+   "b.hong-thong.tasting.overall": "หวาน ง่าย และถูก เป็นสุราผสมที่ต้องใส่โซดาและมะนาว",
+   "b.hong-thong.bartender_use.role": "สุราไทยราคาถูกสำหรับผสม",
+   "b.hong-thong.bartender_use.thai_bar_note": "ราว 258-290 บาทต่อ 700 มล. เป็นขวดราคาสำหรับคืนยาว",
+   "b.hong-thong.thai_availability.note": "แม็คโคร ประมาณ 258 บาท freshket ประมาณ 290 บาท ต่อ 700 มล.",
+   "b.hong-thong.selection_guide.bar_value": "สุราไทยผสมราคาถูก 10 แก้วขึ้นไป",
+   "b.blend-285.style_family": "สุราสไตล์วิสกี้เบลนด์",
+   "b.blend-285.what_makes_it_different": "ผลิตที่โรงกลั่นเรดบูลล์ อธิบายตัวเองว่าเป็นเบลนด์ของมอลต์วิสกี้ เกรนวิสกี้ และสปิริต เป็นวิสกี้สไตล์ที่ทําในไทย ไม่ใช่สก็อตช์ และเป็นขวดที่ถูกที่สุดที่รสเหมือนวิสกี้เบลนด์",
+   "b.blend-285.tasting.nose": "มอลต์อ่อน คาราเมล และควันจาง ๆ",
+   "b.blend-285.tasting.palate": "นุ่มและเบา คาราเมล มอลต์ และเครื่องเทศเล็กน้อย",
+   "b.blend-285.tasting.finish": "สั้น หวานปลาย",
+   "b.blend-285.tasting.overall": "เบาและนุ่ม มีควันนิด ๆ เป็นเครื่องดื่มรูปทรงวิสกี้ในราคาสุราธรรมดา",
+   "b.blend-285.bartender_use.role": "ขวดวิสกี้สไตล์ราคาถูก",
+   "b.blend-285.bartender_use.thai_bar_note": "ราว 448 บาทต่อ 1 ลิตร เป็นขวดที่แขกสั่งเมื่ออยากได้วิสกี้แต่ดูบิลอยู่",
+   "b.blend-285.thai_availability.note": "TOPS และ Wine&I ประมาณ 448-450 บาทต่อ 1 ลิตร",
+   "b.blend-285.selection_guide.bar_value": "ขวดวิสกี้สไตล์ราคาถูก 10 แก้วขึ้นไป",
+   "b.ruang-khao-35.style_family": "สุราข้าว (สุราขาว)",
+   "b.ruang-khao-35.what_makes_it_different": "แบรนด์สุราขาวที่ขายมาตั้งแต่โรงกลั่นบางยี่ขันสร้างปี 1786 ใส ทําจากข้าว ไม่บ่ม เป็นขวดที่คนไทยรินเมื่ออยากได้อะไรสะอาดและแรง ไม่ใช่หวาน",
+   "b.ruang-khao-35.tasting.nose": "สปิริตสะอาด ข้าวสุก และความหวานอ่อน",
+   "b.ruang-khao-35.tasting.palate": "นุ่มและสะอาด มีความหวานข้าวและท้ายลิ้นอุ่น",
+   "b.ruang-khao-35.tasting.finish": "อุ่น แห้ง และสั้น",
+   "b.ruang-khao-35.tasting.overall": "สะอาดและแรง เป็นสุราขาวสําหรับผสมและแช่ freezer ไม่ใช่สําหรับจิบช้า ๆ",
+   "b.ruang-khao-35.bartender_use.role": "สุราขาวสะอาดของไทย",
+   "b.ruang-khao-35.bartender_use.thai_bar_note": "0.625 ลิตร ประมาณ 103 บาท เป็นขวดถูกที่สะอาดสําหรับหลังบาร์ และเป็นฐานของ infusion ประจําบ้าน",
+   "b.ruang-khao-35.thai_availability.note": "TOPS และร้านทั่วไป 0.625 ลิตร ประมาณ 103 บาท",
+   "b.ruang-khao-35.selection_guide.bar_value": "สุราขาวสะอาด 10 แก้วขึ้นไป",
+   "b.niyomthai-40.style_family": "สุราข้าวหอม",
+   "b.niyomthai-40.what_makes_it_different": "สุราข้าวหอมขายถูกในขวด 625 มล. แรงและหอมกว่ารวงข้าว และเป็นหนึ่งในสองแบรนด์สุราขาวที่ไทยเบฟดันหนักที่สุด",
+   "b.niyomthai-40.tasting.nose": "ข้าวหอมมะลิ กลิ่นดอกไม้อ่อน และสปิริตสะอาด",
+   "b.niyomthai-40.tasting.palate": "สะอาดและอุ่น มีความหวานข้าวและกลิ่นหอมบาง ๆ",
+   "b.niyomthai-40.tasting.finish": "อุ่นและแห้ง",
+   "b.niyomthai-40.tasting.overall": "หอมและแรง เป็นสุราขาวที่หอมกว่าขวดข้าวธรรมดา",
+   "b.niyomthai-40.bartender_use.role": "สุราขาวหอม",
+   "b.niyomthai-40.bartender_use.thai_bar_note": "625 มล. ประมาณ 99.50 บาทที่แม็คโคร เป็นขวดขาวอีกตัวที่อยู่หลังบาร์ไทย",
+   "b.niyomthai-40.thai_availability.note": "แม็คโคร 625 มล. ประมาณ 99.50 บาท",
+   "b.niyomthai-40.selection_guide.bar_value": "ขวดขาวตัวที่สอง 10 แก้ว",
+   "b.regency-vsop.style_family": "บรั่นดีไทย",
+   "b.regency-vsop.what_makes_it_different": "บรั่นดีไทยที่อยู่ทุกบาร์และทุกเซเว่น เป็นบรั่นดีสไตล์สปิริตไม่ใช่คอนยัค ขายที่ 35% และดื่มกับโซดาน้ำแข็งแบบที่คนไทยดื่ม",
+   "b.regency-vsop.tasting.nose": "ลูกเกด คาราเมล และโอ๊กอ่อน",
+   "b.regency-vsop.tasting.palate": "หวานและนุ่ม คาราเมล ผลไม้แห้ง และเครื่องเทศอ่อน",
+   "b.regency-vsop.tasting.finish": "สั้นและหวาน",
+   "b.regency-vsop.tasting.overall": "หวานและนุ่ม เป็นบรั่นดีรูปทรงสําหรับโซดา ไม่ใช่สําหรับบรั่นดีสไนฟเตอร์",
+   "b.regency-vsop.bartender_use.role": "บรั่นดีไทย",
+   "b.regency-vsop.bartender_use.thai_bar_note": "มีทุกที่รวมถึงเซเว่น 500 มล. ราคาต่ํา แขกที่สั่งบรั่นดีมักหมายถึงขวดนี้",
+   "b.regency-vsop.thai_availability.note": "เซเว่นและร้านไทยทุกที่ 500 มล. และ 700 มล.",
+   "b.regency-vsop.selection_guide.bar_value": "บรั่นดีไทย 10 แก้วขึ้นไป",
+   "b.lao-khao.style_family": "สุราข้าว (หมวดหมู่)",
+   "b.lao-khao.what_makes_it_different": "ไม่ใช่แบรนด์เดียว เหล้าขาวเป็นชื่อเรียกรวมของสุราข้าวใสไทย ตั้งแต่ 28 ถึง 40 ดีกรี ส่วนใหญ่มาจากโรงกลั่นเล็กที่ได้ใบอนุญาต เป็นแอลกอฮอล์ที่ถูกที่สุดในประเทศ และเป็นตัวที่ถูกดื่มกับโซดาหรือแช่สมุนไพรมากที่สุด",
+   "b.lao-khao.tasting.nose": "สปิริตสะอาด ข้าวสุก และความหวานอ่อน",
+   "b.lao-khao.tasting.palate": "คมและอุ่น หวานข้าว ไม่ลึก",
+   "b.lao-khao.tasting.finish": "ร้อนและสั้น",
+   "b.lao-khao.tasting.overall": "ถูก ใส และแรง เป็นสุราสำหรับผสมหรือแช่ และเป็นฐานของยา ดองหลายสูตร",
+   "b.lao-khao.bartender_use.role": "คำอธิบายหมวด ไม่ใช่ขวดเดียว",
+   "b.lao-khao.bartender_use.thai_bar_note": "ขวดชั้นล่าง แขกแทบไม่เรียกยี่ห้อ และเป็นฐานของยาดองและ infusion ประจำบ้าน",
+   "b.lao-khao.thai_availability.note": "มีทุกที่ 330 มล. เริ่มประมาณ 55 บาท",
+   "b.lao-khao.selection_guide.bar_value": "ไม่ใช่ขวดบนชั้น แต่ต้องรู้จักหมวดและราคา"
+  }
+ }
+}
