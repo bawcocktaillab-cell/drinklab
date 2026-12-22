@@ -908,6 +908,664 @@
    "gin_style_group": "New western",
    "style_key": "citrus-led",
    "name_th": "นิกกะ คอฟฟี่ จิน"
+  },
+  {
+   "id": "mermaid-zest",
+   "name": "Mermaid Zest Gin",
+   "name_th": "เมอร์เมด เซสต์",
+   "abv": "40%",
+   "abv_note": "40%, 70 cl.",
+   "country": "United Kingdom",
+   "region": "Isle of Wight",
+   "base_material": "Neutral spirit redistilled with botanicals on the Isle of Wight",
+   "style_family": "Contemporary (citrus-led)",
+   "group": "Citrus-led",
+   "style_key": "citrus-led",
+   "what_makes_it_different": "Grapefruit, island bergamot and wild coastal rosemary on top of the Mermaid house recipe, so it is a citrus gin with a herbal, sea-air edge rather than a sweet pink one.",
+   "production": {
+    "method": "The house Mermaid gin is redistilled with grapefruit, bergamot grown on the island and rosemary foraged from the coast.",
+    "defining_step": "Coastal rosemary: it keeps the citrus from reading like a soft drink.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Grapefruit",
+     "Island bergamot",
+     "Coastal rosemary",
+     "Coriander",
+     "Lemon"
+    ],
+    "published_as": "partial",
+    "note": "The producer names grapefruit, island bergamot and wild-foraged coastal rosemary on top of the Mermaid recipe; the full bill is not published on the page checked.",
+    "source": "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+   },
+   "tasting": {
+    "nose": "Pink grapefruit and bergamot with a rosemary-green edge.",
+    "palate": "Bright citrus, then a herbal middle and a soft juniper frame.",
+    "finish": "Fresh and dry, with rosemary and grapefruit peel.",
+    "overall": "A summer citrus gin that still tastes of herbs and juniper, which is what makes it useful in a bar rather than only in a spritz.",
+    "source": "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+   },
+   "bartender_use": {
+    "role": "The citrus-led pour for spritzes and G&Ts",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Spritz",
+     "French 75"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "A dry Martini, where the rosemary takes over"
+    ],
+    "thai_bar_note": "Imported into Thailand by Siam Bridge Holding with the rest of the Mermaid range."
+   },
+   "history": {
+    "founded_by": "Isle of Wight Distillery",
+    "year": "Zest launched in the 2020s",
+    "place": "Isle of Wight, England",
+    "why": "The distillery built a citrus expression on its existing Mermaid recipe, using bergamot grown on the island and rosemary foraged from its coast, and named the range for the island's sea.",
+    "sources": [
+     "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://isleofwightdistillery.com/products/mermaid-zest-gin",
+     "publisher": "Isle of Wight Distillery",
+     "supports": "40%, grapefruit, island bergamot, coastal rosemary, serving suggestion"
+    },
+    {
+     "url": "https://siambridgeholding.com/product-category/gin/",
+     "publisher": "Siam Bridge Holding",
+     "supports": "Mermaid range listed in the Thai importer's catalogue"
+    }
+   ],
+   "stills": "Pot still; type not published.",
+   "distillations": "Not published.",
+   "aroma_initial": "Pink grapefruit.",
+   "aroma_mid": "Bergamot and rosemary.",
+   "aroma_late": "Juniper and peel.",
+   "texture_body": "Light-medium.",
+   "sweetness": "Low.",
+   "acidity": "Low-medium.",
+   "bitterness": "Low-medium.",
+   "finish_length": "Medium.",
+   "intensity": {
+    "sweet": 1,
+    "sour": 2,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "expressions": [
+    {
+     "name": "Mermaid Zest",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Grapefruit, bergamot, rosemary",
+     "taste_difference": "Citrus with a herbal edge",
+     "when_to_use": "G&T, spritz",
+     "thai_availability": "In the Siam Bridge range in Thailand"
+    },
+    {
+     "name": "Mermaid Small Batch",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "The house recipe",
+     "taste_difference": "Rounder, more juniper",
+     "when_to_use": "Martini, G&T",
+     "thai_availability": "In the Siam Bridge range in Thailand"
+    },
+    {
+     "name": "Mermaid Pink",
+     "abv": "38%",
+     "age": "Unaged",
+     "production_difference": "Strawberry-led",
+     "taste_difference": "Red fruit, soft",
+     "when_to_use": "Spritz",
+     "thai_availability": "In the Siam Bridge range in Thailand"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "tanqueray-no-ten",
+     "shared": "Both are citrus-led premium gins.",
+     "different": "No. Ten is creamy fresh citrus; Zest is grapefruit with rosemary and sea air.",
+     "substitute": "Yes for a G&T.",
+     "note": ""
+    },
+    {
+     "vs": "gin-mare",
+     "shared": "Both are Mediterranean in feel.",
+     "different": "Gin Mare is olive and rosemary savoury; Zest is grapefruit-forward and lighter.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "generous-gin",
+     "shared": "Both are soft and citrus-forward.",
+     "different": "Generous is jasmine and lemon; Zest is grapefruit and rosemary.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "40%.",
+     "Grapefruit, bergamot and rosemary named.",
+     "Isle of Wight on the label."
+    ],
+    "good_vs_mediocre": [
+     "Good: real grapefruit peel, rosemary, dry finish.",
+     "Mediocre: sweet pink gin with no herb."
+    ],
+    "misconceptions": [
+     "'Zest is a pink gin.' It is a clear citrus gin.",
+     "'Coastal rosemary is marketing.' It is a botanical you can taste.",
+     "'40% citrus gins are only for summer.' It makes a winter highball too."
+    ],
+    "bar_value": "Earns a place as the citrus pour: 5-6 drinks."
+   },
+   "thai_script": "เมอร์เมด เซสต์ ครับ 40% จินจากเกาะไวต์ ใส่เกรปฟรุต เบอร์กามอต และโรสแมรีชายทะเล กลิ่นซิตรัสสดกับสมุนไพรอ่อน ๆ เหมาะจินโทนิกกับสปริตซ์ครับ",
+   "phonetic": "Mermaid Zest: mer-med zest",
+   "thai_avail": {
+    "verified_listing": "https://siambridgeholding.com/product-category/gin/",
+    "note": "The Mermaid range is in the Siam Bridge Holding catalogue in Bangkok; retail price not verified."
+   },
+   "recipes": [
+    [
+     "Gin & Tonic",
+     "Grapefruit and tonic with rosemary is the house serve.",
+     "A sweet tonic."
+    ],
+    [
+     "French 75",
+     "Citrus and champagne.",
+     "Too much syrup."
+    ],
+    [
+     "Gin & soda spritz",
+     "Light and long for a hot room.",
+     "No garnish, so the rosemary never shows."
+    ]
+   ],
+   "timeline": [
+    [
+     "2020s",
+     "Isle of Wight Distillery adds Zest to the Mermaid range."
+    ],
+    [
+     "Today",
+     "Three expressions: Small Batch, Pink and Zest."
+    ],
+    [
+     "Today",
+     "Imported into Thailand by Siam Bridge Holding."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "grapefruit",
+     "bergamot",
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "rosemary"
+    ],
+    "spices": [],
+    "sweet_syrups": [],
+    "bitters": [
+     "grapefruit bitters"
+    ],
+    "other_spirits": [
+     "dry vermouth"
+    ],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Bergamot",
+     "A citrus grown on the Isle of Wight for this gin.",
+     "isleofwight"
+    ]
+   ],
+   "food_ok": [
+    "shellfish",
+    "salads",
+    "grilled fish"
+   ],
+   "food_avoid": [
+    "red meat",
+    "cream"
+   ],
+   "distillation_detail": {
+    "stills": "Pot still; type not published.",
+    "distillations": "Not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit redistilled with botanicals on the Isle of Wight",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "40%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Pink grapefruit.",
+    "aroma_mid": "Bergamot and rosemary.",
+    "aroma_late": "Juniper and peel.",
+    "texture_body": "Light-medium.",
+    "sweetness": "Low.",
+    "acidity": "Low-medium.",
+    "bitterness": "Low-medium.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "Grapefruit and tonic with rosemary is the house serve.",
+     "beginner_mistake": "A sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "why": "Citrus and champagne.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "why": "Light and long for a hot room.",
+     "beginner_mistake": "No garnish, so the rosemary never shows.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2020s",
+     "event": "Isle of Wight Distillery adds Zest to the Mermaid range.",
+     "source": "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    },
+    {
+     "year": "Today",
+     "event": "Three expressions: Small Batch, Pink and Zest.",
+     "source": "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    },
+    {
+     "year": "Today",
+     "event": "Imported into Thailand by Siam Bridge Holding.",
+     "source": "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "grapefruit",
+      "bergamot",
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "grapefruit bitters"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "shellfish",
+     "salads",
+     "grilled fish"
+    ],
+    "avoid": [
+     "red meat",
+     "cream"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Bergamot",
+     "meaning": "A citrus grown on the Isle of Wight for this gin.",
+     "source": "https://isleofwightdistillery.com/products/mermaid-zest-gin"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 2,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Mermaid Zest",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Grapefruit, bergamot, rosemary",
+     "taste_difference": "Citrus with a herbal edge",
+     "when_to_use": "G&T, spritz",
+     "thai_availability": "In the Siam Bridge range in Thailand"
+    },
+    {
+     "name": "Mermaid Small Batch",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "The house recipe",
+     "taste_difference": "Rounder, more juniper",
+     "when_to_use": "Martini, G&T",
+     "thai_availability": "In the Siam Bridge range in Thailand"
+    },
+    {
+     "name": "Mermaid Pink",
+     "abv": "38%",
+     "age": "Unaged",
+     "production_difference": "Strawberry-led",
+     "taste_difference": "Red fruit, soft",
+     "when_to_use": "Spritz",
+     "thai_availability": "In the Siam Bridge range in Thailand"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "tanqueray-no-ten",
+     "shared": "Both are citrus-led premium gins.",
+     "different": "No. Ten is creamy fresh citrus; Zest is grapefruit with rosemary and sea air.",
+     "substitute": "Yes for a G&T.",
+     "note": ""
+    },
+    {
+     "vs": "gin-mare",
+     "shared": "Both are Mediterranean in feel.",
+     "different": "Gin Mare is olive and rosemary savoury; Zest is grapefruit-forward and lighter.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "generous-gin",
+     "shared": "Both are soft and citrus-forward.",
+     "different": "Generous is jasmine and lemon; Zest is grapefruit and rosemary.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "40%.",
+     "Grapefruit, bergamot and rosemary named.",
+     "Isle of Wight on the label."
+    ],
+    "good_vs_mediocre": [
+     "Good: real grapefruit peel, rosemary, dry finish.",
+     "Mediocre: sweet pink gin with no herb."
+    ],
+    "misconceptions": [
+     "'Zest is a pink gin.' It is a clear citrus gin.",
+     "'Coastal rosemary is marketing.' It is a botanical you can taste.",
+     "'40% citrus gins are only for summer.' It makes a winter highball too."
+    ],
+    "bar_value": "Earns a place as the citrus pour: 5-6 drinks."
+   },
+   "guest_script": {
+    "thai": "เมอร์เมด เซสต์ ครับ 40% จินจากเกาะไวต์ ใส่เกรปฟรุต เบอร์กามอต และโรสแมรีชายทะเล กลิ่นซิตรัสสดกับสมุนไพรอ่อน ๆ เหมาะจินโทนิกกับสปริตซ์ครับ",
+    "phonetic": "Mermaid Zest: mer-med zest",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://siambridgeholding.com/product-category/gin/",
+    "note": "The Mermaid range is in the Siam Bridge Holding catalogue in Bangkok; retail price not verified."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Citrus-led"
   }
  ],
  "th": {
