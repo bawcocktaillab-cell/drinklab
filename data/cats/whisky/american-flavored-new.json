@@ -1,0 +1,356 @@
+{
+ "en": [
+  {
+   "id": "jack-daniels-tennessee-honey",
+   "name": "Jack Daniel's Tennessee Honey",
+   "abv": "35%",
+   "country": "United States",
+   "region": "Tennessee",
+   "style_family": "Flavoured whiskey (liqueur)",
+   "style_key": "american-flavored",
+   "family": "american",
+   "what_makes_it_different": "Jack Daniel's Old No. 7 with honey liqueur blended in, bottled at 35%. It is a liqueur, not a whiskey: the honey and sugar take it below the strength of the whiskey it is built on.",
+   "production": {
+    "method": "Tennessee whiskey blended with honey liqueur",
+    "ageing": "Based on Old No. 7, no age statement",
+    "defining_step": "Honey liqueur blended into the whiskey"
+   },
+   "tasting": {
+    "nose": "Honey, vanilla and a soft char",
+    "palate": "Sweet honey, caramel, vanilla and a light whiskey warmth",
+    "finish": "Short and sweet",
+    "overall": "Honey first, whiskey second: easy drinking, and not a substitute for a whiskey in a stirred drink"
+   },
+   "history": "Released in 2011, the first flavoured extension of Jack Daniel's, and it became one of the biggest-selling bottles in the category in Thailand.",
+   "bartender_use": {
+    "role": "The sweet entry bottle",
+    "classic_drinks": [
+     "Honey Highball",
+     "Whiskey Cola"
+    ],
+    "mixing_or_sipping": "Over ice or with soda; do not treat it as a whiskey in a cocktail.",
+    "thai_bar_note": "About 1,250-1,550 baht on Thai shelves and popular with guests who do not drink spirits neat."
+   },
+   "thai_availability": {
+    "note": "thebottlesbkk about 1,249 baht, time2drink about 1,549 baht."
+   },
+   "guest_script": {
+    "thai": "แจ็ค เดเนียลส์ ฮันนี่ ครับ 35% เป็นเหล้าผสมน้ำผึ้ง ไม่ใช่วิสกี้แท้ หวาน ๆ ดื่มกับน้ำแข็งหรือโซดาครับ",
+    "phonetic": "Jack Daniel's Honey: jak den-niel han-nii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One sweet bottle for guests who want honey, about 6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 5,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.jackdaniels.com/",
+     "publisher": "Jack Daniel's",
+     "supports": "35% ABV, honey liqueur"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "jack daniels tennessee honey 35% ฮันนี่"
+  },
+  {
+   "id": "jack-daniels-tennessee-apple",
+   "name": "Jack Daniel's Tennessee Apple",
+   "abv": "35%",
+   "country": "United States",
+   "region": "Tennessee",
+   "style_family": "Flavoured whiskey (liqueur)",
+   "style_key": "american-flavored",
+   "family": "american",
+   "what_makes_it_different": "Old No. 7 blended with apple liqueur at 35%: crisp green apple over the whiskey, and a liqueur by the same rule as the honey.",
+   "production": {
+    "method": "Tennessee whiskey blended with apple liqueur",
+    "ageing": "Based on Old No. 7, no age statement",
+    "defining_step": "Apple liqueur blended into the whiskey"
+   },
+   "tasting": {
+    "nose": "Green apple, a little caramel and char",
+    "palate": "Sweet apple, vanilla and a soft whiskey base",
+    "finish": "Short, fruity and clean",
+    "overall": "Apple-forward and sweet: a refreshing bottle over ice, not a whiskey for a cocktail"
+   },
+   "history": "Launched in 2020 as the third flavoured Jack Daniel's; it became a fast seller in Thailand and sits beside the honey on most shelves.",
+   "bartender_use": {
+    "role": "The fruity sweet bottle",
+    "classic_drinks": [
+     "Apple Highball",
+     "Whiskey Cola"
+    ],
+    "mixing_or_sipping": "Over ice or with soda.",
+    "thai_bar_note": "About 1,250 baht at Thai shops; a common order from younger guests."
+   },
+   "thai_availability": {
+    "note": "dutyfreems about 1,250 baht, TOPS 1,249 baht."
+   },
+   "guest_script": {
+    "thai": "แจ็ค เดเนียลส์ แอปเปิ้ล ครับ 35% ผสมแอปเปิ้ลเขียว หวานสดชื่น ดื่มกับน้ำแข็งหรือโซดาครับ ไม่ใช่วิสกี้แท้นะครับ",
+    "phonetic": "Jack Daniel's Apple: jak den-niel ap-pon",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One fruity sweet bottle, about 6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 5,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 1,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.jackdaniels.com/",
+     "publisher": "Jack Daniel's",
+     "supports": "35% ABV, apple liqueur"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "jack daniels tennessee apple 35% แอปเปิ้ล"
+  },
+  {
+   "id": "jim-beam-honey",
+   "name": "Jim Beam Honey",
+   "abv": "35%",
+   "country": "United States",
+   "region": "Kentucky",
+   "style_family": "Flavoured whiskey (liqueur)",
+   "style_key": "american-flavored",
+   "family": "american",
+   "what_makes_it_different": "Jim Beam bourbon with honey liqueur at 35%: sweeter and softer than the white label, and a liqueur rather than a whiskey.",
+   "production": {
+    "method": "Kentucky straight bourbon blended with honey liqueur",
+    "ageing": "Based on Jim Beam white label",
+    "defining_step": "Honey liqueur blended into the bourbon"
+   },
+   "tasting": {
+    "nose": "Honey, vanilla and light caramel",
+    "palate": "Sweet honey, vanilla, a little corn and cinnamon",
+    "finish": "Short and sweet",
+    "overall": "Honey over bourbon: easy, sweet, and not a whiskey for a stirred drink"
+   },
+   "history": "Part of the flavoured Jim Beam range introduced in the 2010s; it is one of the cheaper sweet bottles in Thailand.",
+   "bartender_use": {
+    "role": "The cheap sweet bourbon bottle",
+    "classic_drinks": [
+     "Honey Highball",
+     "Whiskey Cola"
+    ],
+    "mixing_or_sipping": "Over ice or with soda.",
+    "thai_bar_note": "About 750-800 baht, one of the cheapest sweet bottles on a Thai shelf."
+   },
+   "thai_availability": {
+    "note": "whiskystorethai about 800 baht, Villa Market 749 baht."
+   },
+   "guest_script": {
+    "thai": "จิม บีม ฮันนี่ ครับ 35% เบอร์เบินผสมน้ำผึ้ง หวานนุ่ม ราคาเบา ดื่มกับน้ำแข็งครับ",
+    "phonetic": "Jim Beam Honey: jim biim han-nii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "A cheap sweet bottle, about 8 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 5,
+    "sour": 0,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.jimbeam.com/",
+     "publisher": "Jim Beam",
+     "supports": "35% ABV, honey liqueur"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "jim beam honey 35% จิมบีม ฮันนี่"
+  },
+  {
+   "id": "jim-beam-red-stag",
+   "name": "Jim Beam Red Stag Black Cherry",
+   "abv": "32.5%",
+   "country": "United States",
+   "region": "Kentucky",
+   "style_family": "Flavoured whiskey (liqueur)",
+   "style_key": "american-flavored",
+   "family": "american",
+   "what_makes_it_different": "Jim Beam bourbon with black cherry liqueur at 32.5%, the lowest strength on this shelf: cherry dominates and the bourbon sits underneath.",
+   "production": {
+    "method": "Kentucky straight bourbon blended with black cherry liqueur",
+    "ageing": "Based on Jim Beam white label",
+    "defining_step": "Black cherry liqueur blended in at 32.5%"
+   },
+   "tasting": {
+    "nose": "Black cherry, almond and vanilla",
+    "palate": "Sweet cherry, vanilla and a soft spice",
+    "finish": "Short and fruity",
+    "overall": "Cherry first: a sweet sipper over ice, not a whiskey"
+   },
+   "history": "Red Stag launched in 2009 as one of the first mainstream flavoured bourbons and remains a big seller in Asia.",
+   "bartender_use": {
+    "role": "The cherry sweet bottle",
+    "classic_drinks": [
+     "Cherry Cola",
+     "Whiskey Cola"
+    ],
+    "mixing_or_sipping": "Over ice or with cola.",
+    "thai_bar_note": "About 850-950 baht in Thai shops; ordered by guests who want something sweet and red."
+   },
+   "thai_availability": {
+    "note": "whiskystorethai about 950 baht, letdrink 850 baht."
+   },
+   "guest_script": {
+    "thai": "จิม บีม เรด สแต็ก ครับ 32.5% เชอร์รีดำผสมเบอร์เบิน หวาน ๆ หอมเชอร์รี ดื่มกับน้ำแข็งหรือโค้กครับ",
+    "phonetic": "Jim Beam Red Stag: jim biim red stak",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One cherry sweet bottle, about 6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 5,
+    "sour": 1,
+    "bitter": 0,
+    "smoky": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 4,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.jimbeam.com/",
+     "publisher": "Jim Beam",
+     "supports": "32.5% ABV, black cherry liqueur"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "jim beam red stag black cherry 32.5% เรดสแต็ก"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.jack-daniels-tennessee-honey.name_th": "แจ็ค เดเนียลส์ เทนเนสซี ฮันนี่",
+   "b.jack-daniels-tennessee-honey.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jack-daniels-tennessee-honey.what_makes_it_different": "แจ็ค เดเนียลส์ โอลด์นัมเบอร์เซเวน ผสมเหล้าน้ำผึ้ง บรรจุที่ 35% เป็นเหล้าผสมไม่ใช่วิสกี้ เพราะน้ำผึ้งและน้ำตาลดึงดีกรีลงต่ำกว่าวิสกี้ต้นทาง",
+   "b.jack-daniels-tennessee-honey.tasting.nose": "น้ำผึ้ง วานิลลา และถังเผาอ่อน ๆ",
+   "b.jack-daniels-tennessee-honey.tasting.palate": "น้ำผึ้งหวาน คาราเมล วานิลลา และความอุ่นวิสกี้เบา ๆ",
+   "b.jack-daniels-tennessee-honey.tasting.finish": "สั้นและหวาน",
+   "b.jack-daniels-tennessee-honey.tasting.overall": "น้ำผึ้งมาก่อนวิสกี้ และใช้แทนวิสกี้ในดริงก์กวนไม่ได้",
+   "b.jack-daniels-tennessee-honey.bartender_use.role": "ขวดหวานตัวเริ่มต้น",
+   "b.jack-daniels-tennessee-honey.bartender_use.thai_bar_note": "ราว 1,250-1,550 บาทบนชั้นไทย นิยมในหมู่แขกที่ไม่ดื่มเหล้าเพียว",
+   "b.jack-daniels-tennessee-honey.thai_availability.note": "thebottlesbkk ประมาณ 1,249 บาท time2drink ประมาณ 1,549 บาท",
+   "b.jack-daniels-tennessee-honey.selection_guide.bar_value": "ขวดหวานสำหรับแขกที่อยากได้น้ำผึ้ง ประมาณ 6 แก้ว",
+   "b.jack-daniels-tennessee-apple.name_th": "แจ็ค เดเนียลส์ เทนเนสซี แอปเปิ้ล",
+   "b.jack-daniels-tennessee-apple.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jack-daniels-tennessee-apple.what_makes_it_different": "โอลด์นัมเบอร์เซเวนผสมเหล้าแอปเปิ้ลที่ 35% แอปเปิ้ลเขียวสดชื่นบนฐานวิสกี้ และเป็นเหล้าผสมตามกติกาเดียวกับฮันนี่",
+   "b.jack-daniels-tennessee-apple.tasting.nose": "แอปเปิ้ลเขียว คาราเมลนิด ๆ และถังเผา",
+   "b.jack-daniels-tennessee-apple.tasting.palate": "แอปเปิ้ลหวาน วานิลลา และฐานวิสกี้นุ่ม ๆ",
+   "b.jack-daniels-tennessee-apple.tasting.finish": "สั้น ผลไม้ และสะอาด",
+   "b.jack-daniels-tennessee-apple.tasting.overall": "แอปเปิ้ลนำและหวาน เป็นขวดสดชื่นดื่มกับน้ำแข็ง ไม่ใช่วิสกี้สำหรับค็อกเทล",
+   "b.jack-daniels-tennessee-apple.bartender_use.role": "ขวดหวานสายผลไม้",
+   "b.jack-daniels-tennessee-apple.bartender_use.thai_bar_note": "ราว 1,250 บาทในร้านไทย เป็นออเดอร์ที่พบบ่อยในแขกอายุน้อย",
+   "b.jack-daniels-tennessee-apple.thai_availability.note": "dutyfreems ประมาณ 1,250 บาท TOPS 1,249 บาท",
+   "b.jack-daniels-tennessee-apple.selection_guide.bar_value": "ขวดหวานสายผลไม้หนึ่งขวด ประมาณ 6 แก้ว",
+   "b.jim-beam-honey.name_th": "จิม บีม ฮันนี่",
+   "b.jim-beam-honey.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jim-beam-honey.what_makes_it_different": "จิม บีม เบอร์เบินผสมเหล้าน้ำผึ้งที่ 35% หวานและนุ่มกว่ารุ่นไวต์เลเบล และเป็นเหล้าผสมไม่ใช่วิสกี้",
+   "b.jim-beam-honey.tasting.nose": "น้ำผึ้ง วานิลลา และคาราเมลอ่อน",
+   "b.jim-beam-honey.tasting.palate": "น้ำผึ้งหวาน วานิลลา ข้าวโพดนิด ๆ และอบเชย",
+   "b.jim-beam-honey.tasting.finish": "สั้นและหวาน",
+   "b.jim-beam-honey.tasting.overall": "น้ำผึ้งทับเบอร์เบิน ง่าย หวาน และไม่ใช่วิสกี้สำหรับดริงก์กวน",
+   "b.jim-beam-honey.bartender_use.role": "ขวดหวานเบอร์เบินราคาถูก",
+   "b.jim-beam-honey.bartender_use.thai_bar_note": "ราว 750-800 บาท เป็นขวดหวานที่ถูกที่สุดตัวหนึ่งบนชั้นไทย",
+   "b.jim-beam-honey.thai_availability.note": "whiskystorethai ประมาณ 800 บาท Villa Market 749 บาท",
+   "b.jim-beam-honey.selection_guide.bar_value": "ขวดหวานราคาถูก ประมาณ 8 แก้ว",
+   "b.jim-beam-red-stag.name_th": "จิม บีม เรด สแต็ก แบล็กเชอร์รี",
+   "b.jim-beam-red-stag.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jim-beam-red-stag.what_makes_it_different": "จิม บีม เบอร์เบินผสมเหล้าเชอร์รีดำที่ 32.5% ดีกรีต่ำที่สุดบนชั้นนี้ เชอร์รีนำและเบอร์เบินอยู่ข้างใต้",
+   "b.jim-beam-red-stag.tasting.nose": "เชอร์รีดำ อัลมอนด์ และวานิลลา",
+   "b.jim-beam-red-stag.tasting.palate": "เชอร์รีหวาน วานิลลา และเครื่องเทศอ่อน",
+   "b.jim-beam-red-stag.tasting.finish": "สั้นและผลไม้",
+   "b.jim-beam-red-stag.tasting.overall": "เชอร์รีมาก่อน เป็นของหวานดื่มกับน้ำแข็ง ไม่ใช่วิสกี้",
+   "b.jim-beam-red-stag.bartender_use.role": "ขวดหวานสายเชอร์รี",
+   "b.jim-beam-red-stag.bartender_use.thai_bar_note": "ราว 850-950 บาทในร้านไทย สั่งโดยแขกที่อยากได้อะไรหวาน ๆ สีแดง",
+   "b.jim-beam-red-stag.thai_availability.note": "whiskystorethai ประมาณ 950 บาท letdrink 850 บาท",
+   "b.jim-beam-red-stag.selection_guide.bar_value": "ขวดหวานเชอร์รีหนึ่งขวด ประมาณ 6 แก้ว"
+  }
+ }
+}
