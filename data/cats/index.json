@@ -166,6 +166,59 @@
    "cocktails": 17
   },
   {
+   "id": "gin",
+   "name": "Gin",
+   "name_th": "จิน",
+   "axis_en": "Botanical bill and the law",
+   "axis_th": "บัญชีพฤกษศาสตร์และกฎหมาย",
+   "status": "ready",
+   "brands": 18,
+   "cocktails": 216,
+   "subgroups": [],
+   "groups": [
+    {
+     "id": "london-dry",
+     "name": "London Dry",
+     "name_th": "ลอนดอนดราย"
+    },
+    {
+     "id": "plymouth",
+     "name": "Plymouth",
+     "name_th": "พลิมัธ"
+    },
+    {
+     "id": "old-tom",
+     "name": "Old Tom",
+     "name_th": "โอลด์ทอม"
+    },
+    {
+     "id": "navy",
+     "name": "Navy strength",
+     "name_th": "เนวี สเตร็งธ์"
+    },
+    {
+     "id": "contemporary",
+     "name": "Contemporary",
+     "name_th": "จินร่วมสมัย"
+    },
+    {
+     "id": "citrus-led",
+     "name": "Citrus-led",
+     "name_th": "จินสายซิตรัส"
+    },
+    {
+     "id": "floral-herbal",
+     "name": "Floral and herbal",
+     "name_th": "จินสายดอกไม้และสมุนไพร"
+    },
+    {
+     "id": "thai-craft",
+     "name": "Thai and regional craft",
+     "name_th": "จินคราฟต์ไทยและเอเชีย"
+    }
+   ]
+  },
+  {
    "id": "eau-de-vie",
    "name": "Eau de vie",
    "name_th": "โอ เดอ วี",
