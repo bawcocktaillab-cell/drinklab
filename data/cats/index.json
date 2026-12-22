@@ -9,7 +9,7 @@
    "axis_en": "Tradition and style",
    "axis_th": "สายการผลิตและสไตล์",
    "status": "ready",
-   "brands": 124,
+   "brands": 150,
    "families": [
     {
      "id": "scotch",
@@ -23,7 +23,7 @@
      "name": "American whiskey",
      "name_th": "อเมริกันวิสกี้",
      "brands": 37,
-     "styles": 5
+     "styles": 6
     },
     {
      "id": "japanese",
@@ -154,6 +154,12 @@
      "name": "Single malt Irish whiskey",
      "name_th": "ซิงเกิลมอลต์ไอริช",
      "family": "irish"
+    },
+    {
+     "id": "american-flavored",
+     "name": "Flavoured whiskey (not whisky)",
+     "name_th": "วิสกี้ปรุงรส (ไม่ใช่วิสกี้แท้)",
+     "family": "american"
     }
    ],
    "subgroups": [],
@@ -374,6 +380,38 @@
      "id": "nama-genshu",
      "name": "Nama genshu",
      "name_th": "นามะ เก็นชุ (สด ไม่เจือจาง)"
+    }
+   ]
+  },
+  {
+   "id": "thai-spirits",
+   "name": "Thai spirits",
+   "name_th": "สุราไทย",
+   "axis_en": "What it is made from",
+   "axis_th": "ทําจากอะไร",
+   "status": "ready",
+   "brands": 8,
+   "subgroups": [],
+   "groups": [
+    {
+     "id": "thai-molasses",
+     "name": "Molasses spirits (rum-style)",
+     "name_th": "สุรากากน้ำตาล (สไตล์รัม)"
+    },
+    {
+     "id": "thai-blended",
+     "name": "Blended spirits",
+     "name_th": "สุราเบลนด์"
+    },
+    {
+     "id": "thai-rice",
+     "name": "Rice and white spirits",
+     "name_th": "สุราข้าวและสุราขาว"
+    },
+    {
+     "id": "thai-brandy",
+     "name": "Thai brandy",
+     "name_th": "บรั่นดีไทย"
     }
    ]
   }
