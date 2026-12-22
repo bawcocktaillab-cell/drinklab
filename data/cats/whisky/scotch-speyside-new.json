@@ -1,0 +1,544 @@
+{
+ "en": [
+  {
+   "id": "singleton-12",
+   "name": "The Singleton of Dufftown 12",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Speyside",
+   "style_family": "Speyside single malt",
+   "style_key": "scotch-speyside",
+   "family": "scotch",
+   "what_makes_it_different": "Diageo's easy-drinking Speyside, built for a soft, honeyed style rather than complexity. One of the biggest-selling single malts in Thailand.",
+   "production": {
+    "method": "Single malt, pot still",
+    "ageing": "12 years",
+    "defining_step": "Dufftown distillery malt, soft and honeyed by design"
+   },
+   "tasting": {
+    "nose": "Peppery spice, honey, pear and a light malt",
+    "palate": "Soft honey, apple, vanilla and a gentle nutty malt",
+    "finish": "Medium and mellow",
+    "overall": "Soft and easy: the single malt to hand a guest who says he does not drink whisky"
+   },
+   "history": "The Singleton range was created by Diageo in the 2000s as a single malt sold by distillery name; Dufftown is the version sold in Asia.",
+   "bartender_use": {
+    "role": "The easy Speyside for non-whisky drinkers",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat, on ice, or with soda.",
+    "thai_bar_note": "About 2,299 baht on Thai shelves and widely stocked; the safe single malt recommendation."
+   },
+   "thai_availability": {
+    "note": "thebottlesbkk about 2,299 baht, TOPS 2,299 baht."
+   },
+   "guest_script": {
+    "thai": "ซิงเกิลตัน 12 ปี ครับ สเปย์ไซด์นุ่ม ๆ น้ำผึ้ง แพร์ วานิลลา ไม่มีควัน ดื่มง่ายมากครับ",
+    "phonetic": "Singleton 12: sing-gel-ton sip-saam",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The easy single malt, about 6-8 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.thebottlesbkk.com/",
+     "publisher": "The Bottles Bangkok",
+     "supports": "12 years, 40%, Thai listing"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "singleton dufftown 12 single malt 40% ซิงเกิลตัน"
+  },
+  {
+   "id": "cardhu-12",
+   "name": "Cardhu 12 Year Old",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Speyside",
+   "style_family": "Speyside single malt",
+   "style_key": "scotch-speyside",
+   "family": "scotch",
+   "what_makes_it_different": "The Speyside malt at the heart of Johnnie Walker, sold on its own: soft, honeyed and gentle, and a Diageo bottle that Thai shops stock widely.",
+   "production": {
+    "method": "Single malt, pot still",
+    "ageing": "12 years",
+    "defining_step": "Cardhu is a Walker component; bottled alone it is softer than the blends"
+   },
+   "tasting": {
+    "nose": "Honey, pear, a little grass and malt",
+    "palate": "Soft and round: honey, apple, vanilla and a light spice",
+    "finish": "Medium and mellow with a faint smoke",
+    "overall": "Gentle and honeyed: a quiet Speyside rather than a showy one"
+   },
+   "history": "Cardhu was founded in 1824 and its malt has been a Johnnie Walker component since the 1890s; the single malt has been sold on its own since the 1980s.",
+   "bartender_use": {
+    "role": "The gentle Speyside beside the Singleton",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat or on ice.",
+    "thai_bar_note": "About 1,950 baht on Thai shelves; a name older guests recognise."
+   },
+   "thai_availability": {
+    "note": "letdrink about 1,950 baht; also stocked by TOPS."
+   },
+   "guest_script": {
+    "thai": "คาร์ดู 12 ปี ครับ สเปย์ไซด์นุ่ม ๆ น้ำผึ้ง แพร์ เป็นส่วนผสมหลักของจอห์นนี่ วอล์กเกอร์ด้วยครับ",
+    "phonetic": "Cardhu 12: kaa-duu sip-saam",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One gentle Speyside, about 4-6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://letdrink.com/",
+     "publisher": "Let Drink",
+     "supports": "12 years, 40%, Thai listing 1,950 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "cardhu 12 single malt 40% คาร์ดู"
+  },
+  {
+   "id": "glenfiddich-18",
+   "name": "Glenfiddich 18 Year Old",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Speyside",
+   "style_family": "Speyside single malt (aged)",
+   "style_key": "scotch-speyside",
+   "family": "scotch",
+   "what_makes_it_different": "Eighteen years in oloroso sherry and bourbon casks, married in small batches: the sherried step above the 15, and a common gift bottle in Thailand.",
+   "production": {
+    "method": "Single malt matured in oloroso and bourbon casks, small-batch married",
+    "ageing": "18 years",
+    "defining_step": "Small-batch marriage of sherry and bourbon casks"
+   },
+   "tasting": {
+    "nose": "Baked apple, oak, cinnamon and dried fruit",
+    "palate": "Rich apple, sherry, oak and warm spice",
+    "finish": "Long, dry and oaky",
+    "overall": "Rich and sherried: the Glenfiddich for a guest who wants depth, not pear drops"
+   },
+   "history": "Glenfiddich has sold an 18-year-old since the 1990s; the small-batch marriage is its signature step and it is one of the world's biggest-selling aged single malts.",
+   "bartender_use": {
+    "role": "The aged Glenfiddich for guests who want more",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat, in a copita.",
+    "thai_bar_note": "About 4,500 baht on Thai shelves; the step up from the 15 when a guest wants to spend."
+   },
+   "thai_availability": {
+    "note": "drinksthailand about 4,500 baht."
+   },
+   "guest_script": {
+    "thai": "เกลนฟิดดิช 18 ปี ครับ เชอร์รีและโอ๊ก แอปเปิลอบ อบเชย เข้มกว่าตัว 15 เยอะ เหมาะกับแขกที่อยากได้ของลึกครับ",
+    "phonetic": "Glenfiddich 18: glen-fid-dik sip-paet",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One aged Speyside above the 15, 4 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 3,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.glenfiddich.com/",
+     "publisher": "Glenfiddich",
+     "supports": "18 years, oloroso and bourbon casks"
+    },
+    {
+     "url": "https://drinksthailand.com/",
+     "publisher": "Drinks Thailand",
+     "supports": "Thai listing about 4,500 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "glenfiddich 18 single malt 40% เกลนฟิดดิช"
+  },
+  {
+   "id": "glenlivet-18",
+   "name": "The Glenlivet 18 Year Old",
+   "abv": "43%",
+   "country": "Scotland",
+   "region": "Speyside",
+   "style_family": "Speyside single malt (aged)",
+   "style_key": "scotch-speyside",
+   "family": "scotch",
+   "what_makes_it_different": "Matured in a mix of first- and second-fill American oak and sherry casks for 18 years at 43%: fuller and more honeyed than the 12, with a nutty sherry edge.",
+   "production": {
+    "method": "Single malt, American oak and sherry casks",
+    "ageing": "18 years",
+    "defining_step": "First and second fill casks, bottled at 43%"
+   },
+   "tasting": {
+    "nose": "Honey, orange, dried apricot and a nutty sherry note",
+    "palate": "Round honey, sherry fruit, almond and spice",
+    "finish": "Long and gently spicy",
+    "overall": "Fuller and nuttier than the 12: a well-mannered aged Speyside"
+   },
+   "history": "The Glenlivet has sold an 18-year-old since the 1990s; it sits above the 15 and the Founder's Reserve in the range.",
+   "bartender_use": {
+    "role": "The aged Glenlivet",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat or with a drop of water.",
+    "thai_bar_note": "About 4,900-5,500 baht on Thai shelves; a recognised name for a table that wants a single malt."
+   },
+   "thai_availability": {
+    "note": "drinksthailand about 4,900 baht, valhalla 5,500 baht."
+   },
+   "guest_script": {
+    "thai": "เกลนลิเวต 18 ปี ครับ 43% น้ำผึ้ง ส้ม แอปริคอทแห้ง และเชอร์รีถั่ว ๆ เข้มกว่ารุ่น 12 ครับ",
+    "phonetic": "Glenlivet 18: glen-li-vet sip-paet",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One aged Speyside, 4 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.theglenlivet.com/",
+     "publisher": "The Glenlivet",
+     "supports": "18 years, 43%"
+    },
+    {
+     "url": "https://drinksthailand.com/",
+     "publisher": "Drinks Thailand",
+     "supports": "Thai listing 4,900 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "glenlivet 18 single malt 43% เกลนลิเวต"
+  },
+  {
+   "id": "macallan-18-sherry-oak",
+   "name": "The Macallan 18 Sherry Oak",
+   "abv": "43%",
+   "country": "Scotland",
+   "region": "Speyside",
+   "style_family": "Speyside single malt (sherry matured)",
+   "style_key": "scotch-speyside",
+   "family": "scotch",
+   "what_makes_it_different": "Eighteen years entirely in hand-picked oloroso sherry-seasoned oak from Jerez, at 43%: the bottle a Thai guest means when he says he wants to spend on Macallan.",
+   "production": {
+    "method": "Single malt, oloroso sherry-seasoned oak only",
+    "ageing": "18 years",
+    "defining_step": "Full sherry maturation, no bourbon casks"
+   },
+   "tasting": {
+    "nose": "Cinnamon, raisin, dried fruit and a rich citrus",
+    "palate": "Full: dried fruit, clove, orange, wood spice and a syrupy sherry weight",
+    "finish": "Long, spicy and oaky",
+    "overall": "Rich, oily and sherried with the clarity of good cigar smoke: the reference for an aged sherry malt"
+   },
+   "history": "The Sherry Oak range has been Macallan's flagship since the 1980s, matured only in sherry-seasoned oak from Jerez; the 18 is the bottle that built the brand's reputation in Asia.",
+   "bartender_use": {
+    "role": "The bottle for a guest who wants to spend",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat, in a copita, with water on the side.",
+    "thai_bar_note": "About 29,000 baht on Thai shelves; a status order and a gift bottle. Do not offer it as a step-up unless the guest is clearly spending."
+   },
+   "thai_availability": {
+    "note": "valhalla about 28,999 baht; also listed by lawhisky007."
+   },
+   "guest_script": {
+    "thai": "แมคคาลแลน 18 ปี เชอร์รีโอ๊ก ครับ บ่มในถังเชอร์รีทั้ง 18 ปี ลูกเกด อบเชย ส้มแห้ง เนื้อหนักและยาวมากครับ",
+    "phonetic": "Macallan 18: mak-ka-lan sip-paet",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One aged sherry malt for the table that spends, 2-4 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 4,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 3,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.themacallan.com/",
+     "publisher": "The Macallan",
+     "supports": "18 years, sherry-seasoned oak"
+    },
+    {
+     "url": "https://valhalla.co.th/",
+     "publisher": "Valhalla",
+     "supports": "Thai listing 28,999 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "macallan 18 sherry oak 43% แมคคาลแลน"
+  },
+  {
+   "id": "glenlivet-founders-reserve",
+   "name": "The Glenlivet Founder's Reserve",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Speyside",
+   "style_family": "Speyside single malt",
+   "style_key": "scotch-speyside",
+   "family": "scotch",
+   "what_makes_it_different": "The no-age Glenlivet built on first-fill American oak for a softer, more citrus-sweet style than the 12. It is one of the biggest single malts sold in Thailand and usually the cheapest Glenlivet on the shelf.",
+   "production": {
+    "method": "Single malt, first-fill American oak",
+    "ageing": "No age statement",
+    "defining_step": "First-fill American oak for sweetness and citrus"
+   },
+   "tasting": {
+    "nose": "Orange, pear drop and vanilla",
+    "palate": "Soft citrus, honey, vanilla and a light malt",
+    "finish": "Short and sweet",
+    "overall": "Soft, sweet and citrusy: the easy Glenlivet for a highball or a first single malt"
+   },
+   "history": "Launched in 2015 to honour George Smith, the founder; it replaced the 12 as the entry bottle in several markets including Thailand.",
+   "bartender_use": {
+    "role": "The entry single malt for highballs",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Highball, or over ice.",
+    "thai_bar_note": "About 2,400 baht and stocked widely in Thai shops; the cheapest recognisable single malt to put in front of a guest."
+   },
+   "thai_availability": {
+    "note": "whiskystorethai, thebottlesbkk and gulpbkk list it at about 2,400 baht."
+   },
+   "guest_script": {
+    "thai": "เกลนลิเวต ฟาวเดอร์ส รีเสิร์ฟ ครับ ไม่ระบุอายุ บ่มถังอเมริกันมือหนึ่ง ส้มกับวานิลลา เบา ๆ ทําไฮบอลล์ดีมากครับ",
+    "phonetic": "Glenlivet Founder's Reserve: glen-li-vet fau-der ri-sef",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The entry single malt, about 8 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.theglenlivet.com/",
+     "publisher": "The Glenlivet",
+     "supports": "No age statement, first-fill American oak, 40%"
+    },
+    {
+     "url": "https://whiskystorethai.com/",
+     "publisher": "Whisky Store Thai",
+     "supports": "Thai listing about 2,400 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "glenlivet founders reserve 40% เกลนลิเวต"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.singleton-12.name_th": "เดอะ ซิงเกิลตัน ออฟ ดัฟฟ์ทาวน์ 12 ปี",
+   "b.singleton-12.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "b.singleton-12.what_makes_it_different": "สเปย์ไซด์ดื่มง่ายของดีอาจีโอ สร้างมาเพื่อรสนุ่มน้ำผึ้งมากกว่าความซับซ้อน และเป็นซิงเกิลมอลต์ที่ขายดีที่สุดตัวหนึ่งในไทย",
+   "b.singleton-12.tasting.nose": "พริกไทย เครื่องเทศ น้ำผึ้ง แพร์ และมอลต์อ่อน",
+   "b.singleton-12.tasting.palate": "น้ำผึ้งนุ่ม แอปเปิล วานิลลา และมอลต์ถั่วอ่อน ๆ",
+   "b.singleton-12.tasting.finish": "กลาง ๆ นุ่ม",
+   "b.singleton-12.tasting.overall": "นุ่มและง่าย เป็นซิงเกิลมอลต์ที่ยื่นให้แขกที่บอกว่าไม่ดื่มวิสกี้",
+   "b.singleton-12.bartender_use.role": "สเปย์ไซด์ง่าย ๆ สำหรับคนไม่ดื่มวิสกี้",
+   "b.singleton-12.bartender_use.thai_bar_note": "ราว 2,299 บาทบนชั้นไทยและมีเกือบทุกที่ เป็นคำแนะนำซิงเกิลมอลต์ที่ปลอดภัย",
+   "b.singleton-12.thai_availability.note": "thebottlesbkk ประมาณ 2,299 บาท TOPS 2,299 บาท",
+   "b.singleton-12.selection_guide.bar_value": "ซิงเกิลมอลต์ดื่มง่าย ประมาณ 6-8 แก้ว",
+   "b.cardhu-12.name_th": "คาร์ดู 12 ปี",
+   "b.cardhu-12.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "b.cardhu-12.what_makes_it_different": "สเปย์ไซด์ที่เป็นแกนของจอห์นนี่ วอล์กเกอร์ แต่ขายเดี่ยว ๆ นุ่ม น้ำผึ้ง และอ่อนโยน เป็นขวดดีอาจีโอที่มีขายกว้างในร้านไทย",
+   "b.cardhu-12.tasting.nose": "น้ำผึ้ง แพร์ หญ้านิด ๆ และมอลต์",
+   "b.cardhu-12.tasting.palate": "นุ่มและกลม น้ำผึ้ง แอปเปิล วานิลลา และเครื่องเทศอ่อน",
+   "b.cardhu-12.tasting.finish": "กลาง ๆ นุ่ม มีควันจาง",
+   "b.cardhu-12.tasting.overall": "อ่อนโยนและน้ำผึ้ง เป็นสเปย์ไซด์เงียบ ๆ ไม่ใช่ตัวโชว์",
+   "b.cardhu-12.bartender_use.role": "สเปย์ไซด์นุ่มเคียงซิงเกิลตัน",
+   "b.cardhu-12.bartender_use.thai_bar_note": "ราว 1,950 บาทบนชั้นไทย เป็นชื่อที่แขกวัยสูงกว่าจำได้",
+   "b.cardhu-12.thai_availability.note": "letdrink ประมาณ 1,950 บาท และมีที่ TOPS",
+   "b.cardhu-12.selection_guide.bar_value": "สเปย์ไซด์นุ่มหนึ่งขวด ประมาณ 4-6 แก้ว",
+   "b.glenfiddich-18.name_th": "เกลนฟิดดิช 18 ปี",
+   "b.glenfiddich-18.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มนาน)",
+   "b.glenfiddich-18.what_makes_it_different": "สิบแปดปีในถังเชอร์รีโอโลโรโซและเบอร์เบิน แล้วผสมรวมแบบสมอลแบตช์ เป็นขั้นเชอร์รีเหนือรุ่น 15 และเป็นขวดของขวัญที่พบบ่อยในไทย",
+   "b.glenfiddich-18.tasting.nose": "แอปเปิลอบ โอ๊ก อบเชย และผลไม้แห้ง",
+   "b.glenfiddich-18.tasting.palate": "แอปเปิลเข้ม เชอร์รี โอ๊ก และเครื่องเทศอุ่น",
+   "b.glenfiddich-18.tasting.finish": "ยาว แห้งและเป็นโอ๊ก",
+   "b.glenfiddich-18.tasting.overall": "เข้มและเชอร์รี เป็นเกลนฟิดดิชสำหรับแขกที่อยากได้ความลึก ไม่ใช่แพร์ลูกอม",
+   "b.glenfiddich-18.bartender_use.role": "เกลนฟิดดิชบ่มนานสำหรับแขกที่อยากได้มากกว่าเดิม",
+   "b.glenfiddich-18.bartender_use.thai_bar_note": "ราว 4,500 บาทบนชั้นไทย เป็นขั้นถัดจากรุ่น 15 เมื่อแขกอยากใช้เงิน",
+   "b.glenfiddich-18.thai_availability.note": "drinksthailand ประมาณ 4,500 บาท",
+   "b.glenfiddich-18.selection_guide.bar_value": "สเปย์ไซด์บ่มนานเหนือรุ่น 15 หนึ่งขวด 4 แก้ว",
+   "b.glenlivet-18.name_th": "เดอะ เกลนลิเวต 18 ปี",
+   "b.glenlivet-18.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มนาน)",
+   "b.glenlivet-18.what_makes_it_different": "บ่มในถังอเมริกันโอ๊กมือหนึ่งและมือสองผสมถังเชอร์รี 18 ปี ที่ 43% เต็มและน้ำผึ้งกว่ารุ่น 12 และมีเชอร์รีถั่ว ๆ",
+   "b.glenlivet-18.tasting.nose": "น้ำผึ้ง ส้ม แอปริคอทแห้ง และเชอร์รีกลิ่นถั่ว",
+   "b.glenlivet-18.tasting.palate": "น้ำผึ้งกลม ผลไม้เชอร์รี อัลมอนด์ และเครื่องเทศ",
+   "b.glenlivet-18.tasting.finish": "ยาวและเผ็ดอ่อน ๆ",
+   "b.glenlivet-18.tasting.overall": "เต็มและถั่ว ๆ กว่ารุ่น 12 เป็นสเปย์ไซด์บ่มนานที่เรียบร้อย",
+   "b.glenlivet-18.bartender_use.role": "เกลนลิเวตบ่มนาน",
+   "b.glenlivet-18.bartender_use.thai_bar_note": "ราว 4,900-5,500 บาทบนชั้นไทย เป็นชื่อที่โต๊ะที่อยากได้ซิงเกิลมอลต์รู้จัก",
+   "b.glenlivet-18.thai_availability.note": "drinksthailand ประมาณ 4,900 บาท valhalla 5,500 บาท",
+   "b.glenlivet-18.selection_guide.bar_value": "สเปย์ไซด์บ่มนานหนึ่งขวด 4 แก้ว",
+   "b.macallan-18-sherry-oak.name_th": "เดอะ แมคคาลแลน 18 ปี เชอร์รีโอ๊ก",
+   "b.macallan-18-sherry-oak.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มเชอร์รี)",
+   "b.macallan-18-sherry-oak.what_makes_it_different": "สิบแปดปีในถังโอ๊กปรุงเชอร์รีโอโลโรโซจากเฮเรซทั้งลูก ที่ 43% เป็นขวดที่แขกไทยหมายถึงเมื่อบอกว่าอยากได้แมคคาลแลนแบบไม่เกรงราคา",
+   "b.macallan-18-sherry-oak.tasting.nose": "อบเชย ลูกเกด ผลไม้แห้ง และซิตรัสเข้ม",
+   "b.macallan-18-sherry-oak.tasting.palate": "เต็ม ลูกเกด กานพลู ส้ม เครื่องเทศไม้ และน้ำหนักเชอร์รีข้น",
+   "b.macallan-18-sherry-oak.tasting.finish": "ยาว เผ็ดและเป็นโอ๊ก",
+   "b.macallan-18-sherry-oak.tasting.overall": "เข้ม มัน และเชอร์รีชัดเหมือนยาซิการ์ดี ๆ เป็นมาตรฐานของมอลต์เชอร์รีบ่มนาน",
+   "b.macallan-18-sherry-oak.bartender_use.role": "ขวดสำหรับแขกที่อยากใช้เงิน",
+   "b.macallan-18-sherry-oak.bartender_use.thai_bar_note": "ราว 29,000 บาทบนชั้นไทย เป็นการสั่งแบบแสดงสถานะและเป็นขวดของขวัญ ไม่ควรเสนอเป็นการอัปเว้นแต่แขกใช้เงินชัด",
+   "b.macallan-18-sherry-oak.thai_availability.note": "valhalla ประมาณ 28,999 บาท และมีที่ lawhisky007",
+   "b.macallan-18-sherry-oak.selection_guide.bar_value": "มอลต์เชอร์รีบ่มนานสำหรับโต๊ะที่ใช้เงิน 2-4 แก้ว",
+   "b.glenlivet-founders-reserve.name_th": "เดอะ เกลนลิเวต ฟาวเดอร์ส รีเสิร์ฟ",
+   "b.glenlivet-founders-reserve.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "b.glenlivet-founders-reserve.what_makes_it_different": "เกลนลิเวตที่ไม่ระบุอายุ สร้างบนถังอเมริกันมือหนึ่ง จึงนุ่มและหวานซิตรัสกว่ารุ่น 12 เป็นซิงเกิลมอลต์ที่ขายดีที่สุดตัวหนึ่งในไทย และมักเป็นเกลนลิเวตที่ถูกที่สุดบนชั้น",
+   "b.glenlivet-founders-reserve.tasting.nose": "ส้ม แพร์ลูกอม และวานิลลา",
+   "b.glenlivet-founders-reserve.tasting.palate": "ซิตรัสนุ่ม น้ำผึ้ง วานิลลา และมอลต์อ่อน",
+   "b.glenlivet-founders-reserve.tasting.finish": "สั้นและหวาน",
+   "b.glenlivet-founders-reserve.tasting.overall": "นุ่ม หวาน และซิตรัส เป็นเกลนลิเวตง่าย ๆ สำหรับไฮบอลล์หรือซิงเกิลมอลต์ขวดแรก",
+   "b.glenlivet-founders-reserve.bartender_use.role": "ซิงเกิลมอลต์ตัวเริ่มต้นสำหรับไฮบอลล์",
+   "b.glenlivet-founders-reserve.bartender_use.thai_bar_note": "ราว 2,400 บาทและมีเกือบทุกที่ในไทย เป็นซิงเกิลมอลต์ที่ถูกราคาที่สุดที่ยังเป็นชื่อที่คนรู้จัก",
+   "b.glenlivet-founders-reserve.thai_availability.note": "whiskystorethai thebottlesbkk และ gulpbkk ลงไว้ราว 2,400 บาท",
+   "b.glenlivet-founders-reserve.selection_guide.bar_value": "ซิงเกิลมอลต์ตัวเริ่มต้น ประมาณ 8 แก้ว"
+  }
+ }
+}
