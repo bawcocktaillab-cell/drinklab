@@ -1,0 +1,94 @@
+{
+ "en": [
+  {
+   "id": "glenmorangie-quinta-ruban",
+   "name": "Glenmorangie Quinta Ruban 14",
+   "abv": "46%",
+   "country": "Scotland",
+   "region": "Highland",
+   "style_family": "Highland single malt (port finished)",
+   "style_key": "scotch-highland",
+   "family": "scotch",
+   "what_makes_it_different": "Fourteen years, finished in port pipes from Quintas in the Douro: the darkest and richest of the Glenmorangie finishes, at 46% with more body than the 10.",
+   "production": {
+    "method": "Single malt finished in port pipes",
+    "ageing": "14 years",
+    "defining_step": "Port-pipe finish from Portuguese quintas"
+   },
+   "tasting": {
+    "nose": "Dark chocolate, mint, orange and plum",
+    "palate": "Rich and silky: dark chocolate, port fruit, orange peel and walnut",
+    "finish": "Long, drying and slightly tannic",
+    "overall": "Dark, fruity and silky: the Glenmorangie for someone who wants weight, not lemon"
+   },
+   "history": "Glenmorangie pioneered cask finishes in the 1990s; Quinta Ruban takes its name from the port estates whose pipes it is finished in, and the age moved from 12 to 14 years in 2019.",
+   "bartender_use": {
+    "role": "The port-finished Highland",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat or with a little water at 46%.",
+    "thai_bar_note": "About 2,200-2,350 baht on Thai shelves; a good step across from the 10 for a guest who likes red fruit."
+   },
+   "thai_availability": {
+    "note": "whiskystorethai about 2,350 baht, sabaidutyfree 2,200 baht."
+   },
+   "guest_script": {
+    "thai": "เกลนมอแรงจี ควินต้า รูบาน 14 ปี ครับ ผ่านถังพอร์ต ช็อกโกแลตดำ พลัม และส้ม 46% เนื้อหนักกว่ารุ่น 10 เยอะครับ",
+    "phonetic": "Glenmorangie Quinta Ruban: glen-mo-ran-jii kwin-taa ru-baan",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One port-finished Highland, about 4 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 3,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.glenmorangie.com/",
+     "publisher": "Glenmorangie",
+     "supports": "14 years, port pipes, 46%"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "glenmorangie quinta ruban 14 port 46% เกลนมอแรงจี"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.glenmorangie-quinta-ruban.name_th": "เกลนมอแรงจี ควินต้า รูบาน 14 ปี",
+   "b.glenmorangie-quinta-ruban.style_family": "ไฮแลนด์ ซิงเกิลมอลต์ (บ่มถังพอร์ต)",
+   "b.glenmorangie-quinta-ruban.what_makes_it_different": "สิบสี่ปีแล้วผ่านถังพอร์ตจากควินต้าใน região โดรู เป็นรุ่นที่เข้มและหนักที่สุดในตระกูล finish ของเกลนมอแรงจี ที่ 46% เนื้อมากกว่ารุ่น 10",
+   "b.glenmorangie-quinta-ruban.tasting.nose": "ช็อกโกแลตดำ มินต์ ส้ม และพลัม",
+   "b.glenmorangie-quinta-ruban.tasting.palate": "เข้มและเนียน ช็อกโกแลตดำ ผลไม้พอร์ต เปลือกส้ม และวอลนัต",
+   "b.glenmorangie-quinta-ruban.tasting.finish": "ยาว แห้งและฝาดเล็กน้อย",
+   "b.glenmorangie-quinta-ruban.tasting.overall": "เข้ม ผลไม้ และเนียน เป็นเกลนมอแรงจีสำหรับคนที่อยากได้น้ำหนัก ไม่ใช่มะนาว",
+   "b.glenmorangie-quinta-ruban.bartender_use.role": "ไฮแลนด์ที่ผ่านถังพอร์ต",
+   "b.glenmorangie-quinta-ruban.bartender_use.thai_bar_note": "ราว 2,200-2,350 บาทบนชั้นไทย เป็นตัวขยับจากรุ่น 10 สำหรับแขกที่ชอบผลไม้แดง",
+   "b.glenmorangie-quinta-ruban.thai_availability.note": "whiskystorethai ประมาณ 2,350 บาท sabaidutyfree 2,200 บาท",
+   "b.glenmorangie-quinta-ruban.selection_guide.bar_value": "ไฮแลนด์ถังพอร์ตหนึ่งขวด ประมาณ 4 แก้ว"
+  }
+ }
+}
