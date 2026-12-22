@@ -1,0 +1,194 @@
+{
+ "en": [
+  {
+   "id": "four-roses-yellow-label",
+   "name": "Four Roses Yellow Label",
+   "abv": "40%",
+   "country": "United States",
+   "region": "Kentucky",
+   "style_family": "Bourbon",
+   "style_key": "american-bourbon",
+   "family": "american",
+   "what_makes_it_different": "The entry Four Roses, a blend of the distillery's two mash bills at 40%: softer and more floral than the small batch, and the Four Roses sold in volume in Thailand.",
+   "production": {
+    "method": "Kentucky straight bourbon, blend of two mash bills",
+    "ageing": "No age statement (about 5-6 years)",
+    "defining_step": "Two mash bills blended, low rye influence kept soft"
+   },
+   "tasting": {
+    "nose": "Light caramel, pear and a floral note",
+    "palate": "Soft caramel, vanilla, a little cinnamon and grain",
+    "finish": "Short and sweet",
+    "overall": "Soft and easy: the bourbon to pour for a guest who finds bourbon harsh"
+   },
+   "history": "Four Roses sells a different recipe set in the US and Japan; Yellow Label is the entry blend of the two mash bills and a common bar pour in Asia.",
+   "bartender_use": {
+    "role": "The soft well bourbon",
+    "classic_drinks": [
+     "Whiskey Cola",
+     "Whisky Highball",
+     "Old Fashioned"
+    ],
+    "mixing_or_sipping": "Mix it or drink it over ice.",
+    "thai_bar_note": "About 1,020 baht for a litre at Thai shops; a cheap soft bourbon for highballs and cola."
+   },
+   "thai_availability": {
+    "note": "korlaobkk lists it at about 1,020 baht for 1L."
+   },
+   "guest_script": {
+    "thai": "โฟร์ โรสเซส เยลโล่ ครับ เบอร์เบินนุ่ม ๆ คาราเมลกับแพร์ ไม่เผ็ด ใครบอกว่าเบอร์เบินแรงให้ตัวนี้ครับ",
+    "phonetic": "Four Roses Yellow: fo roh-ses yeh-loh",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "A cheap soft bourbon, about 10 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/",
+     "publisher": "Difford's Guide",
+     "supports": "40%, no age statement"
+    },
+    {
+     "url": "https://korlaobkk.com/",
+     "publisher": "Kor Lao BKK",
+     "supports": "Thai listing 1,020 baht 1L"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "four roses yellow label bourbon 40% โฟร์โรส"
+  },
+  {
+   "id": "evan-williams-black",
+   "name": "Evan Williams Black Label",
+   "abv": "43%",
+   "country": "United States",
+   "region": "Kentucky",
+   "style_family": "Bourbon",
+   "style_key": "american-bourbon",
+   "family": "american",
+   "what_makes_it_different": "Heaven Hill's volume bourbon, aged around five years and bottled at 43%: more depth than its price suggests and one of the cheapest real bourbons on a Thai shelf.",
+   "production": {
+    "method": "Kentucky straight bourbon",
+    "ageing": "About 5 years (no age statement)",
+    "defining_step": "43% and extra age for the price"
+   },
+   "tasting": {
+    "nose": "Caramel, corn, vanilla and a little oak",
+    "palate": "Sweet corn, toffee, vanilla and light spice",
+    "finish": "Medium, warm and oaky",
+    "overall": "Sweet and oaky with real bourbon weight: the best value pour on the bottom shelf"
+   },
+   "history": "Evan Williams is Heaven Hill's flagship, named after a Kentucky distiller of the 1780s, and is one of the biggest-selling bourbons in the United States.",
+   "bartender_use": {
+    "role": "The value bourbon with body",
+    "classic_drinks": [
+     "Old Fashioned",
+     "Whiskey Cola",
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Mix it or drink it over ice.",
+    "thai_bar_note": "About 999 baht at TOPS; the cheap bourbon that still tastes like bourbon in a cocktail."
+   },
+   "thai_availability": {
+    "note": "TOPS lists it at about 999 baht for 750ml."
+   },
+   "guest_script": {
+    "thai": "อีแวน วิลเลียมส์ แบล็ก ครับ เบอร์เบิน 43% คุ้มมาก ข้าวโพดคาราเมล โอ๊กชัด ใช้ทําโอลด์แฟชั่นได้เต็ม ๆ ครับ",
+    "phonetic": "Evan Williams Black: ee-wan wil-lee-ams blak",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The value bourbon with body, about 10 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.evanwilliams.com/",
+     "publisher": "Evan Williams",
+     "supports": "43% ABV"
+    },
+    {
+     "url": "https://tops.co.th/",
+     "publisher": "TOPS",
+     "supports": "Thai listing 999 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "evan williams black bourbon 43% อีแวน"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.four-roses-yellow-label.name_th": "โฟร์ โรสเซส เยลโล่ เลเบล",
+   "b.four-roses-yellow-label.style_family": "เบอร์เบิน",
+   "b.four-roses-yellow-label.what_makes_it_different": "โฟร์โรสตัวเริ่มต้น ผสมแมชบิลสองสูตรของโรงกลั่นที่ 40% นุ่มและดอกไม้มากกว่าสมอลแบตช์ และเป็นโฟร์โรสที่ขายเป็นปริมาณในไทย",
+   "b.four-roses-yellow-label.tasting.nose": "คาราเมลอ่อน แพร์ และกลิ่นดอกไม้",
+   "b.four-roses-yellow-label.tasting.palate": "คาราเมลนุ่ม วานิลลา อบเชยนิด และข้าวธัญพืช",
+   "b.four-roses-yellow-label.tasting.finish": "สั้นและหวาน",
+   "b.four-roses-yellow-label.tasting.overall": "นุ่มและง่าย เป็นเบอร์เบินที่รินให้แขกที่คิดว่าเบอร์เบินแรง",
+   "b.four-roses-yellow-label.bartender_use.role": "เบอร์เบินขวดรินที่นุ่ม",
+   "b.four-roses-yellow-label.bartender_use.thai_bar_note": "ราว 1,020 บาทต่อลิตรในร้านไทย เป็นเบอร์เบินนุ่มราคาถูกสำหรับไฮบอลล์และโค้ก",
+   "b.four-roses-yellow-label.thai_availability.note": "korlaobkk ลงไว้ราว 1,020 บาทต่อ 1 ลิตร",
+   "b.four-roses-yellow-label.selection_guide.bar_value": "เบอร์เบินนุ่มราคาถูก ประมาณ 10 แก้ว",
+   "b.evan-williams-black.name_th": "อีแวน วิลเลียมส์ แบล็ก เลเบล",
+   "b.evan-williams-black.style_family": "เบอร์เบิน",
+   "b.evan-williams-black.what_makes_it_different": "เบอร์เบินขวดรินปริมาณของเฮเวนฮิลล์ บ่มราวห้าปีและบรรจุที่ 43% ลึกกว่าราคา และเป็นเบอร์เบินแท้ที่ถูกที่สุดตัวหนึ่งบนชั้นไทย",
+   "b.evan-williams-black.tasting.nose": "คาราเมล ข้าวโพด วานิลลา และโอ๊กนิด ๆ",
+   "b.evan-williams-black.tasting.palate": "ข้าวโพดหวาน ทอฟฟี่ วานิลลา และเครื่องเทศอ่อน",
+   "b.evan-williams-black.tasting.finish": "กลาง ๆ อุ่นและเป็นโอ๊ก",
+   "b.evan-williams-black.tasting.overall": "หวานและโอ๊ก มีน้ำหนักเบอร์เบินจริง คุ้มที่สุดในชั้นล่าง",
+   "b.evan-williams-black.bartender_use.role": "เบอร์เบินคุ้มค่าที่มีเนื้อ",
+   "b.evan-williams-black.bartender_use.thai_bar_note": "ราว 999 บาทที่ TOPS เป็นเบอร์เบินถูกที่ยังมีรสเบอร์เบินในค็อกเทล",
+   "b.evan-williams-black.thai_availability.note": "TOPS ลงไว้ราว 999 บาทต่อ 750 มล.",
+   "b.evan-williams-black.selection_guide.bar_value": "เบอร์เบินคุ้มค่าที่มีเนื้อ ประมาณ 10 แก้ว"
+  }
+ }
+}
