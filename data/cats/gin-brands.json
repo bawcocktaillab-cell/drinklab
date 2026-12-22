@@ -1,0 +1,526 @@
+{
+ "brands": [
+  {
+   "id": "iron-balls",
+   "name": "Iron Balls Gin",
+   "name_th": "ไอรอน บอลส์",
+   "abv": "40%",
+   "country": "Thailand",
+   "style_key": "thai-craft",
+   "style_family": "Thai craft",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 5,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.ironballs.com/products/iron-balls-gin",
+    "confidence": "none",
+    "note": "The producer page was reachable but no bottle image URL was captured; no guide image substituted."
+   }
+  },
+  {
+   "id": "beefeater",
+   "name": "Beefeater London Dry Gin",
+   "name_th": "บีฟอีตเตอร์",
+   "abv": "40%",
+   "country": "United Kingdom",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/BavprD/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/528/beefeater-london-dry-gin",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked for a bottle asset in this pass."
+   }
+  },
+  {
+   "id": "tanqueray",
+   "name": "Tanqueray London Dry Gin",
+   "name_th": "แทนเคอเรย์",
+   "abv": "47.3%",
+   "country": "United Kingdom",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/yZd3ya/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1455/tanqueray-london-dry-gin-original",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  },
+  {
+   "id": "sipsmith-london-dry",
+   "name": "Sipsmith London Dry Gin",
+   "name_th": "ซิปสมิธ",
+   "abv": "41.6%",
+   "country": "United Kingdom",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/zN1pBD/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/564/sipsmith-london-dry-gin",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  },
+  {
+   "id": "gordons",
+   "name": "Gordon's London Dry Gin (export 40%)",
+   "name_th": "กอร์ดอนส์",
+   "abv": "40%",
+   "country": "United Kingdom",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2778/gordons-special-london-dry-uk-40-yellow-label",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "the-botanist",
+   "name": "The Botanist Islay Dry Gin",
+   "name_th": "เดอะ บอททานิสต์",
+   "abv": "46%",
+   "country": "United Kingdom",
+   "style_key": "london-dry",
+   "style_family": "London Dry (botanical-heavy)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1482/the-botanist-gin",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "plymouth-navy-strength",
+   "name": "Plymouth Gin Navy Strength",
+   "name_th": "พลิมัธ เนวี สเตร็งธ์",
+   "abv": "57%",
+   "country": "United Kingdom",
+   "style_key": "navy",
+   "style_family": "Navy strength",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/YZYOAN/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/198/plymouth-gin-navy-strength",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  },
+  {
+   "id": "tanqueray-no-ten",
+   "name": "Tanqueray No. Ten",
+   "name_th": "แทนเคอเรย์ นัมเบอร์ เทน",
+   "abv": "47.3%",
+   "country": "United Kingdom",
+   "style_key": "citrus-led",
+   "style_family": "London Dry (citrus-led)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/4D2lLa/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1838/tanqueray-no-ten",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  },
+  {
+   "id": "bombay-sapphire",
+   "name": "Bombay Sapphire",
+   "name_th": "บอมเบย์ แซฟไฟร์",
+   "abv": "40%",
+   "country": "United Kingdom",
+   "style_key": "contemporary",
+   "style_family": "London Dry (vapour-infused)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/zDK9Xa/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1113/bombay-sapphire-40",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  },
+  {
+   "id": "hendricks",
+   "name": "Hendrick's Gin",
+   "name_th": "เฮนดริกส์",
+   "abv": "41.4%",
+   "country": "United Kingdom",
+   "style_key": "contemporary",
+   "style_family": "New western",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 4,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/0N6waP/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/27/hendricks-gin",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  },
+  {
+   "id": "monkey-47",
+   "name": "Monkey 47 Schwarzwald Dry Gin",
+   "name_th": "มังกี้ 47",
+   "abv": "47%",
+   "country": "Germany",
+   "style_key": "contemporary",
+   "style_family": "New western",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2221/monkey-47-gin",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "roku",
+   "name": "Roku Gin",
+   "name_th": "โรกุ",
+   "abv": "43%",
+   "country": "Japan",
+   "style_key": "floral-herbal",
+   "style_family": "New western (Japanese)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 4,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/6491/roku-gin",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "ki-no-bi",
+   "name": "Ki No Bi Kyoto Dry Gin",
+   "name_th": "คิโนบิ",
+   "abv": "45.7%",
+   "country": "Japan",
+   "style_key": "floral-herbal",
+   "style_family": "New western (Japanese)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/6693/ki-no-bi-gin",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "nikka-coffey-gin",
+   "name": "Nikka Coffey Gin",
+   "name_th": "นิกกะ คอฟฟี่ จิน",
+   "abv": "42%",
+   "country": "Japan",
+   "style_key": "citrus-led",
+   "style_family": "New western (Japanese)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/6082/nikka-coffey-gin",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "gin-mare",
+   "name": "Gin Mare",
+   "name_th": "จิน มาเร",
+   "abv": "42.7%",
+   "country": "Spain",
+   "style_key": "contemporary",
+   "style_family": "New western (Mediterranean)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 4,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/17/gin-mare",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "aviation",
+   "name": "Aviation Gin",
+   "name_th": "เอวิเอชัน",
+   "abv": "42%",
+   "country": "United States",
+   "style_key": "contemporary",
+   "style_family": "New western (American)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/150/aviation-american-gin",
+    "confidence": "none",
+    "note": "No bottle image captured for this page; no guide image substituted."
+   }
+  },
+  {
+   "id": "haymans-old-tom",
+   "name": "Hayman's Old Tom Gin",
+   "name_th": "เฮย์แมนส์ โอลด์ทอม",
+   "abv": "41.4%",
+   "country": "United Kingdom",
+   "style_key": "old-tom",
+   "style_family": "Old Tom",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/ONeqmN/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/576/haymans-old-tom-gin",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  },
+  {
+   "id": "plymouth-gin",
+   "name": "Plymouth Gin (Original Strength)",
+   "name_th": "พลิมัธ จิน",
+   "abv": "41.2%",
+   "country": "United Kingdom",
+   "style_key": "plymouth",
+   "style_family": "Plymouth",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffordsguide.com/bws/yZdRQN/product-image/0/512x.webp",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/199/plymouth-gin-original-strength",
+    "confidence": "diffords-cdn",
+    "note": "Difford's product image; the producer site was not checked in this pass."
+   }
+  }
+ ]
+}
