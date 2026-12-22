@@ -1,0 +1,268 @@
+{
+ "meta": {
+  "category": "grappa",
+  "language": "th",
+  "count": 6,
+  "source_policy": "ไม่มีสูตรคลาสสิกที่อ้างอิงได้; grappa neat และ caffè corretto เป็นวิธีดื่มดั้งเดิมของอิตาลี ที่เหลือเป็นสูตรของแอป",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "grappa-neat": {
+   "id": "grappa-neat",
+   "name_th": "กรัปปา neat",
+   "name_en": "Grappa neat",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "วิธีดื่มดั้งเดิมของอิตาลี",
+   "ingredients": [
+    {
+     "item_th": "กรัปปา",
+     "item_en": "grappa",
+     "ml": 30
+    }
+   ],
+   "method": "Serve",
+   "glass": "Tulip หรือ shot glass",
+   "ice": "ไม่ใส่",
+   "garnish": "ไม่มี",
+   "notes_th": "อุณหภูมิห้อง 18-20°C ไม่แช่เย็นจัด; 40-41% คือ 30 มล. 50% คือ 20 มล.",
+   "needs_bottles": [
+    "nonino-merlot",
+    "nonino-ue",
+    "sarpa-di-poli"
+   ],
+   "needs_bottles_th": [
+    "โนนิโน เมอร์โลต์ โมโนวิตินโญ",
+    "โนนิโน อูเอ ครู มอสกาโต",
+    "ซาร์ปา ดิ โปลี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "grappa"
+  },
+  "caffe-corretto": {
+   "id": "caffe-corretto",
+   "name_th": "คอฟเฟ คอร์เรตโต",
+   "name_en": "Caffè Corretto",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "ธรรมเนียมบาร์อิตาลี",
+   "ingredients": [
+    {
+     "item_th": "เอสเปรสโซ",
+     "item_en": "espresso",
+     "ml": 30
+    },
+    {
+     "item_th": "กรัปปา",
+     "item_en": "grappa",
+     "ml": 15
+    }
+   ],
+   "method": "Build",
+   "glass": "ถ้วยเอสเปรสโซ",
+   "ice": "ไม่ใส่",
+   "garnish": "ไม่มี",
+   "notes_th": "กรัปปา 10-15 มล.; ถ้าใช้ 50% อย่าง Nardini ให้ 10 มล.",
+   "needs_bottles": [
+    "nardini-bianca",
+    "nonino-merlot"
+   ],
+   "needs_bottles_th": [
+    "นาร์ดินี เบียงกา 50",
+    "โนนิโน เมอร์โลต์ โมโนวิตินโญ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "grappa"
+  },
+  "grappa-sour": {
+   "id": "grappa-sour",
+   "name_th": "กรัปปา ซาวเออร์",
+   "name_en": "Grappa Sour",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "กรัปปา",
+     "item_en": "grappa",
+     "ml": 45
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "45 มล.; กรัปปาปลายหวานอย่าง Sarpa ใช้น้ำเชื่อม 5 มล.",
+   "needs_bottles": [
+    "sarpa-di-poli",
+    "nonino-merlot"
+   ],
+   "needs_bottles_th": [
+    "ซาร์ปา ดิ โปลี",
+    "โนนิโน เมอร์โลต์ โมโนวิตินโญ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "grappa"
+  },
+  "grappa-tonic": {
+   "id": "grappa-tonic",
+   "name_th": "กรัปปา โทนิก",
+   "name_en": "Grappa & Tonic",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "กรัปปา",
+     "item_en": "grappa",
+     "ml": 40
+    },
+    {
+     "item_th": "โทนิก",
+     "item_en": "tonic",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกองุ่นหรือเลมอน",
+   "notes_th": "40 มล. เพราะกรัปปากลิ่นแรง; ใช้กรัปปาขาวเท่านั้น",
+   "needs_bottles": [
+    "nonino-merlot",
+    "sarpa-di-poli"
+   ],
+   "needs_bottles_th": [
+    "โนนิโน เมอร์โลต์ โมโนวิตินโญ",
+    "ซาร์ปา ดิ โปลี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "grappa"
+  },
+  "grappa-highball": {
+   "id": "grappa-highball",
+   "name_th": "กรัปปา ไฮบอล",
+   "name_en": "Grappa Highball",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "กรัปปา",
+     "item_en": "grappa",
+     "ml": 40
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "40 มล. กับโซดา 90 มล.",
+   "needs_bottles": [
+    "nonino-ue",
+    "sarpa-di-poli"
+   ],
+   "needs_bottles_th": [
+    "โนนิโน อูเอ ครู มอสกาโต",
+    "ซาร์ปา ดิ โปลี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "grappa"
+  },
+  "moscato-grappa-spritz": {
+   "id": "moscato-grappa-spritz",
+   "name_th": "มอสกาโต กรัปปา สปริตซ์",
+   "name_en": "Moscato Grappa Spritz",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "กรัปปามอสกาโต",
+     "item_en": "moscato grappa",
+     "ml": 30
+    },
+    {
+     "item_th": "สปาร์กลิงไวน์",
+     "item_en": "sparkling wine",
+     "ml": 90
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 30
+    }
+   ],
+   "method": "Build",
+   "glass": "Wine glass",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์องุ่น",
+   "notes_th": "30 มล. เพราะกรัปปาหอมแรง; ใช้กรัปปามอสกาโตเท่านั้น",
+   "needs_bottles": [
+    "nonino-ue",
+    "sibona-moscato"
+   ],
+   "needs_bottles_th": [
+    "โนนิโน อูเอ ครู มอสกาโต",
+    "ซิโบนา กรัปปา ดิ มอสกาโต"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "grappa"
+  }
+ }
+}
