@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11p";
+const BUILD = "11q";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -2307,6 +2307,30 @@ async function boot() {
         if (!url) return;
         IMGX[id] = url;
         const b = (((CATS.files || {}).shochu || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const isj = await ensureJSON('data/img-soju.json');
+      Object.keys(isj || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = isj[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).soju || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const igr = await ensureJSON('data/img-grappa.json');
+      Object.keys(igr || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = igr[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).grappa || {}).brands || []).find(x => x.id === id);
         if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
       });
     } catch (e) { }
