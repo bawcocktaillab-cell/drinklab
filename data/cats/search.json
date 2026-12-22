@@ -1719,6 +1719,150 @@
    "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
    "style": "กรัปปาพันธุ์เดียว (หอม)",
    "cat": "grappa"
+  },
+  {
+   "id": "iron-balls",
+   "name": "Iron Balls Gin",
+   "name_th": "ไอรอน บอลส์",
+   "abv": "40%",
+   "style": "Thai craft",
+   "cat": "gin"
+  },
+  {
+   "id": "beefeater",
+   "name": "Beefeater London Dry Gin",
+   "name_th": "บีฟอีตเตอร์",
+   "abv": "40%",
+   "style": "London Dry",
+   "cat": "gin"
+  },
+  {
+   "id": "tanqueray",
+   "name": "Tanqueray London Dry Gin",
+   "name_th": "แทนเคอเรย์",
+   "abv": "47.3%",
+   "style": "London Dry",
+   "cat": "gin"
+  },
+  {
+   "id": "sipsmith-london-dry",
+   "name": "Sipsmith London Dry Gin",
+   "name_th": "ซิปสมิธ",
+   "abv": "41.6%",
+   "style": "London Dry",
+   "cat": "gin"
+  },
+  {
+   "id": "gordons",
+   "name": "Gordon's London Dry Gin (export 40%)",
+   "name_th": "กอร์ดอนส์",
+   "abv": "40%",
+   "style": "London Dry",
+   "cat": "gin"
+  },
+  {
+   "id": "the-botanist",
+   "name": "The Botanist Islay Dry Gin",
+   "name_th": "เดอะ บอททานิสต์",
+   "abv": "46%",
+   "style": "London Dry (botanical-heavy)",
+   "cat": "gin"
+  },
+  {
+   "id": "plymouth-navy-strength",
+   "name": "Plymouth Gin Navy Strength",
+   "name_th": "พลิมัธ เนวี สเตร็งธ์",
+   "abv": "57%",
+   "style": "Navy strength",
+   "cat": "gin"
+  },
+  {
+   "id": "tanqueray-no-ten",
+   "name": "Tanqueray No. Ten",
+   "name_th": "แทนเคอเรย์ นัมเบอร์ เทน",
+   "abv": "47.3%",
+   "style": "London Dry (citrus-led)",
+   "cat": "gin"
+  },
+  {
+   "id": "bombay-sapphire",
+   "name": "Bombay Sapphire",
+   "name_th": "บอมเบย์ แซฟไฟร์",
+   "abv": "40%",
+   "style": "London Dry (vapour-infused)",
+   "cat": "gin"
+  },
+  {
+   "id": "hendricks",
+   "name": "Hendrick's Gin",
+   "name_th": "เฮนดริกส์",
+   "abv": "41.4%",
+   "style": "New western",
+   "cat": "gin"
+  },
+  {
+   "id": "monkey-47",
+   "name": "Monkey 47 Schwarzwald Dry Gin",
+   "name_th": "มังกี้ 47",
+   "abv": "47%",
+   "style": "New western",
+   "cat": "gin"
+  },
+  {
+   "id": "roku",
+   "name": "Roku Gin",
+   "name_th": "โรกุ",
+   "abv": "43%",
+   "style": "New western (Japanese)",
+   "cat": "gin"
+  },
+  {
+   "id": "ki-no-bi",
+   "name": "Ki No Bi Kyoto Dry Gin",
+   "name_th": "คิโนบิ",
+   "abv": "45.7%",
+   "style": "New western (Japanese)",
+   "cat": "gin"
+  },
+  {
+   "id": "nikka-coffey-gin",
+   "name": "Nikka Coffey Gin",
+   "name_th": "นิกกะ คอฟฟี่ จิน",
+   "abv": "42%",
+   "style": "New western (Japanese)",
+   "cat": "gin"
+  },
+  {
+   "id": "gin-mare",
+   "name": "Gin Mare",
+   "name_th": "จิน มาเร",
+   "abv": "42.7%",
+   "style": "New western (Mediterranean)",
+   "cat": "gin"
+  },
+  {
+   "id": "aviation",
+   "name": "Aviation Gin",
+   "name_th": "เอวิเอชัน",
+   "abv": "42%",
+   "style": "New western (American)",
+   "cat": "gin"
+  },
+  {
+   "id": "haymans-old-tom",
+   "name": "Hayman's Old Tom Gin",
+   "name_th": "เฮย์แมนส์ โอลด์ทอม",
+   "abv": "41.4%",
+   "style": "Old Tom",
+   "cat": "gin"
+  },
+  {
+   "id": "plymouth-gin",
+   "name": "Plymouth Gin (Original Strength)",
+   "name_th": "พลิมัธ จิน",
+   "abv": "41.2%",
+   "style": "Plymouth",
+   "cat": "gin"
   }
  ]
 }
