@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "category": "gin",
+  "category_th": "จิน",
+  "language": "th",
+  "version": "2.0",
+  "brand_count": 18,
+  "style_count": 8,
+  "standard": "โครงเดียวกับวิสกี้: ต่อขวดมีพฤกษศาสตร์ การผลิต tasting เชิงลึก ประวัติ การเทียบกับคู่แข่ง ค็อกเทล และคำพูดกับแขก",
+  "no_pricing": "ไม่มีข้อมูลราคา",
+  "honesty": "บัญชีพฤกษศาสตร์และดีกรีบันทึกจากแหล่งที่อ้างอิง; ที่ผู้ผลิตไม่เปิดเผยรายการเต็ม เขียนว่าไม่เปิดเผย ไม่เดา",
+  "coverage_note": "18 ขวด 8 สไตล์ ยังไม่ใส่: Sipsmith VJOP, Silent Pool, Tanqueray Sevilla, Bloom, Martin Miller's, จินคราฟต์ไทยรายอื่น"
+ },
+ "category_basics": {
+  "what_it_is": "จินคือสุราที่มีกลิ่นจูนิเปอร์เป็นแกน กฎหมายกำหนดว่าจินต้องมีกลิ่นจูนิเปอร์เด่นชัด สิ่งที่แยกขวดหนึ่งออกจากอีกขวดเกือบทั้งหมดจึงอยู่ที่บัญชีพฤกษศาสตร์และวิธีสกัดกลิ่น",
+  "production_overview": "ฐานเป็นแอลกอฮอล์กลาง ๆ จากธัญพืช แล้วสกัดกลิ่นจากพฤกษศาสตร์สามวิธี: แช่แล้วกลั่น (maceration) อบไอระเหยผ่านตะกร้า (vapour infusion) และเติมกลิ่นภายหลัง (compounding)",
+  "thai_market": "บาร์ไทยใช้จินสี่ห้าขวดเป็นหลัก คือ บีฟอีตเตอร์ แทนเคอเรย์ บอมเบย์ แซฟไฟร์ และเฮนดริกส์ ส่วนจินคราฟต์ไทยอย่างไอรอน บอลส์ เริ่มมีในบาร์ค็อกเทลและโรงแรมมากขึ้น",
+  "history_overview": "จินเกิดในฮอลแลนด์ราวศตวรรษที่ 17 จากเจนิเวอร์ แล้วกลายเป็นเครื่องดื่มของอังกฤษในศตวรรษที่ 18 ลอนดอนดรายถือกำเนิดราวทศวรรษ 1830 เมื่อวิธีกลั่นแบบใหม่ทำให้ได้จินแห้งและใส"
+ },
+ "legal_key": {
+  "eu_gin": "Under Regulation (EU) 2019/787, 'gin' is a juniper-flavoured spirit drink made by flavouring ethyl alcohol of agricultural origin with juniper berries; minimum 37.5% ABV.",
+  "eu_distilled_gin": "'Distilled gin' must be made by distilling ethyl alcohol with juniper berries and other botanicals; natural flavourings are permitted; minimum 37.5% ABV.",
+  "eu_london_gin": "'London gin' is a distilled gin whose flavour comes entirely from distilling botanicals, with no added sweetening above 0.1 g/l of sugar and no colouring. EU law does not require it to be made in London.",
+  "plymouth_gi": "Plymouth Gin is protected by a UK geographical indication: it can only be made at the Black Friars distillery in Plymouth.",
+  "old_tom": "Old Tom is not a legal category. Historically a sweetened gin (sugar, or sweetness from liquorice) sitting between 18th-century sweet gins and dry London gin; modern Old Toms range from lightly sweetened to unsweetened.",
+  "navy_strength": "Navy strength is not a legal category. 57% ABV is English proof, the strength at which gunpowder still ignites if gin is spilt on it; 54.5% is the strength the Royal Navy used for its rum tot. Bottles use one or the other.",
+  "new_western": "New western (contemporary) gin has no legal definition: it is a bartending and marketing term for gins where juniper is deliberately not the loudest botanical."
+ },
+ "styles": [
+  {
+   "id": "london-dry",
+   "name_th": "ลอนดอนดราย",
+   "name_en": "London Dry",
+   "what_it_is": "จินที่ได้กลิ่นจากพฤกษศาสตร์ด้วยการกลั่นเท่านั้น ไม่เติมความหวานหรือสีหลังกลั่น ดีกรีอย่างน้อย 37.5% และต้องมีกลิ่นจูนิเปอร์นำ",
+   "law": "ตามกฎหมาย EU จินชนิดนี้ห้ามเติมสารให้สี และห้ามเติมความหวานเกิน 0.1 กรัมต่อลิตร",
+   "mechanism": "กลั่นแอลกอฮอล์ร่วมกับพฤกษศาสตร์ในหม้อกลั่น กลิ่นจึงมาจากการกลั่นจริง ไม่ใช่การแช่กลิ่นภายหลัง",
+   "drink_consequence": "กลิ่นสะอาดและแห้ง ใช้ทำมาร์ตินีและเนโกรนิได้ตรงสไตล์",
+   "tell_in_the_glass": "จูนิเปอร์ชัด ตามด้วยผิวส้มหรือเลมอน ปลายแห้ง",
+   "brands_in_file": [
+    "beefeater",
+    "tanqueray",
+    "gordons",
+    "the-botanist"
+   ]
+  },
+  {
+   "id": "plymouth",
+   "name_th": "พลิมัธ",
+   "name_en": "Plymouth",
+   "what_it_is": "จินสไตล์พลิมัธจากอังกฤษ ไม่ใส่ bitter botanicals เลย จึงนุ่มกว่าลอนดอนดราย และเป็นจินต้นตำรับของพิงก์จิน",
+   "law": "เป็นจินตามนิยาม EU เช่นเดียวกับลอนดอนดราย แต่แหล่งผลิตระบุเฉพาะเมืองพลิมัธ",
+   "mechanism": "พฤกษศาสตร์เจ็ดชนิด เรียงตามความเด่น ไม่มีรากขม กลิ่นจึงกลมและนุ่ม",
+   "drink_consequence": "ดื่มเดี่ยวหรือใช้ในมาร์ตินีและพิงก์จินได้สบาย",
+   "tell_in_the_glass": "จูนิเปอร์กับลาเวนเดอร์อ่อน ๆ ผิวเลมอน และปลายพริกไทยขาว",
+   "brands_in_file": [
+    "plymouth-gin"
+   ]
+  },
+  {
+   "id": "old-tom",
+   "name_th": "โอลด์ทอม",
+   "name_en": "Old Tom",
+   "what_it_is": "จินสไตล์เก่าของอังกฤษที่เติมความหวานเล็กน้อย อยู่ระหว่างจินแห้งกับจินหวานแบบฮอลแลนด์",
+   "law": "จินตามนิยาม EU ที่เติมความหวานได้ แต่ยังต้องมีกลิ่นจูนิเปอร์นำ",
+   "mechanism": "เติมน้ำตาลหรือกลีเซอรีนเล็กน้อยหลังกลั่น ทำให้เนื้อนุ่มและกลิ่นดูกลมขึ้น",
+   "drink_consequence": "เหมาะกับสูตรค็อกเทลเก่าอย่างมาร์ตีเนซและทอม คอลลินส์",
+   "tell_in_the_glass": "จูนิเปอร์กับชะเอม อบเชย และความหวานบาง ๆ",
+   "brands_in_file": [
+    "haymans-old-tom"
+   ]
+  },
+  {
+   "id": "navy",
+   "name_th": "เนวี สเตร็งธ์",
+   "name_en": "Navy strength",
+   "what_it_is": "จินดีกรีสูงตั้งแต่ 57% ขึ้นไป ตามมาตรฐานเดิมของกองทัพเรืออังกฤษที่ต้องลอยบนผงดินปืนได้",
+   "law": "ไม่ใช่ชนิดตามกฎหมาย แค่ระดับดีกรี จินยังต้องเป็นไปตามนิยามจิน",
+   "mechanism": "กลั่นในความเข้มข้นเดิมแล้วไม่เจือจางมาก กลิ่นจึงแน่นและหนักกว่า",
+   "drink_consequence": "ใช้ในค็อกเทลที่ต้องการพลัง หรือเติมน้ำแข็งก้อนใหญ่แล้วดื่มช้า ๆ",
+   "tell_in_the_glass": "กลิ่นดอกไม้และผิวส้มแน่นขึ้น แอลกอฮอล์อุ่นแต่ไม่เผา",
+   "brands_in_file": [
+    "plymouth-navy-strength"
+   ]
+  },
+  {
+   "id": "contemporary",
+   "name_th": "จินร่วมสมัย",
+   "name_en": "Contemporary",
+   "what_it_is": "จินที่ยังเป็นลอนดอนดรายตามกฎหมาย แต่กล้าปรับบัญชีพฤกษศาสตร์จนกลิ่นไม่เหมือนจินดั้งเดิม",
+   "law": "หลายขวดยังอยู่ในนิยามลอนดอนดราย บางขวดเป็น distilled gin ที่เติมกลิ่นหลังกลั่นได้",
+   "mechanism": "เปลี่ยนชนิดหรือสัดส่วนพฤกษศาสตร์ บางขวดกลั่นแยกทีละชนิดแล้วผสม",
+   "drink_consequence": "ใช้จินโทนิกเป็นหลัก และเปิดทางให้บาร์ออกเมนูใหม่ได้",
+   "tell_in_the_glass": "จูนิเปอร์อยู่เบา กลิ่นอื่นเด่นกว่า เช่น ดอกไม้ ผลไม้ หรือสมุนไพร",
+   "brands_in_file": [
+    "bombay-sapphire",
+    "hendricks",
+    "monkey-47",
+    "aviation",
+    "gin-mare"
+   ]
+  },
+  {
+   "id": "citrus-led",
+   "name_th": "จินสายซิตรัส",
+   "name_en": "Citrus-led",
+   "what_it_is": "จินที่ยกผิวส้ม มะนาว ยูสุ หรือเกรปฟรุตขึ้นมาเป็นแกน มากกว่าจูนิเปอร์",
+   "law": "ขึ้นกับว่ากลั่นหรือเติมกลิ่นภายหลัง ส่วนใหญ่ยังเป็นลอนดอนดรายหรือ distilled gin",
+   "mechanism": "ใส่ผลไม้สดหรือผิวผลไม้จำนวนมาก แล้วกลั่นแยกหรืออบไอระเหยเพื่อไม่ให้ได้รสขมจากเปลือก",
+   "drink_consequence": "เหมาะมาร์ตินีที่ต้องการความสด และไฮบอลในบาร์อาหาร",
+   "tell_in_the_glass": "ส้มหรือมะนาวชัดตั้งแต่กลิ่นแรก ปลายมีเปลือกผลไม้ติดค้าง",
+   "brands_in_file": [
+    "tanqueray-no-ten",
+    "nikka-coffey-gin"
+   ]
+  },
+  {
+   "id": "floral-herbal",
+   "name_th": "จินสายดอกไม้และสมุนไพร",
+   "name_en": "Floral and herbal",
+   "what_it_is": "จินที่กลิ่นดอกไม้ สมุนไพร หรือชาเด่นขึ้นมา จนบางขวดจูนิเปอร์เป็นเพียงฉากหลัง",
+   "law": "ส่วนใหญ่เป็น distilled gin หรือลอนดอนดรายที่ปรับบัญชีพฤกษศาสตร์",
+   "mechanism": "ใช้ดอกไม้ ใบชา หรือสมุนไพรสด ซึ่งกลิ่นบอบบางจึงมักกลั่นแยกหรือใส่ตอนท้าย",
+   "drink_consequence": "ดื่มกับโทนิกเบา ๆ หรือใช้ในค็อกเทลดอกไม้",
+   "tell_in_the_glass": "กลิ่นดอกไม้หรือชาแตะจมูกก่อน แล้วจูนิเปอร์ค่อยตามมา",
+   "brands_in_file": [
+    "the-botanist",
+    "roku",
+    "ki-no-bi"
+   ]
+  },
+  {
+   "id": "thai-craft",
+   "name_th": "จินคราฟต์ไทยและเอเชีย",
+   "name_en": "Thai and regional craft",
+   "what_it_is": "จินที่กลั่นในไทยหรือในเอเชียตะวันออกเฉียงใต้ ใช้วัตถุดิบท้องถิ่นอย่างตะไคร้ สับปะรด มะพร้าว หรือใบมะกรูด",
+   "law": "เป็นจินตามนิยามสากล แต่ผู้ผลิตไทยบางรายยื่นสูตรกับสรรพสามิตเป็นสุราพิเศษ",
+   "mechanism": "กลั่นฐานแอลกอฮอล์จากกากน้ำตาลหรือข้าว แล้วสกัดกลิ่นวัตถุดิบไทยด้วยการอบไอระเหย",
+   "drink_consequence": "ใช้จินโทนิกแต่งตะไคร้หรือใบมะกรูด เข้ากับอาหารไทยได้ดี",
+   "tell_in_the_glass": "ตะไคร้ สับปะรด หรือมะพร้าวชัด จูนิเปอร์ยังอยู่แต่ไม่นำ",
+   "brands_in_file": [
+    "iron-balls"
+   ]
+  }
+ ],
+ "brands": [],
+ "brands_file": "data/cats/gin-brands.json",
+ "chunks": {
+  "thai-craft": [
+   "iron-balls"
+  ],
+  "london-dry": [
+   "beefeater",
+   "tanqueray",
+   "sipsmith-london-dry",
+   "gordons",
+   "the-botanist"
+  ],
+  "navy": [
+   "plymouth-navy-strength"
+  ],
+  "citrus-led": [
+   "tanqueray-no-ten",
+   "nikka-coffey-gin"
+  ],
+  "contemporary": [
+   "bombay-sapphire",
+   "hendricks",
+   "monkey-47",
+   "gin-mare",
+   "aviation"
+  ],
+  "floral-herbal": [
+   "roku",
+   "ki-no-bi"
+  ],
+  "old-tom": [
+   "haymans-old-tom"
+  ],
+  "plymouth": [
+   "plymouth-gin"
+  ]
+ }
+}
