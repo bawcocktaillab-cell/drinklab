@@ -4,7 +4,7 @@
   "category_th": "จิน",
   "language": "th",
   "version": "2.0",
-  "brand_count": 18,
+  "brand_count": 26,
   "style_count": 8,
   "standard": "โครงเดียวกับวิสกี้: ต่อขวดมีพฤกษศาสตร์ การผลิต tasting เชิงลึก ประวัติ การเทียบกับคู่แข่ง ค็อกเทล และคำพูดกับแขก",
   "no_pricing": "ไม่มีข้อมูลราคา",
@@ -40,7 +40,10 @@
     "beefeater",
     "tanqueray",
     "gordons",
-    "the-botanist"
+    "the-botanist",
+    "widges",
+    "meridor",
+    "citadelle-original"
    ]
   },
   {
@@ -96,7 +99,9 @@
     "hendricks",
     "monkey-47",
     "aviation",
-    "gin-mare"
+    "gin-mare",
+    "generous-gin",
+    "sakurao-original"
    ]
   },
   {
@@ -110,7 +115,8 @@
    "tell_in_the_glass": "ส้มหรือมะนาวชัดตั้งแต่กลิ่นแรก ปลายมีเปลือกผลไม้ติดค้าง",
    "brands_in_file": [
     "tanqueray-no-ten",
-    "nikka-coffey-gin"
+    "nikka-coffey-gin",
+    "mermaid-zest"
    ]
   },
   {
@@ -138,7 +144,9 @@
    "drink_consequence": "ใช้จินโทนิกแต่งตะไคร้หรือใบมะกรูด เข้ากับอาหารไทยได้ดี",
    "tell_in_the_glass": "ตะไคร้ สับปะรด หรือมะพร้าวชัด จูนิเปอร์ยังอยู่แต่ไม่นำ",
    "brands_in_file": [
-    "iron-balls"
+    "iron-balls",
+    "saneha",
+    "grandma-jinn"
    ]
   }
  ],
@@ -146,28 +154,36 @@
  "brands_file": "data/cats/gin-brands.json",
  "chunks": {
   "thai-craft": [
-   "iron-balls"
+   "iron-balls",
+   "saneha",
+   "grandma-jinn"
   ],
   "london-dry": [
    "beefeater",
    "tanqueray",
    "sipsmith-london-dry",
    "gordons",
-   "the-botanist"
+   "the-botanist",
+   "widges",
+   "meridor",
+   "citadelle-original"
   ],
   "navy": [
    "plymouth-navy-strength"
   ],
   "citrus-led": [
    "tanqueray-no-ten",
-   "nikka-coffey-gin"
+   "nikka-coffey-gin",
+   "mermaid-zest"
   ],
   "contemporary": [
    "bombay-sapphire",
    "hendricks",
    "monkey-47",
    "gin-mare",
-   "aviation"
+   "aviation",
+   "generous-gin",
+   "sakurao-original"
   ],
   "floral-herbal": [
    "roku",
