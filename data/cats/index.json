@@ -255,38 +255,23 @@
   {
    "id": "grappa",
    "name": "Grappa",
-   "name_th": "กราปปา",
-   "axis_en": "Age and treatment",
-   "axis_th": "อายุและการปรุงแต่ง",
-   "status": "coming",
-   "brands": 0,
+   "name_th": "กรัปปา",
+   "axis_en": "Age and grape",
+   "axis_th": "อายุและพันธุ์องุ่น",
+   "status": "ready",
+   "brands": 6,
+   "cocktails": 6,
+   "subgroups": [],
    "groups": [
     {
-     "id": "young",
-     "name": "Young (bianca)",
-     "name_th": "ยัง ไม่ผ่านบาร์ริก"
+     "id": "bianca",
+     "name": "White grappa",
+     "name_th": "กรัปปาขาว (Bianca/Giovane)"
     },
     {
-     "id": "barrique",
-     "name": "Barrique-aged",
-     "name_th": "บ่มในบาร์ริก"
-    },
-    {
-     "id": "aromatised",
-     "name": "Aromatised",
-     "name_th": "ปรุงกลิ่น"
-    }
-   ],
-   "subgroups": [
-    {
-     "id": "single-grape",
-     "name": "Single grape",
-     "name_th": "องุ่นพันธุ์เดียว"
-    },
-    {
-     "id": "blended",
-     "name": "Blended",
-     "name_th": "ผสมหลายพันธุ์"
+     "id": "monovitigno",
+     "name": "Single-variety grappa",
+     "name_th": "กรัปปาพันธุ์เดียว (Monovitigno)"
     }
    ]
   },
@@ -332,23 +317,34 @@
    "id": "soju",
    "name": "Soju",
    "name_th": "โซจู",
-   "axis_en": "Type",
-   "axis_th": "ชนิด",
-   "status": "coming",
-   "brands": 0,
+   "axis_en": "Type (how it is made)",
+   "axis_th": "ชนิดและการผลิต",
+   "status": "ready",
+   "brands": 9,
+   "cocktails": 6,
+   "subgroups": [],
    "groups": [
     {
-     "id": "distilled",
-     "name": "Distilled",
-     "name_th": "กลั่น"
+     "id": "diluted",
+     "name": "Diluted soju",
+     "name_th": "โซจูเจือจาง (희석식)"
     },
     {
-     "id": "diluted",
-     "name": "Diluted",
-     "name_th": "เจือจาง"
+     "id": "distilled",
+     "name": "Distilled soju",
+     "name_th": "โซจูกลั่น (증류식)"
+    },
+    {
+     "id": "flavoured",
+     "name": "Flavoured soju",
+     "name_th": "โซจูผลไม้"
+    },
+    {
+     "id": "regional",
+     "name": "Regional soju",
+     "name_th": "โซจูถิ่น (อันดง/เชจู)"
     }
-   ],
-   "subgroups": []
+   ]
   },
   {
    "id": "sake",
