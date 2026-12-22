@@ -1327,6 +1327,278 @@
    "abv": "30%",
    "style": "อาวาโมริ",
    "cat": "shochu"
+  },
+  {
+   "id": "dewars-white-label",
+   "name": "Dewar's White Label",
+   "name_th": "ดีวอรีส์ ไวต์ เลเบล",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (มาตรฐาน)",
+   "cat": "whisky"
+  },
+  {
+   "id": "jb-rare",
+   "name": "J&B Rare",
+   "name_th": "เจแอนด์บี แรร์",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (เบา)",
+   "cat": "whisky"
+  },
+  {
+   "id": "william-lawsons",
+   "name": "William Lawson's",
+   "name_th": "วิลเลียม ลอว์สันส์",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (คุ้มราคา)",
+   "cat": "whisky"
+  },
+  {
+   "id": "johnnie-walker-gold-label-reserve",
+   "name": "Johnnie Walker Gold Label Reserve",
+   "name_th": "จอห์นนี่ วอล์กเกอร์ โกลด์ เลเบล รีเสิร์ฟ",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "cat": "whisky"
+  },
+  {
+   "id": "johnnie-walker-swing",
+   "name": "Johnnie Walker Swing",
+   "name_th": "จอห์นนี่ วอล์กเกอร์ สวิง",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "cat": "whisky"
+  },
+  {
+   "id": "chivas-regal-extra-13",
+   "name": "Chivas Regal Extra 13",
+   "name_th": "ชีวาส รีกัล เอกซ์ตร้า 13 ปี",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (เชอร์รี)",
+   "cat": "whisky"
+  },
+  {
+   "id": "royal-salute-21",
+   "name": "Royal Salute 21 Year Old",
+   "name_th": "รอยัล ซาลูต 21 ปี",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (หรู)",
+   "cat": "whisky"
+  },
+  {
+   "id": "ballantines-17",
+   "name": "Ballantine's 17 Year Old",
+   "name_th": "บาลแลนไทน์ 17 ปี",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "cat": "whisky"
+  },
+  {
+   "id": "cutty-sark",
+   "name": "Cutty Sark",
+   "name_th": "คัตตี้ ซาร์ก",
+   "abv": "40%",
+   "style": "เบลนด์สก็อตช์ (เบา)",
+   "cat": "whisky"
+  },
+  {
+   "id": "singleton-12",
+   "name": "The Singleton of Dufftown 12",
+   "name_th": "เดอะ ซิงเกิลตัน ออฟ ดัฟฟ์ทาวน์ 12 ปี",
+   "abv": "40%",
+   "style": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "cat": "whisky"
+  },
+  {
+   "id": "cardhu-12",
+   "name": "Cardhu 12 Year Old",
+   "name_th": "คาร์ดู 12 ปี",
+   "abv": "40%",
+   "style": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "cat": "whisky"
+  },
+  {
+   "id": "glenfiddich-18",
+   "name": "Glenfiddich 18 Year Old",
+   "name_th": "เกลนฟิดดิช 18 ปี",
+   "abv": "40%",
+   "style": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มนาน)",
+   "cat": "whisky"
+  },
+  {
+   "id": "glenlivet-18",
+   "name": "The Glenlivet 18 Year Old",
+   "name_th": "เดอะ เกลนลิเวต 18 ปี",
+   "abv": "43%",
+   "style": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มนาน)",
+   "cat": "whisky"
+  },
+  {
+   "id": "macallan-18-sherry-oak",
+   "name": "The Macallan 18 Sherry Oak",
+   "name_th": "เดอะ แมคคาลแลน 18 ปี เชอร์รีโอ๊ก",
+   "abv": "43%",
+   "style": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มเชอร์รี)",
+   "cat": "whisky"
+  },
+  {
+   "id": "glenmorangie-quinta-ruban",
+   "name": "Glenmorangie Quinta Ruban 14",
+   "name_th": "เกลนมอแรงจี ควินต้า รูบาน 14 ปี",
+   "abv": "46%",
+   "style": "ไฮแลนด์ ซิงเกิลมอลต์ (บ่มถังพอร์ต)",
+   "cat": "whisky"
+  },
+  {
+   "id": "glenlivet-founders-reserve",
+   "name": "The Glenlivet Founder's Reserve",
+   "name_th": "เดอะ เกลนลิเวต ฟาวเดอร์ส รีเสิร์ฟ",
+   "abv": "40%",
+   "style": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "cat": "whisky"
+  },
+  {
+   "id": "four-roses-yellow-label",
+   "name": "Four Roses Yellow Label",
+   "name_th": "โฟร์ โรสเซส เยลโล่ เลเบล",
+   "abv": "40%",
+   "style": "เบอร์เบิน",
+   "cat": "whisky"
+  },
+  {
+   "id": "evan-williams-black",
+   "name": "Evan Williams Black Label",
+   "name_th": "อีแวน วิลเลียมส์ แบล็ก เลเบล",
+   "abv": "43%",
+   "style": "เบอร์เบิน",
+   "cat": "whisky"
+  },
+  {
+   "id": "jack-daniels-tennessee-honey",
+   "name": "Jack Daniel's Tennessee Honey",
+   "name_th": "แจ็ค เดเนียลส์ เทนเนสซี ฮันนี่",
+   "abv": "35%",
+   "style": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "cat": "whisky"
+  },
+  {
+   "id": "jack-daniels-tennessee-apple",
+   "name": "Jack Daniel's Tennessee Apple",
+   "name_th": "แจ็ค เดเนียลส์ เทนเนสซี แอปเปิ้ล",
+   "abv": "35%",
+   "style": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "cat": "whisky"
+  },
+  {
+   "id": "jim-beam-honey",
+   "name": "Jim Beam Honey",
+   "name_th": "จิม บีม ฮันนี่",
+   "abv": "35%",
+   "style": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "cat": "whisky"
+  },
+  {
+   "id": "jim-beam-red-stag",
+   "name": "Jim Beam Red Stag Black Cherry",
+   "name_th": "จิม บีม เรด สแต็ก แบล็กเชอร์รี",
+   "abv": "32.5%",
+   "style": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "cat": "whisky"
+  },
+  {
+   "id": "suntory-kakubin",
+   "name": "Suntory Kakubin",
+   "name_th": "ซันโตรี่ คาคูบิน",
+   "abv": "40%",
+   "style": "ญี่ปุ่น เบลนด์วิสกี้",
+   "cat": "whisky"
+  },
+  {
+   "id": "suntory-old",
+   "name": "Suntory Old",
+   "name_th": "ซันโตรี่ โอลด์",
+   "abv": "43%",
+   "style": "ญี่ปุ่น เบลนด์วิสกี้",
+   "cat": "whisky"
+  },
+  {
+   "id": "yamazaki-distillers-reserve",
+   "name": "Yamazaki Distiller's Reserve",
+   "name_th": "ยามาซากิ ดิสทิลเลอร์ส รีเสิร์ฟ",
+   "abv": "43%",
+   "style": "ญี่ปุ่น ซิงเกิลมอลต์",
+   "cat": "whisky"
+  },
+  {
+   "id": "jameson-caskmates-stout",
+   "name": "Jameson Caskmates Stout Edition",
+   "name_th": "เจมส์สัน คาสก์เมทส์ สเตาต์ เอดิชัน",
+   "abv": "40%",
+   "style": "ไอริช เบลนด์วิสกี้",
+   "cat": "whisky"
+  },
+  {
+   "id": "sangsom",
+   "name": "SangSom",
+   "name_th": "แสงโสม",
+   "abv": "40%",
+   "style": "Molasses spirit (rum-style)",
+   "cat": "thai-spirits"
+  },
+  {
+   "id": "mekhong",
+   "name": "Mekhong",
+   "name_th": "แม่โขง",
+   "abv": "35%",
+   "style": "Spiced molasses spirit",
+   "cat": "thai-spirits"
+  },
+  {
+   "id": "hong-thong",
+   "name": "Hong Thong",
+   "name_th": "หงส์ทอง",
+   "abv": "35%",
+   "style": "Blended spirit",
+   "cat": "thai-spirits"
+  },
+  {
+   "id": "blend-285",
+   "name": "Blend 285",
+   "name_th": "เบลนด์ 285",
+   "abv": "35%",
+   "style": "Blended whisky-style spirit",
+   "cat": "thai-spirits"
+  },
+  {
+   "id": "ruang-khao-35",
+   "name": "Ruang Khao 35",
+   "name_th": "รวงข้าว 35 ดีกรี",
+   "abv": "35%",
+   "style": "Rice white spirit",
+   "cat": "thai-spirits"
+  },
+  {
+   "id": "niyomthai-40",
+   "name": "Niyomthai 40",
+   "name_th": "นิยมไทย 40 ดีกรี",
+   "abv": "40%",
+   "style": "Aromatic rice spirit",
+   "cat": "thai-spirits"
+  },
+  {
+   "id": "regency-vsop",
+   "name": "Regency VSOP",
+   "name_th": "รีเจนซี่ วีเอสโอพี",
+   "abv": "35%",
+   "style": "Thai brandy",
+   "cat": "thai-spirits"
+  },
+  {
+   "id": "lao-khao",
+   "name": "Lao Khao (Thai white spirit)",
+   "name_th": "เหล้าขาว",
+   "abv": "28-40%",
+   "style": "Rice white spirit (category entry)",
+   "cat": "thai-spirits"
   }
  ]
 }
