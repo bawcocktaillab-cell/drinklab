@@ -1,0 +1,95 @@
+{
+ "en": [
+  {
+   "id": "jameson-caskmates-stout",
+   "name": "Jameson Caskmates Stout Edition",
+   "abv": "40%",
+   "country": "Ireland",
+   "region": "Cork",
+   "style_family": "Blended Irish whiskey",
+   "style_key": "irish-irish-blended",
+   "family": "irish",
+   "what_makes_it_different": "Jameson finished in barrels that held stout from a Cork brewery: coffee, chocolate and a dry roast over the usual soft Jameson, still at 40%.",
+   "production": {
+    "method": "Blended Irish whiskey finished in stout-seasoned casks",
+    "ageing": "Standard Jameson plus a stout-cask finish",
+    "defining_step": "Stout barrels from a local brewery"
+   },
+   "tasting": {
+    "nose": "Coffee, cocoa, malt and a light hop note",
+    "palate": "Soft and creamy: chocolate, coffee, vanilla and a dry roast",
+    "finish": "Medium, dry and gently bitter",
+    "overall": "Coffee and chocolate over the soft Jameson body: the interesting one on the Irish shelf"
+   },
+   "history": "Started as a swap with a Cork brewer in 2013 and became a permanent Jameson edition; it sells in Thai shops beside the original.",
+   "bartender_use": {
+    "role": "The step-up Irish for guests who know Jameson",
+    "classic_drinks": [
+     "Irish Coffee",
+     "Whiskey Highball"
+    ],
+    "mixing_or_sipping": "Neat, or over ice.",
+    "thai_bar_note": "About 1,100 baht at Thai shops; an easy upsell from the standard Jameson because the guest already knows the brand."
+   },
+   "thai_availability": {
+    "note": "dutyfreems about 1,100 baht."
+   },
+   "guest_script": {
+    "thai": "เจมส์สัน คาสก์เมทส์ สเตาต์ ครับ เจมส์สันที่ผ่านถังเบียร์สเตาต์ กาแฟกับช็อกโกแลต นุ่ม ๆ ดื่มเพียวก็ได้ครับ",
+    "phonetic": "Jameson Caskmates Stout: jaym-son kask-mayts staut",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One step-up Irish, about 6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.jamesonwhiskey.com/",
+     "publisher": "Jameson",
+     "supports": "40%, stout cask finish"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "jameson caskmates stout 40% เจมส์สัน"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.jameson-caskmates-stout.name_th": "เจมส์สัน คาสก์เมทส์ สเตาต์ เอดิชัน",
+   "b.jameson-caskmates-stout.style_family": "ไอริช เบลนด์วิสกี้",
+   "b.jameson-caskmates-stout.what_makes_it_different": "เจมส์สันที่ผ่านถังที่เคยบรรจุเบียร์สเตาต์จากโรงเบียร์ในคอร์ก ได้กาแฟ ช็อกโกแลต และรสคั่วแห้งทับความนุ่มของเจมส์สัน ที่ 40%",
+   "b.jameson-caskmates-stout.tasting.nose": "กาแฟ โกโก้ มอลต์ และกลิ่นฮอปอ่อน",
+   "b.jameson-caskmates-stout.tasting.palate": "นุ่มและครีม ช็อกโกแลต กาแฟ วานิลลา และรสคั่วแห้ง",
+   "b.jameson-caskmates-stout.tasting.finish": "กลาง ๆ แห้งและขมปลายลิ้นเล็กน้อย",
+   "b.jameson-caskmates-stout.tasting.overall": "กาแฟและช็อกโกแลตบนตัวเจมส์สันที่นุ่ม เป็นขวดที่น่าสนใจที่สุดบนชั้นไอริช",
+   "b.jameson-caskmates-stout.bartender_use.role": "ไอริชขั้นถัดไปสำหรับแขกที่รู้จักเจมส์สัน",
+   "b.jameson-caskmates-stout.bartender_use.thai_bar_note": "ราว 1,100 บาทในร้านไทย เป็นการอัปที่ง่ายเพราะแขกรู้จักแบรนด์อยู่แล้ว",
+   "b.jameson-caskmates-stout.thai_availability.note": "dutyfreems ประมาณ 1,100 บาท",
+   "b.jameson-caskmates-stout.selection_guide.bar_value": "ไอริชขั้นถัดไปหนึ่งขวด ประมาณ 6 แก้ว"
+  }
+ }
+}
