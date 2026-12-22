@@ -415,10 +415,10 @@
     "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
    },
    "images": {
-    "bottle_image_url": "https://cdn.diffordsguide.com/bws/YZYOAN/product-image/0/512x.webp",
+    "bottle_image_url": null,
     "source_page": "https://www.diffordsguide.com/beer-wine-spirits/198/plymouth-gin-navy-strength",
-    "confidence": "diffords-cdn",
-    "note": "Difford's product image; the producer site was not checked in this pass."
+    "confidence": "none",
+    "note": "รูปเดิมมาจาก Difford's CDN ซึ่งไม่อนุญาตให้ใช้; เอาออกแล้วรอรูปที่ตรวจแล้ว"
    },
    "selection_guide": {
     "label_checks": [
