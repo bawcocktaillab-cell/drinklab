@@ -1,0 +1,187 @@
+{
+ "en": [
+  {
+   "id": "suntory-kakubin",
+   "name": "Suntory Kakubin",
+   "abv": "40%",
+   "country": "Japan",
+   "region": "Blended Japanese whisky",
+   "style_family": "Japanese blended whisky",
+   "style_key": "japanese-japanese-blended",
+   "family": "japanese",
+   "what_makes_it_different": "The whisky that built the Japanese highball. A light, malty blend sold in the square bottle, and the bottle most Thai izakaya pour by the dozen.",
+   "production": {
+    "method": "Blended Japanese whisky",
+    "ageing": "No age statement",
+    "defining_step": "Built light and malty for soda, by design"
+   },
+   "tasting": {
+    "nose": "Gentle spice, malt and a little honey",
+    "palate": "Creamy and sweet: biscuit, malt and a soft spice",
+    "finish": "Short and clean",
+    "overall": "Light and malty with a biscuit sweetness: the highball whisky, and proud of it"
+   },
+   "history": "Launched in 1937 and named for the tortoise-shell pattern on its label, Kakubin has been Suntory's volume blend for nearly ninety years.",
+   "bartender_use": {
+    "role": "The highball whisky",
+    "classic_drinks": [
+     "Japanese Highball",
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Soda, ice, and a lot of it.",
+    "thai_bar_note": "About 1,150 baht at Thai shops and stocked by Makro; the default Japanese pour in izakaya and a cheap highball base."
+   },
+   "thai_availability": {
+    "note": "dutyfreems about 1,150 baht; Makro stocks it for trade."
+   },
+   "guest_script": {
+    "thai": "ซันโตรี่ คาคูบิน ครับ เบลนด์ญี่ปุ่นที่ทําไฮบอลล์โดยเฉพาะ มอลต์กับบิสกิต เบา ๆ ใส่โซดาเยอะ ๆ อร่อยครับ",
+    "phonetic": "Suntory Kakubin: san-toh-rii ka-ku-bin",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "The Japanese highball bottle, about 10 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.suntory.com/",
+     "publisher": "Suntory",
+     "supports": "40%, blended Japanese whisky"
+    },
+    {
+     "url": "https://dutyfreems.com/",
+     "publisher": "Duty Free MS",
+     "supports": "Thai listing 1,150 baht"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "suntory kakubin 40% คาคูบิน"
+  },
+  {
+   "id": "suntory-old",
+   "name": "Suntory Old",
+   "abv": "43%",
+   "country": "Japan",
+   "region": "Blended Japanese whisky",
+   "style_family": "Japanese blended whisky",
+   "style_key": "japanese-japanese-blended",
+   "family": "japanese",
+   "what_makes_it_different": "The sherried Suntory blend, older-tasting than Kakubin and sold in the round decanter. Sweeter and softer, at 43%.",
+   "production": {
+    "method": "Blended Japanese whisky",
+    "ageing": "No age statement",
+    "defining_step": "Sherry-influenced blend, richer than Kakubin"
+   },
+   "tasting": {
+    "nose": "Honey, vanilla, candied orange and a cherry note",
+    "palate": "Sweet and soft: honey, malt, dried fruit and a light spice",
+    "finish": "Medium, sweet and gentle",
+    "overall": "Sweet, sherried and soft: an easy Japanese blend for a guest who finds Scotch sharp"
+   },
+   "history": "First sold in 1950, Suntory Old was the prestige blend of post-war Japan and remains a fixture in Thai shops.",
+   "bartender_use": {
+    "role": "The soft sherried Japanese blend",
+    "classic_drinks": [
+     "Japanese Highball",
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat, on ice, or with soda.",
+    "thai_bar_note": "About 1,890 baht at Thai shops; a recognised name for a guest who wants Japanese and something soft."
+   },
+   "thai_availability": {
+    "note": "thebottlesbkk about 1,890 baht, TOPS stocks it."
+   },
+   "guest_script": {
+    "thai": "ซันโตรี่ โอลด์ ครับ เบลนด์ญี่ปุ่นรุ่นเก่า 43% หวานนุ่ม น้ำผึ้งกับส้มเชื่อม ดื่มง่ายกว่าแบลนด์สก็อตครับ",
+    "phonetic": "Suntory Old: san-toh-rii ohl",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One soft Japanese blend, about 6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "sources": [
+    {
+     "url": "https://www.suntory.com/",
+     "publisher": "Suntory",
+     "supports": "43%, blended Japanese whisky"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "suntory old 43% ซันโตรี่ โอลด์"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.suntory-kakubin.name_th": "ซันโตรี่ คาคูบิน",
+   "b.suntory-kakubin.style_family": "ญี่ปุ่น เบลนด์วิสกี้",
+   "b.suntory-kakubin.what_makes_it_different": "วิสกี้ที่สร้างวัฒนธรรมไฮบอลล์ญี่ปุ่น เป็นเบลนด์เบา ๆ สไตล์มอลต์ ในขวดเหลี่ยม และเป็นขวดที่อิซากายะไทยรินกันมากที่สุด",
+   "b.suntory-kakubin.tasting.nose": "เครื่องเทศอ่อน มอลต์ และน้ำผึ้งนิด ๆ",
+   "b.suntory-kakubin.tasting.palate": "ครีมและหวาน บิสกิต มอลต์ และเครื่องเทศอ่อน",
+   "b.suntory-kakubin.tasting.finish": "สั้นและสะอาด",
+   "b.suntory-kakubin.tasting.overall": "เบา เป็นมอลต์ และหวานบิสกิต เป็นวิสกี้ของไฮบอลล์อย่างภาคภูมิ",
+   "b.suntory-kakubin.bartender_use.role": "วิสกี้สำหรับไฮบอลล์",
+   "b.suntory-kakubin.bartender_use.thai_bar_note": "ราว 1,150 บาทในร้านไทย และมีที่แม็คโคร เป็นตัวหลักของอิซากายะและฐานไฮบอลล์ราคาถูก",
+   "b.suntory-kakubin.thai_availability.note": "dutyfreems ประมาณ 1,150 บาท และแม็คโครขายส่ง",
+   "b.suntory-kakubin.selection_guide.bar_value": "ขวดไฮบอลล์ญี่ปุ่น ประมาณ 10 แก้ว",
+   "b.suntory-old.name_th": "ซันโตรี่ โอลด์",
+   "b.suntory-old.style_family": "ญี่ปุ่น เบลนด์วิสกี้",
+   "b.suntory-old.what_makes_it_different": "เบลนด์ญี่ปุ่นสายเชอร์รีของซันโตรี่ รสแก่ว่ากาคูบิน และขายในขวดกลม หวานและนุ่มกว่า ที่ 43%",
+   "b.suntory-old.tasting.nose": "น้ำผึ้ง วานิลลา ส้มเชื่อม และเชอร์รี",
+   "b.suntory-old.tasting.palate": "หวานและนุ่ม น้ำผึ้ง มอลต์ ผลไม้แห้ง และเครื่องเทศอ่อน",
+   "b.suntory-old.tasting.finish": "กลาง ๆ หวานและอ่อนโยน",
+   "b.suntory-old.tasting.overall": "หวาน เชอร์รี และนุ่ม เป็นเบลนด์ญี่ปุ่นที่ดื่มง่ายสำหรับแขกที่คิดว่าสก็อตช์คม",
+   "b.suntory-old.bartender_use.role": "เบลนด์ญี่ปุ่นนุ่มสายเชอร์รี",
+   "b.suntory-old.bartender_use.thai_bar_note": "ราว 1,890 บาทในร้านไทย เป็นชื่อที่แขกที่อยากได้ญี่ปุ่นและของนุ่มรู้จัก",
+   "b.suntory-old.thai_availability.note": "thebottlesbkk ประมาณ 1,890 บาท และมีที่ TOPS",
+   "b.suntory-old.selection_guide.bar_value": "เบลนด์ญี่ปุ่นนุ่มหนึ่งขวด ประมาณ 6 แก้ว"
+  }
+ }
+}
