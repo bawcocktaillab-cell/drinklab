@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "11s";
+const BUILD = "11t";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -2078,7 +2078,7 @@ async function render() {
     else if (seg0[0] === 'regions') await ensureRegions();
     else if (seg0[0] === 'compare') await ensureCompare();
     else if (seg0[0] === 'mixer') await ensureMixer();
-    else if (seg0[0] === 'gin') { await ensureGin(); if (seg0[1] === 'brand' && seg0[2]) await ensureGinBrand(seg0[2]); }
+    else if (seg0[0] === 'gin') { location.replace('#/cat/gin' + (seg0.length > 1 ? '/' + seg0.slice(1).join('/') : '')); return; }
     else if (seg0[0] === 'spirits') { await ensureCats(); }
     else if (seg0[0] === 'nophoto') { await ensureGin(); await ensureCats(); for (const c of catList()) { await ensureCat(c.id); } }
     else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'compare') await ensureCatCompare(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
@@ -2355,6 +2355,18 @@ async function boot() {
         if (!url) return;
         IMGX[id] = url;
         const b = (((CATS.files || {}).vermouth || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const ig = await ensureJSON('data/img-gin.json');
+      Object.keys(ig || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = ig[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).gin || {}).brands || []).find(x => x.id === id);
         if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
       });
     } catch (e) { }
