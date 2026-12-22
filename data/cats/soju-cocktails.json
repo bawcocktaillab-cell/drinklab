@@ -1,0 +1,266 @@
+{
+ "meta": {
+  "category": "soju",
+  "language": "th",
+  "count": 6,
+  "source_policy": "สูตรของแอปทั้งหมด ไม่มีสูตรคลาสสิกที่อ้างอิงได้",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "soju-bomb": {
+   "id": "soju-bomb",
+   "name_th": "โซจู บอมบ์",
+   "name_en": "Soju Bomb",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": "2000s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "โซจู",
+     "item_en": "soju",
+     "ml": 30
+    },
+    {
+     "item_th": "เบียร์",
+     "item_en": "beer",
+     "ml": 200
+    }
+   ],
+   "method": "Drop แก้วช็อตโซจูลงในแก้วเบียร์",
+   "glass": "แก้วเบียร์",
+   "ice": "ไม่มี",
+   "garnish": "ไม่มี",
+   "notes_th": "วัฒนธรรมบาร์เกาหลี 30 มล. ต่อเบียร์หนึ่งแก้ว",
+   "needs_bottles": [
+    "chamisul-fresh",
+    "chum-churum"
+   ],
+   "needs_bottles_th": [
+    "ชามีซึล เฟรช",
+    "ช็อม ช็อรัม"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "soju"
+  },
+  "somaek": {
+   "id": "somaek",
+   "name_th": "โซแมค",
+   "name_en": "Somaek",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "วัฒนธรรมการดื่มเกาหลี (ไม่ทราบผู้สร้าง)",
+   "ingredients": [
+    {
+     "item_th": "โซจู",
+     "item_en": "soju",
+     "ml": 30
+    },
+    {
+     "item_th": "เบียร์",
+     "item_en": "beer",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "แก้วเบียร์",
+   "ice": "ไม่มี",
+   "garnish": "ไม่มี",
+   "notes_th": "อัตรา 1:4 ตามธรรมเนียมเกาหลี",
+   "needs_bottles": [
+    "chamisul-original",
+    "chum-churum"
+   ],
+   "needs_bottles_th": [
+    "ชามีซึล ออริจินัล",
+    "ช็อม ช็อรัม"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "soju"
+  },
+  "soju-martini": {
+   "id": "soju-martini",
+   "name_th": "โซจู มาร์ตินี",
+   "name_en": "Soju Martini",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โซจู",
+     "item_en": "soju",
+     "ml": 60
+    },
+    {
+     "item_th": "ดรายเวอร์มุธ",
+     "item_en": "dry vermouth",
+     "ml": 10
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe แช่เย็น",
+   "ice": "ไม่ใส่",
+   "garnish": "มะกอกหรือเปลือกแตงกวา",
+   "notes_th": "ใช้โซจูกลั่น 23-25% จะได้กลิ่นข้าว; ถ้าใช้ 16.5% ให้ลดเวอร์มุธเหลือ 8 มล.",
+   "needs_bottles": [
+    "hwayo",
+    "tokki-white-label",
+    "chamisul-fresh"
+   ],
+   "needs_bottles_th": [
+    "ฮวาโย",
+    "ทกกี ไวต์ เลเบล",
+    "ชามีซึล เฟรช"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "soju"
+  },
+  "soju-highball": {
+   "id": "soju-highball",
+   "name_th": "โซจู ไฮบอล",
+   "name_en": "Soju Highball",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โซจู",
+     "item_en": "soju",
+     "ml": 45
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "45 มล.; โซจูกลั่นให้กลิ่นข้าว โซจูเจือจางให้ความสะอาด",
+   "needs_bottles": [
+    "jinro-is-back",
+    "hwayo"
+   ],
+   "needs_bottles_th": [
+    "จินโร อิส แบ็ก",
+    "ฮวาโย"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "soju"
+  },
+  "soju-sour": {
+   "id": "soju-sour",
+   "name_th": "โซจู ซาวเออร์",
+   "name_en": "Soju Sour",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โซจู",
+     "item_en": "soju",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "50 มล.; โซจูกลั่น 25% ใช้ 45 มล.",
+   "needs_bottles": [
+    "hwayo",
+    "tokki-white-label"
+   ],
+   "needs_bottles_th": [
+    "ฮวาโย",
+    "ทกกี ไวต์ เลเบล"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "soju"
+  },
+  "fruit-soju-highball": {
+   "id": "fruit-soju-highball",
+   "name_th": "โซจูผลไม้ ไฮบอล",
+   "name_en": "Fruit Soju Highball",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "โซจูผลไม้",
+     "item_en": "flavoured soju",
+     "ml": 60
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์ผลไม้ตามรส",
+   "notes_th": "ไม่เติมน้ำเชื่อม เพราะโซจูผลไม้หวานอยู่แล้ว",
+   "needs_bottles": [
+    "soonhari"
+   ],
+   "needs_bottles_th": [
+    "ซุนฮารี (โซจูผลไม้)"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรของแอป ไม่ได้อ้างว่าเป็นคลาสสิก"
+   },
+   "confidence": "verified",
+   "type": "soju"
+  }
+ }
+}
