@@ -1,0 +1,791 @@
+{
+ "en": [
+  {
+   "id": "dewars-white-label",
+   "name": "Dewar's White Label",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (standard)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "Created in 1899 by A.J. Cameron, and still built the same way: up to 40 malt and grain whiskies, with Aberfeldy malt at the centre. Lighter and more honeyed than the Walker blends, with almost no smoke.",
+   "production": {
+    "method": "Blended from up to 40 malt and grain whiskies",
+    "ageing": "No age statement",
+    "defining_step": "Aberfeldy malt as the heart of the blend"
+   },
+   "tasting": {
+    "nose": "Malty with honey, pear and citrus, a little heather",
+    "palate": "Soft honey, vanilla, apple and a light spice",
+    "finish": "Short and clean with a gentle smoky edge",
+    "overall": "Light, honeyed and easy: the whisky for a whisky-and-soda, not for studying"
+   },
+   "history": "John Dewar's son Tommy turned the family blend into a brand, and A.J. Cameron's 1899 recipe is the one still used. It became one of the biggest blended Scotches in the world largely on the back of the highball and soda trade.",
+   "bartender_use": {
+    "role": "The light blend for highballs and whisky-and-soda",
+    "classic_drinks": [
+     "Whisky Highball",
+     "Rusty Nail"
+    ],
+    "mixing_or_sipping": "Mix it. It is built to be diluted.",
+    "thai_bar_note": "Sells on price and recognisable label; a safe pour for a guest who finds Walker too smoky."
+   },
+   "thai_availability": {
+    "note": "Listed by Thai shops including whiskystorethai at about 750 baht for a litre."
+   },
+   "guest_script": {
+    "thai": "ดีวอรีส์ ไวต์ เลเบล ครับ เบลนด์สก็อตอ่อน ๆ น้ำผึ้งกับแพร์ ควันแทบไม่มี ใส่โซดากินง่ายมากครับ",
+    "phonetic": "Dewar's White Label: diu-or wai la-bel",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "Should be the cheap light blend on the shelf, about 6-8 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/",
+     "publisher": "Difford's Guide",
+     "supports": "40%, created 1899 by A.J. Cameron, no age statement"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "dewars white label blended scotch 40% ดีวอรีส์"
+  },
+  {
+   "id": "jb-rare",
+   "name": "J&B Rare",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (light)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "A deliberately light, high-grain blend built for mixing: it was designed for the US bar trade and became the whisky of the whisky sour and the Godfather.",
+   "production": {
+    "method": "Blended malt and grain Scotch",
+    "ageing": "No age statement",
+    "defining_step": "High grain proportion for a light body"
+   },
+   "tasting": {
+    "nose": "Light, grassy and citrusy with a touch of vanilla",
+    "palate": "Soft and sweet: honey, lemon, a little malt and spice",
+    "finish": "Short, clean, faintly bitter",
+    "overall": "Light and unobtrusive: a mixing blend that stays out of the way of the other ingredients"
+   },
+   "history": "Justerini & Brooks sold the blend from the 1930s, and its light style made it a bar staple in the United States; it is still one of the world's biggest blended Scotches.",
+   "bartender_use": {
+    "role": "The light blend for whisky sours and stirred sweet drinks",
+    "classic_drinks": [
+     "Whisky Sour",
+     "Godfather",
+     "Highball"
+    ],
+    "mixing_or_sipping": "Mix it, especially with lemon and sugar.",
+    "thai_bar_note": "Cheap and light; works as the well whisky where a guest asks for a whisky sour."
+   },
+   "thai_availability": {
+    "note": "Listed by Thai shops including thebottlesbkk at about 749 baht."
+   },
+   "guest_script": {
+    "thai": "เจแอนด์บี แรร์ ครับ เบลนด์สก็อตเบา ๆ ซิตรัสกับน้ำผึ้ง ใช้ทำวิสกี้ซาวร์ได้คล่องมือครับ",
+    "phonetic": "J&B Rare: jay-and-bii rehr",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "A cheap light blend for mixed drinks, about 6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.thebottlesbkk.com/",
+     "publisher": "The Bottles Bangkok",
+     "supports": "40%, Thai retail listing"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "j&b rare blended scotch 40% เจแอนด์บี"
+  },
+  {
+   "id": "william-lawsons",
+   "name": "William Lawson's",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (value)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "A value blend built on Macduff malt, sold cheap and in volume across Asia. Fuller and maltier than its price suggests, with a soft sweetness.",
+   "production": {
+    "method": "Blended Scotch with Macduff malt at the core",
+    "ageing": "No age statement",
+    "defining_step": "Malt-led value blend, high malt proportion for the price"
+   },
+   "tasting": {
+    "nose": "Malt, honey and a little orchard fruit",
+    "palate": "Sweet malt, vanilla, light spice and a soft cereal edge",
+    "finish": "Medium, sweet and slightly dry",
+    "overall": "Cheap, malty and drinkable: better than its price point suggests"
+   },
+   "history": "William Lawson founded the firm in Aberdeen in 1849; the blend is now owned by Bacardi and sells heavily in Asia and Latin America.",
+   "bartender_use": {
+    "role": "The cheap well blend",
+    "classic_drinks": [
+     "Whisky Highball",
+     "Whisky Cola"
+    ],
+    "mixing_or_sipping": "Mix it, or drink it over ice without ceremony.",
+    "thai_bar_note": "One of the cheapest imported blends on Thai shelves and a common well Scotch."
+   },
+   "thai_availability": {
+    "note": "Listed by Thai shops including drinksthailand at about 600 baht."
+   },
+   "guest_script": {
+    "thai": "วิลเลียม ลอว์สันส์ ครับ เบลนด์ราคาถูกแต่มอลต์นำ รสมอลต์กับน้ำผึ้ง ใส่โซดาหรือโค้กก็ได้ครับ",
+    "phonetic": "William Lawson's: wil-lee-am law-son",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "Cheap well blend, about 10 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://drinksthailand.com/",
+     "publisher": "Drinks Thailand",
+     "supports": "40%, Thai retail listing"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "william lawsons blended scotch 40% วิลเลียม ลอว์สันส์"
+  },
+  {
+   "id": "johnnie-walker-gold-label-reserve",
+   "name": "Johnnie Walker Gold Label Reserve",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (deluxe)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "The honeyed Walker: built around Clynelish malt, no age statement, and the sweetest bottle in the Walker range before Blue. Sold in Thailand both on shelf and in duty free.",
+   "production": {
+    "method": "Blended Scotch with Clynelish malt at the core",
+    "ageing": "No age statement",
+    "defining_step": "Honeyed, waxy Clynelish malt rather than smoke"
+   },
+   "tasting": {
+    "nose": "Honeycomb, mead, vanilla and a light waxy fruit",
+    "palate": "Soft honey, toffee, baked apple and a gentle spice",
+    "finish": "Medium, sweet, faintly smoky",
+    "overall": "Sweet, rounded and easy: the Walker for a guest who does not want smoke"
+   },
+   "history": "Introduced in 2013 to replace the old Gold Label 18, built as a celebration blend rather than an age-stated one.",
+   "bartender_use": {
+    "role": "The deluxe blend for guests who want sweet",
+    "classic_drinks": [
+     "Whisky Highball",
+     "Rusty Nail"
+    ],
+    "mixing_or_sipping": "Neat, on ice, or in a highball.",
+    "thai_bar_note": "Sits between Black and Blue on Thai shelves and in duty free; the step-up sell when a guest wants something better than Black but not Blue money."
+   },
+   "thai_availability": {
+    "note": "On Thai shelves and duty free: thebottlesbkk about 2,195 baht, TOPS 1,999 baht."
+   },
+   "guest_script": {
+    "thai": "จอห์นนี่ วอล์กเกอร์ โกลด์ ครับ หวานกว่าน้ำผึ้ง กลิ่นขี้ผึ้ง ควันเบามาก ใครไม่ชอบควันให้ตัวนี้ครับ",
+    "phonetic": "Johnnie Walker Gold: joh-nii wok-koer gohl",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One deluxe sweet blend, about 4-6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.johnniewalker.com/",
+     "publisher": "Johnnie Walker",
+     "supports": "40% ABV, no age statement"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "verified",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "johnnie walker gold label reserve 40% โกลด์"
+  },
+  {
+   "id": "johnnie-walker-swing",
+   "name": "Johnnie Walker Swing",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (deluxe)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "First sold in 1932 in a bottle with a rocking base so it would not slide on a ship's table. A Speyside-leaning blend of more than 35 whiskies, and a duty-free staple in Thailand.",
+   "production": {
+    "method": "Blend of more than 35 malt and grain whiskies",
+    "ageing": "No age statement",
+    "defining_step": "Speyside-led blend in the rocking bottle"
+   },
+   "tasting": {
+    "nose": "Biscuit, caramel and a floral note",
+    "palate": "Soft caramel, malt, a little orange and spice",
+    "finish": "Medium and gently sweet",
+    "overall": "Soft and caramel-led: a smooth blend in a bottle guests remember"
+   },
+   "history": "Created in 1932 for ocean travel; the swing base is the reason for the name, and it has stayed a travel-retail bottle ever since.",
+   "bartender_use": {
+    "role": "The gift and duty-free blend",
+    "classic_drinks": [
+     "Whisky Highball",
+     "Rusty Nail"
+    ],
+    "mixing_or_sipping": "Neat or on ice; the bottle is half the sell.",
+    "thai_bar_note": "A Thai duty-free and gift bottle; guests recognise the shape before they read the label."
+   },
+   "thai_availability": {
+    "note": "Thai duty-free and shops: sabaidutyfree about 1,600 baht."
+   },
+   "guest_script": {
+    "thai": "จอห์นนี่ วอล์กเกอร์ สวิง ครับ ขวดก้นกลิ้งได้ คาราเมลนุ่ม มอลต์ สเปย์ไซด์นำ กล่องนี้ซื้อฝากได้เลยครับ",
+    "phonetic": "Johnnie Walker Swing: joh-nii wok-koer swing",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One gift bottle, kept where guests can see the shape."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://sabaidutyfree.com/",
+     "publisher": "Sabai Duty Free",
+     "supports": "40%, Thai duty-free listing"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "johnnie walker swing 40% สวิง"
+  },
+  {
+   "id": "chivas-regal-extra-13",
+   "name": "Chivas Regal Extra 13",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (sherried)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "The 13-year-old Chivas finished in oloroso sherry casks: sweeter and spicier than the 12, and sold widely in Thailand between the 12 and the 18.",
+   "production": {
+    "method": "Blended Scotch finished in oloroso sherry casks",
+    "ageing": "13 years",
+    "defining_step": "Sherry-cask finish on the Chivas blend"
+   },
+   "tasting": {
+    "nose": "Raisin, orange peel, cinnamon and vanilla",
+    "palate": "Dried fruit, toffee, clove and a soft malt core",
+    "finish": "Medium, warm and spicy",
+    "overall": "Sweeter and spicier than the 12: the Chivas for a guest who wants more sherry"
+   },
+   "history": "Added to the Chivas range in the 2010s as a sherried step between the 12 and the 18.",
+   "bartender_use": {
+    "role": "The sherried blend for guests who want sweet and spice",
+    "classic_drinks": [
+     "Whisky Highball",
+     "Rusty Nail"
+    ],
+    "mixing_or_sipping": "Neat or on ice.",
+    "thai_bar_note": "On Thai shelves at about 1,600-1,680 baht, a common upsell from the 12."
+   },
+   "thai_availability": {
+    "note": "On Thai shelves: drinksthailand about 1,600 baht, TOPS 1,679 baht."
+   },
+   "guest_script": {
+    "thai": "ชีวาส เอกซ์ตร้า 13 ปี ครับ ผ่านถังเชอร์รี ลูกเกดกับอบเชย หวานกว่า 12 ปีชัดเจนครับ",
+    "phonetic": "Chivas Extra: chi-wat ek-stra sip-saam",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One sherried blend between the 12 and the 18, about 4-6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://drinksthailand.com/",
+     "publisher": "Drinks Thailand",
+     "supports": "13 years, 40%, Thai retail listing"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "chivas regal extra 13 40% ชีวาส เอกซ์ตร้า"
+  },
+  {
+   "id": "royal-salute-21",
+   "name": "Royal Salute 21 Year Old",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (luxury)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "Created in 1953 for the coronation of Queen Elizabeth II and named for the 21-gun salute. A 21-year blend sold in the porcelain flagon, and one of the gift bottles Thai guests ask for by name.",
+   "production": {
+    "method": "Blended Scotch, minimum age 21 years",
+    "ageing": "21 years",
+    "defining_step": "Long-aged blend in the Wade porcelain flagon"
+   },
+   "tasting": {
+    "nose": "Rich dried fruit, orange marmalade, honey and a soft smoke",
+    "palate": "Full and round: fruitcake, toffee, walnut and gentle spice",
+    "finish": "Long, sweet and spicy",
+    "overall": "Rich, sherried and ceremonial: a blend built to be given and to be sipped"
+   },
+   "history": "Launched by Chivas Brothers in 1953 to mark the coronation; the flagons are made by Wade Ceramics and the range has stayed a gift bottle since.",
+   "bartender_use": {
+    "role": "The celebration and gift blend",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat, in a copita or a tumbler. Do not mix it.",
+    "thai_bar_note": "A name Thai guests know for gifts and celebrations; keep a bottle visible for the table that wants to spend."
+   },
+   "thai_availability": {
+    "note": "Sold through King Power duty free and Thai premium shops."
+   },
+   "guest_script": {
+    "thai": "รอยัล ซาลูต 21 ปี ครับ เบลนด์อายุ 21 ปีในขวดพอร์ซเลน ผลไม้แห้ง ส้ม marmalade และควันอ่อน ใช้ฉลองหรือให้เป็นของขวัญครับ",
+    "phonetic": "Royal Salute 21: roi-al sa-loot tii-wan-et",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One luxury blend for gifts and celebrations, 2-4 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://www.royalsalute.com/",
+     "publisher": "Royal Salute",
+     "supports": "21 years, created 1953 for the coronation"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "royal salute 21 blended scotch 40% รอยัล ซาลูต"
+  },
+  {
+   "id": "ballantines-17",
+   "name": "Ballantine's 17 Year Old",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (deluxe)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "The 17-year-old in the Ballantine's range: honeyed, malty and much deeper than the Finest, and a well-known step-up bottle in Thailand.",
+   "production": {
+    "method": "Blended Scotch, minimum age 17 years",
+    "ageing": "17 years",
+    "defining_step": "Long-aged blend, malt-forward for the price"
+   },
+   "tasting": {
+    "nose": "Honey, vanilla, apple and a light oak",
+    "palate": "Round malt, honey, pear and soft spice",
+    "finish": "Medium, clean and gently sweet",
+    "overall": "Honeyed and rounded: a deluxe blend that behaves like a good Speyside"
+   },
+   "history": "Ballantine's dates from 1827 in Edinburgh; the 17 sits between the Finest and the 21 in the range.",
+   "bartender_use": {
+    "role": "The deluxe value blend",
+    "classic_drinks": [
+     "Whisky Highball"
+    ],
+    "mixing_or_sipping": "Neat or on ice.",
+    "thai_bar_note": "On Thai shelves at about 2,150 baht; a quiet upsell from the Finest."
+   },
+   "thai_availability": {
+    "note": "Thai shops including dutyfreems at about 2,150 baht."
+   },
+   "guest_script": {
+    "thai": "บาลแลนไทน์ 17 ปี ครับ เบลนด์อายุ 17 ปี น้ำผึ้ง แพร์ และโอ๊กอ่อน นุ่มกว่าตัวฟิเนสต์เยอะครับ",
+    "phonetic": "Ballantine's 17: bal-lan-tain sip-chep",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "One deluxe blend above the Finest, 4 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 2,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://dutyfreems.com/",
+     "publisher": "Duty Free MS",
+     "supports": "17 years, 40%, Thai listing"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "partial"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "ballantines 17 blended scotch 40% บาลแลนไทน์"
+  },
+  {
+   "id": "cutty-sark",
+   "name": "Cutty Sark",
+   "abv": "40%",
+   "country": "Scotland",
+   "region": "Blended Scotch",
+   "style_family": "Blended Scotch (light)",
+   "style_key": "scotch-blended",
+   "family": "scotch",
+   "what_makes_it_different": "A pale, light blend created in 1923 for the American market, named after the tea clipper. Lighter and grassier than most blends, and still a cheap bottle on Thai shelves.",
+   "production": {
+    "method": "Blended malt and grain Scotch",
+    "ageing": "No age statement",
+    "defining_step": "Deliberately pale, light blend for mixing"
+   },
+   "tasting": {
+    "nose": "Grass, citrus and a little vanilla",
+    "palate": "Light malt, lemon, honey and a soft pepper",
+    "finish": "Short and clean",
+    "overall": "Light and clean: a mixing blend, best with soda or lemon"
+   },
+   "history": "Created by Berry Bros & Rudd in 1923 and named after the Cutty Sark clipper; it became one of the first Scotch brands sold heavily in the United States.",
+   "bartender_use": {
+    "role": "The cheap light blend",
+    "classic_drinks": [
+     "Whisky Highball",
+     "Whisky Sour"
+    ],
+    "mixing_or_sipping": "Mix it.",
+    "thai_bar_note": "About 850 baht on Thai shelves; a well bottle where the guest wants a light Scotch."
+   },
+   "thai_availability": {
+    "note": "Thai shops including dutyfreems at about 850 baht."
+   },
+   "guest_script": {
+    "thai": "คัตตี้ ซาร์ก ครับ เบลนด์สีอ่อน รสเบา หญ้ากับมะนาว เหมาะใส่โซดาหรือทําซาวร์ครับ",
+    "phonetic": "Cutty Sark: kat-tii sak",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "selection_guide": {
+    "bar_value": "Cheap light well blend, about 6 glasses."
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 0,
+    "alcohol_heat": 1
+   },
+   "sources": [
+    {
+     "url": "https://dutyfreems.com/",
+     "publisher": "Duty Free MS",
+     "supports": "40%, Thai listing"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "tasting": "partial",
+    "history": "verified"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ยืนยันได้"
+   },
+   "hay": "cutty sark blended scotch 40% คัตตี้ ซาร์ก"
+  }
+ ],
+ "th": {
+  "fields": {
+   "b.dewars-white-label.name_th": "ดีวอรีส์ ไวต์ เลเบล",
+   "b.dewars-white-label.style_family": "เบลนด์สก็อตช์ (มาตรฐาน)",
+   "b.dewars-white-label.what_makes_it_different": "สูตรปี 1899 ของเอ.เจ. แคเมรอน ที่ยังใช้อยู่ถึงวันนี้ มอลต์และเกรนถึง 40 ตัว โดยมีมอลต์อเบอร์เฟลดีเป็นแกน เบากว่าและน้ำผึ้งมากกว่าเบลนด์ของวอล์กเกอร์ และแทบไม่มีควัน",
+   "b.dewars-white-label.tasting.nose": "มอลต์กับน้ำผึ้ง แพร์ และซิตรัส มีกลิ่นฮีเทอร์นิด ๆ",
+   "b.dewars-white-label.tasting.palate": "น้ำผึ้งนุ่ม วานิลลา แอปเปิล และเครื่องเทศอ่อน",
+   "b.dewars-white-label.tasting.finish": "สั้นและสะอาด มีขอบควันบาง ๆ",
+   "b.dewars-white-label.tasting.overall": "เบา หวานน้ำผึ้ง และดื่มง่าย เป็นวิสกี้สำหรับผสมโซดา ไม่ใช่สำหรับนั่งวิเคราะห์",
+   "b.dewars-white-label.bartender_use.role": "เบลนด์เบาสำหรับไฮบอลล์และวิสกี้โซดา",
+   "b.dewars-white-label.bartender_use.thai_bar_note": "ขายด้วยราคาและฉลากที่คนรู้จัก เป็นตัวที่ปลอดภัยสำหรับแขกที่คิดว่าวอล์กเกอร์ควันแรงเกินไป",
+   "b.dewars-white-label.thai_availability.note": "มีขายในร้านไทย เช่น whiskystorethai ประมาณ 750 บาทต่อลิตร",
+   "b.dewars-white-label.selection_guide.bar_value": "ควรมีเป็นเบลนด์เบาราคาประหยัด ประมาณ 6-8 แก้ว",
+   "b.jb-rare.name_th": "เจแอนด์บี แรร์",
+   "b.jb-rare.style_family": "เบลนด์สก็อตช์ (เบา)",
+   "b.jb-rare.what_makes_it_different": "เบลนด์ที่ตั้งใจทำให้เบาและมีเกรนสูงเพื่อใช้ผสม สร้างมาเพื่อตลาดบาร์อเมริกัน และกลายเป็นวิสกี้ของวิสกี้ซาวร์กับกอดฟาเธอร์",
+   "b.jb-rare.tasting.nose": "เบา หญ้าสด และซิตรัส กับวานิลลานิด ๆ",
+   "b.jb-rare.tasting.palate": "นุ่มและหวาน น้ำผึ้ง มะนาว มอลต์เล็กน้อย และเครื่องเทศ",
+   "b.jb-rare.tasting.finish": "สั้น สะอาด และขมปลายลิ้นนิดเดียว",
+   "b.jb-rare.tasting.overall": "เบาและไม่แย่งซีน เป็นเบลนด์ผสมที่หลบให้ส่วนผสมอื่นเด่น",
+   "b.jb-rare.bartender_use.role": "เบลนด์เบาสำหรับวิสกี้ซาวร์และดริงก์กวนหวาน",
+   "b.jb-rare.bartender_use.thai_bar_note": "ถูกและเบา ใช้เป็นขวดเวลสำหรับแขกที่สั่งวิสกี้ซาวร์",
+   "b.jb-rare.thai_availability.note": "มีขายในร้านไทย เช่น thebottlesbkk ประมาณ 749 บาท",
+   "b.jb-rare.selection_guide.bar_value": "เบลนด์เบาราคาถูกสำหรับผสม ประมาณ 6 แก้ว",
+   "b.william-lawsons.name_th": "วิลเลียม ลอว์สันส์",
+   "b.william-lawsons.style_family": "เบลนด์สก็อตช์ (คุ้มราคา)",
+   "b.william-lawsons.what_makes_it_different": "เบลนด์คุ้มราคาที่สร้างบนมอลต์แมคดัฟ ขายถูกและขายปริมาณมากทั่วเอเชีย เต็มและเป็นมอลต์มากกว่าราคา และมีความหวานนุ่ม",
+   "b.william-lawsons.tasting.nose": "มอลต์ น้ำผึ้ง และผลไม้สวนนิด ๆ",
+   "b.william-lawsons.tasting.palate": "มอลต์หวาน วานิลลา เครื่องเทศอ่อน และข้าวธัญพืช",
+   "b.william-lawsons.tasting.finish": "กลาง ๆ หวานและแห้งเล็กน้อย",
+   "b.william-lawsons.tasting.overall": "ถูก เป็นมอลต์ และดื่มได้ ดีกว่าราคาที่จ่าย",
+   "b.william-lawsons.bartender_use.role": "เบลนด์ขวดรินราคาถูก",
+   "b.william-lawsons.bartender_use.thai_bar_note": "เป็นเบลนด์นำเข้าที่ถูกที่สุดตัวหนึ่งบนชั้นไทย และเป็นสก็อตช์ขวดรินหลักที่ใช้กันบ่อย",
+   "b.william-lawsons.thai_availability.note": "มีขายในร้านไทย เช่น drinksthailand ประมาณ 600 บาท",
+   "b.william-lawsons.selection_guide.bar_value": "เบลนด์ขวดรินราคาถูก ประมาณ 10 แก้ว",
+   "b.johnnie-walker-gold-label-reserve.name_th": "จอห์นนี่ วอล์กเกอร์ โกลด์ เลเบล รีเสิร์ฟ",
+   "b.johnnie-walker-gold-label-reserve.style_family": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "b.johnnie-walker-gold-label-reserve.what_makes_it_different": "วอล์กเกอร์สายน้ำผึ้ง สร้างบนมอลต์ไคลน์ลิช ไม่ระบุอายุ และเป็นขวดที่หวานที่สุดในตระกูลก่อนถึงบลู มีขายทั้งบนชั้นและในดิวตี้ฟรีไทย",
+   "b.johnnie-walker-gold-label-reserve.tasting.nose": "รังผึ้ง มี้ด วานิลลา และผลไม้ขี้ผึ้งอ่อน ๆ",
+   "b.johnnie-walker-gold-label-reserve.tasting.palate": "น้ำผึ้งนุ่ม ทอฟฟี่ แอปเปิลอบ และเครื่องเทศอ่อน",
+   "b.johnnie-walker-gold-label-reserve.tasting.finish": "กลาง ๆ หวาน และมีควันจาง",
+   "b.johnnie-walker-gold-label-reserve.tasting.overall": "หวาน กลม และดื่มง่าย เป็นวอล์กเกอร์สำหรับแขกที่ไม่เอาเบล็กเพราะควัน",
+   "b.johnnie-walker-gold-label-reserve.bartender_use.role": "เดอลักซ์สายหวาน",
+   "b.johnnie-walker-gold-label-reserve.bartender_use.thai_bar_note": "วางอยู่ระหว่างแบล็กกับบลูบนชั้นไทยและในดิวตี้ฟรี ใช้เป็นตัวอัปเมื่อแขกอยากได้อะไรที่ดีกว่าแบล็กแต่ไม่ถึงราคาบลู",
+   "b.johnnie-walker-gold-label-reserve.thai_availability.note": "มีบนชั้นไทยและดิวตี้ฟรี thebottlesbkk ประมาณ 2,195 บาท TOPS 1,999 บาท",
+   "b.johnnie-walker-gold-label-reserve.selection_guide.bar_value": "เดอลักซ์สายหวานหนึ่งขวด ประมาณ 4-6 แก้ว",
+   "b.johnnie-walker-swing.name_th": "จอห์นนี่ วอล์กเกอร์ สวิง",
+   "b.johnnie-walker-swing.style_family": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "b.johnnie-walker-swing.what_makes_it_different": "ขายครั้งแรกปี 1932 ในขวดที่ก้นกลิ้งได้เพื่อไม่ให้ไถลบนโต๊ะบนเรือ เป็นเบลนด์ที่เอนไปทางสเปย์ไซด์จากวิสกี้กว่า 35 ตัว และเป็นขวดประจำดิวตี้ฟรีไทย",
+   "b.johnnie-walker-swing.tasting.nose": "บิสกิต คาราเมล และกลิ่นดอกไม้",
+   "b.johnnie-walker-swing.tasting.palate": "คาราเมลนุ่ม มอลต์ ส้มนิด ๆ และเครื่องเทศ",
+   "b.johnnie-walker-swing.tasting.finish": "กลาง ๆ หวานอ่อน",
+   "b.johnnie-walker-swing.tasting.overall": "นุ่มและนำด้วยคาราเมล เบลนด์เรียบ ๆ ในขวดที่แขกจำได้",
+   "b.johnnie-walker-swing.bartender_use.role": "เบลนด์ของขวัญและดิวตี้ฟรี",
+   "b.johnnie-walker-swing.bartender_use.thai_bar_note": "เป็นขวดของขวัญและดิวตี้ฟรีที่คนไทยรู้จัก แขกจำรูปขวดได้ก่อนอ่านฉลาก",
+   "b.johnnie-walker-swing.thai_availability.note": "มีในดิวตี้ฟรีและร้านไทย sabaidutyfree ประมาณ 1,600 บาท",
+   "b.johnnie-walker-swing.selection_guide.bar_value": "ขวดของขวัญหนึ่งขวด วางให้เห็นรูปทรง",
+   "b.chivas-regal-extra-13.name_th": "ชีวาส รีกัล เอกซ์ตร้า 13 ปี",
+   "b.chivas-regal-extra-13.style_family": "เบลนด์สก็อตช์ (เชอร์รี)",
+   "b.chivas-regal-extra-13.what_makes_it_different": "ชีวาส 13 ปีที่ผ่านถังเชอร์รีโอโลโรโซ หวานและเผ็ดกว่า 12 ปี และมีขายทั่วไปในไทยระหว่างรุ่น 12 กับ 18",
+   "b.chivas-regal-extra-13.tasting.nose": "ลูกเกด เปลือกส้ม อบเชย และวานิลลา",
+   "b.chivas-regal-extra-13.tasting.palate": "ผลไม้แห้ง ทอฟฟี่ กานพลู และแกนมอลต์นุ่ม",
+   "b.chivas-regal-extra-13.tasting.finish": "กลาง ๆ อุ่นและเผ็ด",
+   "b.chivas-regal-extra-13.tasting.overall": "หวานและเผ็ดกว่า 12 ปี เป็นชีวาสสำหรับแขกที่อยากได้เชอร์รีเพิ่ม",
+   "b.chivas-regal-extra-13.bartender_use.role": "เบลนด์เชอร์รีสำหรับแขกที่ชอบหวานและเผ็ด",
+   "b.chivas-regal-extra-13.bartender_use.thai_bar_note": "มีบนชั้นไทยราว 1,600-1,680 บาท เป็นตัวอัปจากรุ่น 12 ที่ขายง่าย",
+   "b.chivas-regal-extra-13.thai_availability.note": "มีบนชั้นไทย drinksthailand ประมาณ 1,600 บาท TOPS 1,679 บาท",
+   "b.chivas-regal-extra-13.selection_guide.bar_value": "เบลนด์เชอร์รีหนึ่งขวดระหว่าง 12 กับ 18 ประมาณ 4-6 แก้ว",
+   "b.royal-salute-21.name_th": "รอยัล ซาลูต 21 ปี",
+   "b.royal-salute-21.style_family": "เบลนด์สก็อตช์ (หรู)",
+   "b.royal-salute-21.what_makes_it_different": "สร้างปี 1953 เพื่อฉลองบรมราชาภิเษกควีนเอลิซาเบธที่สอง และตั้งชื่อตามการยิงสลุต 21 นัด เป็นเบลนด์อายุ 21 ปีในขวดพอร์ซเลน และเป็นขวดของขวัญที่แขกไทยเรียกชื่อ",
+   "b.royal-salute-21.tasting.nose": "ผลไม้แห้งเข้ม ส้มมาร์มาเลด น้ำผึ้ง และควันอ่อน",
+   "b.royal-salute-21.tasting.palate": "เต็มและกลม เค้กผลไม้ ทอฟฟี่ วอลนัต และเครื่องเทศอ่อน",
+   "b.royal-salute-21.tasting.finish": "ยาว หวานและเผ็ด",
+   "b.royal-salute-21.tasting.overall": "เข้ม เชอร์รี และเป็นพิธีการ เบลนด์ที่ทำมาเพื่อให้และเพื่อจิบ",
+   "b.royal-salute-21.bartender_use.role": "เบลนด์สำหรับฉลองและของขวัญ",
+   "b.royal-salute-21.bartender_use.thai_bar_note": "เป็นชื่อที่แขกไทยรู้จักเรื่องของขวัญและการฉลอง ควรมีขวดวางให้เห็นสำหรับโต๊ะที่อยากใช้เงิน",
+   "b.royal-salute-21.thai_availability.note": "มีขายผ่านคิงเพาเวอร์ดิวตี้ฟรีและร้านพรีเมียมในไทย",
+   "b.royal-salute-21.selection_guide.bar_value": "เบลนด์หรูสำหรับของขวัญและการฉลอง 2-4 แก้ว",
+   "b.ballantines-17.name_th": "บาลแลนไทน์ 17 ปี",
+   "b.ballantines-17.style_family": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "b.ballantines-17.what_makes_it_different": "รุ่น 17 ปีในตระกูลบาลแลนไทน์ หวานน้ำผึ้ง เป็นมอลต์ และลึกกว่าฟิเนสต์มาก เป็นขวดอัปที่คนไทยรู้จัก",
+   "b.ballantines-17.tasting.nose": "น้ำผึ้ง วานิลลา แอปเปิล และโอ๊กอ่อน",
+   "b.ballantines-17.tasting.palate": "มอลต์กลม น้ำผึ้ง แพร์ และเครื่องเทศอ่อน",
+   "b.ballantines-17.tasting.finish": "กลาง ๆ สะอาดและหวานอ่อน",
+   "b.ballantines-17.tasting.overall": "หวานน้ำผึ้งและกลม เดอลักซ์ที่ทำตัวเหมือนสเปย์ไซด์ดี ๆ",
+   "b.ballantines-17.bartender_use.role": "เดอลักซ์คุ้มราคา",
+   "b.ballantines-17.bartender_use.thai_bar_note": "มีบนชั้นไทยราว 2,150 บาท เป็นการอัปจากฟิเนสต์แบบเงียบ ๆ",
+   "b.ballantines-17.thai_availability.note": "ร้านไทย เช่น dutyfreems ประมาณ 2,150 บาท",
+   "b.ballantines-17.selection_guide.bar_value": "เดอลักซ์เหนือฟิเนสต์หนึ่งขวด 4 แก้ว",
+   "b.cutty-sark.name_th": "คัตตี้ ซาร์ก",
+   "b.cutty-sark.style_family": "เบลนด์สก็อตช์ (เบา)",
+   "b.cutty-sark.what_makes_it_different": "เบลนด์สีอ่อนรสเบา สร้างปี 1923 เพื่อตลาดอเมริกัน ตั้งชื่อตามเรือสำเภาชา เบาและหญ้าสดกว่าเบลนด์ทั่วไป และยังเป็นขวดราคาถูกบนชั้นไทย",
+   "b.cutty-sark.tasting.nose": "หญ้า ซิตรัส และวานิลลานิด ๆ",
+   "b.cutty-sark.tasting.palate": "มอลต์เบา มะนาว น้ำผึ้ง และพริกไทยอ่อน",
+   "b.cutty-sark.tasting.finish": "สั้นและสะอาด",
+   "b.cutty-sark.tasting.overall": "เบาและสะอาด เป็นเบลนด์ผสมที่เข้ากับโซดาหรือมะนาวที่สุด",
+   "b.cutty-sark.bartender_use.role": "เบลนด์เบาราคาถูก",
+   "b.cutty-sark.bartender_use.thai_bar_note": "ราว 850 บาทบนชั้นไทย เป็นขวดรินเมื่อแขกอยากได้สก็อตช์เบา ๆ",
+   "b.cutty-sark.thai_availability.note": "ร้านไทย เช่น dutyfreems ประมาณ 850 บาท",
+   "b.cutty-sark.selection_guide.bar_value": "เบลนด์เบาขวดริน ประมาณ 6 แก้ว"
+  }
+ }
+}
