@@ -307,8 +307,8 @@
    "name_en": "Cîroc Vodka",
    "abv": "40%",
    "country": "ฝรั่งเศส",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grape",
+   "style_family": "วอดก้าองุ่น",
    "base_material": "องุ่น Ugni Blanc",
    "intensity_scores": {
     "scale": "0-5",
@@ -397,8 +397,8 @@
    "name_en": "Luksusowa Red Label",
    "abv": "40%",
    "country": "โปแลนด์",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
    "base_material": "มันฝรั่งจากชายฝั่งบอลติก",
    "intensity_scores": {
     "scale": "0-5",
@@ -427,8 +427,8 @@
    "name_en": "Żubrówka Bison Grass",
    "abv": "37.5%",
    "country": "โปแลนด์",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าแต่งกลิ่น",
    "base_material": "ไรย์และหญ้าไบซัน (bison grass)",
    "intensity_scores": {
     "scale": "0-5",
@@ -487,8 +487,8 @@
    "name_en": "Chase English Potato Vodka",
    "abv": "40%",
    "country": "สหราชอาณาจักร",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
    "base_material": "มันฝรั่งจากฟาร์มครอบครัว",
    "intensity_scores": {
     "scale": "0-5",
@@ -517,8 +517,8 @@
    "name_en": "Black Cow Vodka",
    "abv": "40%",
    "country": "สหราชอาณาจักร",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "whey",
+   "style_family": "เวย์ (นม)",
    "base_material": "นมวัว (เวย์นม)",
    "intensity_scores": {
     "scale": "0-5",
@@ -607,8 +607,8 @@
    "name_en": "Boyd & Blair Potato Vodka",
    "abv": "40%",
    "country": "สหรัฐอเมริกา",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
    "base_material": "มันฝรั่งออร์แกนิก",
    "intensity_scores": {
     "scale": "0-5",
@@ -718,7 +718,8 @@
     "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1032/three-olives-vodka",
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
-   }
+   },
+   "base_detail": "ข้าวสาลีฤดูหนาวอังกฤษ (ข้อมูลชุดก่อนระบุว่าไม่เปิดเผยวัตถุดิบ; ใช้ข้อมูลใหม่นี้)"
   },
   {
    "id": "purity",
@@ -847,8 +848,8 @@
    "name_en": "Chopin Potato Vodka",
    "abv": "40%",
    "country": "โปแลนด์",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
    "base_material": "มันฝรั่ง Stobrawa",
    "intensity_scores": {
     "scale": "0-5",
@@ -877,8 +878,8 @@
    "name_en": "Ultimat Vodka",
    "abv": "40%",
    "country": "โปแลนด์",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
    "base_material": "มันฝรั่ง 70% ข้าวสาลี 15% ไรย์ 15%",
    "intensity_scores": {
     "scale": "0-5",
@@ -907,8 +908,8 @@
    "name_en": "Ketel One Citroen",
    "abv": "40%",
    "country": "เนเธอร์แลนด์",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าแต่งกลิ่น",
    "base_material": "ข้าวสาลีและเลมอน",
    "intensity_scores": {
     "scale": "0-5",
@@ -988,7 +989,15 @@
     "source_page": "https://www.newamsterdamvodka.com/new-amsterdam-original/",
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
-   }
+   },
+   "base_detail": "ธัญพืชจากอเมริกา (ผู้ผลิตระบุว่า select grains จาก Midwest; ไม่ระบุชนิดธัญพืช)",
+   "sources": [
+    {
+     "url": "https://www.newamsterdamvodka.com/new-amsterdam-original/",
+     "publisher": "newamsterdamvodka.com",
+     "supports": "ผู้ผลิตระบุว่ากลั่นจากธัญพืชอเมริกัน ไม่ระบุชนิด"
+    }
+   ]
   },
   {
    "id": "smirnoff-black",
@@ -1027,8 +1036,8 @@
    "name_en": "Van Gogh Vodka",
    "abv": "35%",
    "country": "เนเธอร์แลนด์",
-   "style_key": "grain",
-   "style_family": "วอดก้าธัญพืช",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าแต่งกลิ่น",
    "base_material": "ไม่ระบุบนแหล่งอ้างอิง",
    "intensity_scores": {
     "scale": "0-5",
