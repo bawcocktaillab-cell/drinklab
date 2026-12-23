@@ -1,0 +1,338 @@
+{
+ "meta": {
+  "category": "mezcal",
+  "language": "th",
+  "count": 7,
+  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "mezcal-margarita": {
+   "id": "mezcal-margarita",
+   "name_th": "เมซแคล มาร์การิตา",
+   "name_en": "Mezcal Margarita",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของบาร์ยุคใหม่",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 45
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "triple sec",
+     "ml": 20
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe หรือ rocks",
+   "ice": "ไม่ใส่หรือน้ำแข็ง",
+   "garnish": "เกลือที่ขอบแก้ว",
+   "notes_th": "ลดเมซแคลเหลือ 45 มล. จาก 50 มล. ในสูตรมาตรฐาน เพราะควันกลบเลมอน",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "illegal-joven"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "อิลีกัล โคเบน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "mezcal-negroni": {
+   "id": "mezcal-negroni",
+   "name_th": "เมซแคล เนโกรนิ",
+   "name_en": "Mezcal Negroni",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของบาร์ยุคใหม่",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 30
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "campari",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "ใช้เมซแคล 30 มล. แทนจินทั้งจำนวน แล้วลดคampari เหลือ 25 มล. ถ้าควันหนัก",
+   "needs_bottles": [
+    "del-maguey-chichicapa",
+    "banhez-ensamble"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ ชิชิกาปา",
+    "บานเฮซ เอนซัมเบล"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "oaxaca-old-fashioned": {
+   "id": "oaxaca-old-fashioned",
+   "name_th": "โออาฮากา โอลด์แฟชั่น",
+   "name_en": "Oaxaca Old Fashioned",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "2007",
+   "creator": "Phil Ward (Death & Co, New York)",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 15
+    },
+    {
+     "item_th": "เตกีลา añejo",
+     "item_en": "anejo tequila",
+     "ml": 45
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "เมซแคล 15 มล. ต่อเตกีลา 45 มล. — ถ้าเพิ่มเมซแคลเป็น 30 มล. ต้องลดน้ำเชื่อมเหลือ 2.5 มล.",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "del-maguey-san-luis"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "เดล มาเกย์ ซาน ลุยส์ เดล ริโอ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "mezcal-mule": {
+   "id": "mezcal-mule",
+   "name_th": "เมซแคล มูล",
+   "name_en": "Mezcal Mule",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 45
+    },
+    {
+     "item_th": "จินเจอร์เบียร์",
+     "item_en": "ginger beer",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Mug",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "45 มล.; ใช้เมซแคลควันเบาเพื่อไม่ให้ขิงหาย",
+   "needs_bottles": [
+    "illegal-joven",
+    "mezcal-400-espadin"
+   ],
+   "needs_bottles_th": [
+    "อิลีกัล โคเบน",
+    "โฟร์ฮันเดรด เอสปาดิน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "naked-and-famous": {
+   "id": "naked-and-famous",
+   "name_th": "เนเกด แอนด์ เฟมัส",
+   "name_en": "Naked and Famous",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "2007",
+   "creator": "Joaquín Simó (Death & Co, New York)",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 22.5
+    },
+    {
+     "item_th": "อเปโรล",
+     "item_en": "aperol",
+     "ml": 22.5
+    },
+    {
+     "item_th": "เชอรีเยลโล",
+     "item_en": "yellow chartreuse",
+     "ml": 22.5
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 22.5
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "สัดส่วนเท่ากัน 22.5 มล. ทุกตัว; ถ้าเมซแคลควันหนักให้ลดเหลือ 20 มล.",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "illegal-joven"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "อิลีกัล โคเบน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "mezcal-paloma": {
+   "id": "mezcal-paloma",
+   "name_th": "เมซแคล ปาโลมา",
+   "name_en": "Mezcal Paloma",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 40
+    },
+    {
+     "item_th": "เกรปฟรุตโซดา",
+     "item_en": "grapefruit soda",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เกรปฟรุต",
+   "notes_th": "40 มล.; ลดจาก 50 มล. เพราะควันรวมกับเกรปฟรุตแล้วหนัก",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "ve-verde-espadin"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "เบร์เด โมเมนโต เอสปาดิน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "toreador": {
+   "id": "toreador",
+   "name_th": "โตเรอาดอร์",
+   "name_en": "Toreador",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930s",
+   "creator": "ไม่ทราบผู้สร้าง (ปรากฏในตำราสมัยนั้น)",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 45
+    },
+    {
+     "item_th": "โกโก้ขาว",
+     "item_en": "white cacao liqueur",
+     "ml": 20
+    },
+    {
+     "item_th": "ครีม",
+     "item_en": "cream",
+     "ml": 20
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "ผงโกโก้",
+   "notes_th": "สูตรคลาสสิกใช้เตกีลา; ใช้เมซแคลโควเบน 30 มล. แทนครึ่งหนึ่งของเตกีลาเพื่อเพิ่มควัน",
+   "needs_bottles": [
+    "del-maguey-vida"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  }
+ }
+}
