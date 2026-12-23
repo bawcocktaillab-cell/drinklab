@@ -700,8 +700,13 @@ function catSpec(b) {
       [g2('เมือง', 'Town'), b.town],
     ].filter(([, v]) => v != null && String(v).trim() !== '');
     const note = b.nom_note ? `<div class="bar-note" style="margin-top:6px">${esc(b.nom_note)}</div>` : '';
+    /* Never let an unconfirmed NOM read as a settled fact: it carries a chip right on the row. */
+    const cf = b.confidence || {};
+    const badge = (state) => (state && state !== 'verified')
+      ? ` <span class="chip warn">${esc(g2(state === 'none' ? 'ไม่มีข้อมูล' : 'ยังไม่ยืนยัน', state === 'none' ? 'no data' : 'unverified'))}</span>`
+      : '';
     if (rows.length) return `<div class="subsec-label">${esc(g2('สเปกขวดนี้', 'This bottle in numbers'))}</div>`
-      + rows.map(([k, v]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(v))}</div></div>`).join('') + note;
+      + rows.map(([k, v]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(v))}${k === 'NOM' ? badge(cf.nom) : ''}</div></div>`).join('') + note;
   }
   const sp = b.whisky_spec || b.whiskey_spec || null;
   if (!sp && (b.polishing_ratio || b.specs || b.brewery)) {
