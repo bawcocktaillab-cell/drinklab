@@ -1,0 +1,984 @@
+{
+ "brands": [
+  {
+   "id": "absolut",
+   "name": "Absolut Vodka",
+   "name_th": "แอบโซลูต",
+   "abv": "40%",
+   "country": "สวีเดน",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/630/absolut-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "absolut-elyx",
+   "name": "Absolut Elyx",
+   "name_th": "แอบโซลูต อีลิกซ์",
+   "abv": "40%",
+   "country": "สวีเดน",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2638/elyx-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "smirnoff-red",
+   "name": "Smirnoff Red No. 21",
+   "name_th": "สมิร์นอฟ เรด",
+   "abv": "37.5%",
+   "country": "สหราชอาณาจักร/หลายแหล่งผลิต",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1128/smirnoff-red",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "russian-standard",
+   "name": "Russian Standard Original",
+   "name_th": "รัสเซียน สแตนดาร์ด",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "country": "รัสเซีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/933/russian-standard-original",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "stoli",
+   "name": "Stolichnaya Vodka",
+   "name_th": "สโตลิชนายา",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "country": "ลัตเวีย (เดิมรัสเซีย)",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1132/stolichnaya-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "ketel-one",
+   "name": "Ketel One Vodka",
+   "name_th": "เคเทล วัน",
+   "abv": "40%",
+   "country": "เนเธอร์แลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/278/ketel-one-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "belvedere",
+   "name": "Belvedere Vodka",
+   "name_th": "เบลเวเดียร์",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1135/belvedere-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "grey-goose",
+   "name": "Grey Goose Vodka",
+   "name_th": "เกรย์ กูส",
+   "abv": "40%",
+   "country": "ฝรั่งเศส",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/68/grey-goose-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "42below",
+   "name": "42 Below Vodka",
+   "name_th": "โฟร์ตี้ทู บีโลว์",
+   "abv": "40%",
+   "country": "นิวซีแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1136/42-below-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "titos",
+   "name": "Tito's Handmade Vodka",
+   "name_th": "ทีโทส",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1907/titos-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "ciroc",
+   "name": "Cîroc Vodka",
+   "name_th": "ซีร็อค",
+   "abv": "40%",
+   "country": "ฝรั่งเศส",
+   "style_key": "grape",
+   "style_family": "วอดก้าองุ่น",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/276/ciroc-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "wyborowa",
+   "name": "Wyborowa Vodka",
+   "name_th": "วีโบโรวา",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1131/wyborowa-blue-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "sobieski",
+   "name": "Sobieski Vodka",
+   "name_th": "โซเบียสกี",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/349/sobieski-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "luksusowa",
+   "name": "Luksusowa Red Label",
+   "name_th": "ลุกซูโซวา",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2453/luksusowa-red-label",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "zubrowka",
+   "name": "Żubrówka Bison Grass",
+   "name_th": "ชูบรุฟกา",
+   "abv": "37.5%",
+   "country": "โปแลนด์",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าแต่งกลิ่น",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/348/zubrowka-bison-grass-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "beluga",
+   "name": "Beluga Noble Russian Vodka",
+   "name_th": "เบลูกา โนเบิล",
+   "abv": "40%",
+   "country": "รัสเซีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1333/beluga-noble-russian-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "chase",
+   "name": "Chase English Potato Vodka",
+   "name_th": "เชส อิงลิช โพเทโท",
+   "abv": "40%",
+   "country": "สหราชอาณาจักร",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/43/chase-english-potato-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "black-cow",
+   "name": "Black Cow Vodka",
+   "name_th": "แบล็ก คาว",
+   "abv": "40%",
+   "country": "สหราชอาณาจักร",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/3503/black-cow-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "crystal-head",
+   "name": "Crystal Head Vodka",
+   "name_th": "คริสตัล เฮด",
+   "abv": "40%",
+   "country": "แคนาดา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/926/crystal-head-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "hangar1",
+   "name": "Hangar One Straight",
+   "name_th": "แฮงก์การ์ วัน",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1156/hangar-one-straight",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "boyd-blair",
+   "name": "Boyd & Blair Potato Vodka",
+   "name_th": "บอยด์ แอนด์ แบลร์",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2867/boyd-and-blair-potato-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "snow-queen",
+   "name": "Snow Queen Vodka",
+   "name_th": "สโนว์ ควีน",
+   "abv": "40%",
+   "country": "คาซัคสถาน/สหภาพยุโรป",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1152/snow-queen",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "skyy",
+   "name": "Skyy Vodka",
+   "name_th": "สกาย",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/808/skyy-vodka-italy",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "three-olives",
+   "name": "Three Olives Vodka",
+   "name_th": "ธรี โอลีฟส์",
+   "abv": "40%",
+   "country": "สหราชอาณาจักร",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1032/three-olives-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "purity",
+   "name": "Purity Vodka",
+   "name_th": "พิวริตี้",
+   "abv": "40%",
+   "country": "สวีเดน",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/692/purity-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "haku",
+   "name": "Haku Vodka",
+   "name_th": "ฮาคุ",
+   "abv": "40%",
+   "country": "ญี่ปุ่น",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/6772/haku-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "nikka-coffey-vodka",
+   "name": "Nikka Coffey Vodka",
+   "name_th": "นิกกะ คอฟฟี่ วอดก้า",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "country": "ญี่ปุ่น",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.nikkawhisky.eu/nikka/nikka-coffey-vodka/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "reyka",
+   "name": "Reyka Vodka",
+   "name_th": "เรย์กา",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "country": "ไอซ์แลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2276/reyka-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "chopin",
+   "name": "Chopin Potato Vodka",
+   "name_th": "โชแปง โพเทโท",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1749/chopin-potato-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "ultimat",
+   "name": "Ultimat Vodka",
+   "name_th": "อัลติเมต",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1011/ultimat-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "ketel-one-citroen",
+   "name": "Ketel One Citroen",
+   "name_th": "เคเทล วัน ซีทรอน",
+   "abv": "40%",
+   "country": "เนเธอร์แลนด์",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าแต่งกลิ่น",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1181/ketel-one-citroen-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "stoli-elit",
+   "name": "Stolichnaya Elit",
+   "name_th": "สโตลิ เอลิท",
+   "abv": "40%",
+   "country": "ลัตเวีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1142/stolichnaya-elit",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "new-amsterdam",
+   "name": "New Amsterdam Vodka",
+   "name_th": "นิว อัมสเตอร์ดัม",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.newamsterdamvodka.com/new-amsterdam-original/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "smirnoff-black",
+   "name": "Smirnoff Black No. 55",
+   "name_th": "สมิร์นอฟ แบล็ก",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "country": "สหราชอาณาจักร (สกอตแลนด์)",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1129/smirnoff-black-label-no-55",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "van-gogh",
+   "name": "Van Gogh Vodka",
+   "name_th": "แวน โกก์",
+   "abv": "35%",
+   "country": "เนเธอร์แลนด์",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าแต่งกลิ่น",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/8242/van-gogh-double-espresso-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  }
+ ]
+}
