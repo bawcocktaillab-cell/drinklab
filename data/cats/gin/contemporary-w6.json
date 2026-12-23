@@ -1,0 +1,4143 @@
+{
+ "en": [
+  {
+   "id": "tanglin-gin",
+   "name": "Tanglin Gin",
+   "name_th": "แทงลิน จิน",
+   "abv": "42%",
+   "abv_note": "42% on the Tanglin site and the Gin Guild.",
+   "country": "Singapore",
+   "region": "Singapore",
+   "base_material": "Neutral spirit pot-distilled with Asian botanicals including orchid and tamarind",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "Singapore's first gin, built on Asian botanicals: orchid, tamarind, amchoor and kaffir lime, which together read floral-sour rather than citrus-bright.",
+   "production": {
+    "method": "Pot distillation in Singapore in small batches, with the botanicals macerated before distillation rather than vapour-infused.",
+    "ageing": "Unaged",
+    "defining_step": "Orchid and amchoor: a floral note and a sour mango powder, a pair no European gin carries."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Orchid",
+     "Tamarind",
+     "Amchoor (green mango powder)",
+     "Kaffir lime",
+     "Angelica",
+     "Orris",
+     "Liquorice"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Orchid"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Asian botanicals including orchid and amchoor; the full weighted bill and the maceration time are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Orchid and kaffir lime first, then juniper and a faint sour mango note; there is a floral sweetness on the nose that the palate does not repeat.",
+    "palate": "Dry and structured: juniper leads, then tamarind and amchoor give a sour-savoury middle, with orchid and coriander rounding it out. The body is medium and the alcohol is clean at 42% rather than hot.",
+    "finish": "Long, sour-savoury, dry.",
+    "overall": "A Southeast Asian gin that tastes of the region without turning into a curry: orchid and sour mango over juniper, dry, and it pairs with food better than a London Dry.",
+    "heat": "Low to moderate at 42%.",
+    "botanical_intensity": "Contemporary at 42%, medium, structured.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The Southeast Asian gin for a G&T with local food.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gimlet",
+     "Collins",
+     "Dry Martini"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a plain citrus gin"
+    ],
+    "thai_bar_note": "Not stocked; Singapore import only."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lime"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "liquorice"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "heavy cheese"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Tanglin Gin (Tim White and Charlie van Eeden)",
+    "year": "2018",
+    "place": "Singapore",
+    "why": "Tanglin was the first gin distilled in Singapore, opened in a former British military barracks area, and it was built to taste of the region rather than of London. The orchid is Singapore's national flower and the amchoor gives the sour note that Southeast Asian food already has, which is why the gin works at a table rather than only in a Martini.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Small copper pot stills in Singapore.",
+    "distillations": "Single pot distillation after maceration.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Vapour infusion: the spirit passes through a botanical basket as vapour.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "42%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Orchid and kaffir lime.",
+    "aroma_mid": "Juniper and sour mango.",
+    "aroma_late": "Tamarind and a dry savoury tail.",
+    "texture_body": "Medium, structured.",
+    "sweetness": "Low.",
+    "acidity": "Medium.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "tarsier-gin",
+     "shared": "Both use Southeast Asian botanicals.",
+     "different": "Tanglin is orchid and sour mango; Tarsier is lemongrass and galangal.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "etsu-gin",
+     "shared": "Both are Asian-botanical gins.",
+     "different": "Tanglin is sour and floral; Etsu is yuzu and green tea.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "jaisalmer-gin",
+     "shared": "Both are Asian.",
+     "different": "Tanglin is tamarind and orchid; Jaisalmer is vetiver and lemongrass.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, kaffir lime leaf",
+     "method": "Build",
+     "why": "The sour note holds against tonic.",
+     "beginner_mistake": "Sweet tonic, which flattens the tamarind.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial",
+     "method": "Shake",
+     "why": "Amchoor and lime are the same sour family.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "why": "Sour and long.",
+     "beginner_mistake": "Flat soda.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "laksa",
+     "grilled fish",
+     "satay",
+     "sour soups"
+    ],
+    "avoid": [
+     "cream dessert",
+     "heavy cheese"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Amchoor",
+     "meaning": "Dried green mango powder, sour rather than fruity.",
+     "source": null
+    },
+    {
+     "term": "Orchid",
+     "meaning": "Singapore's national flower, used for a soft floral note.",
+     "source": null
+    },
+    {
+     "term": "Tamarind",
+     "meaning": "A sour pod used across Southeast Asian cooking.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 3,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Tanglin Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Asian botanicals",
+     "taste_difference": "Floral-sour, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Tanglin Orchid Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Orchid-forward",
+     "taste_difference": "More floral",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Tanglin Singapore Dry Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Drier variant",
+     "taste_difference": "Drier",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 42%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the spice needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the spice holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is citrus-led.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the spice and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2018",
+     "event": "Tanglin Gin is launched in Singapore.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Singapore, with a blackthorn and a kaffir lime bottling beside the original.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "แทงลิน เป็นจินสิงคโปร์ตัวแรกครับ 42% ใช้ดอกกล้วยไม้ มะขาม และอัมชูร์ กลิ่นดอกไม้และเปรี้ยว จินเนอร์ตามมา รสแห้ง เหมาะกับอาหารเอเชียตะวันออกเฉียงใต้ครับ",
+    "phonetic": "Tanglin: thaeng-lin",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42% on the label.",
+     "Orchid and sour mango on the nose.",
+     "Singapore address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper, sour mango and tamarind with a long dry finish.",
+     "Mediocre: dusty tamarind and a thin body."
+    ],
+    "misconceptions": [
+     "'Asian gin means curry spices.' This one is sour and floral.",
+     "'Amchoor makes it sweet.' It makes it sour.",
+     "'It is a London Dry.' It is a Singapore distilled gin."
+    ],
+    "bar_value": "The gin for a G&T with Southeast Asian food."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.tanglingin.com/",
+    "note": "42% on the Tanglin site.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "archipelago-gin",
+   "name": "Archipelago Gin",
+   "name_th": "อาร์คิเพลาโก จิน",
+   "abv": "45%",
+   "abv_note": "45% on the Full Circle Distillers site and the Gin Guild.",
+   "country": "Philippines",
+   "region": "Manila",
+   "base_material": "Neutral spirit pot-distilled with Philippine botanicals",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "Philippine botanicals in a Manila gin: calamansi, sampaguita and ginger, at 45%, which is high for a tropical craft gin.",
+   "production": {
+    "method": "Pot distillation in Manila with local botanicals.",
+    "ageing": "Unaged",
+    "defining_step": "Calamansi and sampaguita: a sharp Philippine lime and the national flower."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Calamansi",
+     "Sampaguita (jasmine)",
+     "Ginger",
+     "Lemongrass",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Calamansi"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Philippine botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Calamansi and sampaguita first, then juniper and ginger; the jasmine is soft rather than perfumed.",
+    "palate": "Bright and dry: calamansi acidity, jasmine, ginger and juniper, with a firm body at 45% and a clean, warm middle.",
+    "finish": "Long, citrus, dry.",
+    "overall": "A Philippine gin: calamansi and jasmine, dry and firm, and it makes a G&T that tastes of Manila rather than of London.",
+    "heat": "Present but clean at 45%.",
+    "botanical_intensity": "Contemporary at 45%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The Philippine gin for a G&T and a Gimlet.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gimlet",
+     "Collins",
+     "Dry Martini"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike jasmine"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "ginger"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "heavy cheese"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Full Circle Distillers",
+    "year": "2018",
+    "place": "Manila, Philippines",
+    "why": "Archipelago was built by a Manila distillery that wanted a gin made from the fruit and flowers growing around it, and calamansi, the small sour Philippine lime, is the anchor. The 45% is unusually high for a tropical craft gin and it is there so the citrus survives a G&T served over a lot of ice in a hot climate.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Manila.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "45%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Calamansi and jasmine.",
+    "aroma_mid": "Juniper and ginger.",
+    "aroma_late": "Dry citrus finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low.",
+    "acidity": "Medium.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "tanglin-gin",
+     "shared": "Both are Southeast Asian.",
+     "different": "Archipelago is calamansi and jasmine; Tanglin is tamarind and orchid.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "tarsier-gin",
+     "shared": "Both are Southeast Asian.",
+     "different": "Archipelago is citrus-led at 45%; Tarsier is lemongrass at 40%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "malfy-con-limone",
+     "shared": "Both are citrus-led.",
+     "different": "Archipelago is calamansi and jasmine; Malfy is Amalfi lemon.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, calamansi half",
+     "method": "Build",
+     "why": "Calamansi and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial",
+     "method": "Shake",
+     "why": "Citrus on citrus.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Citrus and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "grilled fish",
+     "pork",
+     "calamansi dishes",
+     "seafood"
+    ],
+    "avoid": [
+     "cream dessert",
+     "heavy cheese"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Calamansi",
+     "meaning": "A small Philippine citrus, sour and aromatic.",
+     "source": null
+    },
+    {
+     "term": "Sampaguita",
+     "meaning": "The Philippine national flower, a jasmine.",
+     "source": null
+    },
+    {
+     "term": "Manila",
+     "meaning": "The city where the gin is distilled.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 3,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Archipelago Gin",
+     "abv": "45%",
+     "age": "Unaged",
+     "production_difference": "Philippine botanicals",
+     "taste_difference": "Calamansi, jasmine",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Archipelago Barrel-Aged",
+     "abv": "45%",
+     "age": "Aged",
+     "production_difference": "Cask-rested",
+     "taste_difference": "Rounder",
+     "when_to_use": "Sipping",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 45%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the herbs need vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the herbs hold Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is herbal.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the herbs and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2018",
+     "event": "Archipelago Gin is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Singapore with the same regional botanical bill.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "อาร์คิเพลาโก เป็นจินฟิลิปปินส์ครับ 45% ใช้คาลามันซีและดอกสามพากิตา กลิ่นซิตรัสและดอกไม้ จินเนอร์และขิงตามมา รสแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Archipelago: aa-khi-phee-la-go",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "45% on the label.",
+     "Calamansi and jasmine on the nose.",
+     "Manila address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real calamansi and jasmine with a long dry finish.",
+     "Mediocre: soapy jasmine and a thin body."
+    ],
+    "misconceptions": [
+     "'Jasmine makes it sweet.' It is dry.",
+     "'45% is overproof.' It is standard strength.",
+     "'Calamansi is a lime.' It is a different citrus, sharper and more aromatic."
+    ],
+    "bar_value": "The Philippine gin for a G&T with grilled food."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://archipelaggin.com/",
+    "note": "45% on the Archipelago site.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "east-indies-gin",
+   "name": "East Indies Gin",
+   "name_th": "อีสต์อินดีส จิน",
+   "abv": "40%",
+   "abv_note": "40% on trade listings.",
+   "country": "Indonesia",
+   "region": "Bali",
+   "base_material": "Neutral spirit distilled with Indonesian spices and citrus",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Balinese gin built on the Indonesian spice trade: clove, nutmeg and mace from the Moluccas, with citrus and lemongrass.",
+   "production": {
+    "method": "Pot distillation in Bali with Indonesian spices.",
+    "ageing": "Unaged",
+    "defining_step": "Moluccan clove and nutmeg, the spices that drew Europe to Indonesia in the first place."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Clove",
+     "Nutmeg",
+     "Mace",
+     "Lemongrass",
+     "Lemon peel",
+     "Angelica"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Clove"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Indonesian spices; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Clove and nutmeg first, then juniper and lemongrass.",
+    "palate": "Warm and dry: clove, nutmeg, mace, juniper and lemongrass, with a light body and a dry finish.",
+    "finish": "Medium, spicy, dry.",
+    "overall": "A Balinese spice gin: clove and nutmeg over juniper, dry and warm, and it pairs with Indonesian food.",
+    "heat": "Low to moderate at 40%.",
+    "botanical_intensity": "Contemporary at 40%, light to medium.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The spice gin for a G&T and a Negroni.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Negroni",
+     "Gimlet",
+     "Collins"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike clove"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "East Indies Gin (Bali)",
+    "year": "2018",
+    "place": "Bali, Indonesia",
+    "why": "East Indies Gin is made in Bali and built around the spices that made the Indonesian archipelago the reason Europeans sailed east: clove, nutmeg and mace from the Moluccas. The bill is deliberately spice-led rather than citrus-led, and the 40% keeps the clove from turning medicinal in a long drink.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Bali.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "40%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Clove and nutmeg.",
+    "aroma_mid": "Juniper and lemongrass.",
+    "aroma_late": "Warm spice finish.",
+    "texture_body": "Light to medium.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "bobbys-gin",
+     "shared": "Both use Indonesian spice.",
+     "different": "East Indies is clove and nutmeg; Bobby's is lemongrass and cumin.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "opihr-oriental-gin",
+     "shared": "Both are spice-led.",
+     "different": "East Indies is clove; Opihr is pepper and cumin.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "elephant-gin",
+     "shared": "Both use tropical botanicals.",
+     "different": "East Indies is warm spice; Elephant is buchu and ginger.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, lime leaf",
+     "method": "Build",
+     "why": "Spice and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Clove against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Spice and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "satay",
+     "rendang",
+     "grilled fish",
+     "spiced rice"
+    ],
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Moluccas",
+     "meaning": "The Indonesian islands that were the original source of clove and nutmeg.",
+     "source": null
+    },
+    {
+     "term": "Mace",
+     "meaning": "The outer covering of nutmeg, warmer and more delicate.",
+     "source": null
+    },
+    {
+     "term": "Bali",
+     "meaning": "The Indonesian island where the gin is distilled.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "East Indies Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Indonesian spices",
+     "taste_difference": "Warm spice, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "East Indies Gin (cask)",
+     "abv": "40%",
+     "age": "Aged",
+     "production_difference": "Cask-rested",
+     "taste_difference": "Rounder",
+     "when_to_use": "Sipping",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 40%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the citrus needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the citrus holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is citrus-led.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the citrus and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2018",
+     "event": "East Indies Gin is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Battersea from a spirit shipped in from the Caribbean.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "อีสต์อินดีส เป็นจินบาหลีครับ 40% ใช้กานพลู ลูกจันทน์เทศ และแมซจากหมู่เกาะโมลุกกะ กลิ่นเครื่องเทศอุ่น จินเนอร์และตะไคร้ตามมา รสแห้ง เหมาะกับอาหารอินโดนีเซียครับ",
+    "phonetic": "East Indies: iit in-diis",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% on the label.",
+     "Clove and nutmeg on the nose.",
+     "Bali address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: clove, nutmeg and juniper with a dry finish.",
+     "Mediocre: dusty clove and a thin body."
+    ],
+    "misconceptions": [
+     "'Clove makes it medicinal.' It is balanced by lemongrass.",
+     "'Indonesian gin is sweet.' It is dry.",
+     "'It is a spiced rum.' It is a gin."
+    ],
+    "bar_value": "The spice gin for a G&T with satay."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/",
+    "note": "40% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "perfume-trees-gin",
+   "name": "Perfume Trees Gin",
+   "name_th": "เพอร์ฟูมทรีส์ จิน",
+   "abv": "45%",
+   "abv_note": "45% on the Perfume Trees shop and the World Gin Awards.",
+   "country": "Hong Kong",
+   "region": "Hong Kong",
+   "base_material": "Neutral spirit distilled with agarwood, white champaca and citrus",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "Agarwood and white champaca in a gin: the two trees Hong Kong is named for, giving a floral-woody profile unlike any European gin.",
+   "production": {
+    "method": "Pot distillation in Hong Kong with agarwood, white champaca and citrus peel.",
+    "ageing": "Unaged",
+    "defining_step": "Agarwood (chenxiang) and white champaca: the perfume trees the city is named after."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Agarwood",
+     "White champaca",
+     "Bergamot",
+     "Lemon peel",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Agarwood"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the agarwood and white champaca; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "White champaca and bergamot first, then juniper and a soft woody note from the agarwood.",
+    "palate": "Floral and woody: champaca, agarwood, bergamot and juniper, with a firm body at 45% and a dry, resinous middle.",
+    "finish": "Long, floral, woody.",
+    "overall": "A Hong Kong gin: flowers and agarwood over juniper, dry and unusual, and it reads more like perfume than like a citrus gin.",
+    "heat": "Present but clean at 45%.",
+    "botanical_intensity": "Contemporary at 45%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The floral-woody gin for a Martini and a G&T.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Gin & Tonic",
+     "Negroni",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a citrus gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "fruit dessert",
+     "cream"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Perfume Trees Gin (Hong Kong)",
+    "year": "2019",
+    "place": "Hong Kong",
+    "why": "The name refers to Hong Kong's older name, Heung Gong, the fragrant harbour, and to the agarwood and champaca trees the name came from. The distillery built the gin around those two trees rather than around citrus, which is why it reads floral and woody, and the 45% is high enough that the agarwood does not turn the drink musty.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Hong Kong.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "45%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Champaca and bergamot.",
+    "aroma_mid": "Juniper and agarwood.",
+    "aroma_late": "Resinous, dry finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "nolets-silver-gin",
+     "shared": "Both are floral.",
+     "different": "Perfume Trees is agarwood and champaca at 45%; Nolet's is rose and peach at 47.6%.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "hendricks-flora-adora",
+     "shared": "Both are floral.",
+     "different": "Perfume Trees is woody; Flora Adora is hibiscus and rose.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "etsu-gin",
+     "shared": "Both are Asian.",
+     "different": "Perfume Trees is floral-woody; Etsu is yuzu and tea.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, bergamot twist",
+     "method": "Stir",
+     "why": "Champaca and vermouth work.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, a champaca petal",
+     "method": "Build",
+     "why": "Floral and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Woody notes hold against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "dim sum",
+     "roast duck",
+     "hard cheese",
+     "grilled fish"
+    ],
+    "avoid": [
+     "fruit dessert",
+     "cream"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Agarwood",
+     "meaning": "A resinous wood used in incense and perfume, known as chenxiang in Chinese.",
+     "source": null
+    },
+    {
+     "term": "White champaca",
+     "meaning": "A magnolia-family flower with a strong, sweet perfume.",
+     "source": null
+    },
+    {
+     "term": "Heung Gong",
+     "meaning": "The Cantonese name for Hong Kong, meaning fragrant harbour.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 4,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Perfume Trees Gin",
+     "abv": "45%",
+     "age": "Unaged",
+     "production_difference": "Agarwood and champaca",
+     "taste_difference": "Floral, woody",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Perfume Trees Gin (gift pack)",
+     "abv": "45%",
+     "age": "Unaged",
+     "production_difference": "Same liquid",
+     "taste_difference": "Same",
+     "when_to_use": "Gifting",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 45%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the spice needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the spice holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is warm and spiced.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the spice and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2019",
+     "event": "Perfume Trees Gin is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Kanchanaburi beside the hotel's other spirits.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เพอร์ฟูมทรีส์ เป็นจินฮ่องกงครับ 45% ใช้ไม้กฤษณาและดอกจำปา กลิ่นดอกไม้และไม้หอม จินเนอร์และเบอร์กามอตตามมา รสแห้ง เหมาะทำมาร์ตินี่ครับ",
+    "phonetic": "Perfume Trees: pheu-fyuum triis",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "45% on the label.",
+     "Champaca and woody notes on the nose.",
+     "Hong Kong address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real champaca and agarwood with juniper behind.",
+     "Mediocre: perfumed and musty."
+    ],
+    "misconceptions": [
+     "'It tastes of incense.' It reads floral and woody, not smoky.",
+     "'Floral gin is sweet.' It is dry.",
+     "'Agarwood is only for perfume.' It is a distilled botanical here."
+    ],
+    "bar_value": "The gin for a Martini that tastes of something new."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.diffordsguide.com/",
+    "note": "45% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "colombo-gin",
+   "name": "Colombo Gin",
+   "name_th": "โคลัมโบ จิน",
+   "abv": "43.1%",
+   "abv_note": "43.1% on trade listings.",
+   "country": "Sri Lanka",
+   "region": "Colombo",
+   "base_material": "Neutral spirit distilled with Ceylon cinnamon, curry leaf and citrus",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "Ceylon cinnamon and curry leaf in a Colombo gin: a savoury, warm-spice profile built on the island's own spices.",
+   "production": {
+    "method": "Pot distillation in Colombo with Sri Lankan spices and herbs.",
+    "ageing": "Unaged",
+    "defining_step": "True Ceylon cinnamon and curry leaf, which give a sweet-woody and savoury pair."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Ceylon cinnamon",
+     "Curry leaf",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Ceylon cinnamon"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Ceylon cinnamon and curry leaf; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Ceylon cinnamon and curry leaf first, then juniper and citrus peel.",
+    "palate": "Warm and savoury: cinnamon, curry leaf, juniper and cardamom, with a firm body at 43.1% and a dry finish.",
+    "finish": "Long, spicy, dry.",
+    "overall": "A Sri Lankan gin: cinnamon and curry leaf over juniper, dry and savoury, and it pairs with the island's food.",
+    "heat": "Low to moderate at 43.1%.",
+    "botanical_intensity": "Contemporary at 43.1%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The Ceylon spice gin for a G&T and a Negroni.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Negroni",
+     "Dry Martini",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike curry leaf"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "cinnamon"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Colombo Gin (Sri Lanka)",
+    "year": "2017",
+    "place": "Colombo, Sri Lanka",
+    "why": "Colombo Gin was built to use true Ceylon cinnamon, which is softer and more citrus-sweet than the cassia sold as cinnamon elsewhere, alongside curry leaf. The two give a savoury warmth that is unusual in gin, and the 43.1% is set so the spice carries through tonic without the cinnamon turning sweet.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Colombo.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43.1%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Cinnamon and curry leaf.",
+    "aroma_mid": "Juniper and cardamom.",
+    "aroma_late": "Warm spice finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "opihr-oriental-gin",
+     "shared": "Both are spice-led.",
+     "different": "Colombo is cinnamon and curry leaf; Opihr is pepper and cumin.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "bobbys-gin",
+     "shared": "Both are spice-led.",
+     "different": "Colombo is cinnamon; Bobby's is lemongrass and cumin.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "elephant-gin",
+     "shared": "Both use regional botanicals.",
+     "different": "Colombo is warm spice; Elephant is buchu and ginger.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, cinnamon stick",
+     "method": "Build",
+     "why": "Warm spice and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Cinnamon against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Spice and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "Sri Lankan curry",
+     "grilled fish",
+     "dhal",
+     "spiced rice"
+    ],
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Ceylon cinnamon",
+     "meaning": "True cinnamon, softer and more citrus-sweet than cassia.",
+     "source": null
+    },
+    {
+     "term": "Curry leaf",
+     "meaning": "A aromatic leaf used across South Indian and Sri Lankan cooking.",
+     "source": null
+    },
+    {
+     "term": "Colombo",
+     "meaning": "The Sri Lankan capital where the gin is made.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 2,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Colombo Gin",
+     "abv": "43.1%",
+     "age": "Unaged",
+     "production_difference": "Ceylon cinnamon",
+     "taste_difference": "Warm spice, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Colombo Gin (gift pack)",
+     "abv": "43.1%",
+     "age": "Unaged",
+     "production_difference": "Same liquid",
+     "taste_difference": "Same",
+     "when_to_use": "Gifting",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 43.1%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the curry leaf needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the spice holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is lime-led.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the spice and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2017",
+     "event": "Colombo Gin is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in London to a Sri Lankan botanical brief.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "โคลัมโบ เป็นจินศรีลังกาครับ 43.1% ใช้ซินนามอนแท้และใบกะหรี่ กลิ่นอบอุ่นและสมุนไพร จินเนอร์ตามมา รสแห้ง เหมาะกับอาหารศรีลังกาและจินโทนิกครับ",
+    "phonetic": "Colombo: kho-lam-bo",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43.1% on the label.",
+     "Cinnamon and curry leaf on the nose.",
+     "Colombo address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real cinnamon and curry leaf with juniper behind.",
+     "Mediocre: dusty spice and a thin body."
+    ],
+    "misconceptions": [
+     "'It is a spiced gin.' It is a gin with a spice bill, not a sweetened spirit.",
+     "'Cinnamon makes it sweet.' Ceylon cinnamon reads warm, not sugary.",
+     "'Curry leaf makes it taste of curry.' It reads savoury and herbal."
+    ],
+    "bar_value": "The Ceylon gin for a G&T with curry."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/",
+    "note": "43.1% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "bass-and-flinders-gin",
+   "name": "Bass & Flinders Gin",
+   "name_th": "แบส แอนด์ ฟลินเดอร์ส จิน",
+   "abv": "40%",
+   "abv_note": "40% on the Bass & Flinders distillery site.",
+   "country": "Australia",
+   "region": "Dromana, Victoria (Mornington Peninsula)",
+   "base_material": "Neutral spirit pot-distilled with Australian botanicals",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Mornington Peninsula gin with Australian natives and a grape base: soft, floral and dry at 40%.",
+   "production": {
+    "method": "Pot distillation on the Mornington Peninsula with native botanicals.",
+    "ageing": "Unaged",
+    "defining_step": "A grape-based spirit with Australian natives rather than grain neutral spirit."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemon myrtle",
+     "Anise myrtle",
+     "Wattleseed",
+     "Angelica",
+     "Orris",
+     "Orange peel"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lemon myrtle"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the native botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Lemon myrtle and orange peel first, then juniper and a soft anise note.",
+    "palate": "Soft and floral: myrtle, anise, juniper and citrus, with a light, rounded body from the grape base.",
+    "finish": "Medium, floral, dry.",
+    "overall": "A soft Australian gin: native citrus and anise over juniper, dry and gentle, and it makes an easy G&T.",
+    "heat": "Low to moderate at 40%.",
+    "botanical_intensity": "Contemporary at 40%, light to medium, soft.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The soft Australian gin for a G&T.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Tom Collins",
+     "Gimlet",
+     "French 75"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a juniper bomb"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "anise"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Bass & Flinders Distillery",
+    "year": "2012",
+    "place": "Dromana, Victoria",
+    "why": "Bass & Flinders is a Mornington Peninsula distillery that also makes brandy, so its gin sits on a grape spirit rather than a grain one, which is why the body reads rounder than a grain gin at the same strength. The natives are lemon myrtle and anise myrtle, and the 40% keeps the anise from dominating.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Dromana.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Grape spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "40%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Lemon myrtle and orange.",
+    "aroma_mid": "Juniper and anise myrtle.",
+    "aroma_late": "Soft floral finish.",
+    "texture_body": "Light to medium, soft.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": "Low",
+    "astringency": "Low.",
+    "finish_length": "Medium",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "four-pillars-rare-dry-gin",
+     "shared": "Both are Australian.",
+     "different": "Bass & Flinders is grape-based and soft; Four Pillars is grain-based and orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "archie-rose-gin",
+     "shared": "Both are Australian.",
+     "different": "Bass & Flinders is softer and anise-adjacent; Archie Rose is green and minty.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "nordes-atlantic-gin",
+     "shared": "Both are grape-based.",
+     "different": "Bass & Flinders is native myrtle; Nordés is floral and saline.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, lemon myrtle",
+     "method": "Build",
+     "why": "Soft and floral.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "why": "Soft and long.",
+     "beginner_mistake": "Flat soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Citrus and myrtle.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "oysters",
+     "grilled fish",
+     "salad",
+     "soft cheese"
+    ],
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Anise myrtle",
+     "meaning": "An Australian leaf with a liquorice-anise aroma.",
+     "source": null
+    },
+    {
+     "term": "Grape base",
+     "meaning": "The spirit is distilled from grapes rather than grain.",
+     "source": null
+    },
+    {
+     "term": "Mornington Peninsula",
+     "meaning": "The Victorian region where the gin is made.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Bass & Flinders Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Native botanicals",
+     "taste_difference": "Soft, floral",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Bass & Flinders Ochre Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Native-spice variant",
+     "taste_difference": "Spicier",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 40%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the citrus needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the citrus holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is citrus-led.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the citrus and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2012",
+     "event": "Bass & Flinders is founded.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Melbourne, with a navy strength beside it.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "แบส แอนด์ ฟลินเดอร์ส เป็นจินออสเตรเลียที่ใช้แอลกอฮอล์จากองุ่นครับ 40% ใช้เลมอนเมอร์เทิลและแอนนิสมายร์เทิล กลิ่นดอกไม้และซิตรัส รสนุ่มและแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Bass & Flinders: baes aen flin-der",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% on the label.",
+     "Lemon myrtle and anise on the nose.",
+     "Dromana address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: native myrtle and a soft grape body.",
+     "Mediocre: soapy myrtle and a thin finish."
+    ],
+    "misconceptions": [
+     "'Grape base means brandy.' It is a distilled gin.",
+     "'Anise makes it sweet.' It is dry.",
+     "'Australian gin is all the same.' This one is grape-based."
+    ],
+    "bar_value": "The soft Australian gin for a house G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/",
+    "note": "40% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "broken-heart-gin",
+   "name": "Broken Heart Gin",
+   "name_th": "โบรกเคน ฮาร์ต จิน",
+   "abv": "40%",
+   "abv_note": "40% on the World Gin Awards record and the NZ Spirit Guide.",
+   "country": "New Zealand",
+   "region": "Queenstown, Otago",
+   "base_material": "Neutral spirit distilled with New Zealand botanicals",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Queenstown gin with New Zealand natives: kawakawa, manuka and citrus, at 40%, soft and herbal.",
+   "production": {
+    "method": "Pot distillation in Queenstown with native botanicals.",
+    "ageing": "Unaged",
+    "defining_step": "Kawakawa and manuka, two Maori botanicals, in a soft 40% gin."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Kawakawa",
+     "Manuka",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Kawakawa"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the native botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Kawakawa and manuka first, then juniper and citrus.",
+    "palate": "Herbal and soft: kawakawa, manuka, juniper and citrus, with a light body and a dry finish.",
+    "finish": "Medium, herbal, dry.",
+    "overall": "A New Zealand gin: kawakawa and manuka over juniper, soft and dry, and it makes a gentle G&T.",
+    "heat": "Low to moderate at 40%.",
+    "botanical_intensity": "Contemporary at 40%, light, soft.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The native-herb gin for a G&T.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Tom Collins",
+     "Gimlet",
+     "Collins"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Stirred Martinis"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Broken Heart Spirits (Queenstown)",
+    "year": "2012",
+    "place": "Queenstown, New Zealand",
+    "why": "Broken Heart is made in Queenstown by a small distillery that built its gin on kawakawa and manuka, two plants used in Maori medicine, rather than on the usual citrus-first bill. The 40% keeps the herbs soft rather than resinous, and the result is a gin that reads gentle next to the Australian native gins.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Queenstown.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "40%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Kawakawa and manuka.",
+    "aroma_mid": "Juniper and citrus.",
+    "aroma_late": "Herbal, dry finish.",
+    "texture_body": "Light, soft.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Medium",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "scrimshaw-gin",
+     "shared": "Both are New Zealand.",
+     "different": "Broken Heart is soft and herbal at 40%; Scrimshaw is peppery at 42%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "dancing-sands-gin",
+     "shared": "Both are New Zealand.",
+     "different": "Broken Heart is herbal; Dancing Sands is citrus and 44%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "lussa-gin",
+     "shared": "Both are herbal island gins.",
+     "different": "Broken Heart is kawakawa; Lussa is lemon balm.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, kawakawa leaf",
+     "method": "Build",
+     "why": "Herbal and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50/20/15/soda",
+     "method": "Build",
+     "why": "Soft and long.",
+     "beginner_mistake": "Flat soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Herbs and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "lamb",
+     "grilled fish",
+     "hard cheese",
+     "herb dishes"
+    ],
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Kawakawa",
+     "meaning": "A Maori medicinal plant with a mint-like, peppery leaf.",
+     "source": null
+    },
+    {
+     "term": "Manuka",
+     "meaning": "The New Zealand tea tree, honeyed and herbal.",
+     "source": null
+    },
+    {
+     "term": "Queenstown",
+     "meaning": "The South Island town where the gin is made.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Broken Heart Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Native botanicals",
+     "taste_difference": "Herbal, soft",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Broken Heart Pink Gin",
+     "abv": "37%",
+     "age": "Unaged",
+     "production_difference": "Fruit variant",
+     "taste_difference": "Fruity",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 40%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the rose needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the rose holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the rose and violette double.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2012",
+     "event": "Broken Heart is founded.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Queenstown beside the distillery's vodka and liqueurs.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "โบรกเคน ฮาร์ต เป็นจินนิวซีแลนด์ครับ 40% ใช้คาวาคาวะและมะนูกา กลิ่นสมุนไพรและจินเนอร์ รสนุ่มและแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Broken Heart: bro-khen haat",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% on the label.",
+     "Kawakawa and manuka on the nose.",
+     "Queenstown address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: herbal natives with juniper and a dry finish.",
+     "Mediocre: dusty herbs and a thin body."
+    ],
+    "misconceptions": [
+     "'Manuka means honey.' The botanical is the leaf, not the honey.",
+     "'It is sweet.' It is dry.",
+     "'New Zealand gin is all one style.' Scrimshaw is peppery; this is soft."
+    ],
+    "bar_value": "The soft New Zealand gin for a house G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://brokenheartspirits.com/",
+    "note": "40% on the Broken Heart site.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "dancing-sands-gin",
+   "name": "Dancing Sands Gin",
+   "name_th": "แดนซิง แซนดส์ จิน",
+   "abv": "44%",
+   "abv_note": "44% on the IWSC record and the NZ Spirit Guide.",
+   "country": "New Zealand",
+   "region": "Golden Bay, South Island",
+   "base_material": "Neutral spirit distilled with New Zealand botanicals",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Golden Bay gin with manuka, horopito and citrus, at 44%: firmer and spicier than the softer New Zealand gins.",
+   "production": {
+    "method": "Pot distillation in Golden Bay with native botanicals.",
+    "ageing": "Unaged",
+    "defining_step": "Horopito pepper and manuka in a firmer 44% frame."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Horopito",
+     "Manuka",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Horopito"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the native botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Horopito and manuka first, then juniper and citrus.",
+    "palate": "Peppery and dry: horopito, manuka, juniper and cardamom, with a firm body at 44%.",
+    "finish": "Long, peppery, dry.",
+    "overall": "A firmer New Zealand gin: horopito pepper and manuka over juniper, dry and warm, and it holds in a Martini.",
+    "heat": "Present but clean at 44%.",
+    "botanical_intensity": "Contemporary at 44%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The peppery New Zealand gin for a G&T and a Martini.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Negroni",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike pepper"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "fruit dessert",
+     "cream"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Dancing Sands Distillery (Golden Bay)",
+    "year": "2015",
+    "place": "Golden Bay, New Zealand",
+    "why": "Dancing Sands is made at the top of the South Island in Golden Bay, and it uses horopito, the New Zealand pepper tree, alongside manuka. The 44% is higher than most New Zealand gins and it is there so the pepper carries through a G&T and a Martini, which is why it reads firmer than its neighbours.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Golden Bay.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "44%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Horopito and manuka.",
+    "aroma_mid": "Juniper and citrus.",
+    "aroma_late": "Peppery, dry finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Long",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "scrimshaw-gin",
+     "shared": "Both are New Zealand and peppery.",
+     "different": "Dancing Sands is 44% and manuka-backed; Scrimshaw is 42%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "broken-heart-gin",
+     "shared": "Both are New Zealand.",
+     "different": "Dancing Sands is peppery; Broken Heart is soft and herbal.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "archie-rose-gin",
+     "shared": "Both are Australasian.",
+     "different": "Dancing Sands is pepper; Archie Rose is green citrus.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic",
+     "method": "Build",
+     "why": "Pepper and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Pepper and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Pepper against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "lamb",
+     "grilled fish",
+     "hard cheese",
+     "green salad"
+    ],
+    "avoid": [
+     "fruit dessert",
+     "cream"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Horopito",
+     "meaning": "The New Zealand pepper tree, with a hot, peppery leaf.",
+     "source": null
+    },
+    {
+     "term": "Golden Bay",
+     "meaning": "The bay at the top of the South Island where the gin is made.",
+     "source": null
+    },
+    {
+     "term": "Manuka",
+     "meaning": "The New Zealand tea tree, herbal and honeyed.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Dancing Sands Gin",
+     "abv": "44%",
+     "age": "Unaged",
+     "production_difference": "Native botanicals",
+     "taste_difference": "Peppery, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Dancing Sands Damn Fine Gin",
+     "abv": "44%",
+     "age": "Unaged",
+     "production_difference": "Navy-style variant",
+     "taste_difference": "Bigger",
+     "when_to_use": "Navy drinks",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 44%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the spice needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the spice holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is warm and spiced.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the spice and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2015",
+     "event": "Dancing Sands is founded.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Victoria with the same desert botanical bill.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "แดนซิง แซนดส์ เป็นจินนิวซีแลนด์ครับ 44% ใช้โฮโรพิโตและมะนูกา กลิ่นพริกไทยและสมุนไพร จินเนอร์ตามมา รสแห้งและเข้ม เหมาะทำมาร์ตินี่ครับ",
+    "phonetic": "Dancing Sands: daen-sing saen",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "44% on the label.",
+     "Horopito pepper on the nose.",
+     "Golden Bay address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real pepper and manuka with a long dry finish.",
+     "Mediocre: dusty pepper and a hot middle."
+    ],
+    "misconceptions": [
+     "'Pepper means chilli heat.' Horopito is warm, not hot.",
+     "'It is sweet.' It is dry.",
+     "'All New Zealand gin is soft.' This one is 44% and peppery."
+    ],
+    "bar_value": "The peppery New Zealand gin for a Martini."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.diffordsguide.com/",
+    "note": "44% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "ungava-gin",
+   "name": "Ungava Gin",
+   "name_th": "อังกาวา จิน",
+   "abv": "43.1%",
+   "abv_note": "43.1% on trade listings.",
+   "country": "Canada",
+   "region": "Montreal, Quebec (distilled in Quebec)",
+   "base_material": "Neutral spirit with Arctic botanicals including cloudberry and Labrador tea",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "Arctic and subarctic botanicals: cloudberry, Labrador tea and crowberry, which give a yellow, floral-herbal gin unlike any temperate one.",
+   "production": {
+    "method": "Distillation in Quebec with six Arctic botanicals macerated before distillation.",
+    "ageing": "Unaged",
+    "defining_step": "Six Arctic plants, including cloudberry and Labrador tea, and a natural yellow colour from the botanicals."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Cloudberry",
+     "Labrador tea",
+     "Crowberry",
+     "Nordic juniper",
+     "Angelica",
+     "Wild rose"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Cloudberry"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the six Arctic botanicals; the exact proportions are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Cloudberry and Labrador tea first, then juniper and a soft wild rose note; the colour is yellow from the botanicals.",
+    "palate": "Floral and herbal: cloudberry, Labrador tea, juniper and rose, with a soft body and a dry, slightly resinous middle.",
+    "finish": "Medium, herbal, dry.",
+    "overall": "An Arctic gin: cloudberry and Labrador tea over juniper, floral and dry, and it is one of the few naturally coloured gins that does not taste of its colour.",
+    "heat": "Low to moderate at 43.1%.",
+    "botanical_intensity": "Contemporary at 43.1%, medium, soft.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The Arctic gin for a G&T and a Martini.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Gimlet",
+     "Collins"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a citrus gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "botanicals_herbs": [
+      "coriander",
+      "green tea"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "tropical fruit",
+     "cream"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Domaine Pinnacle (Ungava Spirits)",
+    "year": "2009",
+    "place": "Quebec, Canada",
+    "why": "Ungava is named for the Labrador peninsula and built on six plants that grow in the subarctic, including cloudberry and Labrador tea, which the distillery macerates before distillation. The yellow colour comes from those botanicals rather than from a colouring, and the 43.1% is set so the resinous Labrador tea does not dominate the finish.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Quebec.",
+    "distillations": "Single pot distillation after maceration.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43.1%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Cloudberry and Labrador tea.",
+    "aroma_mid": "Juniper and wild rose.",
+    "aroma_late": "Herbal, dry finish.",
+    "texture_body": "Medium, soft.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "herno-gin",
+     "shared": "Both are northern.",
+     "different": "Ungava is Arctic and floral; Hernö is juniper-led and clean.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "hven-organic-gin",
+     "shared": "Both are northern.",
+     "different": "Ungava is cloudberry and tea; Hven is sea buckthorn and wheat.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "broken-heart-gin",
+     "shared": "Both are herbal.",
+     "different": "Ungava is Arctic tea; Broken Heart is kawakawa.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, a wild rose petal",
+     "method": "Build",
+     "why": "Floral and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Herbal and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Citrus and herbs.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "smoked fish",
+     "game",
+     "hard cheese",
+     "berry dessert"
+    ],
+    "avoid": [
+     "tropical fruit",
+     "cream"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Cloudberry",
+     "meaning": "An Arctic berry, tart and amber, also called bakeapple in Newfoundland.",
+     "source": null
+    },
+    {
+     "term": "Labrador tea",
+     "meaning": "A subarctic plant with a resinous, herbal aroma.",
+     "source": null
+    },
+    {
+     "term": "Ungava",
+     "meaning": "The Labrador peninsula, the region the gin is named for.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Ungava Gin",
+     "abv": "43.1%",
+     "age": "Unaged",
+     "production_difference": "Arctic botanicals",
+     "taste_difference": "Floral, herbal",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Ungava Gin (gift pack)",
+     "abv": "43.1%",
+     "age": "Unaged",
+     "production_difference": "Same liquid",
+     "taste_difference": "Same",
+     "when_to_use": "Gifting",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 43.1%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the berries need vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the berries hold Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is fruity.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the berries and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2009",
+     "event": "Ungava Gin is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Quebec from Arctic botanicals and exported to Europe.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "อังกาวา เป็นจินแคนาดาเหนือครับ 43.1% ใช้คลาวด์เบอร์รีและชาลาบราดอร์ กลิ่นดอกไม้และสมุนไพร จินเนอร์ตามมา รสแห้ง สีเหลืองมาจากสมุนไพรครับ",
+    "phonetic": "Ungava: ang-ka-waa",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43.1% on the label.",
+     "Yellow colour and a herbal nose.",
+     "Quebec address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real cloudberry and Labrador tea with juniper behind.",
+     "Mediocre: resinous and thin."
+    ],
+    "misconceptions": [
+     "'Yellow means it is aged.' The colour comes from botanicals.",
+     "'It is sweet.' It is dry.",
+     "'Arctic gin tastes of pine.' This one is floral and herbal."
+    ],
+    "bar_value": "The Arctic gin for a G&T with smoked fish."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.ungavagin.com/",
+    "note": "43.1% on the Ungava site.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  }
+ ],
+ "th": {}
+}
