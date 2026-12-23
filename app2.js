@@ -870,3 +870,45 @@ function viewNoPhoto() {
   </div>
   ${blocks}`;
 }
+
+/* Rum cocktails: the one type that lives outside data/cats, so its list is an overlay
+   file loaded at boot. Same content the other four categories show, at category level. */
+let RUMCK = null;
+async function ensureRumCocktails() {
+  if (RUMCK) return RUMCK;
+  try { const j = await ensureJSON('data/meta/rum-cocktails.json'); RUMCK = (j && j.cocktails) || {}; }
+  catch (e) { RUMCK = {}; }
+  return RUMCK;
+}
+function viewRumCocktails() {
+  const c = RUMCK || {};
+  const ids = Object.keys(c);
+  const ing = x => (x.ingredients || []).map(i => {
+    const nm = isTH() ? (i.item_th || i.item_en) : (i.item_en || i.item_th);
+    return nm + (i.ml ? ' ' + i.ml + ' มล.' : '');
+  }).join(' · ');
+  const order = ['classic', 'modern', 'tiki'];
+  const groups = {};
+  ids.forEach(id => { const x = c[id]; const k = x.era || 'other'; (groups[k] = groups[k] || []).push(x); });
+  const keys = Object.keys(groups).sort((a, b) => (order.indexOf(a) + 9) % 9 - (order.indexOf(b) + 9) % 9);
+  const block = list => list.map(x => {
+    const head = isTH() ? (x.name_th || x.name_en || x.id) : (x.name_en || x.name_th || x.id);
+    const meta = [isTH() ? (x.era_th || x.era || '') : (x.era || ''), x.year, x.creator].filter(Boolean).join(' · ');
+    const how = [x.method, x.glass, x.ice, x.garnish].filter(Boolean).join(' · ');
+    return `<div class="kv"><div class="k">${esc(head)}</div><div class="v">
+      ${meta ? `<div class="src-list">${esc(meta)}</div>` : ''}
+      <div>${esc(ing(x))}</div>
+      ${how ? `<div class="src-list">${esc(how)}</div>` : ''}
+      ${x.notes_th ? `<div class="bar-note">${esc(isTH() ? x.notes_th : (x.notes_en || x.notes_th))}</div>` : ''}
+      ${(x.needs_bottles_th || []).length ? `<div class="src-list">${esc(g2('ใช้ขวดในไฟล์นี้', 'Bottles in this file'))}: ${esc((isTH() ? x.needs_bottles_th : (x.needs_bottles || x.needs_bottles_th)).join(' · '))}</div>` : ''}
+    </div></div>`;
+  }).join('');
+  return `<div class="hero">
+    <div class="eyebrow">RUM · ${esc(g2('ค็อกเทล', 'COCKTAILS'))}</div>
+    <h1>${esc(g2('ค็อกเทลรัม', 'Rum cocktails'))}</h1>
+    <p>${esc(g2('สูตรที่บาร์ใช้จริง ' + ids.length + ' สูตร พร้อมอัตราส่วน วิธีทำ และขวดในไฟล์นี้ที่ใช้ได้',
+      'The ' + ids.length + ' drinks a bar actually uses, with ratios, method and the bottles in this file that work.'))}</p>
+    <div class="heroacts"><a class="chip gold" href="#/cat/rum">${esc(g2('กลับไปหน้ารัม', 'Back to rum'))} →</a></div>
+  </div>
+  ${keys.map(k => `<div class="subsec-label">${esc(isTH() ? ((groups[k][0].era_th) || k) : k)}</div>${block(groups[k])}`).join('')}`;
+}
