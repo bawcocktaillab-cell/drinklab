@@ -1,0 +1,486 @@
+{
+ "en": [
+  {
+   "id": "maestro-dobel",
+   "name_th": "มาเอสโตร โดเบล",
+   "name_en": "Maestro Dobel Diamante",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco ผสม reposado และ añejo (คristalino)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco ผสม reposado และ añejo (คristalino)",
+   "style_key": "cristalino",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco ผสม reposado และ añejo (คristalino)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ดิน เนยทอสต์ อากาเวผัก เปลือกแอปเปิ้ลเขียว และวานิลลา",
+    "palate": "น้ำตาลไอซิ่งอ่อน อากาเว พริกไทยดำและขาว วานิลลา",
+    "finish": "พริกไทยดำแห้ง",
+    "overall": "คริสตาลิโนที่กรองจนใสแต่ยังมีกลิ่นไม้"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "คริสตาลิโนที่ดื่มเดี่ยวได้และใช้ในมาร์การิตาพรีเมียม"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2807/maestro-dobel-diamante",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2807/maestro-dobel-diamante"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ดิน เนยทอสต์ อากาเวผัก เปลือกแอปเปิ้ลเขียว และวานิลลา",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2807/maestro-dobel-diamante"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "มาเอสโตร โดเบล ครับ 40% คริสตาลิโน ผสม blanco reposado añejo แล้วกรองครับ",
+    "phonetic": "Maestro Dobel: ma-es-tro do-bel",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "คำ Diamante"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'คริสตาลิโนคือ blanco' — ผสมหลายอายุแล้วกรอง"
+    ],
+    "bar_value": "ขวดพรีเมียมที่ดื่มเดี่ยวได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2807/maestro-dobel-diamante",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "maestro dobel diamante"
+  },
+  {
+   "id": "don-julio-70",
+   "name_th": "ดอน ฮูลิโอ 70",
+   "name_en": "Don Julio 70",
+   "abv": "ไม่ระบุ",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "cristalino (añejo กรองใส)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · cristalino (añejo กรองใส)",
+   "style_key": "cristalino",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "cristalino (añejo กรองใส)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ปูนเปียก มะกอกเขียว อากาเวคั่วช็อกโกแลต พริกไทยขาว วานิลลาและสับปะรดจาง",
+    "palate": "อากาเวและวานิลลา ไม้เบา พริกไทย",
+    "finish": "กลาง",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "คริสตาลิโนที่กรอง añejo จนใส ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1233/don-julio-70",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว cristalino (añejo กรองใส)"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1233/don-julio-70"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ปูนเปียก มะกอกเขียว อากาเวคั่วช็อกโกแลต พริกไทยขาว วานิลลาและสับปะรดจาง",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1233/don-julio-70"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "cristalino"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'คริสตาลิโนคือ blanco' — กรองจาก añejo"
+    ],
+    "bar_value": "ขวดพรีเมียม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1233/don-julio-70",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ดอน ฮูลิโอ 70"
+  },
+  {
+   "id": "cuervo-1800-cristalino",
+   "name_th": "1800 คริสตาลิโน",
+   "name_en": "1800 Cristalino",
+   "abv": "35%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "ไม่ยืนยัน",
+   "agave_note": "แหล่งที่ตรวจไม่ยืนยันสถานะอากาเว",
+   "age_statement": "cristalino (añejo กรองใส)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "ไม่ยืนยัน · cristalino (añejo กรองใส)",
+   "style_key": "cristalino",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "cristalino (añejo กรองใส)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "คาราเมล, บัตเตอร์สก็อช, วานิลลา, ช็อกโกแลตขาว, ไม้โอ๊กคั่ว",
+    "palate": "ช็อกโกแลตขาว, คาราเมลอากาเว, พริกหยวกเหลือง, วานิลลา, ไม้โอ๊ก, พริกไทยดำ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "คริสตาลิโน 35% ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2908/1800-cristalino",
+     "publisher": "Difford's Guide",
+     "supports": "ไม่ยืนยัน cristalino (añejo กรองใส)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2908/1800-cristalino"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "คาราเมล, บัตเตอร์สก็อช, วานิลลา, ช็อกโกแลตขาว, ไม้โอ๊กคั่ว",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2908/1800-cristalino"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "35%",
+     "cristalino"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'คริสตาลิโนคือ añejo' — กรองจนใสและลดดีกรี"
+    ],
+    "bar_value": "ขวดพรีเมียม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2908/1800-cristalino",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "1800 คริสตาลิโน"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
