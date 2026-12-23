@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "12l";
+const BUILD = "12m";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1562,7 +1562,7 @@ function viewCat(slug) {
   </div>
   ${blocks}
   ${(d.cocktails || []).length ? sec('catcock', 'COCKTAILS', 'gin.cocktails',
-    (d.cocktails || []).map(x => `<div class="kv"><div class="k">${drinkLink(isTH() ? (x.name_th || x.name_en || x.id) : (x.name_en || x.name_th || x.id), 'dl')}</div><div class="v" style="font-size:13px">${esc(isTH() ? (x.era_th || x.era || '') : (x.era || ''))}${x.year ? ' · ' + esc(x.year) : ''}</div></div>`).join('')) : ''}`;
+    (d.cocktails || []).map(x => `<div class="kv"><div class="k">${esc(isTH() ? (x.name_th || x.name_en || x.id) : (x.name_en || x.name_th || x.id))}</div><div class="v" style="font-size:13px">${esc(isTH() ? (x.era_th || x.era || '') : (x.era || ''))}${x.year ? ' · ' + esc(x.year) : ''}</div></div>`).join('')) : ''}`;
 }
 function viewCatStyles(slug) {
   const c = catMeta(slug);
