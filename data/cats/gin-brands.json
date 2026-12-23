@@ -1275,6 +1275,180 @@
     "confidence": "none",
     "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
    }
+  },
+  {
+   "id": "generous-purple",
+   "name": "Generous Gin Purple",
+   "name_th": "เจเนอรัส เพอร์เพิล",
+   "abv": "44%",
+   "country": "France",
+   "style_key": "flavoured",
+   "style_family": "Flavoured (ruby gin)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "citadelle-jardin-dete",
+   "name": "Citadelle Jardin d'Été",
+   "name_th": "ซิตาเดล จาร์แดง เดเต",
+   "abv": "41.5%",
+   "country": "France",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (French, citrus)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "citadelle-juniper-decadence",
+   "name": "Citadelle Juniper Décadence",
+   "name_th": "ซิตาเดล จูนิเปอร์ เดคาเดนซ์",
+   "abv": "44.4%",
+   "country": "France",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (French, cask-finished)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 2,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 2,
+    "alcohol_heat": 3,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "st-george-terroir",
+   "name": "St. George Terroir Gin",
+   "name_th": "เซนต์จอร์จ แตร์วาร์",
+   "abv": "45%",
+   "country": "United States",
+   "style_key": "floral-herbal",
+   "style_family": "Contemporary (American, forest)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 3,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "st-george-dry-rye",
+   "name": "St. George Dry Rye Gin",
+   "name_th": "เซนต์จอร์จ ดรายไรย์",
+   "abv": "45%",
+   "country": "United States",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (American, rye base)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 1,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "mermaid-gin",
+   "name": "Mermaid Gin",
+   "name_th": "เมอร์เมด จิน",
+   "abv": "42%",
+   "country": "United Kingdom",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (coastal)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
   }
  ]
 }
