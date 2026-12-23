@@ -2,13 +2,7 @@
  "meta": {
   "category": "tequila",
   "language": "th",
-  "count": 12,
-  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก",
-  "era_key": {
-   "classic": "ก่อนราวปี 1950",
-   "modern-classic": "1950-2009",
-   "contemporary": "2010 ขึ้นไป"
-  }
+  "count": 15
  },
  "cocktails": {
   "margarita": {
@@ -578,6 +572,151 @@
     "type": "practice",
     "url": null,
     "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "vampiro": {
+   "id": "vampiro",
+   "name_th": "แวมปิโร",
+   "name_en": "Vampiro",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "ไม่ทราบปีที่แน่ชัด",
+   "creator": "บาร์ในเม็กซิโก",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "ซังกรีตา",
+     "item_en": "sangrita",
+     "ml": 60
+    },
+    {
+     "item_th": "เกรปฟรุตโซดา",
+     "item_en": "grapefruit soda",
+     "ml": 60
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; ใช้บลังโก 100% และลดซังกรีตาเหลือ 40 มล. ถ้าไม่ต้องการความเผ็ด",
+   "needs_bottles": [
+    "espolon-blanco",
+    "el-jimador-blanco"
+   ],
+   "needs_bottles_th": [
+    "เอสโปโลน บลังโก",
+    "เอล ฮีมาดอร์ บลังโก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "charro-negro": {
+   "id": "charro-negro",
+   "name_th": "ชาร์โร เนโกร",
+   "name_en": "Charro Negro",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1950s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "โคล่า",
+     "item_en": "cola",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 15
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; ใช้เรโปซาโดถ้าต้องการความกลม",
+   "needs_bottles": [
+    "cuervo-tradicional-reposado",
+    "centenario-reposado"
+   ],
+   "needs_bottles_th": [
+    "คูเอร์โว ตราดิซิออนัล เรโปซาโด",
+    "เซนเตนาริโอ เรโปซาโด"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "mexican-firing-squad": {
+   "id": "mexican-firing-squad",
+   "name_th": "เม็กซิกัน ไฟริง สควอด",
+   "name_en": "Mexican Firing Squad",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1937",
+   "creator": "ชาร์ลส์ เอช. เบเกอร์ (The Gentleman's Companion)",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "เกรนาดีน",
+     "item_en": "grenadine",
+     "ml": 15
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เชอร์รี",
+   "notes_th": "50 มล.; ลดเกรนาดีนเหลือ 10 มล. ถ้าใช้เตกีลาที่ไม้หวาน",
+   "needs_bottles": [
+    "siete-leguas-plata",
+    "tapatio-blanco"
+   ],
+   "needs_bottles_th": [
+    "เซียเต เลกัวส์ ปลาตา",
+    "ตาปาติโอ บลังโก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
    },
    "confidence": "partial"
   }
