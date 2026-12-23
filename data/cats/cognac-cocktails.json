@@ -2,13 +2,7 @@
  "meta": {
   "category": "cognac",
   "language": "th",
-  "count": 6,
-  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก",
-  "era_key": {
-   "classic": "ก่อนราวปี 1950",
-   "modern-classic": "1950-2009",
-   "contemporary": "2010 ขึ้นไป"
-  }
+  "count": 15
  },
  "cocktails": {
   "sidecar": {
@@ -90,7 +84,7 @@
    "glass": "Rocks",
    "ice": "ไม่ใส่น้ำแข็ง",
    "garnish": "เปลือกเลมอน",
-   "notes_th": "ล้างแก้วด้วยแอบซินธ์ในแก้วก่อน; ใช้คอนยัค 50 มล. ตามสูตรเดิม ไม่ใช่ไรย์",
+   "notes_th": " rinsed แอบซินธ์ในแก้วก่อน; ใช้คอนยัค 50 มล. ตามสูตรเดิม ไม่ใช่ไรย์",
    "needs_bottles": [
     "hennessy-vs",
     "pierre-ferrand-1840"
@@ -283,6 +277,441 @@
     "type": "practice",
     "url": null,
     "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "vieux-carre": {
+   "id": "vieux-carre",
+   "name_th": "วีเยอ กาเร",
+   "name_en": "Vieux Carré",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1938",
+   "creator": "วอลเตอร์ เบิร์กเกน (Hotel Monteleone, New Orleans)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 30
+    },
+    {
+     "item_th": "ไรย์วิสกี้",
+     "item_en": "rye whiskey",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    },
+    {
+     "item_th": "เบเนดิกทีน",
+     "item_en": "bénédictine",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "คอนยัค 30 มล. ต่อไรย์ 30 มล.; ถ้าใช้เอ็กซ์โอให้ลดเบเนดิกทีนเหลือ 4 มล. เพราะไม้จะชนกับสมุนไพร",
+   "needs_bottles": [
+    "hennessy-vsop",
+    "pierre-ferrand-1840"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอสโอพี",
+    "ปีแอร์ แฟร์ร็อง 1840"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "champs-elysees": {
+   "id": "champs-elysees",
+   "name_th": "ชองเซลีเซ",
+   "name_en": "Champs-Élysées",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930s",
+   "creator": "ไม่ทราบผู้สร้าง (ปรากฏในตำราสมัยนั้น)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 45
+    },
+    {
+     "item_th": "ชาร์ทรอยซ์เขียว",
+     "item_en": "green chartreuse",
+     "ml": 15
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "คอนยัค 45 มล.; ใช้ VSOP ไม่ใช่ XO เพราะสมุนไพรชาร์ทรอยซ์จะกลบไม้",
+   "needs_bottles": [
+    "hennessy-vsop",
+    "martell-vsop"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอสโอพี",
+    "มาร์แตล วีเอสโอพี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "harvard": {
+   "id": "harvard",
+   "name_th": "ฮาร์วาร์ด",
+   "name_en": "Harvard",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1890s",
+   "creator": "ไม่ทราบผู้สร้าง (ปรากฏในตำรา Harvard Club)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 50
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 20
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "50/20; ใช้คอนยัคที่ไม้ไม่หนัก เช่น VSOP เพื่อให้เวอร์มุธยังเด่น",
+   "needs_bottles": [
+    "martell-vsop",
+    "otard-vsop"
+   ],
+   "needs_bottles_th": [
+    "มาร์แตล วีเอสโอพี",
+    "โอตาร์ วีเอสโอพี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "stinger": {
+   "id": "stinger",
+   "name_th": "สติงเกอร์",
+   "name_en": "Stinger",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1890s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 50
+    },
+    {
+     "item_th": "ครีมเดอเมนต์ขาว",
+     "item_en": "white crème de menthe",
+     "ml": 20
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "ใบสะระแหน่",
+   "notes_th": "50/20; ใช้ VS เพื่อไม่ให้สะระแหน่กลบผลไม้",
+   "needs_bottles": [
+    "hennessy-vs",
+    "courvoisier-vs"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอส",
+    "กูร์วัวซีเย วีเอส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "french-75-cognac": {
+   "id": "french-75-cognac",
+   "name_th": "เฟรนช์ 75 (คอนยัค)",
+   "name_en": "French 75 (Cognac)",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1915",
+   "creator": "แฮร์รี แม็กเอลโฮน (Harry's New York Bar, Paris)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 45
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    },
+    {
+     "item_th": "แชมเปญ",
+     "item_en": "champagne",
+     "ml": 60
+    }
+   ],
+   "method": "Shake and top",
+   "glass": "Flute",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "คอนยัค 45 มล. ตามสูตรเดิมก่อนเปลี่ยนเป็นจิน; ใช้ VSOP เพื่อไม่ให้แชมเปญกลบ",
+   "needs_bottles": [
+    "hennessy-vsop",
+    "paul-giraud-vsop"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอสโอพี",
+    "ปอล ฌีโร วีเอสโอพี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "corpse-reviver-1": {
+   "id": "corpse-reviver-1",
+   "name_th": "คอร์ปส รีไวเวอร์ หมายเลขหนึ่ง",
+   "name_en": "Corpse Reviver #1",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930",
+   "creator": "แฮร์รี แม็กเอลโฮน (Savoy Cocktail Book)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 30
+    },
+    {
+     "item_th": "แอปเปิลแบรนดี",
+     "item_en": "apple brandy",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "สัดส่วนเท่ากัน 30 มล.; ใช้คอนยัคที่เนื้อกลาง ไม่ใช่เอ็กซ์โอ",
+   "needs_bottles": [
+    "pierre-ferrand-1840",
+    "hennessy-vsop"
+   ],
+   "needs_bottles_th": [
+    "ปีแอร์ แฟร์ร็อง 1840",
+    "เออเนสซี วีเอสโอพี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "brandy-crusta": {
+   "id": "brandy-crusta",
+   "name_th": "แบรนดี ครัสตา",
+   "name_en": "Brandy Crusta",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1850s",
+   "creator": "โจเซฟ ซานตินา (New Orleans)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 50
+    },
+    {
+     "item_th": "มารัสกีโน",
+     "item_en": "maraschino",
+     "ml": 10
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "triple sec",
+     "ml": 5
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 15
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Shake",
+   "glass": "แก้วไวน์เล็กที่ขอบน้ำตาล",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอนยาว",
+   "notes_th": "คอนยัค 50 มล.; ใช้วีเอสเพราะน้ำตาลที่ขอบแก้วต้องการผลไม้สด",
+   "needs_bottles": [
+    "martell-vs",
+    "courvoisier-vs"
+   ],
+   "needs_bottles_th": [
+    "มาร์แตล วีเอส",
+    "กูร์วัวซีเย วีเอส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "horses-neck": {
+   "id": "horses-neck",
+   "name_th": "ฮอร์สเนค",
+   "name_en": "Horse's Neck",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1890s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 50
+    },
+    {
+     "item_th": "จินเจอร์เอล",
+     "item_en": "ginger ale",
+     "ml": 120
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอนยาวเป็นเกลียว",
+   "notes_th": "คอนยัค 50 มล.; ใช้ VS หรือ VSOP ที่เบา ไม่ใช้ XO",
+   "needs_bottles": [
+    "park-cognac-vs",
+    "hennessy-vs"
+   ],
+   "needs_bottles_th": [
+    "ปาร์ค วีเอส",
+    "เออเนสซี วีเอส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "cognac-old-fashioned": {
+   "id": "cognac-old-fashioned",
+   "name_th": "คอนยัค โอลด์แฟชั่น",
+   "name_en": "Cognac Old Fashioned",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "คอนยัค 50 มล.; ใช้ VSOP หรือ XO ก็ได้ แต่ถ้าใช้ XO ให้ลดน้ำเชื่อมเหลือ 2.5 มล.",
+   "needs_bottles": [
+    "remy-martin-1738",
+    "hennessy-xo"
+   ],
+   "needs_bottles_th": [
+    "เรมี มาร์แตง 1738 อักคอร์ด รัวยาล",
+    "เออเนสซี เอ็กซ์โอ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
    },
    "confidence": "partial"
   }
