@@ -1,0 +1,4273 @@
+{
+ "en": [
+  {
+   "id": "bombay-sapphire-premier-cru",
+   "name": "Bombay Sapphire Premier Cru",
+   "name_th": "บอมเบย์ แซฟไฟร์ พรีเมียร์ ครู",
+   "abv": "47%",
+   "abv_note": "47% on the Bombay Sapphire shop and trade listings.",
+   "country": "United Kingdom",
+   "region": "Laverstoke Mill, Hampshire",
+   "base_material": "Neutral spirit vapour-infused with ten botanicals, three of them single-estate citrus",
+   "style_family": "London Dry",
+   "what_makes_it_different": "Sapphire with the citrus traced to single estates, at 47% instead of 40%: brighter peel and more grip in the same vapour-infusion frame.",
+   "production": {
+    "method": "Vapour infusion through a botanical basket at Laverstoke Mill, with named single-estate citrus, bottled at 47%.",
+    "ageing": "Unaged",
+    "defining_step": "Single-estate citrus and the higher strength: the same method, a sharper and stronger result."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemon peel (Murcia)",
+     "Orange peel",
+     "Grapefruit peel",
+     "Almond",
+     "Angelica",
+     "Orris",
+     "Liquorice",
+     "Cassia",
+     "Cubeb",
+     "Grains of paradise"
+    ],
+    "count": 12,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lemon peel (Murcia)"
+    ],
+    "published_as": "partial",
+    "note": "Sapphire's ten core botanicals are published; Premier Cru names the estate citrus and adds the strength but not the weights.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Bright lemon and grapefruit peel first, then juniper and a soft floral note; cleaner and sharper than the 40% Sapphire.",
+    "palate": "Dry and citrus-forward: oily peel, juniper, a light nutty almond middle, and the extra strength gives it a firm, clean body rather than heat.",
+    "finish": "Long, dry, citrus-oily.",
+    "overall": "A sharper, stronger Sapphire: still soft in style, but with the citrus turned up and enough strength for a Martini.",
+    "heat": "Present but clean at 47%.",
+    "botanical_intensity": "London Dry at 47%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The stronger Sapphire for a Martini and a G&T.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Gin & Tonic",
+     "Negroni",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a heavy juniper gin"
+    ],
+    "thai_bar_note": "Limited; duty free and specialist shops."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange",
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cassia",
+      "liquorice"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Bombay Sapphire (Bacardi)",
+    "year": "2019",
+    "place": "Laverstoke Mill, Hampshire",
+    "why": "Premier Cru was built to answer the bartender complaint that 40% Sapphire disappears in a stirred drink. Rather than change the recipe, the brand kept the ten botanicals, named the estates the citrus comes from, and raised the strength to 47%. It is the same method as the standard bottle, so the difference is citrus provenance and alcohol, not a new bill.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Vapour-infusion stills at Laverstoke Mill.",
+    "distillations": "Single distillation with vapour infusion.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Vapour infusion: the spirit passes through a botanical basket as vapour.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "47%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Lemon and grapefruit peel.",
+    "aroma_mid": "Juniper and almond.",
+    "aroma_late": "Dry citrus oil.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low to medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "bombay-sapphire",
+     "shared": "Same house and method.",
+     "different": "Premier Cru is 47% with single-estate citrus; the standard is 40%.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "no3-london-dry-gin",
+     "shared": "Both are dry and citrus-led at high strength.",
+     "different": "Premier Cru is lemon and grapefruit; No. 3 is grapefruit and cardamom.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "oxley-gin",
+     "shared": "Both are citrus-bright.",
+     "different": "Premier Cru is vapour-infused and softer; Oxley is cold-distilled and leaner.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Citrus and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50/160",
+     "method": "Build",
+     "why": "Bright and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Peel and cordial.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "shellfish",
+     "fried fish",
+     "green salad",
+     "goat cheese"
+    ],
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Premier Cru",
+     "meaning": "A wine term borrowed for a gin; not a legal grade.",
+     "source": null
+    },
+    {
+     "term": "Single-estate",
+     "meaning": "The citrus comes from named farms rather than a blend of sources.",
+     "source": null
+    },
+    {
+     "term": "Vapour infusion",
+     "meaning": "The spirit passes through a botanical basket as vapour.",
+     "source": null
+    },
+    {
+     "term": "Estate citrus",
+     "meaning": "Peel traced to a named farm rather than bought as a blend of sources.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Premier Cru",
+     "abv": "47%",
+     "age": "Unaged",
+     "production_difference": "Single-estate citrus",
+     "taste_difference": "Bright, dry",
+     "when_to_use": "Martini",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Bombay Sapphire",
+     "abv": "47%",
+     "age": "Unaged",
+     "production_difference": "Ten botanicals",
+     "taste_difference": "Soft, floral",
+     "when_to_use": "G&T",
+     "thai_availability": "Available"
+    },
+    {
+     "name": "Bombay Original",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Eight botanicals",
+     "taste_difference": "Dry, plain",
+     "when_to_use": "G&T",
+     "thai_availability": "Available"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml with a lemon peel; it is dry enough for a sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: it is light, so the vermouth shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts, orange peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard; a lemon slice, not lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial, shaken hard.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup; it is a light gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette only.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it would swamp a light gin at 25.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20 with a lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2019",
+     "event": "Premier Cru is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still sold in limited markets and duty free as the stronger Sapphire.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "บอมเบย์ แซฟไฟร์ พรีเมียร์ ครู คือรุ่น 47% ครับ ใช้เปลือกซิตรัสจากแหล่งเดียว กลิ่นมะนาวและเกรปฟรุตชัดกว่าเดิม รสแห้งและคมขึ้น เหมาะทำมาร์ตินี่ครับ",
+    "phonetic": "Bombay Sapphire Premier Cru: bom-bay saef-fai phrii-mia khruu",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "47% on the label.",
+     "Bright peel on the nose, sharper than the standard.",
+     "Blue bottle with the Premier Cru band."
+    ],
+    "good_vs_mediocre": [
+     "Good: oily citrus peel and juniper with a long dry finish.",
+     "Mediocre: thin citrus and a hot middle."
+    ],
+    "misconceptions": [
+     "'It is a different recipe.' Same ten botanicals, different citrus sourcing and strength.",
+     "'47% is navy strength.' Navy starts at 57%.",
+     "'Premier Cru is a grade.' It is a brand name."
+    ],
+    "bar_value": "The stronger Sapphire for a bar that stirs Martinis."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://shop.bombaysapphire.com/",
+    "note": "47% on the Bombay Sapphire shop and trade listings.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "London Dry",
+   "style_key": "london-dry"
+  },
+  {
+   "id": "edinburgh-cannonball",
+   "name": "Edinburgh Gin Cannonball",
+   "name_th": "เอดินบะระ จิน แคนนอนบอล",
+   "abv": "57.2%",
+   "abv_note": "57.2% on the Edinburgh Gin site.",
+   "country": "United Kingdom",
+   "region": "Edinburgh, Scotland",
+   "base_material": "Neutral spirit pot-distilled with the Edinburgh house bill, bottled at navy strength",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "The Edinburgh classic at 57.2% with the citrus and juniper pushed forward: a navy gin built for a Martini rather than for a G&T.",
+   "production": {
+    "method": "Small pot stills in the Old Town, bottled at 57.2%.",
+    "ageing": "Unaged",
+    "defining_step": "Navy strength on a floral-citrus bill, with Szechuan pepper added for a numbing edge."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Orange peel",
+     "Milk thistle",
+     "Heather",
+     "Szechuan pepper",
+     "Pine"
+    ],
+    "count": 10,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Szechuan pepper and the house botanicals; the full weighted list is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Juniper and citrus peel first, then heather and a numbing Szechuan pepper note; bigger and hotter than the classic.",
+    "palate": "Full and hot: juniper, citrus oil, heather and a pepper tingle in the middle, with the floral house character still visible underneath.",
+    "finish": "Long, warm, peppery.",
+    "overall": "A navy gin with a floral heart: it keeps the Edinburgh character and gains the weight for a stirred drink.",
+    "heat": "High: 57.2% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 57.2%, full, hot.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The navy gin for a Martini and a Negroni.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Negroni",
+     "Pink Gin",
+     "Gin & Tonic"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Limited import."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander",
+      "heather"
+     ],
+     "spices": [
+      "pepper"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Edinburgh Gin (Ian Macleod Distillers)",
+    "year": "2016",
+    "place": "Edinburgh",
+    "why": "Cannonball is named for the One O'Clock Gun fired from Edinburgh Castle, and it was built as the navy-strength answer to the classic gin. The Szechuan pepper was added so the higher alcohol would have something to carry beyond heat, which is why the pepper tingle is the first thing a bartender notices.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Small copper pot stills at the Old Town distillery.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "57.2%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper and citrus.",
+    "aroma_mid": "Heather and Szechuan pepper.",
+    "aroma_late": "Warm pepper and floral notes.",
+    "texture_body": "Full, hot.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low to medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "edinburgh-gin",
+     "shared": "Same house.",
+     "different": "Cannonball is 57.2% with Szechuan pepper; the classic is 43% and floral.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy gins.",
+     "different": "Cannonball is peppery and floral; Plymouth Navy is soft and orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "sipsmith-vjop",
+     "shared": "Both are overproof.",
+     "different": "Cannonball is pepper and heather; V.J.O.P. is a juniper bomb.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/8",
+     "method": "Stir",
+     "why": "Strength carries it.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Pepper against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Pink Gin",
+     "ratio": "50/3 dashes/20 water",
+     "method": "Stir",
+     "why": "Navy tradition.",
+     "beginner_mistake": "Too many dashes.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "salmon",
+     "hard cheese",
+     "cured meat",
+     "grilled fish"
+    ],
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Cannonball",
+     "meaning": "Named for the One O'Clock Gun at Edinburgh Castle.",
+     "source": null
+    },
+    {
+     "term": "Szechuan pepper",
+     "meaning": "A numbing, citrus-adjacent spice; it tingles rather than burns.",
+     "source": null
+    },
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above.",
+     "source": null
+    },
+    {
+     "term": "One O'Clock Gun",
+     "meaning": "The Edinburgh Castle gun the bottling is named after.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Cannonball",
+     "abv": "57.2%",
+     "age": "Unaged",
+     "production_difference": "Navy strength, Szechuan pepper",
+     "taste_difference": "Peppery, floral",
+     "when_to_use": "Martini",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Edinburgh Gin Classic",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "14 botanicals",
+     "taste_difference": "Floral, citrus",
+     "when_to_use": "House pour",
+     "thai_availability": "Available"
+    },
+    {
+     "name": "Seaside",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Coastal botanicals",
+     "taste_difference": "Saline",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, orange peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12; its fullness takes more vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts, orange peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard; orange slice.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup; heather and honey work.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the gin is already floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse, and no violette.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml raspberry; the gin is soft enough to carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2016",
+     "event": "Cannonball is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still part of the Edinburgh Gin range beside the classic and Seaside.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เอดินบะระ แคนนอนบอล เป็นจินเนวีสเตร็งธ์ 57.2% ครับ มีพริกเสฉวนทำให้ปลายลิ้นชา กลิ่นจินเนอร์และเฮเทอร์ตามมา เหมาะทำมาร์ตินี่และเนโกรนิครับ",
+    "phonetic": "Edinburgh Cannonball: e-din-ba-ra khaen-non-bol",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "57.2% on the label.",
+     "A pepper tingle on the mid-palate.",
+     "Edinburgh address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper, citrus and pepper with a long warm finish.",
+     "Mediocre: hot alcohol and a dusty pepper."
+    ],
+    "misconceptions": [
+     "'It is the classic at a higher strength.' Szechuan pepper is added.",
+     "'Navy gin is only for gunpowder drinks.' It makes a fine Martini.",
+     "'Pepper makes it spicy-hot.' Szechuan numbs."
+    ],
+    "bar_value": "The navy gin with a floral heart for a Martini with grip."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.edinburghgin.com/cannonball-gin",
+    "note": "57.2% on the Edinburgh Gin site.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "pickerings-navy-strength",
+   "name": "Pickering's Navy Strength Gin",
+   "name_th": "พิกเกอริงส์ เนวีสเตร็งธ์ จิน",
+   "abv": "57.1%",
+   "abv_note": "57.1% on the Summerhall distillery and Pickering's product pages.",
+   "country": "United Kingdom",
+   "region": "Edinburgh, Scotland (Summerhall)",
+   "base_material": "Neutral spirit pot-distilled with the Pickering's nine-botanical bill, bottled at 57.1%",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "The Pickering's bill at 57.1%: the cardamom and clove get louder and the soft body firms up, which is exactly what the 42% version lacks in a stirred drink.",
+   "production": {
+    "method": "Copper pot distillation at Summerhall, bottled at 57.1%.",
+    "ageing": "Unaged",
+    "defining_step": "Navy strength on a spice-led bill: cardamom and clove rather than juniper lead the high-proof version."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Cardamom",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Orange peel",
+     "Cinnamon",
+     "Clove"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Cardamom"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the nine botanicals; weights are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Cardamom and clove first, warmer and bigger than the 42%, with juniper and citrus peel behind.",
+    "palate": "Full and hot: cardamom, clove, juniper and citrus oil, with a firm, oily body. The spice that was a background note at 42% is the main event here.",
+    "finish": "Long, warm, spicy.",
+    "overall": "A spice-led navy gin: it keeps the Pickering's character and gains the grip a Negroni needs.",
+    "heat": "High: 57.1% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 57.1%, full, oily.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The spice navy gin for a Negroni and a Martini.",
+    "classic_drinks": [
+     "Negroni",
+     "Dry Martini",
+     "Pink Gin",
+     "Gin & Tonic"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "cinnamon"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Marcus Pickering and Matt Gammell",
+    "year": "2016",
+    "place": "Edinburgh",
+    "why": "The navy strength came after bartenders asked for a version of the nine-botanical gin that would survive a stirred drink. Rather than reformulate, the distillery bottled the same bill at 57.1%, which pushed the cardamom and clove to the front and made the gin read spicier than the 42% original.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Copper pot stills at Summerhall.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "57.1%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Cardamom and clove.",
+    "aroma_mid": "Juniper and citrus peel.",
+    "aroma_late": "Warm spice and a dry finish.",
+    "texture_body": "Full, oily.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low to medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "pickerings-gin",
+     "shared": "Same recipe.",
+     "different": "57.1% instead of 42%: spicier, hotter, more grip.",
+     "substitute": "No: same gin, different strength.",
+     "note": ""
+    },
+    {
+     "vs": "edinburgh-cannonball",
+     "shared": "Both are Edinburgh navy gins.",
+     "different": "Pickering's is cardamom and clove; Cannonball is Szechuan pepper and heather.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy.",
+     "different": "Pickering's is spice-led; Plymouth Navy is soft and orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Clove and cardamom against Campari.",
+     "beginner_mistake": "Too much vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/8",
+     "method": "Stir",
+     "why": "Strength carries it.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Pink Gin",
+     "ratio": "50/3 dashes/20 water",
+     "method": "Stir",
+     "why": "Navy tradition.",
+     "beginner_mistake": "Too many dashes.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "spiced meat",
+     "hard cheese",
+     "cured sausage",
+     "grilled fish"
+    ],
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above.",
+     "source": null
+    },
+    {
+     "term": "Summerhall",
+     "meaning": "The former veterinary school that houses the distillery.",
+     "source": null
+    },
+    {
+     "term": "Clove",
+     "meaning": "A warm spice that reads medicinal if it leads; here it is balanced by cardamom.",
+     "source": null
+    },
+    {
+     "term": "Navy strength",
+     "meaning": "The historic 57% threshold at which spilled gin would still let gunpowder burn.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Navy Strength",
+     "abv": "57.1%",
+     "age": "Unaged",
+     "production_difference": "Same bill at 57.1%",
+     "taste_difference": "Spicier, hotter",
+     "when_to_use": "Negroni",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Pickering's Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Nine botanicals",
+     "taste_difference": "Soft spice",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, orange peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10: clove and vermouth work.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; the spice holds.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, orange slice.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; clove and violette pair.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, orange twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2016",
+     "event": "Navy Strength is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still sold beside the 42% original from Summerhall.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "พิกเกอริงส์ เนวีสเตร็งธ์ ดีกรี 57.1% ครับ สูตรเดียวกับรุ่น 42% แต่แรงกว่า กระวานและกานพลูชัดขึ้นมาก เหมาะทำเนโกรนิและมาร์ตินี่ครับ",
+    "phonetic": "Pickering's Navy: phik-ker-ring nee-wii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "57.1% on the label.",
+     "Cardamom and clove, louder than the 42%.",
+     "Summerhall address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: cardamom, clove and citrus with a long warm finish.",
+     "Mediocre: dusty spice and raw alcohol."
+    ],
+    "misconceptions": [
+     "'It is a different recipe.' Same bill.",
+     "'Navy gin means juniper.' This one is spice-led.",
+     "'57.1% is only for shots.' It makes a proper Negroni."
+    ],
+    "bar_value": "The spice navy gin for a bar that stirs Negronis."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.pickeringingsgin.com/",
+    "note": "57.1% on the Pickering's and Summerhall product pages.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "herno-navy-strength",
+   "name": "Hernö Navy Strength Gin",
+   "name_th": "แฮร์เนอ เนวีสเตร็งธ์ จิน",
+   "abv": "57%",
+   "abv_note": "57% on the Hernö product page and trade listings.",
+   "country": "Sweden",
+   "region": "Härnösand, Ångermanland",
+   "base_material": "Organic neutral spirit pot-distilled with the Hernö bill, bottled at 57%",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "The Hernö Dry Gin at 57%: the juniper and the Nordic botanicals concentrate, and the clean character survives the alcohol.",
+   "production": {
+    "method": "Copper pot distillation at Härnösand, bottled at 57%.",
+    "ageing": "Unaged",
+    "defining_step": "Navy strength on an eight-botanical juniper-led bill: nothing to hide behind at 57%."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Lingonberry",
+     "Meadowsweet",
+     "Cassia"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the botanicals; weights are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Juniper and lemon, bigger and sharper, with lingonberry and a soft floral note.",
+    "palate": "Full and hot: juniper leads, citrus oil follows, lingonberry tartness and cassia give a dry, firm middle. The alcohol is high but clean.",
+    "finish": "Long, dry, juniper.",
+    "overall": "A precise navy gin: juniper, citrus and berry, with no sweetness and no soft edges.",
+    "heat": "High: 57% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 57%, full, clean.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The navy gin for a Martini and a Pink Gin.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Pink Gin",
+     "Negroni",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cassia"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "tropical fruit"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Hernö",
+    "year": "2015",
+    "place": "Härnösand, Sweden",
+    "why": "Hernö built its navy strength for export markets where the 40.5% dry gin was seen as too delicate for stirred drinks. The same eight botanicals go in at the same proportions, and the higher strength simply concentrates what was already there, which is why it still tastes clean rather than hot.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Copper pot stills at Härnösand.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Organic neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "57%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper and lemon.",
+    "aroma_mid": "Lingonberry and meadowsweet.",
+    "aroma_late": "Dry juniper and warm spice.",
+    "texture_body": "Full, clean.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "herno-gin",
+     "shared": "Same recipe.",
+     "different": "57% instead of 40.5%: bigger, hotter, more grip.",
+     "substitute": "No: same gin, different strength.",
+     "note": ""
+    },
+    {
+     "vs": "sipsmith-vjop",
+     "shared": "Both are overproof juniper gins.",
+     "different": "Hernö is cleaner and drier; V.J.O.P. is heavier and more piney.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy.",
+     "different": "Hernö is juniper-led and dry; Plymouth is soft and orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/8",
+     "method": "Stir",
+     "why": "Juniper and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Pink Gin",
+     "ratio": "50/3 dashes/20 water",
+     "method": "Stir",
+     "why": "Navy tradition.",
+     "beginner_mistake": "Too many dashes.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Holds against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "herring",
+     "oysters",
+     "hard cheese",
+     "rye bread"
+    ],
+    "avoid": [
+     "cream dessert",
+     "tropical fruit"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above.",
+     "source": null
+    },
+    {
+     "term": "Lingonberry",
+     "meaning": "A tart Nordic berry used for acidity.",
+     "source": null
+    },
+    {
+     "term": "Organic",
+     "meaning": "The base spirit is certified organic.",
+     "source": null
+    },
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above; the strength at which gunpowder would still light.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Hernö Navy Strength",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Same bill at 57%",
+     "taste_difference": "Bigger, juniper",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Hernö Gin",
+     "abv": "40.5%",
+     "age": "Unaged",
+     "production_difference": "Eight botanicals",
+     "taste_difference": "Clean, dry",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Hernö Old Tom",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Sweetened",
+     "taste_difference": "Soft",
+     "when_to_use": "Martinez",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10: juniper and vermouth, nothing else.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; it is dry and juniper-led.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is dry.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette only.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2015",
+     "event": "Navy Strength is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still sold beside the Dry Gin and Old Tom from Härnösand.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "แฮร์เนอ เนวีสเตร็งธ์ ดีกรี 57% ครับ สูตรเดียวกับรุ่น 40.5% แต่แรงกว่า จินเนอร์และมะนาวชัดขึ้น รสแห้งสะอาด เหมาะทำมาร์ตินี่และพิงก์จินครับ",
+    "phonetic": "Hernö Navy: hae-neu nee-wii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "57% on the label.",
+     "Juniper first, no sweetness.",
+     "Härnösand on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper, citrus and berry with a long dry finish.",
+     "Mediocre: hot alcohol and a thin middle."
+    ],
+    "misconceptions": [
+     "'It is a different recipe.' Same bill.",
+     "'Navy gin must be rough.' This one is clean.",
+     "'57% needs a mixer.' A Martini works."
+    ],
+    "bar_value": "The clean navy gin for a precise Martini."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.hernogin.com/products",
+    "note": "57% on the Hernö product page.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "bathtub-navy-strength",
+   "name": "Bathtub Gin Navy Strength",
+   "name_th": "เบธทับ เนวีสเตร็งธ์ จิน",
+   "abv": "57%",
+   "abv_note": "57% on trade listings.",
+   "country": "United Kingdom",
+   "region": "Kent, England (Ableforth's)",
+   "base_material": "Cold-compounded gin at navy strength",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "The compounded Bathtub at 57%: orange peel and clove get louder and the oily texture thickens.",
+   "production": {
+    "method": "Cold compounding: a distilled gin steeped with fresh botanicals, bottled at 57%.",
+    "ageing": "Unaged",
+    "defining_step": "Compounding at navy strength, which is rare: most navy gins are redistilled."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Cardamom",
+     "Cinnamon",
+     "Clove",
+     "Orange peel",
+     "Cassia"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the steeped botanicals including fresh orange peel; weights are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Orange peel and clove, big and warm, with juniper and cinnamon behind.",
+    "palate": "Full and oily: orange oil, clove, cardamom and juniper, with the raw steeped character sharper at 57%. The heat is real but the oil carries it.",
+    "finish": "Long, spicy, warm.",
+    "overall": "A compounded navy gin: fruit and spice at high strength, better in a Negroni than neat.",
+    "heat": "High: 57% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 57%, full, oily.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The spicy navy gin for a Negroni.",
+    "classic_drinks": [
+     "Negroni",
+     "Pink Gin",
+     "Gin & Tonic",
+     "Tom Collins"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping",
+     "Delicate drinks"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "cinnamon",
+      "cassia"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "delicate fish",
+     "cream"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Ableforth's",
+    "year": "2014",
+    "place": "Kent, England",
+    "why": "The navy strength came after bartenders found the 43.3% Bathtub too soft for stirred drinks. Because the gin is compounded rather than redistilled, raising the strength concentrates the steeped orange and clove directly, which is why this version reads much spicier than the standard bottle rather than simply hotter.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "The base gin is distilled elsewhere; the steeping is done in Kent.",
+    "distillations": "No distillation after compounding.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Distilled gin plus steeped botanicals.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not chill filtered; may haze.",
+    "bottling_strength": "57%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Orange peel and clove.",
+    "aroma_mid": "Juniper and cinnamon.",
+    "aroma_late": "Warm spice and citrus oil.",
+    "texture_body": "Full, oily.",
+    "sweetness": "Medium.",
+    "acidity": "Low.",
+    "bitterness": "Low to medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "bathtub-gin",
+     "shared": "Same method.",
+     "different": "57% instead of 43.3%: spicier and oilier.",
+     "substitute": "No: same gin, different strength.",
+     "note": ""
+    },
+    {
+     "vs": "opihr-oriental-gin",
+     "shared": "Both are spice-led.",
+     "different": "Bathtub is orange and clove; Opihr is pepper and cumin.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy.",
+     "different": "Bathtub is compounded and spicy; Plymouth is soft and orange-led.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Clove and orange against Campari.",
+     "beginner_mistake": "Too much vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Pink Gin",
+     "ratio": "50/3 dashes/20 water",
+     "method": "Stir",
+     "why": "Navy tradition.",
+     "beginner_mistake": "Too many dashes.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50/20/15/soda",
+     "method": "Build",
+     "why": "Fruity and long.",
+     "beginner_mistake": "Flat soda.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "spiced meat",
+     "hard cheese",
+     "charcuterie",
+     "orange dessert"
+    ],
+    "avoid": [
+     "delicate fish",
+     "cream"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Cold compounding",
+     "meaning": "Steeping botanicals in a finished spirit.",
+     "source": null
+    },
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above.",
+     "source": null
+    },
+    {
+     "term": "Haze",
+     "meaning": "Compounded gin can haze; that is the method.",
+     "source": null
+    },
+    {
+     "term": "Compounding",
+     "meaning": "Steeping botanicals in a finished gin instead of redistilling them.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Navy Strength",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Compounded at 57%",
+     "taste_difference": "Spicy, oily",
+     "when_to_use": "Negroni",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Bathtub Gin",
+     "abv": "43.3%",
+     "age": "Unaged",
+     "production_difference": "Cold compounded",
+     "taste_difference": "Orange, clove",
+     "when_to_use": "G&T",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Bathtub Old Tom",
+     "abv": "42.4%",
+     "age": "Unaged",
+     "production_difference": "Sweetened",
+     "taste_difference": "Softer",
+     "when_to_use": "Martinez",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, orange peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: orange and clove need vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; clove holds against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard; orange slice.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial and an orange twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; clove and violette are a pair.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, orange twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2014",
+     "event": "Navy Strength Bathtub is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still sold beside the 43.3% original as part of the Ableforth's range.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เบธทับ เนวีสเตร็งธ์ ดีกรี 57% ครับ เป็นจินแบบ cold compound กลิ่นเปลือกส้มและกานพลูจัดกว่าเดิมมาก เหมาะทำเนโกรนิครับ",
+    "phonetic": "Bathtub Navy: baath-thap nee-wii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "57% on the label.",
+     "Orange peel and clove, sharper than the 43.3%.",
+     "A slight haze is normal."
+    ],
+    "good_vs_mediocre": [
+     "Good: orange oil, clove and juniper with a long warm finish.",
+     "Mediocre: raw alcohol and muddy spice."
+    ],
+    "misconceptions": [
+     "'Navy strength Bathtub is redistilled.' It is compounded.",
+     "'Compounded gin cannot be navy strength.' It can.",
+     "'Haze means it is off.' It is the method."
+    ],
+    "bar_value": "The spicy navy gin for a Negroni with a difference."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/gin/ableforths/",
+    "note": "57% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "tarquins-seadog",
+   "name": "Tarquin's Seadog Gin",
+   "name_th": "ทาร์ควินส์ ซีด็อก จิน",
+   "abv": "57%",
+   "abv_note": "57% on the Tarquin's site; some retail listings show 42%, which is the Cornish Dry, so the label is the check.",
+   "country": "United Kingdom",
+   "region": "Wadebridge, Cornwall",
+   "base_material": "Neutral spirit pot-distilled with the Tarquin's bill, bottled at navy strength",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "Tarquin's at 57% with the violets and citrus pushed forward: a floral navy gin rather than a juniper bomb.",
+   "production": {
+    "method": "Copper pot distillation in Cornwall, bottled at 57%.",
+    "ageing": "Unaged",
+    "defining_step": "Navy strength on a floral bill: the violet and orange blossom survive the alcohol."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Green cardamom",
+     "Devon violets",
+     "Orange blossom",
+     "Lemon peel"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the violets and orange blossom; weights are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Violet and orange blossom, bigger and warmer than the 42%, with juniper and cardamom behind.",
+    "palate": "Full and floral: violet, blossom, juniper, a firm hot body. The flowers carry at 57% where a citrus gin would go flat.",
+    "finish": "Long, floral, warm.",
+    "overall": "A floral navy gin: unusual, and it makes a Martini that tastes of violets rather than of pine.",
+    "heat": "High: 57% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 57%, full, soft.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The floral navy gin for a Martini and a Pink Gin.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Pink Gin",
+     "Negroni",
+     "Gin & Tonic"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Tarquin Leadbetter",
+    "year": "2018",
+    "place": "Wadebridge, Cornwall",
+    "why": "Seadog was built as the navy-strength version of the Cornish Dry, and the name is a reference to the Cornish coast rather than to any naval tradition. Because the house bill is floral, the higher strength produces a violet-forward navy gin, which is the opposite of what most drinkers expect from 57%.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Copper pot stills at Wadebridge.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "57%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Violet and blossom.",
+    "aroma_mid": "Juniper and cardamom.",
+    "aroma_late": "Warm floral finish.",
+    "texture_body": "Full, soft.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low to medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "tarquins-cornish-dry-gin",
+     "shared": "Same house.",
+     "different": "Seadog is 57% and floral; the Cornish Dry is 42%.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "rockrose-navy-strength",
+     "shared": "Both are floral navy gins.",
+     "different": "Seadog is violet; Rock Rose is rose root and berry.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy.",
+     "different": "Seadog is floral; Plymouth Navy is soft and orange-led.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Violet and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Pink Gin",
+     "ratio": "50/3 dashes/20 water",
+     "method": "Stir",
+     "why": "Floral and bitter.",
+     "beginner_mistake": "Too many dashes.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "40/160",
+     "method": "Build",
+     "why": "Dilute it.",
+     "beginner_mistake": "Too much gin.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "salmon",
+     "soft cheese",
+     "elderflower dessert",
+     "white fish"
+    ],
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Seadog",
+     "meaning": "A sailor's term; the name of the navy-strength bottling.",
+     "source": null
+    },
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above.",
+     "source": null
+    },
+    {
+     "term": "Devon violet",
+     "meaning": "The flower that defines the house bill.",
+     "source": null
+    },
+    {
+     "term": "Seadog",
+     "meaning": "A sailor's term; the name of the navy-strength bottling, not a style.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 4,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Seadog",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Navy strength",
+     "taste_difference": "Floral, hot",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Cornish Dry Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Seven botanicals",
+     "taste_difference": "Violet, floral",
+     "when_to_use": "G&T",
+     "thai_availability": "Limited"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10: violet and vermouth work.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; the floral note rounds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup: it is already floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; floral on floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse, no violette.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2018",
+     "event": "Seadog is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still sold beside the Cornish Dry as the navy-strength bottling.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ทาร์ควินส์ ซีด็อก เป็นจินเนวีสเตร็งธ์ 57% ครับ สูตรเดียวกับคอร์นิชดรายแต่แรงกว่า กลิ่นไวโอเล็ตและดอกส้มชัด เหมาะทำมาร์ตินี่และพิงก์จินครับ",
+    "phonetic": "Tarquin's Seadog: thaa-khwin sii-dok",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "57% on the label; 42% is the Cornish Dry.",
+     "Violet on the nose, hotter than the 42%.",
+     "Cornwall on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: violet, blossom and juniper with a long warm finish.",
+     "Mediocre: perfumed and hot."
+    ],
+    "misconceptions": [
+     "'It is the Cornish Dry at a higher strength.' It is, and the flowers change the drink.",
+     "'Navy gin must be juniper-led.' Not this one.",
+     "'42% is the same bottle.' Different strength."
+    ],
+    "bar_value": "The navy gin that makes a violet Martini."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://tarquinsgin.com/",
+    "note": "57% on the Tarquin's site; some retail listings show 42%, which is the Cornish Dry.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "sacred-old-tom-gin",
+   "name": "Sacred Old Tom Gin",
+   "name_th": "เซเคร็ด โอลด์ทอม จิน",
+   "abv": "48%",
+   "abv_note": "48% on trade listings.",
+   "country": "United Kingdom",
+   "region": "Highgate, London",
+   "base_material": "Vacuum-distilled gin with a small amount of sugar, bottled at 48%",
+   "style_family": "Old Tom",
+   "what_makes_it_different": "An Old Tom at 48%: lightly sweetened but stronger than most, so it keeps a dry frame under the sugar.",
+   "production": {
+    "method": "Vacuum distillation, then a small sugar addition to the Old Tom style, bottled at 48%.",
+    "ageing": "Unaged",
+    "defining_step": "A high-strength Old Tom: the sweetness is a rounding, not a syrup."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Cardamom",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Orange peel",
+     "Nutmeg",
+     "Sugar (added)"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Cardamom"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the botanical bill; the sugar quantity is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Juniper and cardamom first, then a soft honeyed sweetness and citrus peel.",
+    "palate": "Round and warm: juniper, cardamom, a light sweetness that softens the edges, and a firm alcoholic body from the 48%.",
+    "finish": "Medium, warm, gently sweet.",
+    "overall": "A grown-up Old Tom: sweet enough to round a Martinez, strong enough to keep it from tasting like a liqueur.",
+    "heat": "Present but clean at 48%.",
+    "botanical_intensity": "Old Tom at 48%, full, round.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The Old Tom for a Martinez and a Tom Collins.",
+    "classic_drinks": [
+     "Martinez",
+     "Tom Collins",
+     "Old Tom & Tonic",
+     "Gin Old Fashioned"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Dry Martinis",
+     "Guests avoiding sugar"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "nutmeg"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "raw shellfish",
+     "light salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Sacred Spirits (Ian Hart)",
+    "year": "2010s",
+    "place": "Highgate, London",
+    "why": "Sacred made its Old Tom for the Martinez revival, when bartenders needed a sweetened gin that was not a liqueur. The 48% bottling is higher than most Old Toms, which keeps the sugar from dominating and lets the cardamom and citrus still read through the drink.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Vacuum still.",
+    "distillations": "Single vacuum distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "48%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper and cardamom.",
+    "aroma_mid": "Honeyed sweetness and citrus.",
+    "aroma_late": "Warm spice and a soft finish.",
+    "texture_body": "Full, round.",
+    "sweetness": "Medium.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "haymans-old-tom",
+     "shared": "Both are Old Toms.",
+     "different": "Sacred is 48% and drier-edged; Hayman's is 40% and softer.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "ransoms-old-tom-gin",
+     "shared": "Both are Old Toms.",
+     "different": "Sacred is unaged; Ransom is barrel-aged and malty.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "sacred-gin",
+     "shared": "Same distillery.",
+     "different": "Old Tom is sweetened and 48%; the London Dry is dry at 40%.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Martinez",
+     "ratio": "45/25/5",
+     "method": "Stir",
+     "why": "This is the drink it was made for.",
+     "beginner_mistake": "Too much maraschino.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50/20/10/soda",
+     "method": "Build",
+     "why": "Less syrup: it is already sweet.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Old Fashioned",
+     "ratio": "50 ml gin, 2 dashes bitters, orange peel",
+     "method": "Stir",
+     "why": "No syrup needed.",
+     "beginner_mistake": "Adding syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "cured ham",
+     "soft cheese",
+     "dried fruit",
+     "duck"
+    ],
+    "avoid": [
+     "raw shellfish",
+     "light salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Old Tom",
+     "meaning": "A 19th-century lightly sweetened gin style.",
+     "source": null
+    },
+    {
+     "term": "48%",
+     "meaning": "Higher than most Old Toms, which are usually 40-43%.",
+     "source": null
+    },
+    {
+     "term": "Sugar addition",
+     "meaning": "Added after distillation, which is allowed for Old Tom but not for London Dry.",
+     "source": null
+    },
+    {
+     "term": "Old Tom",
+     "meaning": "A 19th-century lightly sweetened gin style, between genever and London Dry.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "all_expressions": [
+    {
+     "name": "Sacred Old Tom",
+     "abv": "48%",
+     "age": "Unaged",
+     "production_difference": "Lightly sweetened",
+     "taste_difference": "Round, warm",
+     "when_to_use": "Martinez",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Sacred Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Dry",
+     "taste_difference": "Cardamom, citrus",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Sacred Cardamom Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Extra cardamom",
+     "taste_difference": "Spicier",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, orange peel: the malt needs a rounder garnish.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12; the oak takes more vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "35 ml gin, 25 ml vermouth: it is already sweet.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml gin, 10 ml syrup only.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is sweet.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Skip the violette: malt and violette fight.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse, and no maraschino.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 5 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, but use a dry triple sec.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup; the malt is sweet.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2010s",
+     "event": "Sacred adds an Old Tom to the range.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still a small London bottling at 48%, sold in limited volumes.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เซเคร็ด โอลด์ทอม เป็นจินสไตล์โอลด์ทอมครับ 48% หวานเล็กน้อยจากน้ำตาลที่เติมหลังกลั่น กลิ่นกระวานและซิตรัสยังชัด เหมาะทำมาร์ติเนซครับ",
+    "phonetic": "Sacred Old Tom: sey-khret ool-thom",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "48% and 'Old Tom' on the label.",
+     "A soft sweetness on the mid-palate.",
+     "Highgate address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: cardamom and citrus with a light sweetness and a warm finish.",
+     "Mediocre: sweet and soft with no gin line."
+    ],
+    "misconceptions": [
+     "'Old Tom is a liqueur.' It is a gin style.",
+     "'Sweet means weak.' This one is 48%.",
+     "'It is only for Martinez.' A Collins works too."
+    ],
+    "bar_value": "The Old Tom for a bar that serves Martinez."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/gin/sacred-spirits-company/",
+    "note": "48% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Old Tom",
+   "style_key": "old-tom"
+  },
+  {
+   "id": "herno-old-tom",
+   "name": "Hernö Old Tom Gin",
+   "name_th": "แฮร์เนอ โอลด์ทอม จิน",
+   "abv": "43%",
+   "abv_note": "43% on trade listings.",
+   "country": "Sweden",
+   "region": "Härnösand, Ångermanland",
+   "base_material": "Organic neutral spirit pot-distilled with the Hernö bill, lightly sweetened",
+   "style_family": "Old Tom",
+   "what_makes_it_different": "A Nordic Old Tom: the clean juniper of the dry gin with a light honey sweetness and a little more body.",
+   "production": {
+    "method": "Copper pot distillation of the Hernö bill, then a small sugar addition.",
+    "ageing": "Unaged",
+    "defining_step": "Restraint: the sweetness is barely there, which makes it the driest Old Tom in most bars."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Lingonberry",
+     "Meadowsweet",
+     "Cassia",
+     "Sugar (added)"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the botanicals; the sugar quantity is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Juniper and lemon first, then meadowsweet and a faint honey sweetness.",
+    "palate": "Clean and dry-edged: juniper, citrus, lingonberry tartness, and just enough sugar to round the edges without making it sweet.",
+    "finish": "Medium, dry, softly sweet.",
+    "overall": "The driest Old Tom here: a sweetened gin for people who do not like sweet drinks.",
+    "heat": "Low to moderate at 43%.",
+    "botanical_intensity": "Old Tom at 43%, medium, clean.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The dry Old Tom for a Martinez.",
+    "classic_drinks": [
+     "Martinez",
+     "Tom Collins",
+     "Old Tom & Tonic",
+     "Gin Old Fashioned"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a rich Old Tom"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cassia"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "heavy spice",
+     "tropical fruit"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Hernö (Jon Hillgren)",
+    "year": "2013",
+    "place": "Härnösand, Sweden",
+    "why": "Hernö added an Old Tom because Swedish bartenders wanted a Martinez gin with the house juniper character. The sugar is kept to the minimum the style allows, so the result reads closer to the dry gin than to a British Old Tom, and that restraint is deliberate rather than an accident of recipe.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Copper pot stills at Härnösand.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Organic neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper and lemon.",
+    "aroma_mid": "Meadowsweet and lingonberry.",
+    "aroma_late": "Soft sweetness and a dry tail.",
+    "texture_body": "Medium, clean.",
+    "sweetness": "Low to medium.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "haymans-old-tom",
+     "shared": "Both are Old Toms.",
+     "different": "Hernö is drier and 43%; Hayman's is softer and 40%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "ransoms-old-tom-gin",
+     "shared": "Both are Old Toms.",
+     "different": "Hernö is unaged and dry; Ransom is cask-aged and malty.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "herno-gin",
+     "shared": "Same distillery.",
+     "different": "Old Tom is lightly sweetened at 43%; the Dry Gin is 40.5%.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Martinez",
+     "ratio": "45/25/5",
+     "method": "Stir",
+     "why": "Its dryness suits the maraschino.",
+     "beginner_mistake": "Too much maraschino.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50/20/10/soda",
+     "method": "Build",
+     "why": "Less syrup.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Old Tom & Tonic",
+     "ratio": "50/150",
+     "method": "Build",
+     "why": "Light sweetness and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "herring",
+     "cured meat",
+     "soft cheese",
+     "berry dessert"
+    ],
+    "avoid": [
+     "heavy spice",
+     "tropical fruit"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Old Tom",
+     "meaning": "A lightly sweetened gin style from the 19th century.",
+     "source": null
+    },
+    {
+     "term": "Lingonberry",
+     "meaning": "A Nordic berry, tart and slightly bitter.",
+     "source": null
+    },
+    {
+     "term": "Meadowsweet",
+     "meaning": "A meadow flower with an almond-honey aroma.",
+     "source": null
+    },
+    {
+     "term": "Old Tom",
+     "meaning": "A lightly sweetened gin style; here the sugar is kept to a minimum.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Hernö Old Tom",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Lightly sweetened",
+     "taste_difference": "Dry-edged, juniper",
+     "when_to_use": "Martinez",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Hernö Gin",
+     "abv": "40.5%",
+     "age": "Unaged",
+     "production_difference": "Eight botanicals",
+     "taste_difference": "Juniper, dry",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Hernö Navy Strength",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Higher strength",
+     "taste_difference": "Hotter",
+     "when_to_use": "Navy drinks",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10: juniper and vermouth, nothing else.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; it is dry and juniper-led.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is dry.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette only.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2013",
+     "event": "Hernö Old Tom is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still sold beside the Dry Gin and Navy Strength from Härnösand.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "แฮร์เนอ โอลด์ทอม เป็นโอลด์ทอมที่แห้งที่สุดในกลุ่มครับ 43% หวานแค่นิดเดียว กลิ่นจินเนอร์และมะนาวยังชัด เหมาะทำมาร์ติเนซสำหรับคนไม่ชอบหวานครับ",
+    "phonetic": "Hernö Old Tom: hae-neu ool-thom",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43% and 'Old Tom' on the label.",
+     "A faint sweetness, not a syrup.",
+     "Härnösand on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper and citrus with a light sweetness and a dry finish.",
+     "Mediocre: sweet and thin."
+    ],
+    "misconceptions": [
+     "'Old Tom is sweet.' This one is barely sweet.",
+     "'It is the Dry Gin.' Different strength and a sugar addition.",
+     "'It is only for Martinez.' A Collins works."
+    ],
+    "bar_value": "The Old Tom for guests who say they hate sweet drinks."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/gin/herno/herno-old-tom-gin/",
+    "note": "43% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Old Tom",
+   "style_key": "old-tom"
+  },
+  {
+   "id": "bathtub-old-tom",
+   "name": "Bathtub Gin Old Tom",
+   "name_th": "เบธทับ โอลด์ทอม จิน",
+   "abv": "42.4%",
+   "abv_note": "42.4% on trade listings and the Gin Guild.",
+   "country": "United Kingdom",
+   "region": "Kent, England (Ableforth's)",
+   "base_material": "Cold-compounded gin, lightly sweetened to the Old Tom style",
+   "style_family": "Old Tom",
+   "what_makes_it_different": "A compounded Old Tom: the steeped orange and clove of Bathtub with a light sugar rounding, at 42.4%.",
+   "production": {
+    "method": "Cold compounding, then a small sugar addition, bottled at 42.4%.",
+    "ageing": "Unaged",
+    "defining_step": "The Bathtub steep with an Old Tom sugar: fruit and spice, rounded rather than sharp."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Cardamom",
+     "Cinnamon",
+     "Clove",
+     "Orange peel",
+     "Cassia",
+     "Sugar (added)"
+    ],
+    "count": 10,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the steeped botanicals; the sugar quantity is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Orange peel and clove first, then a soft sweetness and juniper.",
+    "palate": "Round and warm: orange oil, clove, cardamom and a light sugar that softens the raw steep. The body is full and oily.",
+    "finish": "Medium, warm, gently sweet.",
+    "overall": "A fruit-forward Old Tom: orange and clove, sweet enough for a Martinez but not a liqueur.",
+    "heat": "Low to moderate at 42.4%.",
+    "botanical_intensity": "Old Tom at 42.4%, full, round.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The Old Tom for a Martinez and a Tom Collins.",
+    "classic_drinks": [
+     "Martinez",
+     "Tom Collins",
+     "Old Tom & Tonic",
+     "Gin Old Fashioned"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Dry Martinis",
+     "Guests avoiding sugar"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "cinnamon",
+      "cassia"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "raw fish",
+     "light salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Ableforth's",
+    "year": "2015",
+    "place": "Kent, England",
+    "why": "Ableforth's added an Old Tom to the Bathtub range because the compounded orange and clove bill already leaned sweet, so a light sugar addition made the style rather than changing the character. It is the only one of the three Bathtub bottlings that is meant for a Martinez rather than a G&T.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Base gin distilled elsewhere; steeping in Kent.",
+    "distillations": "No distillation after compounding.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Distilled gin, steeped botanicals, sugar.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not chill filtered; may haze.",
+    "bottling_strength": "42.4%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Orange peel and clove.",
+    "aroma_mid": "Soft sweetness and juniper.",
+    "aroma_late": "Warm spice, gentle finish.",
+    "texture_body": "Full, round.",
+    "sweetness": "Medium.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "haymans-old-tom",
+     "shared": "Both are Old Toms.",
+     "different": "Bathtub is orange and clove; Hayman's is citrus and spice, softer.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "sacred-old-tom-gin",
+     "shared": "Both are Old Toms.",
+     "different": "Bathtub is fruitier and 42.4%; Sacred is drier-edged at 48%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "bathtub-gin",
+     "shared": "Same base.",
+     "different": "Old Tom is sweetened; the standard is dry.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Martinez",
+     "ratio": "45/25/5",
+     "method": "Stir",
+     "why": "Orange and maraschino work.",
+     "beginner_mistake": "Too much maraschino.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50/20/10/soda",
+     "method": "Build",
+     "why": "Less syrup.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Old Fashioned",
+     "ratio": "50 ml gin, 2 dashes bitters, orange peel",
+     "method": "Stir",
+     "why": "No syrup needed.",
+     "beginner_mistake": "Adding syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "cured ham",
+     "orange dessert",
+     "soft cheese",
+     "duck"
+    ],
+    "avoid": [
+     "raw fish",
+     "light salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Old Tom",
+     "meaning": "A lightly sweetened gin style.",
+     "source": null
+    },
+    {
+     "term": "Compounding",
+     "meaning": "Steeping botanicals in finished spirit.",
+     "source": null
+    },
+    {
+     "term": "42.4%",
+     "meaning": "Lower than the dry Bathtub because of the sugar addition.",
+     "source": null
+    },
+    {
+     "term": "Old Tom",
+     "meaning": "A lightly sweetened gin style, revived in the 2010s.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 3,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Bathtub Old Tom",
+     "abv": "42.4%",
+     "age": "Unaged",
+     "production_difference": "Sweetened compound",
+     "taste_difference": "Orange, clove, sweet",
+     "when_to_use": "Martinez",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Bathtub Gin",
+     "abv": "43.3%",
+     "age": "Unaged",
+     "production_difference": "Cold compounded",
+     "taste_difference": "Orange, clove",
+     "when_to_use": "G&T",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Bathtub Navy Strength",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Compounded at 57%",
+     "taste_difference": "Spicy, hot",
+     "when_to_use": "Negroni",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, orange peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: orange and clove need vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; clove holds against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard; orange slice.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial and an orange twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; clove and violette are a pair.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, orange twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2015",
+     "event": "Bathtub Old Tom is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still the sweetened Bathtub, sold beside the dry and navy bottlings.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เบธทับ โอลด์ทอม เป็นโอลด์ทอมแบบ cold compound ครับ 42.4% กลิ่นส้มและกานพลู หวานเล็กน้อย รสกลม เหมาะทำมาร์ติเนซครับ",
+    "phonetic": "Bathtub Old Tom: baath-thap ool-thom",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42.4% and 'Old Tom' on the label.",
+     "Orange and clove on the nose with a sweet edge.",
+     "Slight haze is normal."
+    ],
+    "good_vs_mediocre": [
+     "Good: orange, clove and juniper with a light sweetness.",
+     "Mediocre: sweet and muddy with no gin line."
+    ],
+    "misconceptions": [
+     "'Old Tom Bathtub is the same gin with sugar.' It is, and that is the style.",
+     "'It is a liqueur.' It is 42.4%.",
+     "'It works in a Martini.' It does not."
+    ],
+    "bar_value": "The fruit-forward Old Tom for a Martinez."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.theginguild.com/ginopedia/gin-brands/bathtub-gin/",
+    "note": "42.4% on trade listings and the Gin Guild.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Old Tom",
+   "style_key": "old-tom"
+  }
+ ],
+ "th": {}
+}
