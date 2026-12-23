@@ -1,0 +1,160 @@
+{
+ "en": [
+  {
+   "id": "ciroc",
+   "name_th": "ซีร็อค",
+   "name_en": "Cîroc Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "",
+   "base_material": "องุ่น Ugni Blanc",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้าองุ่น",
+   "style_key": "grape",
+   "what_makes_it_different": "วอดก้าองุ่นที่กลั่นจาก Ugni Blanc พันธุ์เดียวกับคอนยัค กลิ่นซิตรัสและหญ้าตะไคร้",
+   "production": {
+    "method": "กลั่นจากไวน์องุ่น Ugni Blanc",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "องุ่น Ugni Blanc"
+   },
+   "tasting": {
+    "nose": "ซิตรัสอ่อน ๆ ตะไคร้ และเสจ",
+    "palate": "เลมอนสด ความหวานน้ำผึ้งเล็กน้อย เนื้อไหม พริกไทยดำ",
+    "finish": "เลมอนและพริกไทย",
+    "overall": "วอดก้าองุ่นที่สดชื่นและไม่เหมือนวอดก้าธัญพืช"
+   },
+   "bartender_use": {
+    "role": "วอดก้าองุ่นสำหรับค็อกเทลซิตรัส",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นเลมอนทำให้ใช้ใน Cosmopolitan และ Lemon Drop ได้ดี"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/276/ciroc-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% องุ่น Ugni Blanc และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/276/ciroc-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เลมอน",
+    "aroma_mid": "ตะไคร้",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/276/ciroc-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ซีร็อค ครับ 40% กลั่นจากองุ่น Ugni Blanc กลิ่นเลมอนและตะไคร้ครับ",
+    "phonetic": "Ciroc: sii-rok",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "องุ่น"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ซีร็อคคือวอดก้าองุ่น' — ใช่ แต่ไม่ได้กลิ่นองุ่นแบบไวน์"
+    ],
+    "bar_value": "ขวดที่ให้กลิ่นซิตรัสต่างจากตัวอื่น"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/276/ciroc-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ciroc vodka grape 40%"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
