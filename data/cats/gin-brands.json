@@ -1101,6 +1101,180 @@
     "confidence": "none",
     "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
    }
+  },
+  {
+   "id": "pure-folie",
+   "name": "Combier Pure Folie Gin",
+   "name_th": "เพียว โฟลี",
+   "abv": "41%",
+   "country": "France",
+   "style_key": "flavoured",
+   "style_family": "Flavoured (pink gin)",
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "generous-azur",
+   "name": "Generous Gin Azur",
+   "name_th": "เจเนอรัส อาซูร์",
+   "abv": "44%",
+   "country": "France",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (French, Mediterranean)",
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "generous-organic",
+   "name": "Generous Gin Organic",
+   "name_th": "เจเนอรัส ออร์แกนิก",
+   "abv": "44%",
+   "country": "France",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (French, organic)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "niseko-ohoro",
+   "name": "Niseko Ohoro Gin",
+   "name_th": "นิเซโกะ โอโฮโระ",
+   "abv": "47%",
+   "country": "Japan",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (Japanese)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "sakurao-white-herbs",
+   "name": "Sakurao Gin White Herbs",
+   "name_th": "ซาคุระโอะ ไวท์ เฮิร์บส์",
+   "abv": "47%",
+   "country": "Japan",
+   "style_key": "floral-herbal",
+   "style_family": "Contemporary (Japanese, floral)",
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 4,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "sakurao-hamagou",
+   "name": "Sakurao Hamagou Japanese Craft Dry Gin",
+   "name_th": "ซาคุระโอะ ฮามาโก",
+   "abv": "47%",
+   "country": "Japan",
+   "style_key": "floral-herbal",
+   "style_family": "Contemporary (Japanese, herbal)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
   }
  ]
 }
