@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "category": "cognac",
+  "category_th": "คอนญัก",
+  "language": "th",
+  "version": "2.0",
+  "brand_count": 25,
+  "style_count": 4,
+  "standard": "ต่อขวดระบุเฮาส์ ชั้นอายุ (VS/VSOP/XO) พร้อมอายุขั้นต่ำตามกฎหมาย ดีกรี และบันทึกการชิมที่มีแหล่งอ้างอิง",
+  "no_pricing": "ไม่มีข้อมูลราคา"
+ },
+ "category_basics": {
+  "what_it_is": "คอนยัคคือบรั่นดีองุ่นจากเขต AOC รอบเมืองคอนยัคในฝรั่งเศส กลั่นสองครั้งในหม้อกลั่นแชร็องเตส แล้วบ่มในถังไม้โอ๊กอย่างน้อยสองปี",
+  "production_overview": [
+   "เก็บองุ่นส่วนใหญ่พันธุ์อูญี บล็อง (ยูนิ-บล็อง)",
+   "หมักเป็นไวน์ขาวแล้วกลั่นสองครั้งในหม้อกลั่นแชร็องเตส ได้ดีกรีราว 70%",
+   "บรรจุในถังไม้โอ๊กฝรั่งเศส (ลีมูแซ็งหรือทรองแซ) บ่มต่อเนื่องอย่างน้อย 2 ปี",
+   "ผสมอีโอเดอวีจากหลายปีและหลายไร่เป็น cuvée",
+   "เจือจางด้วยน้ำกลั่นจนถึงดีกรีขาย"
+  ],
+  "history_overview": "คอนยัคเริ่มส่งออกในศตวรรษที่ 17-18 ผ่านท่าเรือเมืองคอนยัค เฮาส์ใหญ่ทั้งสี่ (Hennessy, Rémy Martin, Martell, Courvoisier) ตั้งขึ้นในช่วงนั้นและยังครองตลาดจนถึงวันนี้",
+  "thai_market": "บาร์ไทยใช้คอนยัคในไซด์คาร์และดื่มเดี่ยว ขวดที่เจอบ่อยคือ Hennessy VS/VSOP, Rémy Martin VSOP, Martell VSOP และ Courvoisier VSOP"
+ },
+ "legal_key": {
+  "aoc": "AOC Cognac ครอบคลุมแชร็องต์ แชร็องต์-มารีตีม และบางส่วนของเดอ-แซฟวร์และบอร์เดอแล็กส์ แบ่งเป็นแกรนด์แชมเปญ เปอตีต์แชมเปญ บอร์เดอรีส์ แฟ็งบัวส์ และบัวส์ออร์แเดอร์",
+  "age_min": "VS (Very Special) = อีโอเดอวีที่อายุน้อยที่สุดในส่วนผสมอย่างน้อย 2 ปี; VSOP = 4 ปี; XO = 10 ปี (อ้าง BNIC FAQ)",
+  "napoleon": "นโปเลียนเป็นชั้นอายุที่ BNIC กำหนด: ต้องมีอีโอเดอวีที่อายุน้อยที่สุดอย่างน้อย 6 ปี อยู่ระหว่าง VSOP (4 ปี) กับ XO (10 ปี). BNIC ยังระบุกลุ่มคำอื่นที่ใช้เกณฑ์ 6 ปีเดียวกัน: Très Vieille Réserve, Très Vieux, Héritage, Très Rare, Excellence, Suprême. นอกจากนี้ BNIC ระบุชั้นย่อยอื่นที่ 3 ปี (Supérieur, Cuvée Supérieure, Qualité Supérieure) และ 5 ปี (Vieille Réserve, Réserve Rare, Réserve Royale), และ XXO ที่ 14 ปี. ชั้นที่ผู้ผลิตตั้งเองโดยไม่อยู่ในรายการ BNIC เช่น 1738 หรือ 1840 จึงไม่ใช่ชั้นตามกฎ (อ้าง BNIC: cognac.fr/en/discover/a-unique-spirit/a-protected-origin/)",
+  "abv": "ดีกรีขั้นต่ำเมื่อขายให้ผู้บริโภคคือ 40% (อ้าง BNIC FAQ)",
+  "ageing": "ต้องบ่มในถังไม้โอ๊กต่อเนื่องอย่างน้อย 2 ปีก่อนขาย และบ่มในเขตกำหนด",
+  "distillation": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส (alambic charentais) และต้องกลั่นก่อนวันที่ 31 มีนาคมของปีถัดจาก harvest"
+ },
+ "styles": [
+  {
+   "id": "vs",
+   "name_th": "วีเอส (อายุขั้นต่ำ 2 ปี)",
+   "name_en": "VS",
+   "what_it_is": "ชั้นเริ่มต้น อีโอเดอวี youngest 2 ปี ผลไม้และความสดเด่น",
+   "law": "อายุขั้นต่ำ 2 ปี",
+   "mechanism": "เวลาบ่มสั้น ไม้จึงยังไม่กลบผลองุ่น",
+   "drink_consequence": "ใช้ผสมค็อกเทลและไฮบอล",
+   "tell_in_the_glass": "สีทองอ่อน ผลไม้สด วานิลลาเบา",
+   "brands_in_file": [
+    "hennessy-vs",
+    "martell-vs",
+    "courvoisier-vs",
+    "park-cognac-vs"
+   ]
+  },
+  {
+   "id": "vsop",
+   "name_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "name_en": "VSOP",
+   "what_it_is": "ชั้นกลาง youngest 4 ปี ไม้และผลไม้สมดุล",
+   "law": "อายุขั้นต่ำ 4 ปี",
+   "mechanism": "ไม้ให้วานิลลาและเครื่องเทศ ผลองุ่นยังอยู่",
+   "drink_consequence": "ดื่มเดี่ยวได้และใช้ในไซด์คาร์",
+   "tell_in_the_glass": "ทองอำพัน วานิลลา ผลไม้แห้ง",
+   "brands_in_file": [
+    "hennessy-vsop",
+    "remy-martin-vsop",
+    "martell-vsop",
+    "courvoisier-vsop",
+    "otard-vsop",
+    "camus-vsop",
+    "hine-rare-vsop",
+    "bisquit-vsop",
+    "paul-giraud-vsop"
+   ]
+  },
+  {
+   "id": "xo",
+   "name_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "name_en": "XO",
+   "what_it_is": "ชั้นบน youngest 10 ปี ผลไม้แห้ง หนัง และไม้เด่น",
+   "law": "อายุขั้นต่ำ 10 ปี",
+   "mechanism": "ออกซิเดชันยาวนานทำให้เกิด rancio และเนื้อกลม",
+   "drink_consequence": "จิบหลังอาหาร ไม่ควรเอาไปผสมกับน้ำผลไม้",
+   "tell_in_the_glass": "อำพันเข้ม ผลไม้แห้ง หนัง ไม้",
+   "brands_in_file": [
+    "hennessy-xo",
+    "remy-martin-xo",
+    "martell-xo",
+    "courvoisier-xo",
+    "otard-xo",
+    "camus-xo",
+    "delamain-pale-and-dry",
+    "delamain-vesper",
+    "hine-antique-xo",
+    "tesseron-lot-76"
+   ]
+  },
+  {
+   "id": "other",
+   "name_th": "ชั้นที่ผู้ผลิตกำหนดเอง",
+   "name_en": "Producer-defined",
+   "what_it_is": "ชื่อรุ่นที่ผู้ผลิตตั้งเองและไม่อยู่ในรายการชั้นอายุของ BNIC เช่น 1738, 1840",
+   "law": "ไม่ใช่ชั้นที่ BNIC กำหนด; ผู้ผลิตกำหนดเอง (นโปเลียนไม่จัดอยู่ในกลุ่มนี้ เพราะ BNIC กำหนดไว้ที่ 6 ปี)",
+   "mechanism": "มักเป็นการผสมที่ออกแบบให้อยู่ระหว่างชั้นหรือเพื่อการผสมค็อกเทล",
+   "drink_consequence": "อ่านฉลากและคำอธิบายผู้ผลิตก่อนใช้",
+   "tell_in_the_glass": "แล้วแต่รุ่น",
+   "brands_in_file": [
+    "remy-martin-1738",
+    "pierre-ferrand-1840"
+   ]
+  }
+ ],
+ "brands": [],
+ "brands_file": "data/cats/cognac-brands.json",
+ "category_selection_guide": {
+  "how_to_build_a_bar_shelf": [
+   "วีเอสหนึ่ง (Hennessy หรือ Martell) สำหรับไซด์คาร์และไฮบอล",
+   "วีเอสโอพีหนึ่ง (Hennessy, Rémy หรือ Martell) สำหรับดื่มเดี่ยวและมาร์ทีนีคอนยัค",
+   "เอ็กซ์โอหนึ่ง (Hennessy หรือ Martell) สำหรับดื่มหลังอาหาร",
+   "คอนยัคสำหรับผสมโดยเฉพาะหนึ่ง (Pierre Ferrand 1840) ถ้าเมนูมีค็อกเทลคลาสสิก"
+  ],
+  "label_checks": [
+   "ชั้นอายุ VS/VSOP/XO และคำว่า Fine Champagne ถ้ามี",
+   "ดีกรี 40% ขึ้นไป",
+   "ชื่อเฮาส์และคำว่า Cognac AOC",
+   "ระวังชื่อที่ไม่ใช่ชั้นกฎหมาย (1738, นโปเลียน)"
+  ],
+  "good_vs_mediocre": [
+   "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+   "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม",
+   "ดี: เอ็กซ์โอที่ยังสด ไม่ใช่ไม้หนักอย่างเดียว",
+   "แย่: rancio แบบกลิ่นอับ"
+  ],
+  "misconceptions": [
+   "'เอ็กซ์โอคือ 6 ปี' — ตั้งแต่ปี 2018 ขั้นต่ำ 10 ปี",
+   "'คอนยัคทุกขวดมาจากแกรนด์แชมเปญ' — ส่วนใหญ่เป็นบอร์เดอรีส์และแฟ็งบัวส์",
+   "'วีเอสใช้ผสม เอ็กซ์โอดื่ม' — ผสมได้ทั้งสอง แต่เอ็กซ์โอเปลือง",
+   "'นโปเลียนคือชั้นที่สูงกว่า XO' — ไม่ใช่ชั้นทางกฎหมายแล้ว"
+  ],
+  "thai_bar_note": "บาร์ไทยมักใช้คอนยัคเฉพาะในไซด์คาร์ ควรมีวีเอสหนึ่งขวดสำหรับผสมและวีเอสโอพีหนึ่งขวดสำหรับดื่มเดี่ยว ไม่ต้องมีเอ็กซ์โอถ้าเมนูไม่ต้องการ"
+ },
+ "chunks": {
+  "vs": [
+   "hennessy-vs",
+   "martell-vs",
+   "courvoisier-vs",
+   "park-cognac-vs"
+  ],
+  "vsop": [
+   "hennessy-vsop",
+   "remy-martin-vsop",
+   "martell-vsop",
+   "courvoisier-vsop",
+   "otard-vsop",
+   "camus-vsop",
+   "hine-rare-vsop",
+   "bisquit-vsop",
+   "paul-giraud-vsop"
+  ],
+  "xo": [
+   "hennessy-xo",
+   "remy-martin-xo",
+   "martell-xo",
+   "courvoisier-xo",
+   "otard-xo",
+   "camus-xo",
+   "delamain-pale-and-dry",
+   "delamain-vesper",
+   "hine-antique-xo",
+   "tesseron-lot-76"
+  ],
+  "other": [
+   "remy-martin-1738",
+   "pierre-ferrand-1840"
+  ]
+ }
+}
