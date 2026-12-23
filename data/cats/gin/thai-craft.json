@@ -897,6 +897,14 @@
      "source": "practice"
     },
     {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
      "name": "Pastiche Martini",
      "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
      "method": "Stir",
@@ -1526,6 +1534,14 @@
      "source": "practice"
     },
     {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
      "name": "Pastiche Martini",
      "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
      "method": "Stir",
@@ -1701,6 +1717,651 @@
    "thai_availability": {
     "verified_listing": null,
     "note": "Sold in Thailand through Bootleggers Group; no retail price verified in this pass."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Thai craft"
+  },
+  {
+   "id": "kanom-gin",
+   "name": "Kanom Gin (Exotic Botanist)",
+   "name_th": "ขนม จิน",
+   "abv": "35%",
+   "abv_note": "35%, 330 ml (฿750) and 700 ml (฿1,300).",
+   "country": "Thailand",
+   "region": "Chiang Mai (SEII / Lactic Room Co.)",
+   "base_material": "Neutral spirit redistilled with Thai botanicals from Chiang Mai farms",
+   "style_family": "Contemporary (Thai craft)",
+   "group": "Thai craft",
+   "style_key": "thai-craft",
+   "what_makes_it_different": "It is built from Thai dessert ingredients: pandan, chrysanthemum and sweet osmanthus grown on Chiang Mai farms, so the gin smells of a Thai sweet shop rather than of citrus. At 35% it is also below the 37.5% that EU rules require for the word gin, which is a deliberate choice for the Thai market rather than a fault.",
+   "production": {
+    "method": "Small-batch distillation with organic pandan, chrysanthemum and sweet osmanthus from local Chiang Mai farms.",
+    "defining_step": "Dessert botanicals: pandan and osmanthus give a sweet fragrance with no sugar added.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Organic pandan",
+     "Chrysanthemum",
+     "Sweet osmanthus"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the three Thai botanicals and calls them organic and locally farmed; the rest of the bill is not published.",
+    "source": "https://seiibev.com/shop/kanom-gin"
+   },
+   "tasting": {
+    "nose": "Pandan and chrysanthemum, sweet and floral, with juniper behind.",
+    "palate": "Soft and rounded, floral and slightly creamy, low heat for the strength.",
+    "finish": "Fragrant and short, with pandan lingering.",
+    "overall": "A gentle, fragrant gin built for guests who find gin sharp: Thai dessert aromatics, soft body, and a low ABV that suits a long drink.",
+    "source": "https://seiibev.com/shop/kanom-gin"
+   },
+   "bartender_use": {
+    "role": "The fragrant Thai gin for G&Ts and dessert-adjacent drinks",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gin Highball",
+     "Gin Sour"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Negronis and Martinis, where 35% cannot carry the drink"
+    ],
+    "thai_bar_note": "Made in Chiang Mai and sold in Thailand with a Thai retail price; a good local story next to a Thai dessert menu."
+   },
+   "history": {
+    "founded_by": "SEII (Lactic Room Co.), Chiang Mai",
+    "year": "Launched in the 2020s",
+    "place": "Chiang Mai",
+    "why": "The makers wanted a gin that tasted of Thai sweets (kanom) rather than of London, and built it on three dessert botanicals from farms around Chiang Mai; it took a silver at the World Gin Awards in 2025.",
+    "sources": [
+     "https://seiibev.com/shop/kanom-gin"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://seiibev.com/shop/kanom-gin",
+     "publisher": "SEII",
+     "supports": "35% ABV, 330/700 ml, ฿750/฿1,300, pandan, chrysanthemum, osmanthus, Chiang Mai farms, World Gin Awards 2025 silver"
+    }
+   ],
+   "stills": "Small batch still; type not published.",
+   "distillations": "Small batch; count not published.",
+   "aroma_initial": "Pandan.",
+   "aroma_mid": "Chrysanthemum and osmanthus.",
+   "aroma_late": "Soft juniper.",
+   "texture_body": "Soft, light.",
+   "sweetness": "Low-medium.",
+   "acidity": "Low.",
+   "bitterness": "Low.",
+   "finish_length": "Short-medium.",
+   "intensity": {
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 0,
+    "floral": 4,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "expressions": [
+    {
+     "name": "Kanom Gin 700 ml",
+     "abv": "35%",
+     "age": "Unaged",
+     "production_difference": "Dessert botanicals",
+     "taste_difference": "Pandan, chrysanthemum",
+     "when_to_use": "G&T, highball",
+     "thai_availability": "฿1,300 in Thailand"
+    },
+    {
+     "name": "Kanom Gin 330 ml",
+     "abv": "35%",
+     "age": "Unaged",
+     "production_difference": "Same gin, small bottle",
+     "taste_difference": "Same",
+     "when_to_use": "Trial pour",
+     "thai_availability": "฿750 in Thailand"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "iron-balls",
+     "shared": "Both are Thai craft gins.",
+     "different": "Iron Balls is tropical fruit at 40%; Kanom is floral dessert at 35%.",
+     "substitute": "No, different jobs.",
+     "note": ""
+    },
+    {
+     "vs": "saneha",
+     "shared": "Both are Thai-made.",
+     "different": "Saneha is dry pepper and blossom at 40%; Kanom is sweet-scented pandan at 35%.",
+     "substitute": "Yes for a gentle pour.",
+     "note": ""
+    },
+    {
+     "vs": "grandma-jinn",
+     "shared": "Both are Thai and spiced.",
+     "different": "Grandma Jinn is ginger heat; Kanom is floral dessert.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "35% — lower than a European gin, by design.",
+     "Pandan, chrysanthemum and osmanthus named.",
+     "Chiang Mai on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real pandan and osmanthus, soft body, clean finish.",
+     "Mediocre: sweet syrup with a gin label."
+    ],
+    "misconceptions": [
+     "'35% is not gin.' In the EU the minimum is 37.5%; this is a Thai product sold as gin at 35%.",
+     "'Sweet smell means sugar.' No sugar is added.",
+     "'It is a liqueur.' It is a distilled spirit, just lighter."
+    ],
+    "bar_value": "Earns a place as the gentle local pour: 3-4 drinks."
+   },
+   "thai_script": "ขนม จิน ครับ 35% จินจากเชียงใหม่ ใส่ใบเตย ดอกเก๊กฮวย และดอกหอมหมื่นลี้ กลิ่นหอมแบบขนมไทย ตัวนุ่ม ดื่มง่าย เหมาะกับลูกค้าที่ไม่ชอบจินกลิ่นแรงครับ",
+   "phonetic": "Kanom: ka-nom",
+   "thai_avail": {
+    "verified_listing": "https://seiibev.com/shop/kanom-gin",
+    "note": "฿1,300 for 700 ml and ฿750 for 330 ml, sold by SEII in Thailand."
+   },
+   "recipes": [
+    [
+     "Gin & Tonic",
+     "Pandan and tonic is a light, fragrant serve.",
+     "A sweet tonic."
+    ],
+    [
+     "Gin Highball",
+     "Cold and long, for a hot room.",
+     "Too much soda, which washes out the pandan."
+    ],
+    [
+     "Gin Sour",
+     "The soft body takes lemon and a little sugar.",
+     "Shaking it hard, which foams the delicate aromatics."
+    ]
+   ],
+   "timeline": [
+    [
+     "2020s",
+     "SEII launches Kanom Gin in Chiang Mai."
+    ],
+    [
+     "2025",
+     "Silver at the World Gin Awards."
+    ],
+    [
+     "Today",
+     "Sold in 330 ml and 700 ml in Thailand."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "lime"
+    ],
+    "botanicals_herbs": [
+     "pandan",
+     "chrysanthemum"
+    ],
+    "spices": [],
+    "sweet_syrups": [],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Kanom",
+     "Thai for a sweet or dessert, the idea behind the botanical bill.",
+     "seiibev"
+    ],
+    [
+     "Osmanthus",
+     "A small fragrant flower used in Chinese and Thai sweets.",
+     "seiibev"
+    ]
+   ],
+   "food_ok": [
+    "Thai desserts",
+    "light salads",
+    "steamed fish"
+   ],
+   "food_avoid": [
+    "red meat",
+    "heavy curry"
+   ],
+   "distillation_detail": {
+    "stills": "Small batch still; type not published.",
+    "distillations": "Small batch; count not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit redistilled with Thai botanicals from Chiang Mai farms",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://seiibev.com/shop/kanom-gin"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "35%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://seiibev.com/shop/kanom-gin"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Pandan.",
+    "aroma_mid": "Chrysanthemum and osmanthus.",
+    "aroma_late": "Soft juniper.",
+    "texture_body": "Soft, light.",
+    "sweetness": "Low-medium.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Short-medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://seiibev.com/shop/kanom-gin"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "Pandan and tonic is a light, fragrant serve.",
+     "beginner_mistake": "A sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "why": "Cold and long, for a hot room.",
+     "beginner_mistake": "Too much soda, which washes out the pandan.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "why": "The soft body takes lemon and a little sugar.",
+     "beginner_mistake": "Shaking it hard, which foams the delicate aromatics.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2020s",
+     "event": "SEII launches Kanom Gin in Chiang Mai.",
+     "source": "https://seiibev.com/shop/kanom-gin"
+    },
+    {
+     "year": "2025",
+     "event": "Silver at the World Gin Awards.",
+     "source": "https://seiibev.com/shop/kanom-gin"
+    },
+    {
+     "year": "Today",
+     "event": "Sold in 330 ml and 700 ml in Thailand.",
+     "source": "https://seiibev.com/shop/kanom-gin"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lime"
+     ],
+     "botanicals_herbs": [
+      "pandan",
+      "chrysanthemum"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "Thai desserts",
+     "light salads",
+     "steamed fish"
+    ],
+    "avoid": [
+     "red meat",
+     "heavy curry"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Kanom",
+     "meaning": "Thai for a sweet or dessert, the idea behind the botanical bill.",
+     "source": "https://seiibev.com/shop/kanom-gin"
+    },
+    {
+     "term": "Osmanthus",
+     "meaning": "A small fragrant flower used in Chinese and Thai sweets.",
+     "source": "https://seiibev.com/shop/kanom-gin"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 0,
+    "floral": 4,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Kanom Gin 700 ml",
+     "abv": "35%",
+     "age": "Unaged",
+     "production_difference": "Dessert botanicals",
+     "taste_difference": "Pandan, chrysanthemum",
+     "when_to_use": "G&T, highball",
+     "thai_availability": "฿1,300 in Thailand"
+    },
+    {
+     "name": "Kanom Gin 330 ml",
+     "abv": "35%",
+     "age": "Unaged",
+     "production_difference": "Same gin, small bottle",
+     "taste_difference": "Same",
+     "when_to_use": "Trial pour",
+     "thai_availability": "฿750 in Thailand"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "iron-balls",
+     "shared": "Both are Thai craft gins.",
+     "different": "Iron Balls is tropical fruit at 40%; Kanom is floral dessert at 35%.",
+     "substitute": "No, different jobs.",
+     "note": ""
+    },
+    {
+     "vs": "saneha",
+     "shared": "Both are Thai-made.",
+     "different": "Saneha is dry pepper and blossom at 40%; Kanom is sweet-scented pandan at 35%.",
+     "substitute": "Yes for a gentle pour.",
+     "note": ""
+    },
+    {
+     "vs": "grandma-jinn",
+     "shared": "Both are Thai and spiced.",
+     "different": "Grandma Jinn is ginger heat; Kanom is floral dessert.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "35% — lower than a European gin, by design.",
+     "Pandan, chrysanthemum and osmanthus named.",
+     "Chiang Mai on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real pandan and osmanthus, soft body, clean finish.",
+     "Mediocre: sweet syrup with a gin label."
+    ],
+    "misconceptions": [
+     "'35% is not gin.' In the EU the minimum is 37.5%; this is a Thai product sold as gin at 35%.",
+     "'Sweet smell means sugar.' No sugar is added.",
+     "'It is a liqueur.' It is a distilled spirit, just lighter."
+    ],
+    "bar_value": "Earns a place as the gentle local pour: 3-4 drinks."
+   },
+   "guest_script": {
+    "thai": "ขนม จิน ครับ 35% จินจากเชียงใหม่ ใส่ใบเตย ดอกเก๊กฮวย และดอกหอมหมื่นลี้ กลิ่นหอมแบบขนมไทย ตัวนุ่ม ดื่มง่าย เหมาะกับลูกค้าที่ไม่ชอบจินกลิ่นแรงครับ",
+    "phonetic": "Kanom: ka-nom",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://seiibev.com/shop/kanom-gin",
+    "note": "฿1,300 for 700 ml and ฿750 for 330 ml, sold by SEII in Thailand."
    },
    "confidence": {
     "abv": "verified",
