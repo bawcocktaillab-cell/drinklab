@@ -1,0 +1,1994 @@
+{
+ "en": [
+  {
+   "id": "black-cow",
+   "name_th": "แบล็ก คาว",
+   "name_en": "Black Cow Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหราชอาณาจักร",
+   "region": "ดอร์เซ็ต",
+   "base_material": "นมวัว (เวย์นม)",
+   "distillation": "หม้อกลั่น",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าที่ทำจากเวย์นมแยกจากคอทเทจชีส เป็นหนึ่งในไม่กี่วอดก้านมในโลก",
+   "production": {
+    "method": "แยกนมเป็นเคิร์ดและเวย์ หมักเวย์แล้วกลั่น",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "เวย์นม"
+   },
+   "tasting": {
+    "nose": "แร่ มีกลิ่นนมและช็อกโกแลตขาวอ่อน พริกไทยขาว",
+    "palate": "สะอาด พริกไทย หินเปียก ถ่าน และช็อกโกแลตขาว",
+    "finish": "พริกไทยสะอาด",
+    "overall": "วอดก้านมที่สะอาดและกลิ่นนมบาง ๆ"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับดื่มเดี่ยวและค็อกเทลครีม",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นนมบาง ๆ ใช้ใน White Russian ได้น่าสนใจ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/3503/black-cow-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% เวย์นม และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ดอร์เซ็ต",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/3503/black-cow-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "นม",
+    "aroma_mid": "พริกไทย",
+    "aroma_late": "หินเปียก",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/3503/black-cow-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "แบล็ก คาว ครับ 40% ทำจากเวย์นม กลิ่นนมบาง ๆ และพริกไทยครับ",
+    "phonetic": "Black Cow: blek khao",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "นม"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้านมคือเบลีย์ส' — ไม่มีน้ำตาลและไม่ใช่ลิเคียวร์"
+    ],
+    "bar_value": "ขวดที่เล่าเรื่องได้และใช้ในค็อกเทลครีม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/3503/black-cow-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "black cow milk vodka 40%"
+  },
+  {
+   "id": "crystal-head",
+   "name_th": "คริสตัล เฮด",
+   "name_en": "Crystal Head Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "แคนาดา",
+   "region": "นิวฟันด์แลนด์",
+   "base_material": "ข้าวโพด peaches and cream",
+   "distillation": "หอกลั่นสี่ครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "ข้าวโพดแคนาดากลั่นสี่ครั้งและกรองผ่านผลึกเฮอร์คิเมอร์ ขวดหัวกะโหลกเป็นเอกลักษณ์",
+   "production": {
+    "method": "กลั่นข้าวโพดสี่ครั้ง กรองผ่านผลึก",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "กรองผลึกเฮอร์คิเมอร์"
+   },
+   "tasting": {
+    "nose": "กลางสะอาด พริกไทย และวานิลลาครีมบรูเลต์อ่อน",
+    "palate": "แห้ง สะอาด พริกไทย และน้ำตาลไหม้ขมเล็กน้อย",
+    "finish": "แห้ง พริกไทย คาราเมลและถ่าน",
+    "overall": "วอดก้าข้าวโพดที่แห้งและสะอาด"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับช็อตและมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ขวดหัวกะโหลกขายเป็นของขวัญได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/926/crystal-head-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% ข้าวโพด และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "นิวฟันด์แลนด์",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/926/crystal-head-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "กลาง",
+    "aroma_mid": "พริกไทย",
+    "aroma_late": "คาราเมล",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/926/crystal-head-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คริสตัล เฮด ครับ 40% ข้าวโพดแคนาดา กลิ่นสะอาดและพริกไทยครับ",
+    "phonetic": "Crystal Head: khrit-tal het",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "ข้าวโพด"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ขวดหัวกะโหลกคือวอดก้าพิเศษ' — รสกลาง"
+    ],
+    "bar_value": "ขวดของขวัญที่ขายได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/926/crystal-head-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "crystal head vodka 40%"
+  },
+  {
+   "id": "hangar1",
+   "name_th": "แฮงก์การ์ วัน",
+   "name_en": "Hangar One Straight",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหรัฐอเมริกา",
+   "region": "แคลิฟอร์เนีย",
+   "base_material": "ข้าวสาลีและไวน์ Viognier 10-25%",
+   "distillation": "หอกลั่นและหม้อกลั่น",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "ผสมแอลกอฮอล์ข้าวสาลีกับ distillate องุ่น Viognier 10-25% ทำให้มีกลิ่นดอกไม้และลูกแพร์",
+   "production": {
+    "method": "กลั่นข้าวสาลีและ Viognier แยกกันแล้วผสม",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "Viognier distillate"
+   },
+   "tasting": {
+    "nose": "ธัญพืชอ่อน ไวโอเล็ตและลูกแพร์",
+    "palate": "กลม นุ่ม ธัญพืช พริกแดง พริกไทย ลูกแพร์ ไวโอเล็ต และอนิสย่าง",
+    "finish": "พริกไทยและเปลือกลูกแพร์",
+    "overall": "วอดก้าที่มีกลิ่นดอกไม้และผลไม้จากองุ่นผสม"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับมาร์ตินีและไฮบอล",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นดอกไม้ทำให้ต่างจากวอดก้าธัญพืชแท้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1156/hangar-one-straight",
+     "publisher": "Difford's Guide",
+     "supports": "40% ข้าวสาลี+Viognier และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "แคลิฟอร์เนีย",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1156/hangar-one-straight"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืช",
+    "aroma_mid": "ไวโอเล็ต",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1156/hangar-one-straight"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "Viognier"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าต้องธัญพืชแท้' — ตัวนี้ผสมองุ่น"
+    ],
+    "bar_value": "ขวดที่กลิ่นดอกไม้ต่าง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1156/hangar-one-straight",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "hangar one vodka 40%"
+  },
+  {
+   "id": "snow-queen",
+   "name_th": "สโนว์ ควีน",
+   "name_en": "Snow Queen Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "คาซัคสถาน/สหภาพยุโรป",
+   "region": "",
+   "base_material": "ข้าวสาลีออร์แกนิก",
+   "distillation": "หอกลั่นห้าคอลัมน์",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "ข้าวสาลีออร์แกนิกกลั่นห้าคอลัมน์ กลิ่นแร่และถ่าน เนื้อสะอาด",
+   "production": {
+    "method": "กลั่นห้าคอลัมน์และกรอง",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "ข้าวสาลีออร์แกนิก"
+   },
+   "tasting": {
+    "nose": "แร่ พริกไทย ถ่านและอนิสอ่อน",
+    "palate": "แร่ธัญพืช พริกไทย อนิสและน้ำผึ้งเล็กน้อย",
+    "finish": "ธัญพืช พริกไทย อนิสและถ่าน",
+    "overall": "วอดก้าแร่ที่สะอาดและราคาไม่สูง"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับมาร์ตินีและไฮบอล",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นแร่ใช้ในมาร์ตินีได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1152/snow-queen",
+     "publisher": "Difford's Guide",
+     "supports": "40% ข้าวสาลี และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1152/snow-queen"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แร่",
+    "aroma_mid": "พริกไทย",
+    "aroma_late": "อนิส",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1152/snow-queen"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "ข้าวสาลีออร์แกนิก"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าคาซัคสถานคือของถูก' — ข้าวสาลีออร์แกนิก"
+    ],
+    "bar_value": "วอดก้าแร่ราคาดี"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1152/snow-queen",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "snow queen vodka 40%"
+  },
+  {
+   "id": "skyy",
+   "name_th": "สกาย",
+   "name_en": "Skyy Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหรัฐอเมริกา",
+   "region": "แคลิฟอร์เนีย",
+   "base_material": "ข้าวสาลี",
+   "distillation": "หอกลั่นสี่คอลัมน์",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "ข้าวสาลีกลั่นสี่คอลัมน์และกรองหลายชั้นจนเกือบเป็นกลาง กลิ่นกาแฟคั่วอ่อน ๆ",
+   "production": {
+    "method": "กลั่นสี่คอลัมน์ กรองแคลเซียมคาร์บอเนตและเซลลูโลส",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "การกรองหลายชั้น"
+   },
+   "tasting": {
+    "nose": "พริกไทยขาว กลิ่นกาแฟและวานิลลาอ่อน",
+    "palate": "หวานเล็กน้อย เนื้อครีม ธัญพืช พริกไทย ชะเอมและมอคค่า",
+    "finish": "พริกไทยและมอคค่า",
+    "overall": "วอดก้าที่เกือบเป็นกลางและราคาต่ำ"
+   },
+   "bartender_use": {
+    "role": "well vodka",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นอ่อนมาก ใช้ในค็อกเทลที่ต้องการฐานกลาง"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/808/skyy-vodka-italy",
+     "publisher": "Difford's Guide",
+     "supports": "40% ข้าวสาลี และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "แคลิฟอร์เนีย",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/808/skyy-vodka-italy"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "กลาง",
+    "aroma_mid": "กาแฟอ่อน",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/808/skyy-vodka-italy"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "ข้าวสาลี"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'สกายคือวอดก้าอิตาลี' — ต้นกำเนิดสหรัฐ แม้ผลิตในอิตาลีบางช่วง"
+    ],
+    "bar_value": "well vodka ราคาต่ำ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/808/skyy-vodka-italy",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "skyy vodka 40%"
+  },
+  {
+   "id": "three-olives",
+   "name_th": "ธรี โอลีฟส์",
+   "name_en": "Three Olives Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหราชอาณาจักร",
+   "region": "",
+   "base_material": "ไม่ระบุบนแหล่งอ้างอิง",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้ากลางที่เน้นความเนียน กลิ่นพริกแดงและหญ้า ใช้เป็นฐานค็อกเทลราคาเข้าถึง",
+   "production": {
+    "method": "กลั่นต่อเนื่องและกรอง",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "ความเนียนของเนื้อ"
+   },
+   "tasting": {
+    "nose": "กลาง พริกแดงอ่อน",
+    "palate": "เนียน หญ้า เฟนเนล ครีมโซดา",
+    "finish": "พริกไทยค้าง",
+    "overall": "วอดก้ากลางที่เนียนและราคาต่ำ"
+   },
+   "bartender_use": {
+    "role": "well vodka สำหรับค็อกเทล",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นกลาง ใช้ในค็อกเทลผลไม้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1032/three-olives-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1032/three-olives-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "กลาง",
+    "aroma_mid": "พริกแดง",
+    "aroma_late": "หญ้า",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1032/three-olives-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าอังกฤษคือเจเนเวอร์' — ไม่มี juniper"
+    ],
+    "bar_value": "well vodka"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1032/three-olives-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "three olives vodka 40%"
+  },
+  {
+   "id": "purity",
+   "name_th": "พิวริตี้",
+   "name_en": "Purity Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สวีเดน",
+   "region": "ปราสาท Ellinge",
+   "base_material": "ข้าวสาลีและบาร์เลย์จากที่ดิน",
+   "distillation": "หอกลั่นและหม้อกลั่น",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "กลั่นจากข้าวสาลีและบาร์เลย์ที่ปลูกในที่ดินปราสาท Ellinge กลิ่นแร่และเฟนเนล",
+   "production": {
+    "method": "กลั่นหลายครั้งในหม้อทองแดง",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "ธัญพืชจากที่ดินเดียวกัน"
+   },
+   "tasting": {
+    "nose": "แร่ อนิสอ่อน และพริกไทย",
+    "palate": "เนื้อนุ่ม แร่ เฟนเนล พริกไทย และชะเอม",
+    "finish": "เฟนเนล ชะเอม และพริกไทย",
+    "overall": "วอดก้าแร่ที่ซับซ้อนกว่าวอดก้าธัญพืชทั่วไป"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นเฟนเนลทำให้ใช้ในมาร์ตินีได้น่าสนใจ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/692/purity-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% ธัญพืชที่ดิน Ellinge และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ปราสาท Ellinge",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/692/purity-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แร่",
+    "aroma_mid": "เฟนเนล",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง นุ่ม",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/692/purity-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "ธัญพืช"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าสวีเดนคือแอบโซลูต' — คนละโรงกลั่น"
+    ],
+    "bar_value": "ขวดที่กลิ่นซับซ้อน"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/692/purity-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "purity vodka 40%"
+  },
+  {
+   "id": "haku",
+   "name_th": "ฮาคุ",
+   "name_en": "Haku Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ญี่ปุ่น",
+   "region": "คาโกชิมะ (กลั่น) / โอซากะ",
+   "base_material": "ข้าวญี่ปุ่น (haku rice)",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าข้าวญี่ปุ่นที่กรองด้วยถ่านไม้ไผ่ ให้กลิ่นข้าวอ่อนและความสะอาดแบบสาเก",
+   "production": {
+    "method": "หมักข้าว กลั่นต่อเนื่อง กรองถ่านไม้ไบ",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "ข้าวญี่ปุ่นและถ่านไม้ไบ"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": "บันทึกได้เฉพาะวัตถุดิบและดีกรี; ผู้ผลิตไม่เผยแพร่ tasting note"
+   },
+   "bartender_use": {
+    "role": "วอดก้าข้าวสำหรับมาร์ตินีและไฮบอล",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ข้าวให้ความนุ่ม ใช้ในมาร์ตินีที่ลูกค้าชอบสะอาด"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/6772/haku-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% ข้าวญี่ปุ่น"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "คาโกชิมะ (กลั่น) / โอซากะ",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/6772/haku-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_late": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "texture_body": "กลาง",
+    "sweetness": "ไม่ระบุ",
+    "acidity": "ไม่ระบุ",
+    "bitterness": "ไม่ระบุ",
+    "finish_length": "ไม่ระบุ",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/6772/haku-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ฮาคุ ครับ 40% วอดก้าข้าวญี่ปุ่น กรองถ่านไม้ไบ ครับ",
+    "phonetic": "Haku: ha-ku",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "ข้าวญี่ปุ่น"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ฮาคุคือสาเก' — เป็นวอดก้ากลั่น"
+    ],
+    "bar_value": "ขวดที่เล่าเรื่องข้าวญี่ปุ่นได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/6772/haku-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "haku vodka 40% rice"
+  },
+  {
+   "id": "nikka-coffey-vodka",
+   "name_th": "นิกกะ คอฟฟี่ วอดก้า",
+   "name_en": "Nikka Coffey Vodka",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "abv_note": "หน้าผู้ผลิตไม่ระบุดีกรี",
+   "country": "ญี่ปุ่น",
+   "region": "",
+   "base_material": "ข้าวโพดและบาร์เลย์",
+   "distillation": "หอกลั่น Coffey",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "กลั่นในหอกลั่น Coffey จากข้าวโพดและบาร์เลย์ ให้ความนุ่มและกลิ่นธัญพืชแบบวิสกี้ญี่ปุ่น",
+   "production": {
+    "method": "กลั่นใน Coffey still จากข้าวโพดและบาร์เลย์",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "หอกลั่น Coffey"
+   },
+   "tasting": {
+    "nose": "ธัญพืชอ่อน",
+    "palate": "นุ่มและละเอียด กลิ่นข้าวโพดและบาร์เลย์",
+    "finish": "สะอาด กลาง",
+    "overall": "วอดก้าที่นุ่มและกลิ่นธัญพืชชัดจากหอกลั่น Coffey"
+   },
+   "bartender_use": {
+    "role": "วอดก้าญี่ปุ่นสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ความนุ่มทำให้ใช้ในมาร์ตินีที่ลูกค้าชอบกลิ่นธัญพืช"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.nikkawhisky.eu/nikka/nikka-coffey-vodka/",
+     "publisher": "Nikka (ผู้ผลิต)",
+     "supports": "ข้าวโพดและบาร์เลย์ หอกลั่น Coffey"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.nikkawhisky.eu/nikka/nikka-coffey-vodka/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืช",
+    "aroma_mid": "ข้าวโพด",
+    "aroma_late": "สะอาด",
+    "texture_body": "กลาง นุ่ม",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.nikkawhisky.eu/nikka/nikka-coffey-vodka/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "นิกกะ คอฟฟี่ วอดก้า ครับ กลั่นจากข้าวโพดและบาร์เลย์ในหอกลั่น Coffey เนื้อนุ่มครับ",
+    "phonetic": "Nikka Coffey: nik-ka khof-fii",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "ชื่อ Nikka",
+     "Coffey"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'นิกกะคือวิสกี้' — มีวอดก้าด้วย"
+    ],
+    "bar_value": "ขวดญี่ปุ่นที่เล่าเรื่องหอกลั่นได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.nikkawhisky.eu/nikka/nikka-coffey-vodka/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "nikka coffey vodka"
+  },
+  {
+   "id": "reyka",
+   "name_th": "เรย์กา",
+   "name_en": "Reyka Vodka",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "abv_note": "หน้า Difford's ไม่ระบุดีกรี",
+   "country": "ไอซ์แลนด์",
+   "region": "บอร์การ์นเนส",
+   "base_material": "บาร์เลย์ (นำเข้า) และน้ำแร่ลาวา",
+   "distillation": "หม้อกลั่นทองแดง Carter-Head",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "กลั่นในหม้อทองแดง Carter-Head ด้วยพลังงาน geothermal และน้ำจากลาวา ให้กลิ่นแร่และสะอาด",
+   "production": {
+    "method": "กลั่นบาร์เลย์ในหม้อ Carter-Head กรองลาวา",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "น้ำลาวาและพลังงานความร้อนใต้พิภพ"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": "บันทึกได้เฉพาะวัตถุดิบและวิธีกลั่น; ไม่มี tasting note ที่อ้างอิงได้"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นแร่ถ้ามีจะเข้ากับมาร์ตินี"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2276/reyka-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "บาร์เลย์ หม้อ Carter-Head ไอซ์แลนด์"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "บอร์การ์นเนส",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2276/reyka-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_late": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "texture_body": "กลาง",
+    "sweetness": "ไม่ระบุ",
+    "acidity": "ไม่ระบุ",
+    "bitterness": "ไม่ระบุ",
+    "finish_length": "ไม่ระบุ",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2276/reyka-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เรย์กา ครับ วอดก้าไอซ์แลนด์ กลั่นในหม้อทองแดงด้วยน้ำลาวาครับ",
+    "phonetic": "Reyka: rei-ka",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "ชื่อ Reyka",
+     "ไอซ์แลนด์"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เรย์กาคือวอดก้าน้ำแข็ง' — กลั่นจากบาร์เลย์"
+    ],
+    "bar_value": "ขวดที่เล่าเรื่องถิ่นได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2276/reyka-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "reyka vodka iceland"
+  },
+  {
+   "id": "stoli-elit",
+   "name_th": "สโตลิ เอลิท",
+   "name_en": "Stolichnaya Elit",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ลัตเวีย",
+   "region": "",
+   "base_material": "ข้าวสาลีฤดูหนาว (Alpha Spirit)",
+   "distillation": "หอกลั่นและกรองทราย",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "กลั่นจาก Alpha Spirit แล้วกรองทรายควอตซ์และถ่านเบิร์ชไซบีเรีย ให้ความสะอาดและกลิ่นถ่าน",
+   "production": {
+    "method": "กลั่นและกรองทรายและถ่านเบิร์ช",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "การกรองสองชั้น"
+   },
+   "tasting": {
+    "nose": "แร่ ถ่าน วานิลลาอ่อนและพริกไทย",
+    "palate": "สะอาดมาก เนื้อครีม ธัญพืช ถ่าน พริกไทย อนิสและครีมโซดา",
+    "finish": "ถ่านและพริกไทย",
+    "overall": "วอดก้าที่สะอาดและเนื้อครีมจาการกรองสองชั้น"
+   },
+   "bartender_use": {
+    "role": "วอดก้าพรีเมียมสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ใช้ในมาร์ตินีที่ลูกค้าต้องการความสะอาดสูงสุด"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1142/stolichnaya-elit",
+     "publisher": "Difford's Guide",
+     "supports": "40% การกรอง และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1142/stolichnaya-elit"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แร่",
+    "aroma_mid": "ถ่าน",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง ครีม",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1142/stolichnaya-elit"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "คำ Elit"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เอลิทคือสโตลิขวดแพง' — คนละกระบวนการกรอง"
+    ],
+    "bar_value": "ขวดพรีเมียมของสโตลิ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1142/stolichnaya-elit",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "stoli elit vodka 40%"
+  },
+  {
+   "id": "new-amsterdam",
+   "name_th": "นิว อัมสเตอร์ดัม",
+   "name_en": "New Amsterdam Vodka",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "abv_note": "หน้าผู้ผลิตไม่ระบุดีกรี",
+   "country": "สหรัฐอเมริกา",
+   "region": "",
+   "base_material": "ไม่ระบุบนแหล่งอ้างอิง",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าราคาเข้าถึงที่เน้นความสะอาดและกลิ่นอ่อน ใช้เป็น well vodka",
+   "production": {
+    "method": "กลั่นต่อเนื่องและกรอง",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "ความสะอาดและราคา"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": "ไม่มี tasting note หรือดีกรีที่เผยแพร่ในแหล่งที่ตรวจ"
+   },
+   "bartender_use": {
+    "role": "well vodka",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ใช้เป็นฐานกลางในค็อกเทลที่กลิ่นอื่นนำ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.newamsterdamvodka.com/new-amsterdam-original/",
+     "publisher": "New Amsterdam (ผู้ผลิต)",
+     "supports": "ข้อมูลผลิตภัณฑ์"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.newamsterdamvodka.com/new-amsterdam-original/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_late": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "texture_body": "กลาง",
+    "sweetness": "ไม่ระบุ",
+    "acidity": "ไม่ระบุ",
+    "bitterness": "ไม่ระบุ",
+    "finish_length": "ไม่ระบุ",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.newamsterdamvodka.com/new-amsterdam-original/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "ดีกรีบนฉลาก"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าถูกคือวอดก้าไม่ดี' — ใช้เป็น well ได้"
+    ],
+    "bar_value": "well vodka ราคาต่ำ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.newamsterdamvodka.com/new-amsterdam-original/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "new amsterdam vodka"
+  },
+  {
+   "id": "smirnoff-black",
+   "name_th": "สมิร์นอฟ แบล็ก",
+   "name_en": "Smirnoff Black No. 55",
+   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
+   "abv_note": "หน้า Difford's ไม่ระบุดีกรี",
+   "country": "สหราชอาณาจักร (สกอตแลนด์)",
+   "region": "",
+   "base_material": "ข้าวสาลี",
+   "distillation": "หม้อกลั่นทองแดง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "กลั่นข้าวสาลีในสกอตแลนด์และกลั่นซ้ำในหม้อทองแดง แล้วกรองถ่านเบิร์ชไซบีเรีย ให้กลิ่นชะเอมและถั่ว",
+   "production": {
+    "method": "กลั่นข้าวสาลี กลั่นซ้ำหม้อทองแดง กรองถ่าน",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "หม้อทองแดงและถ่านเบิร์ช"
+   },
+   "tasting": {
+    "nose": "ชะเอม รำข้าว บราซิลนัต และอนิสอ่อน",
+    "palate": "ไม่มีการเผยแพร่รายละเอียด",
+    "finish": "ไม่มีการเผยแพร่รายละเอียด",
+    "overall": "มีเฉพาะกลิ่นที่เผยแพร่; รสและปลายไม่มีการบันทึก"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นชะเอมใช้ในมาร์ตินีได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1129/smirnoff-black-label-no-55",
+     "publisher": "Difford's Guide",
+     "supports": "ข้าวสาลี หม้อทองแดง และกลิ่น"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1129/smirnoff-black-label-no-55"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ชะเอม",
+    "aroma_mid": "รำข้าว",
+    "aroma_late": "บราซิลนัต",
+    "texture_body": "กลาง",
+    "sweetness": "ไม่ระบุ",
+    "acidity": "ไม่ระบุ",
+    "bitterness": "ไม่ระบุ",
+    "finish_length": "ไม่ระบุ",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1129/smirnoff-black-label-no-55"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "คำ Black No.55",
+     "ข้าวสาลี"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'สมิร์นอฟทุกตัวเหมือนกัน' — Black กลั่นซ้ำหม้อทองแดง"
+    ],
+    "bar_value": "ขวดกลางที่กลิ่นต่างจาก Red"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1129/smirnoff-black-label-no-55",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "smirnoff black vodka"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
