@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "category": "rum",
+  "language": "th",
+  "count": 15
+ },
+ "cocktails": {
+  "daiquiri": {
+   "id": "daiquiri",
+   "name_th": "ไดกิริ",
+   "name_en": "Daiquiri",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1898",
+   "creator": "เอนริเก ลูนา (บาร์ในคิวบา)",
+   "ingredients": [
+    {
+     "item_th": "รัมขาว",
+     "item_en": "white rum",
+     "ml": 60
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Chilled coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "60/20/15; ลดน้ำเชื่อมเหลือ 10 มล. ถ้าใช้รัมคิวบันที่มีความหวานจากถัง",
+   "needs_bottles": [
+    "havana-club-3",
+    "bacardi-carta-blanca"
+   ],
+   "needs_bottles_th": [
+    "Havana Club Añejo 3 Años",
+    "Bacardi Carta Blanca (Superior)"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "hemingway-daiquiri": {
+   "id": "hemingway-daiquiri",
+   "name_th": "เฮมิงเวย์ ไดกิริ",
+   "name_en": "Hemingway Daiquiri",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930s",
+   "creator": "คอนสแตนติโน เวิร์ตช์ (El Floridita, Havana)",
+   "ingredients": [
+    {
+     "item_th": "รัมขาว",
+     "item_en": "white rum",
+     "ml": 60
+    },
+    {
+     "item_th": "เกรปฟรุต",
+     "item_en": "grapefruit juice",
+     "ml": 25
+    },
+    {
+     "item_th": "มารัสกีโน",
+     "item_en": "maraschino",
+     "ml": 15
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Chilled coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเกรปฟรุต",
+   "notes_th": "60/25/15/15; ลดมารัสกีโนเหลือ 10 มล. ถ้าไม่ต้องการความหวาน",
+   "needs_bottles": [
+    "havana-club-3",
+    "bacardi-reserva-ocho"
+   ],
+   "needs_bottles_th": [
+    "Havana Club Añejo 3 Años",
+    "Bacardi Reserva Ocho"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "nuclear-daiquiri": {
+   "id": "nuclear-daiquiri",
+   "name_th": "นิวเคลียร์ ไดกิริ",
+   "name_en": "Nuclear Daiquiri",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "2005",
+   "creator": "เกร็ก เจ. บอร์เดน (LAB, London)",
+   "ingredients": [
+    {
+     "item_th": "รัมโอเวอร์พรูฟ",
+     "item_en": "overproof rum",
+     "ml": 30
+    },
+    {
+     "item_th": "ชาร์ทรอยซ์เขียว",
+     "item_en": "green chartreuse",
+     "ml": 20
+    },
+    {
+     "item_th": "ฟาลเลอร์นัม",
+     "item_en": "falernum",
+     "ml": 15
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    }
+   ],
+   "method": "Shake",
+   "glass": "Chilled coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "30/20/15/20; ใช้รัมฟังก์สูง 30 มล. เท่านั้น เพราะชาร์ทรอยซ์จะกลบ",
+   "needs_bottles": [
+    "wray-and-nephew-overproof",
+    "rum-fire"
+   ],
+   "needs_bottles_th": [
+    "Wray & Nephew White Overproof Rum",
+    "Rum Fire White Overproof"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "ti-punch": {
+   "id": "ti-punch",
+   "name_th": "ติ พองช์",
+   "name_en": "Ti' Punch",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "ไม่ทราบปีที่แน่ชัด",
+   "creator": "บาร์ในมาร์ตินีก",
+   "ingredients": [
+    {
+     "item_th": "รัมเกษตริล",
+     "item_en": "rhum agricole",
+     "ml": 60
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    },
+    {
+     "item_th": "น้ำเชื่อมอ้อย",
+     "item_en": "cane syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Rocks",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "60/10/10; ใช้ blanc 50-55% และบีบเลมอนแล้วทิ้งเปลือกในแก้ว",
+   "needs_bottles": [
+    "neisson-blanc-55",
+    "clement-vsop"
+   ],
+   "needs_bottles_th": [
+    "Le Rhum Blanc par Neisson (55%)",
+    "Rhum Clément V.S.O.P."
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "el-presidente": {
+   "id": "el-presidente",
+   "name_th": "เอล เปรซิเดนเต",
+   "name_en": "El Presidente",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s",
+   "creator": "ไม่ทราบผู้สร้าง (ฮาวานา)",
+   "ingredients": [
+    {
+     "item_th": "รัมขาว",
+     "item_en": "white rum",
+     "ml": 45
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 20
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "triple sec",
+     "ml": 10
+    },
+    {
+     "item_th": "เกรนาดีน",
+     "item_en": "grenadine",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Chilled coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "45/20/10/2; ลดเกรนาดีนเหลือ 1 มล. ถ้าใช้เวอร์มุธหวาน",
+   "needs_bottles": [
+    "havana-club-7",
+    "bacardi-reserva-ocho"
+   ],
+   "needs_bottles_th": [
+    "Havana Club Añejo 7 Años",
+    "Bacardi Reserva Ocho"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "hotel-nacional": {
+   "id": "hotel-nacional",
+   "name_th": "โอเตล นาซิโอนัล",
+   "name_en": "Hotel Nacional",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930s",
+   "creator": "บาร์ของ Hotel Nacional, Havana",
+   "ingredients": [
+    {
+     "item_th": "รัมขาวหรือเอจด์",
+     "item_en": "rum",
+     "ml": 50
+    },
+    {
+     "item_th": "แอปริคอตแบรนดี",
+     "item_en": "apricot brandy",
+     "ml": 15
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Chilled coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "50/15/20/10; ลดน้ำเชื่อมเหลือ 5 มล. เพราะแอปริคอตหวานอยู่แล้ว",
+   "needs_bottles": [
+    "havana-club-7",
+    "havana-club-3"
+   ],
+   "needs_bottles_th": [
+    "Havana Club Añejo 7 Años",
+    "Havana Club Añejo 3 Años"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "jungle-bird": {
+   "id": "jungle-bird",
+   "name_th": "จังเกิล เบิร์ด",
+   "name_en": "Jungle Bird",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1970s",
+   "creator": "บาร์ของ Hilton Kuala Lumpur",
+   "ingredients": [
+    {
+     "item_th": "รัมดำ",
+     "item_en": "dark rum",
+     "ml": 45
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "campari",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำสับปะรด",
+     "item_en": "pineapple juice",
+     "ml": 45
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 15
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "สับปะรด",
+   "notes_th": "45/20/45/15/10; ลดน้ำเชื่อมเหลือ 5 มล. ถ้าใช้รัมหวาน",
+   "needs_bottles": [
+    "goslings-black-seal",
+    "myerss"
+   ],
+   "needs_bottles_th": [
+    "Gosling's Black Seal",
+    "Myers's Original Dark Rum"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "corn-n-oil": {
+   "id": "corn-n-oil",
+   "name_th": "คอร์นแอนด์ออยล์",
+   "name_en": "Corn 'n' Oil",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "ไม่ทราบปีที่แน่ชัด",
+   "creator": "บาร์เบอร์มิวดา",
+   "ingredients": [
+    {
+     "item_th": "รัมดำ",
+     "item_en": "black rum",
+     "ml": 60
+    },
+    {
+     "item_th": "ฟาลเลอร์นัม",
+     "item_en": "falernum",
+     "ml": 15
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Build",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "60/15/10; ใช้ Gosling's และเพิ่มบิทเทอร์เป็น 3 dash",
+   "needs_bottles": [
+    "goslings-black-seal"
+   ],
+   "needs_bottles_th": [
+    "Gosling's Black Seal"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "dark-n-stormy": {
+   "id": "dark-n-stormy",
+   "name_th": "ดาร์กแอนด์สตอร์มี",
+   "name_en": "Dark 'n' Stormy",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "ไม่ทราบปีที่แน่ชัด",
+   "creator": "บาร์เบอร์มิวดา (เครื่องหมายการค้าของ Gosling's)",
+   "ingredients": [
+    {
+     "item_th": "รัมดำ",
+     "item_en": "black rum",
+     "ml": 60
+    },
+    {
+     "item_th": "จินเจอร์เบียร์",
+     "item_en": "ginger beer",
+     "ml": 100
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "60 มล.; เทรัมทับจินเจอร์เบียร์เป็นชั้น ไม่คน",
+   "needs_bottles": [
+    "goslings-black-seal"
+   ],
+   "needs_bottles_th": [
+    "Gosling's Black Seal"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "rum-old-fashioned": {
+   "id": "rum-old-fashioned",
+   "name_th": "รัม โอลด์แฟชั่น",
+   "name_en": "Rum Old Fashioned",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "รัมเอจด์",
+     "item_en": "aged rum",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "50 มล.; ใช้รัมที่บ่มเขตร้อนและไม่เติมน้ำตาล",
+   "needs_bottles": [
+    "doorlys-12",
+    "el-dorado-12"
+   ],
+   "needs_bottles_th": [
+    "Doorly's 12 Year Old",
+    "El Dorado 12 Year Old"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "navy-grog": {
+   "id": "navy-grog",
+   "name_th": "เนวี กร็อก",
+   "name_en": "Navy Grog",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1940s",
+   "creator": "ดอน บีชคอมเบอร์ (Trader Vic's)",
+   "ingredients": [
+    {
+     "item_th": "รัม 3 ชนิด",
+     "item_en": "blended rum",
+     "ml": 60
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "เกรปฟรุต",
+     "item_en": "grapefruit juice",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำผึ้ง",
+     "item_en": "honey syrup",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "ใช้รัม 3 ชนิดรวม 60 มล. (รัมดำ รัมโอเวอร์พรูฟ และรัมจาเมกัน)",
+   "needs_bottles": [
+    "pussers-gunpowder-proof",
+    "woods-100"
+   ],
+   "needs_bottles_th": [
+    "Pusser's Gunpowder Proof (54.5%)",
+    "Wood's 100 Old Navy Rum"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "wray-and-ting": {
+   "id": "wray-and-ting",
+   "name_th": "เรย์ แอนด์ ทิง",
+   "name_en": "Wray & Ting",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของบาร์จาเมกา",
+   "ingredients": [
+    {
+     "item_th": "รัมโอเวอร์พรูฟ",
+     "item_en": "overproof white rum",
+     "ml": 50
+    },
+    {
+     "item_th": "เกรปฟรุตโซดา",
+     "item_en": "grapefruit soda",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; ใช้ 40 มล. ถ้าไม่ต้องการฟังก์แรง",
+   "needs_bottles": [
+    "wray-and-nephew-overproof"
+   ],
+   "needs_bottles_th": [
+    "Wray & Nephew White Overproof Rum"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "cuba-libre": {
+   "id": "cuba-libre",
+   "name_th": "คิวบา ลีเบร",
+   "name_en": "Cuba Libre",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1900s",
+   "creator": "ไม่ทราบผู้สร้าง (คิวบา)",
+   "ingredients": [
+    {
+     "item_th": "รัมขาว",
+     "item_en": "white rum",
+     "ml": 50
+    },
+    {
+     "item_th": "โคล่า",
+     "item_en": "cola",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; บีบเลมอนก่อนเทโคล่าเพื่อไม่ให้หวานกลบ",
+   "needs_bottles": [
+    "havana-club-3",
+    "bacardi-carta-blanca"
+   ],
+   "needs_bottles_th": [
+    "Havana Club Añejo 3 Años",
+    "Bacardi Carta Blanca (Superior)"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "rum-negroni": {
+   "id": "rum-negroni",
+   "name_th": "รัม เนโกรนิ",
+   "name_en": "Rum Negroni",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "รัมเอจด์",
+     "item_en": "aged rum",
+     "ml": 30
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "campari",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "สัดส่วนเท่ากัน 30 มล.; ใช้รัมแห้งอย่าง Flor de Caña หรือ Doorly's",
+   "needs_bottles": [
+    "flor-de-cana-12",
+    "doorlys-12"
+   ],
+   "needs_bottles_th": [
+    "Flor de Caña 12 Year",
+    "Doorly's 12 Year Old"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "mary-pickford": {
+   "id": "mary-pickford",
+   "name_th": "แมรี พิกฟอร์ด",
+   "name_en": "Mary Pickford",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s",
+   "creator": "ไม่ทราบผู้สร้าง (ฮาวานา)",
+   "ingredients": [
+    {
+     "item_th": "รัมขาว",
+     "item_en": "white rum",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำสับปะรด",
+     "item_en": "pineapple juice",
+     "ml": 40
+    },
+    {
+     "item_th": "มารัสกีโน",
+     "item_en": "maraschino",
+     "ml": 10
+    },
+    {
+     "item_th": "เกรนาดีน",
+     "item_en": "grenadine",
+     "ml": 5
+    }
+   ],
+   "method": "Shake",
+   "glass": "Chilled coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เชอร์รี",
+   "notes_th": "50/40/10/5; ลดเกรนาดีนเหลือ 3 มล. เพื่อไม่ให้หวาน",
+   "needs_bottles": [
+    "havana-club-3",
+    "bacardi-carta-blanca"
+   ],
+   "needs_bottles_th": [
+    "Havana Club Añejo 3 Años",
+    "Bacardi Carta Blanca (Superior)"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  }
+ }
+}
