@@ -161,7 +161,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "patron silver tequila 40%"
+   "hay": "patron silver tequila 40%",
+   "name": "Patrón Silver"
   },
   {
    "id": "don-julio-blanco",
@@ -319,7 +320,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "don julio blanco 38%"
+   "hay": "don julio blanco 38%",
+   "name": "Don Julio Blanco"
   },
   {
    "id": "herradura-blanco",
@@ -477,7 +479,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "herradura blanco"
+   "hay": "herradura blanco",
+   "name": "Herradura Blanco"
   },
   {
    "id": "espolon-blanco",
@@ -635,7 +638,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "espolon blanco"
+   "hay": "espolon blanco",
+   "name": "Espolón Blanco"
   },
   {
    "id": "avion-silver",
@@ -793,7 +797,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "avion silver"
+   "hay": "avion silver",
+   "name": "Avión Silver"
   },
   {
    "id": "siete-leguas-plata",
@@ -951,7 +956,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "siete leguas blanco"
+   "hay": "siete leguas blanco",
+   "name": "Siete Leguas Blanco"
   },
   {
    "id": "tapatio-blanco",
@@ -1109,7 +1115,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "tapatio blanco"
+   "hay": "tapatio blanco",
+   "name": "Tapatío Blanco"
   },
   {
    "id": "clase-azul-plata",
@@ -1267,7 +1274,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "clase azul plata"
+   "hay": "clase azul plata",
+   "name": "Clase Azul Plata"
   },
   {
    "id": "calle-23-blanco",
@@ -1425,7 +1433,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "calle 23 blanco"
+   "hay": "calle 23 blanco",
+   "name": "Calle 23 Blanco"
   },
   {
    "id": "chinaco-blanco",
@@ -1583,7 +1592,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "chinaco blanco"
+   "hay": "chinaco blanco",
+   "name": "Chinaco Blanco"
   },
   {
    "id": "tres-generaciones-plata",
@@ -1741,7 +1751,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "tres generaciones plata"
+   "hay": "tres generaciones plata",
+   "name": "Tres Generaciones Plata"
   },
   {
    "id": "cuervo-1800-blanco",
@@ -1899,7 +1910,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "1800 บลังโก"
+   "hay": "1800 บลังโก",
+   "name": "1800 Blanco"
   },
   {
    "id": "cuervo-especial-silver",
@@ -2062,7 +2074,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "คูเอร์โว เอสเปเชียล ซิลเวอร์"
+   "hay": "คูเอร์โว เอสเปเชียล ซิลเวอร์",
+   "name": "Jose Cuervo Especial Silver"
   },
   {
    "id": "sauza-blanco",
@@ -2220,7 +2233,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "เซาซา บลังโก"
+   "hay": "เซาซา บลังโก",
+   "name": "Sauza Blanco"
   },
   {
    "id": "sierra-silver",
@@ -2378,7 +2392,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "เซียร์รา ซิลเวอร์"
+   "hay": "เซียร์รา ซิลเวอร์",
+   "name": "Sierra Silver"
   },
   {
    "id": "olmeca-altos-blanco",
@@ -2541,7 +2556,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "ออลเมก้า อัลโตส ปลาตา"
+   "hay": "ออลเมก้า อัลโตส ปลาตา",
+   "name": "Olmeca Altos Plata"
   },
   {
    "id": "el-jimador-blanco",
@@ -2704,7 +2720,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "เอล ฮีมาดอร์ บลังโก"
+   "hay": "เอล ฮีมาดอร์ บลังโก",
+   "name": "El Jimador Blanco"
   },
   {
    "id": "hornitos-plata",
@@ -2862,7 +2879,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "hay": "ฮอร์นิโตส ปลาตา"
+   "hay": "ฮอร์นิโตส ปลาตา",
+   "name": "Hornitos Plata"
   }
  ],
  "th": {
