@@ -753,6 +753,180 @@
     "confidence": "none",
     "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
    }
+  },
+  {
+   "id": "whitley-neill-lemongrass-ginger",
+   "name": "Whitley Neill Lemongrass & Ginger",
+   "name_th": "ไวท์ลีย์ นีล ตะไคร้และขิง",
+   "abv": "43%",
+   "country": "United Kingdom",
+   "style_key": "flavoured",
+   "style_family": "Flavoured gin",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "whitley-neill-quince",
+   "name": "Whitley Neill Quince",
+   "name_th": "ไวท์ลีย์ นีล ควินซ์",
+   "abv": "43%",
+   "country": "United Kingdom",
+   "style_key": "flavoured",
+   "style_family": "Flavoured gin",
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "whitley-neill-black-cherry",
+   "name": "Whitley Neill Black Cherry",
+   "name_th": "ไวท์ลีย์ นีล แบล็กเชอร์รี",
+   "abv": "41.3%",
+   "country": "United Kingdom",
+   "style_key": "flavoured",
+   "style_family": "Flavoured gin",
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 5,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "kanom-gin",
+   "name": "Kanom Gin (Exotic Botanist)",
+   "name_th": "ขนม จิน",
+   "abv": "35%",
+   "country": "Thailand",
+   "style_key": "thai-craft",
+   "style_family": "Contemporary (Thai craft)",
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 0,
+    "floral": 4,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "st-george-botanivore",
+   "name": "St. George Botanivore Gin",
+   "name_th": "เซนต์จอร์จ โบตานิวอร์",
+   "abv": "45%",
+   "country": "United States",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (American)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "glendalough-wild-botanical",
+   "name": "Glendalough Wild Botanical Irish Gin",
+   "name_th": "เกลนดาลัฟ ไวลด์ โบตานิคอล",
+   "abv": "41%",
+   "country": "Ireland",
+   "style_key": "floral-herbal",
+   "style_family": "Contemporary (Irish, floral-herbal)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
   }
  ]
 }
