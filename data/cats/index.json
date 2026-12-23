@@ -173,7 +173,7 @@
    "axis_th": "วัตถุดิบและวิธีกลั่น",
    "status": "ready",
    "brands": 35,
-   "cocktails": 12,
+   "cocktails": 15,
    "subgroups": [],
    "groups": [
     {
@@ -187,6 +187,11 @@
      "name_th": "วอดก้ามันฝรั่ง"
     },
     {
+     "id": "whey",
+     "name": "Whey vodka",
+     "name_th": "เวย์ (นม)"
+    },
+    {
      "id": "grape",
      "name": "Grape vodka",
      "name_th": "วอดก้าองุ่น"
@@ -196,7 +201,9 @@
      "name": "Flavoured vodka",
      "name_th": "วอดก้าแต่งกลิ่น"
     }
-   ]
+   ],
+   "brand_count": 35,
+   "count": 35
   },
   {
    "id": "tequila",
