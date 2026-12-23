@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "12k";
+const BUILD = "12l";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -1425,6 +1425,14 @@ async function ensureCat(slug) {
     if (Array.isArray(j.styles) && !(j.styles.groups)) CATS.files[slug].styles = { intro: j.category_basics && (j.category_basics.intro || j.category_basics.what_it_is) || '', legal_key: j.legal_key || {}, groups: j.styles };
     if (j.th) mergeTH(j.th);
   }
+  if (!CATS.files[slug].cocktails) {
+    try {
+      const ck = await ensureJSON('data/cats/' + slug + '-cocktails.json');
+      const raw = ck && ck.cocktails;
+      CATS.files[slug].cocktails = Array.isArray(raw) ? raw
+        : (raw ? Object.keys(raw).map(k => Object.assign({ id: k }, raw[k])) : []);
+    } catch (e) { CATS.files[slug].cocktails = []; }
+  }
   return CATS.files[slug];
 }
 function catChunkFor(slug, id) {
@@ -1552,7 +1560,9 @@ function viewCat(slug) {
     <a class="chip gold" href="#/cat/${esc(slug)}/styles">${esc(g2('อ่านสไตล์และการผลิต', 'Styles and production'))} →</a>
     ${(d.comparison || catFams(c)) ? `<a class="chip gold" href="#/cat/${esc(slug)}/compare">${esc(g2('ตารางเทียบทุกขวด', 'Compare every bottle'))} →</a>` : ''}
   </div>
-  ${blocks}`;
+  ${blocks}
+  ${(d.cocktails || []).length ? sec('catcock', 'COCKTAILS', 'gin.cocktails',
+    (d.cocktails || []).map(x => `<div class="kv"><div class="k">${drinkLink(isTH() ? (x.name_th || x.name_en || x.id) : (x.name_en || x.name_th || x.id), 'dl')}</div><div class="v" style="font-size:13px">${esc(isTH() ? (x.era_th || x.era || '') : (x.era || ''))}${x.year ? ' · ' + esc(x.year) : ''}</div></div>`).join('')) : ''}`;
 }
 function viewCatStyles(slug) {
   const c = catMeta(slug);
