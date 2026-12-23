@@ -1,0 +1,557 @@
+{
+ "meta": {
+  "category": "vodka",
+  "language": "th",
+  "count": 12,
+  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึกในประวัติค็อกเทล",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "vodka-martini": {
+   "id": "vodka-martini",
+   "name_th": "วอดก้า มาร์ตินี",
+   "name_en": "Vodka Martini",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": null,
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 60
+    },
+    {
+     "item_th": "ดรายเวอร์มุธ",
+     "item_en": "dry vermouth",
+     "ml": 10
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "มะกอกหรือเปลือกเลมอน",
+   "notes_th": "60/10; วอดก้าพรีเมียมใช้ 60 มล. และเวอร์มุธ 10 มล.",
+   "needs_bottles": [
+    "belvedere",
+    "grey-goose",
+    "ketel-one"
+   ],
+   "needs_bottles_th": [
+    "เบลเวเดียร์",
+    "เกรย์ กูส",
+    "เคเทล วัน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "moscow-mule": {
+   "id": "moscow-mule",
+   "name_th": "มอสโก มูล",
+   "name_en": "Moscow Mule",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1941",
+   "creator": "ไม่ทราบผู้สร้าง (สหรัฐฯ)",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "จินเจอร์เบียร์",
+     "item_en": "ginger beer",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Mug",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; ใช้ well vodka ได้",
+   "needs_bottles": [
+    "smirnoff-red",
+    "absolut",
+    "russian-standard"
+   ],
+   "needs_bottles_th": [
+    "สมิร์นอฟ เรด",
+    "แอบโซลูต",
+    "รัสเซียน สแตนดาร์ด"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "bloody-mary": {
+   "id": "bloody-mary",
+   "name_th": "บลัดดี แมรี",
+   "name_en": "Bloody Mary",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s-1930s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำมะเขือเทศ",
+     "item_en": "tomato juice",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 15
+    },
+    {
+     "item_th": "ซอสวูสเตอร์",
+     "item_en": "Worcestershire",
+     "ml": 3
+    }
+   ],
+   "method": "Roll",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "ขึ้นฉ่ายและเลมอน",
+   "notes_th": "50 มล.; วอดก้าข้าวโพดอย่าง Tito's ให้ความหวานอ่อนที่เข้ากับมะเขือเทศ",
+   "needs_bottles": [
+    "titos",
+    "absolut",
+    "smirnoff-red"
+   ],
+   "needs_bottles_th": [
+    "ทีโทส",
+    "แอบโซลูต",
+    "สมิร์นอฟ เรด"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "cosmopolitan": {
+   "id": "cosmopolitan",
+   "name_th": "คอสโมโพลิแทน",
+   "name_en": "Cosmopolitan",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1980s",
+   "creator": "ไม่ทราบผู้สร้าง (หลายบาร์อ้าง)",
+   "ingredients": [
+    {
+     "item_th": "วอดก้าซิตรัส",
+     "item_en": "citron vodka",
+     "ml": 40
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "triple sec",
+     "ml": 15
+    },
+    {
+     "item_th": "แครนเบอร์รี่",
+     "item_en": "cranberry",
+     "ml": 30
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "40 มล.; ใช้ Ketel One Citroen แล้วลดเลมอนเหลือ 10 มล.",
+   "needs_bottles": [
+    "ketel-one-citroen",
+    "ciroc"
+   ],
+   "needs_bottles_th": [
+    "เคเทล วัน ซีทรอน",
+    "ซีร็อค"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "espresso-martini": {
+   "id": "espresso-martini",
+   "name_th": "เอสเปรสโซ มาร์ตินี",
+   "name_en": "Espresso Martini",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1983",
+   "creator": "Dick Bradsell (ตามประวัติค็อกเทล)",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "ลิเคียวร์กาแฟ",
+     "item_en": "coffee liqueur",
+     "ml": 15
+    },
+    {
+     "item_th": "เอสเปรสโซ",
+     "item_en": "espresso",
+     "ml": 30
+    }
+   ],
+   "method": "Shake แรง",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เมล็ดกาแฟ 3 เมล็ด",
+   "notes_th": "50 มล.; วอดก้าธัญพืชกลางเหมาะสมที่สุด",
+   "needs_bottles": [
+    "absolut",
+    "belvedere",
+    "grey-goose"
+   ],
+   "needs_bottles_th": [
+    "แอบโซลูต",
+    "เบลเวเดียร์",
+    "เกรย์ กูส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "white-russian": {
+   "id": "white-russian",
+   "name_th": "ไวต์ รัสเซียน",
+   "name_en": "White Russian",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1949",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "ลิเคียวร์กาแฟ",
+     "item_en": "coffee liqueur",
+     "ml": 20
+    },
+    {
+     "item_th": "ครีม",
+     "item_en": "cream",
+     "ml": 30
+    }
+   ],
+   "method": "Build",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "ไม่มี",
+   "notes_th": "50 มล.; วอดก้านมอย่าง Black Cow ทำให้ครีมกลมขึ้น",
+   "needs_bottles": [
+    "black-cow",
+    "absolut"
+   ],
+   "needs_bottles_th": [
+    "แบล็ก คาว",
+    "แอบโซลูต"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "black-russian": {
+   "id": "black-russian",
+   "name_th": "แบล็ก รัสเซียน",
+   "name_en": "Black Russian",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1949",
+   "creator": "Gustave Tops (Brussels) ตามที่บันทึก",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "ลิเคียวร์กาแฟ",
+     "item_en": "coffee liqueur",
+     "ml": 20
+    }
+   ],
+   "method": "Build",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "ไม่มี",
+   "notes_th": "50/20",
+   "needs_bottles": [
+    "absolut",
+    "stoli"
+   ],
+   "needs_bottles_th": [
+    "แอบโซลูต",
+    "สโตลิชนายา"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "screwdriver": {
+   "id": "screwdriver",
+   "name_th": "สกรูไดรเวอร์",
+   "name_en": "Screwdriver",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1940s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำส้ม",
+     "item_en": "orange juice",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์ส้ม",
+   "notes_th": "50 มล.",
+   "needs_bottles": [
+    "smirnoff-red",
+    "skyy",
+    "absolut"
+   ],
+   "needs_bottles_th": [
+    "สมิร์นอฟ เรด",
+    "สกาย",
+    "แอบโซลูต"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "lemon-drop": {
+   "id": "lemon-drop",
+   "name_th": "เลมอน ดรอป",
+   "name_en": "Lemon Drop",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1970s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 45
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอนและน้ำตาล",
+   "notes_th": "45 มล.; ใช้ Citroen ลดเลมอนเหลือ 15 มล.",
+   "needs_bottles": [
+    "ketel-one-citroen",
+    "absolut"
+   ],
+   "needs_bottles_th": [
+    "เคเทล วัน ซีทรอน",
+    "แอบโซลูต"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "vodka-soda": {
+   "id": "vodka-soda",
+   "name_th": "วอดก้า โซดา",
+   "name_en": "Vodka Soda",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "50 มล.; ใช้พรีเมียมเพราะโซดาไม่กลบ",
+   "needs_bottles": [
+    "belvedere",
+    "grey-goose",
+    "absolut-elyx"
+   ],
+   "needs_bottles_th": [
+    "เบลเวเดียร์",
+    "เกรย์ กูส",
+    "แอบโซลูต อีลิกซ์"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "vesper": {
+   "id": "vesper",
+   "name_th": "เวสเปอร์",
+   "name_en": "Vesper",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1953",
+   "creator": "Ian Fleming",
+   "ingredients": [
+    {
+     "item_th": "จิน",
+     "item_en": "gin",
+     "ml": 60
+    },
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 20
+    },
+    {
+     "item_th": "ลิลเลต์/อเมริกาโน",
+     "item_en": "Lillet or Americano",
+     "ml": 10
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "วอดก้า 20 มล.; ใช้ Elyx หรือ Belvedere",
+   "needs_bottles": [
+    "absolut-elyx",
+    "belvedere"
+   ],
+   "needs_bottles_th": [
+    "แอบโซลูต อีลิกซ์",
+    "เบลเวเดียร์"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "sea-breeze": {
+   "id": "sea-breeze",
+   "name_th": "ซี บรีซ",
+   "name_en": "Sea Breeze",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 40
+    },
+    {
+     "item_th": "แครนเบอร์รี่",
+     "item_en": "cranberry",
+     "ml": 90
+    },
+    {
+     "item_th": "เกรปฟรุต",
+     "item_en": "grapefruit",
+     "ml": 40
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เกรปฟรุต",
+   "notes_th": "40 มล.",
+   "needs_bottles": [
+    "smirnoff-red",
+    "absolut"
+   ],
+   "needs_bottles_th": [
+    "สมิร์นอฟ เรด",
+    "แอบโซลูต"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  }
+ }
+}
