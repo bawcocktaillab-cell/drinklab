@@ -927,6 +927,180 @@
     "confidence": "none",
     "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
    }
+  },
+  {
+   "id": "hapusa",
+   "name": "Hapusa Himalayan Dry Gin",
+   "name_th": "ฮาปูซา หิมาลายัน ดราย",
+   "abv": "43%",
+   "country": "India",
+   "style_key": "floral-herbal",
+   "style_family": "Contemporary (Indian, floral-herbal)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "whitley-neill-connoisseurs-cut",
+   "name": "Whitley Neill Connoisseur's Cut",
+   "name_th": "ไวท์ลีย์ นีล คอนเนอซัวส์ คัต",
+   "abv": "47%",
+   "country": "United Kingdom",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "kilo-gn",
+   "name": "Kilo GN",
+   "name_th": "คิโล จีเอ็น",
+   "abv": "40%",
+   "country": "Thailand",
+   "style_key": "thai-craft",
+   "style_family": "Contemporary (Thai craft)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "apostoles-mate-gin",
+   "name": "Príncipe de los Apóstoles Mate Gin",
+   "name_th": "พรินซิเป เด ลอส อโพสโตเลส มาเต้ จิน",
+   "abv": "40.5%",
+   "country": "Argentina",
+   "style_key": "contemporary",
+   "style_family": "Contemporary (South American)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 3,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "awayuki-strawberry",
+   "name": "Awayuki Strawberry Gin",
+   "name_th": "อะวายูกิ สตรอว์เบอร์รี",
+   "abv": "44%",
+   "country": "Japan",
+   "style_key": "flavoured",
+   "style_family": "Flavoured gin (Japanese)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 0,
+    "floral": 2,
+    "fruity": 5,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
+  },
+  {
+   "id": "kosapan-botanicals",
+   "name": "Kosapan Botanicals Gin",
+   "name_th": "โกสาพัน โบตานิคอลส์",
+   "abv": "40%",
+   "country": "Thailand",
+   "style_key": "thai-craft",
+   "style_family": "Contemporary (Thai craft)",
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   }
   }
  ]
 }
