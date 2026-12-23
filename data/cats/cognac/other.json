@@ -1,0 +1,307 @@
+{
+ "en": [
+  {
+   "id": "remy-martin-1738",
+   "name_th": "เรมี มาร์แตง 1738 อักคอร์ด รัวยาล",
+   "name_en": "Rémy Martin 1738 Accord Royal",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Rémy Martin",
+   "grade": "other",
+   "grade_th": "ระดับระหว่างวีเอสโอพีกับเอ็กซ์โอ (ผู้ผลิตกำหนดเอง ไม่ใช่ชั้นทางกฎหมาย)",
+   "age_min": "ไม่เปิดเผย",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "ระดับระหว่างวีเอสโอพีกับเอ็กซ์โอ (ผู้ผลิตกำหนดเอง ไม่ใช่ชั้นทางกฎหมาย) · other",
+   "style_key": "other",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ทอฟฟี่เครื่องเทศ ฟรุตเค้ก คาราเมล เครมบรูเล หนัง ช็อกโกแลต มอคกา พลัม อัลมอนด์คั่ว มาร์ซิปัน",
+    "palate": "บัตเตอร์สก็อช ถั่วและไม้ อบเชย ยาสูบ ฟรุตเค้ก ผลไม้แห้ง เค้กขิง",
+    "finish": "พรุน อัลมอนด์ย่าง ผลไม้แห้ง เค้กขิง ดาร์กช็อกโกแลต พริกไทย",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ชื่อรุ่นมาจากปีที่พระเจ้าหลุยส์ที่ 15 ทรงอนุญาต ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ทอฟฟี่เครื่องเทศ ฟรุตเค้ก คาราเมล เครมบรูเล หนัง ช็อกโกแลต มอคกา พลัม อัลมอนด์คั่ว มาร์ซิปัน",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เรมี มาร์แตง 1738 อักคอร์ด รัวยาล ครับ 40% คอนญักระดับระหว่างวีเอสโอพีกับเอ็กซ์โอ (ผู้ผลิตกำหนดเอง ไม่ใช่ชั้นทางกฎหมาย) กลิ่นทอฟฟี่เครื่องเทศ รสบัตเตอร์สก็อช ปลายพรุน อัลมอนด์ย่าง ผลไม้แห้ง เค้กขิง ดาร์ ดื่ม neat หรือทำค็อกเทลครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "ไม่ใช่ชั้นทางกฎหมาย"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'1738 คือปีที่ผลิต' — เป็นชื่อรุ่น"
+    ],
+    "bar_value": "ขวดกลางที่ดื่มง่าย"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Rémy Martin 1738 Accord Royal"
+  },
+  {
+   "id": "pierre-ferrand-1840",
+   "name_th": "ปีแอร์ แฟร์ร็อง 1840",
+   "name_en": "Pierre Ferrand 1840 Original Formula",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Pierre Ferrand",
+   "grade": "other",
+   "grade_th": "ระดับผสม (ผู้ผลิตกำหนดเอง ไม่ใช่ชั้นทางกฎหมาย)",
+   "age_min": "ไม่เปิดเผย",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "ระดับผสม (ผู้ผลิตกำหนดเอง ไม่ใช่ชั้นทางกฎหมาย) · other",
+   "style_key": "other",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ทำเลียนแบบคอนยัคดีกรีสูงในศตวรรษที่ 19 เพื่อใช้ผสม ใช้ในค็อกเทลคลาสสิก"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ปีแอร์ แฟร์ร็อง 1840 ครับ 40% คอนญักระดับผสม (ผู้ผลิตกำหนดเอง ไม่ใช่ชั้นทางกฎหมาย) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "ไม่ใช่ชั้นทางกฎหมาย"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'คอนยัคผสมต้องใช้วีเอส' — ตัวนี้ออกแบบมาเพื่อผสม"
+    ],
+    "bar_value": "ขวดผสมสำหรับบาร์ค็อกเทล"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Pierre Ferrand 1840 Original Formula"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
