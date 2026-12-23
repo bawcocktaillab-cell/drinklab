@@ -1,0 +1,2871 @@
+{
+ "en": [
+  {
+   "id": "patron-silver",
+   "name_th": "ปาตรอน ซิลเวอร์",
+   "name_en": "Patrón Silver",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก (Atotonilco)",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเวเวเบอร์บลู 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ยางสน ปูนเปียก กลิ่นฝุ่น ส้มและสับปะรดจาง ๆ ลาเวนเดอร์ พริกไทยขาว อบเชย",
+    "palate": "ซิตรัสและผัก ยางสนสมุนไพร มะพร้าวคั่ว พริกย่าง พริกไทยขาว ไทม์ อบเชย",
+    "finish": "พริกไทยและผักยืนยาว",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ใช้เป็นฐานมาร์การิตาและปาโลมาที่ขายดีที่สุด"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1238/patron-silver-tequila",
+     "publisher": "Difford's Guide",
+     "supports": "40% และ 100% agave"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก (Atotonilco)",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1238/patron-silver-tequila"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ยางสน ปูนเปียก กลิ่นฝุ่น ส้มและสับปะรดจาง ๆ ลาเวนเดอร์ พริกไทยขาว อบเชย",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1238/patron-silver-tequila"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ปาตรอน ซิลเวอร์ ครับ 40% อากาเว 100% ไม่บ่ม ใช้ทำมาร์การิตาครับ",
+    "phonetic": "Patron: pa-tron",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ปาตรอนคือเตกีลาพรีเมียม' — เป็น 100% อากาเวแต่ไม่ได้แปลว่าดื่มเดี่ยวดีที่สุด"
+    ],
+    "bar_value": "ขวดที่ขายมาร์การิตาได้ทุกแก้ว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1238/patron-silver-tequila",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "patron silver tequila 40%"
+  },
+  {
+   "id": "don-julio-blanco",
+   "name_th": "ดอน ฮูลิโอ บลังโก",
+   "name_en": "Don Julio Blanco",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "พริกไทย แร่ เลมอนและเกรปฟรุตสีชมพู กลิ่นยีสต์และขนมอบ",
+    "palate": "สะอาด แร่ ฟัดจ์ ขนมอบ สมุนไพร และผักตุ๋นอ่อน ๆ",
+    "finish": "ยาว แห้ง สะอาด ผักและพริกไทย",
+    "overall": "บลังโกที่กลิ่นผักและพริกไทยชัด"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกที่ดื่มเดี่ยวได้และทำมาร์การิตาระดับบน"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1230/don-julio-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "38% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1230/don-julio-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พริกไทย แร่ เลมอนและเกรปฟรุตสีชมพู กลิ่นยีสต์และขนมอบ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1230/don-julio-blanco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ดอน ฮูลิโอ บลังโก ครับ 38% 100% อากาเว กลิ่นเลมอนและพริกไทยครับ",
+    "phonetic": "Don Julio: don hu-li-o",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'บลังโกไม่มีรส' — ตัวนี้ผักและพริกไทยชัด"
+    ],
+    "bar_value": "บลังโกที่ขายเป็นแก้วได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1230/don-julio-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "don julio blanco 38%"
+  },
+  {
+   "id": "herradura-blanco",
+   "name_th": "เอร์ราดูรา บลังโก",
+   "name_en": "Herradura Blanco",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "อามาติตัน ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "เขียว อากาเวชัด ผลไม้หมัก และกลิ่นผักสมุนไพร",
+    "palate": "มัน เครื่องเทศ เปรี้ยวเล็กน้อย อากาเวชัด วานิลลาไม้และซิตรัส",
+    "finish": "ทอสตี้อ่อน อากาเวสดค้าง",
+    "overall": "บลังโกที่อากาเวชัดและมีเนื้อ"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกที่อากาเวชัด ใช้ในมาร์การิตาและดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1246/herradura-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "อามาติตัน ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1246/herradura-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เขียว อากาเวชัด ผลไม้หมัก และกลิ่นผักสมุนไพร",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1246/herradura-blanco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เอร์ราดูรา บลังโก ครับ 40% 100% อากาเว กลิ่นอากาเวเขียวชัดครับ",
+    "phonetic": "Herradura: her-ra-du-ra",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'บลังโกคือของถูก' — ตัวนี้เป็น 100% อากาเว"
+    ],
+    "bar_value": "บลังโกที่อากาเวชัดที่สุด"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1246/herradura-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "herradura blanco"
+  },
+  {
+   "id": "espolon-blanco",
+   "name_th": "เอสโปโลน บลังโก",
+   "name_en": "Espolón Blanco",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "โลส อัลโตส ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "เค็ม สมุนไพร ซีเมนต์เปียก พริกไทยขาว ช็อกโกแลตและเสาวรสอ่อน",
+    "palate": "อากาเวช็อกโกแลตอ่อน หวานเล็กน้อย วานิลลา พริกไทย สมุนไพร และสับปะรดสุก",
+    "finish": "อากาเวช็อกโกแลตและพริกไทยค้าง",
+    "overall": "บลังโกที่เค็มและสมุนไพร ราคาดี"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกที่ราคาดีและอากาเวชัด ใช้ทำมาร์การิตาและปาโลมา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1157/espolon-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โลส อัลโตส ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1157/espolon-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เค็ม สมุนไพร ซีเมนต์เปียก พริกไทยขาว ช็อกโกแลตและเสาวรสอ่อน",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1157/espolon-blanco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เอสโปโลน บลังโก ครับ 40% 100% อากาเว กลิ่นเค็มและพริกไทยครับ",
+    "phonetic": "Espolon: es-po-lon",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'บลังโกราคาถูกคือ mixto' — ตัวนี้ 100%"
+    ],
+    "bar_value": "บลังโกที่คุ้มที่สุด"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1157/espolon-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "espolon blanco"
+  },
+  {
+   "id": "avion-silver",
+   "name_th": "เอเวียน ซิลเวอร์",
+   "name_en": "Avión Silver",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ซีเมนต์ฝุ่น เถ้า ถ่าน และวานิลลาอ่อน",
+    "palate": "อากาเวแร่ หวานอ่อน พริกไทยดำ และบาร์บีคิวถ่าน",
+    "finish": "อากาเวยาวและถ่าน",
+    "overall": "บลังโกที่รมควันและแร่ชัด"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกที่รมควัน ใช้ในมาร์การิตาและดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1886/avion-silver",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1886/avion-silver"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ซีเมนต์ฝุ่น เถ้า ถ่าน และวานิลลาอ่อน",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1886/avion-silver"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เอเวียน ซิลเวอร์ ครับ 40% 100% อากาเว กลิ่นถ่านและพริกไทยครับ",
+    "phonetic": "Avion: a-vi-on",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'บลังโกต้องสะอาด' — ตัวนี้รมควัน"
+    ],
+    "bar_value": "บลังโกที่กลิ่นรมควัน"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1886/avion-silver",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "avion silver"
+  },
+  {
+   "id": "siete-leguas-plata",
+   "name_th": "เซียเต เลกัวส์ ปลาตา",
+   "name_en": "Siete Leguas Blanco",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโกไฮแลนด์",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ลูกอมผลไม้เขตร้อน ผักชีลาว เลมอน ไลม์ เกรปฟรุต และกลิ่นยีสต์ขนมอบ",
+    "palate": "สด ผลไม้ ซิตรัส สมุนไพร ดินเหนียว และขนมอบเนยเค็ม",
+    "finish": "พริกไทยสะอาด",
+    "overall": "บลังโกที่ผลไม้และซิตรัสชัด"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกที่ทำแบบดั้งเดิม ใช้ในมาร์การิตาระดับบน"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1272/siete-leguas-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโกไฮแลนด์",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1272/siete-leguas-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ลูกอมผลไม้เขตร้อน ผักชีลาว เลมอน ไลม์ เกรปฟรุต และกลิ่นยีสต์ขนมอบ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1272/siete-leguas-blanco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เซียเต เลกัวส์ ปลาตา ครับ 40% 100% อากาเว กลิ่นผลไม้และซิตรัสครับ",
+    "phonetic": "Siete Leguas: si-e-te le-guas",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'บลังโกทุกตัวเหมือนกัน' — ตัวนี้ผลไม้ชัด"
+    ],
+    "bar_value": "บลังโกที่ดื่มเดี่ยวได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1272/siete-leguas-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "siete leguas blanco"
+  },
+  {
+   "id": "tapatio-blanco",
+   "name_th": "ตาปาติโอ บลังโก",
+   "name_en": "Tapatío Blanco",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "โลส อัลโตส",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "พริกไทยและเครื่องเทศชัด ซีเมนต์เปียกและฟางเปียก",
+    "palate": "เต็มปาก ทอสตี้อ่อน ดิน เครื่องเทศ ผักย่าง และพริกไทยดำ",
+    "finish": "อบเชยหวานและเครื่องเทศ",
+    "overall": "บลังโกที่เครื่องเทศและดินชัด"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกที่เครื่องเทศ ใช้ในมาร์การิตาแบบแห้ง"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1280/tapatio-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "38% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โลส อัลโตส",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1280/tapatio-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พริกไทยและเครื่องเทศชัด ซีเมนต์เปียกและฟางเปียก",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1280/tapatio-blanco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ตาปาติโอ บลังโก ครับ 38% 100% อากาเว กลิ่นพริกไทยและดินครับ",
+    "phonetic": "Tapatio: ta-pa-ti-o",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'38% คืออ่อน' — ดีกรีไม่ได้บอกคุณภาพ"
+    ],
+    "bar_value": "บลังโกสายแห้ง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1280/tapatio-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "tapatio blanco"
+  },
+  {
+   "id": "clase-azul-plata",
+   "name_th": "คลาเซ อาซุล ปลาตา",
+   "name_en": "Clase Azul Plata",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "โลส อัลโตส",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ซีเมนต์เปียกและน้ำส้มสายชูไวน์ขาวอ่อน ๆ",
+    "palate": "หวานอ่อนที่เสริมอากาเวและทำให้กลม",
+    "finish": "อากาเวสะอาด",
+    "overall": "บลังโกที่กลมและหวานอ่อน"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ขวดเซรามิกขายเป็นของขวัญ ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2712/clase-azul-plata",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โลส อัลโตส",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2712/clase-azul-plata"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ซีเมนต์เปียกและน้ำส้มสายชูไวน์ขาวอ่อน ๆ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2712/clase-azul-plata"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คลาเซ อาซุล ปลาตา ครับ 40% 100% อากาเว เนื้อกลมครับ",
+    "phonetic": "Clase Azul: kla-se a-sul",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ขวดสวยคือของแพง' — ราคาอยู่ที่ขวด"
+    ],
+    "bar_value": "ขวดของขวัญ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2712/clase-azul-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "clase azul plata"
+  },
+  {
+   "id": "calle-23-blanco",
+   "name_th": "คาเย 23 บลังโก",
+   "name_en": "Calle 23 Blanco",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "โลส อัลโตส",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "อากาเวย่างสมุนไพร พริกไทยขาว มิ้นต์และหญ้าตัด",
+    "palate": "สะอาด อากาเวและผลไม้เขตร้อน (สับปะรดกระป๋อง ลูกแพร์สุก)",
+    "finish": "สมุนไพรและพริกไทยขาว",
+    "overall": "บลังโกที่สะอาดและผลไม้เขตร้อน"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกที่สมุนไพร ใช้ในมาร์การิตา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2021/calle-23-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โลส อัลโตส",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2021/calle-23-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "อากาเวย่างสมุนไพร พริกไทยขาว มิ้นต์และหญ้าตัด",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2021/calle-23-blanco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คาเย 23 บลังโก ครับ 40% 100% อากาเว กลิ่นสมุนไพรและสับปะรดครับ",
+    "phonetic": "Calle 23: ka-ye ve-in-ti-tres",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'บลังโกไม่ผลไม้' — ตัวนี้สับปะรดชัด"
+    ],
+    "bar_value": "บลังโกที่ดื่มง่าย"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2021/calle-23-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "calle 23 blanco"
+  },
+  {
+   "id": "chinaco-blanco",
+   "name_th": "ชินาโก บลังโก",
+   "name_en": "Chinaco Blanco",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ตาเมาลิปัส",
+   "distillery": "ไม่ระบุ",
+   "agave": "ไม่ยืนยันบนแหล่งที่ตรวจ",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "ไม่ยืนยันบนแหล่งที่ตรวจ · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "สมุนไพร ดอกแดฟโฟดิล ก้านเขียว มะกอกดำ น้ำมันมะกอก ผักชีลาว และน้ำส้มสายชูไวน์ขาวอ่อน",
+    "palate": "เรียบ อากาเวอ่อน เกลือทะเล เข็มสนและยูคาลิปตัส",
+    "finish": "สมุนไพรสดชื่น",
+    "overall": "บลังโกที่สมุนไพรและเขียว"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกสมุนไพร ใช้ในค็อกเทลที่ต้องการความเขียว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1226/chinaco-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "38% และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "partial",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ตาเมาลิปัส",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1226/chinaco-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "สมุนไพร ดอกแดฟโฟดิล ก้านเขียว มะกอกดำ น้ำมันมะกอก ผักชีลาว และน้ำส้มสายชูไวน์ขาวอ่อน",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1226/chinaco-blanco"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ชินาโก บลังโก ครับ 38% กลิ่นสมุนไพรและมะกอกครับ",
+    "phonetic": "Chinaco: chi-na-ko",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "38%",
+     "ดูคำ 100% agave"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ทุกเตกีลา 100% อากาเว' — ต้องอ่านฉลาก"
+    ],
+    "bar_value": "บลังโกสมุนไพร"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1226/chinaco-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "chinaco blanco"
+  },
+  {
+   "id": "tres-generaciones-plata",
+   "name_th": "เทรส เฮเนราเซียเนส ปลาตา",
+   "name_en": "Tres Generaciones Plata",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ยูคาลิปตัสอ่อน",
+    "palate": "เครื่องเทศ พริกไทยขาวที่ก่อตัวขึ้น",
+    "finish": "สะอาด แต่อากาเวอ่อน",
+    "overall": "บลังโกที่เบาและอากาเวไม่จัด"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโกเบา ใช้ในค็อกเทลที่ต้องการฐานกลาง"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1287/tres-generaciones-plata",
+     "publisher": "Difford's Guide",
+     "supports": "38% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1287/tres-generaciones-plata"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ยูคาลิปตัสอ่อน",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1287/tres-generaciones-plata"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เทรส เฮเนราเซียเนส ปลาตา ครับ 38% 100% อากาเว ครับ",
+    "phonetic": "Tres Generaciones: tres he-ne-ra-si-o-nes",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'100% อากาเวต้องอากาเวชัด' — ตัวนี้เบา"
+    ],
+    "bar_value": "บลังโกเบา"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1287/tres-generaciones-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "tres generaciones plata"
+  },
+  {
+   "id": "cuervo-1800-blanco",
+   "name_th": "1800 บลังโก",
+   "name_en": "1800 Blanco",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโก 100% อากาเวราคากลาง ใช้ในมาร์การิตา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1632/1800-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว blanco (ไม่บ่ม)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1632/1800-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1632/1800-blanco"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'1800 คือ añejo' — Blanco ไม่บ่ม"
+    ],
+    "bar_value": "บลังโกที่คุ้ม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1632/1800-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "1800 บลังโก"
+  },
+  {
+   "id": "cuervo-especial-silver",
+   "name_th": "คูเอร์โว เอสเปเชียล ซิลเวอร์",
+   "name_en": "Jose Cuervo Especial Silver",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "mixto: อากาเวผสมน้ำตาลอื่น",
+   "age_statement": "blanco (mixto)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "mixto · blanco (mixto)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (mixto)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ช็อกโกแลตขาว ไอศกรีมวานิลลา น้ำเชื่อมเมเปิล เปลือกองุ่นแดง ธัญพืช",
+    "palate": "อากาเวเบา แอลกอฮอล์คม ปลายหวาน",
+    "finish": "สั้น คม",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto blanco ราคาต่ำ ใช้เป็น well tequila"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1205/cuervo-especial-silver",
+     "publisher": "Difford's Guide",
+     "supports": "mixto blanco (mixto)"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1205/cuervo-especial-silver"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ช็อกโกแลตขาว ไอศกรีมวานิลลา น้ำเชื่อมเมเปิล เปลือกองุ่นแดง ธัญพืช",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1205/cuervo-especial-silver"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ซิลเวอร์คือ 100%' — เป็น mixto"
+    ],
+    "bar_value": "well tequila"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1205/cuervo-especial-silver",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "คูเอร์โว เอสเปเชียล ซิลเวอร์"
+  },
+  {
+   "id": "sauza-blanco",
+   "name_th": "เซาซา บลังโก",
+   "name_en": "Sauza Blanco",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "mixto: ผลิตด้วย diffuser",
+   "age_statement": "blanco (mixto)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "mixto · blanco (mixto)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (mixto)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto ที่ผลิตด้วย diffuser ราคาต่ำสุด"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1209/sauza-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "mixto blanco (mixto)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1209/sauza-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1209/sauza-blanco"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เซาซาคือ 100%' — รุ่นนี้ mixto"
+    ],
+    "bar_value": "well tequila ราคาต่ำ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1209/sauza-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เซาซา บลังโก"
+  },
+  {
+   "id": "sierra-silver",
+   "name_th": "เซียร์รา ซิลเวอร์",
+   "name_en": "Sierra Silver",
+   "abv": "37.5%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "mixto",
+   "age_statement": "blanco (mixto)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "mixto · blanco (mixto)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (mixto)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto ราคาต่ำ ขวดฝาsombrero"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1211/sierra-silver",
+     "publisher": "Difford's Guide",
+     "supports": "mixto blanco (mixto)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1211/sierra-silver"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1211/sierra-silver"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "37.5%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'37.5% คือเตกีลาปกติ' — ต่ำกว่ามาตรฐาน 38%"
+    ],
+    "bar_value": "well tequila ราคาต่ำสุด"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1211/sierra-silver",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เซียร์รา ซิลเวอร์"
+  },
+  {
+   "id": "olmeca-altos-blanco",
+   "name_th": "ออลเมก้า อัลโตส ปลาตา",
+   "name_en": "Olmeca Altos Plata",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "พริกไทยขาว เกลือทะเล พริกหยวกย่างเขียวจาง อากาเว",
+    "palate": "อากาเวเขียว พริกไทย เกลือ ปลายสะอาด",
+    "finish": "กลาง สะอาด",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "100% อากาเวราคาเข้าถึง ใช้ในมาร์การิตาคุ้ม"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1236/olmeca-altos-plata",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว blanco (ไม่บ่ม)"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1236/olmeca-altos-plata"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พริกไทยขาว เกลือทะเล พริกหยวกย่างเขียวจาง อากาเว",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1236/olmeca-altos-plata"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ออลเมก้าคือ mixto' — Altos เป็น 100%"
+    ],
+    "bar_value": "บลังโกที่คุ้มที่สุดตัวหนึ่ง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1236/olmeca-altos-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ออลเมก้า อัลโตส ปลาตา"
+  },
+  {
+   "id": "el-jimador-blanco",
+   "name_th": "เอล ฮีมาดอร์ บลังโก",
+   "name_en": "El Jimador Blanco",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ผักสะอาด อากาเว กลิ่นไม้บัลซาที่เพิ่งขัด",
+    "palate": "อากาเวชัด พริกไทย ผัก ปลายแห้ง",
+    "finish": "สั้นถึงกลาง",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บลังโก 100% อากาเวที่บาร์ไทยเจอบ่อย"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1233/el-jimador-blanco",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว blanco (ไม่บ่ม)"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1233/el-jimador-blanco"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผักสะอาด อากาเว กลิ่นไม้บัลซาที่เพิ่งขัด",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1233/el-jimador-blanco"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เอล ฮีมาดอร์คือ mixto' — เป็น 100%"
+    ],
+    "bar_value": "บลังโกยอดนิยม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1233/el-jimador-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เอล ฮีมาดอร์ บลังโก"
+  },
+  {
+   "id": "hornitos-plata",
+   "name_th": "ฮอร์นิโตส ปลาตา",
+   "name_en": "Hornitos Plata",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "blanco (ไม่บ่ม)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "style_key": "blanco",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "blanco (ไม่บ่ม)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "100% อากาเวแต่ผลิตด้วย diffuser กลิ่นอากาเวจึงเบาลง"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1235/hornitos-plata",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว blanco (ไม่บ่ม)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1235/hornitos-plata"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1235/hornitos-plata"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "diffuser"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'diffuser คือ mixto' — ยังเป็น 100%"
+    ],
+    "bar_value": "บลังโกราคากลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1235/hornitos-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ฮอร์นิโตส ปลาตา"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
