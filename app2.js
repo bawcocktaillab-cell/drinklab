@@ -690,6 +690,19 @@ function catBrandHero(slug, c, b) {
   </div>`;
 }
 function catSpec(b) {
+  /* Tequila: the pair a bartender checks is the real distillery plus the NOM.
+     A conflicting or unconfirmed NOM renders with its note rather than vanishing. */
+  if (b.nom || b.distillery_real) {
+    const rows = [
+      [g2('โรงกลั่นที่ผลิตจริง', 'Distillery'), b.distillery_real || b.distillery],
+      ['NOM', b.nom],
+      [g2('วิธีอบอากาเว', 'Cooking'), b.cooking_method],
+      [g2('เมือง', 'Town'), b.town],
+    ].filter(([, v]) => v != null && String(v).trim() !== '');
+    const note = b.nom_note ? `<div class="bar-note" style="margin-top:6px">${esc(b.nom_note)}</div>` : '';
+    if (rows.length) return `<div class="subsec-label">${esc(g2('สเปกขวดนี้', 'This bottle in numbers'))}</div>`
+      + rows.map(([k, v]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(v))}</div></div>`).join('') + note;
+  }
   const sp = b.whisky_spec || b.whiskey_spec || null;
   if (!sp && (b.polishing_ratio || b.specs || b.brewery)) {
     const sk = b.specs || {};
