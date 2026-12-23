@@ -1,5 +1,5 @@
 {
- "_note": "Plain packshots only: single bottle, label to camera, no props, light background. 10 of 35 filled; the rest empty rather than wrong.",
+ "_note": "Plain packshots only: single bottle, label to camera, no props, light background. 18 of 35 filled; the rest empty rather than wrong.",
  "absolut": {
   "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/w/462/29103_source_1797933059.jpg?compression=lossy",
   "source": "https://www.masterofmalt.com/vodka/absolut-blue-vodka/",
@@ -59,5 +59,53 @@
   "source": "https://www.masterofmalt.com/vodka/chopin/chopin-potato-vodka/",
   "w": 389,
   "h": 1024
+ },
+ "absolut-elyx": {
+  "url": "https://cdn.shopify.com/s/files/1/0266/9992/3537/products/AbsolutElyxTransp.png?v=1661521191&width=1000",
+  "source": "https://curiada.com/products/absolut-elyx-vodka",
+  "w": 1000,
+  "h": 1000
+ },
+ "black-cow": {
+  "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/products/Black-Cow-Vodka-750ml.jpg?v=1647544708&width=1000",
+  "source": "https://missionliquor.com/products/black-cow-vodka-750ml-1",
+  "w": 334,
+  "h": 1024
+ },
+ "beluga": {
+  "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/files/beluga-noble_87767f71-9ec8-49ec-aca6-667c2367aa67.jpg?v=1701809954&width=1000",
+  "source": "https://missionliquor.com/products/beluga-noble-vodka-1-75l-1",
+  "w": 217,
+  "h": 1024
+ },
+ "nikka-coffey-vodka": {
+  "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/products/11578_d610136ea0439d3b9017b1b6a519f36e_3eb493da-82b1-4691-a1e0-f519005605d5.png?v=1578358057&width=1000",
+  "source": "https://missionliquor.com/products/nikka-coffey-vodka-750ml-1",
+  "w": 240,
+  "h": 346
+ },
+ "reyka": {
+  "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/files/Reyka-Vodka-750ml.jpg?v=1740614674&width=1000",
+  "source": "https://missionliquor.com/products/reyka-vodka-750ml-1",
+  "w": 348,
+  "h": 1024
+ },
+ "hangar1": {
+  "url": "https://cdn.shopify.com/s/files/1/0266/9992/3537/files/46vqOh9E2NJqR-J8byYa1lP13IVPCkunlw7itEn1qcQ_4cd37c57-70a4-4596-b4fd-998528cd2781.png?v=1750360682&width=1000",
+  "source": "https://curiada.com/products/hangar-1-vodka",
+  "w": 1000,
+  "h": 1000
+ },
+ "luksusowa": {
+  "url": "https://cdn.shopify.com/s/files/1/0266/9992/3537/files/Q-8BL0zOtF0-w_mEWHsWyea_wvR9bIakllGDNg9hc9c_2342be67-b41f-458f-98b8-4df88e2c4480.png?v=1747953420&width=1000",
+  "source": "https://curiada.com/products/luksusowa-triple-distilled-potato-vodka",
+  "w": 1000,
+  "h": 1000
+ },
+ "stoli-elit": {
+  "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/products/Stoli-Elit-1.75L-NEW.jpg?v=1621634122&width=1000",
+  "source": "https://missionliquor.com/products/stolichnaya-elit-1-75l-1",
+  "w": 304,
+  "h": 1000
  }
 }
