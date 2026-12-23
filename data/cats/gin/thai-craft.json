@@ -2387,6 +2387,1252 @@
     "selection_guide": "practice"
    },
    "gin_style_group": "Thai craft"
+  },
+  {
+   "id": "kilo-gn",
+   "name": "Kilo GN",
+   "name_th": "คิโล จีเอ็น",
+   "abv": "40%",
+   "abv_note": "40%, 33 cl (฿760) and 70 cl (฿1,350).",
+   "country": "Thailand",
+   "region": "Krabi",
+   "base_material": "Neutral spirit redistilled with botanicals in Krabi",
+   "style_family": "Contemporary (Thai craft)",
+   "group": "Thai craft",
+   "style_key": "thai-craft",
+   "what_makes_it_different": "A dry, pine-led gin made on the Andaman coast with no fruit-forward hook: the house describes it as a bold dry aromatic spirit, and its signature serve is a plain G&T with lemon.",
+   "production": {
+    "method": "Handmade, craft distilled in Krabi in small batches.",
+    "defining_step": "A classic piney juniper line rather than a tropical botanical bill, which is unusual for a Thai craft gin.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Citrus peel",
+     "Spice (unspecified)"
+    ],
+    "published_as": "partial",
+    "note": "The producer describes pine, citrus and a light spice but does not publish the botanical bill.",
+    "source": "https://kilospirits.com/products/kilo-gn"
+   },
+   "tasting": {
+    "nose": "Light, slightly floral, with citrus.",
+    "palate": "Classic piney juniper balanced by citrus and a light spice.",
+    "finish": "Smooth and bright, with latent warmth.",
+    "overall": "A dry, juniper-led Thai craft gin: the bottle to pour for a guest who wants a proper dry gin made here rather than another tropical one.",
+    "source": "https://kilospirits.com/products/kilo-gn"
+   },
+   "bartender_use": {
+    "role": "The dry local gin for G&Ts and Martinis",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Gin Highball"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Drinks that want a fruit-forward gin"
+    ],
+    "thai_bar_note": "Made in Krabi and sold in Thailand with a Thai retail price; the producer's own signature serve is a G&T with lemon."
+   },
+   "history": {
+    "founded_by": "Kilo Spirits, Krabi",
+    "year": "Launched in the 2020s",
+    "place": "Krabi",
+    "why": "A small Andaman-coast distillery making a dry aromatic gin rather than a tropical one, and selling it locally at a price a Thai bar can carry.",
+    "sources": [
+     "https://kilospirits.com/products/kilo-gn"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://kilospirits.com/products/kilo-gn",
+     "publisher": "Kilo Spirits",
+     "supports": "40%, ฿760/33cl and ฿1,350/70cl, Krabi, aroma and taste"
+    },
+    {
+     "url": "https://bootleggersgroup.com/th/products/gin/copy-of-kilo-vodka",
+     "publisher": "Bootleggers Group",
+     "supports": "40%, 700 ml, Krabi, signature G&T"
+    }
+   ],
+   "stills": "Small craft still; type not published.",
+   "distillations": "Small batch; count not published.",
+   "aroma_initial": "Citrus and light floral.",
+   "aroma_mid": "Piney juniper.",
+   "aroma_late": "Light spice.",
+   "texture_body": "Medium.",
+   "sweetness": "Low.",
+   "acidity": "Low.",
+   "bitterness": "Low-medium.",
+   "finish_length": "Medium.",
+   "intensity": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "expressions": [
+    {
+     "name": "Kilo GN 700 ml",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Same gin, large bottle",
+     "taste_difference": "Pine, citrus, light spice",
+     "when_to_use": "G&T, Martini",
+     "thai_availability": "฿1,350 in Thailand"
+    },
+    {
+     "name": "Kilo GN 330 ml",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Same gin, small bottle",
+     "taste_difference": "Same",
+     "when_to_use": "Trial pour",
+     "thai_availability": "฿760 in Thailand"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "iron-balls",
+     "shared": "Both are Thai craft gins.",
+     "different": "Iron Balls is tropical fruit; Kilo is dry and piney.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "saneha",
+     "shared": "Both are Thai and dry.",
+     "different": "Saneha is wild pepper and blossom; Kilo is plain juniper and citrus.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "beefeater",
+     "shared": "Both are straightforward dry gins.",
+     "different": "Beefeater is a big-house London Dry; Kilo is small-batch from Krabi.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "40%.",
+     "Distilled in Krabi.",
+     "Dry aromatic, not a flavoured gin."
+    ],
+    "good_vs_mediocre": [
+     "Good: clean pine, citrus, light spice, dry finish.",
+     "Mediocre: a thin gin with heat and no juniper."
+    ],
+    "misconceptions": [
+     "'Thai craft gin must be fruity.' This one is deliberately dry.",
+     "'Small batch means inconsistent.' The house ships in batches, not single bottles.",
+     "'It is only for G&Ts.' It makes a Martini."
+    ],
+    "bar_value": "Earns a place as the dry local gin: 5-6 drinks."
+   },
+   "thai_script": "คิโล จีเอ็น ครับ 40% จินคราฟต์จากกระบี่ กลิ่นจูนิเปอร์กับสนเป็นหลัก มีซิตรัสและเครื่องเทศอ่อน ๆ ปลายแห้งสะอาด เหมาะจินโทนิกกับมาร์ตินีครับ",
+   "phonetic": "Kilo GN: ki-lo ji-en",
+   "thai_avail": {
+    "verified_listing": "https://kilospirits.com/products/kilo-gn",
+    "note": "฿1,350 for 700 ml and ฿760 for 330 ml, sold by Kilo Spirits in Thailand."
+   },
+   "recipes": [
+    [
+     "Gin & Tonic",
+     "The producer's signature serve, with lemon.",
+     "A sweet tonic."
+    ],
+    [
+     "Dry Martini",
+     "Dry and piney, a natural Martini gin.",
+     "Shaking it."
+    ],
+    [
+     "Gin Highball",
+     "Long and cold for the Thai heat.",
+     "Too much soda."
+    ]
+   ],
+   "timeline": [
+    [
+     "2020s",
+     "Kilo Spirits starts distilling in Krabi."
+    ],
+    [
+     "Today",
+     "Sold in 330 ml and 700 ml in Thailand."
+    ],
+    [
+     "Today",
+     "In the Bootleggers Group range."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "lemon"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "light spice"
+    ],
+    "sweet_syrups": [],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "dry vermouth"
+    ],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "GN",
+     "The producer's shorthand for its gin, as opposed to its vodka.",
+     "kilospirits"
+    ]
+   ],
+   "food_ok": [
+    "grilled seafood",
+    "Thai salads",
+    "fried food"
+   ],
+   "food_avoid": [
+    "cream",
+    "dessert"
+   ],
+   "distillation_detail": {
+    "stills": "Small craft still; type not published.",
+    "distillations": "Small batch; count not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit redistilled with botanicals in Krabi",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://kilospirits.com/products/kilo-gn"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "40%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://kilospirits.com/products/kilo-gn"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Citrus and light floral.",
+    "aroma_mid": "Piney juniper.",
+    "aroma_late": "Light spice.",
+    "texture_body": "Medium.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low-medium.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://kilospirits.com/products/kilo-gn"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "The producer's signature serve, with lemon.",
+     "beginner_mistake": "A sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "why": "Dry and piney, a natural Martini gin.",
+     "beginner_mistake": "Shaking it.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "why": "Long and cold for the Thai heat.",
+     "beginner_mistake": "Too much soda.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2020s",
+     "event": "Kilo Spirits starts distilling in Krabi.",
+     "source": "https://kilospirits.com/products/kilo-gn"
+    },
+    {
+     "year": "Today",
+     "event": "Sold in 330 ml and 700 ml in Thailand.",
+     "source": "https://kilospirits.com/products/kilo-gn"
+    },
+    {
+     "year": "Today",
+     "event": "In the Bootleggers Group range.",
+     "source": "https://kilospirits.com/products/kilo-gn"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [],
+     "spices": [
+      "light spice"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "grilled seafood",
+     "Thai salads",
+     "fried food"
+    ],
+    "avoid": [
+     "cream",
+     "dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "GN",
+     "meaning": "The producer's shorthand for its gin, as opposed to its vodka.",
+     "source": "https://kilospirits.com/products/kilo-gn"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Kilo GN 700 ml",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Same gin, large bottle",
+     "taste_difference": "Pine, citrus, light spice",
+     "when_to_use": "G&T, Martini",
+     "thai_availability": "฿1,350 in Thailand"
+    },
+    {
+     "name": "Kilo GN 330 ml",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Same gin, small bottle",
+     "taste_difference": "Same",
+     "when_to_use": "Trial pour",
+     "thai_availability": "฿760 in Thailand"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "iron-balls",
+     "shared": "Both are Thai craft gins.",
+     "different": "Iron Balls is tropical fruit; Kilo is dry and piney.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "saneha",
+     "shared": "Both are Thai and dry.",
+     "different": "Saneha is wild pepper and blossom; Kilo is plain juniper and citrus.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "beefeater",
+     "shared": "Both are straightforward dry gins.",
+     "different": "Beefeater is a big-house London Dry; Kilo is small-batch from Krabi.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "40%.",
+     "Distilled in Krabi.",
+     "Dry aromatic, not a flavoured gin."
+    ],
+    "good_vs_mediocre": [
+     "Good: clean pine, citrus, light spice, dry finish.",
+     "Mediocre: a thin gin with heat and no juniper."
+    ],
+    "misconceptions": [
+     "'Thai craft gin must be fruity.' This one is deliberately dry.",
+     "'Small batch means inconsistent.' The house ships in batches, not single bottles.",
+     "'It is only for G&Ts.' It makes a Martini."
+    ],
+    "bar_value": "Earns a place as the dry local gin: 5-6 drinks."
+   },
+   "guest_script": {
+    "thai": "คิโล จีเอ็น ครับ 40% จินคราฟต์จากกระบี่ กลิ่นจูนิเปอร์กับสนเป็นหลัก มีซิตรัสและเครื่องเทศอ่อน ๆ ปลายแห้งสะอาด เหมาะจินโทนิกกับมาร์ตินีครับ",
+    "phonetic": "Kilo GN: ki-lo ji-en",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://kilospirits.com/products/kilo-gn",
+    "note": "฿1,350 for 700 ml and ฿760 for 330 ml, sold by Kilo Spirits in Thailand."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Thai craft"
+  },
+  {
+   "id": "kosapan-botanicals",
+   "name": "Kosapan Botanicals Gin",
+   "name_th": "โกสาพัน โบตานิคอลส์",
+   "abv": "40%",
+   "abv_note": "40%, 700 ml.",
+   "country": "Thailand",
+   "region": "Bangkok",
+   "base_material": "Neutral spirit redistilled with Thai botanicals",
+   "style_family": "Contemporary (Thai craft)",
+   "group": "Thai craft",
+   "style_key": "thai-craft",
+   "what_makes_it_different": "It is made by an independent Thai brand that states French distilling technique with Thai botanicals, and it deliberately publishes very little else: the record says so rather than filling the gaps.",
+   "production": {
+    "method": "Small-batch distillation described by the producer as French technique applied to Thai natural ingredients; the botanical bill is not published.",
+    "defining_step": "Thai botanicals with French method, per the producer's own description.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper"
+    ],
+    "published_as": "partial",
+    "note": "The producer does not publish the botanical bill beyond juniper and the claim of Thai natural ingredients.",
+    "source": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+   },
+   "tasting": {
+    "nose": "Clean juniper with a soft herbal edge.",
+    "palate": "Dry and light, juniper-led with a gentle Thai herb note.",
+    "finish": "Short and clean.",
+    "overall": "A light, dry Thai craft gin: honest and drinkable, but the thinnest record of the batch because the producer publishes almost nothing about what is in it.",
+    "source": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+   },
+   "bartender_use": {
+    "role": "The light local gin for highballs",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gin Highball"
+    ],
+    "mixing_or_sipping": "Mixing",
+    "avoid": [
+     "Martinies and Negronis, where its light body disappears"
+    ],
+    "thai_bar_note": "Bangkok brand sold through Bootleggers; a local bottle at a working price."
+   },
+   "history": {
+    "founded_by": "Kosapan (Bangkok), distributed by Bootleggers Trading",
+    "year": "Launched in the 2020s",
+    "place": "Bangkok",
+    "why": "An independent Thai brand built around Thai botanicals, positioned on French technique and sustainable sourcing rather than on a named signature botanical.",
+    "sources": [
+     "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin",
+     "publisher": "Bootleggers Group",
+     "supports": "40%, 700 ml, French technique with Thai botanicals, independent Bangkok brand"
+    }
+   ],
+   "stills": "Not published.",
+   "distillations": "Not published.",
+   "aroma_initial": "Juniper.",
+   "aroma_mid": "Soft Thai herbs.",
+   "aroma_late": "Clean and short.",
+   "texture_body": "Light.",
+   "sweetness": "Low.",
+   "acidity": "Low.",
+   "bitterness": "Low.",
+   "finish_length": "Short.",
+   "intensity": {
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "expressions": [
+    {
+     "name": "Kosapan Botanicals Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Thai botanicals, French method",
+     "taste_difference": "Light, dry, herbal",
+     "when_to_use": "G&T, highball",
+     "thai_availability": "Sold in Thailand through Bootleggers"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "iron-balls",
+     "shared": "Both are Bangkok-distributed Thai craft gins.",
+     "different": "Iron Balls is 40% with a loud tropical bill; Kosapan is lighter and quieter.",
+     "substitute": "Yes for a highball.",
+     "note": ""
+    },
+    {
+     "vs": "kilo-gn",
+     "shared": "Both are dry Thai craft gins.",
+     "different": "Kilo publishes its tasting and price; Kosapan publishes almost nothing.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "saneha",
+     "shared": "Both Thai.",
+     "different": "Saneha has a named signature botanical; Kosapan does not.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "40%.",
+     "700 ml.",
+     "Made in Thailand; the botanical list is not on the label."
+    ],
+    "good_vs_mediocre": [
+     "Good: clean juniper, dry, no off notes.",
+     "Mediocre: neutral spirit with a herbal hint and no body."
+    ],
+    "misconceptions": [
+     "'French technique means it is French.' It is a Thai brand, Thai-made.",
+     "'No botanical list means no botanicals.' It means they are not published.",
+     "'It is a premium bottle.' It is a working bottle."
+    ],
+    "bar_value": "Earns a place as a house local pour: 3-4 drinks, and thin on detail by the producer's choice."
+   },
+   "thai_script": "โกสาพัน ครับ 40% จินไทยจากกรุงเทพ กลิ่นจูนิเปอร์สะอาด สมุนไพรไทยอ่อน ๆ ตัวเบา ปลายสั้น เหมาะทำไฮบอลกับจินโทนิกในราคาที่บาร์ใช้ได้ครับ",
+   "phonetic": "Kosapan: ko-sa-pan",
+   "thai_avail": {
+    "verified_listing": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin",
+    "note": "Sold in Thailand through Bootleggers Group; retail price not verified."
+   },
+   "recipes": [
+    [
+     "Gin & Tonic",
+     "Light and easy with tonic.",
+     "A sweet tonic."
+    ],
+    [
+     "Gin Highball",
+     "Long, cold, no sugar.",
+     "Too much soda."
+    ],
+    [
+     "Dry Martini",
+     "Only if you want a very light Martini.",
+     "Expecting body it does not have."
+    ]
+   ],
+   "timeline": [
+    [
+     "2020s",
+     "Kosapan launches in Bangkok."
+    ],
+    [
+     "Today",
+     "Sold through Bootleggers Group."
+    ],
+    [
+     "Today",
+     "40% in 700 ml."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "lime"
+    ],
+    "botanicals_herbs": [
+     "Thai herbs"
+    ],
+    "spices": [],
+    "sweet_syrups": [],
+    "bitters": [],
+    "other_spirits": [],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Kosapan",
+     "The brand name; the producer does not publish its meaning.",
+     "bootleggers"
+    ]
+   ],
+   "food_ok": [
+    "Thai salads",
+    "fried food"
+   ],
+   "food_avoid": [
+    "cream",
+    "dessert"
+   ],
+   "distillation_detail": {
+    "stills": "Not published.",
+    "distillations": "Not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit redistilled with Thai botanicals",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "40%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper.",
+    "aroma_mid": "Soft Thai herbs.",
+    "aroma_late": "Clean and short.",
+    "texture_body": "Light.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Short.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "Light and easy with tonic.",
+     "beginner_mistake": "A sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "why": "Long, cold, no sugar.",
+     "beginner_mistake": "Too much soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "why": "Only if you want a very light Martini.",
+     "beginner_mistake": "Expecting body it does not have.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2020s",
+     "event": "Kosapan launches in Bangkok.",
+     "source": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    },
+    {
+     "year": "Today",
+     "event": "Sold through Bootleggers Group.",
+     "source": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    },
+    {
+     "year": "Today",
+     "event": "40% in 700 ml.",
+     "source": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lime"
+     ],
+     "botanicals_herbs": [
+      "Thai herbs"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "Thai salads",
+     "fried food"
+    ],
+    "avoid": [
+     "cream",
+     "dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Kosapan",
+     "meaning": "The brand name; the producer does not publish its meaning.",
+     "source": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Kosapan Botanicals Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Thai botanicals, French method",
+     "taste_difference": "Light, dry, herbal",
+     "when_to_use": "G&T, highball",
+     "thai_availability": "Sold in Thailand through Bootleggers"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "iron-balls",
+     "shared": "Both are Bangkok-distributed Thai craft gins.",
+     "different": "Iron Balls is 40% with a loud tropical bill; Kosapan is lighter and quieter.",
+     "substitute": "Yes for a highball.",
+     "note": ""
+    },
+    {
+     "vs": "kilo-gn",
+     "shared": "Both are dry Thai craft gins.",
+     "different": "Kilo publishes its tasting and price; Kosapan publishes almost nothing.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "saneha",
+     "shared": "Both Thai.",
+     "different": "Saneha has a named signature botanical; Kosapan does not.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "40%.",
+     "700 ml.",
+     "Made in Thailand; the botanical list is not on the label."
+    ],
+    "good_vs_mediocre": [
+     "Good: clean juniper, dry, no off notes.",
+     "Mediocre: neutral spirit with a herbal hint and no body."
+    ],
+    "misconceptions": [
+     "'French technique means it is French.' It is a Thai brand, Thai-made.",
+     "'No botanical list means no botanicals.' It means they are not published.",
+     "'It is a premium bottle.' It is a working bottle."
+    ],
+    "bar_value": "Earns a place as a house local pour: 3-4 drinks, and thin on detail by the producer's choice."
+   },
+   "guest_script": {
+    "thai": "โกสาพัน ครับ 40% จินไทยจากกรุงเทพ กลิ่นจูนิเปอร์สะอาด สมุนไพรไทยอ่อน ๆ ตัวเบา ปลายสั้น เหมาะทำไฮบอลกับจินโทนิกในราคาที่บาร์ใช้ได้ครับ",
+    "phonetic": "Kosapan: ko-sa-pan",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://bootleggersgroup.com/products/gin/kosapan-botanicals-gin",
+    "note": "Sold in Thailand through Bootleggers Group; retail price not verified."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Thai craft"
   }
  ],
  "th": {
