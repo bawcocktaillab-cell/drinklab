@@ -470,8 +470,15 @@ async function ensureBrand(id) {
 }
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
-   data. Bump BUILD with the asset version on every ship. */
-const BUILD = "12q";
+   data. BUILD is read from this script's own ?v= on the index.html tag, so the
+   version is set in exactly one place: index.html. Never hard-code it here. */
+const BUILD = (function () {
+  try {
+    const src = (document.currentScript && document.currentScript.src) || '';
+    const m = src.match(/[?&]v=([^&]+)/);
+    return m ? m[1] : 'dev';
+  } catch (e) { return 'dev'; }
+})();
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
