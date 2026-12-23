@@ -220,29 +220,29 @@
   "thai_bar_note": "เตกีลาในบาร์ไทยขายผ่านมาร์การิตาและปาโลมา จุดที่พลาดคือใช้ mixto ในเมนูที่โฆษณาว่า 100% อากาเว และไม่แยก good/better/best ให้ลูกค้าเลือก"
  },
  "chunks": {
-  "blanco": [
+  "blancoa": [
    "patron-silver",
    "don-julio-blanco",
    "herradura-blanco",
+   "casamigos-blanco",
    "espolon-blanco",
+   "cazadores-blanco",
+   "olmeca-altos-blanco",
+   "el-jimador-blanco",
    "avion-silver",
    "siete-leguas-plata",
    "tapatio-blanco",
    "clase-azul-plata",
    "calle-23-blanco",
-   "chinaco-blanco",
-   "tres-generaciones-plata",
-   "cuervo-1800-blanco",
-   "cuervo-especial-silver",
-   "sauza-blanco",
-   "sierra-silver",
-   "olmeca-altos-blanco",
-   "el-jimador-blanco",
-   "hornitos-plata"
+   "chinaco-blanco"
   ],
   "blancob": [
-   "cazadores-blanco",
-   "casamigos-blanco",
+   "tres-generaciones-plata",
+   "cuervo-especial-silver",
+   "cuervo-1800-blanco",
+   "sauza-blanco",
+   "sierra-silver",
+   "hornitos-plata",
    "centenario-plata",
    "fortaleza-blanco",
    "g4-blanco",
@@ -251,7 +251,9 @@
    "codigo-1530-plata",
    "casa-dragones",
    "tromba-blanco",
-   "milagro-silver",
+   "milagro-silver"
+  ],
+  "blancoc": [
    "cimarron-blanco",
    "arette-blanco",
    "corazon-blanco",
@@ -259,43 +261,45 @@
    "viuda-de-romero",
    "centinela"
   ],
-  "reposado": [
+  "reposadoa": [
    "patron-reposado",
    "don-julio-reposado",
    "herradura-reposado",
+   "casamigos-reposado",
    "espolon-reposado",
    "cazadores-reposado",
    "olmeca-gold",
    "el-jimador-reposado",
+   "clase-azul-reposado",
    "cuervo-tradicional-reposado",
    "cuervo-especial-gold",
    "cuervo-1800-reposado",
    "sauza-gold",
-   "hornitos-reposado",
+   "hornitos-reposado"
+  ],
+  "reposadob": [
    "centenario-reposado",
-   "casamigos-reposado",
-   "clase-azul-reposado",
    "juarez-gold",
    "pepe-lopez-gold",
    "el-toro-gold"
   ],
   "anejo": [
    "patron-anejo",
+   "don-julio-anejo",
    "herradura-anejo",
    "casamigos-anejo",
-   "don-julio-anejo",
    "espolon-anejo",
-   "hornitos-anejo",
-   "siete-leguas-anejo"
+   "siete-leguas-anejo",
+   "hornitos-anejo"
   ],
   "cristalino": [
-   "maestro-dobel",
    "don-julio-70",
+   "maestro-dobel",
    "cuervo-1800-cristalino"
   ],
   "extra-anejo": [
-   "don-julio-1942",
-   "patron-extra-anejo"
+   "patron-extra-anejo",
+   "don-julio-1942"
   ]
  }
 }
