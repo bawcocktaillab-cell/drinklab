@@ -1,0 +1,301 @@
+{
+ "meta": {
+  "category": "tequila",
+  "category_th": "เตกีลา",
+  "language": "th",
+  "version": "2.0",
+  "brand_count": 65,
+  "style_count": 5,
+  "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดระบุ 100% อากาเว หรือ mixto ชัดเจน อายุ (blanco/reposado/añejo/extra añejo) ตามขั้นต่ำทางกฎหมาย tasting และการใช้ในบาร์",
+  "no_pricing": "ไม่มีข้อมูลราคา"
+ },
+ "category_basics": {
+  "what_it_is": "เตกีลาคือสุรากลั่นจากอากาเวเวเบอร์บลู (Agave tequilana Weber var. azul) ผลิตในพื้นที่กำหนดของเม็กซิโก (ฮาลิสโกและอีก 4 รัฐ) ต้องเป็น 100% อากาเว หรือ mixto (อากาเวอย่างน้อย 51% ที่เหลือเป็นน้ำตาลอื่น)",
+  "production_overview": [
+   "ตัดอากาเวอายุ 7-10 ปี อบในเตา (หรือ autoclave) แล้วบด",
+   "หมักน้ำอากาเวกับยีสต์",
+   "กลั่นสองครั้งในหม้อทองแดงหรือหอกลั่น",
+   "blanco บรรจุทันที; reposado/añejo/extra añejo บ่มถังไม้ตามขั้นต่ำ"
+  ],
+  "history_overview": "เตกีลาเริ่มผลิตเชิงพาณิชย์ในศตวรรษที่ 19 ที่เมืองเตกีลา รัฐฮาลิสโก และได้ชื่อตามเมือง ระบบ CRT กำหนดพื้นที่และกฎการผลิตจนถึงวันนี้",
+  "thai_market": "บาร์ไทยใช้เตกีลาในมาร์การิตาและปาโลมาเป็นหลัก ขวดที่เจอบ่อยคือ Cuervo, Olmeca, El Jimador, Patrón, Don Julio, Herradura"
+ },
+ "legal_key": {
+  "do_tequila": "DO Tequila: ผลิตได้เฉพาะในฮาลิสโกและบางเทศบาลของ Nayarit, Guanajuato, Michoacán, Tamaulipas จากอากาเวเวเบอร์บลู",
+  "agave_rule": "'100% de agave' ต้องใช้น้ำตาลทั้งหมดจากอากาเว; 'mixto' ต้องมีน้ำตาลจากอากาเวอย่างน้อย 51% ที่เหลือเป็นน้ำตาลอื่น (มักน้ำตาลข้าวโพด) — ฉลากต้องบอก",
+  "ageing_min": "blanco = ไม่บ่ม (หรือบ่มไม่เกิน 2 เดือน), reposado = 2 เดือนขึ้นไป, añejo = 12 เดือนขึ้นไป, extra añejo = 36 เดือนขึ้นไป",
+  "cristalino": "cristalino ไม่ใช่ประเภททางกฎหมาย: เป็นการผสมแล้วกรองถ่านจนใส",
+  "abv_range": "เตกีลาบรรจุที่ 35-55% ตามกฎ DO; ที่พบบ่อยคือ 38% และ 40%"
+ },
+ "styles": [
+  {
+   "id": "blanco",
+   "name_th": "บลังโก (ไม่บ่ม)",
+   "name_en": "Blanco",
+   "what_it_is": "เตกีลาใส ไม่บ่ม หรือบ่มไม่เกิน 2 เดือน อากาเวชัดที่สุด",
+   "law": "ขั้นต่ำ: ไม่บ่มหรือไม่เกิน 2 เดือน",
+   "mechanism": "ไม่ผ่านไม้ กลิ่นจึงเป็นอากาเว ผัก และพริกไทย",
+   "drink_consequence": "ใช้ในมาร์การิตาและปาโลมาที่ต้องการอากาเวชัด",
+   "tell_in_the_glass": "ใส กลิ่นอากาเวเขียว พริกไทย",
+   "brands_in_file": [
+    "patron-silver",
+    "don-julio-blanco",
+    "herradura-blanco",
+    "espolon-blanco",
+    "avion-silver",
+    "siete-leguas-plata",
+    "tapatio-blanco",
+    "clase-azul-plata",
+    "calle-23-blanco",
+    "chinaco-blanco",
+    "tres-generaciones-plata",
+    "cuervo-1800-blanco",
+    "cuervo-especial-silver",
+    "sauza-blanco",
+    "sierra-silver",
+    "olmeca-altos-blanco",
+    "el-jimador-blanco",
+    "hornitos-plata",
+    "cazadores-blanco",
+    "casamigos-blanco",
+    "centenario-plata",
+    "fortaleza-blanco",
+    "g4-blanco",
+    "ocho-plata",
+    "el-tesoro-plata",
+    "codigo-1530-plata",
+    "casa-dragones",
+    "tromba-blanco",
+    "milagro-silver",
+    "cimarron-blanco",
+    "arette-blanco",
+    "corazon-blanco",
+    "dulce-vida-blanco",
+    "viuda-de-romero",
+    "centinela"
+   ],
+   "sources": [
+    {
+     "url": "https://www.crt.org.mx/",
+     "publisher": "Consejo Regulador del Tequila",
+     "supports": "ประเภทอายุและขั้นต่ำ"
+    }
+   ]
+  },
+  {
+   "id": "reposado",
+   "name_th": "เรโปซาโด (บ่ม 2 เดือนขึ้นไป)",
+   "name_en": "Reposado",
+   "what_it_is": "บ่มในถังไม้ 2 เดือนขึ้นไป สีทองอ่อน กลิ่นวานิลลาและเครื่องเทศ",
+   "law": "ขั้นต่ำ 2 เดือนในถังไม้โอ๊ก",
+   "mechanism": "ไม้ให้วานิลลาและความกลม แต่ยังเหลืออากาเว",
+   "drink_consequence": "ดื่มเดี่ยวได้และใช้ในมาร์การิตาที่ต้องการความกลม",
+   "tell_in_the_glass": "ทองอ่อน วานิลลา อบเชย อากาเว",
+   "brands_in_file": [
+    "patron-reposado",
+    "don-julio-reposado",
+    "herradura-reposado",
+    "espolon-reposado",
+    "cazadores-reposado",
+    "olmeca-gold",
+    "el-jimador-reposado",
+    "cuervo-tradicional-reposado",
+    "cuervo-especial-gold",
+    "cuervo-1800-reposado",
+    "sauza-gold",
+    "hornitos-reposado",
+    "centenario-reposado",
+    "casamigos-reposado",
+    "clase-azul-reposado",
+    "juarez-gold",
+    "pepe-lopez-gold",
+    "el-toro-gold"
+   ],
+   "sources": [
+    {
+     "url": "https://www.crt.org.mx/",
+     "publisher": "Consejo Regulador del Tequila",
+     "supports": "reposado 2 เดือน"
+    }
+   ]
+  },
+  {
+   "id": "anejo",
+   "name_th": "อาเญโฆ (บ่ม 12 เดือนขึ้นไป)",
+   "name_en": "Añejo",
+   "what_it_is": "บ่ม 12 เดือนขึ้นไป สีอำพัน กลิ่นวานิลลา คาราเมล ผลไม้แห้ง",
+   "law": "ขั้นต่ำ 12 เดือนในถังไม้ขนาดไม่เกิน 600 ลิตร",
+   "mechanism": "ไม้และเวลากลบอากาเวบางส่วนและเพิ่มความหวาน",
+   "drink_consequence": "ดื่มเดี่ยวหลังอาหารและใช้ในเตกีลาโอลด์แฟชั่น",
+   "tell_in_the_glass": "อำพัน วานิลลา คาราเมล",
+   "brands_in_file": [
+    "patron-anejo",
+    "herradura-anejo",
+    "casamigos-anejo",
+    "don-julio-anejo",
+    "espolon-anejo",
+    "hornitos-anejo",
+    "siete-leguas-anejo"
+   ],
+   "sources": [
+    {
+     "url": "https://www.crt.org.mx/",
+     "publisher": "Consejo Regulador del Tequila",
+     "supports": "añejo 12 เดือน"
+    }
+   ]
+  },
+  {
+   "id": "extra-anejo",
+   "name_th": "เอ็กซ์ตรา อาเญโฆ (บ่ม 36 เดือนขึ้นไป)",
+   "name_en": "Extra añejo",
+   "what_it_is": "บ่ม 36 เดือนขึ้นไป เข้มข้นกว่า añejo",
+   "law": "ขั้นต่ำ 36 เดือน",
+   "mechanism": "เวลานานทำให้ไม้และออกซิเดชันเด่น",
+   "drink_consequence": "จิบช้า ๆ หลังอาหาร",
+   "tell_in_the_glass": "อำพันเข้ม ผลไม้แห้ง ไม้",
+   "brands_in_file": [
+    "don-julio-1942",
+    "patron-extra-anejo"
+   ],
+   "sources": [
+    {
+     "url": "https://www.crt.org.mx/",
+     "publisher": "Consejo Regulador del Tequila",
+     "supports": "extra añejo 36 เดือน"
+    }
+   ]
+  },
+  {
+   "id": "cristalino",
+   "name_th": "คริสตาลิโน (กรองจนใส)",
+   "name_en": "Cristalino",
+   "what_it_is": "ผสม blanco/reposado/añejo แล้วกรองถ่านจนใส แต่ยังมีกลิ่นไม้",
+   "law": "ไม่ใช่ประเภททางกฎหมาย; ต้องระบุส่วนผสมอายุบนฉลาก",
+   "mechanism": "การกรองเอาสีออกแต่เก็บกลิ่นไม้บางส่วน",
+   "drink_consequence": "ดื่มเดี่ยวได้และใช้ในมาร์การิตาพรีเมียม",
+   "tell_in_the_glass": "ใส แต่กลิ่นวานิลลาและไม้",
+   "brands_in_file": [
+    "maestro-dobel",
+    "don-julio-70",
+    "cuervo-1800-cristalino"
+   ],
+   "sources": [
+    {
+     "url": "https://www.crt.org.mx/",
+     "publisher": "Consejo Regulador del Tequila",
+     "supports": "การกรองและประเภทอายุ"
+    }
+   ]
+  }
+ ],
+ "brands": [],
+ "brands_file": "data/cats/tequila-brands.json",
+ "category_selection_guide": {
+  "how_to_build_a_bar_shelf": [
+   "well tequila หนึ่ง (Cuervo Especial หรือ Olmeca Gold) สำหรับมาร์การิตาราคาประหยัด",
+   "100% อากาเว blanco หนึ่ง (Espolón หรือ El Jimador) สำหรับมาร์การิตาที่ลูกค้าจ่ายเพิ่ม",
+   "reposado 100% หนึ่ง (Herradura หรือ Cuervo Tradicional) สำหรับดื่มเดี่ยว",
+   "añejo หนึ่ง (Patrón หรือ Herradura) สำหรับดื่มหลังอาหาร",
+   "cristalino หนึ่ง (Maestro Dobel) ถ้าเมนูมีเตกีลาพรีเมียม"
+  ],
+  "label_checks": [
+   "'100% de agave' หรือ 'mixto' — สำคัญที่สุด",
+   "ประเภทอายุ: blanco/reposado/añejo/extra añejo",
+   "NOM และ CRT number บนฉลาก",
+   "ดีกรี 38% หรือ 40%"
+  ],
+  "good_vs_mediocre": [
+   "ดี: อากาเวชัด ผักและพริกไทย ปลายสะอาด",
+   "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์นำ (มักเป็น mixto)",
+   "ดี: reposado ที่ยังเห็นอากาเวใต้ไม้",
+   "แย่: กลิ่นคาราเมลเทียมและปลายขม"
+  ],
+  "misconceptions": [
+   "'เตกีลาคือเหล้าจากกระบองเพชร' — จากอากาเว ไม่ใช่กระบองเพชร",
+   "'ทุกขวด 100% อากาเว' — mixto ยังมีและถูกกว่า",
+   "'โกลด์คือ añejo' — มักเป็น reposado เติมสี",
+   "'extra añejo คือดีที่สุดเสมอ' — ขึ้นกับไม้และเวลา"
+  ],
+  "thai_bar_note": "เตกีลาในบาร์ไทยขายผ่านมาร์การิตาและปาโลมา จุดที่พลาดคือใช้ mixto ในเมนูที่โฆษณาว่า 100% อากาเว และไม่แยก good/better/best ให้ลูกค้าเลือก"
+ },
+ "chunks": {
+  "blanco": [
+   "patron-silver",
+   "don-julio-blanco",
+   "herradura-blanco",
+   "espolon-blanco",
+   "avion-silver",
+   "siete-leguas-plata",
+   "tapatio-blanco",
+   "clase-azul-plata",
+   "calle-23-blanco",
+   "chinaco-blanco",
+   "tres-generaciones-plata",
+   "cuervo-1800-blanco",
+   "cuervo-especial-silver",
+   "sauza-blanco",
+   "sierra-silver",
+   "olmeca-altos-blanco",
+   "el-jimador-blanco",
+   "hornitos-plata"
+  ],
+  "blancob": [
+   "cazadores-blanco",
+   "casamigos-blanco",
+   "centenario-plata",
+   "fortaleza-blanco",
+   "g4-blanco",
+   "ocho-plata",
+   "el-tesoro-plata",
+   "codigo-1530-plata",
+   "casa-dragones",
+   "tromba-blanco",
+   "milagro-silver",
+   "cimarron-blanco",
+   "arette-blanco",
+   "corazon-blanco",
+   "dulce-vida-blanco",
+   "viuda-de-romero",
+   "centinela"
+  ],
+  "reposado": [
+   "patron-reposado",
+   "don-julio-reposado",
+   "herradura-reposado",
+   "espolon-reposado",
+   "cazadores-reposado",
+   "olmeca-gold",
+   "el-jimador-reposado",
+   "cuervo-tradicional-reposado",
+   "cuervo-especial-gold",
+   "cuervo-1800-reposado",
+   "sauza-gold",
+   "hornitos-reposado",
+   "centenario-reposado",
+   "casamigos-reposado",
+   "clase-azul-reposado",
+   "juarez-gold",
+   "pepe-lopez-gold",
+   "el-toro-gold"
+  ],
+  "anejo": [
+   "patron-anejo",
+   "herradura-anejo",
+   "casamigos-anejo",
+   "don-julio-anejo",
+   "espolon-anejo",
+   "hornitos-anejo",
+   "siete-leguas-anejo"
+  ],
+  "cristalino": [
+   "maestro-dobel",
+   "don-julio-70",
+   "cuervo-1800-cristalino"
+  ],
+  "extra-anejo": [
+   "don-julio-1942",
+   "patron-extra-anejo"
+  ]
+ }
+}
