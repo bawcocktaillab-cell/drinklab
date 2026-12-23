@@ -911,6 +911,643 @@
    "gin_style_group": "New western",
    "style_key": "floral-herbal",
    "name_th": "คิโนบิ"
+  },
+  {
+   "id": "glendalough-wild-botanical",
+   "name": "Glendalough Wild Botanical Irish Gin",
+   "name_th": "เกลนดาลัฟ ไวลด์ โบตานิคอล",
+   "abv": "41%",
+   "abv_note": "41%, 70 cl.",
+   "country": "Ireland",
+   "region": "Wicklow mountains (Glendalough Distillery)",
+   "base_material": "Neutral spirit redistilled with wild foraged botanicals",
+   "style_family": "Contemporary (Irish, floral-herbal)",
+   "group": "Floral-herbal",
+   "style_key": "floral-herbal",
+   "what_makes_it_different": "The botanicals are foraged wild in the Wicklow mountains through all four seasons by a full-time forager and distilled within hours of picking, so the gin changes with the year rather than following one fixed recipe.",
+   "production": {
+    "method": "Wild botanicals foraged year-round by the distillery's forager and brought in within hours, then slow small-batch distillation.",
+    "defining_step": "Four seasons of foraging in one bottle: spring greens, summer flowers, autumn berries, winter bark.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Wild Wicklow botanicals (seasonal)"
+    ],
+    "published_as": "partial",
+    "note": "The producer does not publish a fixed bill, because the wild botanicals change with the season; juniper is the constant.",
+    "source": "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+   },
+   "tasting": {
+    "nose": "Green and floral: wild herbs, pine and a soft berry note.",
+    "palate": "Herbal and rounded, with juniper, green stems and a light sweetness.",
+    "finish": "Dry and herbal, with a long green tail.",
+    "overall": "A seasonal wild gin that tastes of a place rather than a recipe: herbal, gentle, and unlike any of the cultivated gins on the shelf.",
+    "source": "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+   },
+   "bartender_use": {
+    "role": "The wild herbal gin for G&Ts and a green Martini",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Gin Highball"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Drinks with a lot of citrus, which bury the wild herbs"
+    ],
+    "thai_bar_note": "In the Bootleggers Group range in Bangkok, alongside the Rose expression."
+   },
+   "history": {
+    "founded_by": "Glendalough Distillery",
+    "year": "Wild Botanical launched in the 2010s",
+    "place": "Wicklow, Ireland",
+    "why": "The distillery is in a valley known for its monastery and its wild plants, and it built a gin that would carry the valley's seasons rather than a fixed botanical bill.",
+    "sources": [
+     "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://www.glendaloughdistillery.com/products/wild-botanical-gin",
+     "publisher": "Glendalough Distillery",
+     "supports": "41%, 70 cl, wild foraging year-round, slow small-batch distillation"
+    }
+   ],
+   "stills": "Small pot still.",
+   "distillations": "Slow small-batch; count not published.",
+   "aroma_initial": "Wild herbs.",
+   "aroma_mid": "Pine and green stems.",
+   "aroma_late": "Soft berry and bark.",
+   "texture_body": "Medium.",
+   "sweetness": "Low.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "finish_length": "Long.",
+   "intensity": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 1
+   },
+   "expressions": [
+    {
+     "name": "Wild Botanical",
+     "abv": "41%",
+     "age": "Unaged",
+     "production_difference": "Seasonal wild botanicals",
+     "taste_difference": "Green, herbal",
+     "when_to_use": "G&T, Martini",
+     "thai_availability": "In the Bootleggers range in Thailand"
+    },
+    {
+     "name": "Rose Gin",
+     "abv": "41%",
+     "age": "Unaged",
+     "production_difference": "Wild rose petals added",
+     "taste_difference": "Floral, soft",
+     "when_to_use": "G&T, spritz",
+     "thai_availability": "In the Bootleggers range in Thailand"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "the-botanist",
+     "shared": "Both are built on foraged botanicals.",
+     "different": "The Botanist forages Islay once for a fixed 22; Glendalough forages Wicklow across four seasons.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "st-george-botanivore",
+     "shared": "Both are herbal.",
+     "different": "Botanivore is Californian bay and hops; Glendalough is Irish wild herbs and bark.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "hapusa",
+     "shared": "Both are wild-foraged gins.",
+     "different": "Hapusa is Himalayan juniper and turmeric; Glendalough is temperate forest herbs.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "41%.",
+     "Wicklow, Ireland on the label.",
+     "No fixed botanical list, by design."
+    ],
+    "good_vs_mediocre": [
+     "Good: green herbs, pine, long dry finish.",
+     "Mediocre: a herbal gin with no body."
+    ],
+    "misconceptions": [
+     "'No botanical list means no recipe.' It means the wild plants change with the season.",
+     "'Irish gin is whiskey-adjacent.' Nothing of the sort.",
+     "'Wild means inconsistent.' The style is consistent; the detail shifts."
+    ],
+    "bar_value": "Earns a place as the wild herbal gin: 5-6 drinks."
+   },
+   "thai_script": "เกลนดาลัฟ ไวลด์ โบตานิคอล ครับ 41% จินไอริชจากหุบเขาไวโคลว์ เก็บสมุนไพรป่าตามฤดูกาล กลิ่นเขียว ๆ สน และผลเบอร์รีอ่อน ๆ เหมาะจินโทนิกกับมาร์ตินีครับ",
+   "phonetic": "Glendalough: glen-da-lokh",
+   "thai_avail": {
+    "verified_listing": "https://bootleggersgroup.com/products/gin",
+    "note": "In the Bootleggers Group range in Bangkok with the Rose expression; retail price not verified."
+   },
+   "recipes": [
+    [
+     "Gin & Tonic",
+     "Green herbs and tonic.",
+     "A floral tonic that hides the wild herbs."
+    ],
+    [
+     "Dry Martini",
+     "A herbal Martini with a lemon twist.",
+     "Over-stirring."
+    ],
+    [
+     "Gin Highball",
+     "Long and cold.",
+     "Too much soda."
+    ]
+   ],
+   "timeline": [
+    [
+     "2010s",
+     "Glendalough launches Wild Botanical."
+    ],
+    [
+     "2010s",
+     "Rose Gin joins the range."
+    ],
+    [
+     "Today",
+     "Imported into Thailand by Bootleggers Group."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "wild herbs",
+     "pine"
+    ],
+    "spices": [],
+    "sweet_syrups": [],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "dry vermouth"
+    ],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Wicklow",
+     "The mountain county south of Dublin where the botanicals are foraged.",
+     "glendalough"
+    ]
+   ],
+   "food_ok": [
+    "oysters",
+    "herbal salads",
+    "grilled fish"
+   ],
+   "food_avoid": [
+    "red meat",
+    "dessert"
+   ],
+   "distillation_detail": {
+    "stills": "Small pot still.",
+    "distillations": "Slow small-batch; count not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit redistilled with wild foraged botanicals",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "41%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Wild herbs.",
+    "aroma_mid": "Pine and green stems.",
+    "aroma_late": "Soft berry and bark.",
+    "texture_body": "Medium.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "Green herbs and tonic.",
+     "beginner_mistake": "A floral tonic that hides the wild herbs.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "why": "A herbal Martini with a lemon twist.",
+     "beginner_mistake": "Over-stirring.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "why": "Long and cold.",
+     "beginner_mistake": "Too much soda.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2010s",
+     "event": "Glendalough launches Wild Botanical.",
+     "source": "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    },
+    {
+     "year": "2010s",
+     "event": "Rose Gin joins the range.",
+     "source": "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    },
+    {
+     "year": "Today",
+     "event": "Imported into Thailand by Bootleggers Group.",
+     "source": "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "wild herbs",
+      "pine"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "oysters",
+     "herbal salads",
+     "grilled fish"
+    ],
+    "avoid": [
+     "red meat",
+     "dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Wicklow",
+     "meaning": "The mountain county south of Dublin where the botanicals are foraged.",
+     "source": "https://www.glendaloughdistillery.com/products/wild-botanical-gin"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Wild Botanical",
+     "abv": "41%",
+     "age": "Unaged",
+     "production_difference": "Seasonal wild botanicals",
+     "taste_difference": "Green, herbal",
+     "when_to_use": "G&T, Martini",
+     "thai_availability": "In the Bootleggers range in Thailand"
+    },
+    {
+     "name": "Rose Gin",
+     "abv": "41%",
+     "age": "Unaged",
+     "production_difference": "Wild rose petals added",
+     "taste_difference": "Floral, soft",
+     "when_to_use": "G&T, spritz",
+     "thai_availability": "In the Bootleggers range in Thailand"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "the-botanist",
+     "shared": "Both are built on foraged botanicals.",
+     "different": "The Botanist forages Islay once for a fixed 22; Glendalough forages Wicklow across four seasons.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "st-george-botanivore",
+     "shared": "Both are herbal.",
+     "different": "Botanivore is Californian bay and hops; Glendalough is Irish wild herbs and bark.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "hapusa",
+     "shared": "Both are wild-foraged gins.",
+     "different": "Hapusa is Himalayan juniper and turmeric; Glendalough is temperate forest herbs.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "41%.",
+     "Wicklow, Ireland on the label.",
+     "No fixed botanical list, by design."
+    ],
+    "good_vs_mediocre": [
+     "Good: green herbs, pine, long dry finish.",
+     "Mediocre: a herbal gin with no body."
+    ],
+    "misconceptions": [
+     "'No botanical list means no recipe.' It means the wild plants change with the season.",
+     "'Irish gin is whiskey-adjacent.' Nothing of the sort.",
+     "'Wild means inconsistent.' The style is consistent; the detail shifts."
+    ],
+    "bar_value": "Earns a place as the wild herbal gin: 5-6 drinks."
+   },
+   "guest_script": {
+    "thai": "เกลนดาลัฟ ไวลด์ โบตานิคอล ครับ 41% จินไอริชจากหุบเขาไวโคลว์ เก็บสมุนไพรป่าตามฤดูกาล กลิ่นเขียว ๆ สน และผลเบอร์รีอ่อน ๆ เหมาะจินโทนิกกับมาร์ตินีครับ",
+    "phonetic": "Glendalough: glen-da-lokh",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://bootleggersgroup.com/products/gin",
+    "note": "In the Bootleggers Group range in Bangkok with the Rose expression; retail price not verified."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Floral-herbal"
   }
  ],
  "th": {
