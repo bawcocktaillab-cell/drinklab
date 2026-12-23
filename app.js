@@ -471,7 +471,7 @@ async function ensureBrand(id) {
 /* Every data read carries the build stamp: GitHub Pages' CDN caches a file for
    minutes after a deploy, and without this a phone can pair new code with old
    data. Bump BUILD with the asset version on every ship. */
-const BUILD = "12d";
+const BUILD = "12e";
 function stamped(url) {
   if (!url || /^https?:/i.test(url)) return url;
   return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + BUILD;
@@ -2367,6 +2367,18 @@ async function boot() {
         if (!url) return;
         IMGX[id] = url;
         const b = (((CATS.files || {}).gin || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const iv = await ensureJSON('data/img-vodka.json');
+      Object.keys(iv || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = iv[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).vodka || {}).brands || []).find(x => x.id === id);
         if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
       });
     } catch (e) { }
