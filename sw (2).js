@@ -1,0 +1,74 @@
+/* DRINKLAB service worker
+   - precaches the shell and both data files so the app opens with no connection
+   - navigation is network-first, so a new deploy is picked up the next time the app opens online
+   - assets are stale-while-revalidate: served instantly from cache, refreshed in the background
+   - every network read here bypasses the HTTP cache (cache: 'no-cache' / 'reload'), so a deploy
+     lands on the next open instead of being re-cached from GitHub Pages' 10-minute CDN cache
+   - the cache is versioned and the previous one is deleted on activate
+   Bump VERSION whenever you ship a change you want every phone to pick up immediately. */
+
+const VERSION = 'drinklab-v12q';
+const SHELL = [
+  './',
+  './index.html',
+  './styles.css?v=12q',
+  './app.js',
+  './app.js?v=12q',
+  './data/index.json',
+  './manifest.webmanifest',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
+  './icons/apple-touch-icon.png'
+];
+
+self.addEventListener('install', event => {
+  event.waitUntil(
+    caches.open(VERSION)
+      .then(cache => cache.addAll(SHELL.map(u => new Request(u, { cache: 'reload' }))))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil(
+    caches.keys()
+      .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', event => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+
+  const url = new URL(req.url);
+  // Bottle images come from producer CDNs; let the network handle them.
+  if (url.origin !== self.location.origin) return;
+
+  if (req.mode === 'navigate') {
+    event.respondWith(
+      fetch(req, { cache: 'no-cache' })
+        .then(res => {
+          const copy = res.clone();
+          caches.open(VERSION).then(cache => cache.put('./index.html', copy));
+          return res;
+        })
+        .catch(() => caches.match('./index.html').then(hit => hit || caches.match('./')))
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(req).then(hit => {
+      const network = fetch(req, { cache: 'no-cache' }).then(res => {
+        if (res && res.ok) {
+          const copy = res.clone();
+          caches.open(VERSION).then(cache => cache.put(req, copy));
+        }
+        return res;
+      }).catch(() => hit);
+      return hit || network;
+    })
+  );
+});
