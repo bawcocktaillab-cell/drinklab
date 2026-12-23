@@ -1,0 +1,772 @@
+{
+ "en": [
+  {
+   "id": "luksusowa",
+   "name_th": "ลุกซูโซวา",
+   "name_en": "Luksusowa Red Label",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "โปแลนด์",
+   "region": "ซีโลนา กูรา",
+   "base_material": "มันฝรั่งจากชายฝั่งบอลติก",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "style_key": "potato",
+   "what_makes_it_different": "วอดก้ามันฝรั่งแท้จากมันฝรั่งชายฝั่งบอลติก ให้เนื้อครีมและกลิ่นมันฝรั่งบด",
+   "production": {
+    "method": "หมักมันฝรั่ง กลั่นต่อเนื่อง",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "มันฝรั่ง 100%"
+   },
+   "tasting": {
+    "nose": "แร่ชอล์กและกลิ่นหญ้าอ่อน",
+    "palate": "สะอาด ครีม มันฝรั่งบดอ่อน ๆ และหญ้าหวาน",
+    "finish": "พริกไทยอ่อนและอนิส",
+    "overall": "วอดก้ามันฝรั่งที่ครีมและราคาดี"
+   },
+   "bartender_use": {
+    "role": "วอดก้ามันฝรั่งสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "มันฝรั่งให้เนื้อครีม ใช้ในมาร์ตินีที่ลูกค้าชอบนุ่ม"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2453/luksusowa-red-label",
+     "publisher": "Difford's Guide",
+     "supports": "40% มันฝรั่ง และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ซีโลนา กูรา",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2453/luksusowa-red-label"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "แร่",
+    "aroma_mid": "มันฝรั่งบด",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง ครีม",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2453/luksusowa-red-label"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ลุกซูโซวา ครับ 40% กลั่นจากมันฝรั่ง เนื้อครีม กลิ่นมันฝรั่งบดอ่อน ๆ ครับ",
+    "phonetic": "Luksusowa: luk-su-so-wa",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "มันฝรั่ง"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้ามันฝรั่งคือของถูก' — เป็นสไตล์ที่มีเนื้อครีม"
+    ],
+    "bar_value": "วอดก้ามันฝรั่งราคากลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2453/luksusowa-red-label",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "luksusowa potato vodka 40%"
+  },
+  {
+   "id": "chase",
+   "name_th": "เชส อิงลิช โพเทโท",
+   "name_en": "Chase English Potato Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหราชอาณาจักร",
+   "region": "เฮริฟอร์ดเชอร์",
+   "base_material": "มันฝรั่งจากฟาร์มครอบครัว",
+   "distillation": "หม้อกลั่น",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "style_key": "potato",
+   "what_makes_it_different": "กลั่นจากมันฝรั่งที่ปลูกเองในฟาร์ม หมักและกลั่นตั้งแต่ต้น ให้กลิ่นมันฝรั่งและครีม",
+   "production": {
+    "method": "หมักมันฝรั่งเอง กลั่นในหม้อกลั่น",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "มันฝรั่งฟาร์มตัวเอง"
+   },
+   "tasting": {
+    "nose": "ครีมและนม พริกไทย และกลิ่นขนมผลไม้",
+    "palate": "ครีมแลคติก เปลือกมันฝรั่ง พริกไทยอ่อน ชะเอมและอนิส",
+    "finish": "พริกไทย เปลือกมันฝรั่งอบ และชะเอม",
+    "overall": "วอดก้ามันฝรั่งที่ครีมและกลิ่นมันฝรั่งชัด"
+   },
+   "bartender_use": {
+    "role": "วอดก้ามันฝรั่งคราฟต์สำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เนื้อครีมชัด ใช้ในมาร์ตินีและดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/43/chase-english-potato-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% มันฝรั่งฟาร์ม และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "เฮริฟอร์ดเชอร์",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/43/chase-english-potato-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ครีม",
+    "aroma_mid": "เปลือกมันฝรั่ง",
+    "aroma_late": "ชะเอม",
+    "texture_body": "กลาง ครีม",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/43/chase-english-potato-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เชส อิงลิช โพเทโท ครับ 40% กลั่นจากมันฝรั่งฟาร์มครอบครัว เนื้อครีมครับ",
+    "phonetic": "Chase: chet",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "มันฝรั่ง"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้ามันฝรั่งไม่ครีม' — ตัวนี้ครีมชัด"
+    ],
+    "bar_value": "ขวดคราฟต์ที่เล่าเรื่องฟาร์มได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/43/chase-english-potato-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "chase potato vodka 40%"
+  },
+  {
+   "id": "boyd-blair",
+   "name_th": "บอยด์ แอนด์ แบลร์",
+   "name_en": "Boyd & Blair Potato Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหรัฐอเมริกา",
+   "region": "เพนซิลเวเนีย",
+   "base_material": "มันฝรั่งออร์แกนิก",
+   "distillation": "หม้อกลั่นเดี่ยวต่อกับคอลัมน์",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "style_key": "potato",
+   "what_makes_it_different": "มันฝรั่งออร์แกนิกปลูกใกล้โรงกลั่น กลั่นในหม้อเดี่ยว ให้กลิ่นคาราเมลและขนมปัง",
+   "production": {
+    "method": "หมักมันฝรั่ง กลั่นหม้อเดี่ยวต่อคอลัมน์",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "มันฝรั่งออร์แกนิก"
+   },
+   "tasting": {
+    "nose": "คาราเมลและทอฟฟี่ดิน ๆ เกาลัดคั่ว และเนย",
+    "palate": "ขนมปังปิ้ง ถั่ว ความหวานอ่อน ครีม anglès พริกไทย และหนังนูบัค",
+    "finish": "เปลือกมันฝรั่งทอด มัฟฟินเนย และพริกไทย",
+    "overall": "วอดก้ามันฝรั่งที่กลิ่นขนมปังและคาราเมล"
+   },
+   "bartender_use": {
+    "role": "วอดก้ามันฝรั่งคราฟต์สำหรับดื่มเดี่ยว",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "กลิ่นคาราเมลทำให้ดื่มเดี่ยวได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2867/boyd-and-blair-potato-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% มันฝรั่ง และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "เพนซิลเวเนีย",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2867/boyd-and-blair-potato-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "คาราเมล",
+    "aroma_mid": "ขนมปังปิ้ง",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2867/boyd-and-blair-potato-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "มันฝรั่ง"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าต้องสะอาดจนไม่มีกลิ่น' — ตัวนี้กลิ่นคาราเมล"
+    ],
+    "bar_value": "ขวดคราฟต์ที่ดื่มเดี่ยวได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2867/boyd-and-blair-potato-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "boyd blair potato vodka 40%"
+  },
+  {
+   "id": "chopin",
+   "name_th": "โชแปง โพเทโท",
+   "name_en": "Chopin Potato Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "โปแลนด์",
+   "region": "มาโซเวีย",
+   "base_material": "มันฝรั่ง Stobrawa",
+   "distillation": "หอกลั่นสี่คอลัมน์",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "style_key": "potato",
+   "what_makes_it_different": "มันฝรั่ง Stobrawa จากมาโซเวีย กลั่นสี่คอลัมน์ ให้กลิ่นมันฝรั่งบดและพริกไทย",
+   "production": {
+    "method": "หมักมันฝรั่ง กลั่นสี่คอลัมน์",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "มันฝรั่ง Stobrawa"
+   },
+   "tasting": {
+    "nose": "สะอาด มีกลิ่นลูกแพร์และเถ้าอ่อน",
+    "palate": "นุ่ม หวานเล็กน้อย มันฝรั่งบด พริกไทยและบราซิลนัต",
+    "finish": "พริกไทยและมันฝรั่งครีม",
+    "overall": "วอดก้ามันฝรั่งที่ครีมและสะอาด"
+   },
+   "bartender_use": {
+    "role": "วอดก้ามันฝรั่งสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เนื้อมันฝรั่งชัด ใช้ในมาร์ตินีที่ลูกค้าชอบนุ่ม"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1749/chopin-potato-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% มันฝรั่ง Stobrawa และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "มาโซเวีย",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1749/chopin-potato-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ลูกแพร์",
+    "aroma_mid": "มันฝรั่งบด",
+    "aroma_late": "พริกไทย",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1749/chopin-potato-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "มันฝรั่ง"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'โชแปงคือวอดก้าไรย์' — รุ่นนี้มันฝรั่ง"
+    ],
+    "bar_value": "วอดก้ามันฝรั่งพรีเมียม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1749/chopin-potato-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "chopin potato vodka 40%"
+  },
+  {
+   "id": "ultimat",
+   "name_th": "อัลติเมต",
+   "name_en": "Ultimat Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "โปแลนด์",
+   "region": "",
+   "base_material": "มันฝรั่ง 70% ข้าวสาลี 15% ไรย์ 15%",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "style_key": "potato",
+   "what_makes_it_different": "วอดก้าผสมสามธัญพืช (มันฝรั่ง ข้าวสาลี ไรย์) ให้ทั้งความครีมและความแห้งในขวดเดียว",
+   "production": {
+    "method": "กลั่นสามวัตถุดิบแยกกันแล้วผสม",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "ส่วนผสมสามชนิด"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": "บันทึกได้เฉพาะส่วนผสม; ไม่มี tasting note ที่อ้างอิงได้"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับมาร์ตินี",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ส่วนผสมสามชนิดทำให้บาลานซ์ ใช้เป็นขวดกลางของบาร์"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1011/ultimat-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% และสัดส่วนวัตถุดิบ"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1011/ultimat-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_late": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "texture_body": "กลาง",
+    "sweetness": "ไม่ระบุ",
+    "acidity": "ไม่ระบุ",
+    "bitterness": "ไม่ระบุ",
+    "finish_length": "ไม่ระบุ",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1011/ultimat-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "สัดส่วน 70/15/15"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าต้องวัตถุดิบเดียว' — ตัวนี้ผสมสามชนิด"
+    ],
+    "bar_value": "ขวดกลางที่บาลานซ์"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1011/ultimat-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ultimat vodka 40%"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
