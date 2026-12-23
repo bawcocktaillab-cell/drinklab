@@ -282,6 +282,7 @@ async function render() {
     else if (seg0[0] === 'compare') await ensureCompare();
     else if (seg0[0] === 'mixer') await ensureMixer();
     else if (seg0[0] === 'gin') { location.replace('#/cat/gin' + (seg0.length > 1 ? '/' + seg0.slice(1).join('/') : '')); return; }
+    else if (seg0[0] === 'rum' && seg0[1] === 'cocktails') { await ensureRumCocktails(); }
     else if (seg0[0] === 'spirits') { await ensureCats(); }
     else if (seg0[0] === 'nophoto') { await ensureGin(); await ensureCats(); for (const c of catList()) { await ensureCat(c.id); } }
     else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'compare') await ensureCatCompare(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
@@ -313,6 +314,7 @@ function renderNow() {
     html = viewMixer(); tab = 'mixer';
   }
   else if (seg[0] === 'search') { html = viewSearch(q.get('q') || ''); tab = 'search'; }
+  else if (seg[0] === 'rum' && seg[1] === 'cocktails') html = viewRumCocktails();
   else if (seg[0] === 'spirits') { html = viewSpirits(); tab = 'spirits'; }
   else if (seg[0] === 'nophoto') { html = viewNoPhoto(); tab = 'spirits'; }
   else if (seg[0] === 'cat' && seg[1]) {
