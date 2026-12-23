@@ -5,7 +5,7 @@
   "language": "th",
   "version": "2.0",
   "brand_count": 35,
-  "style_count": 4,
+  "style_count": 1,
   "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดมีที่มา วัตถุดิบ วิธีกลั่น tasting เชิงลึก การใช้ในบาร์ และคำพูดกับลูกค้า",
   "no_pricing": "ไม่มีข้อมูลราคา"
  },
@@ -175,12 +175,16 @@
    "absolut-elyx",
    "smirnoff-red",
    "russian-standard",
-   "stoli",
+   "stoli"
+  ],
+  "grain-2": [
    "ketel-one",
    "belvedere",
    "grey-goose",
    "42below",
-   "titos",
+   "titos"
+  ],
+  "grain-3": [
    "wyborowa",
    "sobieski",
    "beluga"
@@ -190,18 +194,19 @@
    "crystal-head",
    "hangar1",
    "snow-queen",
-   "skyy",
+   "skyy"
+  ],
+  "grainb-2": [
    "three-olives",
    "purity",
    "haku",
    "nikka-coffey-vodka",
-   "reyka",
+   "reyka"
+  ],
+  "grainb-3": [
    "stoli-elit",
    "new-amsterdam",
    "smirnoff-black"
-  ],
-  "grape": [
-   "ciroc"
   ],
   "potato": [
    "luksusowa",
@@ -209,6 +214,9 @@
    "boyd-blair",
    "chopin",
    "ultimat"
+  ],
+  "grape": [
+   "ciroc"
   ],
   "flavoured": [
    "zubrowka",
