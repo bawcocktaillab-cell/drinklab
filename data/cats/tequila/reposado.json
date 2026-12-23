@@ -1,0 +1,2880 @@
+{
+ "en": [
+  {
+   "id": "patron-reposado",
+   "name_th": "ปาตรอน เรโปซาโด",
+   "name_en": "Patrón Reposado",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเวเวเบอร์บลู 100%",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ซิตรัสและผัก ยางสน มะพร้าวคั่ว ปูนเปียก พริกย่าง พริกไทยขาว ไทม์ อบเชย",
+    "palate": "มะพร้าวอัลมอนด์ ช็อกโกแลตขาว เครื่องเทศจาง ผัก",
+    "finish": "เครื่อเทศและไม้ปานกลาง",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เรโปซาโดที่เนื้ออ่อน ใช้ในมาร์การิตาและดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1240/patron-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "40% และ 100% agave"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1240/patron-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ซิตรัสและผัก ยางสน มะพร้าวคั่ว ปูนเปียก พริกย่าง พริกไทยขาว ไทม์ อบเชย",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1240/patron-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ปาตรอน เรโปซาโด ครับ 40% 100% อากาเว บ่มถังอเมริกันครับ",
+    "phonetic": "Patron Reposado: pa-tron re-po-sa-do",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เรโปซาโดคือ añejo' — บ่มสั้นกว่า"
+    ],
+    "bar_value": "ขวดกลางที่ดื่มเดี่ยวได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1240/patron-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "patron reposado"
+  },
+  {
+   "id": "don-julio-reposado",
+   "name_th": "ดอน ฮูลิโอ เรโปซาโด",
+   "name_en": "Don Julio Reposado",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado 8 เดือน",
+   "age_months": 8,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · reposado 8 เดือน",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado 8 เดือน",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "อัลมอนด์ มะพร้าว ช็อกโกแลตขาว เครื่องเทศจาง กลิ่นผัก",
+    "palate": "อากาเวหวาน วานิลลา คาราเมล พริกไทยขาว",
+    "finish": "กลาง อบอุ่น",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บ่ม 8 เดือนในถังอเมริกันไวต์โอ๊กใช้แล้ว เนื้อนุ่ม"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1231/don-julio-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "38% 100% agave บ่ม 8 เดือน"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1231/don-julio-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "อัลมอนด์ มะพร้าว ช็อกโกแลตขาว เครื่องเทศจาง กลิ่นผัก",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1231/don-julio-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ดอน ฮูลิโอ เรโปซาโด ครับ 38% บ่ม 8 เดือน ครับ",
+    "phonetic": "Don Julio Reposado: don hu-li-o re-po-sa-do",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "8 เดือน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เรโปซาโดทุกตัว 2 เดือน' — ตัวนี้ 8 เดือน"
+    ],
+    "bar_value": "ขวดกลางที่ดื่มเดี่ยวได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1231/don-julio-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "don julio reposado"
+  },
+  {
+   "id": "herradura-reposado",
+   "name_th": "เอร์ราดูรา เรโปซาโด",
+   "name_en": "Herradura Reposado",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "อามาติตัน",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado 11 เดือน",
+   "age_months": 11,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · reposado 11 เดือน",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado 11 เดือน",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไซเดอร์ ลูกอมต้ม อบเชย ทอฟฟี่แอปเปิ้ล วานิลลา มาร์มาเลด และน้ำส้มสายชูไวน์ขาว",
+    "palate": "เต็มปาก คาราเมลและวานิลลา ช็อกโกแลตขม อัลมอนด์ และเครื่องเทศ",
+    "finish": "เครื่องเทศ มัน คล้ายนม และวอลนัต",
+    "overall": "เรโปซาโดที่ไม้และคาราเมลชัด"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บ่ม 11 เดือน ใช้ดื่มเดี่ยวและในเตกีลาโอลด์แฟชั่น"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1247/herradura-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "40% บ่ม 11 เดือน และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "อามาติตัน",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1247/herradura-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไซเดอร์ ลูกอมต้ม อบเชย ทอฟฟี่แอปเปิ้ล วานิลลา มาร์มาเลด และน้ำส้มสายชูไวน์ขาว",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1247/herradura-reposado"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เอร์ราดูรา เรโปซาโด ครับ 40% บ่ม 11 เดือน กลิ่นคาราเมลและอบเชยครับ",
+    "phonetic": "Herradura Reposado: her-ra-du-ra re-po-sa-do",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "11 เดือน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เรโปซาโดคือ 2 เดือน' — ตัวนี้ 11"
+    ],
+    "bar_value": "ขวดที่ดื่มเดี่ยวได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1247/herradura-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "herradura reposado"
+  },
+  {
+   "id": "espolon-reposado",
+   "name_th": "เอสโปโลน เรโปซาโด",
+   "name_en": "Espolón Reposado",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "โลส อัลโตส",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ปูนเปียก ฝุ่น แอปริคอตและพีชแห้ง คาราเมล อากาเวช็อกโกแลต พริกไทยขาว",
+    "palate": "อากาเวคั่ว คาราเมล วานิลลา พริกไทย",
+    "finish": "พริกไทยและไม้",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เรโปซาโดราคาดี ใช้ดื่มเดี่ยวและในมาร์การิตา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1158/espolon-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โลส อัลโตส",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1158/espolon-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ปูนเปียก ฝุ่น แอปริคอตและพีชแห้ง คาราเมล อากาเวช็อกโกแลต พริกไทยขาว",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1158/espolon-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เอสโปโลน เรโปซาโด ครับ 40% 100% อากาเว บ่มถังอเมริกันครับ",
+    "phonetic": "Espolon Reposado: es-po-lon re-po-sa-do",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เรโปซาโดต้องแพง' — ตัวนี้ราคากลาง"
+    ],
+    "bar_value": "เรโปซาโดที่คุ้ม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1158/espolon-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "espolon reposado"
+  },
+  {
+   "id": "cazadores-reposado",
+   "name_th": "คาซาดอเรส เรโปซาโด",
+   "name_en": "Cazadores Reposado",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "อารันดัส ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "กลิ่นขนมปังอ่อนและสาหร่าย",
+    "palate": "แห้ง เครื่องเทศ โสม จันทน์เทศ พริกไทยอ่อน และผักย่างรมควัน",
+    "finish": "ยาว แห้ง รมควันและผัก",
+    "overall": "เรโปซาโดที่แห้งและซับซ้อน"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "แห้งและเครื่องเทศ ใช้ในเตกีลาโอลด์แฟชั่น"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1244/cazadores-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "อารันดัส ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1244/cazadores-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "กลิ่นขนมปังอ่อนและสาหร่าย",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1244/cazadores-reposado"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คาซาดอเรส เรโปซาโด ครับ 40% 100% อากาเว กลิ่นเครื่องเทศและผักย่างครับ",
+    "phonetic": "Cazadores: ka-sa-do-res",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เรโปซาโดคือหวาน' — ตัวนี้แห้ง"
+    ],
+    "bar_value": "เรโปซาโดสายแห้ง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1244/cazadores-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "cazadores reposado"
+  },
+  {
+   "id": "olmeca-gold",
+   "name_th": "ออลเมก้า โกลด์",
+   "name_en": "Olmeca Gold",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "โลส อัลโตส",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "",
+   "age_statement": "reposado 5-6 เดือน",
+   "age_months": 6,
+   "base_material": "อากาเวผสม (mixto)",
+   "style_family": "mixto · reposado 5-6 เดือน",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado 5-6 เดือน",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "บราซิลนัต ลาเวนเดอร์ กระวาน และแอปเปิ้ลตุ๋น",
+    "palate": "สะอาด อากาเวอ่อน ไม้และรำข้าว แอปเปิ้ล",
+    "finish": "พริกไทยขาวและอากาเว",
+    "overall": "mixto reposado ที่ราคาต่ำและกลิ่นไม้อ่อน"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto ราคาต่ำ ใช้เป็น well tequila"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1237/olmeca-gold",
+     "publisher": "Difford's Guide",
+     "supports": "38% mixto และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โลส อัลโตส",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1237/olmeca-gold"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "บราซิลนัต ลาเวนเดอร์ กระวาน และแอปเปิ้ลตุ๋น",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1237/olmeca-gold"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ออลเมก้า โกลด์ ครับ 38% เป็น mixto บ่ม 5-6 เดือนครับ",
+    "phonetic": "Olmeca: ol-me-ka",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "5-6 เดือน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'โกลด์คือ añejo' — เป็น reposado เติมสี"
+    ],
+    "bar_value": "well tequila ราคาต่ำ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1237/olmeca-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "olmeca gold mixto"
+  },
+  {
+   "id": "el-jimador-reposado",
+   "name_th": "เอล ฮีมาดอร์ เรโปซาโด",
+   "name_en": "El Jimador Reposado",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado 2 เดือน",
+   "age_months": 2,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · reposado 2 เดือน",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado 2 เดือน",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "อากาเว แอปเปิ้ลตุ๋นเครื่องเทศ อบเชย และไม้รมควันอ่อน",
+    "palate": "คาราเมลอ่อน วานิลลาหวาน เครื่องเทศ พริกย่าง และพริกไทย",
+    "finish": "วานิลลาหวานและพริกแดง",
+    "overall": "เรโปซาโดที่หวานอ่อนและดื่มง่าย"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บ่ม 2 เดือน ราคาดี ใช้เป็น well reposado"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1234/el-jimador-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "38% 100% agave บ่ม 2 เดือน และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1234/el-jimador-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "อากาเว แอปเปิ้ลตุ๋นเครื่องเทศ อบเชย และไม้รมควันอ่อน",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1234/el-jimador-reposado"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เอล ฮีมาดอร์ เรโปซาโด ครับ 38% บ่ม 2 เดือน ครับ",
+    "phonetic": "El Jimador: el hii-ma-dor",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "2 เดือน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'reposado ต้องบ่มนาน' — ขั้นต่ำ 2 เดือน"
+    ],
+    "bar_value": "well reposado"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1234/el-jimador-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "el jimador reposado"
+  },
+  {
+   "id": "cuervo-tradicional-reposado",
+   "name_th": "คูเอร์โว ตราดิซิออนัล เรโปซาโด",
+   "name_en": "Jose Cuervo Tradicional Reposado",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "เตกีลา ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ซับซ้อน รมควัน กล้วยสุกและพริกหยวกเหลืองหวาน",
+    "palate": "รมควัน ผักย่าง ไม้ จันทน์เทศ อบเชย และขิง",
+    "finish": "ดินอ่อน ๆ และวานิลลา",
+    "overall": "เรโปซาโดที่รมควันและเครื่องเทศ"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เรโปซาโด 100% อากาเวในราคากลาง ใช้ดื่มเดี่ยวและมาร์การิตา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1214/cuervo-tradicional-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "38% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "เตกีลา ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1214/cuervo-tradicional-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ซับซ้อน รมควัน กล้วยสุกและพริกหยวกเหลืองหวาน",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1214/cuervo-tradicional-reposado"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คูเอร์โว ตราดิซิออนัล ครับ 38% 100% อากาเว บ่มถังครับ",
+    "phonetic": "Cuervo Tradicional: khuea-vo tra-di-si-o-nal",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'คูเอร์โวทุกตัว mixto' — Tradicional เป็น 100%"
+    ],
+    "bar_value": "เรโปซาโดที่คุ้ม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1214/cuervo-tradicional-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "cuervo tradicional reposado"
+  },
+  {
+   "id": "cuervo-especial-gold",
+   "name_th": "คูเอร์โว เอสเปเชียล โกลด์",
+   "name_en": "Jose Cuervo Especial Gold",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "เตกีลา ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "",
+   "age_statement": "reposado (mixto)",
+   "age_months": null,
+   "base_material": "อากาเวผสม (mixto)",
+   "style_family": "mixto · reposado (mixto)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (mixto)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "หนัง วานิลลา พริกไทยขาว เถ้าบุหรี่ ใบยาสูบ ช็อกโกแลตขาวถั่ว",
+    "palate": "วานิลลา น้ำตาลไหม้ พริกไทย แอลกอฮอล์อุ่น",
+    "finish": "สั้น หวานน้ำตาล",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto ที่ขายดีที่สุด ใช้เป็น well tequila ในมาร์การิตาราคาประหยัด"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1204/cuervo-especial-gold",
+     "publisher": "Difford's Guide",
+     "supports": "38% mixto และการเติมสี"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "เตกีลา ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1204/cuervo-especial-gold"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "หนัง วานิลลา พริกไทยขาว เถ้าบุหรี่ ใบยาสูบ ช็อกโกแลตขาวถั่ว",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1204/cuervo-especial-gold"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คูเอร์โว เอสเปเชียล โกลด์ ครับ 38% เป็น mixto ครับ",
+    "phonetic": "Cuervo Especial: khuea-vo es-pe-chal",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'โกลด์คือ añejo' — เป็น mixto reposado เติมสี"
+    ],
+    "bar_value": "well tequila ที่ลูกค้ารู้จัก"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1204/cuervo-especial-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "cuervo especial gold mixto"
+  },
+  {
+   "id": "cuervo-1800-reposado",
+   "name_th": "1800 เรโปซาโด",
+   "name_en": "1800 Reposado",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "มะพร้าวคั่ว วานิลลา มอคกา ผลไม้เชื่อมจาง พริกไทย อบเชย",
+    "palate": "คาราเมลอากาเว วานิลลา ไม้โอ๊ก พริกไทย",
+    "finish": "กลาง ไม้และอบเชย",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เรโปซาโดราคากลาง ใช้ดื่มเดี่ยวและมาร์การิตา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1633/1800-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว reposado (ขั้นต่ำ 2 เดือน)"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1633/1800-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "มะพร้าวคั่ว วานิลลา มอคกา ผลไม้เชื่อมจาง พริกไทย อบเชย",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1633/1800-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'reposado ต้องแพง' — ตัวนี้ราคากลาง"
+    ],
+    "bar_value": "reposado ที่คุ้ม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1633/1800-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "1800 เรโปซาโด"
+  },
+  {
+   "id": "sauza-gold",
+   "name_th": "เซาซา โกลด์",
+   "name_en": "Sauza Gold",
+   "abv": "ไม่ระบุ",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "ไม่ยืนยัน",
+   "agave_note": "แหล่งที่ตรวจไม่ระบุสถานะอากาเวชัด",
+   "age_statement": "reposado (mixto)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "ไม่ยืนยัน · reposado (mixto)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (mixto)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "โกลด์ราคาต่ำ ใช้ในมาร์การิตาราคาประหยัด"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1210/sauza-gold",
+     "publisher": "Difford's Guide",
+     "supports": "ไม่ยืนยัน reposado (mixto)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1210/sauza-gold"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1210/sauza-gold"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "ดูคำ mixto"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'โกลด์คือ añejo' — เป็น reposado เติมสี"
+    ],
+    "bar_value": "well tequila"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1210/sauza-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เซาซา โกลด์"
+  },
+  {
+   "id": "hornitos-reposado",
+   "name_th": "ฮอร์นิโตส เรโปซาโด",
+   "name_en": "Hornitos Reposado",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "reposado 100% ราคากลาง ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1236/hornitos-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว reposado (ขั้นต่ำ 2 เดือน)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1236/hornitos-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1236/hornitos-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'reposado ต้องไม้ชัด' — diffuser ทำให้เบา"
+    ],
+    "bar_value": "reposado ราคากลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1236/hornitos-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ฮอร์นิโตส เรโปซาโด"
+  },
+  {
+   "id": "centenario-reposado",
+   "name_th": "เซนเตนาริโอ เรโปซาโด",
+   "name_en": "Gran Centenario Reposado",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "reposado 100% ใช้ดื่มเดี่ยวและมาร์การิตา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1233/centenario-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว reposado (ขั้นต่ำ 2 เดือน)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1233/centenario-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1233/centenario-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'reposado ต้องหวาน' — ตัวนี้กลาง"
+    ],
+    "bar_value": "reposado ที่ดื่มเดี่ยวได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1233/centenario-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เซนเตนาริโอ เรโปซาโด"
+  },
+  {
+   "id": "casamigos-reposado",
+   "name_th": "คาซามีโกส เรโปซาโด",
+   "name_en": "Casamigos Reposado",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "ไม่ยืนยัน",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "ไม่ยืนยัน · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "reposado ที่บ่มในถังอเมริกัน ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2909/casamigos-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "ไม่ยืนยัน reposado (ขั้นต่ำ 2 เดือน)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2909/casamigos-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2909/casamigos-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'คาซามีโกสทุกตัว 100%' — ต้องอ่านฉลาก"
+    ],
+    "bar_value": "ขวดที่ขายง่าย"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2909/casamigos-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "คาซามีโกส เรโปซาโด"
+  },
+  {
+   "id": "clase-azul-reposado",
+   "name_th": "คลาเซ อาซุล เรโปซาโด",
+   "name_en": "Clase Azul Reposado",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "reposado (ขั้นต่ำ 2 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (ขั้นต่ำ 2 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "เบคอนติดมันรมควันเบา ๆ กล่องซีการ์",
+    "palate": "วานิลลา คาราเมล อากาเว ไม้รมควัน",
+    "finish": "ยาว หวาน",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "reposado ที่บ่มนานและขวดเซรามิก ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2713/clase-azul-reposado",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว reposado (ขั้นต่ำ 2 เดือน)"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2713/clase-azul-reposado"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เบคอนติดมันรมควันเบา ๆ กล่องซีการ์",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2713/clase-azul-reposado"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "reposado"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ราคาคือคุณภาพ' — ราคาอยู่ที่ขวด"
+    ],
+    "bar_value": "ขวดของขวัญ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2713/clase-azul-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "คลาเซ อาซุล เรโปซาโด"
+  },
+  {
+   "id": "juarez-gold",
+   "name_th": "ฮัวเรซ โกลด์",
+   "name_en": "Juárez Gold",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "mixto",
+   "age_statement": "reposado (mixto, เติมสี)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "mixto · reposado (mixto, เติมสี)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (mixto, เติมสี)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto ราคาต่ำ ใช้เป็น well tequila"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1212/juarez-gold",
+     "publisher": "Difford's Guide",
+     "supports": "mixto reposado (mixto, เติมสี)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1212/juarez-gold"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1212/juarez-gold"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'โกลด์คือ añejo' — เป็น reposado เติมสี"
+    ],
+    "bar_value": "well tequila"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1212/juarez-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ฮัวเรซ โกลด์"
+  },
+  {
+   "id": "pepe-lopez-gold",
+   "name_th": "เปเป โลเปซ โกลด์",
+   "name_en": "Pepe López Gold",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "mixto",
+   "age_statement": "reposado (mixto, เติมสี)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "mixto · reposado (mixto, เติมสี)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (mixto, เติมสี)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto ราคาต่ำ มีในบาร์ไทยหลายแห่ง"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1213/pepe-lopez-gold",
+     "publisher": "Difford's Guide",
+     "supports": "mixto reposado (mixto, เติมสี)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1213/pepe-lopez-gold"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1213/pepe-lopez-gold"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'เปเป โลเปซคือ 100%' — เป็น mixto"
+    ],
+    "bar_value": "well tequila"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1213/pepe-lopez-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เปเป โลเปซ โกลด์"
+  },
+  {
+   "id": "el-toro-gold",
+   "name_th": "เอล โทโร โกลด์",
+   "name_en": "El Toro Gold",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "mixto",
+   "agave_note": "mixto",
+   "age_statement": "reposado (mixto, เติมสี)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "mixto · reposado (mixto, เติมสี)",
+   "style_key": "reposado",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "reposado (mixto, เติมสี)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "mixto ราคาต่ำสุด ใช้เป็น well tequila"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1214/el-toro-gold",
+     "publisher": "Difford's Guide",
+     "supports": "mixto reposado (mixto, เติมสี)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1214/el-toro-gold"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1214/el-toro-gold"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "mixto",
+     "38%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'โกลด์คือคุณภาพ' — เป็น mixto เติมสี"
+    ],
+    "bar_value": "well tequila ราคาต่ำ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1214/el-toro-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เอล โทโร โกลด์"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
