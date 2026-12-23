@@ -2,13 +2,7 @@
  "meta": {
   "category": "vodka",
   "language": "th",
-  "count": 12,
-  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึกในประวัติค็อกเทล",
-  "era_key": {
-   "classic": "ก่อนราวปี 1950",
-   "modern-classic": "1950-2009",
-   "contemporary": "2010 ขึ้นไป"
-  }
+  "count": 15
  },
  "cocktails": {
   "vodka-martini": {
@@ -376,51 +370,6 @@
    },
    "confidence": "partial"
   },
-  "lemon-drop": {
-   "id": "lemon-drop",
-   "name_th": "เลมอน ดรอป",
-   "name_en": "Lemon Drop",
-   "era": "modern-classic",
-   "era_th": "1950-2009",
-   "year": "1970s",
-   "creator": "ไม่ทราบผู้สร้าง",
-   "ingredients": [
-    {
-     "item_th": "วอดก้า",
-     "item_en": "vodka",
-     "ml": 45
-    },
-    {
-     "item_th": "เลมอน",
-     "item_en": "lemon",
-     "ml": 20
-    },
-    {
-     "item_th": "น้ำเชื่อม",
-     "item_en": "sugar syrup",
-     "ml": 10
-    }
-   ],
-   "method": "Shake",
-   "glass": "Coupe",
-   "ice": "ไม่ใส่",
-   "garnish": "เปลือกเลมอนและน้ำตาล",
-   "notes_th": "45 มล.; ใช้ Citroen ลดเลมอนเหลือ 15 มล.",
-   "needs_bottles": [
-    "ketel-one-citroen",
-    "absolut"
-   ],
-   "needs_bottles_th": [
-    "เคเทล วัน ซีทรอน",
-    "แอบโซลูต"
-   ],
-   "source": {
-    "type": "practice",
-    "url": null,
-    "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
-   },
-   "confidence": "partial"
-  },
   "vodka-soda": {
    "id": "vodka-soda",
    "name_th": "วอดก้า โซดา",
@@ -550,6 +499,186 @@
     "type": "practice",
     "url": null,
     "note": "สูตรมาตรฐานของบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "dirty-martini": {
+   "id": "dirty-martini",
+   "name_th": "เดอร์ตี้ มาร์ทีนี",
+   "name_en": "Dirty Martini",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "ไม่ทราบปีที่แน่ชัด",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 60
+    },
+    {
+     "item_th": "เวอร์มุธแห้ง",
+     "item_en": "dry vermouth",
+     "ml": 10
+    },
+    {
+     "item_th": "น้ำมันมะกอกในขวด",
+     "item_en": "olive brine",
+     "ml": 10
+    }
+   ],
+   "method": "Stir",
+   "glass": "Chilled coupe หรือ martini",
+   "ice": "ไม่ใส่",
+   "garnish": "มะกอกเขียวสองลูก",
+   "notes_th": "60/10/10; ใช้ brine 10 มล. และลดเหลือ 5 มล. ถ้าใช้มะกอกรสเค็มจัด",
+   "needs_bottles": [
+    "belvedere",
+    "chopin"
+   ],
+   "needs_bottles_th": [
+    "เบลเวเดียร์",
+    "โชแปง โพเทโท"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "vodka-gimlet": {
+   "id": "vodka-gimlet",
+   "name_th": "วอดก้า กิมเล็ต",
+   "name_en": "Vodka Gimlet",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1950s",
+   "creator": "ไม่ทราบผู้สร้าง (สูตรดั้งเดิมใช้จิน)",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 60
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Chilled coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "60/20/15; ลดน้ำเชื่อมเหลือ 10 มล. ถ้าต้องการเปรี้ยวคมแบบกิมเล็ตดั้งเดิม",
+   "needs_bottles": [
+    "ketel-one",
+    "grey-goose"
+   ],
+   "needs_bottles_th": [
+    "เคเทล วัน",
+    "เกรย์ กูส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "vodka-negroni": {
+   "id": "vodka-negroni",
+   "name_th": "วอดก้า เนโกรนิ",
+   "name_en": "Vodka Negroni",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของบาร์ยุคใหม่",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 30
+    },
+    {
+     "item_th": "คัมปารี",
+     "item_en": "campari",
+     "ml": 30
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 30
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "สัดส่วนเท่ากัน 30 มล.; ใช้เวอร์มุธแห้งครึ่งหนึ่งถ้าต้องการขมคมขึ้น",
+   "needs_bottles": [
+    "absolut",
+    "luksusowa"
+   ],
+   "needs_bottles_th": [
+    "แอบโซลูต",
+    "ลุกซูโซวา"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "vodka-rickey": {
+   "id": "vodka-rickey",
+   "name_th": "วอดก้า ริกกี้",
+   "name_en": "Vodka Rickey",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1880s",
+   "creator": "ไม่ทราบผู้สร้าง (ริกกี้เป็นตระกูลค็อกเทลวอชิงตันดีซี)",
+   "ingredients": [
+    {
+     "item_th": "วอดก้า",
+     "item_en": "vodka",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda water",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "50 มล.; ไม่ใส่น้ำเชื่อมเลย เพื่อให้แห้งแบบริกกี้",
+   "needs_bottles": [
+    "smirnoff-black",
+    "titos"
+   ],
+   "needs_bottles_th": [
+    "สมิร์นอฟ แบล็ก",
+    "ทีโทส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
    },
    "confidence": "partial"
   }
