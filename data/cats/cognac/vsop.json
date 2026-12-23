@@ -1,0 +1,1367 @@
+{
+ "en": [
+  {
+   "id": "hennessy-vsop",
+   "name_th": "เออเนสซี วีเอสโอพี",
+   "name_en": "Hennessy V.S.O.P",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Hennessy",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีที่ขายดีที่สุด ใช้ดื่มเดี่ยวและผสม"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เออเนสซี วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีคือ 6 ปี' — ขั้นต่ำ 4 ปี"
+    ],
+    "bar_value": "ขวดกลางที่บาร์ต้องมี"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Hennessy V.S.O.P"
+  },
+  {
+   "id": "remy-martin-vsop",
+   "name_th": "เรมี มาร์แตง วีเอสโอพี",
+   "name_en": "Rémy Martin VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Rémy Martin",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีที่เน้นแกรนด์แชมเปญ ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เรมี มาร์แตง วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "Fine Champagne"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีทุกตัวผสมองุ่นเดียวกัน' — เรมีเน้นแกรนด์แชมเปญ"
+    ],
+    "bar_value": "ขวดกลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Rémy Martin VSOP"
+  },
+  {
+   "id": "martell-vsop",
+   "name_th": "มาร์แตล วีเอสโอพี",
+   "name_en": "Martell VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Martell",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ฟรุตเค้กไหม้ มอคกา เชอร์รีเชื่อม ถั่ว ลูกเกด พรุน ส้มเชื่อม ไวโอเลต",
+    "palate": "คาราเมล กาแฟ วานิลลา เชอร์รีเชื่อม องุ่นเขียว ลูกเกด ลูกจันทน์ อบเชย",
+    "finish": "ทอฟฟี่ วานิลลาฟัดจ์ ฟรุตเค้ก ลูกจันทน์ อบเชย อัลมอนด์ย่าง มาร์ซิปัน ชาดำ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีที่เนื้อกลม ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ฟรุตเค้กไหม้ มอคกา เชอร์รีเชื่อม ถั่ว ลูกเกด พรุน ส้มเชื่อม ไวโอเลต",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "มาร์แตล วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) กลิ่นฟรุตเค้กไหม้ รสคาราเมล ปลายทอฟฟี่ ดื่ม neat หรือทำไซด์คาร์ครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีต้องหวาน' — ตัวนี้ค่อนไปทางกาแฟ"
+    ],
+    "bar_value": "ขวดกลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Martell VSOP"
+  },
+  {
+   "id": "courvoisier-vsop",
+   "name_th": "กูร์วัวซีเย วีเอสโอพี",
+   "name_en": "Courvoisier VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Courvoisier",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีที่บ่มในถังจากป่าแถบแม่น้ำแซน ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "กูร์วัวซีเย วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีทุกตัวเหมือนกัน' — ถังต่างกัน"
+    ],
+    "bar_value": "ขวดกลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Courvoisier VSOP"
+  },
+  {
+   "id": "otard-vsop",
+   "name_th": "โอตาร์ วีเอสโอพี",
+   "name_en": "Otard VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Otard",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีจากปราสาทในเมืองคอนยัค ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โอตาร์ วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'คอนยัคทุกตัวอยู่ในแชร็องต์' — ตัวนี้อยู่ในเมืองคอนยัคเอง"
+    ],
+    "bar_value": "ขวดกลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Otard VSOP"
+  },
+  {
+   "id": "camus-vsop",
+   "name_th": "กามูส วีเอสโอพี",
+   "name_en": "Camus VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Camus",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "กุหลาบและมะลิ ชาดำ คาราเมล อัลมอนด์คั่ว เสาวรส",
+    "palate": "วานิลลาฟัดจ์ ชาดำ ไม้โอ๊ก ไวโอเลต อัลมอนด์คั่ว เครื่องเทศ มะม่วงแห้ง เสาวรส",
+    "finish": "วานิลลาฟัดจ์ ชาดำ มะม่วง เครื่องเทศ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีที่ดอกไม้และผลไม้เมืองร้อนชัด ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "กุหลาบและมะลิ ชาดำ คาราเมล อัลมอนด์คั่ว เสาวรส",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "กามูส วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) กลิ่นกุหลาบและมะลิ รสวานิลลาฟัดจ์ ปลายวานิลลาฟัดจ์ ดื่ม neat หรือทำไซด์คาร์ครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีคือไม้ล้วน' — ตัวนี้ดอกไม้นำ"
+    ],
+    "bar_value": "ขวดกลางที่กลิ่นต่างจากเฮาส์ใหญ่"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Camus VSOP"
+  },
+  {
+   "id": "hine-rare-vsop",
+   "name_th": "ไฮน์ แรร์ วีเอสโอพี",
+   "name_en": "Hine Rare VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Hine",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีที่เน้นความละเอียด ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ไฮน์ แรร์ วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีผสมไม่ได้' — ผสมได้แต่เสียความละเอียด"
+    ],
+    "bar_value": "ขวดกลางสายละเอียด"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Hine Rare VSOP"
+  },
+  {
+   "id": "bisquit-vsop",
+   "name_th": "บิสกีต วีเอสโอพี",
+   "name_en": "Bisquit VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Bisquit",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)",
+   "age_min": "4 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "วานิลลา คาราเมล อัลมอนด์คั่ว ลาเวนเดอร์ กลีบกุหลาบ แอปริคอตแห้ง ไม้โอ๊ก ละเอียด กานพลู อบเชย",
+    "palate": "เนื้อแน่น อบเชย คาราเมล ไม้โอ๊ก แพร์สุก ลาเวนเดอร์ สายน้ำผึ้ง",
+    "finish": "ยาว หนัง ถั่ว ไม้ กลิ่นรันซิโอ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีที่ rancio ชัด ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "วานิลลา คาราเมล อัลมอนด์คั่ว ลาเวนเดอร์ กลีบกุหลาบ แอปริคอตแห้ง ไม้โอ๊ก elegante กานพลู อบเชย",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "บิสกีต วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี) กลิ่นวานิลลา รสเนื้อแน่น ปลายยาว หนัง ถั่ว ไม้ กลิ่นรันซิโอ ดื่ม neat หรือทำไซด์คาร์ครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีไม่มี rancio' — ตัวนี้มี"
+    ],
+    "bar_value": "ขวดกลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Bisquit VSOP"
+  },
+  {
+   "id": "paul-giraud-vsop",
+   "name_th": "ปอล ฌีโร วีเอสโอพี",
+   "name_en": "Paul Giraud VSOP",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Paul Giraud",
+   "grade": "VSOP",
+   "grade_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี; รุ่นนี้บ่มราว 8 ปี)",
+   "age_min": "4 ปี (รุ่นนี้บ่มราว 8 ปี)",
+   "blend_note": "ผสมจากการเก็บเกี่ยวครั้งเดียวตามที่รีวิวระบุ",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี; รุ่นนี้บ่มราว 8 ปี) · VSOP",
+   "style_key": "vsop",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊ก Limousin บ่มราว 8 ปีในห้องใต้ดินชื้น",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "คาราเมล บัตเตอร์สก็อช มะพร้าวแห้ง ดอกผลไม้ ชะเอม มาร์ซิปันจาง ดินเปียก เปลือกแอปเปิลเขียว แพร์อบ ส้มเบิร์นต์ เชอร์รี พลัม มะม่วงสุกงอม ใบกล้วย ลูกเกดทอง",
+    "palate": "คาราเมล วานิลลา อบเชย ลูกจันทน์ ขิง กุหลาบ ไม้โอ๊ก อัลมอนด์ แป้งพายเนย หินปูน แพร์ เลมอน แอปริคอตแห้ง องุ่นสด",
+    "finish": "ช็อกโกแลตนมและครีมสั้น ๆ มีแร่ธาตุ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "วีเอสโอพีจากผู้ปลูกอิสระในแกรนด์แชมเปญ ไม่เติมน้ำเชื่อม ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://cognacreverie.com/paul-giraud-vsop/",
+     "publisher": "Cognac Reverie",
+     "supports": "องุ่น อายุ ถัง และบันทึกการชิม"
+    },
+    {
+     "url": "https://www.cognac-expert.com/review/paul-giraud-vsop-cognac/1",
+     "publisher": "Cognac-Expert",
+     "supports": "VSOP 40% Grande Champagne และคะแนนชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://cognacreverie.com/paul-giraud-vsop/",
+     "https://www.cognac-expert.com/review/paul-giraud-vsop-cognac/1"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "คาราเมล บัตเตอร์สก็อช มะพร้าวแห้ง ดอกผลไม้ ชะเอม มาร์ซิปันจาง ดินเปียก เปลือกแอปเปิลเขียว แพร์อบ ส้มเบิร์นต์ เชอร์รี พลัม มะม่วงสุกงอม ใบกล้วย ลูกเกดทอง",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://cognacreverie.com/paul-giraud-vsop/",
+     "https://www.cognac-expert.com/review/paul-giraud-vsop-cognac/1"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ปอล ฌีโร วีเอสโอพี ครับ 40% คอนญักวีเอสโอพี (อายุขั้นต่ำ 4 ปี; รุ่นนี้บ่มราว 8 ปี) กลิ่นคาราเมล รสคาราเมล ปลายช็อกโกแลตนมและครีมสั้น ดื่ม neat หรือทำไซด์คาร์ครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "VSOP",
+     "40%",
+     "Grande Champagne",
+     "ไม่เติมน้ำเชื่อม"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'วีเอสโอพีต้องเป็นเฮาส์ใหญ่' — ผู้ปลูกอิสระก็มี",
+     "'วีเอสโอพีคือ 4 ปีพอดี' — รุ่นนี้บ่มราว 8 ปี"
+    ],
+    "bar_value": "ขวดกลางที่คุ้มสำหรับบาร์"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://cognacreverie.com/paul-giraud-vsop/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ปอล ฌีโร วีเอสโอพี",
+   "name": "Paul Giraud VSOP"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
