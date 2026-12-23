@@ -172,7 +172,7 @@
    "axis_en": "Botanical bill and the law",
    "axis_th": "บัญชีพฤกษศาสตร์และกฎหมาย",
    "status": "ready",
-   "brands": 26,
+   "brands": 32,
    "cocktails": 216,
    "subgroups": [],
    "groups": [
@@ -215,6 +215,11 @@
      "id": "thai-craft",
      "name": "Thai and regional craft",
      "name_th": "จินคราฟต์ไทยและเอเชีย"
+    },
+    {
+     "id": "flavoured",
+     "name": "Flavoured & Pink",
+     "name_th": "จินปรุงกลิ่น"
     }
    ]
   },
