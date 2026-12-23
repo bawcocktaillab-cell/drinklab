@@ -199,6 +199,44 @@
    ]
   },
   {
+   "id": "tequila",
+   "name": "Tequila",
+   "name_th": "เตกีลา",
+   "axis_en": "Agave, ageing and the legal minimums",
+   "axis_th": "อะกาเว การบ่ม และเกณฑ์ขั้นต่ำตามกฎหมาย",
+   "status": "ready",
+   "brands": 65,
+   "cocktails": 12,
+   "subgroups": [],
+   "groups": [
+    {
+     "id": "blanco",
+     "name": "Blanco",
+     "name_th": "บลังโก (ไม่บ่ม)"
+    },
+    {
+     "id": "reposado",
+     "name": "Reposado",
+     "name_th": "เรโปซาโด (บ่ม 2 เดือนขึ้นไป)"
+    },
+    {
+     "id": "anejo",
+     "name": "Añejo",
+     "name_th": "อาเญโฆ (บ่ม 12 เดือนขึ้นไป)"
+    },
+    {
+     "id": "extra-anejo",
+     "name": "Extra añejo",
+     "name_th": "เอ็กซ์ตรา อาเญโฆ (บ่ม 36 เดือนขึ้นไป)"
+    },
+    {
+     "id": "cristalino",
+     "name": "Cristalino",
+     "name_th": "คริสตาลิโน (กรองจนใส)"
+    }
+   ]
+  },
+  {
    "id": "gin",
    "name": "Gin",
    "name_th": "จิน",
