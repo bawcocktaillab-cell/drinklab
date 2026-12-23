@@ -2,13 +2,7 @@
  "meta": {
   "category": "mezcal",
   "language": "th",
-  "count": 7,
-  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก",
-  "era_key": {
-   "classic": "ก่อนราวปี 1950",
-   "modern-classic": "1950-2009",
-   "contemporary": "2010 ขึ้นไป"
-  }
+  "count": 15
  },
  "cocktails": {
   "mezcal-margarita": {
@@ -331,6 +325,401 @@
     "type": "practice",
     "url": null,
     "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "mezcal-sour": {
+   "id": "mezcal-sour",
+   "name_th": "เมซแคล เซาเออร์",
+   "name_en": "Mezcal Sour",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของบาร์ยุคใหม่",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 15
+    },
+    {
+     "item_th": "ไข่ขาว",
+     "item_en": "egg white",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "บิทเทอร์หยดบนฟอง",
+   "notes_th": "50 มล.; ถ้าใช้เมซแคลดีกรี 50% ขึ้นไปให้ลดเหลือ 40 มล. และเพิ่มน้ำเชื่อมเป็น 17 มล.",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "illegal-joven"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "อิลีกัล โคเบน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "division-bell": {
+   "id": "division-bell",
+   "name_th": "ดิวิชัน เบลล์",
+   "name_en": "Division Bell",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "2009",
+   "creator": "ฟิล วอร์ด (Mayahuel, New York)",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 30
+    },
+    {
+     "item_th": "อเปโรล",
+     "item_en": "aperol",
+     "ml": 20
+    },
+    {
+     "item_th": "มารัสกีโน",
+     "item_en": "maraschino",
+     "ml": 15
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเกรปฟรุต",
+   "notes_th": "30/20/15/20; ถ้าเมซแคลควันหนักให้ลดเหลือ 25 มล.",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "illegal-joven"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "อิลีกัล โคเบน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "mezcal-last-word": {
+   "id": "mezcal-last-word",
+   "name_th": "เมซแคล ลาสต์ เวิร์ด",
+   "name_en": "Mezcal Last Word",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของบาร์ยุคใหม่",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 25
+    },
+    {
+     "item_th": "ชาร์ทรอยซ์เขียว",
+     "item_en": "green chartreuse",
+     "ml": 25
+    },
+    {
+     "item_th": "มารัสกีโน",
+     "item_en": "maraschino",
+     "ml": 25
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 25
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "สัดส่วนเท่ากัน 25 มล.; ใช้เมซแคลควันเบาเพื่อไม่ให้กลบชาร์ทรอยซ์",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "banhez-ensamble"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "บานเฮซ เอนซัมเบล"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "el-burro": {
+   "id": "el-burro",
+   "name_th": "เอล บูโร",
+   "name_en": "El Burro",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1950s",
+   "creator": "ไม่ทราบผู้สร้าง (บาร์ในเม็กซิโก)",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 50
+    },
+    {
+     "item_th": "จินเจอร์เบียร์",
+     "item_en": "ginger beer",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 15
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; ถ้าใช้เมซแคลดีกรีสูงให้ลดเหลือ 40 มล.",
+   "needs_bottles": [
+    "illegal-joven",
+    "mezcal-400-espadin"
+   ],
+   "needs_bottles_th": [
+    "อิลีกัล โคเบน",
+    "โฟร์ฮันเดรด เอสปาดิน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "mezcal-highball": {
+   "id": "mezcal-highball",
+   "name_th": "เมซแคล ไฮบอล",
+   "name_en": "Mezcal Highball",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 40
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda water",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "40 มล.; ใช้เมซแคลที่ควันไม่หนัก เพื่อให้ยังเห็นอากาเว",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "wahaka-espadin"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "วาฮากา เอสปาดิน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "bloody-maria-mezcal": {
+   "id": "bloody-maria-mezcal",
+   "name_th": "บลัดดี มารีอา (เมซแคล)",
+   "name_en": "Bloody Maria (Mezcal)",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 45
+    },
+    {
+     "item_th": "น้ำมะเขือเทศ",
+     "item_en": "tomato juice",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 15
+    },
+    {
+     "item_th": "ซอสพริก",
+     "item_en": "hot sauce",
+     "ml": 3
+    },
+    {
+     "item_th": "วูสเตอร์เชอร์",
+     "item_en": "worcestershire",
+     "ml": 3
+    }
+   ],
+   "method": "Roll",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "คื่นช่ายและพริก",
+   "notes_th": "45 มล.; ใช้เมซแคลควันเบา เพราะมะเขือเทศกลบกลิ่นได้ง่าย",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "illegal-joven"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "อิลีกัล โคเบน"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "mezcal-hot-toddy": {
+   "id": "mezcal-hot-toddy",
+   "name_th": "เมซแคล ฮอต ทอดดี",
+   "name_en": "Mezcal Hot Toddy",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 45
+    },
+    {
+     "item_th": "น้ำผึ้ง",
+     "item_en": "honey syrup",
+     "ml": 15
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 15
+    },
+    {
+     "item_th": "น้ำร้อน",
+     "item_en": "hot water",
+     "ml": 90
+    }
+   ],
+   "method": "Build",
+   "glass": "Mug",
+   "ice": "ไม่ใส่",
+   "garnish": "สไลซ์เลมอนและอบเชย",
+   "notes_th": "45 มล.; ใช้น้ำอุณหภูมิ 70-80 องศา ไม่ใช่เดือด เพื่อไม่ให้แอลกอฮอล์ระเหยหมด",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "union-uno-tobala"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "ยูเนียน เอล บิเอโฮ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
+   },
+   "confidence": "partial"
+  },
+  "oaxaca-collins": {
+   "id": "oaxaca-collins",
+   "name_th": "โออาฮากา คอลลินส์",
+   "name_en": "Oaxaca Collins",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เมซแคล",
+     "item_en": "mezcal",
+     "ml": 45
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 25
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 15
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda water",
+     "ml": 60
+    }
+   ],
+   "method": "Shake and top",
+   "glass": "Collins",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอนและใบสะระแหน่",
+   "notes_th": "45 มล.; ลดน้ำเชื่อมเหลือ 10 มล. ถ้าใช้เมซแคลที่หวานจากไม้",
+   "needs_bottles": [
+    "del-maguey-vida",
+    "alipus-santa-ana"
+   ],
+   "needs_bottles_th": [
+    "เดล มาเกย์ บีดา",
+    "อาลีปุส ซานตา อานา"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก"
    },
    "confidence": "partial"
   }
