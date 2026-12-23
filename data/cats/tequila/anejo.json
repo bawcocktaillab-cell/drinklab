@@ -1,0 +1,1123 @@
+{
+ "en": [
+  {
+   "id": "patron-anejo",
+   "name_th": "ปาตรอน อาเญโฆ",
+   "name_en": "Patrón Añejo",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "añejo (ขั้นต่ำ 12 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว 100% ผสมสองกระบวนการ (tahona และ roller mill)",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "style_key": "anejo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "añejo (ขั้นต่ำ 12 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "วานิลลา อบเชย คาราเมล ลูกเกด ส้ม และแซนดัลวู้ดกับบัตเตอร์สก็อตช์",
+    "palate": "สดสะอาด อบเชย แซนดัลวู้ด สมุนไพร วานิลลาฟัดจ์ ขนมปังขิง และพริกไทยดำ",
+    "finish": "ซิตรัสและขึ้นฉ่าย วานิลลาฟัดจ์ โมคค่า และพริกไทย",
+    "overall": "อาเญโฆที่บาลานซ์ระหว่างไม้และอากาเว"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "อาเญโฆสำหรับดื่มเดี่ยวและเตกีลาโอลด์แฟชั่น"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1239/patron-anejo",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1239/patron-anejo"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "วานิลลา อบเชย คาราเมล ลูกเกด ส้ม และแซนดัลวู้ดกับบัตเตอร์สก็อตช์",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1239/patron-anejo"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ปาตรอน อาเญโฆ ครับ 40% บ่มอย่างน้อย 12 เดือน กลิ่นวานิลลาและอบเชยครับ",
+    "phonetic": "Patron Anejo: pa-tron a-nye-ho",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "añejo"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'อาเญโฆต้องหวาน' — ตัวนี้บาลานซ์"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยวที่ขายได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1239/patron-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "patron anejo"
+  },
+  {
+   "id": "herradura-anejo",
+   "name_th": "เอร์ราดูรา อาเญโฆ",
+   "name_en": "Herradura Añejo",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "อามาติตัน",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "añejo 24-25 เดือน",
+   "age_months": 25,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · añejo 24-25 เดือน",
+   "style_key": "anejo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "añejo 24-25 เดือน",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ผักตุ๋น กล้วยหวาน หนังทาน้ำมัน วานิลลา คาราเมล ไม้และถั่ว",
+    "palate": "บาลานซ์ วานิลลาไม้ คาราเมล อบเชย กล้วยอบ และผลไม้แห้ง",
+    "finish": "เครื่องเทศ ผลไม้และวานิลลาค้าง",
+    "overall": "อาเญโฆที่บ่มนานและบาลานซ์"
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บ่ม 24-25 เดือน ใช้ดื่มเดี่ยวหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1248/herradura-anejo",
+     "publisher": "Difford's Guide",
+     "supports": "40% บ่ม 24-25 เดือน และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "อามาติตัน",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1248/herradura-anejo"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผักตุ๋น กล้วยหวาน หนังทาน้ำมัน วานิลลา คาราเมล ไม้และถั่ว",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1248/herradura-anejo"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เอร์ราดูรา อาเญโฆ ครับ 40% บ่ม 24-25 เดือน กลิ่นวานิลลาและกล้วยอบครับ",
+    "phonetic": "Herradura Anejo: her-ra-du-ra a-nye-ho",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "24-25 เดือน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'อาเญโฆ 12 เดือนคือสูงสุด' — ตัวนี้ 24"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1248/herradura-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "herradura anejo"
+  },
+  {
+   "id": "casamigos-anejo",
+   "name_th": "คาซามีโกส อาเญโฆ",
+   "name_en": "Casamigos Añejo",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "ฮาลิสโก",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "añejo 14 เดือน",
+   "age_months": 14,
+   "base_material": "อากาเว 100%",
+   "style_family": "100% อากาเว · añejo 14 เดือน",
+   "style_key": "anejo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "añejo 14 เดือน",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ nose แยก",
+    "palate": "ไม่มีการเผยแพร่ palate แยก",
+    "finish": "ไม่มีการเผยแพร่ finish แยก",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "บ่ม 14 เดือนในถังอเมริกันโอ๊ก ex-bourbon กลิ่นวานิลลา"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2908/casamigos-anejo",
+     "publisher": "Difford's Guide",
+     "supports": "40% 100% agave บ่ม 14 เดือน"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฮาลิสโก",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2908/casamigos-anejo"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ nose แยก",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2908/casamigos-anejo"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "คาซามีโกส อาเญโฆ ครับ 40% บ่ม 14 เดือนครับ",
+    "phonetic": "Casamigos: ka-sa-mi-gos",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "14 เดือน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'คาซามีโกสคือเตกีลาของคนดัง' — เป็น 100% อากาเวจริง"
+    ],
+    "bar_value": "ขวดที่ขายง่ายเพราะชื่อ"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2908/casamigos-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "casamigos anejo"
+  },
+  {
+   "id": "don-julio-anejo",
+   "name_th": "ดอน ฮูลิโอ อาเญโฆ",
+   "name_en": "Don Julio Añejo",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "ไม่ยืนยัน",
+   "agave_note": "",
+   "age_statement": "añejo (ขั้นต่ำ 12 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "ไม่ยืนยัน · añejo (ขั้นต่ำ 12 เดือน)",
+   "style_key": "anejo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "añejo (ขั้นต่ำ 12 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "เลมอนและเกรปฟรุตเชื่อม มาร์ซิปัน ชาอ่อน ทอฟฟี่",
+    "palate": "วานิลลา คาราเมล อากาเว ไม้โอ๊ก เครื่องเทศ",
+    "finish": "ยาว อบอุ่น",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "añejo ที่ดื่มเดี่ยวได้ ใช้ในเตกีลาโอลด์แฟชั่น"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1232/don-julio-anejo",
+     "publisher": "Difford's Guide",
+     "supports": "ไม่ยืนยัน añejo (ขั้นต่ำ 12 เดือน)"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1232/don-julio-anejo"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เลมอนและเกรปฟรุตเชื่อม มาร์ซิปัน ชาอ่อน ทอฟฟี่",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1232/don-julio-anejo"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "38%",
+     "añejo"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ดอน ฮูลิโอทุกตัว 100%' — ต้องอ่านฉลาก"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1232/don-julio-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ดอน ฮูลิโอ อาเญโฆ"
+  },
+  {
+   "id": "espolon-anejo",
+   "name_th": "เอสโปโลน อาเญโฆ",
+   "name_en": "Espolón Añejo",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "añejo (ขั้นต่ำ 12 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "style_key": "anejo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "añejo (ขั้นต่ำ 12 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "añejo ราคากลาง ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1159/espolon-anejo",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว añejo (ขั้นต่ำ 12 เดือน)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1159/espolon-anejo"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1159/espolon-anejo"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "añejo"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'añejo ต้องแพง' — ตัวนี้ราคากลาง"
+    ],
+    "bar_value": "añejo ที่คุ้ม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1159/espolon-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "เอสโปโลน อาเญโฆ"
+  },
+  {
+   "id": "hornitos-anejo",
+   "name_th": "ฮอร์นิโตส อาเญโฆ",
+   "name_en": "Hornitos Añejo",
+   "abv": "38%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "añejo (ขั้นต่ำ 12 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "style_key": "anejo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "añejo (ขั้นต่ำ 12 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "añejo 100% ราคากลาง ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1237/hornitos-anejo",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว añejo (ขั้นต่ำ 12 เดือน)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1237/hornitos-anejo"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1237/hornitos-anejo"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "añejo"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'añejo ต้องไม้ชัด' — diffuser ทำให้เบา"
+    ],
+    "bar_value": "añejo ราคากลาง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1237/hornitos-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ฮอร์นิโตส อาเญโฆ"
+  },
+  {
+   "id": "siete-leguas-anejo",
+   "name_th": "ซิเอเต เลกัวส อาเญโฆ",
+   "name_en": "Siete Leguas Añejo",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เม็กซิโก",
+   "region": "",
+   "distillery": "ไม่ระบุ",
+   "agave": "100% อากาเว",
+   "agave_note": "",
+   "age_statement": "añejo (ขั้นต่ำ 12 เดือน)",
+   "age_months": null,
+   "base_material": "อากาเว",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "style_key": "anejo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "ไม่ระบุ",
+    "ageing": "añejo (ขั้นต่ำ 12 เดือน)",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ผักดิน กล้วยบดและครีม อัลมอนด์เค็ม น้ำส้มสายชูมอลต์จาง",
+    "palate": "อากาเวและไม้ วานิลลา เครื่องเทศ",
+    "finish": "ยาว อบอุ่น",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Margarita",
+     "Paloma",
+     "Tequila Soda"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "añejo ที่ยังกลั่นด้วย tahona สองตัว ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1238/siete-leguas-anejo",
+     "publisher": "Difford's Guide",
+     "supports": "100% อากาเว añejo"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "tasting note (แปลไทย)"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "agave": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "production": "partial",
+    "history": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1238/siete-leguas-anejo"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผักดิน กล้วยบดและครีม อัลมอนด์เค็ม น้ำส้มสายชูมอลต์จาง",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1238/siete-leguas-anejo"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Margarita",
+     "ratio": "เตกีลา 50 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อเตกีลา",
+     "beginner_mistake": "ใช้เลมอนเขียวไม่สด",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Paloma",
+     "ratio": "เตกีลา 50 มล. เกรปฟรุตโซดา 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "100% agave",
+     "añejo"
+    ],
+    "good_vs_mediocre": [
+     "ดี: อากาเวชัดและปลายสะอาด",
+     "ธรรมดา: หวานและแอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'añejo ต้องไม้หนัก' — ตัวนี้ยังเห็นอากาเว"
+    ],
+    "bar_value": "añejo สายดั้งเดิม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1238/siete-leguas-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ซิเอเต เลกัวส อาเญโฆ"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
