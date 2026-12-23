@@ -893,7 +893,7 @@ function viewRumCocktails() {
   const keys = Object.keys(groups).sort((a, b) => (order.indexOf(a) + 9) % 9 - (order.indexOf(b) + 9) % 9);
   const block = list => list.map(x => {
     const head = isTH() ? (x.name_th || x.name_en || x.id) : (x.name_en || x.name_th || x.id);
-    const meta = [isTH() ? (x.era_th || x.era || '') : (x.era || ''), x.year, x.creator].filter(Boolean).join(' · ');
+    const meta = [x.year, x.creator].filter(Boolean).join(' · ');
     const how = [x.method, x.glass, x.ice, x.garnish].filter(Boolean).join(' · ');
     return `<div class="kv"><div class="k">${esc(meta || '')}</div>
       <div class="v"><b>${esc(head)}</b></div>
