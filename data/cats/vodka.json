@@ -1,0 +1,218 @@
+{
+ "meta": {
+  "category": "vodka",
+  "category_th": "วอดก้า",
+  "language": "th",
+  "version": "2.0",
+  "brand_count": 35,
+  "style_count": 4,
+  "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดมีที่มา วัตถุดิบ วิธีกลั่น tasting เชิงลึก การใช้ในบาร์ และคำพูดกับลูกค้า",
+  "no_pricing": "ไม่มีข้อมูลราคา"
+ },
+ "category_basics": {
+  "what_it_is": "วอดก้าคือสุรากลั่นที่ทำจากแอลกอฮอล์เกษตร (มันฝรั่ง ธัญพืช หรือวัตถุดิบอื่น) กลั่นจนลดกลิ่นวัตถุดิบลงเกือบหมด อาจกรองถ่านเพิ่ม ดีกรีขั้นต่ำ 37.5% ตามกฎ EU",
+  "production_overview": [
+   "หมักวัตถุดิบ (ข้าวสาลี ไรย์ ข้าวโพด มันฝรั่ง องุ่น)",
+   "กลั่นหลายครั้งในหอกลั่นต่อเนื่องหรือหม้อกลั่น",
+   "กรอง (ถ่าน ทราย ผลึก) เพื่อลดกลิ่น",
+   "เจือจางด้วยน้ำจนถึงดีกรีบรรจุ"
+  ],
+  "history_overview": "วอดก้าเกิดในโปแลนด์และรัสเซียราวศตวรรษที่ 15-16 ในชื่อ zhiznennia voda ต่อมากลายเป็นสินค้าอุตสาหกรรมในศตวรรษที่ 20 และเป็นฐานค็อกเทลที่ใหญ่ที่สุดในโลก",
+  "thai_market": "วอดก้าเป็น well spirit ของบาร์ไทยเกือบทุกแห่ง ขวดที่เจอบ่อยคือ Absolut, Smirnoff, Russian Standard, Belvedere, Grey Goose"
+ },
+ "legal_key": {
+  "eu_vodka": "Regulation (EU) 2019/787: vodka คือ spirit drink ที่ผลิตจาก ethyl alcohol ของการเกษตร (มันฝรั่ง/ธัญพืช/วัตถุดิบเกษตรอื่น) กลั่นให้ลด organoleptic ของวัตถุดิบ และอาจกรองด้วยถ่านเพิ่ม",
+  "min_abv": "ดีกรีขั้นต่ำของวอดก้าตามกฎ EU คือ 37.5% vol.",
+  "no_flavour": "วอดก้าอาจแต่งกลิ่นได้เฉพาะ natural flavouring และต้องไม่มีความหวานเด่นหรือสีตามชื่อ 'vodka'",
+  "us_definition": "สหรัฐฯ นิยาม vodka ว่ากลั่นจน 'without distinctive character, aroma, taste or color' ซึ่งเข้มกว่ากฎ EU"
+ },
+ "styles": [
+  {
+   "id": "grain",
+   "name_th": "วอดก้าธัญพืช",
+   "name_en": "Grain vodka",
+   "what_it_is": "วอดก้าจากข้าวสาลี ไรย์ ข้าวโพด หรือบาร์เลย์ เป็นสไตล์ที่พบมากที่สุด",
+   "law": "อยู่ในนิยาม vodka ของ EU (ธัญพืชเป็นวัตถุดิบเกษตร)",
+   "mechanism": "ธัญพืชให้กลิ่นขนมปัง ธัญพืช และพริกไทย ขึ้นกับพันธุ์และการกลั่น",
+   "drink_consequence": "ใช้ได้ทุกค็อกเทล เป็นฐานกลางที่รับกลิ่นอื่น",
+   "tell_in_the_glass": "ขนมปัง ธัญพืช พริกไทยดำ",
+   "brands_in_file": [
+    "absolut",
+    "absolut-elyx",
+    "grey-goose",
+    "smirnoff-red",
+    "russian-standard",
+    "stoli",
+    "stoli-elit",
+    "belvedere",
+    "wyborowa",
+    "sobieski",
+    "ketel-one",
+    "snow-queen",
+    "skyy",
+    "three-olives",
+    "purity",
+    "smirnoff-black",
+    "hangar1",
+    "crystal-head",
+    "titos",
+    "42below",
+    "new-amsterdam"
+   ],
+   "sources": [
+    {
+     "url": "https://lawplayer.com/eu/article/32019R0787/anx_I",
+     "publisher": "Regulation (EU) 2019/787",
+     "supports": "นิยาม vodka และดีกรีขั้นต่ำ"
+    }
+   ]
+  },
+  {
+   "id": "potato",
+   "name_th": "วอดก้ามันฝรั่ง",
+   "name_en": "Potato vodka",
+   "what_it_is": "วอดก้าจากมันฝรั่ง ให้เนื้อครีมและกลิ่นมันฝรั่งบด",
+   "law": "อยู่ในนิยาม vodka ของ EU (มันฝรั่งระบุชัดในนิยาม)",
+   "mechanism": "แป้งมันฝรั่งให้กลิ่นครีมและแลคติกเมื่อกลั่น",
+   "drink_consequence": "ใช้ในมาร์ตินีที่ต้องการเนื้อครีม",
+   "tell_in_the_glass": "ครีม มันฝรั่งบด พริกไทย",
+   "brands_in_file": [
+    "luksusowa",
+    "chopin",
+    "chase",
+    "boyd-blair",
+    "ultimat"
+   ],
+   "sources": [
+    {
+     "url": "https://lawplayer.com/eu/article/32019R0787/anx_I",
+     "publisher": "Regulation (EU) 2019/787",
+     "supports": "นิยาม vodka รวมมันฝรั่ง"
+    }
+   ]
+  },
+  {
+   "id": "grape",
+   "name_th": "วอดก้าองุ่น",
+   "name_en": "Grape vodka",
+   "what_it_is": "วอดก้าจากองุ่น เช่น Ugni Blanc ให้กลิ่นซิตรัสและดอกไม้",
+   "law": "อยู่ในนิยาม vodka (วัตถุดิบเกษตรอื่น)",
+   "mechanism": "องุ่นให้กลิ่นผลไม้และกรดมากกว่าธัญพืช",
+   "drink_consequence": "ใช้ในค็อกเทลซิตรัสและมาร์ตินี",
+   "tell_in_the_glass": "เลมอน ตะไคร้ และพริกไทย",
+   "brands_in_file": [
+    "ciroc"
+   ],
+   "sources": [
+    {
+     "url": "https://lawplayer.com/eu/article/32019R0787/anx_I",
+     "publisher": "Regulation (EU) 2019/787",
+     "supports": "วัตถุดิบเกษตรอื่น"
+    }
+   ]
+  },
+  {
+   "id": "flavoured",
+   "name_th": "วอดก้าแต่งกลิ่น",
+   "name_en": "Flavoured vodka",
+   "what_it_is": "วอดก้าที่แต่งกลิ่นธรรมชาติ เช่น เลมอน หญ้าไบซัน หรือนม",
+   "law": "EU อนุญาต natural flavouring; ชื่อ 'vodka' ยังใช้ได้ถ้าไม่หวานเด่น",
+   "mechanism": "กลิ่นจากผลไม้/สมุนไพรสกัดหรือผสมหลังกลั่น",
+   "drink_consequence": "ใช้แทนวอดก้าเปล่าในค็อกเทลที่ต้องการกลิ่นนั้น",
+   "tell_in_the_glass": "กลิ่นวัตถุดิบชัดกว่าวอดก้าเปล่า",
+   "brands_in_file": [
+    "zubrowka",
+    "ketel-one-citroen",
+    "black-cow",
+    "haku",
+    "nikka-coffey-vodka",
+    "reyka",
+    "van-gogh"
+   ],
+   "sources": [
+    {
+     "url": "https://lawplayer.com/eu/article/32019R0787/anx_I",
+     "publisher": "Regulation (EU) 2019/787",
+     "supports": "การแต่งกลิ่นธรรมชาติ"
+    }
+   ]
+  }
+ ],
+ "brands": [],
+ "brands_file": "data/cats/vodka-brands.json",
+ "category_selection_guide": {
+  "how_to_build_a_bar_shelf": [
+   "หนึ่ง well vodka ราคาต่ำ (Smirnoff หรือ Skyy)",
+   "หนึ่งวอดก้าธัญพืชกลาง (Absolut หรือ Russian Standard)",
+   "หนึ่งวอดก้ามันฝรั่ง (Luksusowa หรือ Chopin)",
+   "หนึ่งพรีเมียม (Belvedere หรือ Grey Goose) สำหรับมาร์ตินี",
+   "หนึ่งวอดก้าแต่งกลิ่น (Żubrówka หรือ Citroen) สำหรับเมนูเฉพาะ"
+  ],
+  "label_checks": [
+   "ดีกรี 37.5% ขึ้นไป (35% อย่าง Van Gogh ต่ำกว่ามาตรฐาน EU)",
+   "วัตถุดิบ: wheat/rye/potato/grape",
+   "จำนวนครั้งที่กลั่นหรือการกรอง ถ้าฉลากบอก",
+   "คำ 'flavoured' หรือชื่อกลิ่น"
+  ],
+  "good_vs_mediocre": [
+   "ดี: สะอาด ปลายพริกไทย ไม่มีกลิ่น acetone",
+   "ธรรมดา: แอลกอฮอล์นำและปลายขม",
+   "ดี: เนื้อครีมจากมันฝรั่งหรือการกลั่นหม้อทองแดง",
+   "แย่: กลิ่นพลาสติกหรือกระดาษ"
+  ],
+  "misconceptions": [
+   "'วอดก้าไม่มีรส' — มีกลิ่นธัญพืช/มันฝรั่ง/พริกไทย ต่างกันชัด",
+   "'ยิ่งกลั่นหลายครั้งยิ่งดี' — คุณภาพขึ้นกับการตัดหัวท้ายและการกรอง",
+   "'วอดก้าทุกขวด 40%' — มี 35% ถึง 50%",
+   "'วอดก้าองุ่นคือแบรนดี' — เป็นวอดก้า ไม่บ่ม"
+  ],
+  "thai_bar_note": "วอดก้าเป็นฐานค็อกเทลที่ขายมากที่สุดในบาร์ไทย และเป็นขวดที่ลูกค้าเทียบราคาไว ควรมี well หนึ่งและพรีเมียมหนึ่งเสมอ"
+ },
+ "chunks": {
+  "grain": [
+   "absolut",
+   "absolut-elyx",
+   "smirnoff-red",
+   "russian-standard",
+   "stoli",
+   "ketel-one",
+   "belvedere",
+   "grey-goose",
+   "42below",
+   "titos",
+   "wyborowa",
+   "sobieski",
+   "beluga"
+  ],
+  "grainb": [
+   "black-cow",
+   "crystal-head",
+   "hangar1",
+   "snow-queen",
+   "skyy",
+   "three-olives",
+   "purity",
+   "haku",
+   "nikka-coffey-vodka",
+   "reyka",
+   "stoli-elit",
+   "new-amsterdam",
+   "smirnoff-black"
+  ],
+  "grape": [
+   "ciroc"
+  ],
+  "potato": [
+   "luksusowa",
+   "chase",
+   "boyd-blair",
+   "chopin",
+   "ultimat"
+  ],
+  "flavoured": [
+   "zubrowka",
+   "ketel-one-citroen",
+   "van-gogh"
+  ]
+ }
+}
