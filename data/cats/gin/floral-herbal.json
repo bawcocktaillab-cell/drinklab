@@ -1335,6 +1335,14 @@
      "source": "practice"
     },
     {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
      "name": "Gin Sour",
      "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
      "method": "Shake",
@@ -1972,6 +1980,14 @@
      "source": "practice"
     },
     {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
      "name": "Gin Sour",
      "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
      "method": "Shake",
@@ -2606,6 +2622,14 @@
      "source": "practice"
     },
     {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
      "name": "Gin Sour",
      "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
      "method": "Shake",
@@ -3235,6 +3259,14 @@
      "source": "practice"
     },
     {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
      "name": "Gin Sour",
      "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
      "method": "Shake",
@@ -3416,6 +3448,638 @@
    "thai_availability": {
     "verified_listing": "https://bacchusglobal.co.th/sakurao-hamagou-japanese-craft-dry-gin/",
     "note": "Listed by Bacchus Global in Bangkok; retail price not verified."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Floral-herbal"
+  },
+  {
+   "id": "st-george-terroir",
+   "name": "St. George Terroir Gin",
+   "name_th": "เซนต์จอร์จ แตร์วาร์",
+   "abv": "45%",
+   "abv_note": "45%, 70 cl.",
+   "country": "United States",
+   "region": "Alameda, California",
+   "base_material": "Neutral spirit redistilled with Californian botanicals",
+   "style_family": "Contemporary (American, forest)",
+   "group": "Floral-herbal",
+   "style_key": "floral-herbal",
+   "what_makes_it_different": "It is built to taste of a Californian forest: Douglas fir, coastal sage and bay laurel, so it is resinous and green rather than citrus-led.",
+   "production": {
+    "method": "Distilled with Douglas fir, coastal sage, bay laurel and juniper in Alameda, California.",
+    "defining_step": "Douglas fir needles: the pine note comes from the tree, not from the juniper alone.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Douglas fir",
+     "Coastal sage",
+     "Bay laurel",
+     "Citrus"
+    ],
+    "published_as": "partial",
+    "note": "The producer names Douglas fir, coastal sage and bay laurel; the full bill is not published on the page checked.",
+    "source": "https://stgeorgespirits.com/spirits/terroir-gin"
+   },
+   "tasting": {
+    "nose": "Fir needles and sage, with juniper behind.",
+    "palate": "Resinous and green: fir, sage and bay, with a warm spice line.",
+    "finish": "Long, dry and forest-like.",
+    "overall": "A walk in a Californian forest: the most resinous gin on the shelf, and it makes a Martini that tastes of trees.",
+    "source": "https://stgeorgespirits.com/spirits/terroir-gin"
+   },
+   "bartender_use": {
+    "role": "The forest gin for Martinis and savoury drinks",
+    "classic_drinks": [
+     "Dry Martini",
+     "Gin & Tonic",
+     "Negroni"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Delicate floral drinks"
+    ],
+    "thai_bar_note": "In the Bootleggers Group range in Bangkok with Botanivore and Dry Rye."
+   },
+   "history": {
+    "founded_by": "St. George Spirits",
+    "year": "Launched in the 2010s",
+    "place": "Alameda, California",
+    "why": "The distillery wanted a gin that carried the Californian landscape, so it distilled the trees and shrubs of the coast range rather than the usual citrus and spice.",
+    "sources": [
+     "https://stgeorgespirits.com/spirits/terroir-gin"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://stgeorgespirits.com/spirits/terroir-gin",
+     "publisher": "St. George Spirits",
+     "supports": "45%, Douglas fir, coastal sage, bay laurel, forest character"
+    }
+   ],
+   "stills": "Pot still.",
+   "distillations": "Not published.",
+   "aroma_initial": "Fir needles.",
+   "aroma_mid": "Sage and bay.",
+   "aroma_late": "Juniper and warm spice.",
+   "texture_body": "Medium.",
+   "sweetness": "Low.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "finish_length": "Long.",
+   "intensity": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "expressions": [
+    {
+     "name": "Terroir",
+     "abv": "45%",
+     "age": "Unaged",
+     "production_difference": "Douglas fir, sage, bay",
+     "taste_difference": "Resinous, forest",
+     "when_to_use": "Martini, G&T",
+     "thai_availability": "In the Bootleggers range in Thailand"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "st-george-botanivore",
+     "shared": "Same house.",
+     "different": "Botanivore is green and herbal; Terroir is resinous fir and sage.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "glendalough-wild-botanical",
+     "shared": "Both are wild-plant gins.",
+     "different": "Glendalough is Irish forest herbs; Terroir is Californian fir and sage.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "the-botanist",
+     "shared": "Both are place-driven.",
+     "different": "The Botanist is coastal Islay; Terroir is Californian chaparral.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "45%.",
+     "Douglas fir named.",
+     "Alameda, California."
+    ],
+    "good_vs_mediocre": [
+     "Good: fir, sage, bay, long dry finish.",
+     "Mediocre: pine air freshener."
+    ],
+    "misconceptions": [
+     "'Pine means it tastes like cleaning product.' This is fresh fir, not pine oil.",
+     "'It is only for Martinis.' It carries a G&T.",
+     "'American gin is all citrus.' Not this one."
+    ],
+    "bar_value": "Earns a place as the forest gin: 5-6 drinks."
+   },
+   "thai_script": "เซนต์จอร์จ แตร์วาร์ ครับ 45% จินอเมริกันจากแคลิฟอร์เนีย ใส่ต้นเฟอร์ ดักกลาส เซจชายฝั่ง และใบกระวาน กลิ่นไม้สนกับสมุนไพรป่า ปลายแห้งยาว เหมาะมาร์ตินีครับ",
+   "phonetic": "St. George Terroir: saint-jorj ter-war",
+   "thai_avail": {
+    "verified_listing": "https://bootleggersgroup.com/products/gin",
+    "note": "In the Bootleggers Group gin range in Bangkok; retail price not verified."
+   },
+   "recipes": [
+    [
+     "Dry Martini",
+     "Fir and vermouth make a forest Martini.",
+     "Over-chilling."
+    ],
+    [
+     "Gin & Tonic",
+     "Resin and tonic.",
+     "A floral tonic."
+    ],
+    [
+     "Negroni",
+     "It holds against Campari.",
+     "A heavy vermouth."
+    ]
+   ],
+   "timeline": [
+    [
+     "2010s",
+     "St. George releases Terroir."
+    ],
+    [
+     "Today",
+     "Three gins in the range."
+    ],
+    [
+     "Today",
+     "Imported into Thailand by Bootleggers Group."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "fir",
+     "sage",
+     "bay"
+    ],
+    "spices": [],
+    "sweet_syrups": [],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "dry vermouth"
+    ],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Terroir",
+     "The idea that a spirit should taste of the place its plants grow.",
+     "stgeorge"
+    ]
+   ],
+   "food_ok": [
+    "grilled meat",
+    "mushrooms",
+    "hard cheese"
+   ],
+   "food_avoid": [
+    "cream",
+    "delicate fish"
+   ],
+   "distillation_detail": {
+    "stills": "Pot still.",
+    "distillations": "Not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit redistilled with Californian botanicals",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://stgeorgespirits.com/spirits/terroir-gin"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "45%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://stgeorgespirits.com/spirits/terroir-gin"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Fir needles.",
+    "aroma_mid": "Sage and bay.",
+    "aroma_late": "Juniper and warm spice.",
+    "texture_body": "Medium.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://stgeorgespirits.com/spirits/terroir-gin"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "why": "Fir and vermouth make a forest Martini.",
+     "beginner_mistake": "Over-chilling.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "Resin and tonic.",
+     "beginner_mistake": "A floral tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "why": "It holds against Campari.",
+     "beginner_mistake": "A heavy vermouth.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2010s",
+     "event": "St. George releases Terroir.",
+     "source": "https://stgeorgespirits.com/spirits/terroir-gin"
+    },
+    {
+     "year": "Today",
+     "event": "Three gins in the range.",
+     "source": "https://stgeorgespirits.com/spirits/terroir-gin"
+    },
+    {
+     "year": "Today",
+     "event": "Imported into Thailand by Bootleggers Group.",
+     "source": "https://stgeorgespirits.com/spirits/terroir-gin"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "fir",
+      "sage",
+      "bay"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "grilled meat",
+     "mushrooms",
+     "hard cheese"
+    ],
+    "avoid": [
+     "cream",
+     "delicate fish"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Terroir",
+     "meaning": "The idea that a spirit should taste of the place its plants grow.",
+     "source": "https://stgeorgespirits.com/spirits/terroir-gin"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 3,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Terroir",
+     "abv": "45%",
+     "age": "Unaged",
+     "production_difference": "Douglas fir, sage, bay",
+     "taste_difference": "Resinous, forest",
+     "when_to_use": "Martini, G&T",
+     "thai_availability": "In the Bootleggers range in Thailand"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "st-george-botanivore",
+     "shared": "Same house.",
+     "different": "Botanivore is green and herbal; Terroir is resinous fir and sage.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "glendalough-wild-botanical",
+     "shared": "Both are wild-plant gins.",
+     "different": "Glendalough is Irish forest herbs; Terroir is Californian fir and sage.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "the-botanist",
+     "shared": "Both are place-driven.",
+     "different": "The Botanist is coastal Islay; Terroir is Californian chaparral.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "45%.",
+     "Douglas fir named.",
+     "Alameda, California."
+    ],
+    "good_vs_mediocre": [
+     "Good: fir, sage, bay, long dry finish.",
+     "Mediocre: pine air freshener."
+    ],
+    "misconceptions": [
+     "'Pine means it tastes like cleaning product.' This is fresh fir, not pine oil.",
+     "'It is only for Martinis.' It carries a G&T.",
+     "'American gin is all citrus.' Not this one."
+    ],
+    "bar_value": "Earns a place as the forest gin: 5-6 drinks."
+   },
+   "guest_script": {
+    "thai": "เซนต์จอร์จ แตร์วาร์ ครับ 45% จินอเมริกันจากแคลิฟอร์เนีย ใส่ต้นเฟอร์ ดักกลาส เซจชายฝั่ง และใบกระวาน กลิ่นไม้สนกับสมุนไพรป่า ปลายแห้งยาว เหมาะมาร์ตินีครับ",
+    "phonetic": "St. George Terroir: saint-jorj ter-war",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://bootleggersgroup.com/products/gin",
+    "note": "In the Bootleggers Group gin range in Bangkok; retail price not verified."
    },
    "confidence": {
     "abv": "verified",
