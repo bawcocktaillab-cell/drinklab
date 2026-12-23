@@ -1,0 +1,1954 @@
+{
+ "brands": [
+  {
+   "id": "patron-silver",
+   "name": "Patrón Silver",
+   "name_th": "ปาตรอน ซิลเวอร์",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1238/patron-silver-tequila",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "patron-reposado",
+   "name": "Patrón Reposado",
+   "name_th": "ปาตรอน เรโปซาโด",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1240/patron-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "patron-anejo",
+   "name": "Patrón Añejo",
+   "name_th": "ปาตรอน อาเญโฆ",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "anejo",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1239/patron-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "don-julio-blanco",
+   "name": "Don Julio Blanco",
+   "name_th": "ดอน ฮูลิโอ บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1230/don-julio-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "don-julio-reposado",
+   "name": "Don Julio Reposado",
+   "name_th": "ดอน ฮูลิโอ เรโปซาโด",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado 8 เดือน",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1231/don-julio-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "herradura-blanco",
+   "name": "Herradura Blanco",
+   "name_th": "เอร์ราดูรา บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1246/herradura-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "herradura-reposado",
+   "name": "Herradura Reposado",
+   "name_th": "เอร์ราดูรา เรโปซาโด",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado 11 เดือน",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1247/herradura-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "herradura-anejo",
+   "name": "Herradura Añejo",
+   "name_th": "เอร์ราดูรา อาเญโฆ",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "anejo",
+   "style_family": "100% อากาเว · añejo 24-25 เดือน",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1248/herradura-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "casamigos-anejo",
+   "name": "Casamigos Añejo",
+   "name_th": "คาซามีโกส อาเญโฆ",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "anejo",
+   "style_family": "100% อากาเว · añejo 14 เดือน",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2908/casamigos-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "espolon-blanco",
+   "name": "Espolón Blanco",
+   "name_th": "เอสโปโลน บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1157/espolon-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "espolon-reposado",
+   "name": "Espolón Reposado",
+   "name_th": "เอสโปโลน เรโปซาโด",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1158/espolon-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cazadores-reposado",
+   "name": "Cazadores Reposado",
+   "name_th": "คาซาดอเรส เรโปซาโด",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1244/cazadores-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "olmeca-gold",
+   "name": "Olmeca Gold",
+   "name_th": "ออลเมก้า โกลด์",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "mixto · reposado 5-6 เดือน",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1237/olmeca-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "el-jimador-reposado",
+   "name": "El Jimador Reposado",
+   "name_th": "เอล ฮีมาดอร์ เรโปซาโด",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado 2 เดือน",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1234/el-jimador-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "maestro-dobel",
+   "name": "Maestro Dobel Diamante",
+   "name_th": "มาเอสโตร โดเบล",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "cristalino",
+   "style_family": "100% อากาเว · blanco ผสม reposado และ añejo (คristalino)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2807/maestro-dobel-diamante",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "avion-silver",
+   "name": "Avión Silver",
+   "name_th": "เอเวียน ซิลเวอร์",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1886/avion-silver",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "siete-leguas-plata",
+   "name": "Siete Leguas Blanco",
+   "name_th": "เซียเต เลกัวส์ ปลาตา",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1272/siete-leguas-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "tapatio-blanco",
+   "name": "Tapatío Blanco",
+   "name_th": "ตาปาติโอ บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1280/tapatio-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "clase-azul-plata",
+   "name": "Clase Azul Plata",
+   "name_th": "คลาเซ อาซุล ปลาตา",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2712/clase-azul-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "calle-23-blanco",
+   "name": "Calle 23 Blanco",
+   "name_th": "คาเย 23 บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2021/calle-23-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "chinaco-blanco",
+   "name": "Chinaco Blanco",
+   "name_th": "ชินาโก บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยันบนแหล่งที่ตรวจ · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยันบนแหล่งที่ตรวจ",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1226/chinaco-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "tres-generaciones-plata",
+   "name": "Tres Generaciones Plata",
+   "name_th": "เทรส เฮเนราเซียเนส ปลาตา",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1287/tres-generaciones-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cuervo-tradicional-reposado",
+   "name": "Jose Cuervo Tradicional Reposado",
+   "name_th": "คูเอร์โว ตราดิซิออนัล เรโปซาโด",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1214/cuervo-tradicional-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cuervo-especial-gold",
+   "name": "Jose Cuervo Especial Gold",
+   "name_th": "คูเอร์โว เอสเปเชียล โกลด์",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "mixto · reposado (mixto)",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1204/cuervo-especial-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cuervo-1800-blanco",
+   "name": "1800 Blanco",
+   "name_th": "1800 บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1632/1800-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cuervo-1800-reposado",
+   "name": "1800 Reposado",
+   "name_th": "1800 เรโปซาโด",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1633/1800-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cuervo-especial-silver",
+   "name": "Jose Cuervo Especial Silver",
+   "name_th": "คูเอร์โว เอสเปเชียล ซิลเวอร์",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "mixto · blanco (mixto)",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1205/cuervo-especial-silver",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "sauza-blanco",
+   "name": "Sauza Blanco",
+   "name_th": "เซาซา บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "mixto · blanco (mixto)",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1209/sauza-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "sauza-gold",
+   "name": "Sauza Gold",
+   "name_th": "เซาซา โกลด์",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "ไม่ยืนยัน · reposado (mixto)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1210/sauza-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "sierra-silver",
+   "name": "Sierra Silver",
+   "name_th": "เซียร์รา ซิลเวอร์",
+   "abv": "37.5%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "mixto · blanco (mixto)",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1211/sierra-silver",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "olmeca-altos-blanco",
+   "name": "Olmeca Altos Plata",
+   "name_th": "ออลเมก้า อัลโตส ปลาตา",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1236/olmeca-altos-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "el-jimador-blanco",
+   "name": "El Jimador Blanco",
+   "name_th": "เอล ฮีมาดอร์ บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1233/el-jimador-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "hornitos-plata",
+   "name": "Hornitos Plata",
+   "name_th": "ฮอร์นิโตส ปลาตา",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1235/hornitos-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "hornitos-reposado",
+   "name": "Hornitos Reposado",
+   "name_th": "ฮอร์นิโตส เรโปซาโด",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1236/hornitos-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cazadores-blanco",
+   "name": "Cazadores Blanco",
+   "name_th": "คาซาดอเรส บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1243/cazadores-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "casamigos-blanco",
+   "name": "Casamigos Blanco",
+   "name_th": "คาซามีโกส บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2907/casamigos-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "centenario-plata",
+   "name": "Gran Centenario Plata",
+   "name_th": "เซนเตนาริโอ ปลาตา",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1232/centenario-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "centenario-reposado",
+   "name": "Gran Centenario Reposado",
+   "name_th": "เซนเตนาริโอ เรโปซาโด",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1233/centenario-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "don-julio-anejo",
+   "name": "Don Julio Añejo",
+   "name_th": "ดอน ฮูลิโอ อาเญโฆ",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "anejo",
+   "style_family": "ไม่ยืนยัน · añejo (ขั้นต่ำ 12 เดือน)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1232/don-julio-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "don-julio-1942",
+   "name": "Don Julio 1942",
+   "name_th": "ดอน ฮูลิโอ 1942",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "extra-anejo",
+   "style_family": "ไม่ยืนยัน · extra añejo (ขั้นต่ำ 36 เดือน)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1234/don-julio-1942",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "don-julio-70",
+   "name": "Don Julio 70",
+   "name_th": "ดอน ฮูลิโอ 70",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "cristalino",
+   "style_family": "100% อากาเว · cristalino (añejo กรองใส)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1233/don-julio-70",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "casamigos-reposado",
+   "name": "Casamigos Reposado",
+   "name_th": "คาซามีโกส เรโปซาโด",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "ไม่ยืนยัน · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2909/casamigos-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "espolon-anejo",
+   "name": "Espolón Añejo",
+   "name_th": "เอสโปโลน อาเญโฆ",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "anejo",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1159/espolon-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "fortaleza-blanco",
+   "name": "Fortaleza Blanco",
+   "name_th": "ฟอร์ตาเลซา บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1262/fortaleza-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "g4-blanco",
+   "name": "G4 Blanco",
+   "name_th": "จีโฟร์ บลังโก",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยัน · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1263/g4-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "ocho-plata",
+   "name": "Ocho Plata",
+   "name_th": "โอโช ปลาตา",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1264/ocho-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "el-tesoro-plata",
+   "name": "El Tesoro Platinum",
+   "name_th": "เอล เทโซโร ปลาตา",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1265/el-tesoro-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "codigo-1530-plata",
+   "name": "Código 1530 Plata",
+   "name_th": "โคดิโก 1530 ปลาตา",
+   "abv": "39.9%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยัน · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2711/codigo-1530-plata",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "clase-azul-reposado",
+   "name": "Clase Azul Reposado",
+   "name_th": "คลาเซ อาซุล เรโปซาโด",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "100% อากาเว · reposado (ขั้นต่ำ 2 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2713/clase-azul-reposado",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "casa-dragones",
+   "name": "Casa Dragones Blanco",
+   "name_th": "คาซา ดราโกเนส",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2710/casa-dragones-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "tromba-blanco",
+   "name": "Tromba Blanco",
+   "name_th": "ทรอมบา บลังโก",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1266/tromba-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "milagro-silver",
+   "name": "Milagro Silver",
+   "name_th": "มิลากโร ซิลเวอร์",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยัน · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1267/milagro-silver",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cimarron-blanco",
+   "name": "Cimarrón Blanco",
+   "name_th": "ซิมาร์รอน บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1268/cimarron-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "arette-blanco",
+   "name": "Arette Blanco",
+   "name_th": "อาเรตเต บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1269/arette-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "corazon-blanco",
+   "name": "Corazón Blanco",
+   "name_th": "โคราซอน บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยัน · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1270/corazon-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "dulce-vida-blanco",
+   "name": "Dulce Vida Blanco",
+   "name_th": "ดุลเซ บีดา บลังโก",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยัน · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1271/dulce-vida-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "juarez-gold",
+   "name": "Juárez Gold",
+   "name_th": "ฮัวเรซ โกลด์",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "mixto · reposado (mixto, เติมสี)",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1212/juarez-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "pepe-lopez-gold",
+   "name": "Pepe López Gold",
+   "name_th": "เปเป โลเปซ โกลด์",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "mixto · reposado (mixto, เติมสี)",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1213/pepe-lopez-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "el-toro-gold",
+   "name": "El Toro Gold",
+   "name_th": "เอล โทโร โกลด์",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "mixto · reposado (mixto, เติมสี)",
+   "agave": "mixto",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1214/el-toro-gold",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "viuda-de-romero",
+   "name": "Viuda de Romero",
+   "name_th": "บีอูดา เด โรเมโร",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยัน · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1272/viuda-de-romero",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "centinela",
+   "name": "Centinela Blanco",
+   "name_th": "เซนติเนลา บลังโก",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "blanco",
+   "style_family": "ไม่ยืนยัน · blanco (ไม่บ่ม)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1273/centinela-blanco",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "patron-extra-anejo",
+   "name": "Patrón Extra Añejo",
+   "name_th": "ปาตรอน เอ็กซ์ตรา อาเญโฆ",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "extra-anejo",
+   "style_family": "ไม่ยืนยัน · extra añejo (ขั้นต่ำ 36 เดือน)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1235/patron-extra-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cuervo-1800-cristalino",
+   "name": "1800 Cristalino",
+   "name_th": "1800 คริสตาลิโน",
+   "abv": "35%",
+   "country": "เม็กซิโก",
+   "style_key": "cristalino",
+   "style_family": "ไม่ยืนยัน · cristalino (añejo กรองใส)",
+   "agave": "ไม่ยืนยัน",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2908/1800-cristalino",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "hornitos-anejo",
+   "name": "Hornitos Añejo",
+   "name_th": "ฮอร์นิโตส อาเญโฆ",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "anejo",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1237/hornitos-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "siete-leguas-anejo",
+   "name": "Siete Leguas Añejo",
+   "name_th": "ซิเอเต เลกัวส อาเญโฆ",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "anejo",
+   "style_family": "100% อากาเว · añejo (ขั้นต่ำ 12 เดือน)",
+   "agave": "100% อากาเว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และอายุ",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 1,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1238/siete-leguas-anejo",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  }
+ ]
+}
