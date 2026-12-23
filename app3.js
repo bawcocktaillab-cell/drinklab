@@ -481,6 +481,16 @@ async function boot() {
       syncCounts();
     } catch (e) { }
     try {
+      const tn = await ensureJSON('data/meta/rum-thainames.json');
+      Object.keys(tn.names || {}).forEach(id => {
+        const th = tn.names[id];
+        if (!th) return;
+        S.th.fields['b.' + id + '.name_th'] = th;
+        const sm = (S.en.brands || []).find(x => x.id === id);
+        if (sm) sm.name_th = th;
+      });
+    } catch (e) { }
+    try {
       const im = await ensureJSON('data/img-thai.json');
       Object.keys(im).forEach(id => {
         IMGX[id] = im[id];
