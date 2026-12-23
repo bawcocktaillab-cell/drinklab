@@ -166,6 +166,39 @@
    "cocktails": 17
   },
   {
+   "id": "vodka",
+   "name": "Vodka",
+   "name_th": "วอดก้า",
+   "axis_en": "Base material and distillation",
+   "axis_th": "วัตถุดิบและวิธีกลั่น",
+   "status": "ready",
+   "brands": 35,
+   "cocktails": 12,
+   "subgroups": [],
+   "groups": [
+    {
+     "id": "grain",
+     "name": "Grain vodka",
+     "name_th": "วอดก้าธัญพืช"
+    },
+    {
+     "id": "potato",
+     "name": "Potato vodka",
+     "name_th": "วอดก้ามันฝรั่ง"
+    },
+    {
+     "id": "grape",
+     "name": "Grape vodka",
+     "name_th": "วอดก้าองุ่น"
+    },
+    {
+     "id": "flavoured",
+     "name": "Flavoured vodka",
+     "name_th": "วอดก้าแต่งกลิ่น"
+    }
+   ]
+  },
+  {
    "id": "gin",
    "name": "Gin",
    "name_th": "จิน",
