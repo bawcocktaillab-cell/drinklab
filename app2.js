@@ -649,6 +649,23 @@ const SPEC_ROWS = [
   ['chill_filtration', 'chill filtration', 'Chill filtration'], ['colouring', 'การเติมสี', 'Colouring'],
   ['peat', 'พีท', 'Peat'], ['bottling_strength', 'ดีกรีบรรจุ', 'Bottling strength']
 ];
+/* Jump chips must never point at a section this bottle does not render:
+   each chip is emitted only when its section will actually be on the page. */
+function catJump(b) {
+  const j = (id, label) => `<button type="button" data-jump="s-${id}">${label}</button>`;
+  const out = [j('script', esc(u('brand.guest')))];
+  if (b.intensity_scores) out.push(j('intensity', esc(u('brand.intensity'))));
+  out.push(j('tasting', esc(u('brand.tasting'))));
+  if (b.production || b.distillation_detail || b.fermentation_and_cask || b.whisky_spec || b.specs) out.push(j('production', esc(u('brand.production'))));
+  if (b.history) out.push(j('history', esc(u('brand.history'))));
+  if ((b.category_comparison || []).length) out.push(j('rivals', esc(u('brand.rivals'))));
+  if ((b.all_expressions || []).length) out.push(j('expressions', esc(g2('ทุกฉลากของแบรนด์', 'All expressions'))));
+  if ((b.cocktails || []).length) out.push(j('cocktails', esc(g2('ค็อกเทลที่ใช้ขวดนี้', 'Cocktails with this bottle'))));
+  if ((b.must_know_recipes || []).length) out.push(j('recipes', esc(g2('สูตรที่ควรรู้', 'Recipes to know'))));
+  if ((b.label_glossary || []).length) out.push(j('glossary', esc(g2('คำบนฉลาก', 'Label words'))));
+  if (b.selection_guide) out.push(j('selection', esc(u('brand.selection'))));
+  return out.join('');
+}
 function catBrandHero(slug, c, b) {
   const n = catName(b);
   const fam = catFam(c, b.family);
@@ -669,14 +686,7 @@ function catBrandHero(slug, c, b) {
     </div>
   </div>
   <div class="jump">
-    <button type="button" data-jump="s-script">${esc(u('brand.guest'))}</button>
-    <button type="button" data-jump="s-intensity">${esc(u('brand.intensity'))}</button>
-    <button type="button" data-jump="s-tasting">${esc(u('brand.tasting'))}</button>
-    <button type="button" data-jump="s-production">${esc(u('brand.production'))}</button>
-    <button type="button" data-jump="s-history">${esc(u('brand.history'))}</button>
-    <button type="button" data-jump="s-rivals">${esc(u('brand.rivals'))}</button>
-    <button type="button" data-jump="s-cocktails">${esc(g2('ค็อกเทลที่ใช้ขวดนี้', 'Cocktails with this bottle'))}</button>
-    <button type="button" data-jump="s-selection">${esc(u('brand.selection'))}</button>
+    ${catJump(b)}
   </div>`;
 }
 function catSpec(b) {
