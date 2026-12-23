@@ -265,6 +265,39 @@
    ]
   },
   {
+   "id": "cognac",
+   "name": "Cognac",
+   "name_th": "คอนญัก",
+   "axis_en": "Grade, age and the BNIC minimums",
+   "axis_th": "เกรด อายุ และเกณฑ์ขั้นต่ำของ BNIC",
+   "status": "ready",
+   "brands": 25,
+   "cocktails": 6,
+   "subgroups": [],
+   "groups": [
+    {
+     "id": "vs",
+     "name": "VS",
+     "name_th": "วีเอส (อายุขั้นต่ำ 2 ปี)"
+    },
+    {
+     "id": "vsop",
+     "name": "VSOP",
+     "name_th": "วีเอสโอพี (อายุขั้นต่ำ 4 ปี)"
+    },
+    {
+     "id": "xo",
+     "name": "XO",
+     "name_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)"
+    },
+    {
+     "id": "other",
+     "name": "Producer-defined",
+     "name_th": "ชั้นที่ผู้ผลิตกำหนดเอง"
+    }
+   ]
+  },
+  {
    "id": "gin",
    "name": "Gin",
    "name_th": "จิน",
