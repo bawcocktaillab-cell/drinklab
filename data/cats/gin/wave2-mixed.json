@@ -1,0 +1,2811 @@
+{
+ "en": [
+  {
+   "id": "sipsmith-sloe-gin",
+   "name": "Sipsmith Sloe Gin",
+   "name_th": "ซิปสมิธ สโล จิน",
+   "abv": "29%",
+   "abv_note": "29% on trade listings.",
+   "country": "United Kingdom",
+   "region": "Chiswick, London",
+   "base_material": "Sipsmith London Dry steeped with sloe berries and sugar",
+   "style_family": "Sloe Gin",
+   "what_makes_it_different": "A sloe liqueur on a 41.6% London Dry base, steeped for months rather than weeks, so the berry and the gin both survive.",
+   "production": {
+    "method": "Sloe berries steeped in Sipsmith London Dry with sugar, then filtered; no distillation at this stage.",
+    "ageing": "Unaged",
+    "defining_step": "A high-strength gin base and a long steep: most sloe gins use cheaper spirit and a short maceration."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper (base gin)",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Liquorice",
+     "Cassia",
+     "Cinnamon",
+     "Almond",
+     "Lemon peel",
+     "Orange peel",
+     "Sloe berries (steeped)",
+     "Sugar"
+    ],
+    "count": 12,
+    "leading": [
+     "Juniper (base gin)",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The base gin's ten botanicals are published; the sloe and sugar ratios are not.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Sloe berry and marzipan, with orange peel and a clear juniper line behind.",
+    "palate": "Tart berry, almond and soft gin, thick and rounded, less sweet than most.",
+    "finish": "Medium, fruity, gently bitter from the stones.",
+    "overall": "A proper sloe gin with the gin still audible: berry first, sugar second.",
+    "heat": "Low to moderate at 29%.",
+    "botanical_intensity": "Sloe Gin at 29%, medium, syrupy.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The winter liqueur and the base of a Sloe Gin Fizz.",
+    "classic_drinks": [
+     "Sloe Gin Fizz",
+     "Sloe Gin & Tonic",
+     "Bramble",
+     "Sloe Gin Sour"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Dry Martinis",
+     "Guests avoiding sugar"
+    ],
+    "thai_bar_note": "Rarely stocked; seasonal import."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cinnamon",
+      "cassia",
+      "liquorice"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "raw fish",
+     "light salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Sipsmith",
+    "year": "2013",
+    "place": "Chiswick, London",
+    "why": "Sipsmith made its sloe gin on its own London Dry rather than buying in spirit, which is why it tastes of gin as well as of berries; the berries are steeped for several months before filtering.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "The base gin is pot-distilled in Chiswick; the sloe is a maceration.",
+    "distillations": "Base gin single pot distillation; no further distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "London Dry gin, sloe berries, sugar.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "29%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Sloe and almond.",
+    "aroma_mid": "Orange peel and marzipan.",
+    "aroma_late": "Juniper and a bitter stone note.",
+    "texture_body": "Medium, syrupy.",
+    "sweetness": "High.",
+    "acidity": "Medium.",
+    "bitterness": "Low to medium.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "plymouth-sloe-gin",
+     "shared": "Both are traditional sloe gins on a real gin base.",
+     "different": "Sipsmith is tarter and more berry-forward; Plymouth is softer and orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "haymans-sloe-gin",
+     "shared": "Both are English sloe gins.",
+     "different": "Sipsmith is 29% and tarter; Hayman's is 26% and sweeter.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "sipsmith-london-dry",
+     "shared": "Same base spirit.",
+     "different": "The sloe version is a 29% liqueur; the gin is 41.6% and dry.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Sloe Gin Fizz",
+     "ratio": "50 ml sloe gin, 20 ml lemon, soda",
+     "method": "Shake",
+     "why": "The classic use.",
+     "beginner_mistake": "Too little lemon.",
+     "source": "practice"
+    },
+    {
+     "name": "Sloe Gin & Tonic",
+     "ratio": "40 ml sloe, 150 ml tonic, orange peel",
+     "method": "Build",
+     "why": "Bitter tonic cuts the sugar.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Bramble",
+     "ratio": "50 ml sloe, 20 ml lemon, 10 ml syrup, mûre",
+     "method": "Shake",
+     "why": "Works as the base.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "game",
+     "blue cheese",
+     "dark chocolate",
+     "plum dessert"
+    ],
+    "avoid": [
+     "raw fish",
+     "light salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Sloe",
+     "meaning": "The fruit of the blackthorn, a small bitter plum.",
+     "source": null
+    },
+    {
+     "term": "25% minimum",
+     "meaning": "The EU and UK floor for calling a drink sloe gin.",
+     "source": null
+    },
+    {
+     "term": "Steeping",
+     "meaning": "Soaking the fruit in spirit; time is what pulls the colour and the almond note out of the stones.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 4,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Sipsmith Sloe Gin",
+     "abv": "29%",
+     "age": "Unaged",
+     "production_difference": "Sloe maceration",
+     "taste_difference": "Berry, tart",
+     "when_to_use": "Fizz, winter serves",
+     "thai_availability": "Rare"
+    },
+    {
+     "name": "Sipsmith London Dry",
+     "abv": "41.6%",
+     "age": "Unaged",
+     "production_difference": "Ten botanicals",
+     "taste_difference": "Dry, citrus",
+     "when_to_use": "House pour",
+     "thai_availability": "Available"
+    },
+    {
+     "name": "Sipsmith Damson Vodka",
+     "abv": "28%",
+     "age": "Unaged",
+     "production_difference": "Damson infusion",
+     "taste_difference": "Tart plum",
+     "when_to_use": "Winter serves",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml sloe, 150 ml tonic: it is a liqueur.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "Not for a Martini; 20 ml beside a dry gin at most.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "20 ml sloe, 30 ml gin, 30 ml Campari: it sweetens the drink.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml sloe, 25 ml lemon, soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Skip the cordial; it is sweet and tart already.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Do not use: violette and berry clash.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml sloe as the sweetener instead of maraschino.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "30 ml sloe, 20 ml lemon, sparkling.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "30 ml sloe as the base with 15 ml triple sec.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml sloe, 15 ml lemon, egg white: it makes the Clover Club.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Not suitable: too sweet for the rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2013",
+     "event": "Sipsmith releases its sloe gin.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made each autumn from the new berry crop on the Sipsmith London Dry base.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ซิปสมิธ สโล จิน เป็นลิเคียวร์ครับ 29% ดองผลสโลในจินซิปสมิธ กลิ่นเบอร์รีและอัลมอนด์ มีจินเนอร์ตามมา เปรี้ยวหวาน เหมาะทำสโลจินฟิซครับ",
+    "phonetic": "Sipsmith Sloe: sip-samith sloo",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "29% on the label.",
+     "Deep red colour and a berry nose with a gin edge.",
+     "Batch date: drink within a couple of years."
+    ],
+    "good_vs_mediocre": [
+     "Good: tart berry, almond and a juniper line.",
+     "Mediocre: syrup with no fruit acid."
+    ],
+    "misconceptions": [
+     "'Sloe gin is a gin.' It is a liqueur.",
+     "'Sweeter is better.' The tartness is the point.",
+     "'It is only for Christmas.' A Fizz works all year."
+    ],
+    "bar_value": "The sloe gin for a bar that wants the gin to still show."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/gin/sipsmith/sipsmith-sloe-gin/",
+    "note": "29% on trade listings and the Gin Guild.",
+    "style_confidence": "verified_trade"
+   },
+   "gin_style_group": "Sloe Gin",
+   "style_key": "sloe"
+  },
+  {
+   "id": "haymans-royal-dock-navy-strength",
+   "name": "Hayman's Royal Dock Navy Strength Gin",
+   "name_th": "เฮย์แมนส์ รอยัลด็อก เนวีสเตร็งธ์ จิน",
+   "abv": "57%",
+   "abv_note": "57% on the Hayman's product page.",
+   "country": "United Kingdom",
+   "region": "Witham, Essex",
+   "base_material": "Neutral spirit pot-distilled with ten botanicals, bottled at navy strength",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "The Hayman's London Dry at 57%: same soft bill, much more alcohol, and it holds up in a Negroni where the 40% version fades.",
+   "production": {
+    "method": "Pot distillation of the ten-botanical bill, bottled at 57%.",
+    "ageing": "Unaged",
+    "defining_step": "Navy strength from a soft house bill: juniper shows more at 57% than at 40%."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemon peel",
+     "Orange peel",
+     "Angelica root",
+     "Orris root",
+     "Cassia",
+     "Cinnamon",
+     "Nutmeg",
+     "Liquorice"
+    ],
+    "count": 10,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lemon peel"
+    ],
+    "published_as": "partial",
+    "note": "Same ten botanicals as the London Dry; weights are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Juniper and citrus peel, warmer and bigger than the 40%, with cassia behind.",
+    "palate": "Full and hot: juniper, citrus oil, warm spice, a firm body.",
+    "finish": "Long, spicy, warm.",
+    "overall": "A soft gin at high strength: it keeps the house citrus character and gains the grip a stirred drink needs.",
+    "heat": "High: 57% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 57%, full, warm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The navy gin for a Negroni and a Pink Gin.",
+    "classic_drinks": [
+     "Negroni",
+     "Pink Gin",
+     "Dry Martini",
+     "Navy Grog"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Limited import."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cinnamon",
+      "cassia",
+      "nutmeg",
+      "liquorice"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream",
+     "fruit dessert"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Hayman's",
+    "year": "2013",
+    "place": "Witham, Essex",
+    "why": "The name Royal Dock refers to the navy docks where gin was shipped at strength; Hayman's built it on the family London Dry rather than a separate recipe.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still at the Essex distillery.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "57%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper and orange peel.",
+    "aroma_mid": "Cassia and nutmeg.",
+    "aroma_late": "Warm spice and citrus oil.",
+    "texture_body": "Full, warm.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "haymans-london-dry-gin",
+     "shared": "Same recipe.",
+     "different": "57% instead of 40%: bigger, hotter, more grip.",
+     "substitute": "No: same gin, different strength.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are 57% navy gins.",
+     "different": "Hayman's is citrus and spice; Plymouth Navy is softer and orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "sipsmith-vjop",
+     "shared": "Both are overproof.",
+     "different": "Hayman's is softer and spicier; V.J.O.P. is a juniper bomb at 57.7%.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Holds against Campari.",
+     "beginner_mistake": "Too much vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Pink Gin",
+     "ratio": "50 ml gin, 3 dashes bitters, 20 ml water",
+     "method": "Stir",
+     "why": "Navy tradition.",
+     "beginner_mistake": "Too many dashes.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 8 ml vermouth",
+     "method": "Stir",
+     "why": "Strength carries it.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "cured meat",
+     "hard cheese",
+     "smoked fish",
+     "olives"
+    ],
+    "avoid": [
+     "cream",
+     "fruit dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above, the strength at which spilled gin would still let gunpowder burn.",
+     "source": null
+    },
+    {
+     "term": "Royal Dock",
+     "meaning": "The naval dockyard name; a reference to the navy trade, not a place of production.",
+     "source": null
+    },
+    {
+     "term": "Pink Gin",
+     "meaning": "Gin, Angostura and iced water: a navy-strength drink.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Royal Dock Navy Strength",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Ten botanicals at 57%",
+     "taste_difference": "Bigger, spicy",
+     "when_to_use": "Negroni",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Hayman's London Dry",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Same bill at 40%",
+     "taste_difference": "Softer",
+     "when_to_use": "House pour",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Hayman's Old Tom",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Sweetened",
+     "taste_difference": "Soft, sweet",
+     "when_to_use": "Martinez",
+     "thai_availability": "Available"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 160 ml tonic: it is 57%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/8; strength carries it.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30, stirred longer.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin only, more soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is hot.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup, long shake.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette only.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Equal parts: it can carry Chartreuse.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, well chilled.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2013",
+     "event": "Royal Dock is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still the navy-strength bottling of the Hayman's house bill, sold alongside the 40% London Dry.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เฮย์แมนส์ รอยัลด็อก เป็นจินเนวีสเตร็งธ์ 57% ครับ สูตรเดียวกับลอนดอนดรายแต่แรงกว่า จินเนอร์และเครื่องเทศชัดขึ้น เหมาะทำเนโกรนิและพิงก์จินครับ",
+    "phonetic": "Hayman's Royal Dock: hey-man roi-al-dok",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "57% on the label.",
+     "Juniper and citrus bigger than the 40% bottle.",
+     "Essex address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper, citrus and warm spice with a long finish.",
+     "Mediocre: hot alcohol and a thin middle."
+    ],
+    "misconceptions": [
+     "'It is a different recipe.' It is the same bill at higher strength.",
+     "'Navy strength means harsh.' This one is soft for 57%.",
+     "'It is only for shots.' It makes a proper Negroni."
+    ],
+    "bar_value": "The navy gin for a bar that stirs Negronis by the dozen."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.haymansgin.com/product/royal-dock/",
+    "note": "57% on the Hayman's product page.",
+    "style_confidence": "verified_producer"
+   },
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "haymans-sloe-gin",
+   "name": "Hayman's Sloe Gin",
+   "name_th": "เฮย์แมนส์ สโล จิน",
+   "abv": "26%",
+   "abv_note": "26% on the Hayman's product page.",
+   "country": "United Kingdom",
+   "region": "Witham, Essex",
+   "base_material": "Hayman's London Dry steeped with sloe berries and sugar",
+   "style_family": "Sloe Gin",
+   "what_makes_it_different": "A sloe gin that leans sweet and round rather than tart: the berry is steeped in the family London Dry and the sugar is not held back.",
+   "production": {
+    "method": "Sloe berries steeped in Hayman's London Dry with sugar, then filtered.",
+    "ageing": "Unaged",
+    "defining_step": "A rounder, sweeter sloe than the Cornish and London craft versions, on a soft gin base."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper (base gin)",
+     "Coriander",
+     "Lemon peel",
+     "Orange peel",
+     "Angelica",
+     "Orris",
+     "Cassia",
+     "Cinnamon",
+     "Nutmeg",
+     "Liquorice",
+     "Sloe berries (steeped)",
+     "Sugar"
+    ],
+    "count": 12,
+    "leading": [
+     "Juniper (base gin)",
+     "Coriander",
+     "Lemon peel"
+    ],
+    "published_as": "partial",
+    "note": "The base gin's ten botanicals are published; the sloe and sugar ratios are not.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Sloe berry and almond, softer and sweeter than most, with orange peel behind.",
+    "palate": "Sweet berry and marzipan, round and full, with a light gin edge.",
+    "finish": "Medium, sweet, gently bitter.",
+    "overall": "The sweetest of the sloe gins here: round and generous, best with something bitter beside it.",
+    "heat": "Low to moderate at 26%.",
+    "botanical_intensity": "Sloe Gin at 26%, full, syrupy.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The winter liqueur for a Fizz and a G&T.",
+    "classic_drinks": [
+     "Sloe Gin Fizz",
+     "Sloe Gin & Tonic",
+     "Bramble",
+     "Sloe Gin Sour"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Dry drinks",
+     "Guests avoiding sugar"
+    ],
+    "thai_bar_note": "Rarely stocked; seasonal import."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cinnamon",
+      "cassia",
+      "nutmeg",
+      "liquorice"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "raw fish",
+     "light salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Hayman's",
+    "year": "2000s",
+    "place": "Witham, Essex",
+    "why": "Hayman's built its sloe on the family London Dry, and keeps the recipe on the sweet side, closer to the 19th-century country style than the tarter modern craft versions.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Base gin pot-distilled in Essex; the sloe is a maceration.",
+    "distillations": "Base gin single pot distillation; no further distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "London Dry gin, sloe berries, sugar.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "26%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Sloe and almond.",
+    "aroma_mid": "Orange peel and sugar.",
+    "aroma_late": "Soft berry and a light bitterness.",
+    "texture_body": "Full, syrupy.",
+    "sweetness": "High.",
+    "acidity": "Medium.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "plymouth-sloe-gin",
+     "shared": "Both are traditional sloe gins.",
+     "different": "Hayman's is sweeter and rounder; Plymouth is softer and more orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "sipsmith-sloe-gin",
+     "shared": "Both are English sloe gins on a real gin base.",
+     "different": "Hayman's is sweeter at 26%; Sipsmith is tarter at 29%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "haymans-london-dry-gin",
+     "shared": "Same base spirit.",
+     "different": "The sloe is a sweet liqueur; the gin is dry at 40%.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Sloe Gin Fizz",
+     "ratio": "50 ml sloe, 25 ml lemon, soda",
+     "method": "Shake",
+     "why": "The extra lemon balances the sugar.",
+     "beginner_mistake": "Too little lemon.",
+     "source": "practice"
+    },
+    {
+     "name": "Sloe Gin & Tonic",
+     "ratio": "40 ml sloe, 150 ml tonic",
+     "method": "Build",
+     "why": "Bitter tonic cuts it.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Bramble",
+     "ratio": "50 ml sloe, 20 ml lemon, 5 ml syrup, mûre",
+     "method": "Shake",
+     "why": "Less syrup: it is already sweet.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "game",
+     "blue cheese",
+     "plum dessert",
+     "dark chocolate"
+    ],
+    "avoid": [
+     "raw fish",
+     "light salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Sloe",
+     "meaning": "The blackthorn fruit; bitter until sugar and spirit soften it.",
+     "source": null
+    },
+    {
+     "term": "26%",
+     "meaning": "Above the 25% legal floor for sloe gin.",
+     "source": null
+    },
+    {
+     "term": "Marzipan",
+     "meaning": "The almond note that comes from the sloe stones.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 5,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Hayman's Sloe Gin",
+     "abv": "26%",
+     "age": "Unaged",
+     "production_difference": "Sloe maceration",
+     "taste_difference": "Sweet berry",
+     "when_to_use": "Fizz",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Hayman's London Dry",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Ten botanicals",
+     "taste_difference": "Soft citrus",
+     "when_to_use": "House pour",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Hayman's Old Tom",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Sweetened",
+     "taste_difference": "Soft, sweet",
+     "when_to_use": "Martinez",
+     "thai_availability": "Available"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml sloe, 150 ml tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "Not for a Martini; too sweet.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "20 ml sloe with 30/30 gin and Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml sloe, 25 ml lemon, soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Skip the cordial.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Do not use: violette clashes.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml sloe instead of maraschino.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "30 ml sloe, 20 ml lemon, sparkling.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "30 ml sloe as the base.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml sloe, 15 ml lemon, egg white.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Not suitable.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2000s",
+     "event": "Hayman's adds a sloe gin to the range.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made each autumn and sold as the sweeter end of the family range.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เฮย์แมนส์ สโล จิน เป็นลิเคียวร์ 26% ครับ หวานและกลมกว่าสโลจินทั่วไป กลิ่นเบอร์รีและอัลมอนด์ เหมาะทำฟิซกับโทนิกขม ๆ ครับ",
+    "phonetic": "Hayman's Sloe: hey-man sloo",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "26% on the label.",
+     "Sweet berry nose with almond.",
+     "Drink within two years of the batch date."
+    ],
+    "good_vs_mediocre": [
+     "Good: round berry, almond and a light gin edge.",
+     "Mediocre: syrup with no fruit."
+    ],
+    "misconceptions": [
+     "'Sloe gin is a gin.' It is a liqueur.",
+     "'26% is weak.' It is a liqueur strength by design.",
+     "'It is only for winter.' A Fizz works all year."
+    ],
+    "bar_value": "The sweeter sloe for guests who find the tart ones sour."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.haymansgin.com/product/sloe-gin/",
+    "note": "26% on the Hayman's product page; not 25%.",
+    "style_confidence": "verified_producer"
+   },
+   "gin_style_group": "Sloe Gin",
+   "style_key": "sloe"
+  },
+  {
+   "id": "four-pillars-navy-strength",
+   "name": "Four Pillars Navy Strength Gin",
+   "name_th": "โฟร์ พิลลาร์ส เนวีสเตร็งธ์ จิน",
+   "abv": "58.8%",
+   "abv_note": "58.8% on trade listings.",
+   "country": "Australia",
+   "region": "Healesville, Victoria",
+   "base_material": "Neutral spirit pot-distilled with finger lime and the Rare Dry bill",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "Rare Dry pushed to 58.8% with finger lime added: the citrus survives the alcohol, which is unusual at this strength.",
+   "production": {
+    "method": "Pot distillation at Healesville, bottled at 58.8%.",
+    "ageing": "Unaged",
+    "defining_step": "Finger lime at navy strength: the citrus pearls survive where most citrus disappears."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Cardamom",
+     "Cinnamon",
+     "Lavender",
+     "Whole orange",
+     "Lemon myrtle",
+     "Tasmanian pepperberry",
+     "Finger lime"
+    ],
+    "count": 10,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names finger lime as the navy-strength addition; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Finger lime and orange first, then juniper and pepperberry, hot and bright.",
+    "palate": "Big and citrus-forward: lime pearls, juniper, pepperberry heat.",
+    "finish": "Long, hot, citrus.",
+    "overall": "A navy gin that keeps its citrus: bright, hot and good in a Gimlet.",
+    "heat": "High: 58.8% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 58.8%, full, hot.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The navy gin for a Gimlet and a Negroni.",
+    "classic_drinks": [
+     "Gimlet",
+     "Negroni",
+     "Gin & Tonic",
+     "Pink Gin"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Limited import."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange",
+      "lime"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "cinnamon",
+      "pepper"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "delicate fish"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Four Pillars",
+    "year": "2015",
+    "place": "Healesville, Victoria",
+    "why": "Four Pillars made its navy strength for the Australian bartender market, adding finger lime because the native citrus holds its aroma at high proof where ordinary lemon peel does not.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Copper pot stills at Healesville.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "58.8%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Finger lime and orange.",
+    "aroma_mid": "Juniper and pepperberry.",
+    "aroma_late": "Hot citrus and spice.",
+    "texture_body": "Full, hot.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "four-pillars-rare-dry-gin",
+     "shared": "Same house bill.",
+     "different": "58.8% with finger lime instead of 41.8% without.",
+     "substitute": "No: same gin, different strength.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy gins.",
+     "different": "Four Pillars is citrus-bright; Plymouth Navy is soft and orange-led.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "sipsmith-vjop",
+     "shared": "Both are overproof.",
+     "different": "Four Pillars is citrus; V.J.O.P. is juniper.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Finger lime and cordial.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Holds against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "40/160",
+     "method": "Build",
+     "why": "Dilute it.",
+     "beginner_mistake": "Too much gin.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "grilled seafood",
+     "lamb",
+     "hard cheese",
+     "citrus salad"
+    ],
+    "avoid": [
+     "cream dessert",
+     "delicate fish"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Finger lime",
+     "meaning": "An Australian citrus whose vesicles burst with juice; the aroma survives high proof.",
+     "source": null
+    },
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above.",
+     "source": null
+    },
+    {
+     "term": "58.8%",
+     "meaning": "The producer's chosen strength, above the navy floor.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Navy Strength Gin",
+     "abv": "58.8%",
+     "age": "Unaged",
+     "production_difference": "Finger lime, high strength",
+     "taste_difference": "Hot citrus",
+     "when_to_use": "Gimlet",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Rare Dry Gin",
+     "abv": "41.8%",
+     "age": "Unaged",
+     "production_difference": "Core bill",
+     "taste_difference": "Orange, myrtle",
+     "when_to_use": "House pour",
+     "thai_availability": "Available"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml, 160 ml tonic: it is 58.8%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/8; strength carries it.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30, stirred longer.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, more soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial: finger lime and lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette only.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Equal parts: it can carry Chartreuse.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, well chilled.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2015",
+     "event": "Navy Strength is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still a core Four Pillars bottling, sold alongside Rare Dry and the barrel-aged gins.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "โฟร์ พิลลาร์ส เนวีสเตร็งธ์ ดีกรี 58.8% ครับ ใส่มะนาวนิ้วมือออสเตรเลีย กลิ่นซิตรัสยังชัดแม้ดีกรีสูง เหมาะทำกิมเล็ตครับ",
+    "phonetic": "Four Pillars Navy: foo phin-laa nee-wii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "58.8% on the label.",
+     "Bright lime and orange on the nose.",
+     "Healesville address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: finger lime, juniper and pepperberry with a long hot finish.",
+     "Mediocre: raw alcohol and stewed citrus."
+    ],
+    "misconceptions": [
+     "'Navy strength gin is only for shots.' It makes a fine Gimlet.",
+     "'Finger lime is a gimmick.' It is the reason the citrus survives.",
+     "'It is Rare Dry at a higher proof.' Finger lime is added."
+    ],
+    "bar_value": "The overproof gin for a Gimlet that still tastes of citrus."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/gin/four-pillars-distillery/four-pillars-gin-navy-strength-whisky/",
+    "note": "58.8% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "caorunn-highland-strength",
+   "name": "Caorunn Highland Strength Gin",
+   "name_th": "คอรัน ไฮแลนด์สเตร็งธ์ จิน",
+   "abv": "54%",
+   "abv_note": "54% on the Caorunn site.",
+   "country": "United Kingdom",
+   "region": "Balmenach Distillery, Speyside",
+   "base_material": "Neutral spirit distilled through the copper berry chamber, bottled at 54%",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "The Caorunn bill at 54%: apple and heather get louder, and the gin finally has the weight for a stirred drink.",
+   "production": {
+    "method": "Distillation through the copper berry chamber at Balmenach, bottled at 54%.",
+    "ageing": "Unaged",
+    "defining_step": "Highland strength: the same Celtic botanicals, concentrated by the alcohol."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Orange peel",
+     "Lemon peel",
+     "Angelica",
+     "Rowan berry",
+     "Heather",
+     "Bog myrtle",
+     "Dandelion",
+     "Coul Blush apple"
+    ],
+    "count": 10,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Orange peel"
+    ],
+    "published_as": "partial",
+    "note": "The five Celtic botanicals and the citrus are published; weights are not.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Apple and heather, bigger than the 41.8%, with juniper and citrus behind.",
+    "palate": "Crisp and hot: apple, heather, juniper, a firm green body.",
+    "finish": "Long, green, warm.",
+    "overall": "The Caorunn character with real weight: apple and heather over a hot, dry body.",
+    "heat": "Present but clean at 54%.",
+    "botanical_intensity": "Navy Strength at 54%, full, crisp.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The high-strength Scottish gin for a Martini and a Negroni.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Negroni",
+     "Gin & Tonic",
+     "Pink Gin"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange",
+      "apple"
+     ],
+     "botanicals_herbs": [
+      "coriander",
+      "heather"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Inver House Distillers",
+    "year": "2015",
+    "place": "Balmenach, Speyside",
+    "why": "Caorunn added a high-strength bottling because bartenders wanted the apple-heather character to survive a stirred drink; it is the same bill, not a new recipe.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Copper berry chamber at Balmenach.",
+    "distillations": "Single distillation through the chamber.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Vapour infusion: the spirit passes through a botanical basket as vapour.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "54%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Green apple and heather.",
+    "aroma_mid": "Juniper and citrus.",
+    "aroma_late": "Bog myrtle, dry and warm.",
+    "texture_body": "Full, crisp.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "caorunn-gin",
+     "shared": "Same recipe.",
+     "different": "54% instead of 41.8%: bigger, hotter, more grip.",
+     "substitute": "No: same gin, different strength.",
+     "note": ""
+    },
+    {
+     "vs": "rockrose-navy-strength",
+     "shared": "Both are Scottish at 54-57%.",
+     "different": "Caorunn is green apple; Rock Rose is floral.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy-ish.",
+     "different": "Caorunn is crisp and green; Plymouth is soft and orange.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Apple and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Holds against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "40/160",
+     "method": "Build",
+     "why": "Dilute it.",
+     "beginner_mistake": "Too much gin.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "grilled fish",
+     "pork",
+     "hard cheese",
+     "apple salad"
+    ],
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Highland strength",
+     "meaning": "54%: above standard, below the 57% navy line.",
+     "source": null
+    },
+    {
+     "term": "Berry chamber",
+     "meaning": "The copper basket the vapour passes through.",
+     "source": null
+    },
+    {
+     "term": "Coul Blush",
+     "meaning": "The Scottish apple used as a botanical.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 3
+   },
+   "all_expressions": [
+    {
+     "name": "Highland Strength",
+     "abv": "54%",
+     "age": "Unaged",
+     "production_difference": "Same bill at 54%",
+     "taste_difference": "Bigger, hotter",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Caorunn Gin",
+     "abv": "41.8%",
+     "age": "Unaged",
+     "production_difference": "Five Celtic botanicals",
+     "taste_difference": "Green, crisp",
+     "when_to_use": "G&T",
+     "thai_availability": "Limited"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml, 160 ml tonic: it is 54%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10: apple and vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; it holds against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, more soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is dry.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette only.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: apple cuts it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, apple slice.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2015",
+     "event": "Highland Strength is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still the high-strength Caorunn, sold beside the 41.8% original.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "คอรัน ไฮแลนด์สเตร็งธ์ ดีกรี 54% ครับ สูตรเดียวกับคอรันแต่แรงกว่า กลิ่นแอปเปิลเขียวและเฮเทอร์ชัดขึ้น เหมาะทำมาร์ตินี่และเนโกรนิครับ",
+    "phonetic": "Caorunn Highland: kha-run hai-laen",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "54% on the label.",
+     "Apple and heather, louder than the 41.8%.",
+     "Balmenach on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: apple, heather and juniper with a long warm finish.",
+     "Mediocre: hot and thin."
+    ],
+    "misconceptions": [
+     "'54% is navy strength.' Navy starts at 57%.",
+     "'It is a different recipe.' Same bill.",
+     "'High strength means harsh.' It is crisp, not rough."
+    ],
+    "bar_value": "The high-strength Scottish gin for a Martini with grip."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.caorunngin.com/our-gins/16-highland-strength",
+    "note": "54% on the Caorunn page, not 54.2%.",
+    "style_confidence": "verified_producer"
+   },
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  },
+  {
+   "id": "rockrose-navy-strength",
+   "name": "Rock Rose Navy Strength Gin",
+   "name_th": "ร็อคโรส เนวีสเตร็งธ์ จิน",
+   "abv": "57%",
+   "abv_note": "57% on the Dunnet Bay shop page.",
+   "country": "United Kingdom",
+   "region": "Dunnet Bay, Caithness",
+   "base_material": "Neutral spirit pot-distilled with the Rock Rose bill, bottled at 57%",
+   "style_family": "Navy Strength",
+   "what_makes_it_different": "The Rock Rose bill at 57%: rose root and cardamom get louder and the berry tartness tightens.",
+   "production": {
+    "method": "Small copper pot distillation at Dunnet Bay, bottled at 57%.",
+    "ageing": "Unaged",
+    "defining_step": "Navy strength on a floral bill: unusual, since most navy gins are juniper-forward."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica root",
+     "Cardamom",
+     "Rose root",
+     "Sea buckthorn",
+     "Rowan berries",
+     "Bilberry",
+     "Verbena"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica root"
+    ],
+    "published_as": "partial",
+    "note": "The local botanicals are named by the producer; weights are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Rose root and cardamom, bigger and warmer, with juniper and berry behind.",
+    "palate": "Full and floral: rose, cardamom, juniper, tart berry, hot.",
+    "finish": "Long, floral, warm.",
+    "overall": "A floral navy gin: it keeps the rose and the berry and gains the weight for stirred drinks.",
+    "heat": "High: 57% reads hot, so dilute it in the glass.",
+    "botanical_intensity": "Navy Strength at 57%, full, soft.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The floral navy gin for a Martini and a Pink Gin.",
+    "classic_drinks": [
+     "Pink Gin",
+     "Dry Martini",
+     "Negroni",
+     "Gin & Tonic"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Neat sipping without water"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Dunnet Bay Distillers",
+    "year": "2016",
+    "place": "Dunnet Bay, Caithness",
+    "why": "Dunnet Bay added a navy strength for bartenders who wanted the rose-root character to survive dilution; it is the same bill as the 41.5%, not a separate recipe.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "'Elizabeth', the copper pot still.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "57%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Rose root and cardamom.",
+    "aroma_mid": "Juniper and sea buckthorn.",
+    "aroma_late": "Warm floral finish.",
+    "texture_body": "Full, soft.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "rockrose-gin",
+     "shared": "Same recipe.",
+     "different": "57% instead of 41.5%: bigger, hotter, more grip.",
+     "substitute": "No: same gin, different strength.",
+     "note": ""
+    },
+    {
+     "vs": "caorunn-highland-strength",
+     "shared": "Both are Scottish at 54-57%.",
+     "different": "Rock Rose is floral; Caorunn is green apple.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are navy.",
+     "different": "Rock Rose is floral; Plymouth is soft and orange.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Pink Gin",
+     "ratio": "50/3 dashes/20 water",
+     "method": "Stir",
+     "why": "Rose and bitters.",
+     "beginner_mistake": "Too many dashes.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Floral and dry.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Holds against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "smoked salmon",
+     "soft cheese",
+     "berry dessert",
+     "white fish"
+    ],
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Navy strength",
+     "meaning": "57% and above.",
+     "source": null
+    },
+    {
+     "term": "Rose root",
+     "meaning": "Rhodiola rosea, a northern plant with a floral, slightly bitter root.",
+     "source": null
+    },
+    {
+     "term": "Sea buckthorn",
+     "meaning": "A tart coastal berry.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 4,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 4
+   },
+   "all_expressions": [
+    {
+     "name": "Navy Strength Rock Rose",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Same bill at 57%",
+     "taste_difference": "Bigger, floral",
+     "when_to_use": "Pink Gin",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Rock Rose Gin",
+     "abv": "41.5%",
+     "age": "Unaged",
+     "production_difference": "Core recipe",
+     "taste_difference": "Rose, cardamom",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml, 160 ml tonic: it is 57%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10: rose and vermouth work.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; the floral note rounds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, more soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is hot.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; floral on floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse, no violette.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2016",
+     "event": "Navy Strength Rock Rose is released.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still the navy-strength Rock Rose, sold beside the 41.5% core gin.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ร็อคโรส เนวีสเตร็งธ์ ดีกรี 57% ครับ สูตรเดียวกับร็อคโรสแต่แรงกว่า กลิ่นรากกุหลาบและกระวานชัดขึ้น เหมาะทำพิงก์จินและมาร์ตินี่ครับ",
+    "phonetic": "Rock Rose Navy: rok roos nee-wii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "57% on the label.",
+     "Rose and cardamom, louder than the 41.5%.",
+     "Dunnet Bay on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: rose, cardamom and berry with a long warm finish.",
+     "Mediocre: perfumed and hot."
+    ],
+    "misconceptions": [
+     "'Navy gins are all juniper.' This one is floral.",
+     "'It is a different recipe.' Same bill.",
+     "'57% is too strong for a G&T.' Use less gin."
+    ],
+    "bar_value": "The floral navy gin for a Pink Gin with a difference."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://dunnetbaydistillers.co.uk/shop/navy-strength-rock-rose-gin/",
+    "note": "57% on the Dunnet Bay shop page.",
+    "style_confidence": "verified_producer"
+   },
+   "gin_style_group": "Navy Strength",
+   "style_key": "navy"
+  }
+ ],
+ "th": {}
+}
