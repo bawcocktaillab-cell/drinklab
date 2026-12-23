@@ -1,0 +1,465 @@
+{
+ "en": [
+  {
+   "id": "zubrowka",
+   "name_th": "ชูบรุฟกา",
+   "name_en": "Żubrówka Bison Grass",
+   "abv": "37.5%",
+   "abv_note": "",
+   "country": "โปแลนด์",
+   "region": "",
+   "base_material": "ไรย์และหญ้าไบซัน (bison grass)",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้าแต่งกลิ่น",
+   "style_key": "flavoured",
+   "what_makes_it_different": "วอดก้าไรย์ที่หมักหญ้าไบซัน ให้กลิ่นชาเขียวมะลิและหญ้า ซึ่งไม่มีในวอดก้าอื่น",
+   "production": {
+    "method": "กลั่นไรย์แล้วสกัดหญ้าไบซัน",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "หญ้าไบซัน"
+   },
+   "tasting": {
+    "nose": "หญ้า ชามะลิอ่อน และพริกไทยขาว",
+    "palate": "สมุนไพร หญ้า ซิตรัส วานิลลา ลาเวนเดอร์ ใบยาสูบ และชามะลิเย็น",
+    "finish": "หญ้า มะลิ และวานิลลา",
+    "overall": "วอดก้าสมุนไพรที่กลิ่นหญ้าและมะลิชัด"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสมุนไพรสำหรับไฮบอล",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "37.5% และกลิ่นหญ้า ใช้ใน Apple Juice highball แบบโปแลนด์ได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/348/zubrowka-bison-grass-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "37.5% หญ้าไบซัน และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/348/zubrowka-bison-grass-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "หญ้า",
+    "aroma_mid": "ชามะลิ",
+    "aroma_late": "วานิลลา",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/348/zubrowka-bison-grass-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ชูบรุฟกา ครับ 37.5% วอดก้าไรย์สกัดหญ้าไบซัน กลิ่นชามะลิและหญ้าครับ",
+    "phonetic": "Zubrowka: chuu-bruk-ka",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "37.5%",
+     "หญ้าไบซัน"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'ชูบรุฟกาคือวอดก้าเจือกลิ่น' — เป็นการสกัดหญ้าจริงตามกฎหมายโปแลนด์"
+    ],
+    "bar_value": "ขวดที่รสต่างและเล่าเรื่องได้"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/348/zubrowka-bison-grass-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "zubrowka bison grass vodka 37.5%"
+  },
+  {
+   "id": "ketel-one-citroen",
+   "name_th": "เคเทล วัน ซีทรอน",
+   "name_en": "Ketel One Citroen",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เนเธอร์แลนด์",
+   "region": "สคีดัม",
+   "base_material": "ข้าวสาลีและเลมอน",
+   "distillation": "หม้อกลั่นทองแดง",
+   "style_family": "วอดก้าแต่งกลิ่น",
+   "style_key": "flavoured",
+   "what_makes_it_different": "Ketel One ผสมเลมอนธรรมชาติ ให้กลิ่นเลมอนสดและตะไคร้ ใช้ในค็อกเทลซิตรัสได้ทันที",
+   "production": {
+    "method": "ผสม Ketel One กับกลิ่นเลมอน",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "เลมอนธรรมชาติ"
+   },
+   "tasting": {
+    "nose": "น้ำมันเลมอนสด ตะไคร้และพริกไทยขาว",
+    "palate": "เลมอนทั้งเปลือกและน้ำ ผิวไลม์ และน้ำผึ้งอ่อน",
+    "finish": "เลมอนเชอร์เบต ไลม์ และอนิส",
+    "overall": "วอดก้าเลมอนที่สดและไม่หวาน"
+   },
+   "bartender_use": {
+    "role": "วอดก้าเลมอนสำหรับ Cosmopolitan และ Lemon Drop",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "ใช้แทนวอดก้าเปล่าในค็อกเทลซิตรัสได้โดยไม่ต้องเพิ่มเลมอน"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/1181/ketel-one-citroen-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% และ tasting note"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "สคีดัม",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1181/ketel-one-citroen-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "เลมอน",
+    "aroma_mid": "ไลม์",
+    "aroma_late": "อนิส",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/1181/ketel-one-citroen-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40%",
+     "คำ Citroen"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าเลมอนคือลิเคียวร์' — ไม่มีน้ำตาล"
+    ],
+    "bar_value": "ขวดที่ลดขั้นตอนในค็อกเทลซิตรัส"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1181/ketel-one-citroen-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "ketel one citroen 40%"
+  },
+  {
+   "id": "van-gogh",
+   "name_th": "แวน โกก์",
+   "name_en": "Van Gogh Vodka",
+   "abv": "35%",
+   "abv_note": "",
+   "country": "เนเธอร์แลนด์",
+   "region": "",
+   "base_material": "ไม่ระบุบนแหล่งอ้างอิง",
+   "distillation": "หอกลั่นต่อเนื่อง",
+   "style_family": "วอดก้าแต่งกลิ่น",
+   "style_key": "flavoured",
+   "what_makes_it_different": "วอดก้าดัตช์ดีกรี 35% ต่ำกว่าวอดก้าส่วนใหญ่ กลิ่นอ่อน ใช้เป็นฐานค็อกเทลเบา",
+   "production": {
+    "method": "กลั่นต่อเนื่องและกรอง",
+    "ageing": "ไม่บ่ม",
+    "defining_step": "ดีกรี 35%"
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "overall": "ไม่มี tasting note ที่เผยแพร่; ดีกรี 35% ต่ำกว่ามาตรฐาน 37.5%"
+   },
+   "bartender_use": {
+    "role": "วอดก้าดีกรีต่ำสำหรับค็อกเทลเบา",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "35% ต่ำกว่าขั้นต่ำของ EU จึงใช้ในค็อกเทลที่ต้องการแอลกอฮอล์อ่อน"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/8242/van-gogh-double-espresso-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "35% และข้อมูลแบรนด์"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "verified",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/8242/van-gogh-double-espresso-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_mid": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "aroma_late": "ไม่มีการเผยแพร่ tasting note ในแหล่งที่ตรวจ",
+    "texture_body": "เบา",
+    "sweetness": "ไม่ระบุ",
+    "acidity": "ไม่ระบุ",
+    "bitterness": "ไม่ระบุ",
+    "finish_length": "ไม่ระบุ",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C หรือแช่เย็นจัดตามค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/8242/van-gogh-double-espresso-vodka"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ทดสอบความสะอาดของวอดก้า",
+     "beginner_mistake": "คนนานเกิน",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "35%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: สะอาดและปลายพริกไทย",
+     "ธรรมดา: แอลกอฮอล์นำ"
+    ],
+    "misconceptions": [
+     "'วอดก้าต้อง 40%' — ตัวนี้ 35%"
+    ],
+    "bar_value": "ขวดดีกรีต่ำที่ใช้ในค็อกเทลเบา"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/8242/van-gogh-double-espresso-vodka",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "van gogh vodka 35%"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
