@@ -1,0 +1,290 @@
+{
+ "meta": {
+  "category": "cognac",
+  "language": "th",
+  "count": 6,
+  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "sidecar": {
+   "id": "sidecar",
+   "name_th": "ไซด์คาร์",
+   "name_en": "Sidecar",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s",
+   "creator": "ไม่ทราบผู้สร้าง (ปารีสและลอนดอนอ้างทั้งคู่)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 50
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "triple sec",
+     "ml": 20
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 20
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เกลือหรือน้ำตาลที่ขอบแก้ว",
+   "notes_th": "50/20/20; ใช้วีเอสเพื่อไม่ให้เลมอนกลบ",
+   "needs_bottles": [
+    "hennessy-vs",
+    "martell-vs"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอส",
+    "มาร์แตล วีเอส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "sazerac": {
+   "id": "sazerac",
+   "name_th": "ซาเซอแรก",
+   "name_en": "Sazerac",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1850s",
+   "creator": "บาร์ในนิวออร์ลีนส์ (สูตรเดิมใช้คอนยัค)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 7
+    },
+    {
+     "item_th": "เปย์โชด์บิทเทอร์",
+     "item_en": "peychaud's bitters",
+     "ml": 3
+    },
+    {
+     "item_th": "แอบซินธ์",
+     "item_en": "absinthe",
+     "ml": 3
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "ไม่ใส่น้ำแข็ง",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "ล้างแก้วด้วยแอบซินธ์ในแก้วก่อน; ใช้คอนยัค 50 มล. ตามสูตรเดิม ไม่ใช่ไรย์",
+   "needs_bottles": [
+    "hennessy-vs",
+    "pierre-ferrand-1840"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอส",
+    "ปีแอร์ แฟร์ร็อง 1840"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "between-the-sheets": {
+   "id": "between-the-sheets",
+   "name_th": "บีทวีน เดอะ ชีตส์",
+   "name_en": "Between the Sheets",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930s",
+   "creator": "ไม่ทราบผู้สร้าง (ปรากฏในตำรานิวออร์ลีนส์)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 30
+    },
+    {
+     "item_th": "ไรย์วิสกี้",
+     "item_en": "rye whiskey",
+     "ml": 30
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "triple sec",
+     "ml": 20
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lemon",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "30/30/20/15; ถ้าใช้เอ็กซ์โอให้ลดเลมอนเหลือ 10 มล.",
+   "needs_bottles": [
+    "hennessy-vsop",
+    "remy-martin-vsop"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอสโอพี",
+    "เรมี มาร์แตง วีเอสโอพี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "french-connection": {
+   "id": "french-connection",
+   "name_th": "เฟรนช์ คอนเนกชัน",
+   "name_en": "French Connection",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1970s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 35
+    },
+    {
+     "item_th": "อามาเรตโต",
+     "item_en": "amaretto",
+     "ml": 35
+    }
+   ],
+   "method": "Build",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "สัดส่วนเท่ากัน 35 มล.; ใช้ VSOP ไม่ต้องใช้ XO",
+   "needs_bottles": [
+    "hennessy-vsop",
+    "martell-vsop"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอสโอพี",
+    "มาร์แตล วีเอสโอพี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "japanese-cocktail": {
+   "id": "japanese-cocktail",
+   "name_th": "เจแปนีส ค็อกเทล",
+   "name_en": "Japanese Cocktail",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1862",
+   "creator": "Jerry Thomas (How to Mix Drinks)",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 60
+    },
+    {
+     "item_th": "ออร์ฌาท",
+     "item_en": "orgeat",
+     "ml": 15
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "เปลือกเลมอน",
+   "notes_th": "60/15; ใช้ VSOP เพราะออร์ฌาทกลบกลิ่นเอ็กซ์โอ",
+   "needs_bottles": [
+    "hennessy-vsop",
+    "otard-vsop"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอสโอพี",
+    "โอตาร์ วีเอสโอพี"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "brandy-alexander": {
+   "id": "brandy-alexander",
+   "name_th": "แบรนดี อเล็กซานเดอร์",
+   "name_en": "Brandy Alexander",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1920s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "คอนยัค",
+     "item_en": "cognac",
+     "ml": 30
+    },
+    {
+     "item_th": "ครีมเดอโกโก้ดาร์ก",
+     "item_en": "dark creme de cacao",
+     "ml": 30
+    },
+    {
+     "item_th": "ครีม",
+     "item_en": "cream",
+     "ml": 30
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe",
+   "ice": "ไม่ใส่",
+   "garnish": "ผงลูกจันทน์",
+   "notes_th": "สัดส่วนเท่ากัน 30 มล.; ใช้วีเอสเพื่อไม่ให้ครีมกลบ",
+   "needs_bottles": [
+    "hennessy-vs",
+    "courvoisier-vs"
+   ],
+   "needs_bottles_th": [
+    "เออเนสซี วีเอส",
+    "กูร์วัวซีเย วีเอส"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  }
+ }
+}
