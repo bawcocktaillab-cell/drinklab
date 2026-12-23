@@ -1,0 +1,2832 @@
+{
+ "en": [
+  {
+   "id": "few-spirits-breakfast-gin",
+   "name": "Few Spirits Breakfast Gin",
+   "name_th": "ฟิว สปิริตส์ เบรกฟาสต์ จิน",
+   "abv": "42%",
+   "abv_note": "42% on Difford's and trade listings.",
+   "country": "United States",
+   "region": "Evanston, Illinois",
+   "base_material": "Neutral spirit distilled with bergamot, lemon and Earl Grey tea",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "Bergamot and Earl Grey in a gin built for a morning drink: tea-like, citrus-forward and soft, at 42%.",
+   "production": {
+    "method": "Pot distillation at the Evanston distillery with bergamot and tea.",
+    "ageing": "Unaged",
+    "defining_step": "Earl Grey tea and bergamot, which give a tannic, floral citrus profile."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Bergamot",
+     "Earl Grey tea",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Chamomile"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Bergamot"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the bergamot and tea; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Bergamot and tea first, then juniper and a soft chamomile.",
+    "palate": "Soft and tannic: bergamot, tea, juniper and chamomile, with a light, dry body.",
+    "finish": "Medium, tannic, dry.",
+    "overall": "An Earl Grey gin: bergamot and tea, soft and dry, and it makes a G&T that tastes of a morning cup.",
+    "heat": "Low to moderate at 42%.",
+    "botanical_intensity": "Contemporary at 42%, light, soft.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The tea gin for a G&T and a Collins.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Tom Collins",
+     "Gimlet",
+     "French 75"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike bergamot"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander",
+      "chamomile",
+      "green tea"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Few Spirits (Paul Hletko)",
+    "year": "2011",
+    "place": "Evanston, Illinois",
+    "why": "Few Spirits was the first distillery in Evanston since Prohibition, and the breakfast gin came from the idea of a gin that would suit a morning drink rather than an evening one, with Earl Grey tea and bergamot in the bill. The tea is distilled rather than steeped, so the tannin is soft rather than stewed, and the 42% keeps it from turning bitter.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Evanston.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "42%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Bergamot and tea.",
+    "aroma_mid": "Juniper and chamomile.",
+    "aroma_late": "Tannic, dry finish.",
+    "texture_body": "Light, soft.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Medium",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "half-hitch-gin",
+     "shared": "Both are Earl Grey gins.",
+     "different": "Few is softer and 42%; Half Hitch is tannic and 40%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "beefeater-24",
+     "shared": "Both are tea gins.",
+     "different": "Few is bergamot; Beefeater 24 is sencha.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "etsu-gin",
+     "shared": "Both are tea gins.",
+     "different": "Few is black tea; Etsu is green tea and yuzu.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50/150",
+     "method": "Build",
+     "why": "Bergamot and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50/20/15/soda",
+     "method": "Build",
+     "why": "Tea and lemon.",
+     "beginner_mistake": "Flat soda.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40/20/10/sparkling",
+     "method": "Shake",
+     "why": "Tea and fizz.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Tea Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 10 ml honey syrup, soda; build",
+     "method": "Build",
+     "why": "Bergamot and honey read as a morning drink.",
+     "beginner_mistake": "Too much honey.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "pastry",
+     "soft cheese",
+     "smoked fish",
+     "fruit"
+    ],
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Breakfast gin",
+     "meaning": "A style description, not a legal category.",
+     "source": null
+    },
+    {
+     "term": "Bergamot",
+     "meaning": "The citrus that flavours Earl Grey tea.",
+     "source": null
+    },
+    {
+     "term": "Evanston",
+     "meaning": "The Chicago suburb where the distillery sits.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Breakfast Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Earl Grey and bergamot",
+     "taste_difference": "Tannic, soft",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Few American Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Standard bill",
+     "taste_difference": "Dry, citrus",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Few Bourbon",
+     "abv": "46.5%",
+     "age": "Aged",
+     "production_difference": "Whiskey",
+     "taste_difference": "Not gin",
+     "when_to_use": "Whiskey",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10; tea tannin grips the vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; the tannin holds against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is dry.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; tea and violette is a good pair.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: tannin and Chartreuse work.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2011",
+     "event": "Few Spirits opens in Evanston.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Evanston beside the distillery's other spirits.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ฟิว สปิริตส์ เบรกฟาสต์ เป็นจินชาเอิร์ลเกรย์ครับ 42% กลิ่นเบอร์กามอตและชาดำ จินเนอร์และคาโมไมล์ตามมา รสฝาดและแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Few Breakfast: fiu spii-rith brek-faat",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42% on the label.",
+     "Bergamot and tea on the nose.",
+     "Evanston address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real bergamot and tea with a soft dry finish.",
+     "Mediocre: stewed tea and a thin body."
+    ],
+    "misconceptions": [
+     "'It is a liqueur.' It is 42% and dry.",
+     "'Tea gins are sweet.' This one is tannic.",
+     "'It is only for mornings.' A G&T works at any hour."
+    ],
+    "bar_value": "The tea gin for a G&T with pastry."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.diffordsguide.com/",
+    "note": "42% on Difford's and trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "letherbee-gin",
+   "name": "Letherbee Original Gin",
+   "name_th": "เลเธอร์บี ออริจินัล จิน",
+   "abv": "48%",
+   "abv_note": "48% on the Letherbee store and Difford's.",
+   "country": "United States",
+   "region": "Chicago, Illinois",
+   "base_material": "Neutral spirit distilled with a spice and citrus bill",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Chicago gin at 48% with a heavy spice bill: cardamom, cinnamon and clove lead, and the juniper is behind them.",
+   "production": {
+    "method": "Pot distillation in Chicago with a spice-forward bill.",
+    "ageing": "Unaged",
+    "defining_step": "Spice over juniper at 48%, which makes it a gin for stirred drinks and for a Negroni."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Cardamom",
+     "Cinnamon",
+     "Clove",
+     "Star anise",
+     "Lemon peel",
+     "Angelica"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Cardamom"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the spice bill; the full weighted list is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Cardamom and cinnamon first, then juniper and citrus peel.",
+    "palate": "Spicy and dry: cardamom, cinnamon, clove, juniper and citrus, with a warm body at 48%.",
+    "finish": "Long, spicy, dry.",
+    "overall": "A spice-forward American gin: cardamom and cinnamon over juniper, warm and dry, and it makes a Negroni with weight.",
+    "heat": "Present but clean at 48%.",
+    "botanical_intensity": "Contemporary at 48%, full, dry.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The spice gin for a Negroni and a Martini.",
+    "classic_drinks": [
+     "Negroni",
+     "Dry Martini",
+     "Gin & Tonic",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a delicate gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "cinnamon",
+      "anise"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "delicate fish",
+     "cream dessert"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Letherbee Distillers (Brenner Davis)",
+    "year": "2011",
+    "place": "Chicago, Illinois",
+    "why": "Letherbee started in a Chicago basement and built its gin around a spice bill rather than a citrus one, which is why cardamom and cinnamon lead. The 48% is high for an American craft gin and it is there so the spice carries through a Negroni, where a 40% gin would disappear under Campari.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Chicago.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "48%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Cardamom and cinnamon.",
+    "aroma_mid": "Juniper and clove.",
+    "aroma_late": "Warm spice finish.",
+    "texture_body": "Full, dry.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Long",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "opihr-oriental-gin",
+     "shared": "Both are spice-led.",
+     "different": "Letherbee is cardamom and cinnamon; Opihr is pepper and cumin.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "perrys-tot-navy-strength",
+     "shared": "Both are spice-led and strong.",
+     "different": "Letherbee is 48% and cinnamon; Perry's Tot is 57% and cardamom.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "portobello-road-gin",
+     "shared": "Both are warm-spiced.",
+     "different": "Letherbee is stronger and sweeter-spiced; Portobello is drier with nutmeg.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Spice holds against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Spice and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "45/160",
+     "method": "Build",
+     "why": "Dilute it.",
+     "beginner_mistake": "Too much gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Spiced Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth, an orange peel; stir",
+     "method": "Stir",
+     "why": "Cardamom and cinnamon hold against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "spiced meat",
+     "hard cheese",
+     "cured sausage",
+     "dark chocolate"
+    ],
+    "avoid": [
+     "delicate fish",
+     "cream dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Spice bill",
+     "meaning": "A botanical list weighted towards spices rather than citrus.",
+     "source": null
+    },
+    {
+     "term": "Seasonal gin",
+     "meaning": "A bottling whose bill changes with the season.",
+     "source": null
+    },
+    {
+     "term": "48%",
+     "meaning": "Chosen so the spice survives a stirred drink.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "all_expressions": [
+    {
+     "name": "Original Gin",
+     "abv": "48%",
+     "age": "Unaged",
+     "production_difference": "Spice bill",
+     "taste_difference": "Cardamom, cinnamon",
+     "when_to_use": "Negroni",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Letherbee Vernal Gin",
+     "abv": "48%",
+     "age": "Unaged",
+     "production_difference": "Seasonal bill",
+     "taste_difference": "Floral, green",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Letherbee Autumnal Gin",
+     "abv": "48%",
+     "age": "Unaged",
+     "production_difference": "Seasonal bill",
+     "taste_difference": "Spice, citrus",
+     "when_to_use": "Negroni",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 160 ml tonic, grapefruit peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "55/12; cardamom and vermouth work.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; its spice carries Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, more soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial; the cardamom wants the lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; spice and violette are a good pair.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it is already spicy.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20 with a lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard; the spice lifts the raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2011",
+     "event": "Letherbee is founded in Chicago.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Chicago, with seasonal gins beside the original.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เลเธอร์บี เป็นจินชิคาโกครับ 48% กลิ่นกระวานและอบเชยนำ จินเนอร์และกานพลูตามมา รสเผ็ดและแห้ง เหมาะทำเนโกรนิครับ",
+    "phonetic": "Letherbee: le-ther-bii",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "48% on the label.",
+     "Cardamom and cinnamon on the nose.",
+     "Chicago address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: cardamom, cinnamon and juniper with a long dry finish.",
+     "Mediocre: dusty spice and a hot middle."
+    ],
+    "misconceptions": [
+     "'It is a spiced gin.' It is a gin with a spice bill, not a sweetened spiced spirit.",
+     "'Spice means sweet.' It is dry.",
+     "'48% is overproof.' It is standard strength."
+    ],
+    "bar_value": "The spice gin for a Negroni with weight."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.diffordsguide.com/",
+    "note": "48% on the Letherbee store and Difford's.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "corsair-gin",
+   "name": "Corsair Gin",
+   "name_th": "คอร์แซร์ จิน",
+   "abv": "44%",
+   "abv_note": "44% on Difford's and Distiller.",
+   "country": "United States",
+   "region": "Nashville, Tennessee",
+   "base_material": "Pot-distilled spirit with an unusual botanical bill",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Nashville craft gin with a deliberately odd bill: cardamom, anise and citrus distilled in small batches at 44%.",
+   "production": {
+    "method": "Pot distillation in small batches at the Nashville distillery.",
+    "ageing": "Unaged",
+    "defining_step": "A small-batch American craft gin with a spice-led, anise-adjacent bill."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Cardamom",
+     "Anise",
+     "Lemon peel",
+     "Orange peel",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Cardamom"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Cardamom and anise first, then juniper and citrus peel.",
+    "palate": "Spicy and dry: cardamom, anise, juniper and citrus, with a warm body at 44%.",
+    "finish": "Long, spicy, dry.",
+    "overall": "A small-batch American gin: cardamom and anise over juniper, warm and dry, and it makes a Negroni with a liquorice edge.",
+    "heat": "Present but clean at 44%.",
+    "botanical_intensity": "Contemporary at 44%, medium, warm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The anise-adjacent gin for a Negroni and a Martini.",
+    "classic_drinks": [
+     "Negroni",
+     "Dry Martini",
+     "Gin & Tonic",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike anise"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "anise"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "fruit dessert",
+     "delicate fish"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Corsair Distillery (Darek Bell and Andrew Webber)",
+    "year": "2008",
+    "place": "Nashville, Tennessee",
+    "why": "Corsair is a Nashville craft distillery that makes whiskey, gin and absinthe on the same small stills, and its gin bill leans on anise and cardamom because the distillers were already working with those botanicals for the absinthe. The 44% keeps the anise from turning syrupy, and the result is a gin that reads closer to a pastis than most.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Small pot stills in Nashville.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "44%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Cardamom and anise.",
+    "aroma_mid": "Juniper and citrus.",
+    "aroma_late": "Warm spice finish.",
+    "texture_body": "Medium, warm.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Long",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "letherbee-gin",
+     "shared": "Both are spice-led American gins.",
+     "different": "Corsair is anise and cardamom; Letherbee is cinnamon and cardamom.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "deaths-door-gin",
+     "shared": "Both have short, unusual bills.",
+     "different": "Corsair is anise; Death's Door is fennel with no citrus.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "opihr-oriental-gin",
+     "shared": "Both are spice-led.",
+     "different": "Corsair is anise; Opihr is pepper and cumin.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Anise against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Anise and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Anise and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Anise Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake, strain",
+     "method": "Shake",
+     "why": "The anise in the gin and the lime read as a pastis-and-lime pair.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "spiced meat",
+     "hard cheese",
+     "cured sausage",
+     "olives"
+    ],
+    "avoid": [
+     "fruit dessert",
+     "delicate fish"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Anise",
+     "meaning": "A liquorice-adjacent seed used in the bill.",
+     "source": null
+    },
+    {
+     "term": "Small batch",
+     "meaning": "Made in runs of a few hundred bottles.",
+     "source": null
+    },
+    {
+     "term": "Nashville",
+     "meaning": "The Tennessee city where the distillery sits.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Corsair Gin",
+     "abv": "44%",
+     "age": "Unaged",
+     "production_difference": "Spice bill",
+     "taste_difference": "Anise, cardamom",
+     "when_to_use": "Negroni",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Corsair Barrel-Aged Gin",
+     "abv": "44%",
+     "age": "Aged",
+     "production_difference": "Cask-rested",
+     "taste_difference": "Rounder, oaky",
+     "when_to_use": "Sipping",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, black pepper and no lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "55/10; less vermouth, more spice.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; pepper against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial; the spice wants the lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup, and a pinch of pepper.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Skip the violette: cumin and violette clash.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it is already spicy.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2008",
+     "event": "Corsair is founded in Nashville.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Nashville, with a barrel-aged gin beside it.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "คอร์แซร์ เป็นจินแนชวิลล์ครับ 44% กลิ่นโป๊ยกั้กและกระวานนำ จินเนอร์และซิตรัสตามมา รสเผ็ดและแห้ง เหมาะทำเนโกรนิครับ",
+    "phonetic": "Corsair: kho-sae",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "44% on the label.",
+     "Anise and cardamom on the nose.",
+     "Nashville address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: anise, cardamom and juniper with a long dry finish.",
+     "Mediocre: liquorice syrup and a thin body."
+    ],
+    "misconceptions": [
+     "'Anise makes it a pastis.' It is a gin.",
+     "'It is sweet.' It is dry.",
+     "'It is a whiskey.' The distillery makes both."
+    ],
+    "bar_value": "The anise gin for a Negroni with a liquorice edge."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.diffordsguide.com/",
+    "note": "44% on Difford's and Distiller.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "peddlers-gin",
+   "name": "Peddlers Gin",
+   "name_th": "เพดเลอร์ส จิน",
+   "abv": "45.7%",
+   "abv_note": "45.7% on trade listings.",
+   "country": "China",
+   "region": "Shanghai",
+   "base_material": "Neutral spirit distilled with Sichuan pepper and Chinese botanicals",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Shanghai gin with Sichuan pepper and Chinese botanicals: numbing, floral and dry at 45.7%.",
+   "production": {
+    "method": "Pot distillation in Shanghai with Chinese botanicals.",
+    "ageing": "Unaged",
+    "defining_step": "Sichuan pepper and Buddha's hand: a numbing citrus note rare in gin."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Sichuan pepper",
+     "Buddha's hand",
+     "Lotus leaf",
+     "Angelica",
+     "Orris",
+     "Green tea"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Sichuan pepper"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Chinese botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Sichuan pepper and Buddha's hand first, then juniper and green tea.",
+    "palate": "Numbing and citrus: Sichuan pepper, Buddha's hand, juniper and tea, with a firm body at 45.7%.",
+    "finish": "Long, numbing, dry.",
+    "overall": "A Shanghai gin: Sichuan pepper and citrus, numbing and dry, and it pairs with Chinese food better than a London Dry.",
+    "heat": "Present but clean at 45.7%.",
+    "botanical_intensity": "Contemporary at 45.7%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The numbing-spice gin for a G&T and a Martini.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Negroni",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike numbing spice"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [],
+     "botanicals_herbs": [
+      "coriander",
+      "green tea"
+     ],
+     "spices": [
+      "pepper"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Peddlers Gin (Shanghai)",
+    "year": "2018",
+    "place": "Shanghai, China",
+    "why": "Peddlers was the first craft gin distillery in Shanghai, built by a group of friends who wanted a gin that tasted of the Chinese pantry rather than of a European one, with Sichuan pepper, Buddha's hand and green tea. The 45.7% is high for a craft gin and it is there because the numbing pepper needs alcohol to carry it through tonic.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Shanghai.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "45.7%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Sichuan pepper and citrus.",
+    "aroma_mid": "Juniper and tea.",
+    "aroma_late": "Numbing, dry finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Long",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "etsu-gin",
+     "shared": "Both are Asian-botanical gins.",
+     "different": "Peddlers is numbing pepper; Etsu is yuzu and tea.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "jaisalmer-gin",
+     "shared": "Both are Asian.",
+     "different": "Peddlers is Sichuan pepper; Jaisalmer is vetiver and lemongrass.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "tarsier-gin",
+     "shared": "Both are Asian-botanical.",
+     "different": "Peddlers is numbing; Tarsier is lemongrass and galangal.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50/150",
+     "method": "Build",
+     "why": "Numbing and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Pepper and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Numbing pepper against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Numbing Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, a crack of Sichuan pepper; stir, strain",
+     "method": "Stir",
+     "why": "The pepper in the gin wants pepper rather than citrus on top.",
+     "beginner_mistake": "Grinding pepper into the shaker.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "Sichuan food",
+     "dumplings",
+     "grilled fish",
+     "spiced meat"
+    ],
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Sichuan pepper",
+     "meaning": "A numbing spice, not a chilli heat.",
+     "source": null
+    },
+    {
+     "term": "Buddha's hand",
+     "meaning": "A fragrant citrus with a long fingered shape.",
+     "source": null
+    },
+    {
+     "term": "Shanghai",
+     "meaning": "The Chinese city where the gin is distilled.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "all_expressions": [
+    {
+     "name": "Peddlers Gin",
+     "abv": "45.7%",
+     "age": "Unaged",
+     "production_difference": "Chinese botanicals",
+     "taste_difference": "Numbing, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Peddlers Gin (gift pack)",
+     "abv": "45.7%",
+     "age": "Unaged",
+     "production_difference": "Same liquid",
+     "taste_difference": "Same",
+     "when_to_use": "Gifting",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 160 ml tonic, grapefruit peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "55/12; cardamom and vermouth work.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; its spice carries Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, more soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial; the cardamom wants the lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; spice and violette are a good pair.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it is already spicy.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20 with a lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard; the spice lifts the raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2018",
+     "event": "Peddlers Gin is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Shanghai and exported in small volumes.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "เพดเลอร์ส เป็นจินเซี่ยงไฮ้ครับ 45.7% ใช้พริกเสฉวนและส้มพระหัตถ์ กลิ่นชาและจินเนอร์ตามมา รสชาและแห้ง เหมาะกับอาหารเสฉวนครับ",
+    "phonetic": "Peddlers: phed-loe",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "45.7% on the label.",
+     "Sichuan pepper on the nose.",
+     "Shanghai address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real numbing pepper and citrus with a dry finish.",
+     "Mediocre: dusty spice and a hot middle."
+    ],
+    "misconceptions": [
+     "'Sichuan pepper is hot.' It numbs.",
+     "'Chinese gin is sweet.' It is dry.",
+     "'It is a baijiu.' It is a gin."
+    ],
+    "bar_value": "The gin for a G&T with Sichuan food."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://thespiritco.com/",
+    "note": "45.7% on trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "bobbys-gin",
+   "name": "Bobby's Gin",
+   "name_th": "บ็อบบีส์ จิน",
+   "abv": "42%",
+   "abv_note": "42% on Difford's and trade listings.",
+   "country": "Netherlands",
+   "region": "Schiedam",
+   "base_material": "Neutral spirit with lemongrass, ginger and Indonesian spices",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Dutch gin with an Indonesian spice bill: lemongrass, ginger and cumin, a nod to the Netherlands' colonial spice trade.",
+   "production": {
+    "method": "Pot distillation in Schiedam with Indonesian botanicals.",
+    "ageing": "Unaged",
+    "defining_step": "Indonesian spices rather than European citrus: lemongrass, ginger and cumin lead."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemongrass",
+     "Ginger",
+     "Cumin",
+     "Cardamom",
+     "Lemon peel",
+     "Clove"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lemongrass"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Indonesian spices; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Lemongrass and ginger first, then juniper and cumin.",
+    "palate": "Warm and dry: lemongrass, ginger, cumin, juniper and clove, with a firm body at 42%.",
+    "finish": "Long, spicy, dry.",
+    "overall": "A Dutch-Indonesian gin: lemongrass and cumin, warm and dry, and it pairs with Indonesian food.",
+    "heat": "Low to moderate at 42%.",
+    "botanical_intensity": "Contemporary at 42%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The spice gin for a G&T and a Negroni.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Negroni",
+     "Dry Martini",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a delicate gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "ginger",
+      "cumin"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Bobby's Gin (Schiedam)",
+    "year": "2012",
+    "place": "Schiedam, Netherlands",
+    "why": "Bobby's was built in Schiedam, the Dutch distilling town, by a family with Indonesian roots, and the bill is a deliberate nod to the spice trade that connected the two countries: lemongrass, ginger, cumin and clove. It is a genever town making a gin, and the result reads warmer and more savoury than a Dutch dry gin.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Schiedam.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "42%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Lemongrass and ginger.",
+    "aroma_mid": "Juniper and cumin.",
+    "aroma_late": "Warm spice finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Long",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "bols-genever",
+     "shared": "Both are Dutch.",
+     "different": "Bobby's is a gin with Indonesian spice; Bols is a malt-wine genever.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "opihr-oriental-gin",
+     "shared": "Both are spice-led.",
+     "different": "Bobby's is lemongrass and cumin; Opihr is pepper and cumin.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "tarsier-gin",
+     "shared": "Both use Southeast Asian botanicals.",
+     "different": "Bobby's is warm spice; Tarsier is fresh lemongrass and galangal.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50/150",
+     "method": "Build",
+     "why": "Spice and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Spice against Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Lemongrass and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Satay Highball",
+     "ratio": "50 ml gin, 20 ml lime, 10 ml palm sugar syrup, soda; build over ice",
+     "method": "Build",
+     "why": "Lemongrass and cumin suit a sweet-sour highball.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "Indonesian food",
+     "satay",
+     "grilled meat",
+     "spiced fish"
+    ],
+    "avoid": [
+     "cream dessert",
+     "delicate salad"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Schiedam",
+     "meaning": "The Dutch distilling town where the gin is made.",
+     "source": null
+    },
+    {
+     "term": "Indonesian spice",
+     "meaning": "The botanical reference: lemongrass, ginger, cumin, clove.",
+     "source": null
+    },
+    {
+     "term": "Bobby's",
+     "meaning": "The brand name, from the founder's nickname.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Bobby's Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Indonesian spices",
+     "taste_difference": "Warm, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Bobby's Schiedam Dry Gin",
+     "abv": "42%",
+     "age": "Unaged",
+     "production_difference": "Drier variant",
+     "taste_difference": "Drier",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, black pepper and no lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "55/10; less vermouth, more spice.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; pepper against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial; the spice wants the lime.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup, and a pinch of pepper.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Skip the violette: cumin and violette clash.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it is already spicy.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, 15 ml raspberry.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2012",
+     "event": "Bobby's Gin is launched in Schiedam.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Schiedam and exported across Europe.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "บ็อบบีส์ เป็นจินดัตช์ที่ใช้เครื่องเทศอินโดนีเซียครับ 42% กลิ่นตะไคร้และขิง ยี่หร่าตามมา รสอุ่นและแห้ง เหมาะกับอาหารอินโดนีเซียและจินโทนิกครับ",
+    "phonetic": "Bobby's: bob-biis",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42% on the label.",
+     "Lemongrass and cumin on the nose.",
+     "Schiedam address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: lemongrass, cumin and juniper with a long dry finish.",
+     "Mediocre: dusty spice and a hot middle."
+    ],
+    "misconceptions": [
+     "'It is a genever.' It is a gin made in a genever town.",
+     "'It is sweet.' It is dry.",
+     "'Indonesian spice means heat.' It is warm, not hot."
+    ],
+    "bar_value": "The spice gin for a G&T with satay."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.diffordsguide.com/",
+    "note": "42% on Difford's and trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "silent-pool-gin",
+   "name": "Silent Pool Gin",
+   "name_th": "ไซเลนต์ พูล จิน",
+   "abv": "43%",
+   "abv_note": "43% on retail and trade listings.",
+   "country": "United Kingdom",
+   "region": "Albury, Surrey",
+   "base_material": "Neutral spirit pot-distilled with 24 botanicals",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A 24-botanical Surrey gin at 43%: lavender, chamomile and citrus over juniper, soft but structured.",
+   "production": {
+    "method": "Pot distillation at the Albury distillery with 24 botanicals.",
+    "ageing": "Unaged",
+    "defining_step": "A long botanical bill with lavender and chamomile, softened by local spring water."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Lavender",
+     "Chamomile",
+     "Lemon peel",
+     "Orange peel",
+     "Grains of paradise",
+     "Cubeb"
+    ],
+    "count": 10,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer publishes the count (24) and the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Lavender and chamomile first, then juniper and citrus peel.",
+    "palate": "Soft and floral: lavender, chamomile, juniper and citrus, with a firm body at 43% and a dry finish.",
+    "finish": "Long, floral, dry.",
+    "overall": "A soft floral gin with structure: lavender and chamomile over juniper, and it makes a G&T that tastes of a garden.",
+    "heat": "Low to moderate at 43%.",
+    "botanical_intensity": "Contemporary at 43%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The floral gin for a G&T and a Martini.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "French 75",
+     "Tom Collins"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a juniper bomb"
+    ],
+    "thai_bar_note": "Limited; specialist import."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander",
+      "chamomile"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Silent Pool Distillers",
+    "year": "2014",
+    "place": "Albury, Surrey",
+    "why": "Silent Pool is named for the spring-fed lake on the Albury estate where the distillery sits, and it uses water from the estate to cut the spirit. The 24-botanical bill was built to be soft and floral rather than juniper-heavy, and the strength is set at 43% so the lavender and chamomile do not read as perfume.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Copper pot still at Albury.",
+    "distillations": "Single pot distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Lavender and chamomile.",
+    "aroma_mid": "Juniper and citrus.",
+    "aroma_late": "Dry floral finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low to medium",
+    "astringency": "Low.",
+    "finish_length": "Long",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "pothecary-gin",
+     "shared": "Both are lavender-led.",
+     "different": "Silent Pool is 43% with 24 botanicals; Pothecary is 44.8% with five.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "bloom-london-dry-gin",
+     "shared": "Both are floral.",
+     "different": "Silent Pool is lavender and fuller; Bloom is chamomile and lighter.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "sipsmith-london-dry",
+     "shared": "Both are Surrey-London craft gins.",
+     "different": "Silent Pool is floral; Sipsmith is citrus and rounder.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50/150",
+     "method": "Build",
+     "why": "Lavender and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Floral and dry.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40/20/10/sparkling",
+     "method": "Shake",
+     "why": "Floral fizz.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Lavender French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml lavender syrup, sparkling wine; shake and top",
+     "method": "Shake",
+     "why": "The gin's lavender carries through the wine.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "light seafood",
+     "soft cheese",
+     "fruit dessert",
+     "salad"
+    ],
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Silent Pool",
+     "meaning": "The spring-fed lake on the Albury estate.",
+     "source": null
+    },
+    {
+     "term": "24 botanicals",
+     "meaning": "The producer's published count.",
+     "source": null
+    },
+    {
+     "term": "Estate water",
+     "meaning": "The water used to cut the spirit comes from the estate.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 4,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Silent Pool Gin",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "24 botanicals",
+     "taste_difference": "Lavender, floral",
+     "when_to_use": "G&T",
+     "thai_availability": "Limited"
+    },
+    {
+     "name": "Silent Pool Rare Citrus",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Citrus variant",
+     "taste_difference": "Bright citrus",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: it is light, so give it vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts; chamomile softens Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard, lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial, shaken hard.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup: it is already floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; floral on floral, keep it low.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml Chartreuse: it would swamp a light gin.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2014",
+     "event": "Silent Pool Distillers opens.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made at Albury, with a rare citrus bottling beside the original.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ไซเลนต์ พูล เป็นจินเซอร์รีย์ครับ 43% ใช้สมุนไพร 24 ชนิด ลาเวนเดอร์และคาโมไมล์นำ จินเนอร์และซิตรัสตามมา รสแห้งและนุ่ม เหมาะกับจินโทนิกครับ",
+    "phonetic": "Silent Pool: sai-len phuul",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43% on the label.",
+     "Lavender and chamomile on the nose.",
+     "Albury address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real lavender and chamomile with juniper behind.",
+     "Mediocre: perfumed and thin."
+    ],
+    "misconceptions": [
+     "'Floral gin is sweet.' This one is dry.",
+     "'More botanicals means better.' The balance is what matters.",
+     "'It is a London Dry.' It is a Surrey distilled gin by its own label."
+    ],
+    "bar_value": "The floral gin for a G&T with a garden garnish."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.waitrosecellar.com/",
+    "note": "43% on retail and trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  }
+ ],
+ "th": {}
+}
