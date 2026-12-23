@@ -8036,6 +8036,1045 @@
     "confidence": "not hunted",
     "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
    }
+  },
+  {
+   "id": "tanglin-gin",
+   "name": "Tanglin Gin",
+   "name_th": "แทงลิน จิน",
+   "name_en": null,
+   "abv": "42%",
+   "country": "Singapore",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Orchid",
+     "Tamarind",
+     "Amchoor (green mango powder)",
+     "Kaffir lime",
+     "Angelica",
+     "Orris",
+     "Liquorice"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Orchid"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Asian botanicals including orchid and amchoor; the full weighted bill and the maceration time are not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 3,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "archipelago-gin",
+   "name": "Archipelago Gin",
+   "name_th": "อาร์คิเพลาโก จิน",
+   "name_en": null,
+   "abv": "45%",
+   "country": "Philippines",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Calamansi",
+     "Sampaguita (jasmine)",
+     "Ginger",
+     "Lemongrass",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Calamansi"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Philippine botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 3,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "east-indies-gin",
+   "name": "East Indies Gin",
+   "name_th": "อีสต์อินดีส จิน",
+   "name_en": null,
+   "abv": "40%",
+   "country": "Indonesia",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Clove",
+     "Nutmeg",
+     "Mace",
+     "Lemongrass",
+     "Lemon peel",
+     "Angelica"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Clove"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Indonesian spices; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 4,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "perfume-trees-gin",
+   "name": "Perfume Trees Gin",
+   "name_th": "เพอร์ฟูมทรีส์ จิน",
+   "name_en": null,
+   "abv": "45%",
+   "country": "Hong Kong",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Agarwood",
+     "White champaca",
+     "Bergamot",
+     "Lemon peel",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Agarwood"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the agarwood and white champaca; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 4,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "colombo-gin",
+   "name": "Colombo Gin",
+   "name_th": "โคลัมโบ จิน",
+   "name_en": null,
+   "abv": "43.1%",
+   "country": "Sri Lanka",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Ceylon cinnamon",
+     "Curry leaf",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Ceylon cinnamon"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Ceylon cinnamon and curry leaf; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 2,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "archie-rose-gin",
+   "name": "Archie Rose Signature Dry Gin",
+   "name_th": "อาร์ชี โรส ซิกเนเจอร์ ดราย จิน",
+   "name_en": null,
+   "abv": "40%",
+   "country": "Australia",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "gin_style_group": "London Dry",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemon myrtle",
+     "Blood lime",
+     "River mint",
+     "Angelica",
+     "Orris",
+     "Cassia"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lemon myrtle"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Australian natives; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "west-winds-gin",
+   "name": "West Winds Gin The Sabre",
+   "name_th": "เวสต์วินดส์ จิน เดอะ เซเบอร์",
+   "name_en": null,
+   "abv": "40%",
+   "country": "Australia",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "gin_style_group": "London Dry",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Bush tomato",
+     "Wattle seed",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cinnamon"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Bush tomato"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the native botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 2,
+    "earthy": 4,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "bass-and-flinders-gin",
+   "name": "Bass & Flinders Gin",
+   "name_th": "แบส แอนด์ ฟลินเดอร์ส จิน",
+   "name_en": null,
+   "abv": "40%",
+   "country": "Australia",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemon myrtle",
+     "Anise myrtle",
+     "Wattleseed",
+     "Angelica",
+     "Orris",
+     "Orange peel"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lemon myrtle"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the native botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "broken-heart-gin",
+   "name": "Broken Heart Gin",
+   "name_th": "โบรกเคน ฮาร์ต จิน",
+   "name_en": null,
+   "abv": "40%",
+   "country": "New Zealand",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Kawakawa",
+     "Manuka",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Kawakawa"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the native botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "dancing-sands-gin",
+   "name": "Dancing Sands Gin",
+   "name_th": "แดนซิง แซนดส์ จิน",
+   "name_en": null,
+   "abv": "44%",
+   "country": "New Zealand",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Horopito",
+     "Manuka",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Horopito"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the native botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "ungava-gin",
+   "name": "Ungava Gin",
+   "name_th": "อังกาวา จิน",
+   "name_en": null,
+   "abv": "43.1%",
+   "country": "Canada",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Cloudberry",
+     "Labrador tea",
+     "Crowberry",
+     "Nordic juniper",
+     "Angelica",
+     "Wild rose"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Cloudberry"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the six Arctic botanicals; the exact proportions are not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "dillons-gin",
+   "name": "Dillon's Small Batch Gin",
+   "name_th": "ดิลลอนส์ สมอลแบตช์ จิน",
+   "name_en": null,
+   "abv": "40%",
+   "country": "Canada",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "gin_style_group": "London Dry",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemon peel",
+     "Orange peel",
+     "Angelica",
+     "Orris",
+     "Cassia",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lemon peel"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "amazzoni-gin",
+   "name": "Amazzoni Gin",
+   "name_th": "อามัซโซนี จิน",
+   "name_en": null,
+   "abv": "42%",
+   "country": "Brazil",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Priprioca",
+     "Cumaru",
+     "Cocoa",
+     "Lemon peel",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Priprioca"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Amazonian botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 3,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 3,
+    "earthy": 4,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "leopold-bros-gin",
+   "name": "Leopold Bros. American Small Batch Gin",
+   "name_th": "ลีโอโพลด์ บราเธอร์ส จิน",
+   "name_en": null,
+   "abv": "40%",
+   "country": "United States",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Cardamom",
+     "Orris",
+     "Lemon peel",
+     "Orange peel",
+     "Angelica",
+     "Rose"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Cardamom"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "westward-gin",
+   "name": "Westward Gin",
+   "name_th": "เวสต์เวิร์ด จิน",
+   "name_en": null,
+   "abv": "45%",
+   "country": "United States",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Fennel",
+     "Lemon peel",
+     "Orange peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Fennel"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "nelsons-gin",
+   "name": "Nelson's Gin",
+   "name_th": "เนลสันส์ จิน",
+   "name_en": null,
+   "abv": "42.5%",
+   "country": "United Kingdom",
+   "style_key": "london-dry",
+   "style_family": "London Dry",
+   "gin_style_group": "London Dry",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Grapefruit peel",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cassia",
+     "Nutmeg"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Grapefruit peel"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "kyoya-gin",
+   "name": "Kyoya Gin",
+   "name_th": "เคียวยะ จิน",
+   "name_en": null,
+   "abv": "47%",
+   "country": "Japan",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Hyuganatsu",
+     "Shiso",
+     "Green tea",
+     "Angelica",
+     "Orris",
+     "Sansho"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Hyuganatsu"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Japanese botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "condesa-gin",
+   "name": "Condesa Gin",
+   "name_th": "คอนเดซา จิน",
+   "name_en": null,
+   "abv": "43%",
+   "country": "Mexico",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Hoja santa",
+     "Lime peel",
+     "Anise",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Hoja santa"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Mexican botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "cape-town-gin",
+   "name": "Cape Town Gin",
+   "name_th": "เคปทาวน์ จิน",
+   "name_en": null,
+   "abv": "43%",
+   "country": "South Africa",
+   "style_key": "contemporary",
+   "style_family": "Contemporary",
+   "gin_style_group": "Contemporary",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Rooibos",
+     "Buchu",
+     "Lemon peel",
+     "Orange peel",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Rooibos"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the Cape botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 1,
+    "earthy": 4,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
+  },
+  {
+   "id": "puerto-de-indias-gin",
+   "name": "Puerto de Indias Strawberry Gin",
+   "name_th": "ปวยร์โต เด อินเดียส สตรอว์เบอร์รี จิน",
+   "name_en": null,
+   "abv": "37.5%",
+   "country": "Spain",
+   "style_key": "flavoured",
+   "style_family": "Flavoured gin",
+   "gin_style_group": "Flavoured gin",
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Strawberry",
+     "Coriander",
+     "Angelica",
+     "Orange peel",
+     "Lemon peel"
+    ],
+    "count": 6,
+    "leading": [
+     "Juniper",
+     "Strawberry",
+     "Coriander"
+    ],
+    "published_as": "partial",
+    "note": "The producer names juniper, strawberry and citrus; the full bill is not published.",
+    "source": null
+   },
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 4,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 0,
+    "floral": 1,
+    "fruity": 5,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   }
   }
  ]
 }
