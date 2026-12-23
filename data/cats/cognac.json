@@ -145,27 +145,31 @@
    "remy-martin-vsop",
    "martell-vsop",
    "courvoisier-vsop",
-   "otard-vsop",
-   "camus-vsop",
-   "hine-rare-vsop",
-   "bisquit-vsop",
-   "paul-giraud-vsop"
+   "otard-vsop"
   ],
   "xo": [
    "hennessy-xo",
    "remy-martin-xo",
    "martell-xo",
    "courvoisier-xo",
-   "otard-xo",
+   "otard-xo"
+  ],
+  "other": [
+   "remy-martin-1738",
+   "pierre-ferrand-1840"
+  ],
+  "vsopb": [
+   "camus-vsop",
+   "hine-rare-vsop",
+   "bisquit-vsop",
+   "paul-giraud-vsop"
+  ],
+  "xob": [
    "camus-xo",
    "delamain-pale-and-dry",
    "delamain-vesper",
    "hine-antique-xo",
    "tesseron-lot-76"
-  ],
-  "other": [
-   "remy-martin-1738",
-   "pierre-ferrand-1840"
   ]
  }
 }
