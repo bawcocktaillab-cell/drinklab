@@ -237,6 +237,34 @@
    ]
   },
   {
+   "id": "mezcal",
+   "name": "Mezcal",
+   "name_th": "เมซกาล",
+   "axis_en": "Agave species, village and the roast",
+   "axis_th": "พันธุ์อะกาเว หมู่บ้าน และการย่าง",
+   "status": "ready",
+   "brands": 25,
+   "cocktails": 7,
+   "subgroups": [],
+   "groups": [
+    {
+     "id": "joven",
+     "name": "Joven",
+     "name_th": "โคเบน (ไม่บ่ม)"
+    },
+    {
+     "id": "reposado",
+     "name": "Reposado",
+     "name_th": "เรโปซาโด (บ่ม 2 เดือนขึ้นไป)"
+    },
+    {
+     "id": "anejo",
+     "name": "Añejo",
+     "name_th": "อาเญโฆ (บ่ม 12 เดือนขึ้นไป)"
+    }
+   ]
+  },
+  {
    "id": "gin",
    "name": "Gin",
    "name_th": "จิน",
