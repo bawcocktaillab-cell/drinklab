@@ -1,0 +1,585 @@
+{
+ "meta": {
+  "category": "tequila",
+  "language": "th",
+  "count": 12,
+  "source_policy": "สูตรมาตรฐานบาร์; ปี/ผู้สร้างระบุเท่าที่บันทึก",
+  "era_key": {
+   "classic": "ก่อนราวปี 1950",
+   "modern-classic": "1950-2009",
+   "contemporary": "2010 ขึ้นไป"
+  }
+ },
+ "cocktails": {
+  "margarita": {
+   "id": "margarita",
+   "name_th": "มาร์การิตา",
+   "name_en": "Margarita",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1930s-1940s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "คูราโซ",
+     "item_en": "triple sec",
+     "ml": 20
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    }
+   ],
+   "method": "Shake",
+   "glass": "Coupe หรือ rocks",
+   "ice": "ไม่ใส่หรือน้ำแข็ง",
+   "garnish": "เกลือที่ขอบแก้ว",
+   "notes_th": "50/20/20; ใช้ blanco 100% อากาเว",
+   "needs_bottles": [
+    "espolon-blanco",
+    "el-jimador-reposado",
+    "patron-silver"
+   ],
+   "needs_bottles_th": [
+    "เอสโปโลน บลังโก",
+    "เอล ฮีมาดอร์ เรโปซาโด",
+    "ปาตรอน ซิลเวอร์"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "paloma": {
+   "id": "paloma",
+   "name_th": "ปาโลมา",
+   "name_en": "Paloma",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1950s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "เกรปฟรุตโซดา",
+     "item_en": "grapefruit soda",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เกรปฟรุต",
+   "notes_th": "50 มล.; ใช้ blanco",
+   "needs_bottles": [
+    "cuervo-especial-gold",
+    "espolon-blanco",
+    "olmeca-gold"
+   ],
+   "needs_bottles_th": [
+    "คูเอร์โว เอสเปเชียล โกลด์",
+    "เอสโปโลน บลังโก",
+    "ออลเมก้า โกลด์"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "tequila-sunrise": {
+   "id": "tequila-sunrise",
+   "name_th": "เตกีลา ซันไรส์",
+   "name_en": "Tequila Sunrise",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1970s",
+   "creator": "ไม่ทราบผู้สร้าง",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 45
+    },
+    {
+     "item_th": "น้ำส้ม",
+     "item_en": "orange juice",
+     "ml": 90
+    },
+    {
+     "item_th": "เกรนาดีน",
+     "item_en": "grenadine",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์ส้มและเชอร์รี่",
+   "notes_th": "45 มล.",
+   "needs_bottles": [
+    "cuervo-especial-gold"
+   ],
+   "needs_bottles_th": [
+    "คูเอร์โว เอสเปเชียล โกลด์"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "el-diablo": {
+   "id": "el-diablo",
+   "name_th": "เอล ดิอาโบล",
+   "name_en": "El Diablo",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1940s",
+   "creator": "ไม่ทราบผู้สร้าง (Trader Vic's)",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 45
+    },
+    {
+     "item_th": "แครมเดอคาสสิส",
+     "item_en": "creme de cassis",
+     "ml": 15
+    },
+    {
+     "item_th": "จินเจอร์เบียร์",
+     "item_en": "ginger beer",
+     "ml": 90
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "45 มล.; ใช้ reposado",
+   "needs_bottles": [
+    "cuervo-tradicional-reposado",
+    "herradura-reposado"
+   ],
+   "needs_bottles_th": [
+    "คูเอร์โว ตราดิซิออนัล เรโปซาโด",
+    "เอร์ราดูรา เรโปซาโด"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "tommys-margarita": {
+   "id": "tommys-margarita",
+   "name_th": "ทอมมีส์ มาร์การิตา",
+   "name_en": "Tommy's Margarita",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "1990",
+   "creator": "Julio Bermejo (Tommy's, San Francisco)",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 60
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 30
+    },
+    {
+     "item_th": "น้ำเชื่อมอกาเว",
+     "item_en": "agave syrup",
+     "ml": 15
+    }
+   ],
+   "method": "Shake",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "ไม่มีเกลือ",
+   "notes_th": "60/30/15; ใช้ 100% อากาเว blanco",
+   "needs_bottles": [
+    "siete-leguas-plata",
+    "tapatio-blanco",
+    "espolon-blanco"
+   ],
+   "needs_bottles_th": [
+    "เซียเต เลกัวส์ ปลาตา",
+    "ตาปาติโอ บลังโก",
+    "เอสโปโลน บลังโก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "batanga": {
+   "id": "batanga",
+   "name_th": "บาตังกา",
+   "name_en": "Batanga",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1960s",
+   "creator": "Don Javier Delgado (La Capilla, Tequila)",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "โคล่า",
+     "item_en": "cola",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; คนด้วยมีดคนบาร์แบบดั้งเดิม",
+   "needs_bottles": [
+    "cuervo-tradicional-reposado",
+    "el-jimador-reposado"
+   ],
+   "needs_bottles_th": [
+    "คูเอร์โว ตราดิซิออนัล เรโปซาโด",
+    "เอล ฮีมาดอร์ เรโปซาโด"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "mexican-mule": {
+   "id": "mexican-mule",
+   "name_th": "เม็กซิกัน มูล",
+   "name_en": "Mexican Mule",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "จินเจอร์เบียร์",
+     "item_en": "ginger beer",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Mug",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.",
+   "needs_bottles": [
+    "espolon-blanco",
+    "el-jimador-reposado"
+   ],
+   "needs_bottles_th": [
+    "เอสโปโลน บลังโก",
+    "เอล ฮีมาดอร์ เรโปซาโด"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "tequila-old-fashioned": {
+   "id": "tequila-old-fashioned",
+   "name_th": "เตกีลา โอลด์แฟชั่น",
+   "name_en": "Tequila Old Fashioned",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา añejo",
+     "item_en": "anejo tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำเชื่อม",
+     "item_en": "sugar syrup",
+     "ml": 5
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "50 มล.; ใช้ añejo",
+   "needs_bottles": [
+    "herradura-anejo",
+    "patron-anejo",
+    "casamigos-anejo"
+   ],
+   "needs_bottles_th": [
+    "เอร์ราดูรา อาเญโฆ",
+    "ปาตรอน อาเญโฆ",
+    "คาซามีโกส อาเญโฆ"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "cantarito": {
+   "id": "cantarito",
+   "name_th": "กันตาริโต",
+   "name_en": "Cantarito",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "ไม่ทราบปีที่แน่ชัด",
+   "creator": "บาร์ในรัฐฮาลิสโก",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "น้ำส้ม",
+     "item_en": "orange juice",
+     "ml": 40
+    },
+    {
+     "item_th": "น้ำเกรปฟรุต",
+     "item_en": "grapefruit juice",
+     "ml": 20
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 15
+    },
+    {
+     "item_th": "เกรปฟรุตโซดา",
+     "item_en": "grapefruit soda",
+     "ml": 30
+    }
+   ],
+   "method": "Build",
+   "glass": "ถ้วยดินเผา (jarrito)",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เกรปฟรุตและเลมอน",
+   "notes_th": "50 มล.; เสิร์ฟในถ้วยดินเผาเป็นเอกลักษณ์",
+   "needs_bottles": [
+    "cuervo-tradicional-reposado",
+    "el-jimador-blanco"
+   ],
+   "needs_bottles_th": [
+    "คูเอร์โว ตราดิซิออนัล เรโปซาโด",
+    "เอล ฮีมาดอร์ บลังโก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "ranch-water": {
+   "id": "ranch-water",
+   "name_th": "แรนช์ วอเตอร์",
+   "name_en": "Ranch Water",
+   "era": "modern-classic",
+   "era_th": "1950-2009",
+   "year": "2010s",
+   "creator": "บาร์ในเท็กซัส (ไม่ทราบผู้สร้างแน่ชัด)",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 20
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda water",
+     "ml": 120
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; ใช้ blanco 100% อากาเว",
+   "needs_bottles": [
+    "ocho-plata",
+    "cimarron-blanco",
+    "espolon-blanco"
+   ],
+   "needs_bottles_th": [
+    "โอโช ปลาตา",
+    "ซิมาร์รอน บลังโก",
+    "เอสโปโลน บลังโก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "tequila-soda": {
+   "id": "tequila-soda",
+   "name_th": "เตกีลา โซดา",
+   "name_en": "Tequila Soda",
+   "era": "contemporary",
+   "era_th": "2010 ขึ้นไป",
+   "year": null,
+   "creator": "สูตรของแอป",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 50
+    },
+    {
+     "item_th": "โซดา",
+     "item_en": "soda water",
+     "ml": 120
+    },
+    {
+     "item_th": "เลมอน",
+     "item_en": "lime",
+     "ml": 10
+    }
+   ],
+   "method": "Build",
+   "glass": "Highball",
+   "ice": "น้ำแข็งเต็มแก้ว",
+   "garnish": "สไลซ์เลมอน",
+   "notes_th": "50 มล.; ตัวที่ทำให้เห็นอากาเวชัดที่สุด",
+   "needs_bottles": [
+    "fortaleza-blanco",
+    "g4-blanco",
+    "tapatio-blanco"
+   ],
+   "needs_bottles_th": [
+    "ฟอร์ตาเลซา บลังโก",
+    "จีโฟร์ บลังโก",
+    "ตาปาติโอ บลังโก"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  },
+  "rosita": {
+   "id": "rosita",
+   "name_th": "โรซิตา",
+   "name_en": "Rosita",
+   "era": "classic",
+   "era_th": "คลาสสิก (ก่อนราวปี 1950)",
+   "year": "1980s",
+   "creator": "Gary Regan (ตามที่บันทึกไว้)",
+   "ingredients": [
+    {
+     "item_th": "เตกีลา",
+     "item_en": "tequila",
+     "ml": 45
+    },
+    {
+     "item_th": "คampari",
+     "item_en": "campari",
+     "ml": 15
+    },
+    {
+     "item_th": "เวอร์มุธแดง",
+     "item_en": "sweet vermouth",
+     "ml": 15
+    },
+    {
+     "item_th": "บิทเทอร์",
+     "item_en": "bitters",
+     "ml": 2
+    }
+   ],
+   "method": "Stir",
+   "glass": "Rocks",
+   "ice": "น้ำแข็งก้อนใหญ่",
+   "garnish": "เปลือกส้ม",
+   "notes_th": "45/15/15; ใช้ reposado",
+   "needs_bottles": [
+    "herradura-reposado",
+    "casamigos-reposado"
+   ],
+   "needs_bottles_th": [
+    "เอร์ราดูรา เรโปซาโด",
+    "คาซามีโกส เรโปซาโด"
+   ],
+   "source": {
+    "type": "practice",
+    "url": null,
+    "note": "สูตรมาตรฐานบาร์; ไม่ได้อ้างแหล่งที่มาในรอบนี้"
+   },
+   "confidence": "partial"
+  }
+ }
+}
