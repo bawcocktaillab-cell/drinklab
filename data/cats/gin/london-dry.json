@@ -2682,6 +2682,14 @@
      "source": "practice"
     },
     {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
      "name": "Pastiche Martini",
      "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
      "method": "Stir",
@@ -3310,6 +3318,14 @@
      "method": "Build",
      "glass": "Wine glass",
      "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
      "source": "practice"
     },
     {
@@ -3962,6 +3978,14 @@
      "source": "practice"
     },
     {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
      "name": "Pastiche Martini",
      "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
      "method": "Stir",
@@ -4155,6 +4179,628 @@
    "thai_availability": {
     "verified_listing": "https://bootleggersgroup.com/products/gin",
     "note": "Original, Jardin d'Ete and Juniper Decadence are all in the Bootleggers Group range in Bangkok; retail price not verified."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "London dry"
+  },
+  {
+   "id": "whitley-neill-connoisseurs-cut",
+   "name": "Whitley Neill Connoisseur's Cut",
+   "name_th": "ไวท์ลีย์ นีล คอนเนอซัวส์ คัต",
+   "abv": "47%",
+   "abv_note": "47%, 70 cl.",
+   "country": "United Kingdom",
+   "region": "Birmingham, England (Whitley Neill)",
+   "base_material": "Neutral grain spirit redistilled with botanicals",
+   "style_family": "London Dry",
+   "group": "London dry",
+   "style_key": "london-dry",
+   "what_makes_it_different": "It is the house's straight London Dry taken up to 47% and cut tighter, so the juniper and citrus are stronger and the finish is drier than the flavoured expressions that made the brand famous.",
+   "production": {
+    "method": "Distilled to a traditional London Dry recipe, bottled at 47% with the cut taken precisely so the botanical oils stay in.",
+    "defining_step": "A tighter cut at a higher strength: less of the run kept, more concentration.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Citrus peel",
+     "Coriander"
+    ],
+    "published_as": "partial",
+    "note": "The importer describes juniper and citrus as the heroes; the full bill is not published.",
+    "source": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+   },
+   "tasting": {
+    "nose": "Rich juniper and fresh citrus peel.",
+    "palate": "Full and dry: juniper, lemon and orange peel, a clean spice line.",
+    "finish": "Long and dry, with peel oil.",
+    "overall": "The serious bottle in the Whitley Neill range: a proper London Dry at 47% for Martinis and Negronis, with none of the fruit sweetness of the flavoured gins.",
+    "source": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+   },
+   "bartender_use": {
+    "role": "The house London Dry at strength for classic cocktails",
+    "classic_drinks": [
+     "Dry Martini",
+     "Negroni",
+     "Tom Collins"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a soft, fruity gin"
+    ],
+    "thai_bar_note": "Imported into Thailand by Jindi, so it sits on the same shelf as the flavoured range."
+   },
+   "history": {
+    "founded_by": "Whitley Neill (Johnny Neill)",
+    "year": "Range expanded in the 2010s",
+    "place": "Birmingham, England",
+    "why": "The house built its name on flavoured gins, and this expression returns to the family's distilling beginnings: a straight London Dry, cut higher, for people who make Martinis.",
+    "sources": [
+     "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/",
+     "publisher": "Jindi (Thai importer)",
+     "supports": "47%, 70 cl, London Dry, juniper and citrus, tight cut"
+    }
+   ],
+   "stills": "Pot still.",
+   "distillations": "Not published.",
+   "aroma_initial": "Juniper.",
+   "aroma_mid": "Lemon and orange peel.",
+   "aroma_late": "Dry spice.",
+   "texture_body": "Medium-full.",
+   "sweetness": "Low.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "finish_length": "Long.",
+   "intensity": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "expressions": [
+    {
+     "name": "Connoisseur's Cut",
+     "abv": "47%",
+     "age": "Unaged",
+     "production_difference": "Higher strength, tighter cut",
+     "taste_difference": "Juniper and peel, dry",
+     "when_to_use": "Martini, Negroni",
+     "thai_availability": "Imported into Thailand by Jindi"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "tanqueray",
+     "shared": "Both are 47%-class London Dry gins.",
+     "different": "Tanqueray is grapefruit-peel dry; Connoisseur's Cut is orange and lemon peel with a softer spice.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "widges",
+     "shared": "Both are straight London Dry for classics.",
+     "different": "Widges is 41.5% with cardamom; this is 47% and more juniper-forward.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "whitley-neill-lemongrass-ginger",
+     "shared": "Same house.",
+     "different": "That one is flavoured and 43%; this is a dry London Dry at 47%.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "47%.",
+     "London Dry on the label, not a flavoured expression.",
+     "Tight cut stated."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper, peel oil, dry long finish.",
+     "Mediocre: hot alcohol with no botanical weight."
+    ],
+    "misconceptions": [
+     "'Whitley Neill is all flavoured gin.' This is their dry London Dry.",
+     "'47% is only for cocktails.' It sips with water.",
+     "'Higher strength means harsher.' The tighter cut keeps it clean."
+    ],
+    "bar_value": "Earns a place as the house dry gin at strength: 6-8 drinks."
+   },
+   "thai_script": "ไวท์ลีย์ นีล คอนเนอซัวส์ คัต ครับ 47% ลอนดอนดรายแท้ ๆ ของค่ายนี้ จูนิเปอร์กับผิวส้มนำ ปลายแห้งยาว ต่างจากรุ่นปรุงกลิ่น เหมาะมาร์ตินีและเนโกรนิครับ",
+   "phonetic": "Connoisseur's Cut: kon-ne-ser kat",
+   "thai_avail": {
+    "verified_listing": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/",
+    "note": "Listed by the Thai importer Jindi; retail price not verified."
+   },
+   "recipes": [
+    [
+     "Dry Martini",
+     "At 47% it carries a proper Martini.",
+     "Shaking it."
+    ],
+    [
+     "Negroni",
+     "It holds against Campari.",
+     "Equal parts with a heavy vermouth."
+    ],
+    [
+     "Tom Collins",
+     "Long and dry at strength.",
+     "Too much syrup."
+    ]
+   ],
+   "timeline": [
+    [
+     "2010s",
+     "Connoisseur's Cut joins the range."
+    ],
+    [
+     "Today",
+     "47% in 70 cl."
+    ],
+    [
+     "Today",
+     "Imported into Thailand by Jindi."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "lemon",
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "coriander"
+    ],
+    "spices": [],
+    "sweet_syrups": [],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "dry vermouth",
+     "Campari"
+    ],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Cut",
+     "The point in the distillation where the distiller stops collecting, which sets how much oil and weight the gin keeps.",
+     "jindi"
+    ]
+   ],
+   "food_ok": [
+    "olives",
+    "fried seafood",
+    "hard cheese"
+   ],
+   "food_avoid": [
+    "cream",
+    "dessert"
+   ],
+   "distillation_detail": {
+    "stills": "Pot still.",
+    "distillations": "Not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit redistilled with botanicals",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "47%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper.",
+    "aroma_mid": "Lemon and orange peel.",
+    "aroma_late": "Dry spice.",
+    "texture_body": "Medium-full.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "why": "At 47% it carries a proper Martini.",
+     "beginner_mistake": "Shaking it.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "why": "It holds against Campari.",
+     "beginner_mistake": "Equal parts with a heavy vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "why": "Long and dry at strength.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2010s",
+     "event": "Connoisseur's Cut joins the range.",
+     "source": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    },
+    {
+     "year": "Today",
+     "event": "47% in 70 cl.",
+     "source": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    },
+    {
+     "year": "Today",
+     "event": "Imported into Thailand by Jindi.",
+     "source": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "dry vermouth",
+      "Campari"
+     ],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "olives",
+     "fried seafood",
+     "hard cheese"
+    ],
+    "avoid": [
+     "cream",
+     "dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Cut",
+     "meaning": "The point in the distillation where the distiller stops collecting, which sets how much oil and weight the gin keeps.",
+     "source": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Connoisseur's Cut",
+     "abv": "47%",
+     "age": "Unaged",
+     "production_difference": "Higher strength, tighter cut",
+     "taste_difference": "Juniper and peel, dry",
+     "when_to_use": "Martini, Negroni",
+     "thai_availability": "Imported into Thailand by Jindi"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "tanqueray",
+     "shared": "Both are 47%-class London Dry gins.",
+     "different": "Tanqueray is grapefruit-peel dry; Connoisseur's Cut is orange and lemon peel with a softer spice.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "widges",
+     "shared": "Both are straight London Dry for classics.",
+     "different": "Widges is 41.5% with cardamom; this is 47% and more juniper-forward.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "whitley-neill-lemongrass-ginger",
+     "shared": "Same house.",
+     "different": "That one is flavoured and 43%; this is a dry London Dry at 47%.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "47%.",
+     "London Dry on the label, not a flavoured expression.",
+     "Tight cut stated."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper, peel oil, dry long finish.",
+     "Mediocre: hot alcohol with no botanical weight."
+    ],
+    "misconceptions": [
+     "'Whitley Neill is all flavoured gin.' This is their dry London Dry.",
+     "'47% is only for cocktails.' It sips with water.",
+     "'Higher strength means harsher.' The tighter cut keeps it clean."
+    ],
+    "bar_value": "Earns a place as the house dry gin at strength: 6-8 drinks."
+   },
+   "guest_script": {
+    "thai": "ไวท์ลีย์ นีล คอนเนอซัวส์ คัต ครับ 47% ลอนดอนดรายแท้ ๆ ของค่ายนี้ จูนิเปอร์กับผิวส้มนำ ปลายแห้งยาว ต่างจากรุ่นปรุงกลิ่น เหมาะมาร์ตินีและเนโกรนิครับ",
+    "phonetic": "Connoisseur's Cut: kon-ne-ser kat",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://www.jindi.co.th/products/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/",
+    "note": "Listed by the Thai importer Jindi; retail price not verified."
    },
    "confidence": {
     "abv": "verified",
