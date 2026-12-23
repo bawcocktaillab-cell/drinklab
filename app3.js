@@ -1,0 +1,658 @@
+/* ---------------- drinks ---------------- */
+const DR = { idx: null, base: null };
+function drinkSlug(n) { return String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+async function ensureDrinks() {
+  if (DR.idx) return DR.idx;
+  const p = [ensureJSON('data/drinks.json'), ensureJSON('data/meta/base.json').catch(() => null), ensureJSON('data/meta/era.json').catch(() => null)];
+  const r = await Promise.all(p);
+  DR.idx = r[0] || {};
+  DR.base = r[1] || null;
+  DR.era = (r[2] && r[2].drinks) || {};
+  DR.eraRule = (r[2] && r[2].buckets) || {};
+  try {
+    const mt = await ensureJSON('data/meta/drinks-meta.json').catch(() => null);
+    if (mt && mt.drinks) {
+      DR.era = mt.drinks;
+      DR.eraLabelsTh = mt.era_labels_th || {};
+      DR.eraRuleText = mt.era_rule || '';
+      DR.generalSource = mt.general_source || '';
+      DR.garnishBasis = mt.garnish_basis_values || {};
+      DR.baseLabelsTh = mt.base_labels_th || {};
+    }
+  } catch (e) { }
+  try {
+    const list = await ensureJSON('data/drinks-index.json').catch(() => null);
+    const files = (list && list.files) || [{ file: 'data/drinks-extra.json', type: 'mixed' }];
+    for (const f of files) {
+      let j = null;
+      try { j = await ensureJSON(f.file); } catch (e) { j = null; }
+      const ex = normExtra(j, f.type);
+      Object.keys(ex).forEach(k => {
+        if (!DR.idx[k]) DR.idx[k] = ex[k];
+        else {
+          const core = DR.idx[k];
+          const merged = Object.assign({}, ex[k], core);
+          merged.brands = (core.brands || []).concat(ex[k].brands || []);
+          merged.n_brands = merged.brands.length;
+          if (!merged.type) merged.type = ex[k].type;
+          DR.idx[k] = merged;
+        }
+        if (ex[k].era_info) DR.era[k] = Object.assign({}, ex[k].era_info, DR.era[k] || {});
+      });
+    }
+  } catch (e) { }
+  return DR.idx;
+}
+function normExtra(j, type) {
+  if (!j) return {};
+  let arr = [];
+  if (Array.isArray(j)) arr = j;
+  else if (Array.isArray(j.drinks)) arr = j.drinks;
+  else if (j.drinks && typeof j.drinks === 'object') arr = Object.keys(j.drinks).map(k => Object.assign({ id: k }, j.drinks[k]));
+  else if (j.cocktails && typeof j.cocktails === 'object') arr = Object.keys(j.cocktails).map(k => Object.assign({ id: k }, j.cocktails[k]));
+  else if (typeof j === 'object') arr = Object.keys(j).filter(k => j[k] && (j[k].name || j[k].name_en || j[k].name_th)).map(k => Object.assign({ id: k }, j[k]));
+  const out = {};
+  arr.forEach(raw => {
+    if (!raw) return;
+    const d = Object.assign({}, raw);
+    const nm = d.name || d.name_en || d.name_th;
+    if (!nm) return;
+    const id = d.id || drinkSlug(nm);
+    if (!id) return;
+    d.id = id;
+    d.name = nm;
+    if (!d.ratio && Array.isArray(d.ingredients)) {
+      d.ratio = d.ingredients.map(x => [x.ml ? x.ml + ' ml' : '', (isTH() ? (x.item_th || x.item_en) : (x.item_en || x.item_th)) || ''].filter(Boolean).join(' ')).join(', ');
+    }
+    if (d.source && typeof d.source === 'object') {
+      if (!d.garnish_basis) d.garnish_basis = d.source.type === 'cited' ? 'documented' : 'house convention';
+      d.source_note = d.source.note || '';
+      d.source_type = d.source.type || '';
+      d.source = d.source.url || '';
+    }
+    if (d.era) {
+      const k = String(d.era).toLowerCase();
+      d.era = k.indexOf('modern') === 0 ? 'Modern classic' : k.indexOf('contemporary') === 0 ? 'Contemporary' : k.indexOf('classic') === 0 ? 'Classic' : d.era;
+    }
+    d.ext = true;
+    d.type = (j && j.meta && j.meta.category) || type || d.type || '';
+    if (d.n_brands == null) d.n_brands = 0;
+    if (!Array.isArray(d.brands)) d.brands = [];
+    out[id] = d;
+  });
+  return out;
+}
+const BASE_KEYS = { 'eau-de-vie': 'EauDeVie', 'eau de vie': 'EauDeVie', 'thai-spirit': 'Thai', rum: 'Rum', gin: 'Gin', vodka: 'Vodka', tequila: 'Tequila', whisky: 'Whisky', whiskey: 'Whisky', brandy: 'Brandy', cognac: 'Brandy', wine: 'Wine', thai: 'Thai', sake: 'Sake', soju: 'Soju', shochu: 'Shochu', vermouth: 'Vermouth', 'eau de vie': 'EauDeVie', grappa: 'Grappa', 'อื่น ๆ': 'Other' };
+function baseKeyOf(d) {
+  const raw = String((d && (d.base || d.base_spirit || d.spirit || (BASE_KEYS[d && d.type] ? d.type : ''))) || '').trim().toLowerCase();
+  if (raw && BASE_KEYS[raw]) return BASE_KEYS[raw];
+  if (raw) { for (const k in BASE_KEYS) if (raw.indexOf(k) >= 0) return BASE_KEYS[k]; }
+  return drinkBase(d);
+}
+function eraOf(d) {
+  const m = (DR.era && DR.era[d && d.id]) || null;
+  if (m) return m;
+  if (d && d.era) return { era: d.era, year: d.year, creator: d.creator, bar: d.venue };
+  return null;
+}
+function eraKeyOf(e) {
+  const v = String((e && e.era) || '').toLowerCase();
+  if (!v) return 'none';
+  if (v.indexOf('modern') === 0) return 'modern';
+  if (v.indexOf('contemporary') === 0) return 'contemporary';
+  if (v.indexOf('classic') === 0) return 'classic';
+  return 'none';
+}
+function baseLabel(k) {
+  const t = (DR.baseLabelsTh || {})[k];
+  if (isTH()) return t || DRBASE_TH[k] || k;
+  return k;
+}
+function eraLabel(e) {
+  const raw = String((e && e.era) || '');
+  if (!raw || eraKeyOf(e) === 'none') return g2('ไม่ทราบที่มา', 'not established');
+  if (isTH()) {
+    const m = DR.eraLabelsTh || {};
+    const hit = Object.keys(m).find(k => k.toLowerCase() === raw.toLowerCase());
+    if (hit) return m[hit];
+  }
+  return raw;
+}
+function eraBadge(d) {
+  const e = eraOf(d);
+  const k = eraKeyOf(e);
+  const txt = eraLabel(e) + ((e && e.year && e.year !== 'not established') ? ' · ' + e.year : '');
+  return `<span class="chip era-${esc(k)}">${esc(txt)}</span>`;
+}
+const PRECISION = {
+  'exact': ['ระบุปีได้', 'exact'],
+  'decade': ['ระดับทศวรรษ', 'decade'],
+  'circa': ['ราว', 'circa'],
+  'period': ['ช่วงเวลา', 'period'],
+  'first written mention': ['หลักฐานลายลักษณ์ครั้งแรก', 'first written mention'],
+  'parent drink': ['สืบทอดจากสูตรต้นทาง', 'inherited from the parent drink'],
+  'century': ['ระดับศตวรรษ', 'century'],
+  'not established': ['ไม่ทราบ', 'not established']
+};
+function precisionLabel(p) {
+  const v = PRECISION[String(p || '').trim()];
+  if (!v) return g2('ไม่ทราบ', 'not established');
+  return g2(v[0], v[1]);
+}
+function naVal(v, fallbackTh, fallbackEn) {
+  const s = String(v == null ? '' : v).trim();
+  if (!s || s.toLowerCase() === 'not established') return `<span class="na">${esc(g2(fallbackTh || 'ไม่ทราบ', fallbackEn || 'not established'))}</span>`;
+  return esc(s);
+}
+function garnishChip(basis) {
+  const b = String(basis || '').trim();
+  if (b === 'documented') return `<span class="chip gold">${esc(g2('มีหลักฐาน', 'documented'))}</span>`;
+  if (b.indexOf('inherited') >= 0) return `<span class="chip warn">${esc(g2('สืบทอดจากสูตรต้นทาง', 'inherited from the parent drink'))}</span>`;
+  if (b.indexOf('house') >= 0) return `<span class="chip warn">${esc(g2('ธรรมเนียมของร้าน ไม่ใช่ตำรา', 'house convention, not documented'))}</span>`;
+  return `<span class="chip coming">${esc(g2('ไม่มีหลักฐาน', 'not established'))}</span>`;
+}
+function eraSection(d) {
+  const e = eraOf(d);
+  const rule = String((DR.eraRuleText || '') || '');
+  const legend = rule ? `<p class="f" style="font-size:13px">${esc(rule)}</p>` : '';
+  const srcs = (e && e.sources && e.sources.length) ? e.sources : [];
+  const body = e
+    ? `<div class="kv"><div class="k">${esc(g2('ยุค', 'Era'))}</div><div class="v">${esc(eraLabel(e))}</div></div>
+       <div class="kv"><div class="k">${esc(g2('ปี', 'Year'))}</div><div class="v">${(e.year && e.year !== 'not established') ? `<b>${esc(e.year)}</b> · ${esc(precisionLabel(e.year_precision))}` : naVal(e.year, 'ไม่ทราบปี', 'not established')}</div></div>
+       <div class="kv"><div class="k">${esc(g2('ผู้สร้าง', 'Creator'))}</div><div class="v">${naVal(e.creator, 'ไม่ทราบผู้สร้าง', 'not established')}</div></div>
+       <div class="kv"><div class="k">${esc(g2('บาร์ / ที่มา', 'Bar / origin'))}</div><div class="v">${naVal(e.bar, 'ไม่ทราบที่มา', 'not established')}</div></div>
+       ${e.era_note ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุยุค', 'Era note'))}</div><div class="v" style="font-size:13px">${esc(e.era_note)}</div></div>` : ''}`
+    : `<p class="f">${esc(g2('ยังไม่มีข้อมูลยุคของสูตรนี้', 'No era recorded for this recipe.'))}</p>`;
+  const garnish = e
+    ? `<div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${naVal(e.garnish, 'ไม่มีข้อมูลเครื่องตกแต่ง', 'not established')} ${garnishChip(e.garnish_basis)}</div></div>
+       ${e.garnish_note ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุเครื่องตกแต่ง', 'Garnish note'))}</div><div class="v" style="font-size:13px">${esc(e.garnish_note)}</div></div>` : ''}`
+    : '';
+  const history = e && e.history ? `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v" style="font-size:14px">${esc(e.history)}</div></div>` : `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${naVal('', 'ยังไม่มีข้อมูลที่ตรวจแล้ว', 'not established')}</div></div>`;
+  const sourceRow = (srcs.length || (e && e.source)) ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Sources'))}</div><div class="v src-list">${(srcs.length ? srcs : [e.source]).map(u2 => `<div><a href="${esc(u2)}" target="_blank" rel="noopener">${esc(u2)}</a></div>`).join('')}</div></div>` : '';
+  return sec('drera', 'ERA AND GARNISH', 'drink.era', body + garnish + history + sourceRow + `<div class="subsec-label">${esc(g2('เกณฑ์ที่ใช้', 'The rule used'))}</div>${legend}${DR.generalSource ? `<div class="kv"><div class="k">${esc(g2('แหล่งอ้างอิงหลัก', 'General source'))}</div><div class="v src-list"><a href="${esc(DR.generalSource)}" target="_blank" rel="noopener">${esc(DR.generalSource)}</a></div></div>` : ''}`);
+}
+
+function drinkLink(name, cls) {
+  const sl = drinkSlug(name);
+  if (!sl) return esc(name);
+  return `<a class="${cls || 'drinklink'}" href="#/drink/${sl}">${esc(name)}</a>`;
+}
+function needsBlock(d) {
+  const needs = Array.isArray(d.needs_bottles) ? d.needs_bottles : [];
+  const note = d.needs_note_th ? `<div class="kv"><div class="k">${esc(g2('ทำไมขวดนี้', 'Why this bottle'))}</div><div class="v" style="font-size:13px">${esc(d.needs_note_th)}</div></div>` : '';
+  if (needs.length) {
+    const cat = CATS.files[d.type] || {};
+    const rows = needs.map((id, i) => {
+      const b = (cat.brands || []).find(x => x.id === id);
+      const nm = (isTH() && d.needs_bottles_th && d.needs_bottles_th[i]) ? d.needs_bottles_th[i] : (b ? (b.name_th || b.name) : id);
+      const href = b ? `#/cat/${esc(d.type)}/brand/${esc(id)}` : `#/cat/${esc(d.type)}`;
+      return `<a class="kv rowlink" href="${href}"><div class="k">${esc(nm)}</div><div class="v" style="font-size:13px">${esc(b ? (b.abv || '') : '')}</div></a>`;
+    }).join('');
+    return `<p class="f">${esc(g2('ขวดที่ต้องใช้', 'The bottle this needs'))}</p>${rows}${note}`;
+  }
+  if (d.needs_category_th) {
+    return `<p class="f">${esc(d.needs_category_th)}</p>${note}`;
+  }
+  if (d.works_with_any_eau_de_vie) {
+    return `<p class="f">${esc(g2('สูตรนี้ใช้โอเดอวีผลไม้อะไรก็ได้', 'This recipe works with any fruit eau de vie'))}</p>${note}`;
+  }
+  return `<p class="f">${esc(g2('สูตรนี้ใช้' + baseLabel(baseKeyOf(d)) + 'ได้ทุกขวด', 'This recipe works with any ' + baseKeyOf(d).toLowerCase()))} · <a href="#/drinks?base=${esc(baseKeyOf(d))}">${esc(baseLabel(baseKeyOf(d)))} →</a></p>${note}`;
+}
+function viewDrink(id) {
+  const d = DR.idx && DR.idx[id];
+  if (!d) return `<div class="empty">—</div>`;
+  const th = (S.th.drinks && S.th.drinks[d.name]) || '';
+  const parts = String(d.ratio || '').split(/,\s*/).filter(Boolean);
+  const rows = parts.map(p => `<div class="kv"><div class="k">${esc(ingTH(p.replace(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*/i, '').replace(/^fresh\s+/i, '')))}</div><div class="v"><b>${esc((p.match(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?/i) || [''])[0])}</b></div></div>`).join('');
+  const mshort = /shake/i.test(d.method || '') ? g2('เขย่า', 'Shake') : /stir/i.test(d.method || '') ? g2('กวน', 'Stir') : /build/i.test(d.method || '') ? g2('เสิร์ฟในแก้ว', 'Build') : g2('วิธี', 'Method');
+  const brands = (d.brands || []).map(b => `<a class="kv rowlink" href="${esc(brandHref(b.id))}"><div class="k">${esc(b.name)}</div><div class="v" style="font-size:13px">${esc(b.adjustment || '')}</div></a>`).join('');
+  return `<div class="hero" style="padding:18px 0 4px">
+    <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
+    <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
+    <h1 style="font-size:30px">${esc(d.name)}</h1>
+    ${th ? `<div class="th-name" style="font-size:16px">${esc(th)}</div>` : ''}
+    <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span>${d.n_brands ? `<span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span>` : `<span class="chip gold">${esc(g2('ใช้' + baseLabel(baseKeyOf(d)) + 'อะไรก็ได้', 'works with any ' + baseKeyOf(d).toLowerCase()))}</span>`}${(d.type && d.type !== 'mixed' && typeLabel(d.type) !== baseLabel(baseKeyOf(d))) ? `<span class="chip">${esc(typeLabel(d.type))}</span>` : ''}${eraBadge(d)}</div>
+  </div>
+  ${sec('dring', 'RECIPE', 'drink.recipe', rows + ((d.n_brands !== 0 && d.variants && d.variants.length) ? `<div class="kv"><div class="k">${esc(g2('สัดส่วนอื่น', 'Other versions'))}</div><div class="v" style="font-size:13px">${d.variants.map(esc).join(' · ')}</div></div>` : ''))}
+  ${sec('drmethod', 'METHOD', 'drink.method', `<div class="kv"><div class="k">${esc(g2('วิธี', 'Method'))}</div><div class="v">${esc(d.method || '')}</div></div><div class="kv"><div class="k">${esc(g2('แก้ว', 'Glass'))}</div><div class="v">${esc(d.glass || '')}</div></div>${d.source ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Source'))}</div><div class="v src-list"><a href="${esc(d.source)}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div>` : ''}`)}
+  ${eraSection(d)}
+  ${brands ? sec('drbrands', 'WHICH BOTTLE', 'drink.brands', brands) : sec('drbrands', 'WHICH BOTTLE', 'drink.brands', needsBlock(d))}`;
+}
+
+
+/* ---------------- cocktail list ---------------- */
+function drinkBase(d) {
+  const raw = String((d && (d.base || d.base_spirit || d.spirit || (BASE_KEYS[d && d.type] ? d.type : ''))) || '').trim().toLowerCase();
+  if (raw && BASE_KEYS[raw]) return BASE_KEYS[raw];
+  if (DR.base && d && DR.base[d.id]) return DR.base[d.id];
+  const t = ((d.ratio || '') + ' ' + (d.name || '')).toLowerCase();
+  if (/\bgin\b|negroni|martini|gimlet/.test(t)) return 'Gin';
+  if (/\bvodka\b|moscow|cosmo/.test(t)) return 'Vodka';
+  if (/\btequila\b|mezcal|margarita/.test(t)) return 'Tequila';
+  if (/\bwhisk(e)?y\b|scotch|bourbon|\brye\b/.test(t)) return 'Whisky';
+  if (/\bcognac\b|brandy|sidecar/.test(t)) return 'Brandy';
+  if (/champagne|prosecco|sparkling/.test(t)) return 'Wine';
+  if (/\brum\b|rhum|cachaca|cachaça|mai tai|mojito|daiquiri/.test(t)) return 'Rum';
+  return 'Other';
+}
+const DRBASE_TH = { EauDeVie: 'โอ เดอ วี', Rum: 'รัม', Gin: 'จิน', Thai: 'เหล้าไทย', Vodka: 'วอดก้า', Tequila: 'เตกีลา', Whisky: 'วิสกี้', Brandy: 'บรั่นดี', Wine: 'ไวน์', Bitter: 'บิตเทอร์ / อะเปอริทิโว', Liqueur: 'ลิเคียว', Other: 'อื่น ๆ' };
+function viewDrinks(q, base) {
+  if (!DR.idx) return `<div class="empty">…</div>`;
+  const all = Object.keys(DR.idx).map(k => DR.idx[k]);
+  const bases = {};
+  all.forEach(d => { const b = drinkBase(d); bases[b] = (bases[b] || 0) + 1; });
+  const order = ['Rum', 'Gin', 'EauDeVie', 'Whisky', 'Bitter', 'Vodka', 'Tequila', 'Brandy', 'Liqueur', 'Wine', 'Thai', 'Other'].filter(b => bases[b]);
+  const term = (q || '').toLowerCase();
+  const chips = [`<a class="chip ${!base ? 'gold' : ''}" href="#/drinks">${esc(g2('ทั้งหมด', 'All'))} · ${all.length}</a>`]
+    .concat(order.map(b => `<a class="chip ${base === b ? 'gold' : ''}" href="#/drinks?base=${esc(b)}">${esc(baseLabel(b))} · ${bases[b]}</a>`)).join('');
+  const groups = order.filter(b => !base || b === base).map(b => {
+    const list = all.filter(d => drinkBase(d) === b && (!term || (d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(term) >= 0))
+      .sort((x, y) => x.name.localeCompare(y.name));
+    if (!list.length) return '';
+    return `<div class="group-head"><h2>${esc(baseLabel(b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
+      <div class="drinklist">${list.map(d => `<a class="drinkrow" href="#/drink/${esc(d.id)}">
+        <b>${esc(d.name)}</b>${(S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
+        <span class="dmeta">${esc(d.glass || '')}${d.n_brands ? ' · ' + d.n_brands + ' ' + esc(g2('ขวด', 'bottles')) : ''} · ${esc(eraLabel(eraOf(d)) + ((eraOf(d) && eraOf(d).year && eraOf(d).year !== 'not established') ? ' ' + eraOf(d).year : ''))}</span></a>`).join('')}</div>`;
+  }).join('');
+  return `<div class="hero" style="padding:18px 0 4px">
+    <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
+    <div class="eyebrow" style="margin-top:14px">COCKTAILS · ${all.length}</div>
+    <h1 style="font-size:30px">${esc(g2('ค็อกเทลทั้งหมด', 'Every cocktail'))}</h1>
+    <p>${esc(g2('ทุกสูตรที่อยู่ในคลัง แยกตามเหล้าหลัก แตะชื่อเพื่อเปิดสูตรเต็ม', 'Every recipe in the library, grouped by base spirit. Tap a name for the full recipe.'))}</p>
+  </div>
+  <div class="drinksearch"><input type="search" id="drinkq" placeholder="${esc(g2('ค้นหาชื่อค็อกเทล', 'Search a cocktail'))}" value="${esc(q || '')}" autocomplete="off"></div>
+  <div class="chips">${chips}</div>
+  ${groups || `<div class="empty">${esc(g2('ไม่พบสูตรที่ตรงกับคำค้น', 'No recipe matches that search'))}</div>`}`;
+}
+
+/* ---------------- router ---------------- */
+function parseHash() {
+  const raw = location.hash.replace(/^#\/?/, '');
+  const [path, qs] = raw.split('?');
+  return { seg: path.split('/').filter(Boolean), q: new URLSearchParams(qs || '') };
+}
+let ROUTE_TOKEN = 0;
+async function render() {
+  if (!S.en) return;
+  const token = ++ROUTE_TOKEN;
+  const seg0 = parseHash().seg;
+  try {
+    if (seg0[0] === 'brand' && seg0[1]) await ensureBrand(seg0[1]);
+    else if (seg0[0] === 'regions') await ensureRegions();
+    else if (seg0[0] === 'compare') await ensureCompare();
+    else if (seg0[0] === 'mixer') await ensureMixer();
+    else if (seg0[0] === 'gin') { location.replace('#/cat/gin' + (seg0.length > 1 ? '/' + seg0.slice(1).join('/') : '')); return; }
+    else if (seg0[0] === 'spirits') { await ensureCats(); }
+    else if (seg0[0] === 'nophoto') { await ensureGin(); await ensureCats(); for (const c of catList()) { await ensureCat(c.id); } }
+    else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'compare') await ensureCatCompare(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
+    else if (seg0[0] === 'drink' || seg0[0] === 'drinks') { await ensureDrinks(); const dd = DR.idx[seg0[1]]; await ensureCats(); if (dd && dd.type && catMeta(dd.type)) await ensureCat(dd.type); }
+    else if (seg0[0] === 'search') { await ensureDrinks(); await ensureCats(); }
+  } catch (err) { /* view renders with what it has */ }
+  if (token !== ROUTE_TOKEN) return;
+  renderNow();
+}
+function renderNow() {
+  if (!S.en) return;
+  const { seg, q } = parseHash();
+  const v = $('#view');
+  let html = '', tab = 'home';
+  if (seg[0] === 'drinks') html = viewDrinks(q.get('q') || '', q.get('base') || '');
+  else if (seg[0] === 'drink' && seg[1]) html = viewDrink(seg[1]);
+  else if (seg[0] === 'gin') { if (seg[1] === 'brand' && seg[2]) html = viewGinBrand(seg[2]); else if (seg[1] === 'styles') html = viewGinStyles(); else html = viewGin(); }
+  else if (seg[0] === 'brand') html = viewBrand(seg[1]);
+  else if (seg[0] === 'regions') html = viewRegions(seg[1]);
+  else if (seg[0] === 'compare') { html = viewCompare(); tab = 'compare'; }
+  else if (seg[0] === 'mixer') {
+    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('str') || q.get('n'))) {
+      S.mixerHash = location.hash;
+      if (q.get('dir')) S.mixer.dir = q.get('dir');
+      if (q.get('str')) S.mixer.strength = q.get('str');
+      if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 2));
+      S.mixerResults = generate();
+    }
+    html = viewMixer(); tab = 'mixer';
+  }
+  else if (seg[0] === 'search') { html = viewSearch(q.get('q') || ''); tab = 'search'; }
+  else if (seg[0] === 'spirits') { html = viewSpirits(); tab = 'spirits'; }
+  else if (seg[0] === 'nophoto') { html = viewNoPhoto(); tab = 'spirits'; }
+  else if (seg[0] === 'cat' && seg[1]) {
+    if (seg[2] === 'styles') html = viewCatStyles(seg[1]);
+    else if (seg[2] === 'compare') html = viewCatCompare(seg[1]);
+    else if (seg[2] === 'brand' && seg[3]) html = viewCatBrand(seg[1], seg[3]);
+    else html = viewCat(seg[1]);
+    tab = 'spirits';
+  }
+  else if (seg[0] === 'basics') html = viewBasics();
+  else html = viewHome();
+  v.innerHTML = html;
+  wireInstall();
+  if (!DR.idx && document.getElementById('statDrinks')) {
+    ensureDrinks().then(() => { const e = document.getElementById('statDrinks'); if (e && DR.idx) e.textContent = Object.keys(DR.idx).length; }).catch(() => { });
+  }
+  $$('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
+  window.scrollTo(0, 0);
+  if (q.get('only')) {
+    const id = q.get('only').indexOf('s-') === 0 ? q.get('only') : 's-' + q.get('only');
+    const keep = document.getElementById(id);
+    if (keep) {
+      $$('.sec').forEach(x => { if (x !== keep) x.style.display = 'none'; });
+      const j = $('.jump'); if (j) j.style.display = 'none';
+    }
+  }
+  if (q.get('at')) {
+    const el = document.getElementById(q.get('at'));
+    if (el) {
+      const y = el.getBoundingClientRect().top + window.pageYOffset - 64;
+      window.scrollTo(0, Math.max(0, y));
+      setTimeout(() => window.scrollTo(0, Math.max(0, y)), 350);
+    }
+  }
+}
+function applyLang(l) {
+  S.lang = l;
+  document.body.dataset.lang = l;
+  document.documentElement.lang = l;
+  $$('[data-lang-btn]').forEach(b => b.classList.toggle('on', b.dataset.langBtn === l));
+  try { localStorage.setItem('dl-lang', l); } catch (e) { }
+  if (S.en) { S.mixerResults = null; render(); }
+}
+
+/* ---------------- events ---------------- */
+function onClick(e) {
+  const t = e.target;
+  const langBtn = t.closest('[data-lang-btn]');
+  if (langBtn) { applyLang(langBtn.dataset.langBtn); return; }
+
+  const cmpBtn = t.closest('[data-toggle-all]');
+  if (cmpBtn) {
+    S.cmpAll = !S.cmpAll;
+    render();
+    const box = document.getElementById('cmpall');
+    if (box && S.cmpAll) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
+  const enChip = t.closest('[data-toggle-en]');
+  if (enChip) {
+    const s = enChip.closest('.sec');
+    if (s) { s.classList.toggle('show-en'); enChip.classList.toggle('on'); }
+    return;
+  }
+  const jump = t.closest('[data-jump]');
+  if (jump) {
+    e.preventDefault();
+    const el = document.getElementById(jump.dataset.jump);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
+  const dirBtn = t.closest('[data-dir]');
+  if (dirBtn) { S.mixer.dir = dirBtn.dataset.dir; S.mixerResults = null; render(); return; }
+  const strBtn = t.closest('[data-str]');
+  if (strBtn) { S.mixer.strength = strBtn.dataset.str; S.mixerResults = null; render(); return; }
+  const step = t.closest('[data-step]');
+  if (step) {
+    S.mixer.count = Math.max(1, Math.min(5, S.mixer.count + Number(step.dataset.step)));
+    render();
+    return;
+  }
+  if (t.closest('#build')) {
+    S.mixerResults = generate();
+    render();
+    const el = $('.results');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
+}
+function onInput(e) {
+  if (e.target.id === 'drinkq') {
+    const term = e.target.value.toLowerCase().trim();
+    document.querySelectorAll('#view .drinkrow').forEach(a => {
+      a.style.display = (!term || a.textContent.toLowerCase().indexOf(term) >= 0) ? '' : 'none';
+    });
+    document.querySelectorAll('#view .group-head').forEach(h => {
+      const list = h.nextElementSibling;
+      if (!list) return;
+      const any = [...list.querySelectorAll('.drinkrow')].some(a => a.style.display !== 'none');
+      h.style.display = list.style.display = any ? '' : 'none';
+      list.style.display = any ? '' : 'none';
+    });
+    return;
+  }
+  if (e.target.id !== 'q') return;
+  const q = e.target.value;
+  const box = $('#results');
+  if (box) box.innerHTML = searchResults(q);
+}
+
+/* ---------------- install prompt ---------------- */
+let installEvt = null;
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  installEvt = e;
+  document.body.classList.add('can-install');
+});
+window.addEventListener('appinstalled', () => {
+  installEvt = null;
+  document.body.classList.remove('can-install');
+});
+function wireInstall() {
+  const btn = document.getElementById('installbtn');
+  if (!btn) return;
+  btn.addEventListener('click', async () => {
+    if (!installEvt) return;
+    installEvt.prompt();
+    try { await installEvt.userChoice; } catch (e) { }
+    installEvt = null;
+    document.body.classList.remove('can-install');
+  });
+}
+
+/* ---------------- boot ---------------- */
+function syncCounts() {
+  const st = S.en.stats || {};
+  const nB = st.brands || S.en.brands.length;
+  const nD = st.drinks || 0;
+  const nG = (S.en.groups || []).length;
+  UI['home.allRums'] = ['ทั้ง ' + nB + ' ขวด', 'All ' + nB + ' bottles'];
+  UI['home.regions'] = ['พื้นที่ผลิต ' + nG + ' กลุ่ม', nG + ' production groups'];
+  UI['mixer.honest'] = ['เครื่องมือนี้เลือกจากค็อกเทล ' + nD + ' สูตรที่อยู่ในคลังของแอป ไม่ได้คิดสูตรใหม่ขึ้นมา และเลือกจากคะแนนรสของรัมแต่ละขวดกับวัตถุดิบในสูตร ไม่ได้สุ่ม',
+                        'This picks from the ' + nD + ' cocktails already in the library. It does not invent new drinks, and it chooses from each rum\'s taste scores and the ingredients in the spec, not at random.'];
+  UI['search.hint'] = ['พิมพ์เพื่อค้นหาทั่วทั้ง ' + nB + ' ขวดและ ' + nD + ' สูตร', 'Type to search all ' + nB + ' bottles and ' + nD + ' drinks'];
+}
+
+async function boot() {
+  let saved = null;
+  try { saved = localStorage.getItem('dl-lang'); } catch (e) { }
+  if (saved === 'en' || saved === 'th') S.lang = saved;
+  try {
+    const enRes = await fetch(stamped('data/index.json'), { cache: 'no-cache' });
+    if (!enRes.ok) throw new Error('data/index.json HTTP ' + enRes.status);
+    S.en = await enRes.json();
+    S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, S.en.th || {});
+    mergeTH(S.en.th);
+    syncCounts();
+    try { S.chunks = await ensureJSON('data/meta/chunks.json'); } catch (e) { S.chunks = S.en.chunks || {}; }
+    try {
+      const ex = await ensureJSON('data/meta/extra.json');
+      (ex.groups || []).forEach(g => { if (!(S.en.groups || []).some(x => x.id === g.id)) S.en.groups.push(g); });
+      (ex.brands || []).forEach(b => { if (!S.en.brands.some(x => x.id === b.id)) S.en.brands.push(b); });
+      Object.keys(ex.chunks || {}).forEach(k => { S.chunks[k] = ex.chunks[k]; });
+      if (ex.stats) ['brands', 'drinks', 'expr', 'sources'].forEach(k => { if (ex.stats[k]) S.en.stats[k] = (S.en.stats[k] || 0) + ex.stats[k]; });
+      mergeTH(ex.th);
+      syncCounts();
+    } catch (e) { }
+    try {
+      const im = await ensureJSON('data/img-thai.json');
+      Object.keys(im).forEach(id => {
+        IMGX[id] = im[id];
+        const sm = S.en.brands.find(b => b.id === id);
+        if (sm) sm.images = { bottle_image_url: im[id], source: 'his own photo, cropped and converted' };
+      });
+    } catch (e) { }
+    try { mergeTH(await ensureJSON('data/meta/th-names.json')); } catch (e) { }
+    try {
+      const its = await ensureJSON('data/img-thai-spirits.json');
+      Object.keys(its || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = its[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {})['thai-spirits'] || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const ish = await ensureJSON('data/img-shochu.json');
+      Object.keys(ish || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = ish[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).shochu || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const isj = await ensureJSON('data/img-soju.json');
+      Object.keys(isj || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = isj[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).soju || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const igr = await ensureJSON('data/img-grappa.json');
+      Object.keys(igr || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = igr[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).grappa || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const isk = await ensureJSON('data/img-sake.json');
+      Object.keys(isk || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = isk[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).sake || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const iv = await ensureJSON('data/img-vermouth.json');
+      Object.keys(iv || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = iv[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).vermouth || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const ig = await ensureJSON('data/img-gin.json');
+      Object.keys(ig || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = ig[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).gin || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const ic = await ensureJSON('data/img-cognac.json');
+      Object.keys(ic || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = ic[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).cognac || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const iz = await ensureJSON('data/img-mezcal.json');
+      Object.keys(iz || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = iz[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).mezcal || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const it = await ensureJSON('data/img-tequila.json');
+      Object.keys(it || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = it[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).tequila || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const iv = await ensureJSON('data/img-vodka.json');
+      Object.keys(iv || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = iv[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (((CATS.files || {}).vodka || {}).brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source_page: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const iw = await ensureJSON('data/img-whisky.json');
+      Object.keys(iw || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = iw[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = ((CATS.files || {}).whisky || {}).brands ? CATS.files.whisky.brands.find(x => x.id === id) : null;
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source: v.source || '' });
+      });
+    } catch (e) { }
+    try {
+      const ib = await ensureJSON('data/img-brands.json');
+      Object.keys(ib || {}).forEach(id => {
+        const v = ib[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+        const b = (S.en.brands || []).find(x => x.id === id);
+        if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source: v.source || '', image_kind: v.kind || '' });
+      });
+    } catch (e) { }
+    const qp = parseHash().q.get('lang');
+    if (qp === 'en' || qp === 'th') S.lang = qp;
+    buildIndex();
+    document.addEventListener('click', onClick);
+    document.addEventListener('input', onInput);
+    window.addEventListener('hashchange', render);
+    applyLang(S.lang);
+  } catch (err) {
+    $('#view').innerHTML = `<div class="empty">โหลดข้อมูลไม่สำเร็จ / Could not load data<br><span style="font-size:12px">${esc(err.message)}</span></div>`;
+  }
+}
+boot();
