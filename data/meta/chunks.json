@@ -1,1 +1,271 @@
-{"cuban-spanish-1-a":{"group":"cuban-spanish","brands":["bacardi-carta-blanca","havana-club-3","diplomatico-reserva-exclusiva","ron-zacapa-23","havana-club-7"]},"cuban-spanish-1-b":{"group":"cuban-spanish","brands":["bacardi-reserva-ocho","flor-de-cana-7","flor-de-cana-12","santa-teresa-1796","matusalem-gran-reserva-15"]},"cuban-spanish-2":{"group":"cuban-spanish","brands":["ron-abuelo-7","ron-abuelo-12","pampero-aniversario","brugal-1888","barcelo-imperial","zacapa-xo","ron-del-barrilito-3-stars","flor-de-cana-18","havana-club-seleccion-de-maestros"]},"jamaican-a":{"group":"jamaican","brands":["appleton-estate-signature","wray-and-nephew-overproof","smith-and-cross","appleton-estate-12","hampden-hlcf"]},"jamaican-b":{"group":"jamaican","brands":["rum-bar-gold","appleton-estate-21","worthy-park-109","rum-fire","rum-bar-white-overproof"]},"bajan-british-1":{"group":"bajan-british","brands":["mount-gay-eclipse","mount-gay-xo","pussers","goslings-black-seal","myerss","lambs-navy","doorlys-12","saint-nicholas-abbey-5","pussers-gunpowder-proof","woods-100"]},"bajan-british-2":{"group":"bajan-british","brands":["angostura-1919","angostura-1824","scarlet-ibis","cockspur-vsor","mount-gay-black-barrel","planteray-original-dark","planteray-oftd","plantation-original-dark-overproof"]},"demeraran":{"group":"demeraran","brands":["el-dorado-12","el-dorado-15","lemon-hart-151","hamilton-151","el-dorado-21"]},"agricole":{"group":"agricole","brands":["chalong-bay-pure-series","clement-vsop","trois-rivieres-vsop","neisson-vieux","rhum-jm-vsop","barbancourt-5-star","rhum-jm-xo","neisson-blanc-55","damoiseau-vsop","saint-james-cuvee-1765"]},"thai":{"group":"thai","brands":["sangsom","phraya","mekhong"]},"spiced-modern":{"group":"spiced-modern","brands":["captain-morgan-original-spiced","malibu","kraken","sailor-jerry","dead-mans-fingers","bumbu","don-papa"]},"brazilian":{"group":"brazilian","brands":["leblon-cachaca","novo-fogo-silver"]}}
+{
+ "agricole-a": {
+  "group": "agricole",
+  "brands": [
+   "barbancourt-5-star",
+   "chalong-bay-pure-series"
+  ]
+ },
+ "agricole-b": {
+  "group": "agricole",
+  "brands": [
+   "clement-vsop",
+   "damoiseau-vsop"
+  ]
+ },
+ "agricole-c": {
+  "group": "agricole",
+  "brands": [
+   "neisson-blanc-55",
+   "neisson-vieux"
+  ]
+ },
+ "agricole-d": {
+  "group": "agricole",
+  "brands": [
+   "rhum-jm-vsop",
+   "rhum-jm-xo"
+  ]
+ },
+ "agricole-e": {
+  "group": "agricole",
+  "brands": [
+   "saint-james-cuvee-1765",
+   "trois-rivieres-vsop"
+  ]
+ },
+ "bajan-british-a": {
+  "group": "bajan-british",
+  "brands": [
+   "angostura-1824",
+   "angostura-1919"
+  ]
+ },
+ "bajan-british-b": {
+  "group": "bajan-british",
+  "brands": [
+   "cockspur-vsor",
+   "doorlys-12"
+  ]
+ },
+ "bajan-british-c": {
+  "group": "bajan-british",
+  "brands": [
+   "goslings-black-seal",
+   "lambs-navy"
+  ]
+ },
+ "bajan-british-d": {
+  "group": "bajan-british",
+  "brands": [
+   "mount-gay-black-barrel",
+   "mount-gay-eclipse"
+  ]
+ },
+ "bajan-british-e": {
+  "group": "bajan-british",
+  "brands": [
+   "mount-gay-xo",
+   "myerss"
+  ]
+ },
+ "bajan-british-f": {
+  "group": "bajan-british",
+  "brands": [
+   "plantation-original-dark-overproof",
+   "planteray-oftd"
+  ]
+ },
+ "bajan-british-g": {
+  "group": "bajan-british",
+  "brands": [
+   "planteray-original-dark",
+   "pussers"
+  ]
+ },
+ "bajan-british-h": {
+  "group": "bajan-british",
+  "brands": [
+   "pussers-gunpowder-proof",
+   "saint-nicholas-abbey-5"
+  ]
+ },
+ "bajan-british-i": {
+  "group": "bajan-british",
+  "brands": [
+   "scarlet-ibis",
+   "woods-100"
+  ]
+ },
+ "brazilian": {
+  "group": "brazilian",
+  "brands": [
+   "leblon-cachaca",
+   "novo-fogo-silver"
+  ]
+ },
+ "cuban-spanish-a": {
+  "group": "cuban-spanish",
+  "brands": [
+   "bacardi-carta-blanca",
+   "bacardi-reserva-ocho"
+  ]
+ },
+ "cuban-spanish-b": {
+  "group": "cuban-spanish",
+  "brands": [
+   "barcelo-imperial",
+   "brugal-1888"
+  ]
+ },
+ "cuban-spanish-c": {
+  "group": "cuban-spanish",
+  "brands": [
+   "diplomatico-reserva-exclusiva",
+   "flor-de-cana-12"
+  ]
+ },
+ "cuban-spanish-d": {
+  "group": "cuban-spanish",
+  "brands": [
+   "flor-de-cana-18",
+   "flor-de-cana-7"
+  ]
+ },
+ "cuban-spanish-e": {
+  "group": "cuban-spanish",
+  "brands": [
+   "havana-club-3",
+   "havana-club-7"
+  ]
+ },
+ "cuban-spanish-f": {
+  "group": "cuban-spanish",
+  "brands": [
+   "havana-club-seleccion-de-maestros",
+   "matusalem-gran-reserva-15"
+  ]
+ },
+ "cuban-spanish-g": {
+  "group": "cuban-spanish",
+  "brands": [
+   "pampero-aniversario",
+   "ron-abuelo-12"
+  ]
+ },
+ "cuban-spanish-h": {
+  "group": "cuban-spanish",
+  "brands": [
+   "ron-abuelo-7",
+   "ron-del-barrilito-3-stars"
+  ]
+ },
+ "cuban-spanish-i": {
+  "group": "cuban-spanish",
+  "brands": [
+   "ron-zacapa-23",
+   "santa-teresa-1796"
+  ]
+ },
+ "cuban-spanish-j": {
+  "group": "cuban-spanish",
+  "brands": [
+   "zacapa-xo"
+  ]
+ },
+ "demeraran-a": {
+  "group": "demeraran",
+  "brands": [
+   "el-dorado-12",
+   "el-dorado-15"
+  ]
+ },
+ "demeraran-b": {
+  "group": "demeraran",
+  "brands": [
+   "el-dorado-21",
+   "hamilton-151"
+  ]
+ },
+ "demeraran-c": {
+  "group": "demeraran",
+  "brands": [
+   "lemon-hart-151"
+  ]
+ },
+ "spiced-modern-a": {
+  "group": "spiced-modern",
+  "brands": [
+   "bumbu",
+   "captain-morgan-original-spiced"
+  ]
+ },
+ "spiced-modern-b": {
+  "group": "spiced-modern",
+  "brands": [
+   "dead-mans-fingers",
+   "don-papa"
+  ]
+ },
+ "spiced-modern-c": {
+  "group": "spiced-modern",
+  "brands": [
+   "kraken",
+   "malibu"
+  ]
+ },
+ "spiced-modern-d": {
+  "group": "spiced-modern",
+  "brands": [
+   "sailor-jerry"
+  ]
+ },
+ "thai-a": {
+  "group": "thai",
+  "brands": [
+   "mekhong",
+   "phraya"
+  ]
+ },
+ "thai-b": {
+  "group": "thai",
+  "brands": [
+   "sangsom"
+  ]
+ },
+ "jamaican-a": {
+  "group": "jamaican",
+  "brands": [
+   "appleton-estate-12",
+   "appleton-estate-21"
+  ]
+ },
+ "jamaican-b": {
+  "group": "jamaican",
+  "brands": [
+   "appleton-estate-signature",
+   "hampden-hlcf"
+  ]
+ },
+ "jamaican-c": {
+  "group": "jamaican",
+  "brands": [
+   "rum-bar-gold",
+   "rum-bar-white-overproof"
+  ]
+ },
+ "jamaican-d": {
+  "group": "jamaican",
+  "brands": [
+   "rum-fire",
+   "smith-and-cross"
+  ]
+ },
+ "jamaican-e": {
+  "group": "jamaican",
+  "brands": [
+   "worthy-park-109",
+   "wray-and-nephew-overproof"
+  ]
+ }
+}
