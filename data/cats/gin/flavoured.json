@@ -2467,6 +2467,637 @@
     "selection_guide": "practice"
    },
    "gin_style_group": "Flavoured"
+  },
+  {
+   "id": "pure-folie",
+   "name": "Combier Pure Folie Gin",
+   "name_th": "เพียว โฟลี",
+   "abv": "41%",
+   "abv_note": "41%, 700 ml (item code FLL01570).",
+   "country": "France",
+   "region": "Saumur, Loire Valley (Distillerie Combier)",
+   "base_material": "Neutral spirit redistilled with botanicals in small copper stills",
+   "style_family": "Flavoured (pink gin)",
+   "group": "Flavoured",
+   "style_key": "flavoured",
+   "what_makes_it_different": "Loire strawberries and peppermint with cacao and warm spice over a juniper-coriander backbone, so it is a pink gin with structure rather than a sweet one.",
+   "production": {
+    "method": "Small-batch copper distillation at Combier, with local Loire strawberries, peppermint, cacao and warm spice over juniper and coriander, plus a small addition of the house's own liqueur tradition.",
+    "defining_step": "The strawberry is distilled with the gin and the cacao adds depth, which keeps it from reading like a sweet red fruit drink.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Loire strawberries",
+     "Peppermint",
+     "Cacao",
+     "Warm spice"
+    ],
+    "published_as": "partial",
+    "note": "The importer names strawberries, peppermint, cacao and warm spice over juniper and coriander; proportions are not published.",
+    "source": "https://bacchusglobal.co.th/product/pure-folie-gin/"
+   },
+   "tasting": {
+    "nose": "Ripe strawberry, mint and a cocoa edge.",
+    "palate": "Strawberry and peppermint first, then juniper, coriander and a warm spice middle.",
+    "finish": "Dry-ish, with cocoa and mint.",
+    "overall": "A structured pink gin: fruit and chocolate notes with a real gin spine, which makes it useful beyond the spritz shelf.",
+    "source": "https://bacchusglobal.co.th/product/pure-folie-gin/"
+   },
+   "bartender_use": {
+    "role": "The structured pink gin for spritzes and fruit sours",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Clover Club",
+     "Gin Sour"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Dry Martinis, where the cacao and mint fight the vermouth"
+    ],
+    "thai_bar_note": "In the Bacchus Global range in Bangkok with an item code, so a Thai bar can order it by number."
+   },
+   "history": {
+    "founded_by": "Distillerie Combier",
+    "year": "Launched in the 2020s",
+    "place": "Saumur, Loire Valley",
+    "why": "Combier is a Loire fruit-liqueur house, and this gin rebuilds a confectioner's memory (strawberry, mint, cacao) as a dry-ish gin rather than a sweet liqueur.",
+    "sources": [
+     "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://bacchusglobal.co.th/product/pure-folie-gin/",
+     "publisher": "Bacchus Global",
+     "supports": "41%, 700 ml, Saumur, small-batch copper distillation, botanicals, item code"
+    }
+   ],
+   "stills": "Small copper stills.",
+   "distillations": "Small batch; count not published.",
+   "aroma_initial": "Strawberry.",
+   "aroma_mid": "Peppermint and cocoa.",
+   "aroma_late": "Juniper and warm spice.",
+   "texture_body": "Medium.",
+   "sweetness": "Low-medium.",
+   "acidity": "Low.",
+   "bitterness": "Low.",
+   "finish_length": "Medium.",
+   "intensity": {
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "expressions": [
+    {
+     "name": "Pure Folie",
+     "abv": "41%",
+     "age": "Unaged",
+     "production_difference": "Strawberry, mint, cacao",
+     "taste_difference": "Fruit with cocoa depth",
+     "when_to_use": "Spritz, sour",
+     "thai_availability": "In the Bacchus range in Thailand"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "awayuki-strawberry",
+     "shared": "Both are strawberry gins.",
+     "different": "Awayuki is clear and dry at 44%; Pure Folie is pink with mint and cacao at 41%.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "whitley-neill-black-cherry",
+     "shared": "Both are dark-fruit gins.",
+     "different": "Cherry is juicy and simple; Pure Folie adds mint and cocoa.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "mermaid-zest",
+     "shared": "Both are fruit-led.",
+     "different": "Zest is citrus and rosemary; this is strawberry and chocolate.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "41%.",
+     "Strawberry, peppermint, cacao named.",
+     "Saumur, France on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real strawberry, mint lift, cocoa depth, dry-ish finish.",
+     "Mediocre: sweet red syrup."
+    ],
+    "misconceptions": [
+     "'Pink gin is a sweet liqueur.' This is 41% and structured.",
+     "'Chocolate in gin is a gimmick.' It reads as depth, not dessert.",
+     "'It is only for spritzes.' It makes a sour."
+    ],
+    "bar_value": "Earns a place as the structured pink gin: 4-5 drinks."
+   },
+   "thai_script": "เพียว โฟลี ครับ 41% จินชมพูจากลุ่มแม่น้ำลัวร์ ใส่สตรอว์เบอร์รี มิ้นต์ และโกโก้ กลิ่นผลไม้กับช็อกโกแลตอ่อน ๆ แต่ยังมีจูนิเปอร์เป็นแกน เหมาะสปริตซ์กับซาวเออร์ครับ",
+   "phonetic": "Pure Folie: pyoor fo-lee",
+   "thai_avail": {
+    "verified_listing": "https://bacchusglobal.co.th/product/pure-folie-gin/",
+    "note": "Listed by Bacchus Global in Bangkok with item code FLL01570; retail price not verified."
+   },
+   "recipes": [
+    [
+     "Gin & Tonic",
+     "Strawberry and tonic with mint.",
+     "A sweet tonic."
+    ],
+    [
+     "Clover Club",
+     "Fruit on fruit works.",
+     "Too much syrup."
+    ],
+    [
+     "Gin Sour",
+     "The cocoa gives the sour depth.",
+     "Shaking without a dry shake, so it goes flat."
+    ]
+   ],
+   "timeline": [
+    [
+     "2020s",
+     "Combier releases Pure Folie."
+    ],
+    [
+     "Today",
+     "Imported into Thailand by Bacchus Global."
+    ],
+    [
+     "Today",
+     "41% in 700 ml."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "strawberry",
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "peppermint"
+    ],
+    "spices": [
+     "cacao"
+    ],
+    "sweet_syrups": [
+     "raspberry"
+    ],
+    "bitters": [
+     "cacao bitters"
+    ],
+    "other_spirits": [
+     "prosecco"
+    ],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Folie",
+     "French for folly or madness, the idea of a playful gin.",
+     "bacchus"
+    ]
+   ],
+   "food_ok": [
+    "chocolate desserts",
+    "soft cheese",
+    "fruit"
+   ],
+   "food_avoid": [
+    "red meat",
+    "heavy spice"
+   ],
+   "distillation_detail": {
+    "stills": "Small copper stills.",
+    "distillations": "Small batch; count not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit redistilled with botanicals in small copper stills",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "41%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Strawberry.",
+    "aroma_mid": "Peppermint and cocoa.",
+    "aroma_late": "Juniper and warm spice.",
+    "texture_body": "Medium.",
+    "sweetness": "Low-medium.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "Strawberry and tonic with mint.",
+     "beginner_mistake": "A sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "why": "Fruit on fruit works.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "why": "The cocoa gives the sour depth.",
+     "beginner_mistake": "Shaking without a dry shake, so it goes flat.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2020s",
+     "event": "Combier releases Pure Folie.",
+     "source": "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    },
+    {
+     "year": "Today",
+     "event": "Imported into Thailand by Bacchus Global.",
+     "source": "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    },
+    {
+     "year": "Today",
+     "event": "41% in 700 ml.",
+     "source": "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "strawberry",
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "peppermint"
+     ],
+     "spices": [
+      "cacao"
+     ],
+     "sweet_syrups": [
+      "raspberry"
+     ],
+     "bitters": [
+      "cacao bitters"
+     ],
+     "other_spirits": [
+      "prosecco"
+     ],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "chocolate desserts",
+     "soft cheese",
+     "fruit"
+    ],
+    "avoid": [
+     "red meat",
+     "heavy spice"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Folie",
+     "meaning": "French for folly or madness, the idea of a playful gin.",
+     "source": "https://bacchusglobal.co.th/product/pure-folie-gin/"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 4,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Pure Folie",
+     "abv": "41%",
+     "age": "Unaged",
+     "production_difference": "Strawberry, mint, cacao",
+     "taste_difference": "Fruit with cocoa depth",
+     "when_to_use": "Spritz, sour",
+     "thai_availability": "In the Bacchus range in Thailand"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "awayuki-strawberry",
+     "shared": "Both are strawberry gins.",
+     "different": "Awayuki is clear and dry at 44%; Pure Folie is pink with mint and cacao at 41%.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "whitley-neill-black-cherry",
+     "shared": "Both are dark-fruit gins.",
+     "different": "Cherry is juicy and simple; Pure Folie adds mint and cocoa.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "mermaid-zest",
+     "shared": "Both are fruit-led.",
+     "different": "Zest is citrus and rosemary; this is strawberry and chocolate.",
+     "substitute": "No.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "41%.",
+     "Strawberry, peppermint, cacao named.",
+     "Saumur, France on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real strawberry, mint lift, cocoa depth, dry-ish finish.",
+     "Mediocre: sweet red syrup."
+    ],
+    "misconceptions": [
+     "'Pink gin is a sweet liqueur.' This is 41% and structured.",
+     "'Chocolate in gin is a gimmick.' It reads as depth, not dessert.",
+     "'It is only for spritzes.' It makes a sour."
+    ],
+    "bar_value": "Earns a place as the structured pink gin: 4-5 drinks."
+   },
+   "guest_script": {
+    "thai": "เพียว โฟลี ครับ 41% จินชมพูจากลุ่มแม่น้ำลัวร์ ใส่สตรอว์เบอร์รี มิ้นต์ และโกโก้ กลิ่นผลไม้กับช็อกโกแลตอ่อน ๆ แต่ยังมีจูนิเปอร์เป็นแกน เหมาะสปริตซ์กับซาวเออร์ครับ",
+    "phonetic": "Pure Folie: pyoor fo-lee",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://bacchusglobal.co.th/product/pure-folie-gin/",
+    "note": "Listed by Bacchus Global in Bangkok with item code FLL01570; retail price not verified."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Flavoured"
   }
  ],
  "th": {
