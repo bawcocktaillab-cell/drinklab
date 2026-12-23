@@ -895,13 +895,13 @@ function viewRumCocktails() {
     const head = isTH() ? (x.name_th || x.name_en || x.id) : (x.name_en || x.name_th || x.id);
     const meta = [isTH() ? (x.era_th || x.era || '') : (x.era || ''), x.year, x.creator].filter(Boolean).join(' · ');
     const how = [x.method, x.glass, x.ice, x.garnish].filter(Boolean).join(' · ');
-    return `<div class="kv"><div class="k">${esc(head)}</div><div class="v">
-      ${meta ? `<div class="src-list">${esc(meta)}</div>` : ''}
-      <div>${esc(ing(x))}</div>
+    return `<div class="kv"><div class="k">${esc(meta || '')}</div>
+      <div class="v"><b>${esc(head)}</b></div>
+      <div class="v" style="font-size:14px;margin-top:2px">${esc(ing(x))}</div>
       ${how ? `<div class="src-list">${esc(how)}</div>` : ''}
       ${x.notes_th ? `<div class="bar-note">${esc(isTH() ? x.notes_th : (x.notes_en || x.notes_th))}</div>` : ''}
       ${(x.needs_bottles_th || []).length ? `<div class="src-list">${esc(g2('ใช้ขวดในไฟล์นี้', 'Bottles in this file'))}: ${esc((isTH() ? x.needs_bottles_th : (x.needs_bottles || x.needs_bottles_th)).join(' · '))}</div>` : ''}
-    </div></div>`;
+    </div>`;
   }).join('');
   return `<div class="hero">
     <div class="eyebrow">RUM · ${esc(g2('ค็อกเทล', 'COCKTAILS'))}</div>
