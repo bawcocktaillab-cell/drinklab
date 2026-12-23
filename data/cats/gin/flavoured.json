@@ -415,6 +415,14 @@
      "source": "practice"
     },
     {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
      "name": "Gin Sour",
      "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
      "method": "Shake",
@@ -1032,6 +1040,14 @@
      "source": "practice"
     },
     {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
      "name": "Gin Sour",
      "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
      "method": "Shake",
@@ -1643,6 +1659,14 @@
      "method": "Build",
      "glass": "Wine glass",
      "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
      "source": "practice"
     },
     {
@@ -2260,6 +2284,14 @@
      "method": "Build",
      "glass": "Wine glass",
      "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
      "source": "practice"
     },
     {
@@ -2890,6 +2922,14 @@
      "source": "practice"
     },
     {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
      "name": "Gin Sour",
      "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
      "method": "Shake",
@@ -3073,6 +3113,639 @@
    "thai_availability": {
     "verified_listing": "https://bacchusglobal.co.th/product/pure-folie-gin/",
     "note": "Listed by Bacchus Global in Bangkok with item code FLL01570; retail price not verified."
+   },
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "verified",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "verified",
+    "guest_script": "agent-written Thai",
+    "images": "none yet",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Flavoured"
+  },
+  {
+   "id": "generous-purple",
+   "name": "Generous Gin Purple",
+   "name_th": "เจเนอรัส เพอร์เพิล",
+   "abv": "44%",
+   "abv_note": "44%, 700 ml.",
+   "country": "France",
+   "region": "Charente (Cognac region)",
+   "base_material": "Neutral spirit; botanicals individually distilled and assembled, with grape polyphenols",
+   "style_family": "Flavoured (ruby gin)",
+   "group": "Flavoured",
+   "style_key": "flavoured",
+   "what_makes_it_different": "Grape polyphenols and anthocyanins give it a ruby colour and a wine-like tannic texture, so it is a coloured gin with grip rather than a sweet pink one.",
+   "production": {
+    "method": "Individual distillation of each botanical, then assemblage, with grape polyphenols and anthocyanins added for colour and structure, in the Cognac region.",
+    "defining_step": "Tannin from grape polyphenols: the only gin in the range with texture from grape skin.",
+    "ageing": "Unaged"
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Pink grapefruit",
+     "Timut pepper",
+     "Lime",
+     "Lemon",
+     "Grape polyphenols"
+    ],
+    "published_as": "partial",
+    "note": "The importer names pink grapefruit, Timut pepper, lime and lemon over juniper, with grape polyphenols for structure.",
+    "source": "https://bacchusglobal.co.th/generous-gin-purple/"
+   },
+   "tasting": {
+    "nose": "Pink grapefruit and Timut pepper, with a wine-like edge.",
+    "palate": "Bright citrus, then a tannic, grippy middle and pepper heat.",
+    "finish": "Dry, peppery and slightly tannic.",
+    "overall": "A ruby gin with real grip: the bottle to pour when a guest wants something that looks like a pink gin but drinks dry and structured.",
+    "source": "https://bacchusglobal.co.th/generous-gin-purple/"
+   },
+   "bartender_use": {
+    "role": "The ruby gin for spritzes and food",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Spritz",
+     "Negroni"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Creamy drinks, where the tannin turns harsh"
+    ],
+    "thai_bar_note": "In the Bacchus Global range in Bangkok with the other Generous expressions."
+   },
+   "history": {
+    "founded_by": "O Devie SAS, Charente",
+    "year": "Range added in the 2020s",
+    "place": "Charente",
+    "why": "The house built a coloured expression on grape polyphenols rather than fruit syrup, so the colour comes with tannin and structure instead of sugar.",
+    "sources": [
+     "https://bacchusglobal.co.th/generous-gin-purple/"
+    ],
+    "confidence": "verified"
+   },
+   "sources": [
+    {
+     "url": "https://bacchusglobal.co.th/generous-gin-purple/",
+     "publisher": "Bacchus Global",
+     "supports": "44%, 700 ml, Charente, individual distillation and assemblage, pink grapefruit, Timut pepper, grape polyphenols"
+    }
+   ],
+   "stills": "Small batch stills.",
+   "distillations": "Individual distillation, then assemblage.",
+   "aroma_initial": "Pink grapefruit.",
+   "aroma_mid": "Timut pepper.",
+   "aroma_late": "Tannin and citrus peel.",
+   "texture_body": "Medium, grippy.",
+   "sweetness": "Low.",
+   "acidity": "Low-medium.",
+   "bitterness": "Medium.",
+   "finish_length": "Medium-long.",
+   "intensity": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "expressions": [
+    {
+     "name": "Generous Purple",
+     "abv": "44%",
+     "age": "Unaged",
+     "production_difference": "Grape polyphenols, ruby colour",
+     "taste_difference": "Tannic, peppery citrus",
+     "when_to_use": "Spritz, G&T",
+     "thai_availability": "In the Bacchus range in Thailand"
+    }
+   ],
+   "comparisons": [
+    {
+     "vs": "generous-azur",
+     "shared": "Same house, both citrus-led.",
+     "different": "Azur is orange and basil; Purple is grapefruit, pepper and tannin.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "pure-folie",
+     "shared": "Both are coloured French gins.",
+     "different": "Pure Folie is strawberry and cacao; Purple is grapefruit and Timut pepper.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "mermaid-zest",
+     "shared": "Both are citrus gins.",
+     "different": "Zest is grapefruit and rosemary; Purple adds tannin and pepper.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection": {
+    "label_checks": [
+     "44%.",
+     "Grape polyphenols stated.",
+     "Ruby colour, dry not sweet."
+    ],
+    "good_vs_mediocre": [
+     "Good: real grapefruit, Timut pepper, tannic grip, dry finish.",
+     "Mediocre: sweet red fruit with colouring."
+    ],
+    "misconceptions": [
+     "'Coloured gin is sweet.' This one is dry and tannic.",
+     "'Grape means it is a liqueur.' It is a 44% gin.",
+     "'Timut pepper is black pepper.' It is a Nepalese pepper with grapefruit aroma."
+    ],
+    "bar_value": "Earns a place as the ruby gin: 4-5 drinks."
+   },
+   "thai_script": "เจเนอรัส เพอร์เพิล ครับ 44% จินสีทับทิมจากฝรั่งเศส ใส่เกรปฟรุตชมพู พริกทิมุต และสารโพลีฟีนอลจากองุ่น กลิ่นซิตรัสกับพริกไทย ตัวมีแทนนินคล้ายไวน์ ปลายแห้ง เหมาะสปริตซ์กับจินโทนิกครับ",
+   "phonetic": "Generous Purple: jen-ne-rat per-pern",
+   "thai_avail": {
+    "verified_listing": "https://bacchusglobal.co.th/generous-gin-purple/",
+    "note": "Listed by Bacchus Global in Bangkok; retail price not verified."
+   },
+   "recipes": [
+    [
+     "Gin & Tonic",
+     "Grapefruit and pepper with tonic.",
+     "A sweet tonic."
+    ],
+    [
+     "Spritz",
+     "The colour and tannin suit a spritz.",
+     "Too much soda."
+    ],
+    [
+     "Negroni",
+     "Tannin and Campari work.",
+     "A heavy sweet vermouth."
+    ]
+   ],
+   "timeline": [
+    [
+     "2020s",
+     "Purple joins the Generous range."
+    ],
+    [
+     "Today",
+     "Four expressions in Thailand."
+    ],
+    [
+     "Today",
+     "44% in 700 ml."
+    ]
+   ],
+   "pair_est": {
+    "fruit": [
+     "pink grapefruit",
+     "lemon"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "timut pepper"
+    ],
+    "sweet_syrups": [],
+    "bitters": [
+     "grapefruit bitters"
+    ],
+    "other_spirits": [
+     "prosecco",
+     "Campari"
+    ],
+    "mixers": [
+     "tonic",
+     "soda"
+    ]
+   },
+   "glossary": [
+    [
+     "Timut pepper",
+     "A Nepalese pepper with a grapefruit-like aroma.",
+     "bacchus"
+    ]
+   ],
+   "food_ok": [
+    "duck",
+    "grilled fish",
+    "cheese"
+   ],
+   "food_avoid": [
+    "cream",
+    "dessert"
+   ],
+   "distillation_detail": {
+    "stills": "Small batch stills.",
+    "distillations": "Individual distillation, then assemblage.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral spirit; botanicals individually distilled and assembled, with grape polyphenols",
+    "mash_bill": null,
+    "not_published": [
+     "botanical proportions",
+     "cut points"
+    ],
+    "sources": [
+     "https://bacchusglobal.co.th/generous-gin-purple/"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled spirit with botanicals.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "44%",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://bacchusglobal.co.th/generous-gin-purple/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Pink grapefruit.",
+    "aroma_mid": "Timut pepper.",
+    "aroma_late": "Tannin and citrus peel.",
+    "texture_body": "Medium, grippy.",
+    "sweetness": "Low.",
+    "acidity": "Low-medium.",
+    "bitterness": "Medium.",
+    "astringency": "Low.",
+    "finish_length": "Medium-long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://bacchusglobal.co.th/generous-gin-purple/"
+    ],
+    "confidence": "verified"
+   },
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "Grapefruit and pepper with tonic.",
+     "beginner_mistake": "A sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "why": "The colour and tannin suit a spritz.",
+     "beginner_mistake": "Too much soda.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "why": "Tannin and Campari work.",
+     "beginner_mistake": "A heavy sweet vermouth.",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml and a citrus peel that matches the gin.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth if the gin is delicate.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "30 ml works, but taste it: soft gins vanish against Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Keep the syrup at 15 ml; most gins are softer than they read.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime, 15 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey can swamp a delicate gin; 15 ml and taste.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Only if its florals are gentle; otherwise the violette doubles up.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Reduce the gin to 20 ml if its botanicals are loud.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "25 ml, so the botanicals are not lost in the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml so the citrus stays fresh.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Usually works; the fruit and the gin fruit overlap.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the Lillet at 25 ml; these gins need the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Highball",
+     "ratio": "45 ml gin, 120 ml soda over ice, lemon peel; stir once",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "More gin and no sugar, unlike a Collins.",
+     "source": "practice"
+    },
+    {
+     "name": "Spritz",
+     "ratio": "50 ml gin, 75 ml prosecco, 25 ml soda over ice, citrus peel",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "Keep the soda low so the gin still shows.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & soda spritz",
+     "ratio": "50 ml gin, 100 ml soda over ice, rosemary sprig",
+     "method": "Build",
+     "glass": "Wine glass",
+     "adjustment": "A lighter spritz without wine.",
+     "source": "practice"
+    },
+    {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 15 ml sweet vermouth, 5 ml maraschino, 1 dash orange bitters; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "Keep the maraschino at 5 ml; the gin carries the rest.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin Sour",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml sugar syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the sugar low; the gin already carries fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Pastiche Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 5 ml orange curacao, 5 ml green chartreuse; stir, orange twist",
+     "method": "Stir",
+     "glass": "Chilled coupe",
+     "adjustment": "The Martini printed on the Widges bottle material.",
+     "source": "practice"
+    },
+    {
+     "name": "Moscow Mule-style highball",
+     "ratio": "50 ml gin, 15 ml lime, 100 ml ginger beer over ice",
+     "method": "Build",
+     "glass": "Copper mug",
+     "adjustment": "Ginger beer, not ginger ale.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2020s",
+     "event": "Purple joins the Generous range.",
+     "source": "https://bacchusglobal.co.th/generous-gin-purple/"
+    },
+    {
+     "year": "Today",
+     "event": "Four expressions in Thailand.",
+     "source": "https://bacchusglobal.co.th/generous-gin-purple/"
+    },
+    {
+     "year": "Today",
+     "event": "44% in 700 ml.",
+     "source": "https://bacchusglobal.co.th/generous-gin-purple/"
+    }
+   ],
+   "pairings": {
+    "established": {
+     "fruit": [
+      "pink grapefruit",
+      "lemon"
+     ],
+     "botanicals_herbs": [],
+     "spices": [
+      "timut pepper"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "grapefruit bitters"
+     ],
+     "other_spirits": [
+      "prosecco",
+      "Campari"
+     ],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "practice": {
+     "fruit": [],
+     "botanicals_herbs": [],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [],
+     "other_spirits": [],
+     "mixers": [
+      "tonic",
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Heavy sweet vermouth"
+    ],
+    "note": "Pairings are practice unless the producer documents them."
+   },
+   "food_pairing": {
+    "works_with": [
+     "duck",
+     "grilled fish",
+     "cheese"
+    ],
+    "avoid": [
+     "cream",
+     "dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Timut pepper",
+     "meaning": "A Nepalese pepper with a grapefruit-like aroma.",
+     "source": "https://bacchusglobal.co.th/generous-gin-purple/"
+    }
+   ],
+   "intensity_scores": {
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 3,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 1,
+    "earthy": 1,
+    "alcohol_heat": 2,
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured."
+   },
+   "all_expressions": [
+    {
+     "name": "Generous Purple",
+     "abv": "44%",
+     "age": "Unaged",
+     "production_difference": "Grape polyphenols, ruby colour",
+     "taste_difference": "Tannic, peppery citrus",
+     "when_to_use": "Spritz, G&T",
+     "thai_availability": "In the Bacchus range in Thailand"
+    }
+   ],
+   "category_comparison": [
+    {
+     "vs": "generous-azur",
+     "shared": "Same house, both citrus-led.",
+     "different": "Azur is orange and basil; Purple is grapefruit, pepper and tannin.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "pure-folie",
+     "shared": "Both are coloured French gins.",
+     "different": "Pure Folie is strawberry and cacao; Purple is grapefruit and Timut pepper.",
+     "substitute": "No.",
+     "note": ""
+    },
+    {
+     "vs": "mermaid-zest",
+     "shared": "Both are citrus gins.",
+     "different": "Zest is grapefruit and rosemary; Purple adds tannin and pepper.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "selection_guide": {
+    "label_checks": [
+     "44%.",
+     "Grape polyphenols stated.",
+     "Ruby colour, dry not sweet."
+    ],
+    "good_vs_mediocre": [
+     "Good: real grapefruit, Timut pepper, tannic grip, dry finish.",
+     "Mediocre: sweet red fruit with colouring."
+    ],
+    "misconceptions": [
+     "'Coloured gin is sweet.' This one is dry and tannic.",
+     "'Grape means it is a liqueur.' It is a 44% gin.",
+     "'Timut pepper is black pepper.' It is a Nepalese pepper with grapefruit aroma."
+    ],
+    "bar_value": "Earns a place as the ruby gin: 4-5 drinks."
+   },
+   "guest_script": {
+    "thai": "เจเนอรัส เพอร์เพิล ครับ 44% จินสีทับทิมจากฝรั่งเศส ใส่เกรปฟรุตชมพู พริกทิมุต และสารโพลีฟีนอลจากองุ่น กลิ่นซิตรัสกับพริกไทย ตัวมีแทนนินคล้ายไวน์ ปลายแห้ง เหมาะสปริตซ์กับจินโทนิกครับ",
+    "phonetic": "Generous Purple: jen-ne-rat per-pern",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "",
+    "confidence": "none",
+    "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
+   },
+   "thai_availability": {
+    "verified_listing": "https://bacchusglobal.co.th/generous-gin-purple/",
+    "note": "Listed by Bacchus Global in Bangkok; retail price not verified."
    },
    "confidence": {
     "abv": "verified",
