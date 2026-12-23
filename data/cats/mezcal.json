@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "category": "mezcal",
+  "category_th": "เมซกาล",
+  "language": "th",
+  "version": "2.0",
+  "brand_count": 25,
+  "style_count": 3,
+  "standard": "ต่อขวดระบุสายพันธุ์อากาเว (ไทยและชื่อวิทยาศาสตร์) และระบุว่าเป็น single-variety หรือ ensamble; ระบุหมู่บ้าน/ปาเลงเก อุปกรณ์กลั่น และประเภทอายุ",
+  "no_pricing": "ไม่มีข้อมูลราคา"
+ },
+ "category_basics": {
+  "what_it_is": "เมซแคลคือสุรากลั่นจากอากาเวย่างในหลุมดิน ผลิตได้หลายรัฐของเม็กซิโก ต่างจากเตกีลาที่จำกัดพันธุ์เดียวและพื้นที่เดียว เมซแคลใช้ได้มากกว่าสามสิบสายพันธุ์",
+  "production_overview": [
+   "ตัดอากาเวแก่ 7-15 ปี (โทบาลานานกว่านั้น)",
+   "ย่างในหลุมดินที่โรยหินร้อน กลบ 3-5 วัน ให้ควันและน้ำตาลคาราเมล",
+   "บดด้วยหินโม่หรือเครื่องจักร",
+   "หมักในถังไม้หรือหนังตามธรรมชาติ หลายวันถึงสองสัปดาห์",
+   "กลั่นหม้อทองแดงหรือหม้อดิน สองครั้ง"
+  ],
+  "history_overview": "เมซแคลเก่ากว่าเตกีลา การกลั่นด้วยหม้อทองแดงเริ่มราวศตวรรษที่ 17 ในโออาฮากา ปัจจุบันราวเก้าสิบเปอร์เซ็นต์ของเมซแคลมาจากโออาฮากา",
+  "thai_market": "บาร์ไทยเริ่มใช้เมซแคลในมาร์การิตาและเนโกรนิ ขวดที่เจอบ่อยคือ Del Maguey Vida, Ilegal, 400 Conejos และ Mezcal Unión"
+ },
+ "legal_key": {
+  "do_mezcal": "DO Mezcal คุ้มครองในหลายรัฐ (โออาฮากาเป็นหลัก) ผลิตได้เฉพาะจากอากาเวและต้องย่างในหลุมดิน",
+  "agave_rule": "เมซแคลต้องเป็น 100% อากาเวตามกฎหมาย ไม่มีประเภท mixto เหมือนเตกีลา",
+  "ageing_min": "joven = ไม่บ่ม (หรือพักสั้นโดยไม่นับเป็น reposado); reposado = บ่มในไม้อย่างน้อย 2 เดือน; añejo = บ่มในไม้อย่างน้อย 12 เดือน (ตาม NOM-070)",
+  "abv_range": "กรอบกฎหมาย 35-55%; ที่พบบ่อยคือ 40-47% และเมซแคลช่างฝีมือมัก 45-50%",
+  "ensamble": "ensamble คือการหมักและกลั่นอากาเวหลายสายพันธุ์รวมกัน ไม่ใช่การผสมหลังกลั่น",
+  "source_note": "ตัวเลขขั้นต่ำอายุและกรอบดีกรีอ้างจาก NOM-070-SCFI-2016 (ไม่ได้ดึงตัวบทเต็มในรอบนี้)"
+ },
+ "styles": [
+  {
+   "id": "joven",
+   "name_th": "โคเบน (ไม่บ่ม)",
+   "name_en": "Joven",
+   "what_it_is": "เมซแคลใส ไม่ผ่านไม้ หรือพักสั้นเพื่อให้กลิ่นนิ่ง",
+   "law": "ไม่บ่ม หรือบ่มน้อยกว่า 2 เดือน",
+   "mechanism": "ไม่ผ่านไม้ ควันและอากาเวจึงชัดที่สุด",
+   "drink_consequence": "ใช้ผสมและดื่มเดี่ยว เห็นสายพันธุ์ชัด",
+   "tell_in_the_glass": "ใส ควัน อากาเว ดิน",
+   "brands_in_file": [
+    "del-maguey-vida",
+    "del-maguey-chichicapa",
+    "del-maguey-san-luis",
+    "illegal-joven",
+    "mezcal-400-conejos",
+    "mezcal-400-espadin",
+    "ve-verde-espadin",
+    "union-uno-espadin",
+    "union-uno-tobala",
+    "union-uno-ensamble",
+    "alipus-san-juan",
+    "alipus-santa-ana",
+    "alipus-los-nahuales",
+    "real-minero-espadin",
+    "real-minero-tobala",
+    "los-danzantes-espadin",
+    "naciones-espadin",
+    "wahaka-espadin",
+    "pierde-almas-espadin",
+    "la-luna-espadin",
+    "banhez-ensamble",
+    "siete-misterios-tobala",
+    "macurichos-ensamble",
+    "cadenas-espadin"
+   ]
+  },
+  {
+   "id": "reposado",
+   "name_th": "เรโปซาโด (บ่ม 2 เดือนขึ้นไป)",
+   "name_en": "Reposado",
+   "what_it_is": "บ่มไม้อย่างน้อย 2 เดือน สีทองอ่อน",
+   "law": "ขั้นต่ำ 2 เดือนในไม้",
+   "mechanism": "ไม้กลบควันบางส่วนและเพิ่มวานิลลา",
+   "drink_consequence": "ดื่มเดี่ยวได้ และใช้ในเนโกรนิที่ต้องการความกลม",
+   "tell_in_the_glass": "ทองอ่อน วานิลลา ควันเบา",
+   "brands_in_file": [
+    "illegal-reposado"
+   ]
+  },
+  {
+   "id": "anejo",
+   "name_th": "อาเญโฆ (บ่ม 12 เดือนขึ้นไป)",
+   "name_en": "Añejo",
+   "what_it_is": "บ่มไม้อย่างน้อย 12 เดือน เข้มข้นและไม้เด่น",
+   "law": "ขั้นต่ำ 12 เดือน",
+   "mechanism": "เวลาและไม้ออกซิไดซ์ กลบควันและอากาเวบางส่วน",
+   "drink_consequence": "จิบหลังอาหาร ใช้ในค็อกเทลที่ต้องการเนื้อหนา",
+   "tell_in_the_glass": "อำพัน ไม้ ผลไม้แห้ง",
+   "brands_in_file": []
+  }
+ ],
+ "brands": [],
+ "brands_file": "data/cats/mezcal-brands.json",
+ "category_selection_guide": {
+  "how_to_build_a_bar_shelf": [
+   "เมซแคลผสมหนึ่ง (Del Maguey Vida หรือ Ilegal Joven) สำหรับมาร์การิตาและไฮบอล",
+   "เมซแคลดื่มเดี่ยวเอสปาดินหนึ่ง (Real Minero หรือ Alipús)",
+   "โทบาลาหรือเอนซัมเบลหนึ่งขวดสำหรับเมนูที่เล่าเรื่องได้"
+  ],
+  "label_checks": [
+   "สายพันธุ์อากาเวและคำว่า single-variety หรือ ensamble",
+   "หมู่บ้าน/ปาเลงเก",
+   "ดีกรี (40% ขึ้นไปคือปกติของช่างฝีมือ)",
+   "เลข NOM และคำว่า 100% agave"
+  ],
+  "good_vs_mediocre": [
+   "ดี: ควันสะอาดตามด้วยอากาเวและผลไม้",
+   "ธรรมดา: ควันกลบทุกอย่างและปลายขม",
+   "ดี: เนื้อนุ่มจากหม้อดิน",
+   "แย่: กลิ่นแอลกอฮอล์คมและไม่มีมิติ"
+  ],
+  "misconceptions": [
+   "'เมซแคลคือเตกีลาที่มีควัน' — เตกีลาเป็นเมซแคลชนิดหนึ่งที่จำกัดพันธุ์และพื้นที่",
+   "'เมซแคลทุกขวดมีหนอน' — หนอนเป็นเรื่องการตลาด ไม่ใช่มาตรฐาน",
+   "'เอนซัมเบลคือการผสมหลังกลั่น' — หมักและกลั่นรวมกัน",
+   "'โทบาลาคือเอสปาดิน' — คนละสายพันธุ์ เก็บช้ากว่าและแพงกว่า"
+  ],
+  "thai_bar_note": "บาร์ไทยมักใช้เมซแคลเพียงขวดเดียวและใส่ในมาร์การิตาเต็มสัดส่วน ควรลดเมซแคลเหลือ 40-45 มล. ในสูตรมาตรฐานเพราะควันกลบเลมอน"
+ },
+ "chunks": {
+  "joven": [
+   "del-maguey-vida",
+   "del-maguey-chichicapa",
+   "del-maguey-san-luis",
+   "illegal-joven",
+   "mezcal-400-conejos",
+   "mezcal-400-espadin",
+   "ve-verde-espadin",
+   "union-uno-espadin",
+   "union-uno-tobala",
+   "union-uno-ensamble",
+   "alipus-san-juan",
+   "alipus-santa-ana"
+  ],
+  "jovenb": [
+   "alipus-los-nahuales",
+   "real-minero-espadin",
+   "real-minero-tobala",
+   "los-danzantes-espadin",
+   "naciones-espadin",
+   "wahaka-espadin",
+   "pierde-almas-espadin",
+   "la-luna-espadin",
+   "banhez-ensamble",
+   "siete-misterios-tobala",
+   "macurichos-ensamble",
+   "cadenas-espadin"
+  ],
+  "reposado": [
+   "illegal-reposado"
+  ]
+ }
+}
