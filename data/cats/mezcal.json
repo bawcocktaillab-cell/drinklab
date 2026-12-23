@@ -5,7 +5,7 @@
   "language": "th",
   "version": "2.0",
   "brand_count": 25,
-  "style_count": 3,
+  "style_count": 2,
   "standard": "ต่อขวดระบุสายพันธุ์อากาเว (ไทยและชื่อวิทยาศาสตร์) และระบุว่าเป็น single-variety หรือ ensamble; ระบุหมู่บ้าน/ปาเลงเก อุปกรณ์กลั่น และประเภทอายุ",
   "no_pricing": "ไม่มีข้อมูลราคา"
  },
@@ -125,24 +125,30 @@
    "del-maguey-chichicapa",
    "del-maguey-san-luis",
    "illegal-joven",
-   "mezcal-400-conejos",
+   "mezcal-400-conejos"
+  ],
+  "jovenb": [
    "mezcal-400-espadin",
    "ve-verde-espadin",
    "union-uno-espadin",
    "union-uno-tobala",
-   "union-uno-ensamble",
-   "alipus-san-juan",
-   "alipus-santa-ana"
+   "alipus-san-luis-del-rio"
   ],
-  "jovenb": [
-   "alipus-los-nahuales",
+  "jovenc": [
+   "alipus-san-juan",
+   "alipus-santa-ana",
+   "del-maguey-tobala",
    "real-minero-espadin",
-   "real-minero-tobala",
+   "real-minero-tobala"
+  ],
+  "jovend": [
    "los-danzantes-espadin",
    "naciones-espadin",
    "wahaka-espadin",
    "pierde-almas-espadin",
-   "la-luna-espadin",
+   "la-luna-espadin"
+  ],
+  "jovene": [
    "banhez-ensamble",
    "siete-misterios-tobala",
    "macurichos-ensamble",
