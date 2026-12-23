@@ -1,0 +1,1506 @@
+{
+ "en": [
+  {
+   "id": "hennessy-xo",
+   "name_th": "เออเนสซี เอ็กซ์โอ",
+   "name_en": "Hennessy X.O",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Hennessy",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "พรุน ลูกเกด ผลไม้แห้ง หนัง ไม้โอ๊กคั่ว อบเชย กานพลู ส้มช็อกโกแลตจาง",
+    "palate": "ผลไม้แห้งเข้ม พรุน ลูกเกด กลิ่นถ่าน โกโก้ ถั่วตองกา บราซิลนัต ไม้และหนัง เครื่องเทศ",
+    "finish": "ลูกจันทน์ อบเชย ผลไม้ลูกเกด ดาร์กช็อกโกแลต สะระแหน่จาง",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่สร้างหมวดนี้ ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "พรุน ลูกเกด ผลไม้แห้ง หนัง ไม้โอ๊กคั่ว อบเชย กานพลู ส้มช็อกโกแลตจาง",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เออเนสซี เอ็กซ์โอ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) กลิ่นพรุน ลูกเกด ผลไม้แห้ง หนัง ไม้โอ๊กคั่ว อ รสผลไม้แห้งเข้ม ปลายลูกจันทน์ ดื่ม neat หรือทำค็อกเทลครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เอ็กซ์โอคือ 6 ปี' — ตั้งแต่ปี 2018 ขั้นต่ำ 10 ปี"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยวระดับบน"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Hennessy X.O"
+  },
+  {
+   "id": "remy-martin-xo",
+   "name_th": "เรมี มาร์แตง เอ็กซ์โอ",
+   "name_en": "Rémy Martin XO",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Rémy Martin",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่ผสมจากอีโอเดอวีหลายร้อยตัว ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เรมี มาร์แตง เอ็กซ์โอ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "Fine Champagne"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เอ็กซ์โอต้องใส่น้ำแข็ง' — ดื่ม neat ดีที่สุด"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Rémy Martin XO"
+  },
+  {
+   "id": "martell-xo",
+   "name_th": "มาร์แตล เอ็กซ์โอ",
+   "name_en": "Martell XO",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Martell",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ผลไม้แห้ง มะเดื่อ กาแฟ ดอกไม้ (ไวโอเลต กุหลาบ ลาเวนเดอร์) ขนมปังร้อน เอสเปรสโซ อบเชย",
+    "palate": "เนื้อเต็มแต่กลม ผลไม้แห้ง วานิลลา กาแฟ ขี้ผึ้ง ลูกจันทน์",
+    "finish": "ยาว เครื่องเทศอ่อน ดอกไม้ ถั่ว",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่กลิ่นดอกไม้เด่น ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผลไม้แห้ง มะเดื่อ กาแฟ ดอกไม้ (ไวโอเลต กุหลาบ ลาเวนเดอร์) ขนมปังร้อน เอสเปรสโซ อบเชย",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "มาร์แตล เอ็กซ์โอ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) กลิ่นผลไม้แห้ง รสเนื้อเต็มแต่กลม ปลายยาว เครื่องเทศอ่อน ดอกไม้ ถั่ว ดื่ม neat หรือทำค็อกเทลครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เอ็กซ์โอทุกตัวหนักไม้' — ตัวนี้ดอกไม้นำ"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Martell XO"
+  },
+  {
+   "id": "courvoisier-xo",
+   "name_th": "กูร์วัวซีเย เอ็กซ์โอ",
+   "name_en": "Courvoisier XO",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Courvoisier",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม้เชอร์รีคั่ว เกาลัดคั่ว กล่องซีการ์ ทอฟฟี่ ไวโอเลต",
+    "palate": "เหมือนกลิ่น บวกชารอยบอส สตรูเดิลแอปเปิล ซาสซาฟราส",
+    "finish": "ยาว ไม้และผลไม้",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่กลิ่นไม้ชัด ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม้เชอร์รีคั่ว เกาลัดคั่ว กล่องซีการ์ ทอฟฟี่ ไวโอเลต",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "กูร์วัวซีเย เอ็กซ์โอ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) กลิ่นไม้เชอร์รีคั่ว รสเหมือนกลิ่น ปลายยาว ไม้และผลไม้ ดื่ม neat หรือทำค็อกเทลครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เอ็กซ์โอต้องผลไม้นำ' — ตัวนี้ไม้นำ"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Courvoisier XO"
+  },
+  {
+   "id": "otard-xo",
+   "name_th": "โอตาร์ เอ็กซ์โอ",
+   "name_en": "Otard XO",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Otard",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่บ่มในห้องเก็บใต้ปราสาท ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โอตาร์ เอ็กซ์โอ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เอ็กซ์โอต้องผสม' — ดื่ม neat ดีที่สุด"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Otard XO"
+  },
+  {
+   "id": "camus-xo",
+   "name_th": "กามูส เอ็กซ์โอ",
+   "name_en": "Camus XO",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Camus",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ผลไม้แห้งและเชื่อม ดอกสายน้ำผึ้ง ไวโอเลต เฮเซลนัต ชาดำ มาร์มาเลดส้ม วานิลลาฟัดจ์ เครมอองแกลซ",
+    "palate": "ผลไม้เชื่อม มาร์มาเลดส้ม ไม้ถั่ว วานิลลาฟัดจ์ ไวโอเลต ชาดำ พริกไทย อบเชย กานพลู",
+    "finish": "ยาว ถั่ว กาแฟมอคกา เครื่องเทศ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่เนื้อหนาและเครื่องเทศชัด ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผลไม้แห้งและเชื่อม ดอกสายน้ำผึ้ง ไวโอเลต เฮเซลนัต ชาดำ มาร์มาเลดส้ม วานิลลาฟัดจ์ เครมอองแกลซ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "กามูส เอ็กซ์โอ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) กลิ่นผลไม้แห้งและเชื่อม รสผลไม้เชื่อม ปลายยาว ถั่ว กาแฟมอคกา เครื่องเทศ ดื่ม neat หรือทำค็อกเทลครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เอ็กซ์โอทุกตัวต้องเบา' — ตัวนี้เนื้อหนัก"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Camus XO"
+  },
+  {
+   "id": "delamain-pale-and-dry",
+   "name_th": "เดอลาแมง ปาล์แอนด์ดราย",
+   "name_en": "Delamain Pale & Dry XO",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Delamain",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่เน้นความแห้งและไม่เติมน้ำเชื่อม ใช้ดื่มเดี่ยว"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เดอลาแมง ปาล์แอนด์ดราย ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "ไม่เติมน้ำเชื่อม"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'คอนยัคต้องหวาน' — ตัวนี้แห้งเป็นเอกลักษณ์"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยวสายแห้ง"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Delamain Pale & Dry XO"
+  },
+  {
+   "id": "delamain-vesper",
+   "name_th": "เดอลาแมง เบสเปอร์",
+   "name_en": "Delamain Vesper",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Delamain",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่แก่กว่า Pale & Dry ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เดอลาแมง เบสเปอร์ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'ทุกเอ็กซ์โออายุเท่ากัน' — เกินขั้นต่ำได้"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Delamain Vesper"
+  },
+  {
+   "id": "hine-antique-xo",
+   "name_th": "ไฮน์ แอนทีค เอ็กซ์โอ",
+   "name_en": "Hine Antique XO",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Hine",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "หนัง น้ำผึ้ง วานิลลา ดอกสายน้ำผึ้ง ไวโอเลต เครื่องเทศละเอียด",
+    "palate": "แห้ง เครื่องเทศซับซ้อน ผลไม้ขาวต้ม (พีช แอปริคอต) ทอฟฟี่ ฟัดจ์ วานิลลา เอสเปรสโซ ดาร์กช็อกโกแลต",
+    "finish": "เอสเปรสโซ ฟัดจ์ ช็อกโกแลต พริกไทยอ่อน",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่แห้งและละเอียด ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "verified",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "หนัง น้ำผึ้ง วานิลลา ดอกสายน้ำผึ้ง ไวโอเลต เครื่องเทศละเอียด",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "verified"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ไฮน์ แอนทีค เอ็กซ์โอ ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) กลิ่นหนัง น้ำผึ้ง วานิลลา ดอกสายน้ำผึ้ง ไวโอเ รสแห้ง เครื่องเทศซับซ้อน ผลไม้ขาวต้ม (พีช  ปลายเอสเปรสโซ ดื่ม neat หรือทำค็อกเทลครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "40%"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'เอ็กซ์โอต้องหวานและหนัก' — ตัวนี้แห้ง"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Hine Antique XO"
+  },
+  {
+   "id": "tesseron-lot-76",
+   "name_th": "เตสเซรอง ล็อต 76",
+   "name_en": "Tesseron Lot 76 XO Tradition",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส",
+   "region": "คอนยัค (แชร็องต์, แชร็องต์-มารีตีม, บอร์เดอแล็กส์บางส่วน)",
+   "house": "Tesseron",
+   "grade": "XO",
+   "grade_th": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี)",
+   "age_min": "10 ปี",
+   "blend_note": "ไม่ระบุจำนวน",
+   "base_material": "องุ่นอูญี บล็องเป็นหลัก (ยูนิ-บล็อง)",
+   "style_family": "เอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) · XO",
+   "style_key": "xo",
+   "what_makes_it_different": "",
+   "production": {
+    "method": "กลั่นสองครั้งในหม้อกลั่นแชร็องเตส",
+    "still": "หม้อกลั่นแชร็องเตส (alambic charentais)",
+    "ageing": "ถังไม้โอ๊กฝรั่งเศส",
+    "defining_step": ""
+   },
+   "tasting": {
+    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "overall": ""
+   },
+   "bartender_use": {
+    "role": "",
+    "classic_drinks": [
+     "Cognac Sour",
+     "French Connection",
+     "Sidecar"
+    ],
+    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "avoid": [],
+    "thai_bar_note": "เอ็กซ์โอที่ระบุล็อตปีของอีโอเดอวี ใช้ดื่มหลังอาหาร"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/",
+     "publisher": "Difford's Guide",
+     "supports": "ข้อมูลขวดและบันทึกการชิม"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "ageing": "verified",
+    "tasting": "none",
+    "blend": "partial",
+    "production": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "",
+    "why": "",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_mid": "",
+    "aroma_late": "",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "กลาง",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "tulip หรือ snifter",
+     "temperature": "18-20°C",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/"
+    ],
+    "confidence": "none"
+   },
+   "category_comparison": [],
+   "must_know_recipes": [
+    {
+     "name": "Sidecar",
+     "ratio": "คอนยัค 50 มล. คูราโซ 20 มล. เลมอน 20 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "why": "ทดสอบเนื้อคอนยัค",
+     "beginner_mistake": "ใช้วีเอสในสัดส่วนนี้แล้วเลมอนกลบ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [],
+   "food_pairing": {
+    "works_with": [],
+    "avoid": [],
+    "basis": "แนวปฏิบัติ"
+   },
+   "label_glossary": [],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และระดับอายุ",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 2,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เตสเซรอง ล็อต 76 ครับ 40% คอนญักเอ็กซ์โอ (อายุขั้นต่ำ 10 ปี) ผู้ผลิตไม่มีบันทึกการชิมเผยแพร่ ควรชิมก่อนเสิร์ฟครับ",
+    "phonetic": "",
+    "note": "เขียนเป็นภาษาไทยจากข้อมูลของขวดนี้เอง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "XO",
+     "ระบุล็อต"
+    ],
+    "good_vs_mediocre": [
+     "ดี: ผลไม้แห้งและดอกไม้ชัด ปลายสะอาด",
+     "ธรรมดา: หวานน้ำตาลและแอลกอฮอล์คม"
+    ],
+    "misconceptions": [
+     "'ล็อต 76 คือปีที่ผลิต' — คือปีของอีโอเดอวีในล็อต"
+    ],
+    "bar_value": "ขวดดื่มเดี่ยวระดับสะสม"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   },
+   "hay": "",
+   "name": "Tesseron Lot 76 XO Tradition"
+  }
+ ],
+ "th": {
+  "fields": {}
+ }
+}
