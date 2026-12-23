@@ -1,0 +1,891 @@
+{
+ "brands": [
+  {
+   "id": "del-maguey-vida",
+   "name": "Del Maguey Vida",
+   "name_th": "เดล มาเกย์ บีดา",
+   "abv": "42%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "del-maguey-chichicapa",
+   "name": "Del Maguey Chichicapa",
+   "name_th": "เดล มาเกย์ ชิชิกาปา",
+   "abv": "47.8%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "del-maguey-san-luis",
+   "name": "Del Maguey San Luis del Rio",
+   "name_th": "เดล มาเกย์ ซาน ลุยส์ เดล ริโอ",
+   "abv": "47%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "illegal-joven",
+   "name": "Ilegal Joven",
+   "name_th": "อิลีกัล โคเบน",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "illegal-reposado",
+   "name": "Ilegal Reposado",
+   "name_th": "อิลีกัล เรโปซาโด",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "reposado",
+   "style_family": "Espadín · พันธุ์เดียว · reposado (บ่ม 4-8 เดือนในถังอเมริกัน)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "mezcal-400-conejos",
+   "name": "400 Conejos Joven",
+   "name_th": "โฟร์ฮันเดรด โคเนโฆส",
+   "abv": "38%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "mezcal-400-espadin",
+   "name": "400 Conejos Espadín",
+   "name_th": "โฟร์ฮันเดรด เอสปาดิน",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "ve-verde-espadin",
+   "name": "Verde Momento Espadín",
+   "name_th": "เบร์เด โมเมนโต เอสปาดิน",
+   "abv": "43%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "union-uno-espadin",
+   "name": "Mezcal Unión Uno",
+   "name_th": "ยูเนียน อูโน เอสปาดิน",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "union-uno-tobala",
+   "name": "Mezcal Unión Tobala",
+   "name_th": "ยูเนียน อูโน โทบาลา",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Tobalá · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Tobalá (Agave potatorum)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Tobalá (Agave potatorum)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "union-uno-ensamble",
+   "name": "Mezcal Unión Ensamble",
+   "name_th": "ยูเนียน อูโน เอนซัมเบล",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín + Cirial · เอนซัมเบล · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)",
+    "Cirial (Agave karwinskii)"
+   ],
+   "variety_type": "ensamble",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)",
+     "Cirial (Agave karwinskii)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "alipus-san-juan",
+   "name": "Alipús San Juan del Río",
+   "name_th": "อาลีปุส ซาน ควน",
+   "abv": "42%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "alipus-santa-ana",
+   "name": "Alipús Santa Ana del Río",
+   "name_th": "อาลีปุส ซานตา อานา",
+   "abv": "42%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "alipus-los-nahuales",
+   "name": "Alipús Los Nahuales",
+   "name_th": "อาลีปุส โลส นาอัวเลส",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "real-minero-espadin",
+   "name": "Real Minero Espadín",
+   "name_th": "เรอัล มิเนโร เอสปาดิน",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "real-minero-tobala",
+   "name": "Real Minero Tobalá",
+   "name_th": "เรอัล มิเนโร โทบาลา",
+   "abv": "49.4%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Tobalá · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Tobalá (Agave potatorum)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Tobalá (Agave potatorum)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "los-danzantes-espadin",
+   "name": "Los Danzantes Joven",
+   "name_th": "โลส ดันซานเตส โคเบน",
+   "abv": "42.4%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "naciones-espadin",
+   "name": "Nacional 1938 Ensamble",
+   "name_th": "นาซิโอนัล 1938 เอนซัมเบล",
+   "abv": "46.2%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín + Cirial · เอนซัมเบล · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)",
+    "Cirial (Agave karwinskii)"
+   ],
+   "variety_type": "ensamble",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)",
+     "Cirial (Agave karwinskii)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "wahaka-espadin",
+   "name": "Wahaka Espadín",
+   "name_th": "วาฮากา เอสปาดิน",
+   "abv": "40%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "pierde-almas-espadin",
+   "name": "Pierde Almas Espadín",
+   "name_th": "ปิเอร์เด อัลมาส เอสปาดิน",
+   "abv": "50.6%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "la-luna-espadin",
+   "name": "La Luna Espadincillo",
+   "name_th": "ลาลูนา เอสปาดินซิโย",
+   "abv": "51%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadincillo · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadincillo (Agave angustifolia var.)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadincillo (Agave angustifolia var.)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "banhez-ensamble",
+   "name": "Banhez Espadín & Barril",
+   "name_th": "บานเฮซ เอนซัมเบล",
+   "abv": "42%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín + Barril · เอนซัมเบล · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)",
+    "Barril (Agave karwinskii)"
+   ],
+   "variety_type": "ensamble",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)",
+     "Barril (Agave karwinskii)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "siete-misterios-tobala",
+   "name": "Siete Misterios Tobala",
+   "name_th": "ซิเอเต มิสเตริโอส โทบาลา",
+   "abv": "ไม่ระบุ",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Tobalá · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Tobalá (Agave potatorum)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Tobalá (Agave potatorum)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "macurichos-ensamble",
+   "name": "Macurichos Ensamble",
+   "name_th": "มากูรีโชส เอนซัมเบล",
+   "abv": "53%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Cirial + Madrecuishe + Barril + Bicuishe · เอนซัมเบล · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Cirial (Agave karwinskii)",
+    "Madrecuishe (Agave karwinskii)",
+    "Barril (Agave karwinskii)",
+    "Bicuishe (Agave karwinskii)"
+   ],
+   "variety_type": "ensamble",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Cirial (Agave karwinskii)",
+     "Madrecuishe (Agave karwinskii)",
+     "Barril (Agave karwinskii)",
+     "Bicuishe (Agave karwinskii)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  },
+  {
+   "id": "cadenas-espadin",
+   "name": "Cadenas Espadín",
+   "name_th": "กาดีนัส เอสปาดิน",
+   "abv": "46%",
+   "country": "เม็กซิโก",
+   "style_key": "joven",
+   "style_family": "Espadín · พันธุ์เดียว · joven (ไม่บ่ม)",
+   "agave_species": [
+    "Espadín (Agave angustifolia)"
+   ],
+   "variety_type": "single-variety",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note และสายพันธุ์อากาเว",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 3,
+    "spicy": [
+     "Espadín (Agave angustifolia)"
+    ],
+    "floral": 2,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/",
+    "confidence": "none",
+    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+   }
+  }
+ ]
+}
