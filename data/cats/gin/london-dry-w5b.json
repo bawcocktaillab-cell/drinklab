@@ -1,0 +1,484 @@
+{
+ "en": [
+  {
+   "id": "conniption-gin",
+   "name": "Conniption American Dry Gin",
+   "name_th": "คอนนิพชัน อเมริกันดราย จิน",
+   "abv": "44%",
+   "abv_note": "44% on retail listings.",
+   "country": "United States",
+   "region": "Durham, North Carolina",
+   "base_material": "Neutral spirit distilled two ways: pot and vacuum, then blended",
+   "style_family": "London Dry",
+   "what_makes_it_different": "Two distillations blended: a pot still for the juniper and a vacuum still for the delicate citrus, at 44%.",
+   "production": {
+    "method": "Pot distillation of the juniper and root botanicals plus a separate vacuum distillation of the citrus, blended before bottling.",
+    "ageing": "Unaged",
+    "defining_step": "A vacuum still for the citrus and a pot still for the rest, which keeps the peel fresh."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Cardamom",
+     "Lemon peel",
+     "Orange peel",
+     "Grapefruit peel",
+     "Bitter orange"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the citrus and cardamom; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Grapefruit and lemon peel first, then juniper and cardamom.",
+    "palate": "Bright and dry: citrus oil, juniper, cardamom and a soft rootiness, with a firm body at 44%.",
+    "finish": "Long, dry, citrus.",
+    "overall": "A citrus-bright American dry gin: fresh peel and juniper, dry and firm, and it makes a clean Martini.",
+    "heat": "Present but clean at 44%.",
+    "botanical_intensity": "London Dry at 44%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The citrus gin for a Martini and a G&T.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Gin & Tonic",
+     "Gimlet",
+     "Negroni"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a spice gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange",
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Durham Distillery (Melissa and Lee Katrincic)",
+    "year": "2013",
+    "place": "Durham, North Carolina",
+    "why": "Conniption is made by a husband-and-wife team in Durham who distil the citrus separately under vacuum so the peel oils stay fresh rather than cooked, then blend that with a pot-still distillation of the juniper and roots. It is a rare American gin that uses two still types for one bottle, and the 44% is set so the citrus survives a stirred drink.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still and vacuum still in Durham.",
+    "distillations": "Two distillations blended.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "44%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Grapefruit and lemon.",
+    "aroma_mid": "Juniper and cardamom.",
+    "aroma_late": "Dry citrus finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Medium",
+    "astringency": "Low.",
+    "finish_length": "Long",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "greenhook-ginsmiths-american-dry",
+     "shared": "Both use vacuum distillation.",
+     "different": "Conniption blends two stills and is 44%; Greenhook is vacuum-only and 47%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "bluecoat-gin",
+     "shared": "Both are citrus-led American gins.",
+     "different": "Conniption is grapefruit and cardamom; Bluecoat is lemon and orange.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "no3-london-dry-gin",
+     "shared": "Both are dry and citrus-led.",
+     "different": "Conniption is 44% and grapefruit; No. 3 is 46% and grapefruit with cardamom.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Citrus and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Peel and cordial.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50/150",
+     "method": "Build",
+     "why": "Clean and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Grapefruit Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial, a grapefruit peel; shake, strain",
+     "method": "Shake",
+     "why": "The gin's grapefruit and the lime peel reinforce each other.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "shellfish",
+     "fried fish",
+     "green salad",
+     "goat cheese"
+    ],
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Two-still",
+     "meaning": "The citrus is distilled under vacuum and the rest in a pot, then blended.",
+     "source": null
+    },
+    {
+     "term": "Conniption",
+     "meaning": "A fit of temper; the brand's name.",
+     "source": null
+    },
+    {
+     "term": "Vacuum distillation",
+     "meaning": "Distilling at low temperature so delicate oils survive.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Conniption American Dry",
+     "abv": "44%",
+     "age": "Unaged",
+     "production_difference": "Two-still blend",
+     "taste_difference": "Citrus, dry",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Conniption Navy Strength",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Higher strength",
+     "taste_difference": "Hotter",
+     "when_to_use": "Navy drinks",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Conniption Kinship",
+     "abv": "44%",
+     "age": "Unaged",
+     "production_difference": "Barrel-rested variant",
+     "taste_difference": "Rounder",
+     "when_to_use": "Sipping",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 160 ml tonic, grapefruit peel: it needs dilution.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/10 with a grapefruit twist; built for this drink.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "Equal parts, no orange: it is already bitter-edged.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "Standard; grapefruit peel instead of lemon.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial only: it is very dry.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml honey syrup; it takes sweetness well.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Skip the violette or use 3 ml; the grapefruit fights it.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Equal parts, and no extra citrus.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "40 ml gin, 10 ml syrup, grapefruit peel.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, dry and cold.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml raspberry; the dryness carries it.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, with a firm absinthe rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2013",
+     "event": "Durham Distillery is founded.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Durham, with a navy strength and a barrel-rested version beside it.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "คอนนิพชัน เป็นจินอเมริกันที่กลั่นสองระบบครับ 44% ใช้หม้อกลั่นสำหรับจินเนอร์และสุญญากาศสำหรับซิตรัส กลิ่นเกรปฟรุตและมะนาวสด รสแห้ง เหมาะทำมาร์ตินี่ครับ",
+    "phonetic": "Conniption: khon-nip-shan",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "44% on the label.",
+     "Grapefruit and lemon on the nose.",
+     "Durham address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: fresh citrus and juniper with a long dry finish.",
+     "Mediocre: thin citrus and a hot middle."
+    ],
+    "misconceptions": [
+     "'Vacuum distilled means weaker.' It keeps more oil.",
+     "'It is a London Dry.' It is an American distilled gin.",
+     "'44% is overproof.' It is standard strength."
+    ],
+    "bar_value": "The citrus gin for a bar that stirs Martinis."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.caskers.com/conniption-american-dry-gin/",
+    "note": "44% on retail listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "London Dry",
+   "style_key": "london-dry"
+  }
+ ],
+ "th": {}
+}
