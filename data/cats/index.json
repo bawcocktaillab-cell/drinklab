@@ -262,7 +262,9 @@
      "name": "Añejo",
      "name_th": "อาเญโฆ (บ่ม 12 เดือนขึ้นไป)"
     }
-   ]
+   ],
+   "brand_count": 25,
+   "count": 25
   },
   {
    "id": "cognac",
@@ -304,7 +306,7 @@
    "axis_en": "Botanical bill and the law",
    "axis_th": "บัญชีพฤกษศาสตร์และกฎหมาย",
    "status": "ready",
-   "brands": 50,
+   "brands": 52,
    "cocktails": 216,
    "subgroups": [],
    "groups": [
