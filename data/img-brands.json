@@ -208,5 +208,6 @@
   "url": "https://cdn.diffordsguide.com/bws/XZ9p9a/product-image/0/512x.webp",
   "source": "https://www.diffordsguide.com/beer-wine-spirits/1450/ron-barcelo-imperial-rum",
   "kind": "retailer/reference"
- }
+ },
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
 }
