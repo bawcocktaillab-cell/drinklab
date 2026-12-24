@@ -449,7 +449,12 @@
    },
    "gin_style_group": "London Dry",
    "style_key": "london-dry",
-   "name_th": "บีฟอีตเตอร์"
+   "name_th": "บีฟอีตเตอร์",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "tanqueray",
@@ -893,7 +898,12 @@
    },
    "gin_style_group": "London Dry",
    "style_key": "london-dry",
-   "name_th": "แทนเคอเรย์"
+   "name_th": "แทนเคอเรย์",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "sipsmith-london-dry",
@@ -1345,7 +1355,12 @@
    },
    "gin_style_group": "London Dry",
    "style_key": "london-dry",
-   "name_th": "ซิปสมิธ"
+   "name_th": "ซิปสมิธ",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "gordons",
@@ -1793,7 +1808,12 @@
    },
    "gin_style_group": "London Dry",
    "style_key": "london-dry",
-   "name_th": "กอร์ดอนส์"
+   "name_th": "กอร์ดอนส์",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "the-botanist",
@@ -2249,7 +2269,12 @@
    },
    "gin_style_group": "London Dry",
    "style_key": "london-dry",
-   "name_th": "เดอะ บอททานิสต์"
+   "name_th": "เดอะ บอททานิสต์",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   }
  ],
  "th": {
