@@ -673,6 +673,9 @@ async function boot() {
     document.addEventListener('input', onInput);
     window.addEventListener('hashchange', render);
     applyLang(S.lang);
+    /* Rum packshots live in data/img-rum.json but the rum records render before it loads,
+       so re-render once on a rum brand page after the manifests are in. */
+    try { if (location.hash.indexOf('#/brand/') === 0) await render(); } catch (e) { }
   } catch (err) {
     $('#view').innerHTML = `<div class="empty">โหลดข้อมูลไม่สำเร็จ / Could not load data<br><span style="font-size:12px">${esc(err.message)}</span></div>`;
   }
