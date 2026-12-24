@@ -272,6 +272,8 @@ function parseHash() {
   return { seg: path.split('/').filter(Boolean), q: new URLSearchParams(qs || '') };
 }
 let ROUTE_TOKEN = 0;
+/** Ids that were merged into another record; old links keep working. */
+const BRAND_ALIAS = { 'mezcal-400-espadin': 'mezcal-400-conejos' };
 async function render() {
   if (!S.en) return;
   const token = ++ROUTE_TOKEN;
@@ -294,7 +296,9 @@ async function render() {
     else if (seg0[0] === 'rum' && seg0[1] === 'cocktails') { await ensureRumCocktails(); }
     else if (seg0[0] === 'spirits') { await ensureCats(); }
     else if (seg0[0] === 'nophoto') { await ensureGin(); await ensureCats(); for (const c of catList()) { await ensureCat(c.id); } }
-    else if (seg0[0] === 'cat' && seg0[1]) { await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'compare') await ensureCatCompare(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
+    else if (seg0[0] === 'cat' && seg0[1]) {
+      if (seg0[2] === 'brand' && seg0[3] && BRAND_ALIAS[seg0[3]]) { location.replace('#/cat/' + seg0[1] + '/brand/' + BRAND_ALIAS[seg0[3]]); return; }
+      await ensureCats(); await ensureCat(seg0[1]); if (seg0[2] === 'compare') await ensureCatCompare(seg0[1]); if (seg0[2] === 'brand' && seg0[3]) await ensureCatBrand(seg0[1], seg0[3]); }
     else if (seg0[0] === 'drink' || seg0[0] === 'drinks') { await ensureDrinks(); const dd = DR.idx[seg0[1]]; await ensureCats(); if (dd && dd.type && catMeta(dd.type)) await ensureCat(dd.type); }
     else if (seg0[0] === 'search') { await ensureDrinks(); await ensureCats(); }
   } catch (err) { /* view renders with what it has */ }
