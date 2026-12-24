@@ -448,7 +448,12 @@
    },
    "gin_style_group": "Navy strength",
    "style_key": "navy",
-   "name_th": "พลิมัธ เนวี สเตร็งธ์"
+   "name_th": "พลิมัธ เนวี สเตร็งธ์",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   }
  ],
  "th": {
