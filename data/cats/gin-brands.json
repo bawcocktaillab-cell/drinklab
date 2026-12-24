@@ -307,6 +307,23 @@
    }
   },
   {
+   "id": "plymouth-export-strength",
+   "name": "Plymouth Gin Export Strength",
+   "name_th": "พลิมัธ เอ็กซ์ปอร์ต สเตร็งธ์",
+   "name_en": null,
+   "abv": "43%",
+   "country": "United Kingdom",
+   "style_key": "plymouth",
+   "style_family": "Plymouth",
+   "gin_style_group": null,
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ตรวจแล้ว: ผู้ผลิตไม่มีหน้ารุ่น Export Strength และรูปในตลาดเป็นของรุ่น 47.3%"
+   }
+  },
+  {
    "id": "saneha",
    "name": "Saneha Gin",
    "name_th": "ซาเนฮา",
