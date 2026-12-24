@@ -1,5 +1,5 @@
 {
- "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. Cognac houses almost always photograph bottle and gift box together, so the gap here is structural: Camus, Delamain, Hine, Martell XO, Remy XO, Courvoisier VSOP/XO and Paul Giraud were all rejected for the box.",
+ "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. Cognac houses almost always photograph bottle and gift box together, so the gap here is structural: Camus, Delamain, Hine, Martell XO, Remy XO, Courvoisier VSOP/XO and Paul Giraud were all rejected for the box. Hine Antique XO is now sold as Hine XO 1er Cru - the same bottling under its newer label, so the Hine XO bottle is correct for the Antique XO record.",
  "hennessy-vs": {
   "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/files/hennessy_vs.jpg?v=1737579723&width=1000",
   "source": "https://missionliquor.com/products/hennessy-vs-750ml-1",
@@ -120,5 +120,18 @@
   "source": "https://www.martell.com/en/collections/martell-signature-cognacs/product/martell-xo/",
   "w": 1254,
   "h": 1869
+ },
+ "camus-xo": {
+  "url": "https://cdn.shopify.com/s/files/1/0276/5586/4409/files/carafe-front-1.png?v=1764660164",
+  "source": "https://camus.fr/en/products/cognac-camus-xo-prestige-70-cl",
+  "w": 1200,
+  "h": 1200
+ },
+ "hine-antique-xo": {
+  "url": "https://cdn.shopify.com/s/files/1/0969/7447/1462/files/2025_hine_19202_bottle_f1_2048x2048_e350d585-7a4f-49c5-8580-30272cb999f5.png?v=1755297347",
+  "source": "https://hineusa.com/products/hine-xo-1er-cru-cognac",
+  "w": 2048,
+  "h": 2048,
+  "note": "Hine Antique XO is sold today as Hine XO 1er Cru; label reads HINE XO, Fine Champagne. Same bottling, newer name."
  }
 }
