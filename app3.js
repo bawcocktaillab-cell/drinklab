@@ -586,6 +586,16 @@ async function boot() {
       });
     } catch (e) { }
     try {
+      const ir = await ensureJSON('data/img-rum.json');
+      Object.keys(ir || {}).forEach(id => {
+        if (id === 'note' || id.charAt(0) === '_') return;
+        const v = ir[id] || {};
+        const url = typeof v === 'string' ? v : v.url;
+        if (!url) return;
+        IMGX[id] = url;
+      });
+    } catch (e) { }
+    try {
       const ic = await ensureJSON('data/img-cognac.json');
       Object.keys(ic || {}).forEach(id => {
         if (id === 'note' || id.charAt(0) === '_') return;
