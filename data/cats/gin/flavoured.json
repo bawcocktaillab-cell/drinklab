@@ -602,7 +602,10 @@
     "confidence": "none",
     "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
    },
-   "thai_availability": "{}",
+   "thai_availability": {
+    "verified_listing": "https://wishbeer.com/th/products/whitley-neill-lemongrass-ginger-gin-700ml-44",
+    "note": "฿1,199 for 700 ml at Wishbeer, in stock when checked 24 Dec 2026."
+   },
    "confidence": {
     "abv": "verified",
     "production": "verified",
@@ -1224,7 +1227,10 @@
     "confidence": "none",
     "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
    },
-   "thai_availability": "{}",
+   "thai_availability": {
+    "verified_listing": "https://wishbeer.com/th/products/whitley-neill-quince-gin-700ml-431",
+    "note": "฿1,199 for 700 ml at Wishbeer, in stock when checked 24 Dec 2026."
+   },
    "confidence": {
     "abv": "verified",
     "production": "verified",
@@ -1846,7 +1852,10 @@
     "confidence": "none",
     "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
    },
-   "thai_availability": "{}",
+   "thai_availability": {
+    "verified_listing": "https://www.jindi.co.th/gin-%E0%B8%88%E0%B8%B4%E0%B8%99/black-cherry-gin",
+    "note": "Listed in the range of the Thai importer Jindi (Nonthaburi, jindi.co.th); page carries ABV 41.3% / 70 cl. No retail price verified in this pass."
+   },
    "confidence": {
     "abv": "verified",
     "production": "verified",
