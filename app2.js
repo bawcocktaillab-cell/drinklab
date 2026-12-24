@@ -689,6 +689,24 @@ function catBrandHero(slug, c, b) {
     ${catJump(b)}
   </div>`;
 }
+/* Fields that are stored on many records but had no renderer: the hay a mezcal was
+   roasted with, and where the ABV number came from. Both render only when present. */
+function catSpecExtra(b) {
+  const rows = [];
+  if (b.hay && String(b.hay).trim() !== '') rows.push([g2('หญ้าที่ใช้', 'Hay'), b.hay]);
+  const v = b.abv_verification;
+  if (v) {
+    const txt = isTH()
+      ? (v.confidence === 'live_record' ? 'คัดจากฉลาก/ข้อมูลที่เผยแพร่ ยังไม่ได้ตรวจทานกับผู้ผลิตซ้ำในรอบนี้'
+        : v.confidence === 'producer_verified' ? 'ตรวจกับผู้ผลิตแล้ว' : (v.confidence || ''))
+      : (v.note || v.source || v.confidence || '');
+    if (txt) rows.push([g2('ที่มาของดีกรี', 'ABV source'), txt]);
+  }
+  if (!rows.length) return '';
+  return `<div class="subsec-label">${esc(g2('ข้อมูลเพิ่มเติม', 'Also on this bottle'))}</div>`
+    + rows.map(([k, val]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(val))}</div></div>`).join('');
+}
+
 function catSpec(b) {
   /* Tequila: the pair a bartender checks is the real distillery plus the NOM.
      A conflicting or unconfirmed NOM renders with its note rather than vanishing. */
@@ -698,6 +716,7 @@ function catSpec(b) {
       ['NOM', b.nom],
       [g2('วิธีอบอากาเว', 'Cooking'), b.cooking_method],
       [g2('เมือง', 'Town'), b.town],
+      [g2('หญ้าที่ใช้', 'Hay'), b.hay],
     ].filter(([, v]) => v != null && String(v).trim() !== '');
     const note = b.nom_note ? `<div class="bar-note" style="margin-top:6px">${esc(b.nom_note)}</div>` : '';
     /* Never let an unconfirmed NOM read as a settled fact: it carries a chip right on the row. */
@@ -705,8 +724,10 @@ function catSpec(b) {
     const badge = (state) => (state && state !== 'verified')
       ? ` <span class="chip warn">${esc(g2(state === 'none' ? 'ไม่มีข้อมูล' : 'ยังไม่ยืนยัน', state === 'none' ? 'no data' : 'unverified'))}</span>`
       : '';
+    const abvV = b.abv_verification;
+    const abvLine = abvV ? `<div class="bar-note" style="margin-top:6px">${esc(g2('ที่มาของดีกรี', 'ABV source'))}: ${esc(isTH() ? (abvV.confidence === 'live_record' ? 'คัดจากฉลาก/ข้อมูลที่เผยแพร่ ยังไม่ได้ตรวจทานกับผู้ผลิตซ้ำในรอบนี้' : (abvV.confidence === 'producer_verified' ? 'ตรวจกับผู้ผลิตแล้ว' : (abvV.confidence || ''))) : (abvV.note || abvV.source || abvV.confidence || ''))}</div>` : '';
     if (rows.length) return `<div class="subsec-label">${esc(g2('สเปกขวดนี้', 'This bottle in numbers'))}</div>`
-      + rows.map(([k, v]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(v))}${k === 'NOM' ? badge(cf.nom) : ''}</div></div>`).join('') + note;
+      + rows.map(([k, v]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(String(v))}${k === 'NOM' ? badge(cf.nom) : ''}</div></div>`).join('') + note + abvLine;
   }
   const sp = b.whisky_spec || b.whiskey_spec || null;
   if (!sp && (b.polishing_ratio || b.specs || b.brewery)) {
@@ -743,6 +764,7 @@ function viewCatBrand(slug, id) {
       + (b.production || b.distillation_detail || b.fermentation_and_cask
         ? brandProduction(Object.assign({}, b, { production: Object.assign({}, b.production, {}) })) : '')
       + catSpec(b)
+      + catSpecExtra(b)
       + (b.history ? brandHistory(b) : '')
       + ((b.category_comparison || []).length ? brandRivals(b) : '')
       + ((b.all_expressions || []).length ? brandExpressions(b) : '')
