@@ -462,7 +462,12 @@
    },
    "gin_style_group": "Old Tom",
    "style_key": "old-tom",
-   "name_th": "เฮย์แมนส์ โอลด์ทอม"
+   "name_th": "เฮย์แมนส์ โอลด์ทอม",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   }
  ],
  "th": {
