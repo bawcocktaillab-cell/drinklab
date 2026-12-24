@@ -1,5 +1,5 @@
 {
- "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. Mezcal gap is partly structural: most mezcal retailers refuse the fetch, and The Whisky Exchange stocks only a handful of these exact expressions, so its search results often land on a different bottle, which I reject.",
+ "_note": "Single bottle, label to camera. Background no longer matters: white, dark set or bar top all acceptable. A gift box in frame is still a reject unless the bottle is completely unobstructed.",
  "alipus-san-juan": {
   "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/products/17215_4bb081110e9d9f13aa9c657c670df4e1.jpg?v=1578160208&width=1000",
   "source": "https://missionliquor.com/products/alipus-mezcal-san-juan-del-rio-750ml-1",
@@ -77,5 +77,23 @@
   "source": "https://www.thewhiskyexchange.com/p/66919/banhez-ensamble-mezcal",
   "w": 900,
   "h": 1200
+ },
+ "real-minero-espadin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/53262_source_1758884132.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/mezcal/real-minero/real-minero-mezcal-espadin-mezcal/",
+  "w": 393,
+  "h": 1024
+ },
+ "los-danzantes-espadin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/11369_source_1781129248.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/mezcal/los-danzantes/los-danzantes-joven-espadin-mezcal/",
+  "w": 520,
+  "h": 1024
+ },
+ "siete-misterios-tobala": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/41315_source_1782283848.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/mezcal/los-siete-misterios/los-siete-misterios-tobala-2021-mezcal/",
+  "w": 399,
+  "h": 1024
  }
 }
