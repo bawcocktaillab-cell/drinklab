@@ -689,11 +689,11 @@ function catBrandHero(slug, c, b) {
     ${catJump(b)}
   </div>`;
 }
-/* Fields that are stored on many records but had no renderer: the hay a mezcal was
-   roasted with, and where the ABV number came from. Both render only when present. */
+/* Where the ABV number came from. Renders only when the record carries it.
+   The mezcal 'hay' field is deliberately NOT rendered: across the data it holds the
+   brand's Thai name, not a roasting grass, so showing it as hay would state a false fact. */
 function catSpecExtra(b) {
   const rows = [];
-  if (b.hay && String(b.hay).trim() !== '') rows.push([g2('หญ้าที่ใช้', 'Hay'), b.hay]);
   const v = b.abv_verification;
   if (v) {
     const txt = isTH()
@@ -716,7 +716,6 @@ function catSpec(b) {
       ['NOM', b.nom],
       [g2('วิธีอบอากาเว', 'Cooking'), b.cooking_method],
       [g2('เมือง', 'Town'), b.town],
-      [g2('หญ้าที่ใช้', 'Hay'), b.hay],
     ].filter(([, v]) => v != null && String(v).trim() !== '');
     const note = b.nom_note ? `<div class="bar-note" style="margin-top:6px">${esc(b.nom_note)}</div>` : '';
     /* Never let an unconfirmed NOM read as a settled fact: it carries a chip right on the row. */
