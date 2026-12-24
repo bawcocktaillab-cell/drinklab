@@ -1,5 +1,5 @@
 {
- "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. 24 of 65 filled; the rest empty rather than wrong.",
+ "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. Rejected on sight: Patron Anejo, Don Julio Anejo, Tres Generaciones Plata and Centinela all arrive with the gift box; also rejected were search results landing on a different expression or brand (Olmeca, Hornitos Black Barrel, Gran Centenario, Codigo 1530, Tromba, Juarez, Pepe Lopez, Sauza Blanco), a miniature (Don Julio Reposado), a half-litre (Cuervo Especial Silver) and a 1960s bottling (El Toro).",
  "arette-blanco": {
   "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/products/18218_448ac2e59e04c06bf206580a0cd54963.jpg?v=1578160483&width=1000",
   "source": "https://missionliquor.com/products/arette-blanco-1l-1",
@@ -143,5 +143,131 @@
   "source": "https://curiada.com/products/siete-leguas-tequila-blanco",
   "w": 1080,
   "h": 1080
+ },
+ "patron-silver": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_pat1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4906/patron-silver-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "patron-reposado": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_pat2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4907/patron-reposado-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "don-julio-70": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_don35.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/49883/don-julio-70-anejo-cristalino-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "herradura-blanco": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_her1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4898/herradura-plata-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "herradura-reposado": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_her2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4899/herradura-reposado-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "herradura-anejo": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_her3.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4900/herradura-anejo-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "casamigos-anejo": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_cas9.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/28654/casamigos-anejo-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "cazadores-reposado": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_caz9.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/89402/cazadores-reposado-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "el-jimador-blanco": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_elj2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/5688/el-jimador-blanco-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "maestro-dobel": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_mae6.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/43898/maestro-dobel-diamante-reposado-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "avion-silver": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_avi1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/26432/avion-silver-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "tapatio-blanco": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_tap1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4919/tapatio-blanco-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "calle-23-blanco": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_cal5.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/27115/calle-23-blanco-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "chinaco-blanco": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_chi8.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/34405/chinaco-blanco-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "cuervo-1800-blanco": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_1800v4.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/6414/1800-silver-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "cuervo-1800-reposado": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_1800.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4871/1800-reposado-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "cuervo-1800-cristalino": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_1800v10.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/39799/1800-cristalino-anejo",
+  "w": 900,
+  "h": 1200
+ },
+ "sauza-gold": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_sau2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/4914/sauza-gold-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "sierra-silver": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_sie10.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/24796/sierra-tequila-silver",
+  "w": 540,
+  "h": 720
+ },
+ "hornitos-reposado": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_hor2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/65309/hornitos-reposado-tequila",
+  "w": 900,
+  "h": 1200
+ },
+ "el-tesoro-plata": {
+  "url": "https://img.thewhiskyexchange.com/1000/teqla_elt3.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/7169/el-tesoro-platinum-tequila",
+  "w": 540,
+  "h": 720
  }
 }
