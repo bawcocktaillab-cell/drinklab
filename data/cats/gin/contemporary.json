@@ -451,7 +451,12 @@
    },
    "gin_style_group": "New western",
    "style_key": "contemporary",
-   "name_th": "บอมเบย์ แซฟไฟร์"
+   "name_th": "บอมเบย์ แซฟไฟร์",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "hendricks",
@@ -909,7 +914,12 @@
    },
    "gin_style_group": "New western",
    "style_key": "contemporary",
-   "name_th": "เฮนดริกส์"
+   "name_th": "เฮนดริกส์",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "monkey-47",
@@ -1352,7 +1362,12 @@
    },
    "gin_style_group": "New western",
    "style_key": "contemporary",
-   "name_th": "มังกี้ 47"
+   "name_th": "มังกี้ 47",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "gin-mare",
@@ -1809,7 +1824,12 @@
    },
    "gin_style_group": "New western",
    "style_key": "contemporary",
-   "name_th": "จิน มาเร"
+   "name_th": "จิน มาเร",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "aviation",
@@ -2260,7 +2280,12 @@
    },
    "gin_style_group": "New western",
    "style_key": "contemporary",
-   "name_th": "เอวิเอชัน"
+   "name_th": "เอวิเอชัน",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "generous-gin",
