@@ -199,39 +199,6 @@
    }
   },
   {
-   "id": "mezcal-400-espadin",
-   "name": "400 Conejos Espadín",
-   "name_th": "โฟร์ฮันเดรด เอสปาดิน",
-   "abv": "40%",
-   "country": "เม็กซิโก",
-   "style_key": "joven",
-   "style_family": "joven (ไม่บ่ม)",
-   "agave_species": [
-    "เอสปาดิน (Espadín)"
-   ],
-   "variety_type": "single-variety",
-   "intensity_scores": {
-    "scale": "0-5",
-    "basis": "อนุมานจากพันธุ์และบันทึกการชิม",
-    "sweet": 1,
-    "sour": 1,
-    "bitter": 1,
-    "smoky": 3,
-    "spicy": 2,
-    "floral": 2,
-    "fruity": 2,
-    "woody": 1,
-    "earthy": 3,
-    "alcohol_heat": 3
-   },
-   "images": {
-    "bottle_image_url": null,
-    "source_page": "https://400conejos.mx/",
-    "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
-   }
-  },
-  {
    "id": "ve-verde-espadin",
    "name": "Verde Momento Espadín",
    "name_th": "เบร์เด โมเมนโต เอสปาดิน",
