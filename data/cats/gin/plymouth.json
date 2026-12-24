@@ -453,6 +453,495 @@
     "source": "the live gin record (label ABV)",
     "note": "ABV carried from the live record; not re-verified against the producer in this pass."
    }
+  },
+  {
+   "id": "plymouth-export-strength",
+   "name": "Plymouth Gin Export Strength",
+   "abv": "43%",
+   "abv_note": "43%.",
+   "country": "United Kingdom",
+   "region": "Black Friars, Plymouth",
+   "base_material": "Neutral grain spirit, single copper pot still",
+   "style_family": "Plymouth",
+   "what_makes_it_different": "The same seven-botanical Plymouth recipe, bottled stronger for export: the house softness stays, but there is more weight and heat behind it.",
+   "production": {
+    "method": "Distilled in the same 7,000-litre copper pot still at Black Friars as the Original Strength.",
+    "ageing": "Unaged",
+    "defining_step": "One recipe, one still, a higher bottling strength: Export Strength is Plymouth built for travel and for mixing, not a different gin."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lemon peel",
+     "Sweet orange peel",
+     "Sweet angelica",
+     "Orris root",
+     "Cardamom"
+    ],
+    "published_as": "full",
+    "note": "The same seven botanicals as the Original Strength, with no bitter botanicals. The published list is the house recipe, not a strength-specific one.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/199/plymouth-gin-original-strength"
+   },
+   "tasting": {
+    "nose": "Full-bodied and spicy: juniper berry oil, citrus, orris and coriander.",
+    "palate": "Mildly peppery and floral at first, then fruity, and at mid-palate the oils and juniper take over.",
+    "finish": "Long and peppery, with the rooty Plymouth softness underneath.",
+    "overall": "The Plymouth character with more muscle: rounder than a London Dry of the same strength, and noticeably warmer than the 41.2%.",
+    "source": "https://www.ginventory.co/en/gins/plymouth-export-strength"
+   },
+   "bartender_use": {
+    "role": "The Plymouth for a longer drink or a Martini that needs to hold up",
+    "classic_drinks": [
+     "Dry Martini",
+     "Gin & Tonic",
+     "Pink Gin",
+     "Negroni"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Very delicate drinks where the 41.2% softness is the whole point"
+    ],
+    "thai_bar_note": "Imported in small volumes; check specialist Bangkok retailers."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "sage",
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "Cream",
+     "Very sweet drinks"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [
+    {
+     "url": "https://www.ginventory.co/en/gins/plymouth-export-strength",
+     "publisher": "Ginventory",
+     "supports": "Export Strength as a separate bottling, tasting note"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Plymouth_Gin",
+     "publisher": "Wikipedia",
+     "supports": "Seven botanicals, Black Friars distillery, a higher-strength version distributed worldwide"
+    },
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/199/plymouth-gin-original-strength",
+     "publisher": "Difford's Guide",
+     "supports": "House recipe, 7,000-litre pot still, no bitter botanicals"
+    }
+   ],
+   "confidence": {
+    "abv": "unverified",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "partial",
+    "history": "verified",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "partial",
+    "food": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Coates & Co",
+    "year": "1793",
+    "place": "Plymouth",
+    "why": "Plymouth has always shipped a stronger bottling than the one it sells at home: the same gin, bottled up so it survives the journey and stands up in a long drink. Export Strength is that bottling.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Plymouth_Gin",
+     "https://www.ginventory.co/en/gins/plymouth-export-strength"
+    ],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "One 7,000-litre copper pot still.",
+    "distillations": "Single distillation.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/199/plymouth-gin-original-strength"
+    ],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not stated.",
+    "bottling_strength": "43%.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/199/plymouth-gin-original-strength"
+    ],
+    "confidence": "verified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Juniper berry oil and citrus.",
+    "aroma_mid": "Orris and coriander, with a floral lift.",
+    "aroma_late": "Pepper and a spicy warmth from the higher strength.",
+    "texture_body": "Medium to full, oilier than the 41.2%.",
+    "sweetness": "Low.",
+    "acidity": "Low.",
+    "bitterness": "Low.",
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip, or a wine glass",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops of water open the botanicals at this strength"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": [
+     "https://www.ginventory.co/en/gins/plymouth-export-strength"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "plymouth-gin",
+     "shared": "Same distillery, same seven botanicals, same still.",
+     "different": "1.8 points more alcohol: more weight, more heat, a longer finish.",
+     "substitute": "Yes in a long drink; the Original is better in a delicate Martini.",
+     "note": ""
+    },
+    {
+     "vs": "plymouth-navy-strength",
+     "shared": "Both are the house recipe at a higher strength.",
+     "different": "Navy is 57% and pushes the florals and the heat much further.",
+     "substitute": "No: different jobs.",
+     "note": ""
+    },
+    {
+     "vs": "beefeater",
+     "shared": "Both are classic dry gins in the 40s.",
+     "different": "Plymouth is softer and orange-led with no bitter botanicals; Beefeater is drier and pepperier.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "why": "The extra strength carries the vermouth without going thin.",
+     "beginner_mistake": "Over-stirring to dilution.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "why": "At 43% it still tastes like gin through a big tonic.",
+     "beginner_mistake": "Too little gin for the glass.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "why": "Holds its place against Campari better than the 41.2%.",
+     "beginner_mistake": "Shaking it.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "shellfish",
+     "fried fish",
+     "hard cheese"
+    ],
+    "avoid": [
+     "cream",
+     "dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Export Strength",
+     "meaning": "The stronger bottling of the same recipe, made for export markets rather than the home trade.",
+     "source": "https://en.wikipedia.org/wiki/Plymouth_Gin"
+    },
+    {
+     "term": "Plymouth GI",
+     "meaning": "A protected geographical indication: only Black Friars may use the name.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/199/plymouth-gin-original-strength"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Plymouth Original Strength",
+     "abv": "41.2%",
+     "age": "Unaged",
+     "production_difference": "Seven botanicals, one pot still",
+     "taste_difference": "Lemon, orange, sage, soft juniper",
+     "when_to_use": "Martini, Pink Gin",
+     "thai_availability": "Not verified in Thailand"
+    },
+    {
+     "name": "Plymouth Export Strength",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Same recipe, higher bottling strength",
+     "taste_difference": "More weight, pepper and heat",
+     "when_to_use": "Long drinks, Negroni, a stronger Martini",
+     "thai_availability": "Not verified in Thailand"
+    },
+    {
+     "name": "Plymouth Navy Strength",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Same recipe, higher strength",
+     "taste_difference": "Bigger, more floral, hotter",
+     "when_to_use": "Pink Gin, Navy drinks",
+     "thai_availability": "Not verified in Thailand"
+    },
+    {
+     "name": "Plymouth Sloe Gin",
+     "abv": "26%",
+     "age": "Sloe-infused",
+     "production_difference": "Gin steeped with sloe berries and sugar",
+     "taste_difference": "Sweet, fruity, low strength",
+     "when_to_use": "Chilled neat, Sloe Gin Fizz",
+     "thai_availability": "Not verified in Thailand"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice, garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml and a lemon peel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60 ml with 12 ml vermouth: the extra strength keeps it from going soft.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir, orange twist",
+     "method": "Stir",
+     "glass": "Rocks with one big cube",
+     "adjustment": "Equal parts works because it is less peppery than a London Dry.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 25 ml lemon, 15 ml sugar syrup, soda; shake the first three, top with soda",
+     "method": "Shake and top",
+     "glass": "Collins",
+     "adjustment": "Cut the syrup to 10 ml: London Dry is dry enough to show the lemon.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml fresh lime, 20 ml sugar syrup; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml lime and 15 ml syrup: gin this juniper-forward does not need sweetening.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon, 20 ml honey syrup (3:1); shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Honey at 15 ml, not 20: the spice clashes with too much honey.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 10 ml lemon, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Keep the violette at 5 ml; the juniper fights florals.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green chartreuse, 25 ml maraschino, 25 ml lime; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Equal parts, no change: the root notes slot in where the Chartreuse is.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "30 ml gin, 15 ml lemon, 10 ml sugar syrup, 60 ml champagne; shake the first three, top with champagne",
+     "method": "Shake and top",
+     "glass": "Champagne flute",
+     "adjustment": "30 ml is right; the gin must not vanish under the wine.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon; shake",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Triple sec to 15 ml, so the juniper stays in front.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon, 15 ml raspberry syrup, 1 egg white; dry shake then shake with ice",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Raspberry to 12.5 ml; the gin's pepper keeps the drink from being a dessert.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet blanc, 25 ml lemon, 1 dash absinthe; shake, rinse the glass",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "Equal parts, and do rinse the glass with absinthe.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "1793",
+     "event": "Coates & Co begins distilling in Plymouth.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/199/plymouth-gin-original-strength"
+    },
+    {
+     "year": "1850",
+     "event": "Supplying over 1,000 casks of navy strength gin a year to the Royal Navy.",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/198/plymouth-gin-navy-strength"
+    },
+    {
+     "year": "Today",
+     "event": "The only gin with a protected Plymouth place name; a stronger export bottling is sold alongside the 41.2%.",
+     "source": "https://en.wikipedia.org/wiki/Plymouth_Gin"
+    }
+   ],
+   "guest_script": {
+    "thai": "พลิมัธ เอ็กซ์ปอร์ต สเตร็งธ์ ครับ สูตรเดียวกับพลิมัธ ออริจินัล เจ็ดโบตานิคอล ไม่มี bitter botanicals แต่บรรจุแรงกว่าที่ 43% ตัวนี้จะหนักและเผ็ดกว่า เหมาะทำมาร์ตินี่หรือเนโกรนิครับ",
+    "phonetic": "Plymouth Export Strength: phlii-math ek-sport streng",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "none",
+    "note": "ยังไม่มีรูปที่ตรวจแล้ว: หน้าเว็บของผู้ผลิตไม่มีหน้ารุ่น Export Strength และรูปที่มีในตลาดเป็นของรุ่น 47.3% ไม่ใช่ 43%"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43% on the label, not 47.3%.",
+     "Same seven botanicals and the Black Friars name.",
+     "Export Strength is a bottling strength, not a different recipe."
+    ],
+    "good_vs_mediocre": [
+     "Good: juniper oil, citrus and orris with a peppery, oily mid-palate.",
+     "Mediocre: heat without the rooty Plymouth softness behind it."
+    ],
+    "misconceptions": [
+     "'Export Strength is a different gin.' It is the same recipe, bottled stronger.",
+     "'It is the navy strength.' Navy is 57%."
+    ],
+    "bar_value": "A Plymouth that survives a long drink: 5-7 drinks."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "empty, nothing verified",
+    "selection_guide": "practice"
+   },
+   "gin_style_group": "Plymouth",
+   "style_key": "plymouth",
+   "name_th": "พลิมัธ เอ็กซ์ปอร์ต สเตร็งธ์",
+   "abv_verification": {
+    "confidence": "unverified",
+    "source": "the brief that asked for this record",
+    "note": "43% as given in the brief. Plymouth’s own site lists only Original 41.2% and Navy Strength 57% and has no Export Strength page; Wikipedia and Ginventory give 47.3% for a higher-strength export bottling. Neither confirms 43%. Needs a label check before it is quoted to a guest."
+   }
   }
  ],
  "th": {
