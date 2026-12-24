@@ -96,5 +96,17 @@
   "w": 399,
   "h": 1024
  },
- "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file.",
+ "mezcal-400-conejos": {
+  "url": "https://400conejos.com/wp-content/uploads/2024/04/espadin-750ml-frame.png",
+  "source": "https://400conejos.com/products/joven/",
+  "w": 601,
+  "h": 1010
+ },
+ "la-luna-espadin": {
+  "url": "https://lalunamezcal.com/wp-content/uploads/2022/10/Espadincillo.jpg",
+  "source": "https://lalunamezcal.com/producto/espandicillo/",
+  "w": 570,
+  "h": 550
+ }
 }
