@@ -255,7 +255,7 @@ function buildIndex() {
 function catSearchHits(n) {
   const out = [];
   (CATS.search || []).forEach(b => {
-    const hay = (b.name + ' ' + (b.name_th || '') + ' ' + (b.style || '')).toLowerCase();
+    const hay = (b.name + ' ' + (b.name_th || '') + ' ' + (b.style || '') + ' ' + (b.bot || '')).toLowerCase();
     if (hay.indexOf(n) >= 0) out.push(b);
   });
   return out.slice(0, 20);
