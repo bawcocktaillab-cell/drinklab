@@ -661,6 +661,7 @@ async function boot() {
         const v = ib[id] || {};
         const url = typeof v === 'string' ? v : v.url;
         if (!url) return;
+        if (IMGX[id]) return; /* a per-type manifest already has a better packshot; do not downgrade it */
         IMGX[id] = url;
         const b = (S.en.brands || []).find(x => x.id === id);
         if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source: v.source || '', image_kind: v.kind || '' });
