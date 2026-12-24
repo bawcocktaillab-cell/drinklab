@@ -141,7 +141,6 @@
     },
     "thai_script": "ไวท์ลีย์ นีล ตะไคร้และขิง ครับ 43% กลิ่นตะไคร้สดกับขิงอุ่น ๆ บนฐานจูนิเปอร์ ปลายแห้ง ไม่หวาน เหมาะจินโทนิกกับไฮบอล และเข้ากับอาหารไทยครับ",
     "phonetic": "Whitley Neill Lemongrass & Ginger",
-    "thai_avail": "{}",
     "recipes": [
      [
       "Gin & Tonic",
@@ -595,7 +594,7 @@
      "confidence": "none",
      "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
     },
-    "thai_availability": "{}",
+    "thai_availability": {},
     "confidence": {
      "abv": "verified",
      "production": "verified",
@@ -761,7 +760,6 @@
     },
     "thai_script": "ไวท์ลีย์ นีล ควินซ์ ครับ 43% ใส่ผลควินซ์ กลิ่นผลไม้เมล็ดแข็งอย่างลูกพีชและแอปริคอต ตามด้วยดอกส้ม ปลาย fruity แต่แห้ง เหมาะจินโทนิกกับสปริตซ์ครับ",
     "phonetic": "Whitley Neill Quince",
-    "thai_avail": "{}",
     "recipes": [
      [
       "Gin & Tonic",
@@ -1209,7 +1207,7 @@
      "confidence": "none",
      "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
     },
-    "thai_availability": "{}",
+    "thai_availability": {},
     "confidence": {
      "abv": "verified",
      "production": "verified",
@@ -1375,7 +1373,6 @@
     },
     "thai_script": "ไวท์ลีย์ นีล แบล็กเชอร์รี ครับ 41.3% ใช้น้ำเชอร์รีดำ กลิ่นผลไม้ดำชัด ตามด้วยอัลมอนด์อ่อน ๆ ปลายแห้ง เหมาะจินโทนิกกับสปริตซ์ครับ",
     "phonetic": "Whitley Neill Black Cherry",
-    "thai_avail": "{}",
     "recipes": [
      [
       "Gin & Tonic",
@@ -1823,7 +1820,7 @@
      "confidence": "none",
      "note": "รอรูปที่ตรวจแล้วจาก manifest data/img-gin.json"
     },
-    "thai_availability": "{}",
+    "thai_availability": {},
     "confidence": {
      "abv": "verified",
      "production": "verified",
