@@ -455,7 +455,12 @@
    },
    "gin_style_group": "New western",
    "style_key": "floral-herbal",
-   "name_th": "โรกุ"
+   "name_th": "โรกุ",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "ki-no-bi",
@@ -910,7 +915,12 @@
    },
    "gin_style_group": "New western",
    "style_key": "floral-herbal",
-   "name_th": "คิโนบิ"
+   "name_th": "คิโนบิ",
+   "abv_verification": {
+    "confidence": "live_record",
+    "source": "the live gin record (label ABV)",
+    "note": "ABV carried from the live record; not re-verified against the producer in this pass."
+   }
   },
   {
    "id": "glendalough-wild-botanical",
