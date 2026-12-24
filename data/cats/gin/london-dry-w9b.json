@@ -1,0 +1,1369 @@
+{
+ "en": [
+  {
+   "id": "bullards-gin",
+   "name": "Bullards London Dry Gin",
+   "name_th": "บุลลาร์ดส์ ลอนดอนดราย จิน",
+   "abv": "42.5%",
+   "abv_note": "42.5% on the Bullards Spirits site and trade listings.",
+   "country": "United Kingdom",
+   "region": "Norwich, Norfolk",
+   "base_material": "Neutral spirit distilled with Norfolk botanicals including lavender and sea buckthorn",
+   "style_family": "London Dry",
+   "what_makes_it_different": "A Norwich London Dry at 42.5% with lavender and sea buckthorn: floral and tart, and it is distilled in the city's old shoe factory.",
+   "production": {
+    "method": "Pot distillation in Norwich; the producer names the botanicals but does not publish the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Lavender and sea buckthorn from the Norfolk coast, in a 42.5% London Dry."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lavender",
+     "Sea buckthorn",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lavender"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Lavender and tart fruit first, then juniper and citrus.",
+    "palate": "Floral and tart: lavender, sea buckthorn, juniper and citrus, with a medium body at 42.5% and a dry finish.",
+    "finish": "Medium, floral, dry.",
+    "overall": "A Norfolk dry gin: lavender and sea buckthorn over juniper, floral with a tart edge, and it makes a bright G&T.",
+    "heat": "Low to moderate at 42.5%.",
+    "botanical_intensity": "London Dry at 42.5%, medium, silky.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The floral Norfolk gin for a G&T.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gimlet",
+     "Tom Collins",
+     "Dry Martini"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike lavender"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "game"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Bullards Spirits",
+    "year": "2016",
+    "place": "Norwich, Norfolk, England",
+    "why": "Bullards revived a nineteenth-century Norwich brewing name and distils in the city's old shoe factory, using lavender from Norfolk and sea buckthorn from the coast. The combination gives a floral gin with a tart edge, and 42.5% is enough for the lavender not to turn perfumed in tonic.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Norwich; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "42.5%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Lavender and tart fruit.",
+    "aroma_mid": "Juniper and citrus.",
+    "aroma_late": "Dry floral finish.",
+    "texture_body": "Medium, silky.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "adnams-copper-house-gin",
+     "shared": "Both are East Anglian.",
+     "different": "Bullards is lavender and tart at 42.5%; Adnams is classic and 40%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "listoke-1777-gin",
+     "shared": "Both are lavender-led.",
+     "different": "Bullards has sea buckthorn for tartness; Listoke has dillisk for brine.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, lavender",
+     "method": "Build",
+     "why": "Floral and tonic.",
+     "beginner_mistake": "Too much lavender.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Tart and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml syrup, soda",
+     "method": "Build",
+     "why": "Floral and long.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "seafood",
+     "salad",
+     "soft cheese",
+     "fruit dessert"
+    ],
+    "avoid": [
+     "red meat",
+     "game"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Sea buckthorn",
+     "meaning": "A coastal berry, sour and orange.",
+     "source": null
+    },
+    {
+     "term": "Bullards",
+     "meaning": "A Norwich brewing name from the nineteenth century, revived for spirits.",
+     "source": null
+    },
+    {
+     "term": "Norwich",
+     "meaning": "The Norfolk city where the distillery sits.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Bullards London Dry Gin",
+     "abv": "42.5%",
+     "age": "Unaged",
+     "production_difference": "Norfolk bill",
+     "taste_difference": "Floral, tart",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Bullards Coastal Gin",
+     "abv": "42.5%",
+     "age": "Unaged",
+     "production_difference": "More coastal botanicals",
+     "taste_difference": "Saline",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 42.5%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the lavender needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the lavender fights Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the lavender and violette double.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: too much lavender.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2016",
+     "event": "Bullards Spirits is founded in Norwich.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Norwich, with a coastal bottling beside the London Dry.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "บุลลาร์ดส์ เป็นลอนดอนดรายจากนอริชครับ 42.5% ใช้ลาเวนเดอร์และซีบัคธอร์น กลิ่นดอกไม้และเปรี้ยว รสแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Bullards: bu-lards",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42.5% on the label.",
+     "Lavender on the nose.",
+     "Norwich address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real lavender with a tart edge.",
+     "Mediocre: soapy lavender and no gin."
+    ],
+    "misconceptions": [
+     "'Lavender gin is sweet.' It is dry.",
+     "'It is a revival of an old gin.' It is a new gin under an old brewing name.",
+     "'It is a navy gin.' It is 42.5%."
+    ],
+    "bar_value": "The floral Norfolk gin for a G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://bullardsspirits.co.uk/",
+    "note": "42.5% on the Bullards Spirits site.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "London Dry",
+   "style_key": "london-dry"
+  },
+  {
+   "id": "scapegrace-gin",
+   "name": "Scapegrace Classic Gin",
+   "name_th": "สเคปเกรซ คลาสสิก จิน",
+   "abv": "42.2%",
+   "abv_note": "42.2% on the Scapegrace Distillery site and trade listings.",
+   "country": "New Zealand",
+   "region": "Central Otago",
+   "base_material": "Neutral spirit distilled with twelve botanicals including lemon peel and nutmeg",
+   "style_family": "London Dry",
+   "what_makes_it_different": "A Central Otago London Dry at 42.2% with twelve botanicals: clean, dry and precise, from a distillery founded by two brothers-in-law.",
+   "production": {
+    "method": "Pot distillation in Central Otago; the producer publishes the twelve botanicals but not the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Twelve botanicals in a precise, dry London Dry at 42.2%."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Orange peel",
+     "Nutmeg",
+     "Cassia",
+     "Cardamom",
+     "Clove",
+     "Anise",
+     "Liquorice"
+    ],
+    "count": 12,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Angelica"
+    ],
+    "published_as": "full",
+    "note": "The producer publishes the twelve botanicals by name; the weights are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Citrus and juniper first, then nutmeg and a spice layer.",
+    "palate": "Clean and dry: juniper, citrus, nutmeg and cardamom, with a medium body at 42.2% and a long, dry finish.",
+    "finish": "Long, dry, spiced.",
+    "overall": "A precise New Zealand London Dry: citrus and spice over juniper, clean and long, and it makes a Martini and a G&T.",
+    "heat": "Low to moderate at 42.2%.",
+    "botanical_intensity": "London Dry at 42.2%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The New Zealand London Dry for a Martini and a G&T.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Gin & Tonic",
+     "Negroni",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a floral gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon",
+      "orange"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "cassia",
+      "nutmeg",
+      "anise",
+      "liquorice"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Scapegrace Distillery (Mark Neal and Daniel McLaughlin)",
+    "year": "2014",
+    "place": "Central Otago, New Zealand",
+    "why": "Scapegrace was founded in 2014 by two brothers-in-law in Central Otago and its Classic Gin uses twelve botanicals in a dry, precise London Dry style. The water comes from the Southern Alps, and 42.2% is set so the spice reads without the finish turning hot.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Central Otago; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "42.2%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Citrus and juniper.",
+    "aroma_mid": "Nutmeg and cardamom.",
+    "aroma_late": "Long dry finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "broken-heart-gin",
+     "shared": "Both are New Zealand gins.",
+     "different": "Scapegrace is a dry London Dry at 42.2%; Broken Heart is rose and floral at 40%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "lighthouse-gin",
+     "shared": "Both are New Zealand.",
+     "different": "Scapegrace is spiced and dry; Lighthouse is citrus-led at 40%.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Spice and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, lemon",
+     "method": "Build",
+     "why": "Clean and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Spice holds Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "seafood",
+     "lamb",
+     "hard cheese",
+     "salad"
+    ],
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Scapegrace",
+     "meaning": "An archaic word for a rascal.",
+     "source": null
+    },
+    {
+     "term": "Central Otago",
+     "meaning": "The southern New Zealand region where the distillery sits.",
+     "source": null
+    },
+    {
+     "term": "Southern Alps",
+     "meaning": "The mountain range that supplies the water.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Scapegrace Classic Gin",
+     "abv": "42.2%",
+     "age": "Unaged",
+     "production_difference": "Twelve botanicals",
+     "taste_difference": "Clean, dry",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Scapegrace Gold",
+     "abv": "57%",
+     "age": "Unaged",
+     "production_difference": "Same bill, navy strength",
+     "taste_difference": "Hotter, same profile",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 42.2%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the spice needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the spice holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is dry and spiced.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the spice and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2014",
+     "event": "Scapegrace is founded in Central Otago.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in New Zealand, with a Gold navy strength beside it.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "สเคปเกรซ เป็นลอนดอนดรายจากนิวซีแลนด์ครับ 42.2% ใช้โบตานิคอลสิบสองชนิด กลิ่นซิตรัสและลูกจันทน์เทศ รสแห้งยาว เหมาะมาร์ตินี่ครับ",
+    "phonetic": "Scapegrace: skep-gres",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "42.2% on the label.",
+     "Citrus and nutmeg on the nose.",
+     "Central Otago address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: precise and dry with a long finish.",
+     "Mediocre: thin and neutral."
+    ],
+    "misconceptions": [
+     "'New Zealand gin is all native botanicals.' This one is a classic bill.",
+     "'It is sweet.' It is dry.",
+     "'Gold is a different gin.' It is the same bill at 57%."
+    ],
+    "bar_value": "The precise New Zealand London Dry for a Martini."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://www.scapegracedistillery.com/",
+    "note": "42.2% on the Scapegrace Distillery site.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "London Dry",
+   "style_key": "london-dry"
+  },
+  {
+   "id": "hope-on-hopkins-gin",
+   "name": "Hope on Hopkins London Dry Gin",
+   "name_th": "โฮป ออน ฮอปกินส์ ลอนดอนดราย จิน",
+   "abv": "43%",
+   "abv_note": "43% on trade listings for Hope on Hopkins London Dry Gin.",
+   "country": "South Africa",
+   "region": "Cape Town",
+   "base_material": "Neutral spirit distilled with fynbos botanicals including buchu and rose geranium",
+   "style_family": "London Dry",
+   "what_makes_it_different": "A Cape Town London Dry at 43% with buchu and rose geranium: green, floral and dry, from a small city distillery.",
+   "production": {
+    "method": "Pot distillation in Cape Town; the producer names the botanicals but does not publish the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Buchu and rose geranium, two Cape plants, in a dry London Dry."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Buchu",
+     "Rose geranium",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Cape chamomile"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Buchu"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading fynbos botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Buchu and rose geranium first, then juniper and citrus.",
+    "palate": "Green and floral: buchu, geranium, juniper and citrus, with a medium body at 43% and a long, dry finish.",
+    "finish": "Long, green, dry.",
+    "overall": "A Cape gin: buchu and geranium over juniper, green and dry, and it makes a G&T with a herbal edge.",
+    "heat": "Low to moderate at 43%.",
+    "botanical_intensity": "London Dry at 43%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The fynbos London Dry for a G&T and a Martini.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Negroni",
+     "Gimlet"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike herbal gins"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander",
+      "chamomile"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "delicate fish",
+     "cream"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Hope on Hopkins Distillery",
+    "year": "2015",
+    "place": "Cape Town, South Africa",
+    "why": "Hope on Hopkins is a small distillery in Cape Town that uses fynbos plants, buchu and rose geranium, rather than the rooibos that most Cape gins lean on. That makes it green and floral where Cape Town Gin is earthy, and 43% keeps the buchu's blackcurrant note alive in tonic.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Cape Town; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Buchu and geranium.",
+    "aroma_mid": "Juniper and citrus.",
+    "aroma_late": "Long green finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "cape-town-gin",
+     "shared": "Both are Cape Town gins.",
+     "different": "Hope on Hopkins is buchu and geranium at 43%; Cape Town Gin is rooibos and buchu at 43%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "inverroche-gin",
+     "shared": "Both are South African fynbos gins.",
+     "different": "Hope on Hopkins is green and floral; Inverroche is resinous and darker.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, lemon",
+     "method": "Build",
+     "why": "Green and dry.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Herbal and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Herbal holds Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "grilled meat",
+     "hard cheese",
+     "game",
+     "rooibos dessert"
+    ],
+    "avoid": [
+     "delicate fish",
+     "cream"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Buchu",
+     "meaning": "A fynbos herb with a blackcurrant-like aroma.",
+     "source": null
+    },
+    {
+     "term": "Rose geranium",
+     "meaning": "A scented geranium whose leaf smells of rose.",
+     "source": null
+    },
+    {
+     "term": "Fynbos",
+     "meaning": "The shrubland vegetation of the Western Cape.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Hope on Hopkins London Dry Gin",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Fynbos bill",
+     "taste_difference": "Green, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Hope on Hopkins Salt River Gin",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Different bill",
+     "taste_difference": "Softer",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 43%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the buchu needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the green notes hold Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is green.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the buchu and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2015",
+     "event": "Hope on Hopkins opens in Cape Town.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Cape Town, with a Salt River bottling beside it.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "โฮป ออน ฮอปกินส์ เป็นลอนดอนดรายจากเคปทาวน์ครับ 43% ใช้บูชูและโรสเจอเรเนียม กลิ่นเขียวและดอกไม้ รสแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Hope on Hopkins: hop on hop-kinz",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43% on the label.",
+     "Buchu on the nose.",
+     "Cape Town address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real buchu with juniper behind.",
+     "Mediocre: dusty herb and a thin body."
+    ],
+    "misconceptions": [
+     "'South African gin is all rooibos.' This one is buchu and geranium.",
+     "'It is sweet.' It is dry.",
+     "'Fynbos means floral.' It can be resinous or green."
+    ],
+    "bar_value": "The fynbos London Dry for a G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/",
+    "note": "43% on trade listings for Hope on Hopkins London Dry Gin.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "London Dry",
+   "style_key": "london-dry"
+  }
+ ],
+ "th": {}
+}
