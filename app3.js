@@ -277,7 +277,16 @@ async function render() {
   const token = ++ROUTE_TOKEN;
   const seg0 = parseHash().seg;
   try {
-    if (seg0[0] === 'brand' && seg0[1]) await ensureBrand(seg0[1]);
+    if (seg0[0] === 'brand' && seg0[1]) {
+      const bid = seg0[1];
+      const isRum = (S.en.brands || []).some(b => b.id === bid);
+      if (!isRum) {
+        try { await ensureCats(); } catch (e) { }
+        const c = (typeof catOfBrand === 'function') ? catOfBrand(bid) : null;
+        if (c) { location.replace('#/cat/' + c + '/brand/' + bid); return; }
+      }
+      await ensureBrand(bid);
+    }
     else if (seg0[0] === 'regions') await ensureRegions();
     else if (seg0[0] === 'compare') await ensureCompare();
     else if (seg0[0] === 'mixer') await ensureMixer();
