@@ -459,7 +459,6 @@
   "source": "https://botello.sg/product/nikka-whisky-from-the-barrel/",
   "url": "https://botello.sg/wp-content/uploads/2025/08/Nikka-Whisky-from-the-Barrel-500ML.png"
  },
- "note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, label to camera, no glassware or scenery. Each entry was looked at before it was added. No entry = no usable image found yet; the app's no-image list picks those up.",
  "oban-14": {
   "kind": "search result page",
   "source": "https://www.buzzfeed.com/lcbo/elevate-your-holiday-gifting-with-these-impressive-gifts",
@@ -504,11 +503,6 @@
   "kind": "packshot",
   "source": "https://whiskeybaronbottleshop.com/products/sazerac-rye",
   "url": "https://whiskeybaronbottleshop.com/cdn/shop/products/image_8b2e45c1-e883-40bd-b60b-9137b2c02ca6.jpg?v=1701598273"
- },
- "something-special": {
-  "kind": "search result page",
-  "source": "https://cartagoonline.com/product/something-special-scotch-wisky-075-lts/",
-  "url": "https://cartagoonline.com/wp-content/uploads/2023/11/image_2023-11-18_152707724.png"
  },
  "springbank-10": {
   "kind": "search result page",
@@ -761,5 +755,18 @@
   "kind": "official brand shop product image",
   "source": "https://usshop.themacallan.com/products/the-macallan-sherry-oak-18-years-old",
   "url": "https://cdn.shopify.com/s/files/1/0569/4862/1385/products/sherry18.jpg?v=1665499493"
+ },
+ "_note": "Bottle packshots for the whisky section. Producer or shop product page only, plain bottle on white, label to camera, no glassware or scenery. Each entry was looked at before it was added. No entry = no usable image found yet; the app's no-image list picks those up.",
+ "nikka-coffey-grain": {
+  "url": "https://img.thewhiskyexchange.com/1000/japan_nik24.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/23928/nikka-coffey-grain-whisky",
+  "w": 900,
+  "h": 1200
+ },
+ "glenfiddich-18": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/k/676/33089_source_1797874829.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/whiskies/glenfiddich-18-year-old-whisky/",
+  "w": 1024,
+  "h": 1024
  }
 }
