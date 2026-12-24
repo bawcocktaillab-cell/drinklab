@@ -457,13 +457,13 @@
   {
    "id": "plymouth-export-strength",
    "name": "Plymouth Gin Export Strength",
-   "abv": "43%",
-   "abv_note": "43%.",
+   "abv": "ไม่ยืนยัน",
+   "abv_note": "Strength not confirmed: published sources disagree between 47% and 47.3%, and the producer lists no Export Strength page.",
    "country": "United Kingdom",
    "region": "Black Friars, Plymouth",
    "base_material": "Neutral grain spirit, single copper pot still",
    "style_family": "Plymouth",
-   "what_makes_it_different": "The same seven-botanical Plymouth recipe, bottled stronger for export: the house softness stays, but there is more weight and heat behind it.",
+   "what_makes_it_different": "The same seven-botanical Plymouth recipe, bottled stronger for export: the house softness stays, but there is more weight and heat behind it. The exact strength of this bottling is not confirmed.",
    "production": {
     "method": "Distilled in the same 7,000-litre copper pot still at Black Friars as the Original Strength.",
     "ageing": "Unaged",
@@ -628,7 +628,7 @@
     "years_in_cask": "None.",
     "finishing_casks": "None.",
     "chill_filtration": "Not stated.",
-    "bottling_strength": "43%.",
+    "bottling_strength": "Not confirmed.",
     "not_published": [
      "chill filtration"
     ],
@@ -757,7 +757,7 @@
     },
     {
      "name": "Plymouth Export Strength",
-     "abv": "43%",
+     "abv": "Unconfirmed (47-47.3% in published sources)",
      "age": "Unaged",
      "production_difference": "Same recipe, higher bottling strength",
      "taste_difference": "More weight, pepper and heat",
@@ -899,7 +899,7 @@
     }
    ],
    "guest_script": {
-    "thai": "พลิมัธ เอ็กซ์ปอร์ต สเตร็งธ์ ครับ สูตรเดียวกับพลิมัธ ออริจินัล เจ็ดโบตานิคอล ไม่มี bitter botanicals แต่บรรจุแรงกว่าที่ 43% ตัวนี้จะหนักและเผ็ดกว่า เหมาะทำมาร์ตินี่หรือเนโกรนิครับ",
+    "thai": "พลิมัธ เอ็กซ์ปอร์ต สเตร็งธ์ ครับ สูตรเดียวกับพลิมัธ ออริจินัล เจ็ดโบตานิคอล ไม่มี bitter botanicals แต่บรรจุแรงกว่า ดีกรีที่แน่นอนยังไม่ยืนยัน แหล่งข้อมูลที่เผยแพร่ขัดกันครับ",
     "phonetic": "Plymouth Export Strength: phlii-math ek-sport streng",
     "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
    },
@@ -911,7 +911,7 @@
    },
    "selection_guide": {
     "label_checks": [
-     "43% on the label, not 47.3%.",
+     "The label should state the strength: published sources disagree between 47% and 47.3%.",
      "Same seven botanicals and the Black Friars name.",
      "Export Strength is a bottling strength, not a different recipe."
     ],
@@ -921,7 +921,8 @@
     ],
     "misconceptions": [
      "'Export Strength is a different gin.' It is the same recipe, bottled stronger.",
-     "'It is the navy strength.' Navy is 57%."
+     "'It is the navy strength.' Navy is 57%.",
+     "'It is 43%.' That figure could not be confirmed anywhere."
     ],
     "bar_value": "A Plymouth that survives a long drink: 5-7 drinks."
    },
@@ -939,8 +940,8 @@
    "name_th": "พลิมัธ เอ็กซ์ปอร์ต สเตร็งธ์",
    "abv_verification": {
     "confidence": "unverified",
-    "source": "the brief that asked for this record",
-    "note": "43% as given in the brief. Plymouth’s own site lists only Original 41.2% and Navy Strength 57% and has no Export Strength page; Wikipedia and Ginventory give 47.3% for a higher-strength export bottling. Neither confirms 43%. Needs a label check before it is quoted to a guest."
+    "source": "brief, plus published listings",
+    "note": "No figure is confirmed. The producer site lists only Original 41.2% and Navy Strength 57% and has no Export Strength page; Wikipedia says a 47% version is distributed worldwide and Ginventory lists Export Strength at 47.3%. The 43% first reported could not be traced to any source, so the record states no number rather than picking one."
    }
   }
  ],
