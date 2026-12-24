@@ -1,5 +1,5 @@
 {
- "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. 6 of 25 filled; the rest empty rather than wrong.",
+ "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. Empty beats wrong: Camus VSOP and both Delamains were rejected because the only shots include the gift box.",
  "hennessy-vs": {
   "url": "https://cdn.shopify.com/s/files/1/0144/7703/3526/files/hennessy_vs.jpg?v=1737579723&width=1000",
   "source": "https://missionliquor.com/products/hennessy-vs-750ml-1",
@@ -35,5 +35,35 @@
   "source": "https://curiada.com/products/pierre-ferrand-original-formula1840-cognac",
   "w": 1000,
   "h": 1000
+ },
+ "martell-vs": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/n/836/17315_source_1797984647.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/cognac/martell/martell-vs-cognac/",
+  "w": 484,
+  "h": 1024
+ },
+ "martell-vsop": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/30179_source_1791652831.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/cognac/martell/martell-vsop-cognac/",
+  "w": 481,
+  "h": 1024
+ },
+ "courvoisier-vs": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/l/650/28941_source_1797944478.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/cognac/courvoisier-vs-cognac/",
+  "w": 526,
+  "h": 1024
+ },
+ "otard-vsop": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/66639_source_1792515027.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/cognac/otard/baron-otard-vsop-cognac/",
+  "w": 526,
+  "h": 1024
+ },
+ "otard-xo": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/24576_source_1758883217.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/cognac/otard/baron-otard-xo-gold-cognac/",
+  "w": 545,
+  "h": 1024
  }
 }
