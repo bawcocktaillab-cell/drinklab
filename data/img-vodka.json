@@ -1,5 +1,5 @@
 {
- "_note": "Plain packshots only: single bottle, label to camera, no props, light background. 18 of 35 filled; the rest empty rather than wrong.",
+ "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. Rejected on sight: 42 Below Honey (flavoured), Three Olives Rangtang (flavoured), Smirnoff Black matrioshka packaging, and search results that landed on a different brand (Chopin, Ketel One) or a miniature (Russian Standard).",
  "absolut": {
   "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/w/462/29103_source_1797933059.jpg?compression=lossy",
   "source": "https://www.masterofmalt.com/vodka/absolut-blue-vodka/",
@@ -107,5 +107,71 @@
   "source": "https://missionliquor.com/products/stolichnaya-elit-1-75l-1",
   "w": 304,
   "h": 1000
+ },
+ "wyborowa": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_wyb23.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/73014/wyborowa-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "sobieski": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_sob3.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/29186/sobieski-premium-vodka-pure-rye",
+  "w": 900,
+  "h": 1200
+ },
+ "chase": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_cha20.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/32256/chase-english-potato-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "crystal-head": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_cry2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/14714/crystal-head-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "snow-queen": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_sno1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/5163/snow-queen-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "skyy": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_sky1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/5148/skyy-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "purity": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_pur1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/11796/purity-vodka",
+  "w": 540,
+  "h": 720
+ },
+ "haku": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_hak1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/48680/haku-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "ultimat": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_ult1.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/5188/ultimat-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "ketel-one-citroen": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_ket2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/5114/ketel-one-citroen-vodka",
+  "w": 900,
+  "h": 1200
+ },
+ "van-gogh": {
+  "url": "https://img.thewhiskyexchange.com/1000/vodka_van2.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/5196/van-gogh-vodka",
+  "w": 270,
+  "h": 360
  }
 }
