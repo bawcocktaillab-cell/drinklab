@@ -84,5 +84,41 @@
   "w": 479,
   "h": 1024
  },
- "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file.",
+ "courvoisier-vsop": {
+  "url": "https://www.courvoisier.com/app/uploads/2024/06/Hero_VSOP-3.webp",
+  "source": "https://www.courvoisier.com/en-gb/cognac-collection/vsop/",
+  "w": 800,
+  "h": 800
+ },
+ "courvoisier-xo": {
+  "url": "https://www.courvoisier.com/app/uploads/2026/01/xo-congnac.webp",
+  "source": "https://www.courvoisier.com/cognac-collection/xo/",
+  "w": 1920,
+  "h": 1920
+ },
+ "paul-giraud-vsop": {
+  "url": "https://www.cognac-only.com/3748-large_default/paul-giraud-vsop-cognac.jpg",
+  "source": "https://www.cognac-only.com/en/vsop-cognac/1320-paul-giraud-vsop-cognac.html",
+  "w": 800,
+  "h": 1000
+ },
+ "remy-martin-xo": {
+  "url": "https://static-prod.remymartin.com/app/uploads/sites/2/2025/11/remy-martin-xo-01-front-no-bg-251010-01-1200x1200.webp",
+  "source": "https://www.remymartin.com/en-us/collection/xo/",
+  "w": 1200,
+  "h": 1200
+ },
+ "hine-rare-vsop": {
+  "url": "https://cdn.shopify.com/s/files/1/0969/7447/1462/files/2025_Hine_19107_Bottle_F1_2048x2048_90b79fee-98a3-4dcb-92dd-3e98b2d0d4a6.png?v=1762474484",
+  "source": "https://hineusa.com/products/hine-rare-vsop-cognac",
+  "w": 2048,
+  "h": 2048
+ },
+ "martell-xo": {
+  "url": "https://ik.imagekit.io/cvygf2xse/martell/wp-content/uploads/2025/01/01_XO-1.png",
+  "source": "https://www.martell.com/en/collections/martell-signature-cognacs/product/martell-xo/",
+  "w": 1254,
+  "h": 1869
+ }
 }
