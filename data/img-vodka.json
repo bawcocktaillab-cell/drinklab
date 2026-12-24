@@ -173,5 +173,6 @@
   "source": "https://www.thewhiskyexchange.com/p/5196/van-gogh-vodka",
   "w": 270,
   "h": 360
- }
+ },
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
 }
