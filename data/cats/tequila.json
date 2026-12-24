@@ -227,14 +227,7 @@
    "casamigos-blanco",
    "espolon-blanco",
    "cazadores-blanco",
-   "olmeca-altos-blanco",
-   "el-jimador-blanco",
-   "avion-silver",
-   "siete-leguas-plata",
-   "tapatio-blanco",
-   "clase-azul-plata",
-   "calle-23-blanco",
-   "chinaco-blanco"
+   "olmeca-altos-blanco"
   ],
   "blancob": [
    "tres-generaciones-plata",
@@ -243,15 +236,7 @@
    "sauza-blanco",
    "sierra-silver",
    "hornitos-plata",
-   "centenario-plata",
-   "fortaleza-blanco",
-   "g4-blanco",
-   "ocho-plata",
-   "el-tesoro-plata",
-   "codigo-1530-plata",
-   "casa-dragones",
-   "tromba-blanco",
-   "milagro-silver"
+   "centenario-plata"
   ],
   "blancoc": [
    "cimarron-blanco",
@@ -268,14 +253,7 @@
    "casamigos-reposado",
    "espolon-reposado",
    "cazadores-reposado",
-   "olmeca-gold",
-   "el-jimador-reposado",
-   "clase-azul-reposado",
-   "cuervo-tradicional-reposado",
-   "cuervo-especial-gold",
-   "cuervo-1800-reposado",
-   "sauza-gold",
-   "hornitos-reposado"
+   "olmeca-gold"
   ],
   "reposadob": [
    "centenario-reposado",
@@ -300,6 +278,34 @@
   "extra-anejo": [
    "patron-extra-anejo",
    "don-julio-1942"
+  ],
+  "blancoa-2": [
+   "el-jimador-blanco",
+   "avion-silver",
+   "siete-leguas-plata",
+   "tapatio-blanco",
+   "clase-azul-plata",
+   "calle-23-blanco",
+   "chinaco-blanco"
+  ],
+  "blancob-2": [
+   "fortaleza-blanco",
+   "g4-blanco",
+   "ocho-plata",
+   "el-tesoro-plata",
+   "codigo-1530-plata",
+   "casa-dragones",
+   "tromba-blanco",
+   "milagro-silver"
+  ],
+  "reposadoa-2": [
+   "el-jimador-reposado",
+   "clase-azul-reposado",
+   "cuervo-tradicional-reposado",
+   "cuervo-especial-gold",
+   "cuervo-1800-reposado",
+   "sauza-gold",
+   "hornitos-reposado"
   ]
  }
 }
