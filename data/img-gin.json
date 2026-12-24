@@ -1,5 +1,5 @@
 {
- "_note": "Plain packshots only: single bottle, label to camera, no box, no props, light background. Closed at 141 of 250 on Dec 24. The remaining gaps are structural, not unfound: the Thai and Japanese craft houses have no reachable white-background shot, and the rest are small distillery-only gins, expressions The Whisky Exchange does not stock, or bottles it photographs with the gift box (Nikka Coffey, Elephant, Patron-style boxed presentations). Empty stays empty rather than a box or a wrong expression.",
+ "_note": "The old note here said gin's remainder was Thai and Japanese craft with no reachable shot. That was wrong. As of Dec 25 the empty gin records are ordinary UK, US, Irish, South African, Australian and New Zealand craft bottles, and Master of Malt supplies most of them bottle-only on white at about a dozen a batch - the only refusals are 50cl half bottles (Elephant, Kyro, Hine-style) and searches that land on a different expression. Nothing here is structurally blocked.",
  "tanqueray": {
   "url": "https://liquorclub.co.nz/wp-content/uploads/2026/02/tanqueray-1l-9310495082827.webp",
   "source": "https://liquorclub.co.nz/product/tanqueray-1l/",
@@ -1021,6 +1021,84 @@
   "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/16850_source_1777054838.jpg?compression=lossy",
   "source": "https://www.masterofmalt.com/gin/tiree-whisky-company-ltd/tyree-gin/",
   "w": 475,
+  "h": 1024
+ },
+ "cape-town-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/10840_source_1763035253.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/cape-towngin-and-spirits-co/cape-town-gin-and-spirits-co-classic-dry-gin/",
+  "w": 570,
+  "h": 1024
+ },
+ "east-indies-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/17862_source_1758883412.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/the-east-india-company/the-east-india-company-london-dry-gin/",
+  "w": 601,
+  "h": 1024
+ },
+ "empress-1908-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/5724_source_1758883865.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/victoria-distillers/empress-1908-gin/",
+  "w": 467,
+  "h": 1024
+ },
+ "ki-no-bi-sei": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/d/562/16590_source_1797378036.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/kyoto-distillery/ki-no-bi-sei-navy-strength-gin/",
+  "w": 497,
+  "h": 1024
+ },
+ "lighthouse-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/25191_source_1758883176.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/greytown-fine-distillates/lighthouse-gin-75cl/",
+  "w": 499,
+  "h": 1024
+ },
+ "misty-isle-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/17419_source_1790361051.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/isle-of-skye-distillers/misty-isle-gin/",
+  "w": 539,
+  "h": 1024
+ },
+ "muff-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/11575_source_1787234507.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/the-muff-liquor-company/the-muff-liquor-company-irish-potato-craft-gin/",
+  "w": 534,
+  "h": 1024
+ },
+ "nelsons-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/22018_source_1761916866.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/nelsons/nelsons-gin/",
+  "w": 365,
+  "h": 1024
+ },
+ "scapegrace-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/k/341/20320_source_1797892377.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/scapegrace/scapegrace-gin-gin/",
+  "w": 546,
+  "h": 1024
+ },
+ "seven-crofts-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/5816_source_1786041073.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/highland-liquor-co/seven-crofts-gin/",
+  "w": 430,
+  "h": 1024
+ },
+ "whitley-neill-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/22365_source_1777853474.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/whitley-neill/whitley-neill-handcrafted-dry-gin/",
+  "w": 507,
+  "h": 1024
+ },
+ "whittakers-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/23276_source_1782945076.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/whittakers-gin/whittakers-gin/",
+  "w": 482,
+  "h": 1024
+ },
+ "wild-island-gin": {
+  "url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/w/095/17885_source_1797414647.jpg?compression=lossy",
+  "source": "https://www.masterofmalt.com/gin/wild-island/wild-island-botanic-gin/",
+  "w": 559,
   "h": 1024
  }
 }
