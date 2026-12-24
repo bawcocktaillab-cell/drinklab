@@ -10,10 +10,50 @@
   {
    "id": "sikaew",
    "name": "Si Kaew (สีแก้ว)",
-   "thai_name": "สีแก้ว",
    "abv": "40% (red label) / 35% (black label)",
-   "abv_note": "Two strengths are sold under the same name: the red label at 40% and the black label at 35%. Both are 700 ml.",
    "country": "Thailand",
+   "rum_group": "Thai community",
+   "gslug": "thai-craft",
+   "style_family": "Thai community white spirit (nipa palm sugar)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 3,
+    "basis": "Inferred from the seller description and the 40% strength; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null
+   },
+   "n_cocktails": 5,
+   "n_expr": 2,
+   "hay": "si kaew (สีแก้ว) thai community white spirit (nipa palm sugar) thailand nipa palm sugar (น้ำตาลจาก, from nypa fruticans), 100% palm-sugar aroma, sweet and slightly savoury. soft for its strength; the two distillations are there to make it smooth rather than to keep raw power.",
+   "drinks": [
+    {
+     "name": "Daiquiri"
+    },
+    {
+     "name": "Ti Punch"
+    },
+    {
+     "name": "Highball"
+    },
+    {
+     "name": "Mojito"
+    },
+    {
+     "name": "White Negroni"
+    }
+   ],
+   "thai_name": "สีแก้ว",
+   "abv_note": "Two strengths are sold under the same name: the red label at 40% and the black label at 35%. Both are 700 ml.",
    "region": "Pak Phanang, Nakhon Si Thammarat",
    "base_material": "Nipa palm sugar (น้ำตาลจาก, from Nypa fruticans), 100%",
    "production": {
@@ -23,7 +63,6 @@
     "why_this_way": "รัมชุมชนไทยไม่ได้ทำเพื่อความสม่ำเสมอแบบอุตสาหกรรม แต่เพื่อรสอ้อยที่จัดและคาวตามแบบท้องถิ่น",
     "not_published": "ขนาดหม้อกลั่น จำนวนครั้งที่กลั่น และแหล่งอ้อยไม่เปิดเผย"
    },
-   "style_family": "Thai community white spirit (nipa palm sugar)",
    "tasting": {
     "nose": "กลิ่นอ้อยหมักและผลไม้สุกจัด มีโน้ตคาวอ้อยและกลิ่นหมักชัด เนื้อกลาง รสหวานอ้อยนำแล้วตามด้วยความร้อนของแอลกอฮอล์และกลิ่นเอสเทอร์ ปลายกลิ่นค่อนข้างแห้งและมีรสขมของอ้อยคั่ว",
     "palate": "รสอ้อยสดนำ ตามด้วยความร้อนของแอลกอฮอล์และกลิ่นสมุนไพร เนื้อบางถึงกลาง",
@@ -255,20 +294,6 @@
      "meaning": "Four-star One Tambon One Product rating."
     }
    ],
-   "intensity_scores": {
-    "scale": "0-5",
-    "sweet": 2,
-    "sour": 0,
-    "bitter": 1,
-    "smoky": 0,
-    "spicy": 1,
-    "floral": 0,
-    "fruity": 1,
-    "woody": 0,
-    "earthy": 2,
-    "alcohol_heat": 3,
-    "basis": "Inferred from the seller description and the 40% strength; not lab-measured."
-   },
    "all_expressions": [
     {
      "name": "Red label",
@@ -385,10 +410,6 @@
     "thai": "สีแก้ว ครับ สุรากลั่นชุมชนจากปากพนัง นครศรีธรรมราช กลั่นจากน้ำตาลต้นจากร้อยเปอร์เซ็นต์ กลั่นสองรอบ กลิ่นน้ำตาลจาก หอมหวานปลาย เค็มอ่อน ๆ ครับ",
     "note": "Agent-written Thai from the sourced facts; have a native speaker read it once before client use."
    },
-   "images": {
-    "bottle_image_url": null,
-    "note": "No stable product image URL found; the app shows its house monogram tile rather than a borrowed or generated bottle picture."
-   },
    "selection_guide": {
     "label_checks": [
      "Red label 40%, black label 35%: check which one you are buying.",
@@ -405,7 +426,6 @@
     ],
     "bar_value": "Worth one bottle as the palm-sugar white spirit: it makes a drier daiquiri than any cane rum."
    },
-   "rum_group": "Thai community",
    "rum_style": "Thai cane rum (รัมน้ำอ้อย)",
    "age_years": 0,
    "cask_type": "ไม่มีการบ่ม (ไม่ผ่านถัง)",
@@ -420,10 +440,47 @@
   {
    "id": "rueabaingoen",
    "name": "Ruea Baingoen Thai Rice Spirit",
-   "thai_name": "เรือใบเงิน สุราข้าว",
    "abv": "30%",
-   "abv_note": "330 ml bottle. The same house also makes a 40% cacao spirit and a 30% rice spirit called Assawin Original.",
    "country": "Thailand",
+   "rum_group": "Thai community",
+   "gslug": "thai-craft",
+   "style_family": "Thai rice spirit (koji, unaged)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1,
+    "basis": "Inferred from the 30% strength and the rice base only; no published tasting note."
+   },
+   "images": {
+    "bottle_image_url": null
+   },
+   "n_cocktails": 4,
+   "n_expr": 2,
+   "hay": "ruea baingoen thai rice spirit thai rice spirit (koji, unaged) thailand khiaw ngu glutinous rice (ข้าวเหนียวเขี้ยวงู) not published by the producer. not published by the producer.",
+   "drinks": [
+    {
+     "name": "Highball"
+    },
+    {
+     "name": "Sour"
+    },
+    {
+     "name": "Mojito"
+    },
+    {
+     "name": "Ti Punch"
+    }
+   ],
+   "thai_name": "เรือใบเงิน สุราข้าว",
+   "abv_note": "330 ml bottle. The same house also makes a 40% cacao spirit and a 30% rice spirit called Assawin Original.",
    "region": "Lampang, northern Thailand",
    "base_material": "Khiaw Ngu glutinous rice (ข้าวเหนียวเขี้ยวงู)",
    "production": {
@@ -433,7 +490,6 @@
     "why_this_way": "รักษารสอ้อยแบบรัมพื้นบ้านไว้เพื่อใช้ในค็อกเทลที่ต้องการความจัด",
     "not_published": "ขนาดหม้อกลั่น จำนวนครั้งที่กลั่น และแหล่งอ้อยไม่เปิดเผย"
    },
-   "style_family": "Thai rice spirit (koji, unaged)",
    "tasting": {
     "nose": "กลิ่นอ้อยหมักและผลไม้สุก เนื้อบางกว่าไชยภูมิ รสหวานอ้อยและคาวอ้อยนำ ตามด้วยรสเปรี้ยวเล็กน้อยจากเอสเทอร์ ปลายกลิ่นสั้นและแห้ง เหมาะกับค็อกเทลมากกว่าดื่มเปล่า",
     "palate": "รสอ้อยสดนำ ตามด้วยความร้อนของแอลกอฮอล์และกลิ่นสมุนไพร เนื้อบางถึงกลาง",
@@ -653,20 +709,6 @@
      "meaning": "A mould-cultured grain used to break starch into sugar before fermentation."
     }
    ],
-   "intensity_scores": {
-    "scale": "0-5",
-    "sweet": 1,
-    "sour": 0,
-    "bitter": 1,
-    "smoky": 0,
-    "spicy": 1,
-    "floral": 1,
-    "fruity": 1,
-    "woody": 0,
-    "earthy": 1,
-    "alcohol_heat": 1,
-    "basis": "Inferred from the 30% strength and the rice base only; no published tasting note."
-   },
    "all_expressions": [
     {
      "name": "Thai Rice Spirit",
@@ -782,10 +824,6 @@
     "thai": "เรือใบเงิน สุราข้าวจากลำปาง ครับ ใช้ข้าวเหนียวเขี้ยวงู หมักด้วยโคจิและยีสต์พื้นถิ่น ดีกรี 30 เปอร์เซ็นต์ ขวด 330 มิลลิลิตร รสเบา เหมาะทำไฮบอลครับ",
     "note": "Agent-written Thai from the sourced facts; the producer publishes no tasting note, so the script stays on process."
    },
-   "images": {
-    "bottle_image_url": null,
-    "note": "No stable packshot URL; the app shows its house monogram tile."
-   },
    "selection_guide": {
     "label_checks": [
      "30% and 330 ml: this is the rice spirit, not the 40% cacao one.",
@@ -802,7 +840,6 @@
     ],
     "bar_value": "One bottle as the light rice base; it will not replace a cane spirit."
    },
-   "rum_group": "Thai community",
    "rum_style": "Thai cane rum (รัมน้ำอ้อย)",
    "age_years": 0,
    "cask_type": "ไม่มีการบ่ม (ไม่ผ่านถัง)",
@@ -817,10 +854,50 @@
   {
    "id": "chaiyaphum",
    "name": "The Spirit of ChaiyaPhum",
-   "thai_name": "เดอะ สปิริต ออฟ ชัยภูมิ",
    "abv": "40%",
-   "abv_note": "330 ml and 700 ml bottles. Sold as a rum.",
    "country": "Thailand",
+   "rum_group": "Thai community",
+   "gslug": "thai-craft",
+   "style_family": "Thai cane-juice rum (agricole style, unaged)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "sweet": 2,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 3,
+    "alcohol_heat": 3,
+    "basis": "Inferred from the press description and 40% ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null
+   },
+   "n_cocktails": 5,
+   "n_expr": 2,
+   "hay": "the spirit of chaiyaphum thai cane-juice rum (agricole style, unaged) thailand fresh sugarcane juice, 100% (ไม่ใช่กากน้ำตาล) cane juice and fresh grass from the moment the bottle opens. a clear sugarcane character and a texture that drinkers describe as the unusual part.",
+   "drinks": [
+    {
+     "name": "Ti Punch"
+    },
+    {
+     "name": "Daiquiri"
+    },
+    {
+     "name": "Mojito"
+    },
+    {
+     "name": "Cuba Libre"
+    },
+    {
+     "name": "Cane Highball"
+    }
+   ],
+   "thai_name": "เดอะ สปิริต ออฟ ชัยภูมิ",
+   "abv_note": "330 ml and 700 ml bottles. Sold as a rum.",
    "region": "Ta Nern, Noen Sa-nga, Chaiyaphum",
    "base_material": "Fresh sugarcane juice, 100% (ไม่ใช่กากน้ำตาล)",
    "production": {
@@ -830,7 +907,6 @@
     "why_this_way": "เป็นการกลั่นท้องถิ่นที่ตั้งใจรักษารสอ้อยของพื้นที่ไว้ ไม่ได้ปรับให้กลมเหมือนรัมอุตสาหกรรม",
     "not_published": "ขนาดหม้อกลั่น จำนวนครั้งที่กลั่น และสายพันธุ์อ้อยไม่เปิดเผย"
    },
-   "style_family": "Thai cane-juice rum (agricole style, unaged)",
    "tasting": {
     "nose": "กลิ่นอ้อยและหญ้าแห้ง โน้ตคาวอ้อยเด่นกว่าเอราวัณ เนื้อกลาง รสหวานอ้อยตามด้วยสมุนไพรแห้งและพริกไทยขาว ปลายกลิ่นยาวขึ้นเล็กน้อยและจบด้วยความอบอุ่นของแอลกอฮอล์",
     "palate": "รสอ้อยสดนำ ตามด้วยความร้อนของแอลกอฮอล์และกลิ่นสมุนไพร เนื้อบางถึงกลาง",
@@ -1056,20 +1132,6 @@
      "meaning": "Sugarcane juice, pressed fresh rather than boiled to molasses."
     }
    ],
-   "intensity_scores": {
-    "scale": "0-5",
-    "sweet": 2,
-    "sour": 1,
-    "bitter": 1,
-    "smoky": 0,
-    "spicy": 1,
-    "floral": 1,
-    "fruity": 2,
-    "woody": 0,
-    "earthy": 3,
-    "alcohol_heat": 3,
-    "basis": "Inferred from the press description and 40% ABV; not lab-measured."
-   },
    "all_expressions": [
     {
      "name": "330 ml",
@@ -1186,10 +1248,6 @@
     "thai": "เดอะ สปิริต ออฟ ชัยภูมิ ครับ รัมสุราชุมชนจากอ้อยสดคั้น ร้อยเปอร์เซ็นต์ หมักด้วยยีสต์ธรรมชาติที่ติดมากับอ้อย ไม่เติมยีสต์ ดีกรี 40 กลิ่นอ้อยสดและหญ้า รสแห้งครับ",
     "note": "Agent-written Thai from the sourced facts; have a native speaker read it once before client use."
    },
-   "images": {
-    "bottle_image_url": null,
-    "note": "No stable packshot URL; the app shows its house monogram tile."
-   },
    "selection_guide": {
     "label_checks": [
      "40%, 330 ml or 700 ml.",
@@ -1206,7 +1264,6 @@
     ],
     "bar_value": "Worth a bottle as the dry cane base: it makes a Ti Punch that tastes like the cane farm."
    },
-   "rum_group": "Thai community",
    "rum_style": "Thai cane rum (รัมน้ำอ้อย)",
    "age_years": 0,
    "cask_type": "ไม่มีการบ่ม (ไม่ผ่านถัง)",
@@ -1221,10 +1278,47 @@
   {
    "id": "erawan",
    "name": "Erawan Thai Agricole Rum",
-   "thai_name": "เอราวัณ รัมอ้อย",
    "abv": "40%",
-   "abv_note": "750 ml bottle.",
    "country": "Thailand",
+   "rum_group": "Thai community",
+   "gslug": "thai-craft",
+   "style_family": "Thai agricole rum (cane juice, unaged)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2,
+    "basis": "Inferred from the seller description and 40% ABV; not lab-measured."
+   },
+   "images": {
+    "bottle_image_url": null
+   },
+   "n_cocktails": 4,
+   "n_expr": 1,
+   "hay": "erawan thai agricole rum thai agricole rum (cane juice, unaged) thailand fresh-pressed sugarcane juice, 100% clean and herbaceous, with a light floral note. fresh cane and herbaceous character; light and elegant rather than heavy.",
+   "drinks": [
+    {
+     "name": "Daiquiri"
+    },
+    {
+     "name": "Ti Punch"
+    },
+    {
+     "name": "Mojito"
+    },
+    {
+     "name": "Cane Highball"
+    }
+   ],
+   "thai_name": "เอราวัณ รัมอ้อย",
+   "abv_note": "750 ml bottle.",
    "region": "Thailand (the distillery is not named in the sources checked)",
    "base_material": "Fresh-pressed sugarcane juice, 100%",
    "production": {
@@ -1234,7 +1328,6 @@
     "why_this_way": "การไม่บ่มทำให้ได้กลิ่นอ้อยสดและสมุนไพรตรง ๆ แบบ agricole blanc ของมาร์ตินีก",
     "not_published": "ขนาดหม้อกลั่น จำนวนครั้งที่กลั่น และจุดตัดหัวท้ายไม่เปิดเผย"
    },
-   "style_family": "Thai agricole rum (cane juice, unaged)",
    "tasting": {
     "nose": "กลิ่นอ้อยสดและสมุนไพรเขียวชัดแบบ agricole blanc มีโน้ตหญ้าและเปลือกส้มอ่อน ๆ เนื้อบางแต่รสจัด ปลายกลิ่นมีพริกไทยอ่อนและรสหวานของอ้อยสดที่จบเร็ว ไม่มีกลิ่นไม้หรือวานิลลาเพราะไม่ผ่านการบ่ม",
     "palate": "รสอ้อยสดนำ ตามด้วยความร้อนของแอลกอฮอล์และกลิ่นสมุนไพร เนื้อบางถึงกลาง",
@@ -1452,20 +1545,6 @@
      "meaning": "Erawan, the three-headed elephant of Thai myth."
     }
    ],
-   "intensity_scores": {
-    "scale": "0-5",
-    "sweet": 1,
-    "sour": 1,
-    "bitter": 1,
-    "smoky": 0,
-    "spicy": 1,
-    "floral": 2,
-    "fruity": 2,
-    "woody": 0,
-    "earthy": 2,
-    "alcohol_heat": 2,
-    "basis": "Inferred from the seller description and 40% ABV; not lab-measured."
-   },
    "all_expressions": [
     {
      "name": "750 ml",
@@ -1567,10 +1646,6 @@
     "thai": "เอราวัณ รัมอ้อย ครับ กลั่นจากน้ำอ้อยคั้นสดร้อยเปอร์เซ็นต์ วิธีแบบ agricole ของฝรั่งเศส ดีกรี 40 กลิ่นอ้อยสด สมุนไพร และดอกไม้บาง ๆ รสสะอาดครับ",
     "note": "Agent-written Thai from the sourced facts; the distillery is not published, so the script does not name one."
    },
-   "images": {
-    "bottle_image_url": null,
-    "note": "No stable packshot URL; the app shows its house monogram tile."
-   },
    "selection_guide": {
     "label_checks": [
      "40%, 750 ml, 100% cane juice.",
@@ -1587,7 +1662,6 @@
     ],
     "bar_value": "A solid house agricole at a lower price than Chalong Bay: 4-5 drinks."
    },
-   "rum_group": "Thai community",
    "rum_style": "Thai agricole blanc (รัมอ้อยสด ไม่บ่ม)",
    "age_years": 0,
    "cask_type": "ไม่มีการบ่ม (ไม่ผ่านถัง)",
