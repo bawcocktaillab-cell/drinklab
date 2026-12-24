@@ -1,0 +1,907 @@
+{
+ "en": [
+  {
+   "id": "kangaroo-island-o-gin",
+   "name": "Kangaroo Island O Gin",
+   "name_th": "แคงกะรู ไอส์แลนด์ โอ จิน",
+   "abv": "43.5%",
+   "abv_note": "43.5% on trade listings for Kangaroo Island O Gin.",
+   "country": "Australia",
+   "region": "Kingscote, Kangaroo Island",
+   "base_material": "Neutral spirit distilled with island botanicals including wild fennel and boobialla",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Kangaroo Island gin at 43.5% with wild fennel and boobialla, a native berry: herbal and coastal from an island off South Australia.",
+   "production": {
+    "method": "Pot distillation on Kangaroo Island; the producer names the botanicals but does not publish the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Wild fennel and boobialla, both gathered on the island."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Wild fennel",
+     "Boobialla",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Sea parsley"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Wild fennel"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading island botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Fennel and citrus first, then juniper and a berry note.",
+    "palate": "Herbal and coastal: fennel, boobialla, juniper and citrus, with a medium body at 43.5% and a long, dry finish.",
+    "finish": "Long, herbal, dry.",
+    "overall": "An island gin with a fennel lead: herbal and dry, and it works with seafood and in a Martini.",
+    "heat": "Low to moderate at 43.5%.",
+    "botanical_intensity": "Contemporary at 43.5%, medium, firm.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The island gin for a G&T and a Martini.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Gimlet",
+     "Negroni"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike aniseed"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "chocolate"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Kangaroo Island Spirits",
+    "year": "2006",
+    "place": "Kingscote, Kangaroo Island, Australia",
+    "why": "Kangaroo Island Spirits was Australia's first dedicated gin distillery when it opened in 2006, and it uses plants that grow on the island, including wild fennel and boobialla, a native berry. That gives a herbal, faintly aniseed gin, and 43.5% keeps the fennel from dominating the finish.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still on Kangaroo Island; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43.5%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Fennel and citrus.",
+    "aroma_mid": "Juniper and boobialla.",
+    "aroma_late": "Long herbal finish.",
+    "texture_body": "Medium, firm.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "masons-yorkshire-gin",
+     "shared": "Both are fennel-led.",
+     "different": "O Gin is coastal and 43.5%; Masons is dry and 42%.",
+     "substitute": "Partly.",
+     "note": ""
+    },
+    {
+     "vs": "manly-spirits-gin",
+     "shared": "Both are Australian coastal gins.",
+     "different": "O Gin is fennel and berry; Manly is wattle and finger lime at 43%.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, fennel frond",
+     "method": "Build",
+     "why": "Herbal and tonic.",
+     "beginner_mistake": "Too much fennel.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Herbal and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Herb and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "oysters",
+     "grilled fish",
+     "salad",
+     "hard cheese"
+    ],
+    "avoid": [
+     "red meat",
+     "chocolate"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Boobialla",
+     "meaning": "An Australian native berry, also called native juniper.",
+     "source": null
+    },
+    {
+     "term": "Wild fennel",
+     "meaning": "Fennel that grows on the island without being planted.",
+     "source": null
+    },
+    {
+     "term": "Kingscote",
+     "meaning": "The main town on Kangaroo Island.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Kangaroo Island O Gin",
+     "abv": "43.5%",
+     "age": "Unaged",
+     "production_difference": "Island bill",
+     "taste_difference": "Herbal, dry",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Kangaroo Island O Gin (limited)",
+     "abv": "43.5%",
+     "age": "Unaged",
+     "production_difference": "Batch variation",
+     "taste_difference": "Similar",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 43.5%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the fennel needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the aniseed holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is herbal.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the aniseed and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2006",
+     "event": "Kangaroo Island Spirits opens as Australia's first dedicated gin distillery.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made on the island from local botanicals.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "แคงกะรู ไอส์แลนด์ โอ เป็นจินออสเตรเลียจากเกาะแคงกะรูครับ 43.5% ใช้เฟนเนลป่าและบูเบียลลา กลิ่นสมุนไพร รสแห้งยาว เหมาะกับจินโทนิกและอาหารทะเลครับ",
+    "phonetic": "Kangaroo Island O: kang-ga-ru ai-land o",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43.5% on the label.",
+     "Fennel on the nose.",
+     "Kangaroo Island address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real fennel and berry with juniper behind.",
+     "Mediocre: dusty aniseed and a thin body."
+    ],
+    "misconceptions": [
+     "'Boobialla is juniper.' It is a native berry, not true juniper.",
+     "'It is sweet.' It is dry.",
+     "'It is a flavoured gin.' It is a distilled gin."
+    ],
+    "bar_value": "The island gin for a G&T with seafood."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.nicks.com.au/",
+    "note": "43.5% on trade listings for Kangaroo Island O Gin.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "forty-spotted-gin",
+   "name": "Forty Spotted Gin",
+   "name_th": "ฟอร์ตี้ สปอตเทด จิน",
+   "abv": "40%",
+   "abv_note": "40% on trade listings for Lark Distillery Forty Spotted Gin.",
+   "country": "Australia",
+   "region": "Hobart, Tasmania",
+   "base_material": "Neutral spirit distilled with Tasmanian pepperberry and citrus",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Hobart gin at 40% from a whisky distillery, with Tasmanian pepperberry as the lead: warm, dry and light.",
+   "production": {
+    "method": "Pot distillation at Lark in Hobart; the producer names the botanicals but does not publish the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Tasmanian pepperberry as the single lead botanical over a light citrus base."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Tasmanian pepperberry",
+     "Lemon peel",
+     "Angelica",
+     "Orris",
+     "Cardamom"
+    ],
+    "count": 7,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Tasmanian pepperberry"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Pepperberry and lemon first, then juniper.",
+    "palate": "Warm and light: pepperberry, lemon, juniper and cardamom, with a light body at 40% and a dry finish.",
+    "finish": "Medium, warm, dry.",
+    "overall": "A light Tasmanian gin: pepperberry and lemon over juniper, and it makes an easy G&T with a warm finish.",
+    "heat": "Low to moderate at 40%.",
+    "botanical_intensity": "Contemporary at 40%, light, silky.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The light Tasmanian gin for a G&T.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gimlet",
+     "Tom Collins",
+     "Dry Martini"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a juniper-heavy gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom",
+      "pepper"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Lark Distillery",
+    "year": "2015",
+    "place": "Hobart, Tasmania, Australia",
+    "why": "Forty Spotted is made by Lark, a Tasmanian whisky distillery, and named for a spotted marsupial rather than for a botanical. It uses Tasmanian pepperberry as its lead, which gives a warm dry note at a light 40%, so it reads as a gentle gin rather than a Martini one.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Hobart; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "40%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Pepperberry and lemon.",
+    "aroma_mid": "Juniper and cardamom.",
+    "aroma_late": "Warm dry finish.",
+    "texture_body": "Light, silky.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "poltergeist-gin",
+     "shared": "Both are Tasmanian and pepper-led.",
+     "different": "Forty Spotted is light at 40%; Poltergeist is 46% and savoury.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "scapegrace-gin",
+     "shared": "Both are from New Zealand and Australia.",
+     "different": "Forty Spotted is pepperberry; Scapegrace is a classic spiced bill.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, lemon",
+     "method": "Build",
+     "why": "Warm and light.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Citrus on citrus.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml syrup, soda",
+     "method": "Build",
+     "why": "Light and long.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "seafood",
+     "salad",
+     "hard cheese",
+     "game"
+    ],
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Forty spotted",
+     "meaning": "A spotted marsupial, the pardalote, the brand is named for.",
+     "source": null
+    },
+    {
+     "term": "Pepperberry",
+     "meaning": "A Tasmanian native berry with a warm, woody heat.",
+     "source": null
+    },
+    {
+     "term": "Lark",
+     "meaning": "The Hobart whisky distillery that makes it.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Forty Spotted Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Pepperberry",
+     "taste_difference": "Warm, light",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Forty Spotted Pink Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Berry added",
+     "taste_difference": "Fruity",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic: it is 40%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "Do not: it is light.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "25/30/30; the pepper is lost in Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is light.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the pepper and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: too much for 40%.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2015",
+     "event": "Lark Distillery releases Forty Spotted Gin.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Hobart, with a pink bottling beside it.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ฟอร์ตี้ สปอตเทด เป็นจินแทสเมเนียจากโฮบาร์ตครับ 40% ใช้พริกไทยพื้นเมือง กลิ่นเผ็ดอุ่นเบา ๆ รสแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Forty Spotted: for-ti spo-ted",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% on the label.",
+     "Pepperberry on the nose.",
+     "Hobart address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real pepperberry with a light clean body.",
+     "Mediocre: thin and dusty."
+    ],
+    "misconceptions": [
+     "'It is a whisky.' It is a gin from a whisky distillery.",
+     "'Pepperberry is chilli.' It is warm and woody.",
+     "'It is a navy gin.' It is 40%."
+    ],
+    "bar_value": "The light Tasmanian gin for a G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.nicks.com.au/",
+    "note": "40% on trade listings for Lark Distillery Forty Spotted Gin.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  }
+ ],
+ "th": {}
+}
