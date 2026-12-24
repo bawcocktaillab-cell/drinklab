@@ -1,0 +1,1822 @@
+{
+ "en": [
+  {
+   "id": "pumori-gin",
+   "name": "Pumori Himalayan Gin",
+   "name_th": "ปูโมริ หิมาลายัน จิน",
+   "abv": "40%",
+   "abv_note": "40% on Indian trade listings for Pumori Gin.",
+   "country": "India",
+   "region": "Maharashtra",
+   "base_material": "Neutral spirit distilled with Himalayan botanicals including timur and rhododendron",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "An Indian gin at 40% with timur pepper and rhododendron: floral and peppery, lighter than Hapusa and built for a G&T.",
+   "production": {
+    "method": "Pot distillation in India; the producer names the Himalayan botanicals but does not publish the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Timur, a Himalayan Sichuan-style pepper, with rhododendron flower."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Timur",
+     "Rhododendron",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Cardamom"
+    ],
+    "count": 8,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Timur"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Rhododendron and citrus first, then juniper and timur pepper.",
+    "palate": "Floral and peppery: rhododendron, timur, juniper and citrus, with a light body at 40% and a dry, tingling finish.",
+    "finish": "Medium, peppery, dry.",
+    "overall": "A lighter Indian gin: rhododendron and timur over juniper, floral and peppery, and it is a G&T gin rather than a Martini one.",
+    "heat": "Low to moderate at 40%.",
+    "botanical_intensity": "Contemporary at 40%, light, silky.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The floral Indian gin for a G&T.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gimlet",
+     "Tom Collins",
+     "Negroni"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "A Dry Martini at 40%",
+     "Guests who want a juniper hit"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "cardamom"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Pumori Gin (India)",
+    "year": "2018",
+    "place": "Maharashtra, India",
+    "why": "Pumori is named for a Himalayan peak and built on botanicals from the range, including timur, the Nepali pepper that tastes of citrus and grapefruit peel, and rhododendron flower. It is lighter than Hapusa, which is the other Himalayan-juniper Indian gin, and 40% suits the G&T serve it is built for.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in India; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "40%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Rhododendron and citrus.",
+    "aroma_mid": "Juniper and timur.",
+    "aroma_late": "Peppery dry finish.",
+    "texture_body": "Light, silky.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "hapusa-gin",
+     "shared": "Both are Indian with Himalayan botanicals.",
+     "different": "Pumori is floral and peppery at 40%; Hapusa is resinous juniper at 43%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "greater-than-gin",
+     "shared": "Both are Indian.",
+     "different": "Pumori is timur and rhododendron; Greater Than is citrus-led at 40%.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, lime",
+     "method": "Build",
+     "why": "Floral and peppery.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Citrus and pepper.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Pepper holds Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "curry",
+     "grilled fish",
+     "salad",
+     "pickles"
+    ],
+    "avoid": [
+     "chocolate",
+     "cream dessert"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Timur",
+     "meaning": "A Nepali pepper with a citrus-peel aroma, also called sichuan pepper.",
+     "source": null
+    },
+    {
+     "term": "Rhododendron",
+     "meaning": "The flowering shrub of the Himalayan foothills, used here as a botanical.",
+     "source": null
+    },
+    {
+     "term": "Pumori",
+     "meaning": "A peak in the Everest range, meaning daughter of the mountain.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 2,
+    "floral": 3,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 1
+   },
+   "all_expressions": [
+    {
+     "name": "Pumori Himalayan Gin",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Himalayan bill",
+     "taste_difference": "Floral, peppery",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Pumori (limited batch)",
+     "abv": "40%",
+     "age": "Unaged",
+     "production_difference": "Batch variation",
+     "taste_difference": "Similar",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 ml, 150 ml tonic: it is 40%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "Do not: 40% and floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the flower fights Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is floral.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the flower and violette double.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: too much.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2018",
+     "event": "Pumori Gin is launched in India.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in India from Himalayan botanicals.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ปูโมริ เป็นจินอินเดียครับ 40% ใช้ทิมูร์พริกไทยหิมาลัยและดอกโรโดเดนดรอน กลิ่นดอกไม้และพริกไทย รสแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Pumori: pu-mo-ri",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "40% on the label.",
+     "Rhododendron and pepper on the nose.",
+     "India on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real floral and pepper layers with juniper.",
+     "Mediocre: soapy flower and a thin body."
+    ],
+    "misconceptions": [
+     "'Indian gin is all spicy.' This one is floral first.",
+     "'Timur is chilli-hot.' It tingles like Sichuan pepper.",
+     "'It is the same as Hapusa.' Different house, different bill."
+    ],
+    "bar_value": "The floral Indian gin for a G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.diffordsguide.com/",
+    "note": "40% on Indian trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "wild-island-gin",
+   "name": "Wild Island Gin",
+   "name_th": "ไวลด์ ไอส์แลนด์ จิน",
+   "abv": "43.7%",
+   "abv_note": "43.7% on the Wild Island site and UK trade listings.",
+   "country": "United Kingdom",
+   "region": "Colonsay, Inner Hebrides",
+   "base_material": "Neutral spirit distilled with nine hand-foraged island botanicals",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Colonsay gin at 43.7% with nine botanicals foraged on the island, including sea buckthorn and meadowsweet.",
+   "production": {
+    "method": "Pot distillation on Colonsay with botanicals picked on the island; the producer names them but does not publish the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Nine foraged island botanicals, each picked by hand on Colonsay."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Sea buckthorn",
+     "Meadowsweet",
+     "Wild mint",
+     "Angelica",
+     "Orris",
+     "Lemon peel",
+     "Heather"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Sea buckthorn"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the nine foraged botanicals; the weights and cut points are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Sea buckthorn and heather first, then juniper and mint.",
+    "palate": "Fruity and green: sea buckthorn, meadowsweet, heather and juniper, with a medium body at 43.7% and a long, dry finish.",
+    "finish": "Long, fruity, dry.",
+    "overall": "An island gin with a sour fruit edge: sea buckthorn and heather over juniper, and it makes a bright G&T.",
+    "heat": "Low to moderate at 43.7%.",
+    "botanical_intensity": "Contemporary at 43.7%, medium, silky.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The island gin for a G&T.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Gimlet",
+     "Tom Collins",
+     "Dry Martini"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who want a juniper-heavy gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander",
+      "heather"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "chocolate"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Wild Island Gin (Colonsay)",
+    "year": "2017",
+    "place": "Colonsay, Inner Hebrides, Scotland",
+    "why": "Wild Island is made on Colonsay, a small Hebridean island, and its nine botanicals are picked there, which is why the bill changes slightly between batches. Sea buckthorn gives a sour fruit note rare in gin, and 43.7% is set so the fruit survives tonic without the gin turning sharp.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still on Colonsay; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43.7%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Sea buckthorn and heather.",
+    "aroma_mid": "Juniper and mint.",
+    "aroma_late": "Long fruity finish.",
+    "texture_body": "Medium, silky.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "colonsay-gin",
+     "shared": "Both are made on Colonsay.",
+     "different": "Wild Island is sea buckthorn and heather at 43.7%; Colonsay Gin is thyme and citrus at 47%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "downpour-gin",
+     "shared": "Both are Hebridean.",
+     "different": "Wild Island is fruity and green; Downpour is heather and coastal at 46%.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, sea buckthorn",
+     "method": "Build",
+     "why": "Fruit and tonic.",
+     "beginner_mistake": "Sweet tonic.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60/20",
+     "method": "Shake",
+     "why": "Sour fruit and lime.",
+     "beginner_mistake": "Over-shaking.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon, 15 ml syrup, soda",
+     "method": "Build",
+     "why": "Fruit and long.",
+     "beginner_mistake": "Too much syrup.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "seafood",
+     "salad",
+     "soft cheese",
+     "berry dessert"
+    ],
+    "avoid": [
+     "red meat",
+     "chocolate"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Sea buckthorn",
+     "meaning": "A coastal berry, sour and orange, used as a botanical.",
+     "source": null
+    },
+    {
+     "term": "Meadowsweet",
+     "meaning": "A damp-meadow flower, sweet and almondy.",
+     "source": null
+    },
+    {
+     "term": "Colonsay",
+     "meaning": "A small island in the Inner Hebrides.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 2,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 2,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Wild Island Gin",
+     "abv": "43.7%",
+     "age": "Unaged",
+     "production_difference": "Nine foraged botanicals",
+     "taste_difference": "Fruity, green",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Wild Island (limited)",
+     "abv": "43.7%",
+     "age": "Unaged",
+     "production_difference": "Seasonal forage",
+     "taste_difference": "Varies",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 43.7%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the fruit needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the fruit holds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml cordial: sour fruit.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the fruit and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2017",
+     "event": "Wild Island Gin is launched on Colonsay.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made on Colonsay from foraged botanicals.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "ไวลด์ ไอส์แลนด์ เป็นจินจากเกาะโคโลนเซย์ครับ 43.7% ใช้สมุนไพรเก็บจากเกาะเก้าชนิด กลิ่นซีบัคธอร์นและฮีเธอร์ รสเปรี้ยวแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Wild Island: waild ai-land",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43.7% on the label.",
+     "Sea buckthorn on the nose.",
+     "Colonsay address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real sour fruit with juniper behind.",
+     "Mediocre: sharp and thin."
+    ],
+    "misconceptions": [
+     "'Island gin tastes of the sea.' This one is fruity.",
+     "'It is the same as Colonsay Gin.' Different house, different island bill.",
+     "'Foraged means organic.' It means picked on the island."
+    ],
+    "bar_value": "The island gin for a G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/",
+    "note": "43.7% on UK trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "portofino-gin",
+   "name": "Portofino Dry Gin",
+   "name_th": "พอร์โตฟีโน ดราย จิน",
+   "abv": "43%",
+   "abv_note": "43% on the Portofino Dry Gin site and Italian trade listings.",
+   "country": "Italy",
+   "region": "Portofino, Liguria",
+   "base_material": "Neutral spirit distilled with Ligurian botanicals including lavender, rosemary and citrus",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "A Ligurian gin at 43% with lavender, rosemary and coastal citrus: Mediterranean herbs over a dry base, made for a G&T in the sun.",
+   "production": {
+    "method": "Pot distillation in Italy with Ligurian botanicals; the producer names them but does not publish the weights.",
+    "ageing": "Unaged",
+    "defining_step": "Lavender and rosemary from the Ligurian coast, with lemon and bergamot."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Lavender",
+     "Rosemary",
+     "Lemon peel",
+     "Bergamot",
+     "Angelica",
+     "Orris",
+     "Marjoram"
+    ],
+    "count": 9,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Lavender"
+    ],
+    "published_as": "partial",
+    "note": "The producer names the leading Ligurian botanicals; the full weighted bill is not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Lavender and lemon first, then juniper and rosemary.",
+    "palate": "Herbal and bright: lavender, rosemary, lemon and juniper, with a medium body at 43% and a dry, herbal finish.",
+    "finish": "Medium, herbal, dry.",
+    "overall": "A Mediterranean gin: lavender and rosemary over juniper, herbal and bright, and it is at its best in a G&T with a sprig of rosemary.",
+    "heat": "Low to moderate at 43%.",
+    "botanical_intensity": "Contemporary at 43%, medium, silky.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The Mediterranean gin for a G&T and a Martini.",
+    "classic_drinks": [
+     "Gin & Tonic",
+     "Dry Martini",
+     "Gimlet",
+     "Negroni"
+    ],
+    "mixing_or_sipping": "Both",
+    "avoid": [
+     "Guests who dislike lavender or rosemary"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "rosemary",
+      "coriander"
+     ],
+     "spices": [],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "red meat",
+     "chocolate"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Portofino Dry Gin (Liguria)",
+    "year": "2019",
+    "place": "Portofino, Liguria, Italy",
+    "why": "Portofino Dry Gin is built on the herbs that grow on the Ligurian cliffs behind the town, lavender and rosemary, with lemon and bergamot for the citrus. It is a coastal gin in the Italian sense, herbal rather than saline, and 43% keeps the rosemary from dominating the finish.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still in Italy; the still size is not published.",
+    "distillations": "Single pot distillation; the count is not published.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Lavender and lemon.",
+    "aroma_mid": "Juniper and rosemary.",
+    "aroma_late": "Dry herbal finish.",
+    "texture_body": "Medium, silky.",
+    "sweetness": "Low",
+    "acidity": "Medium",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Medium.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "gin-mare",
+     "shared": "Both are Italian Mediterranean gins.",
+     "different": "Portofino is lavender and rosemary at 43%; Gin Mare is olive and rosemary at 42.7%.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "engine-gin",
+     "shared": "Both are Italian and herbal.",
+     "different": "Portofino is lavender-led; Engine is sage and lemon at 42%.",
+     "substitute": "Yes.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic, rosemary",
+     "method": "Build",
+     "why": "Herb and tonic.",
+     "beginner_mistake": "Too much rosemary.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Herb and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Herb holds Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "seafood",
+     "focaccia",
+     "olives",
+     "tomato dishes"
+    ],
+    "avoid": [
+     "red meat",
+     "chocolate"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Liguria",
+     "meaning": "The coastal region of northwest Italy where Portofino sits.",
+     "source": null
+    },
+    {
+     "term": "Bergamot",
+     "meaning": "A citrus grown in Calabria, floral and bitter.",
+     "source": null
+    },
+    {
+     "term": "Marjoram",
+     "meaning": "A sweet herb related to oregano, used in the bill.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 0,
+    "sour": 1,
+    "bitter": 2,
+    "smoky": 0,
+    "spicy": 1,
+    "floral": 3,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "Portofino Dry Gin",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Ligurian bill",
+     "taste_difference": "Herbal, bright",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "Portofino Dry Gin (500 ml)",
+     "abv": "43%",
+     "age": "Unaged",
+     "production_difference": "Same liquid, smaller bottle",
+     "taste_difference": "Same",
+     "when_to_use": "G&T",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 43%.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the herbs need vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the herbs hold Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is herbal.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the lavender and violette double.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2019",
+     "event": "Portofino Dry Gin is launched.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Italy from Ligurian botanicals.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "พอร์โตฟีโน เป็นจินอิตาลีจากลิกูเรียครับ 43% ใช้ลาเวนเดอร์ โรสแมรี และเลมอน กลิ่นสมุนไพรเมดิเตอร์เรเนียน รสแห้ง เหมาะกับจินโทนิกครับ",
+    "phonetic": "Portofino: por-to-fi-no",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43% on the label.",
+     "Lavender and rosemary on the nose.",
+     "Italy on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: real herbs with juniper behind.",
+     "Mediocre: soapy lavender and no gin."
+    ],
+    "misconceptions": [
+     "'Italian gin is all olive.' This one is lavender and rosemary.",
+     "'It is sweet.' It is dry.",
+     "'It is a liqueur.' It is a gin at 43%."
+    ],
+    "bar_value": "The Mediterranean gin for a G&T."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_trade",
+    "source": "https://www.masterofmalt.com/",
+    "note": "43% on Italian trade listings.",
+    "style_confidence": "verified_trade"
+   },
+   "cocktail_note": "",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  },
+  {
+   "id": "an-dulaman-santa-ana",
+   "name": "An Dúlamán Santa Ana Gin",
+   "name_th": "อาน ดูละมาน ซานตาอานา จิน",
+   "abv": "43.2%",
+   "abv_note": "43.2% on the Sliabh Liag Distillers site for the Santa Ana bottling.",
+   "country": "Ireland",
+   "region": "Carrick, County Donegal",
+   "base_material": "The An Dúlamán seaweed gin rested in sherry-seasoned casks",
+   "style_family": "Contemporary",
+   "what_makes_it_different": "The Donegal seaweed gin rested in sherry casks, which rounds the brine and adds a raisin note: the same gin, softened and sweetened at the edges.",
+   "production": {
+    "method": "Pot distillation as for An Dúlamán, then a rest in sherry-seasoned casks before bottling; the cask type and time are not published.",
+    "ageing": "Unaged",
+    "defining_step": "A sherry-cask rest on a five-seaweed gin, which is unusual and changes the finish more than the nose."
+   },
+   "botanicals": {
+    "full_list": [
+     "Juniper",
+     "Coriander",
+     "Dulse",
+     "Kelp",
+     "Channel wrack",
+     "Pepper dulse",
+     "Carrageen",
+     "Lemon peel",
+     "Angelica",
+     "Orris"
+    ],
+    "count": 10,
+    "leading": [
+     "Juniper",
+     "Coriander",
+     "Dulse"
+    ],
+    "published_as": "partial",
+    "note": "The five seaweeds and the land botanicals are named; the weights, the cask type and the rest time are not published.",
+    "source": null
+   },
+   "tasting": {
+    "nose": "Sea air and kelp first, then a raisin sweetness and juniper.",
+    "palate": "Saline and rounder: kelp, dulse, juniper and a sherry sweetness, with a full body at 43.2% and a long, warm finish.",
+    "finish": "Long, saline, warm.",
+    "overall": "The maritime gin with a sherry edge: seaweed and juniper, rounded and warm, and it is a sipping gin rather than a G&T one.",
+    "heat": "Low to moderate at 43.2%.",
+    "botanical_intensity": "Contemporary at 43.2%, full, round.",
+    "source": "not published; agent synthesis from the cited botanical bill"
+   },
+   "bartender_use": {
+    "role": "The sipping maritime gin.",
+    "classic_drinks": [
+     "Dry Martini",
+     "Negroni",
+     "Gin & Tonic",
+     "Martinez"
+    ],
+    "mixing_or_sipping": "Sipping",
+    "avoid": [
+     "A light G&T, where the sherry dominates",
+     "Guests who want a dry gin"
+    ],
+    "thai_bar_note": "Not stocked."
+   },
+   "pairings": {
+    "established": {
+     "fruit": [
+      "lemon"
+     ],
+     "botanicals_herbs": [
+      "coriander"
+     ],
+     "spices": [
+      "pepper"
+     ],
+     "sweet_syrups": [],
+     "bitters": [
+      "Angostura"
+     ],
+     "other_spirits": [
+      "dry vermouth"
+     ],
+     "mixers": [
+      "tonic"
+     ]
+    },
+    "practice": {
+     "fruit": [
+      "grapefruit"
+     ],
+     "botanicals_herbs": [
+      "rosemary"
+     ],
+     "spices": [
+      "nutmeg"
+     ],
+     "sweet_syrups": [
+      "honey"
+     ],
+     "bitters": [
+      "orange bitters"
+     ],
+     "other_spirits": [
+      "Campari"
+     ],
+     "mixers": [
+      "soda"
+     ]
+    },
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "note": "Botanicals, still and tasting are documented; the pairings are practice."
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "No Thai retail listing verified in this pass."
+   },
+   "sources": [],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "pairings": "practice",
+    "history": "partial",
+    "distillation": "partial",
+    "fermentation_cask": "partial",
+    "tasting_deep": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "food": "practice",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "Sliabh Liag Distillers",
+    "year": "2019",
+    "place": "Carrick, County Donegal, Ireland",
+    "why": "Santa Ana is the An Dúlamán seaweed gin given a rest in sherry-seasoned casks, released by Sliabh Liag after the original. The rest softens the brine and adds a raisin note, which is why it reads as a sipping gin where the original reads as a Martini gin. The cask type and the time in wood are not published.",
+    "sources": [],
+    "confidence": "partial"
+   },
+   "distillation_detail": {
+    "stills": "Pot still at Carrick. The still size and the distillation count are not published.",
+    "distillations": "Each seaweed distilled separately, blended, then rested in cask.",
+    "heads_tails_cut": "Not published.",
+    "water_source": "Not published.",
+    "raw_material_detail": "Neutral grain spirit.",
+    "mash_bill": null,
+    "botanical_addition": "Botanicals distilled with the spirit in the pot.",
+    "not_published": [
+     "cut points",
+     "botanical weights"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "fermentation_and_cask": {
+    "fermentation": "Not applicable: redistilled neutral spirit.",
+    "yeast": "Not applicable.",
+    "cask_wood": "None.",
+    "cask_size": "Not applicable.",
+    "char_toast": "Not applicable.",
+    "years_in_cask": "None.",
+    "finishing_casks": "None.",
+    "chill_filtration": "Not published.",
+    "bottling_strength": "43.2%",
+    "colour": "Clear.",
+    "cloudiness": "Clear when chilled; chill filtration is not stated.",
+    "not_published": [
+     "chill filtration"
+    ],
+    "sources": [],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "Sea air and kelp.",
+    "aroma_mid": "Raisin and juniper.",
+    "aroma_late": "Long warm briny finish.",
+    "texture_body": "Full, round.",
+    "sweetness": "Medium",
+    "acidity": "Low",
+    "bitterness": 2,
+    "astringency": "Low.",
+    "finish_length": "Long.",
+    "how_to_taste": {
+     "glass": "Copita or small tulip",
+     "temperature": "18-20 C, not chilled",
+     "water": "A few drops, especially at 45% or above, to open the botanicals"
+    },
+    "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+    "sources": []
+   },
+   "category_comparison": [
+    {
+     "vs": "an-dulaman-gin",
+     "shared": "Both are the same house.",
+     "different": "Santa Ana is cask-rested and 43.2%; the original is unaged and brinier.",
+     "substitute": "Yes.",
+     "note": ""
+    },
+    {
+     "vs": "dingle-cask-aged-gin",
+     "shared": "Both are Irish and cask-rested.",
+     "different": "Santa Ana is seaweed and sherry; Dingle is citrus and oak.",
+     "substitute": "Partly.",
+     "note": ""
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Martinez",
+     "ratio": "45 ml gin, 25 ml sweet vermouth, 5 ml maraschino; stir",
+     "method": "Stir",
+     "why": "The sherry note and the vermouth are the same family.",
+     "beginner_mistake": "Too much maraschino.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60/10",
+     "method": "Stir",
+     "why": "Brine and vermouth.",
+     "beginner_mistake": "Over-diluting.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30/30/30",
+     "method": "Stir",
+     "why": "Sherry rounds Campari.",
+     "beginner_mistake": "Shaking.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "oysters",
+     "cured ham",
+     "hard cheese",
+     "smoked fish"
+    ],
+    "avoid": [
+     "fruit dessert",
+     "chocolate"
+    ],
+    "basis": "practice"
+   },
+   "label_glossary": [
+    {
+     "term": "Santa Ana",
+     "meaning": "The name of the bottling; the producer does not publish its origin.",
+     "source": null
+    },
+    {
+     "term": "Sherry-seasoned cask",
+     "meaning": "A cask that held sherry before the gin, which lends raisin and nut notes.",
+     "source": null
+    },
+    {
+     "term": "Cask rest",
+     "meaning": "Time in wood after distillation, short of full ageing.",
+     "source": null
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 2,
+    "smoky": 1,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 2,
+    "woody": 2,
+    "earthy": 4,
+    "alcohol_heat": 2
+   },
+   "all_expressions": [
+    {
+     "name": "An Dúlamán Santa Ana",
+     "abv": "43.2%",
+     "age": "Rested in sherry-seasoned casks",
+     "production_difference": "Cask rest",
+     "taste_difference": "Rounder, warmer",
+     "when_to_use": "Sipping",
+     "thai_availability": "Not stocked"
+    },
+    {
+     "name": "An Dúlamán Irish Maritime Gin",
+     "abv": "43.2%",
+     "age": "Unaged",
+     "production_difference": "No cask rest",
+     "taste_difference": "Brinier, drier",
+     "when_to_use": "Martini",
+     "thai_availability": "Not stocked"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Gin & Tonic",
+     "ratio": "50 ml gin, 150 ml tonic over ice; garnish in the glass, not the tin",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 ml, 160 ml tonic: it is 43.2% and cask-rested.",
+     "source": "practice"
+    },
+    {
+     "name": "Dry Martini",
+     "ratio": "60 ml gin, 10 ml dry vermouth, 1 dash orange bitters; stir over ice 30-40 s, strain",
+     "method": "Stir",
+     "glass": "Chilled coupe or nick and nora",
+     "adjustment": "60/12: the sherry needs vermouth.",
+     "source": "practice"
+    },
+    {
+     "name": "Negroni",
+     "ratio": "30 ml gin, 30 ml Campari, 30 ml sweet vermouth; stir over ice, orange peel",
+     "method": "Stir",
+     "glass": "Rocks",
+     "adjustment": "30/30/30; the sherry rounds Campari.",
+     "source": "practice"
+    },
+    {
+     "name": "Tom Collins",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml sugar syrup, soda; build over ice",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 ml gin, 5 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Gimlet",
+     "ratio": "60 ml gin, 20 ml lime cordial; shake hard, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "15 ml cordial: it is soft.",
+     "source": "practice"
+    },
+    {
+     "name": "Bee's Knees",
+     "ratio": "50 ml gin, 20 ml lemon juice, 15 ml honey syrup; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml honey syrup, no more.",
+     "source": "practice"
+    },
+    {
+     "name": "Aviation",
+     "ratio": "45 ml gin, 15 ml maraschino, 15 ml lemon juice, 5 ml creme de violette; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "5 ml violette; the sherry and violette work.",
+     "source": "practice"
+    },
+    {
+     "name": "Last Word",
+     "ratio": "25 ml gin, 25 ml green Chartreuse, 25 ml maraschino, 25 ml lime juice; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20 ml Chartreuse: it can carry it.",
+     "source": "practice"
+    },
+    {
+     "name": "French 75",
+     "ratio": "40 ml gin, 20 ml lemon juice, 10 ml sugar syrup, 60 ml sparkling wine; shake the gin base, top",
+     "method": "Shake and top",
+     "glass": "Flute",
+     "adjustment": "35 ml gin, 10 ml syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "White Lady",
+     "ratio": "40 ml gin, 20 ml triple sec, 20 ml lemon juice; shake, strain",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "20/20, lemon twist.",
+     "source": "practice"
+    },
+    {
+     "name": "Clover Club",
+     "ratio": "45 ml gin, 15 ml lemon juice, 15 ml raspberry syrup, egg white; dry shake then shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "10 ml raspberry syrup.",
+     "source": "practice"
+    },
+    {
+     "name": "Corpse Reviver No. 2",
+     "ratio": "25 ml gin, 25 ml triple sec, 25 ml Lillet Blanc, 25 ml lemon juice, absinthe rinse; shake",
+     "method": "Shake",
+     "glass": "Chilled coupe",
+     "adjustment": "Standard, light rinse.",
+     "source": "practice"
+    }
+   ],
+   "history_timeline": [
+    {
+     "year": "2017",
+     "event": "Sliabh Liag Distillers launches An Dúlamán.",
+     "source": null
+    },
+    {
+     "year": "2019",
+     "event": "The Santa Ana cask-rested bottling follows.",
+     "source": null
+    },
+    {
+     "year": "Today",
+     "event": "Still made in Carrick alongside the unaged original.",
+     "source": null
+    }
+   ],
+   "guest_script": {
+    "thai": "อาน ดูละมาน ซานตาอานา เป็นจินไอริชจากโดเนกอลครับ 43.2% เป็นรุ่นเดียวกับดูละมานแต่พักในถังเชอร์รี กลิ่นทะเลและลูกเกด รสกลมอุ่น เหมาะดื่มเปล่าครับ",
+    "phonetic": "An Dúlamán Santa Ana: an doo-la-mawn san-ta a-na",
+    "note": "Written in Thai by the agent from the sourced facts; have a native speaker read it once before client use."
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": null,
+    "confidence": "not hunted",
+    "note": "Packshot hunting is parked: an empty slot beats a wrong bottle."
+   },
+   "selection_guide": {
+    "label_checks": [
+     "43.2% on the label.",
+     "Raisin and brine on the nose.",
+     "Carrick address on the back."
+    ],
+    "good_vs_mediocre": [
+     "Good: the brine survives the cask and the finish is long.",
+     "Mediocre: sherry covers the gin entirely."
+    ],
+    "misconceptions": [
+     "'Cask-aged gin is whisky.' It is gin rested in wood.",
+     "'It is sweet.' It is rounded, not sweet.",
+     "'It is the same as the original.' The cask changes the finish."
+    ],
+    "bar_value": "The sipping maritime gin."
+   },
+   "confidence_layer3": {
+    "intensity_scores": "inferred",
+    "all_expressions": "partial",
+    "cocktails": "ratio practice, adjustment practice",
+    "history_timeline": "partial",
+    "guest_script": "agent-written Thai",
+    "images": "not hunted",
+    "selection_guide": "practice"
+   },
+   "abv_verification": {
+    "confidence": "verified_producer",
+    "source": "https://sliabhliagdistillers.com/",
+    "note": "43.2% on the Sliabh Liag Distillers site for the Santa Ana bottling.",
+    "style_confidence": "verified_producer"
+   },
+   "cocktail_note": "Adjustments follow the house bottle this is a variant of; the tasting and role sections carry what is specific to this bottling.",
+   "gin_style_group": "Contemporary",
+   "style_key": "contemporary"
+  }
+ ],
+ "th": {}
+}
