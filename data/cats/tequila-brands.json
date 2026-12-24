@@ -1153,7 +1153,8 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1127",
-   "distillery_real": "Tequilera La Gonzaleña"
+   "distillery_real": "Tequilera La Gonzaleña",
+   "region_detail": "ตาเมาลีปัส (นอกเขตดีโอไอฆาลิสโก)"
   },
   {
    "id": "tres-generaciones-plata",
@@ -1163,7 +1164,7 @@
    "abv": "38%",
    "country": "เม็กซิโก",
    "style_key": "blanco",
-   "style_family": "blanco (ไม่บ่ม)",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
    "agave": "100% อากาเว",
    "agave_note": "",
    "age_statement": "blanco (ไม่บ่ม)",
@@ -1188,7 +1189,7 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1102",
-   "distillery_real": "La Perseverancia (Tequila Sauza)"
+   "distillery_real": "Casa Sauza (NOM 1102, เมืองเตกิลา)"
   },
   {
    "id": "cuervo-tradicional-reposado",
@@ -1268,7 +1269,7 @@
    "abv": "38%",
    "country": "เม็กซิโก",
    "style_key": "blanco",
-   "style_family": "blanco (mixto)",
+   "style_family": "mixto · blanco (mixto)",
    "agave": "mixto",
    "agave_note": "mixto: อากาเวผสมน้ำตาลอื่น",
    "age_statement": "blanco (mixto)",
@@ -1292,8 +1293,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "nom": "1122",
-   "distillery_real": "La Rojeña (Mundo Cuervo)"
+   "nom": "1104 (ไม่ยืนยันในรอบนี้)",
+   "distillery_real": "Casa Cuervo (เมืองเตกิลา รัฐฆาลิสโก)"
   },
   {
    "id": "cuervo-1800-blanco",
@@ -1303,7 +1304,7 @@
    "abv": "38%",
    "country": "เม็กซิโก",
    "style_key": "blanco",
-   "style_family": "blanco (ไม่บ่ม)",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
    "agave": "100% อากาเว",
    "agave_note": "",
    "age_statement": "blanco (ไม่บ่ม)",
@@ -1327,8 +1328,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "nom": "1612",
-   "distillery_real": "Casa 1800"
+   "nom": "1104 (ไม่ยืนยันในรอบนี้)",
+   "distillery_real": "Casa Cuervo (เมืองเตกิลา รัฐฆาลิสโก)"
   },
   {
    "id": "cuervo-1800-reposado",
@@ -1363,7 +1364,7 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1612",
-   "distillery_real": "Casa 1800"
+   "distillery_real": "Casa Cuervo (เมืองเตกิลา รัฐฆาลิสโก)"
   },
   {
    "id": "cuervo-1800-cristalino",
@@ -1398,7 +1399,7 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1612",
-   "distillery_real": "Casa 1800"
+   "distillery_real": "Casa Cuervo (เมืองเตกิลา รัฐฆาลิสโก)"
   },
   {
    "id": "sauza-blanco",
@@ -1408,7 +1409,7 @@
    "abv": "38%",
    "country": "เม็กซิโก",
    "style_key": "blanco",
-   "style_family": "blanco (mixto)",
+   "style_family": "mixto · blanco (mixto)",
    "agave": "mixto",
    "agave_note": "mixto: ผลิตด้วย diffuser",
    "age_statement": "blanco (mixto)",
@@ -1433,7 +1434,7 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1102",
-   "distillery_real": "Tequila Sauza"
+   "distillery_real": "Casa Sauza (NOM 1102, เมืองเตกิลา)"
   },
   {
    "id": "sauza-gold",
@@ -1478,7 +1479,7 @@
    "abv": "37.5%",
    "country": "เม็กซิโก",
    "style_key": "blanco",
-   "style_family": "blanco (mixto)",
+   "style_family": "mixto · blanco (mixto)",
    "agave": "mixto",
    "agave_note": "mixto",
    "age_statement": "blanco (mixto)",
@@ -1503,7 +1504,7 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1451",
-   "distillery_real": "Destilerías Sierra Unidas"
+   "distillery_real": "Destilerías Sierra Unidas (NOM 1451)"
   },
   {
    "id": "hornitos-plata",
@@ -1513,7 +1514,7 @@
    "abv": "38%",
    "country": "เม็กซิโก",
    "style_key": "blanco",
-   "style_family": "blanco (ไม่บ่ม)",
+   "style_family": "100% อากาเว · blanco (ไม่บ่ม)",
    "agave": "100% อากาเว",
    "agave_note": "",
    "age_statement": "blanco (ไม่บ่ม)",
@@ -1537,8 +1538,8 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
-   "nom": "1102",
-   "distillery_real": "Tequila Sauza"
+   "nom": "1104 (ไม่ยืนยันในรอบนี้)",
+   "distillery_real": "Casa Cuervo (เมืองเตกิลา รัฐฆาลิสโก)"
   },
   {
    "id": "hornitos-reposado",
@@ -1993,7 +1994,7 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1146",
-   "distillery_real": "Tequileña"
+   "distillery_real": "Tequileña, S.A. de C.V. (อารันดัส)"
   },
   {
    "id": "arette-blanco",
@@ -2133,7 +2134,8 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1143 (ไม่ปรากฏว่าโรงงานยังขึ้นทะเบียน)",
-   "distillery_real": "ไม่เปิดเผยชัด"
+   "distillery_real": "ไม่เปิดเผยชัด",
+   "region_detail": "ไม่เปิดเผยในแหล่งที่ตรวจ"
   },
   {
    "id": "pepe-lopez-gold",
@@ -2203,7 +2205,8 @@
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    },
    "nom": "1143 (ไม่ปรากฏว่าโรงงานยังขึ้นทะเบียน)",
-   "distillery_real": "ไม่เปิดเผยชัด"
+   "distillery_real": "ไม่เปิดเผยชัด",
+   "region_detail": "ไม่เปิดเผยในแหล่งที่ตรวจ"
   },
   {
    "id": "viuda-de-romero",
