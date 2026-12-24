@@ -101,5 +101,6 @@
   "source": "https://www.masterofmalt.com/rum/ron-barcelo/imperial-rum/",
   "w": 721,
   "h": 1024
- }
+ },
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
 }
