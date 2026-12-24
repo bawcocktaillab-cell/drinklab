@@ -83,5 +83,6 @@
   "source": "https://www.masterofmalt.com/cognac/tesseron/tesseron-lot-no-76-xo-cognac/",
   "w": 479,
   "h": 1024
- }
+ },
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
 }
