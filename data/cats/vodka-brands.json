@@ -1058,6 +1058,306 @@
     "confidence": "none",
     "note": "ไม่มี URL ภาพที่ยืนยันได้"
    }
+  },
+  {
+   "id": "finlandia",
+   "name": "Finlandia Classic Vodka",
+   "name_th": "ฟินแลนเดีย",
+   "name_en": "Finlandia Classic Vodka",
+   "abv": "40%",
+   "country": "ฟินแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวบาร์เลย์หกแถว (six-row barley)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/finlandia/finlandia-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "eristoff",
+   "name": "Eristoff Vodka",
+   "name_th": "เอริสทอฟ",
+   "name_en": "Eristoff Vodka",
+   "abv": "37.5%",
+   "country": "จอร์เจีย (กำเนิด) ผลิตฝรั่งเศส",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่เปิดเผยชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/eristoff-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "bols",
+   "name": "Bols Vodka",
+   "name_th": "โบลส์",
+   "name_en": "Bols Vodka",
+   "abv": "37.5%",
+   "country": "เนเธอร์แลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่เปิดเผยชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/bols/bols-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "absolut-citron",
+   "name": "Absolut Citron",
+   "name_th": "แอบโซลูต ซิตรอน",
+   "name_en": "Absolut Citron",
+   "abv": "40%",
+   "country": "สวีเดน",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าปรุงกลิ่น",
+   "base_material": "ข้าวสาลีฤดูหนาว (winter wheat) ปรุงกลิ่นซิตรัส",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 1,
+    "bitter": 1,
+    "spicy": 0,
+    "floral": 1,
+    "fruity": 3,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/absolut-citron-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "karlssons-gold",
+   "name": "Karlsson's Gold Vodka",
+   "name_th": "คาร์ลส์สัน โกลด์",
+   "name_en": "Karlsson's Gold Vodka",
+   "abv": "40%",
+   "country": "สวีเดน",
+   "style_key": "potato",
+   "style_family": "วอดก้ามันฝรั่ง",
+   "base_material": "มันฝรั่งใหม่ (new potatoes)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 3,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/karlssons-gold-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "kauffman",
+   "name": "Kauffman Soft Private Collection Vodka",
+   "name_th": "คอฟแมน ซอฟต์",
+   "name_en": "Kauffman Soft Private Collection Vodka",
+   "abv": "40%",
+   "country": "รัสเซีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลี",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/kauffman/kauffman-soft-private-collection-vintage-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "koskenkorva",
+   "name": "Koskenkorva Vodka Original",
+   "name_th": "คอสเคนคอร์วา",
+   "name_en": "Koskenkorva Vodka Original",
+   "abv": "40%",
+   "country": "ฟินแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวบาร์เลย์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/altia/koskenkorva-013-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "moskovskaya",
+   "name": "Moskovskaya Vodka",
+   "name_th": "มอสคอฟสกายา",
+   "name_en": "Moskovskaya Vodka",
+   "abv": "40%",
+   "country": "รัสเซีย (ผลิตลัตเวียเพื่อส่งออก)",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลี",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/moskovskaya/moskovskaya-premium-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "nemiroff",
+   "name": "Nemiroff De Luxe Vodka",
+   "name_th": "เนมิรอฟ",
+   "name_en": "Nemiroff De Luxe Vodka",
+   "abv": "40%",
+   "country": "ยูเครน",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลี",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/nemiroff/nemiroff-de-luxe-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "vestal",
+   "name": "Vestal Vodka",
+   "name_th": "เวสทัล",
+   "name_en": "Vestal Vodka",
+   "abv": "37.6%",
+   "country": "โปแลนด์ (แบรนด์สหราชอาณาจักร)",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ไรย์และธัญพืชโปแลนด์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 2,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/vestal/vestal-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
   }
  ]
 }
