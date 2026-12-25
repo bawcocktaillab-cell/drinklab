@@ -1,0 +1,2336 @@
+{
+ "en": [
+  {
+   "id": "polar-ice",
+   "name_th": "โพลาร์ ไอซ์",
+   "name_en": "Polar Ice Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "แคนาดา",
+   "region": "แคนาดา",
+   "base_material": "ธัญพืชแคนาดา (ไม่ระบุชนิด)",
+   "distillation": "กลั่นสี่ครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าแคนาดาที่กลั่นสี่ครั้งจนสะอาดและมีปลายหวานอ่อน ราคาเข้าถึงและเป็น well ที่พบได้ทั่วไปในแคนาดา",
+   "production": {
+    "method": "หมักธัญพืช กลั่นสี่ครั้ง กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่องกลั่นสี่รอบ",
+    "ageing": "ไม่มี",
+    "defining_step": "การกลั่นสี่ครั้ง",
+    "detail": "วัตถุดิบ: ธัญพืชแคนาดา (ผู้ผลิตไม่ระบุชนิดบนฉลาก) การกลั่น: กลั่นสี่ครั้ง (quadruple distilled) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: แคนาดา ดีกรี: 40% alc/vol",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ขนมปังและความหวานอ่อน",
+    "palate": "สะอาด หวานอ่อน ปลายกลม",
+    "finish": "สั้น",
+    "overall": "กลิ่น: ขนมปังและความหวานอ่อน รส: สะอาด หวานอ่อน ปลายกลม ปลาย: สั้น เนื้อและปาก: เนื้อกลาง ค่อนไปทางเนียน"
+   },
+   "bartender_use": {
+    "role": "well vodka ราคาดีของบาร์ในแคนาดา",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Moscow Mule",
+     "Vodka Tonic"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
+    "thai_bar_note": "ราคาเข้าถึงและเนื้อกลม ใช้เป็น well ที่ผสมง่าย และเป็นตัวอย่างวอดก้าที่ความหวานอ่อนมาจากธัญพืชไม่ใช่การเติมน้ำตาล"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
+     "publisher": "Liquor Marts Manitoba",
+     "supports": "แคนาดา 40.00% และภาพ packshot"
+    },
+    {
+     "url": "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png",
+     "publisher": "Liquor Marts Manitoba",
+     "supports": "ภาพ packshot Polar Ice Vodka"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "verified",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "แคนาดา",
+    "why": "เป็นวอดก้าแคนาดาที่ทำตลาดในราคาเข้าถึงและกลั่นสี่ครั้งเพื่อให้สะอาดพอใช้ผสมได้ทุกเมนู",
+    "sources": [
+     "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
+     "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ขนมปัง",
+    "aroma_mid": "ความหวานอ่อน",
+    "aroma_late": "พริกไทยขาว",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำถึงกลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้น",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
+     "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Absolut Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Svedka Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: กลั่นสี่ครั้ง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "New Amsterdam Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "why": "ความหวานอ่อนเข้ากับขิง",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "กลั่นสี่ครั้ง (quadruple distilled)",
+     "meaning": "จำนวนรอบกลั่นที่ฉลากระบุ ยิ่งมากยิ่งลดกลิ่นวัตถุดิบ",
+     "source": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml"
+    },
+    {
+     "term": "กรอง: กรองหลายขั้น",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โพลาร์ ไอซ์ครับ 40% จากแคนาดา กลั่นสี่ครั้ง กลิ่นสะอาด หวานอ่อน ปลายกลมครับ",
+    "phonetic": "Polar Ice: PO-lar ICE",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "วอดก้าแคนาดากลั่นสี่ครั้งในราคา well",
+    "note": "อ่านฉลาก: ระบุ QUADRUPLE DISTILLED และ 40%, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากธัญพืช ตรงข้ามกับหวานจากน้ำเชื่อม ใช้ในบาร์: well ราคาดี"
+   },
+   "images": {
+    "bottle_image_url": "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png",
+    "source_page": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "polar ice Polar Ice Vodka 40% โพลาร์ ไอซ์",
+   "base_detail": "ธัญพืชแคนาดา (ผู้ผลิตไม่ระบุชนิดบนฉลาก)",
+   "distillation_detail": "กลั่นสี่ครั้ง (quadruple distilled) ตามที่ฉลากระบุ",
+   "filtration": "กรองหลายขั้น",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "แคนาดา",
+   "abv_variants": "40% alc/vol",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Svedka Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: กลั่นสี่ครั้ง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Polar Ice Vodka",
+     "abv": "40%",
+     "production_difference": "กลั่นสี่ครั้ง",
+     "taste_difference": "สะอาด หวานอ่อน",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Polar Ice Vodka 40% (ขวด 375 ml และ 750 ml)",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: QUADRUPLE DISTILLED, PRODUCT OF CANADA, 40% alc/vol",
+   "name": "Polar Ice Vodka"
+  },
+  {
+   "id": "iceberg",
+   "name_th": "ไอซ์เบิร์ก",
+   "name_en": "Iceberg Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "แคนาดา",
+   "region": "นิวฟันด์แลนด์และแลบราดอร์",
+   "base_material": "ธัญพืชจากที่ราบแคนาดา",
+   "distillation": "กลั่นหลายครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าแคนาดาที่จุดขายคือน้ำจากไอซ์เบิร์กจริง และกลั่นจากธัญพืชที่ราบแคนาดา ให้กลิ่นสะอาดและปลายบาง",
+   "production": {
+    "method": "หมักธัญพืช กลั่นหลายรอบ เจือจางด้วยน้ำจากไอซ์เบิร์ก",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "น้ำจากไอซ์เบิร์กที่ใช้เจือจาง",
+    "detail": "วัตถุดิบ: ธัญพืชจากแคนาดา (Canadian prairie gold) และน้ำจากไอซ์เบิร์ก การกลั่น: กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองหลายขั้น แหล่งน้ำ: น้ำจากไอซ์เบิร์ก (ตามข้อมูลผู้ผลิต) โรงกลั่นและที่ตั้ง: แคนาดา ดีกรี: 40% alc./vol. (750 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชสะอาดและแอลกอฮอล์อ่อน",
+    "palate": "บาง สะอาด ปลายแห้ง",
+    "finish": "สั้น",
+    "overall": "กลิ่น: ธัญพืชสะอาดและแอลกอฮอล์อ่อน รส: บาง สะอาด ปลายแห้ง ปลาย: สั้น เนื้อและปาก: เนื้อบาง เบา เหมาะกับไฮบอล"
+   },
+   "bartender_use": {
+    "role": "well vodka สำหรับไฮบอล",
+    "classic_drinks": [
+     "Vodka Tonic",
+     "Moscow Mule",
+     "Screwdriver"
+    ],
+    "mixing_or_sipping": "ผสมเป็นหลัก",
+    "avoid": "ไม่ควรใช้เดี่ยวในมาร์ตินี่เพราะเนื้อบาง",
+    "thai_bar_note": "เรื่องน้ำไอซ์เบิร์กเล่าง่ายและขวดดูเย็น ใช้เป็น well สำหรับเมนูมิกเซอร์ได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle",
+     "publisher": "Capital Spirits",
+     "supports": "ภาพ packshot และข้อความบนฉลาก CANADIAN PRAIRIE GOLD, 40% alc./vol."
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "verified",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "partial",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "แคนาดา",
+    "why": "เป็นวอดก้าแคนาดาที่ทำตลาดด้วยเรื่องน้ำจากไอซ์เบิร์กซึ่งเก็บจากแหล่งน้ำแข็งตามธรรมชาติ",
+    "sources": [
+     "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชสะอาด",
+    "aroma_mid": "แอลกอฮอล์อ่อน",
+    "aroma_late": "ไม่มีกลิ่นเด่น",
+    "texture_body": "บาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้น",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Absolut Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Smirnoff Red No. 21",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "วอดก้าเบารับโทนิกได้",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Screwdriver",
+     "ratio": "วอดก้า 45 มล. น้ำส้ม 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "น้ำไอซ์เบิร์ก (iceberg water)",
+     "meaning": "น้ำที่ผู้ผลิตอ้างว่าได้จากไอซ์เบิร์ก เป็นจุดขายทางการตลาดมากกว่าจะบอกกรรมวิธีกลั่น",
+     "source": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
+    },
+    {
+     "term": "กรอง: กรองหลายขั้น",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ไอซ์เบิร์กครับ 40% จากแคนาดา กลั่นจากธัญพืชที่ราบแคนาดา ใช้น้ำจากไอซ์เบิร์ก กลิ่นสะอาด เบาครับ",
+    "phonetic": "Iceberg: ICE-berg",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "ธัญพืชที่ราบแคนาดาและน้ำจากไอซ์เบิร์ก",
+    "note": "อ่านฉลาก: ระบุ 40% alc./vol. และ CANADA'S VODKA, เกณฑ์แยกของดีกับของธรรมดา: ปลายสะอาด ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: well ไฮบอล"
+   },
+   "images": {
+    "bottle_image_url": "https://res.cloudinary.com/dndaccqes/image/upload/v1773710585/products/spirits/vodka/906285_hu1aky.jpg",
+    "source_page": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "iceberg Iceberg Vodka 40% ไอซ์เบิร์ก",
+   "base_detail": "ธัญพืชจากแคนาดา (Canadian prairie gold) และน้ำจากไอซ์เบิร์ก",
+   "distillation_detail": "กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "filtration": "กรองหลายขั้น",
+   "water_source": "น้ำจากไอซ์เบิร์ก (ตามข้อมูลผู้ผลิต)",
+   "made_in": "แคนาดา",
+   "abv_variants": "40% alc./vol. (750 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Smirnoff Red No. 21: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Iceberg Vodka",
+     "abv": "40%",
+     "production_difference": "ธัญพืชและน้ำไอซ์เบิร์ก",
+     "taste_difference": "สะอาด เบา",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Iceberg Vodka 40% (750 ml)",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: CANADA'S VODKA, DISTILLED FROM CANADIAN PRAIRIE GOLD, 40% alc./vol.",
+   "name": "Iceberg Vodka"
+  },
+  {
+   "id": "xellent",
+   "name_th": "เซลเลนต์",
+   "name_en": "Xellent Swiss Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สวิตเซอร์แลนด์",
+   "region": "Lucerne",
+   "base_material": "ข้าวสาลีออร์แกนิกสวิส",
+   "distillation": "กลั่นในหม้อกลั่นทองแดง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าสวิสจากข้าวสาลีออร์แกนิกที่ปลูกในเขตลูเซิร์น ให้กลิ่นคล้ายไรย์และถั่วอ่อน ๆ ตามคำบรรยายผู้ผลิต เนื้อนุ่มกว่าวอดก้าธัญพืชทั่วไป",
+   "production": {
+    "method": "หมักข้าวสาลีออร์แกนิก กลั่นในหม้อกลั่นทองแดง เจือจางด้วยน้ำจากแหล่งในสวิส",
+    "still": "หม้อกลั่นทองแดง",
+    "ageing": "ไม่มี",
+    "defining_step": "ข้าวสาลีออร์แกนิกสวิสและการกลั่นในหม้อทองแดง",
+    "detail": "วัตถุดิบ: ข้าวสาลีออร์แกนิกจากไร่รอบทะเลสาบลูเซิร์น การกลั่น: กลั่นในหม้อกลั่นทองแดงแบบ small batch (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: แหล่งน้ำในสวิตเซอร์แลนด์ โรงกลั่นและที่ตั้ง: เขตลูเซิร์น สวิตเซอร์แลนด์ ดีกรี: 40% vol. (70 cl)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ผลไม้และถั่วอ่อน คล้ายไรย์",
+    "palate": "นุ่ม ไรย์ ถั่ว ผลไม้สุก",
+    "finish": "กลาง",
+    "overall": "กลิ่น: ผลไม้และถั่วอ่อน คล้ายไรย์ รส: นุ่ม ไรย์ ถั่ว ผลไม้สุก ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่าวอดก้าธัญพืชทั่วไป"
+   },
+   "bartender_use": {
+    "role": "วอดก้าพรีเมียมสำหรับมาร์ตินี่",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Vesper"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่ควรใช้เป็น well เพราะราคาสูง",
+    "thai_bar_note": "เป็นวอดก้าสวิสที่เล่าเรื่องข้าวสาลีออร์แกนิกและหม้อทองแดงได้ ใช้เป็นขวดพรีเมียมให้ลูกค้าที่อยากลองอะไรใหม่"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://xellent.com/en/",
+     "publisher": "Xellent",
+     "supports": "ข้าวสาลีออร์แกนิก หม้อกลั่นทองแดง และ tasting note (ผลไม้ ถั่ว ไรย์)"
+    },
+    {
+     "url": "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg",
+     "publisher": "Xellent",
+     "supports": "ภาพ packshot ขวด Xellent"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "verified",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "verified",
+    "distillation": "verified",
+    "filtration": "partial",
+    "water": "partial",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ลูเซิร์น สวิตเซอร์แลนด์",
+    "why": "เป็นวอดก้าที่ผลิตในเขตลูเซิร์นจากข้าวสาลีออร์แกนิกของท้องถิ่น และกลั่นในหม้อทองแดงแบบ small batch",
+    "sources": [
+     "https://xellent.com/en/",
+     "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ผลไม้",
+    "aroma_mid": "ถั่วอ่อน",
+    "aroma_late": "ไรย์",
+    "texture_body": "กลางถึงเนียน",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://xellent.com/en/",
+     "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Belvedere Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Absolut Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Kauffman Soft Private Collection Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "เนื้อเนียนและกลิ่นถั่วเข้ากับเวอร์มุธ",
+     "beginner_mistake": "คนแรงจนฟองอากาศ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vesper",
+     "ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "ออร์แกนิกสวิส",
+     "meaning": "วัตถุดิบที่ผ่านมาตรฐานออร์แกนิกของสวิตเซอร์แลนด์ ซึ่งเข้มงวดเรื่องสารเคมีทางการเกษตร",
+     "source": "https://xellent.com/en/"
+    },
+    {
+     "term": "กรอง: กรองก่อนบรรจุ",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://xellent.com/en/"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เซลเลนต์ครับ 40% ข้าวสาลีออร์แกนิกจากลูเซิร์น กลั่นในหม้อทองแดง กลิ่นผลไม้กับถั่วอ่อน เนื้อนุ่มครับ",
+    "phonetic": "Xellent: KSELL-ent",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "ข้าวสาลีออร์แกนิกสวิสและหม้อกลั่นทองแดง",
+    "note": "อ่านฉลาก: ระบุ swiss organic wheat และ 40%, เกณฑ์แยกของดีกับของธรรมดา: กลิ่นถั่วและไรย์จากข้าวสาลีจริง ตรงข้ามกับกลิ่นแต่ง ใช้ในบาร์: ขวดพรีเมียม"
+   },
+   "images": {
+    "bottle_image_url": "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg",
+    "source_page": "https://xellent.com/en/",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "xellent Xellent Swiss Vodka 40% เซลเลนต์",
+   "base_detail": "ข้าวสาลีออร์แกนิกจากไร่รอบทะเลสาบลูเซิร์น",
+   "distillation_detail": "กลั่นในหม้อกลั่นทองแดงแบบ small batch (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
+   "filtration": "กรองก่อนบรรจุ",
+   "water_source": "แหล่งน้ำในสวิตเซอร์แลนด์",
+   "made_in": "เขตลูเซิร์น สวิตเซอร์แลนด์",
+   "abv_variants": "40% vol. (70 cl)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Belvedere Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Xellent Vodka",
+     "abv": "40%",
+     "production_difference": "ข้าวสาลีออร์แกนิก หม้อทองแดง",
+     "taste_difference": "นุ่ม กลิ่นถั่ว",
+     "when_to_use": "ดื่มเดี่ยวและมาร์ตินี่",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Xellent Vodka 40%",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: XELLENT, swiss organic wheat vodka, 40% vol., 70 cl",
+   "name": "Xellent Swiss Vodka"
+  },
+  {
+   "id": "vox",
+   "name_th": "ว็อกซ์",
+   "name_en": "Vox Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "เนเธอร์แลนด์",
+   "region": "เนเธอร์แลนด์",
+   "base_material": "ข้าวสาลี",
+   "distillation": "กลั่นต่อเนื่องหลายรอบ",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าดัตช์ที่ขวดมีลวดลายนูนและให้กลิ่นสะอาดปลายแห้ง เหมาะกับมาร์ตินี่แบบไม่หวาน",
+   "production": {
+    "method": "หมักข้าวสาลี กลั่นต่อเนื่องหลายรอบ กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "การกลั่นต่อเนื่องหลายรอบและการกรองละเอียด",
+    "detail": "วัตถุดิบ: ข้าวสาลี (ผู้ผลิตไม่ระบุแหล่งปลูกชัด) การกลั่น: กลั่นต่อเนื่องหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองละเอียด แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: เนเธอร์แลนด์ ดีกรี: 40% vol. (70 cl)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชสะอาดและพริกไทยขาว",
+    "palate": "แห้ง สะอาด ปลายพริกไทย",
+    "finish": "กลาง",
+    "overall": "กลิ่น: ธัญพืชสะอาดและพริกไทยขาว รส: แห้ง สะอาด ปลายพริกไทย ปลาย: กลาง เนื้อและปาก: เนื้อกลาง ปลายแห้ง"
+   },
+   "bartender_use": {
+    "role": "วอดก้าสำหรับมาร์ตินี่และไฮบอล",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Vodka Tonic"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับมิกเซอร์หวาน",
+    "thai_bar_note": "เป็นวอดก้าดัตช์ที่ขวดสวยและปลายแห้ง ใช้เป็นขวดทางเลือกให้ลูกค้าที่ชอบมาร์ตินี่คม ๆ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html",
+     "publisher": "Getraenke Handel",
+     "supports": "40% vol. ประเทศเนเธอร์แลนด์ และภาพ packshot"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "เนเธอร์แลนด์",
+    "why": "เป็นวอดก้าดัตช์ที่ทำตลาดในยุโรปด้วยขวดดีไซน์เฉพาะและรสสะอาดแบบมาร์ตินี่",
+    "sources": [
+     "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชสะอาด",
+    "aroma_mid": "พริกไทยขาว",
+    "aroma_late": "แอลกอฮอล์อ่อน",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Ketel One Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่องผสมหม้อกลั่นทองแดง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Bols Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ข้าวสาลี; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 37.5% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Absolut Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ปลายแห้งทำให้มาร์ตินี่คม",
+     "beginner_mistake": "แช่เย็นไม่พอ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "ดีกรี 40% vol.",
+     "meaning": "ดีกรีมาตรฐานของวอดก้าส่งออก ใช้เทียบกับรุ่น 37.5% ที่เบากว่า",
+     "source": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
+    },
+    {
+     "term": "กรอง: กรองละเอียด",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ว็อกซ์ครับ 40% จากเนเธอร์แลนด์ ข้าวสาลี กลิ่นสะอาด ปลายแห้ง เหมาะมาร์ตินี่ครับ",
+    "phonetic": "Vox: VOKS",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "วอดก้าดัตช์ กลิ่นสะอาด ปลายแห้ง",
+    "note": "อ่านฉลาก: ระบุ 40% vol. และเนเธอร์แลนด์, เกณฑ์แยกของดีกับของธรรมดา: ปลายแห้งสะอาด ตรงข้ามกับปลายหวาน ใช้ในบาร์: มาร์ตินี่และไฮบอล"
+   },
+   "images": {
+    "bottle_image_url": "https://www.getraenke-handel.com/images/product_images/original_images/Vox-Vodka-070-Liter.jpg",
+    "source_page": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "vox Vox Vodka 40% ว็อกซ์",
+   "base_detail": "ข้าวสาลี (ผู้ผลิตไม่ระบุแหล่งปลูกชัด)",
+   "distillation_detail": "กลั่นต่อเนื่องหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "filtration": "กรองละเอียด",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "เนเธอร์แลนด์",
+   "abv_variants": "40% vol. (70 cl)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Ketel One Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่องผสมหม้อกลั่นทองแดง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%. เทียบกับ Bols Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ข้าวสาลี; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 37.5% กับ 40%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Vox Vodka",
+     "abv": "40%",
+     "production_difference": "ข้าวสาลี กลั่นต่อเนื่อง",
+     "taste_difference": "แห้ง สะอาด",
+     "when_to_use": "มาร์ตินี่",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Vox Vodka 40% ขวด 0.7 ลิตร",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: 40% vol., ประเทศเนเธอร์แลนด์, 70 cl",
+   "name": "Vox Vodka"
+  },
+  {
+   "id": "deep-eddy",
+   "name_th": "ดีพ เอ็ดดี้",
+   "name_en": "Deep Eddy Straight Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหรัฐอเมริกา",
+   "region": "Austin, Texas",
+   "base_material": "ข้าวโพด",
+   "distillation": "กลั่นสิบครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าเท็กซัสที่กลั่นสิบครั้งจนเกือบเป็นกลาง ให้เนื้อเนียนและปลายสะอาด เหมาะกับค็อกเทลที่ต้องการฐานกลาง ๆ",
+   "production": {
+    "method": "หมักข้าวโพด กลั่นสิบครั้ง กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่องกลั่นสิบรอบ",
+    "ageing": "ไม่มี",
+    "defining_step": "การกลั่นสิบครั้ง",
+    "detail": "วัตถุดิบ: ข้าวโพดจากที่ราบเท็กซัส (ผู้ผลิตไม่ระบุแหล่งชัด) การกลั่น: กลั่นสิบครั้ง (distilled 10 times) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ออสติน เท็กซัส ดีกรี: 40% ALC/VOL (80 proof)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ข้าวโพดหวานอ่อน",
+    "palate": "เนียน หวานอ่อน ปลายสะอาด",
+    "finish": "สั้น",
+    "overall": "กลิ่น: ข้าวโพดหวานอ่อน รส: เนียน หวานอ่อน ปลายสะอาด ปลาย: สั้น เนื้อและปาก: เนื้อเนียนเพราะกลั่นหลายครั้ง"
+   },
+   "bartender_use": {
+    "role": "well vodka ของบาร์ที่ต้องการความเนียน",
+    "classic_drinks": [
+     "Moscow Mule",
+     "Vodka Tonic",
+     "Cosmopolitan"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
+    "thai_bar_note": "เป็นวอดก้าข้าวโพดที่เนียนและราคาไม่สูง ใช้เป็น well ได้ และมีรุ่นปรุงกลิ่นหลายรสที่ลูกค้าชอบ"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka",
+     "publisher": "Whisky and Whiskey",
+     "supports": "ภาพ packshot และข้อมูลสินค้า Deep Eddy Straight Vodka"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "verified",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ออสติน เท็กซัส",
+    "why": "เป็นวอดก้าจากออสตินที่ทำตลาดด้วยการกลั่นสิบครั้งและรุ่นปรุงกลิ่นผลไม้หลายรส",
+    "sources": [
+     "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ข้าวโพดหวาน",
+    "aroma_mid": "วานิลลาจาง",
+    "aroma_late": "แอลกอฮอล์อ่อน",
+    "texture_body": "กลางถึงเนียน",
+    "sweetness": "ต่ำถึงกลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้น",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Tito's Handmade Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Prairie Organic Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "New Amsterdam Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพด; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "why": "ความหวานอ่อนเข้ากับขิง",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Cosmopolitan",
+     "ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "40 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "กลั่นสิบครั้ง (distilled 10 times)",
+     "meaning": "จำนวนรอบกลั่นที่ฉลากระบุ มากเป็นจุดขายด้านความเนียน",
+     "source": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
+    },
+    {
+     "term": "กรอง: กรองหลายขั้น",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ดีพ เอ็ดดี้ครับ 40% ข้าวโพด กลั่นสิบครั้ง กลิ่นสะอาด หวานอ่อน เนื้อเนียนครับ",
+    "phonetic": "Deep Eddy: deep ED-ee",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "ข้าวโพดเท็กซัสกลั่นสิบครั้ง",
+    "note": "อ่านฉลาก: ระบุ Distilled 10 Times และ 80 PROOF, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: well ที่เนียน"
+   },
+   "images": {
+    "bottle_image_url": "https://whiskyandwhiskey.com/cdn/shop/files/deep-eddy-texas-straight-vodka_9451af86-9962-433c-8a0f-4bd51bd2d3b0.jpg?v=1761637644&width=1000",
+    "source_page": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "deep eddy Deep Eddy Straight Vodka 40% ดีพ เอ็ดดี้",
+   "base_detail": "ข้าวโพดจากที่ราบเท็กซัส (ผู้ผลิตไม่ระบุแหล่งชัด)",
+   "distillation_detail": "กลั่นสิบครั้ง (distilled 10 times) ตามที่ฉลากระบุ",
+   "filtration": "กรองหลายขั้น",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "ออสติน เท็กซัส",
+   "abv_variants": "40% ALC/VOL (80 proof)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพด; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Deep Eddy Straight",
+     "abv": "40%",
+     "production_difference": "ข้าวโพด กลั่นสิบครั้ง",
+     "taste_difference": "เนียน หวานอ่อน",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "ไลน์นี้มีรุ่น Straight และรุ่นปรุงกลิ่นหลายรส ขวดนี้คือ Straight 40%",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: DEEP EDDY VODKA, Distilled 10 Times, 40% ALC/VOL (80 PROOF), AUSTIN TEXAS",
+   "name": "Deep Eddy Straight Vodka"
+  },
+  {
+   "id": "western-son",
+   "name_th": "เวสเทิร์น ซัน",
+   "name_en": "Western Son Texas Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหรัฐอเมริกา",
+   "region": "Pilot Point, Texas",
+   "base_material": "ข้าวโพด",
+   "distillation": "กลั่นสิบครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าเท็กซัสจากข้าวโพดกลั่นสิบครั้ง ให้ความหวานอ่อนและเนื้อเนียน ราคาเข้าถึงและเป็นที่นิยมในบาร์เท็กซัส",
+   "production": {
+    "method": "หมักข้าวโพด กลั่นสิบครั้ง กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่องกลั่นสิบรอบ",
+    "ageing": "ไม่มี",
+    "defining_step": "ข้าวโพดเท็กซัสและการกลั่นสิบครั้ง",
+    "detail": "วัตถุดิบ: ข้าวโพดจากเท็กซัส การกลั่น: กลั่นสิบครั้ง (10X distilled) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ไพล็อตพอยต์ เท็กซัส ดีกรี: 40% ALC/VOL (80 proof)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ข้าวโพดหวานอ่อนและวานิลลา",
+    "palate": "เนียน หวานอ่อน ปลายขนมปัง",
+    "finish": "สั้นถึงกลาง",
+    "overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายขนมปัง ปลาย: สั้นถึงกลาง เนื้อและปาก: เนื้อเนียน หวานอ่อนจากข้าวโพด"
+   },
+   "bartender_use": {
+    "role": "well vodka ราคาดีที่เนียน",
+    "classic_drinks": [
+     "Moscow Mule",
+     "Vodka Tonic",
+     "Screwdriver"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้ง",
+    "thai_bar_note": "ราคาดีและเนียน ใช้เป็น well ได้ มีรุ่นปรุงกลิ่นหลายรสสำหรับเมนู fruity"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175",
+     "publisher": "Total Wine",
+     "supports": "ภาพ packshot และข้อมูลสินค้า Western Son Vodka"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "verified",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "2011",
+    "place": "ไพล็อตพอยต์ เท็กซัส",
+    "why": "ก่อตั้งปี 2011 ที่ไพล็อตพอยต์ เท็กซัส กลั่นจากข้าวโพดและทำตลาดด้วยการกลั่นสิบครั้ง",
+    "sources": [
+     "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ข้าวโพดหวาน",
+    "aroma_mid": "วานิลลา",
+    "aroma_late": "แอลกอฮอล์อ่อน",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำถึงกลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้นถึงกลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Tito's Handmade Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Prairie Organic Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Screwdriver",
+     "ratio": "วอดก้า 45 มล. น้ำส้ม 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "ความหวานอ่อนเข้ากับน้ำส้ม",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "EST 2011",
+     "meaning": "ปีที่โรงกลั่นเริ่มดำเนินการ ไม่ใช่ปีที่ข้าวโพดถูกปลูก",
+     "source": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
+    },
+    {
+     "term": "กรอง: กรองหลายขั้น",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เวสเทิร์น ซันครับ 40% ข้าวโพดเท็กซัส กลั่นสิบครั้ง หวานอ่อน เนียนครับ",
+    "phonetic": "Western Son: WES-tern SUN",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "ข้าวโพดเท็กซัสกลั่นสิบครั้ง ราคาเข้าถึง",
+    "note": "อ่านฉลาก: ระบุ 40% ALC/VOL และ EST 2011, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: well ที่เนียน"
+   },
+   "images": {
+    "bottle_image_url": "https://www.totalwine.com/dynamic/x1000,sq/images/127204175/127204175-1-fr.png",
+    "source_page": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "western son Western Son Texas Vodka 40% เวสเทิร์น ซัน",
+   "base_detail": "ข้าวโพดจากเท็กซัส",
+   "distillation_detail": "กลั่นสิบครั้ง (10X distilled) ตามที่ฉลากระบุ",
+   "filtration": "กรองหลายขั้น",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "ไพล็อตพอยต์ เท็กซัส",
+   "abv_variants": "40% ALC/VOL (80 proof)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Western Son Original",
+     "abv": "40%",
+     "production_difference": "ข้าวโพด กลั่นสิบครั้ง",
+     "taste_difference": "เนียน หวานอ่อน",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "ไลน์นี้มีรุ่น Original และรุ่นปรุงกลิ่นหลายรส ขวดนี้คือ Original 40%",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: WESTERN SON TEXAS VODKA ORIGINAL, 40% ALC/VOL (80 PROOF), DISTILLERY EST 2011",
+   "name": "Western Son Texas Vodka"
+  },
+  {
+   "id": "rain-organics",
+   "name_th": "เรน ออร์แกนิก",
+   "name_en": "Rain Organics Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหรัฐอเมริกา",
+   "region": "สหรัฐอเมริกา",
+   "base_material": "ข้าวโพดออร์แกนิก",
+   "distillation": "กลั่นเจ็ดครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าออร์แกนิกจากข้าวโพดที่กลั่นเจ็ดครั้งและไม่ใช้กลูเตน ให้ความหวานอ่อนและเนื้อเนียน",
+   "production": {
+    "method": "หมักข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่องกลั่นเจ็ดรอบ",
+    "ageing": "ไม่มี",
+    "defining_step": "ข้าวโพดออร์แกนิกและการกลั่นเจ็ดครั้ง",
+    "detail": "วัตถุดิบ: ข้าวโพดออร์แกนิก (ผู้ผลิตไม่ระบุแหล่งปลูกชัด) การกลั่น: กลั่นเจ็ดครั้ง (distilled seven times) ตามข้อมูลผู้นำเข้า การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: สหรัฐอเมริกา ดีกรี: 40% (750 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ข้าวโพดหวานอ่อนและวานิลลา",
+    "palate": "เนียน หวานอ่อน ปลายสะอาด",
+    "finish": "สั้นถึงกลาง",
+    "overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายสะอาด ปลาย: สั้นถึงกลาง เนื้อและปาก: เนื้อเนียนจากข้าวโพด"
+   },
+   "bartender_use": {
+    "role": "วอดก้าออร์แกนิกสำหรับค็อกเทลทั่วไป",
+    "classic_drinks": [
+     "Moscow Mule",
+     "Vodka Tonic",
+     "Cosmopolitan"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้ง",
+    "thai_bar_note": "จุดขายคือออร์แกนิก ไม่มีกลูเตน และ Non-GMO ใช้กับลูกค้าที่ถามหาวอดก้าข้าวโพดออร์แกนิกได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
+     "publisher": "Nationwide Liquor",
+     "supports": "ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง gluten free non-GMO"
+    },
+    {
+     "url": "https://www.liquorstore-online.com/product_images/p_222588.webp",
+     "publisher": "Liquor Store Online",
+     "supports": "ภาพ packshot Rain Vodka Organic"
+    }
+   ],
+   "confidence": {
+    "abv": "partial",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "verified",
+    "distillation": "verified",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "สหรัฐอเมริกา",
+    "why": "เป็นวอดก้าออร์แกนิกที่ทำจากข้าวโพดและกลั่นเจ็ดครั้งเพื่อให้สะอาดพอสำหรับการดื่มเดี่ยว",
+    "sources": [
+     "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
+     "https://www.liquorstore-online.com/product_images/p_222588.webp"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ข้าวโพดหวาน",
+    "aroma_mid": "วานิลลา",
+    "aroma_late": "แอลกอฮอล์อ่อน",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำถึงกลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้นถึงกลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
+     "https://www.liquorstore-online.com/product_images/p_222588.webp"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Prairie Organic Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Crop Harvest Earth Organic Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืชออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่องแบบอาร์ทิซาน กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Tito's Handmade Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "why": "ความหวานอ่อนเข้ากับขิง",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Cosmopolitan",
+     "ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "40 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "Non-GMO",
+     "meaning": "วัตถุดิบที่ไม่ผ่านการดัดแปลงพันธุกรรม ระบุคู่กับ certified organic บนฉลาก",
+     "source": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml"
+    },
+    {
+     "term": "กรอง: กรองหลายขั้น",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เรน ออร์แกนิกครับ 40% ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง ไม่มีกลูเตน หวานอ่อน เนียนครับ",
+    "phonetic": "Rain Organics: rayn or-GAN-iks",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "ข้าวโพดออร์แกนิกกลั่นเจ็ดครั้ง",
+    "note": "อ่านฉลาก: ระบุ Certified Organic และ gluten free, 40% เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: ขวดออร์แกนิก"
+   },
+   "images": {
+    "bottle_image_url": "https://www.liquorstore-online.com/product_images/p_222588.webp",
+    "source_page": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "rain organics Rain Organics Vodka 40% เรน ออร์แกนิก",
+   "base_detail": "ข้าวโพดออร์แกนิก (ผู้ผลิตไม่ระบุแหล่งปลูกชัด)",
+   "distillation_detail": "กลั่นเจ็ดครั้ง (distilled seven times) ตามข้อมูลผู้นำเข้า",
+   "filtration": "กรองหลายขั้น",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "สหรัฐอเมริกา",
+   "abv_variants": "40% (750 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Crop Harvest Earth Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืชออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่องแบบอาร์ทิซาน กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Rain Organics Vodka",
+     "abv": "40%",
+     "production_difference": "ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง",
+     "taste_difference": "เนียน หวานอ่อน",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Rain Organics Vodka 40% (750 ml)",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: Certified Organic, distilled seven times, gluten free, non-GMO",
+   "name": "Rain Organics Vodka"
+  },
+  {
+   "id": "biala-dama",
+   "name_th": "เบียวา ดามา",
+   "name_en": "Biała Dama Luxury Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "โปแลนด์",
+   "region": "โปแลนด์",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "distillation": "กลั่นหลายครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าโปแลนด์รุ่นพรีเมียมที่ขวดและฉลากอ้างถึงสตรีในชุดขาวตามชื่อแบรนด์ ให้กลิ่นสะอาดและเนื้อนุ่ม",
+   "production": {
+    "method": "หมักธัญพืช กลั่นหลายรอบ กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "การกรองละเอียดและบรรจุภัณฑ์แบบพรีเมียม",
+    "detail": "วัตถุดิบ: ธัญพืชโปแลนด์ (ผู้ผลิตไม่ระบุชนิด) การกลั่น: กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองละเอียด แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: โปแลนด์ ดีกรี: 40% (70 cl)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชอ่อนและขนมปัง",
+    "palate": "นุ่ม สะอาด ปลายหวานเบา",
+    "finish": "กลาง",
+    "overall": "กลิ่น: ธัญพืชอ่อนและขนมปัง รส: นุ่ม สะอาด ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อนุ่มกว่าวอดก้าโปแลนด์ราคาประหยัด"
+   },
+   "bartender_use": {
+    "role": "วอดก้าโปแลนด์ระดับกลางสำหรับดื่มเดี่ยว",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Vodka Tonic"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการกลิ่นธัญพืชเข้ม",
+    "thai_bar_note": "เป็นขวดโปแลนด์ที่หน้าตาดี ใช้เป็นของขวัญหรือขวดกลาง ๆ ในบาร์ได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://whisky.auction/auctions/lot/121199/biala-dama-luxury-vodka",
+     "publisher": "Whisky Auction",
+     "supports": "Biała Dama Luxury Vodka 70 cl / 40% และภาพขวด"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โปแลนด์",
+    "why": "เป็นวอดก้าโปแลนด์ที่ทำตลาดในชื่อ Luxury Vodka และใช้ชื่อ Biała Dama ซึ่งแปลว่าสตรีในชุดขาว",
+    "sources": [
+     "https://whisky.auction/auctions/lot/121199/biala-dama-luxury-vodka"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชอ่อน",
+    "aroma_mid": "ขนมปัง",
+    "aroma_late": "พริกไทยขาว",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://whisky.auction/auctions/lot/121199/biala-dama-luxury-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Wyborowa Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หม้อกลั่น กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Soplica Szlachetna Wódka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไรย์และข้าวสาลี กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้งในหอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Sobieski Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "เนื้อนุ่มรองรับเวอร์มุธ",
+     "beginner_mistake": "แช่เย็นไม่พอ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "Biała Dama",
+     "meaning": "ภาษาโปแลนด์แปลว่า สตรีในชุดขาว ใช้เป็นชื่อแบรนด์ ไม่ใช่คำเรียกประเภทวอดก้า",
+     "source": "https://whisky.auction/auctions/lot/121199/biala-dama-luxury-vodka"
+    },
+    {
+     "term": "กรอง: กรองละเอียด",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://whisky.auction/auctions/lot/121199/biala-dama-luxury-vodka"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "เบียวา ดามาครับ 40% วอดก้าโปแลนด์ กลิ่นสะอาด เนื้อนุ่มครับ",
+    "phonetic": "Biala Dama: BYA-wa DA-ma",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "วอดก้าโปแลนด์รุ่นพรีเมียม ฉลากและขวดคลาสสิก",
+    "note": "อ่านฉลาก: ระบุ 70 cl และ 40%, เกณฑ์แยกของดีกับของธรรมดา: ปลายสะอาดนุ่ม ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: ขวดกลางสำหรับดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": "https://media.whisky.auction/900/119582_0.jpg?id=260259",
+    "source_page": "https://whisky.auction/auctions/lot/121199/biala-dama-luxury-vodka",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "biala dama Biała Dama Luxury Vodka 40% เบียวา ดามา",
+   "base_detail": "ธัญพืชโปแลนด์ (ผู้ผลิตไม่ระบุชนิด)",
+   "distillation_detail": "กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "filtration": "กรองละเอียด",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "โปแลนด์",
+   "abv_variants": "40% (70 cl)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Wyborowa Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หม้อกลั่น กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Soplica Szlachetna Wódka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์และข้าวสาลี กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้งในหอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Sobieski Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Biała Dama Luxury",
+     "abv": "40%",
+     "production_difference": "รุ่นพรีเมียม กลั่นหลายรอบ",
+     "taste_difference": "นุ่ม สะอาด",
+     "when_to_use": "ดื่มเดี่ยว",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Biała Dama Luxury Vodka 70 cl 40%",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: Biała Dama, Luxury Vodka, 70 cl, 40%",
+   "name": "Biała Dama Luxury Vodka"
+  },
+  {
+   "id": "absolwent",
+   "name_th": "แอบซอลเวนต์",
+   "name_en": "Absolwent Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "โปแลนด์",
+   "region": "โปแลนด์",
+   "base_material": "ไรย์",
+   "distillation": "กลั่นหลายครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าไรย์โปแลนด์ที่เคยเป็นแบรนด์ขายดีที่สุดในประเทศ อยู่ในกลุ่มราคากลาง ให้ปลายแห้งแบบไรย์",
+   "production": {
+    "method": "หมักไรย์ กลั่นหลายรอบ กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "ไรย์โปแลนด์และการกรอง",
+    "detail": "วัตถุดิบ: ไรย์โปแลนด์ การกลั่น: กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: โปแลนด์ ดีกรี: 40% alc./vol. (80 proof)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ไรย์แห้งและพริกไทย",
+    "palate": "แห้ง สะอาด ปลายขนมปัง",
+    "finish": "กลาง",
+    "overall": "กลิ่น: ไรย์แห้งและพริกไทย รส: แห้ง สะอาด ปลายขนมปัง ปลาย: กลาง เนื้อและปาก: เนื้อกลาง ปลายแห้งแบบไรย์"
+   },
+   "bartender_use": {
+    "role": "well vodka ไรย์ราคากลาง",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Vodka Soda",
+     "Bloody Mary"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับมิกเซอร์หวาน",
+    "thai_bar_note": "เป็นวอดก้าไรย์ที่ราคาไม่สูงและเคยเป็นเบอร์หนึ่งในโปแลนด์ ใช้เล่าเรื่องตลาดวอดก้าโปแลนด์ได้"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.diffordsguide.com/beer-wine-spirits/2656/absolwent-vodka",
+     "publisher": "Difford's Guide",
+     "supports": "40% alc./vol., Product of Poland, เคยเป็นแบรนด์ขายดีที่สุดในโปแลนด์"
+    },
+    {
+     "url": "https://cdn.diffords.com/contrib/bws/2017/10/59db8da800954.jpg",
+     "publisher": "Difford's Guide",
+     "supports": "ภาพ packshot Absolwent"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โปแลนด์",
+    "why": "เป็นวอดก้าไรย์โปแลนด์ที่เคยขึ้นเป็นแบรนด์ขายดีที่สุดในประเทศในกลุ่มราคากลาง และชื่อ Absolwent แปลว่าผู้สำเร็จการศึกษา",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2656/absolwent-vodka",
+     "https://cdn.diffords.com/contrib/bws/2017/10/59db8da800954.jpg"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ไรย์แห้ง",
+    "aroma_mid": "พริกไทย",
+    "aroma_late": "ขนมปัง",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.diffordsguide.com/beer-wine-spirits/2656/absolwent-vodka",
+     "https://cdn.diffords.com/contrib/bws/2017/10/59db8da800954.jpg"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Wyborowa Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ไรย์; การกลั่น: หม้อกลั่น กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Sobieski Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Krupnik Wódka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไรย์ กับ ไรย์; การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ไรย์ให้ปลายแห้งที่ตัดกับเวอร์มุธ",
+     "beginner_mistake": "คนนานจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Bloody Mary",
+     "ratio": "วอดก้า 45 มล. น้ำมะเขือเทศ 90 มล. เลมอน 15 มล.",
+     "method": "Roll",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "Absolwent",
+     "meaning": "ภาษาโปแลนด์แปลว่า ผู้สำเร็จการศึกษา ใช้เป็นชื่อแบรนด์",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/2656/absolwent-vodka"
+    },
+    {
+     "term": "กรอง: กรองก่อนบรรจุ",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.diffordsguide.com/beer-wine-spirits/2656/absolwent-vodka"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 2,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "แอบซอลเวนต์ครับ 40% ไรย์โปแลนด์ กลิ่นแห้ง พริกไทย ปลายขนมปัง เหมาะมาร์ตินี่ครับ",
+    "phonetic": "Absolwent: ab-SOL-vent",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "ไรย์โปแลนด์ในราคากลาง",
+    "note": "อ่านฉลาก: ระบุ Product of Poland และ 40%, เกณฑ์แยกของดีกับของธรรมดา: ปลายแห้งแบบไรย์ ตรงข้ามกับปลายหวาน ใช้ในบาร์: well ไรย์"
+   },
+   "images": {
+    "bottle_image_url": "https://cdn.diffords.com/contrib/bws/2017/10/59db8da800954.jpg",
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2656/absolwent-vodka",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "absolwent Absolwent Vodka 40% แอบซอลเวนต์",
+   "base_detail": "ไรย์โปแลนด์",
+   "distillation_detail": "กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "filtration": "กรองก่อนบรรจุ",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "โปแลนด์",
+   "abv_variants": "40% alc./vol. (80 proof)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Wyborowa Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ไรย์; การกลั่น: หม้อกลั่น กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Sobieski Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Krupnik Wódka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์ กับ ไรย์; การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Absolwent Vodka",
+     "abv": "40%",
+     "production_difference": "ไรย์ กลั่นหลายรอบ",
+     "taste_difference": "แห้ง พริกไทย",
+     "when_to_use": "ผสมและดื่มเดี่ยว",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Absolwent Vodka 40% (80 proof)",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: Absolwent, 40% alc./vol., 80 proof, Product of Poland",
+   "name": "Absolwent Vodka"
+  },
+  {
+   "id": "romanoff",
+   "name_th": "โรมาออฟ",
+   "name_en": "Romanoff Vodka",
+   "abv": "37.5%",
+   "abv_note": "",
+   "country": "โปแลนด์",
+   "region": "โปแลนด์",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "distillation": "กลั่นหลายครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าโปแลนด์ราคาประหยัดที่จุดขายคือการกรองเฉพาะตัว ดีกรี 37.5% จึงเบาและผสมง่าย",
+   "production": {
+    "method": "หมักธัญพืช กลั่นหลายรอบ กรองตามวิธีเฉพาะของแบรนด์",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "การกรองเฉพาะตัวของแบรนด์",
+    "detail": "วัตถุดิบ: ธัญพืช (ผู้ผลิตไม่ระบุชนิด) การกลั่น: กลั่นหลายรอบและกรองด้วยวิธีเฉพาะของแบรนด์ (ผู้ผลิตไม่เปิดเผยรายละเอียด) การกรอง: กรองตามวิธีเฉพาะของแบรนด์ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: โปแลนด์ ดีกรี: 37.5% (700 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชอ่อนและแอลกอฮอล์เบา",
+    "palate": "บาง นุ่ม ปลายสะอาด",
+    "finish": "สั้น",
+    "overall": "กลิ่น: ธัญพืชอ่อนและแอลกอฮอล์เบา รส: บาง นุ่ม ปลายสะอาด ปลาย: สั้น เนื้อและปาก: เนื้อบาง เบา เหมาะกับมิกเซอร์"
+   },
+   "bartender_use": {
+    "role": "well vodka ราคาประหยัดสำหรับไฮบอล",
+    "classic_drinks": [
+     "Vodka Tonic",
+     "Moscow Mule",
+     "Screwdriver"
+    ],
+    "mixing_or_sipping": "ผสมเป็นหลัก",
+    "avoid": "ไม่ควรใช้เดี่ยวในมาร์ตินี่เพราะเนื้อบาง",
+    "thai_bar_note": "ราคาถูกและเบา ใช้เป็น well สำหรับเมนูมิกเซอร์ และเป็นตัวอย่างวอดก้า 37.5% ที่ต้องชดเชยด้วยการแช่เย็นจัด"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://staustellbrewerywholesale.co.uk/spirits-and-liqueurs/vodka/romanoff-vodka-1-700ml-glass-bottle/",
+     "publisher": "St Austell Brewery Wholesale",
+     "supports": "37.5% ABV, ประเทศโปแลนด์, การกรองเฉพาะตัว"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "โปแลนด์",
+    "why": "เป็นวอดก้าโปแลนด์ราคาประหยัดที่ทำตลาดด้วยการกรองเฉพาะตัวและดีกรี 37.5%",
+    "sources": [
+     "https://staustellbrewerywholesale.co.uk/spirits-and-liqueurs/vodka/romanoff-vodka-1-700ml-glass-bottle/"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชอ่อน",
+    "aroma_mid": "แอลกอฮอล์เบา",
+    "aroma_late": "ไม่มีกลิ่นเด่น",
+    "texture_body": "บาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้น",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://staustellbrewerywholesale.co.uk/spirits-and-liqueurs/vodka/romanoff-vodka-1-700ml-glass-bottle/"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Smirnoff Red No. 21",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Eristoff Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Gorbatschow Wodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 50 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "ดีกรีต่ำจึงใช้ 50 มล. ได้",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Screwdriver",
+     "ratio": "วอดก้า 50 มล. น้ำส้ม 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล. เพราะดีกรี 37.5%",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "ดีกรี 37.5%",
+     "meaning": "ดีกรีขั้นต่ำตามกฎ EU ต่ำกว่า 40% จึงเบากว่าในค็อกเทล",
+     "source": "https://staustellbrewerywholesale.co.uk/spirits-and-liqueurs/vodka/romanoff-vodka-1-700ml-glass-bottle/"
+    },
+    {
+     "term": "กรอง: กรองตามวิธีเฉพาะของแบรนด์",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://staustellbrewerywholesale.co.uk/spirits-and-liqueurs/vodka/romanoff-vodka-1-700ml-glass-bottle/"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โรมาออฟครับ 37.5% จากโปแลนด์ กรองเฉพาะตัว กลิ่นเบา ๆ ใช้ผสมสบายครับ",
+    "phonetic": "Romanoff: ro-MA-noff",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "วอดก้าโปแลนด์ราคาประหยัดพร้อมการกรองเฉพาะตัว",
+    "note": "อ่านฉลาก: ระบุ 37.5% ABV และ Product of Poland, เกณฑ์แยกของดีกับของธรรมดา: กลิ่นสะอาดแม้ดีกรีต่ำ ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: well ไฮบอล"
+   },
+   "images": {
+    "bottle_image_url": "https://staustellbrewerywholesale.co.uk/7107820-p.jpg",
+    "source_page": "https://staustellbrewerywholesale.co.uk/spirits-and-liqueurs/vodka/romanoff-vodka-1-700ml-glass-bottle/",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "romanoff Romanoff Vodka 37.5% โรมาออฟ",
+   "base_detail": "ธัญพืช (ผู้ผลิตไม่ระบุชนิด)",
+   "distillation_detail": "กลั่นหลายรอบและกรองด้วยวิธีเฉพาะของแบรนด์ (ผู้ผลิตไม่เปิดเผยรายละเอียด)",
+   "filtration": "กรองตามวิธีเฉพาะของแบรนด์",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "โปแลนด์",
+   "abv_variants": "37.5% (700 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Smirnoff Red No. 21: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%. เทียบกับ Eristoff Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%. เทียบกับ Gorbatschow Wodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%.",
+   "all_expressions": [
+    {
+     "name": "Romanoff Vodka",
+     "abv": "37.5%",
+     "production_difference": "กรองเฉพาะตัว",
+     "taste_difference": "เบา นุ่ม",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Romanoff Vodka 37.5% ขวด 700 ml",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: Romanoff, 37.5% ABV, 700 ml, Product of Poland",
+   "name": "Romanoff Vodka"
+  }
+ ],
+ "th": {}
+}
