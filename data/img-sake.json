@@ -29,5 +29,12 @@
   "w": 0,
   "h": 0
  },
- "_note": "Plain packshots only; source is the page the image came from. Otokoyama Kimoto left empty: no clean packshot of that expression found."
+ "_note": "Plain packshots only; source is the page the image came from. Otokoyama Kimoto left empty: no clean packshot of that expression found.",
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file.",
+ "otokoyama-kimoto": {
+  "url": "https://ozawa.ca/wp-content/uploads/2019/08/3885-4.jpg",
+  "source": "https://ozawa.ca/product/otokoyama-mans-mountain-kimoto-junmai-720ml/",
+  "w": 1000,
+  "h": 1000
+ }
 }
