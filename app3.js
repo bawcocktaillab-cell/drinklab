@@ -680,6 +680,19 @@ async function boot() {
         if (b) b.images = Object.assign({}, b.images || {}, { bottle_image_url: url, source: v.source || '', image_kind: v.kind || '' });
       });
     } catch (e) { }
+    /* Rum records load from data/groups/*.json chunks that can arrive before the manifests,
+       so fill any record that still has no image from IMGX. Only fills gaps: a record that
+       already has a bottle image is left exactly as it is. */
+    try {
+      const fill = (b) => {
+        if (!b || !b.id) return;
+        if (b.images && b.images.bottle_image_url) return;
+        if (!IMGX[b.id]) return;
+        b.images = Object.assign({}, b.images || {}, { bottle_image_url: IMGX[b.id] });
+      };
+      (S.en.brands || []).forEach(fill);
+      Object.keys(S.full || {}).forEach(k => fill(S.full[k]));
+    } catch (e) { }
     const qp = parseHash().q.get('lang');
     if (qp === 'en' || qp === 'th') S.lang = qp;
     buildIndex();
@@ -689,7 +702,10 @@ async function boot() {
     applyLang(S.lang);
     /* Rum packshots live in data/img-rum.json but the rum records render before it loads,
        so re-render once on a rum brand page after the manifests are in. */
-    try { if (location.hash.indexOf('#/brand/') === 0) await render(); } catch (e) { }
+    try {
+      const h = location.hash || '';
+      if (h.indexOf('#/brand/') === 0 || h.indexOf('#/rum') === 0 || h === '' || h === '#/') await render();
+    } catch (e) { }
   } catch (err) {
     $('#view').innerHTML = `<div class="empty">โหลดข้อมูลไม่สำเร็จ / Could not load data<br><span style="font-size:12px">${esc(err.message)}</span></div>`;
   }
