@@ -1358,6 +1358,306 @@
     "confidence": "none",
     "note": "ภาพมาจาก manifest data/img-vodka.json"
    }
+  },
+  {
+   "id": "soplica",
+   "name": "Soplica Szlachetna Wódka",
+   "name_th": "ซอปลิกา",
+   "name_en": "Soplica Szlachetna Wódka",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ไรย์และข้าวสาลี",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/soplica/soplica-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "zoladkowa-gorzka",
+   "name": "Żołądkowa Gorzka",
+   "name_th": "โซลาดคอวา กอชกา",
+   "name_en": "Żołądkowa Gorzka",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "flavoured",
+   "style_family": "วอดก้าปรุงกลิ่น",
+   "base_material": "ไรย์และข้าวสาลี ปรุงกลิ่นสมุนไพรและผลไม้",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 3,
+    "spicy": 1,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.thewhiskyexchange.com/p/5219/zoladkowa-gorzka-vodka-half-litre",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "krupnik",
+   "name": "Krupnik Wódka",
+   "name_th": "ครุปนิก",
+   "name_en": "Krupnik Wódka",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ไรย์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 2,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/krupnik/krupnic-wodka-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "rs-platinum",
+   "name": "Russian Standard Platinum",
+   "name_th": "รัสเซียน สแตนดาร์ด แพลตินัม",
+   "name_en": "Russian Standard Platinum",
+   "abv": "40%",
+   "country": "รัสเซีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีฤดูหนาว",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-platinum-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "rs-gold",
+   "name": "Russian Standard Gold",
+   "name_th": "รัสเซียน สแตนดาร์ด โกลด์",
+   "name_en": "Russian Standard Gold",
+   "abv": "40%",
+   "country": "รัสเซีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีฤดูหนาว สารสกัดโสมไซบีเรีย",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 1,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 1,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-gold-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "stoli-gold",
+   "name": "Stoli Gold",
+   "name_th": "สโตลิ โกลด์",
+   "name_en": "Stoli Gold",
+   "abv": "40%",
+   "country": "ลัตเวีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีและไรย์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/stoli/stoli-gold-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "beluga-transatlantic",
+   "name": "Beluga Transatlantic Racing",
+   "name_th": "เบลูกา ทรานส์แอตแลนติก",
+   "name_en": "Beluga Transatlantic Racing",
+   "abv": "40%",
+   "country": "รัสเซีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีและมอลต์ไรย์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/beluga-/beluga-vodka-transatlantic-racing-special-edition/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "st-george",
+   "name": "St. George All Purpose Vodka",
+   "name_th": "เซนต์จอร์จ ออล เพอร์โพส",
+   "name_en": "St. George All Purpose Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/st-george-spirits/st-george-all-purpose-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "square-one",
+   "name": "Square One Vodka",
+   "name_th": "สแควร์ วัน",
+   "name_en": "Square One Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ไรย์ 100%",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 2,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/square-one/square-one-vodka-70cl/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "prairie",
+   "name": "Prairie Organic Vodka",
+   "name_th": "แพรี่ ออร์แกนิก",
+   "name_en": "Prairie Organic Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวโพดออร์แกนิก",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.masterofmalt.com/vodka/prairie/prairie-organic-vodka/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
   }
  ]
 }
