@@ -769,5 +769,12 @@
   "w": 1024,
   "h": 1024
  },
- "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file.",
+ "something-special": {
+  "url": "https://img.thewhiskyexchange.com/1000/blend_som8.jpg",
+  "source": "https://www.thewhiskyexchange.com/p/63604/something-special-de-luxe-whisky-1970s",
+  "w": 900,
+  "h": 1200,
+  "note": "1970s De Luxe decanter bottling; label reads Something Special De Luxe Scotch Whisky. Swap for a current squat bottle if one turns up."
+ }
 }
