@@ -4,7 +4,7 @@
   "category_th": "วอดก้า",
   "language": "th",
   "version": "2.0",
-  "brand_count": 55,
+  "brand_count": 65,
   "style_count": 5,
   "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดมีที่มา วัตถุดิบ วิธีกลั่น tasting เชิงลึก การใช้ในบาร์ และคำพูดกับลูกค้า",
   "no_pricing": "ไม่มีข้อมูลราคา"
@@ -78,7 +78,15 @@
     "beluga-transatlantic",
     "st-george",
     "square-one",
-    "prairie"
+    "prairie",
+    "svedka",
+    "gorbatschow",
+    "danzka",
+    "khortytsa",
+    "magic-moments",
+    "archie-rose",
+    "cape-grim-666",
+    "crop-harvest"
    ],
    "sources": [
     {
@@ -166,7 +174,9 @@
    "drink_consequence": "ใช้แทนวอดก้าธัญพืชในมาร์ตินีได้ แต่กลิ่นนมจะเด่นขึ้นเมื่อเจือจาง",
    "tell_in_the_glass": "นมสด ครีมบาง ๆ ปลายสะอาด",
    "brands_in_file": [
-    "black-cow"
+    "black-cow",
+    "vodka-o",
+    "broken-shed"
    ]
   }
  ],
@@ -281,6 +291,20 @@
    "st-george",
    "square-one",
    "prairie"
+  ],
+  "grain-6": [
+   "svedka",
+   "gorbatschow",
+   "danzka",
+   "khortytsa",
+   "magic-moments",
+   "archie-rose",
+   "cape-grim-666",
+   "crop-harvest"
+  ],
+  "whey-2": [
+   "vodka-o",
+   "broken-shed"
   ]
  }
 }
