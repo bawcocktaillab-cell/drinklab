@@ -4,7 +4,7 @@
   "category_th": "วอดก้า",
   "language": "th",
   "version": "2.0",
-  "brand_count": 35,
+  "brand_count": 45,
   "style_count": 5,
   "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดมีที่มา วัตถุดิบ วิธีกลั่น tasting เชิงลึก การใช้ในบาร์ และคำพูดกับลูกค้า",
   "no_pricing": "ไม่มีข้อมูลราคา"
@@ -61,7 +61,15 @@
     "reyka",
     "stoli-elit",
     "new-amsterdam",
-    "smirnoff-black"
+    "smirnoff-black",
+    "finlandia",
+    "eristoff",
+    "bols",
+    "kauffman",
+    "koskenkorva",
+    "moskovskaya",
+    "nemiroff",
+    "vestal"
    ],
    "sources": [
     {
@@ -85,7 +93,8 @@
     "chase",
     "boyd-blair",
     "chopin",
-    "ultimat"
+    "ultimat",
+    "karlssons-gold"
    ],
    "sources": [
     {
@@ -127,7 +136,8 @@
    "brands_in_file": [
     "zubrowka",
     "ketel-one-citroen",
-    "van-gogh"
+    "van-gogh",
+    "absolut-citron"
    ],
    "sources": [
     {
@@ -233,6 +243,22 @@
    "zubrowka",
    "ketel-one-citroen",
    "van-gogh"
+  ],
+  "grain-4": [
+   "finlandia",
+   "eristoff",
+   "bols",
+   "kauffman",
+   "koskenkorva",
+   "moskovskaya",
+   "nemiroff",
+   "vestal"
+  ],
+  "flavoured-2": [
+   "absolut-citron"
+  ],
+  "potato-2": [
+   "karlssons-gold"
   ]
  }
 }
