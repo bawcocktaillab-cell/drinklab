@@ -4,7 +4,7 @@
   "category_th": "วอดก้า",
   "language": "th",
   "version": "2.0",
-  "brand_count": 75,
+  "brand_count": 80,
   "style_count": 5,
   "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดมีที่มา วัตถุดิบ วิธีกลั่น tasting เชิงลึก การใช้ในบาร์ และคำพูดกับลูกค้า",
   "no_pricing": "ไม่มีข้อมูลราคา"
@@ -96,7 +96,11 @@
     "rain-organics",
     "biala-dama",
     "absolwent",
-    "romanoff"
+    "romanoff",
+    "blue-duck",
+    "boris-jelzin",
+    "seagrams-extra-smooth",
+    "white-mischief"
    ],
    "sources": [
     {
@@ -141,7 +145,8 @@
    "drink_consequence": "ใช้ในค็อกเทลซิตรัสและมาร์ตินี",
    "tell_in_the_glass": "เลมอน ตะไคร้ และพริกไทย",
    "brands_in_file": [
-    "ciroc"
+    "ciroc",
+    "hanson-of-sonoma"
    ],
    "sources": [
     {
@@ -327,6 +332,15 @@
    "biala-dama",
    "absolwent",
    "romanoff"
+  ],
+  "grape-2": [
+   "hanson-of-sonoma"
+  ],
+  "grain-8": [
+   "blue-duck",
+   "boris-jelzin",
+   "seagrams-extra-smooth",
+   "white-mischief"
   ]
  }
 }
