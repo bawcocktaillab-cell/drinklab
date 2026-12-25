@@ -1658,6 +1658,306 @@
     "confidence": "none",
     "note": "ภาพมาจาก manifest data/img-vodka.json"
    }
+  },
+  {
+   "id": "svedka",
+   "name": "Svedka Vodka",
+   "name_th": "สเวดก้า",
+   "name_en": "Svedka Vodka",
+   "abv": "40%",
+   "country": "สวีเดน",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีฤดูหนาว (winter wheat)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://business.walmart.com/ip/SVEDKA-Vodka-750-ml-Plastic-Bottle-40-ABV/23554906",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "gorbatschow",
+   "name": "Gorbatschow Wodka",
+   "name_th": "กอร์บาชอฟ",
+   "name_en": "Gorbatschow Wodka",
+   "abv": "37.5%",
+   "country": "เยอรมนี",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่เปิดเผยชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://kuhns.shop/products/wodka-gorbatschow-0-7l-alc-37-5-vol-wodka-deutschland",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "danzka",
+   "name": "Danzka Vodka",
+   "name_th": "แดนซ์ก้า",
+   "name_en": "Danzka Vodka",
+   "abv": "40%",
+   "country": "เดนมาร์ก",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีทั้งเมล็ด",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://kk-wine.com/product/vodka-danzka-clear-70cl/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "khortytsa",
+   "name": "Khortytsa Platinum",
+   "name_th": "คอร์ทิทซา",
+   "name_en": "Khortytsa Platinum",
+   "abv": "40%",
+   "country": "ยูเครน",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลี ไรย์ และบาร์เลย์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://internetwines.com/products/khortytsa-platinum-vodka",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "magic-moments",
+   "name": "Magic Moments Pure Grain Vodka",
+   "name_th": "แมจิก โมเมนต์ส",
+   "name_en": "Magic Moments Pure Grain Vodka",
+   "abv": "42.8%",
+   "country": "อินเดีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://winelabs.ai/quote/m2-vodka-magic-moments-premium-grain-vodka-india",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "archie-rose",
+   "name": "Archie Rose Original Vodka",
+   "name_th": "อาร์ชี โรส",
+   "name_en": "Archie Rose Original Vodka",
+   "abv": "40%",
+   "country": "ออสเตรเลีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีออสเตรเลีย",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.theodorebruceauctions.com.au/auction-lot/an-archie-rose-original-vodka",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "cape-grim-666",
+   "name": "Cape Grim 666 Pure Tasmanian Vodka",
+   "name_th": "เคปกริม 666",
+   "name_en": "Cape Grim 666 Pure Tasmanian Vodka",
+   "abv": "40%",
+   "country": "ออสเตรเลีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวบาร์เลย์แทสเมเนีย 100%",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://unwindbottleshop.com/products/666-pure-tasmanian-vodka-750ml",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "vodka-o",
+   "name": "Vodka O",
+   "name_th": "วอดก้า โอ",
+   "name_en": "Vodka O",
+   "abv": "37.5%",
+   "country": "ออสเตรเลีย",
+   "style_key": "whey",
+   "style_family": "วอดก้าเวย์",
+   "base_material": "เวย์ (whey) จากนม",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.ourcellar.com.au/vodka-o-700ml/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "broken-shed",
+   "name": "Broken Shed Vodka",
+   "name_th": "โบรกเคน เชด",
+   "name_en": "Broken Shed Vodka",
+   "abv": "40%",
+   "country": "นิวซีแลนด์",
+   "style_key": "whey",
+   "style_family": "วอดก้าเวย์",
+   "base_material": "เวย์ (whey) จากนม",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://internetwines.com/products/broken-shed-new-zealand-vodka",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "crop-harvest",
+   "name": "Crop Harvest Earth Organic Vodka",
+   "name_th": "ครอป ฮาร์เวสต์ เอิร์ธ",
+   "name_en": "Crop Harvest Earth Organic Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืชออร์แกนิก",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://kegnbottle.com/products/crop-harvest-earth-organic-artisanal-vodka-750-ml",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
   }
  ]
 }
