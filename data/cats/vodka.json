@@ -4,7 +4,7 @@
   "category_th": "วอดก้า",
   "language": "th",
   "version": "2.0",
-  "brand_count": 65,
+  "brand_count": 75,
   "style_count": 5,
   "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดมีที่มา วัตถุดิบ วิธีกลั่น tasting เชิงลึก การใช้ในบาร์ และคำพูดกับลูกค้า",
   "no_pricing": "ไม่มีข้อมูลราคา"
@@ -86,7 +86,17 @@
     "magic-moments",
     "archie-rose",
     "cape-grim-666",
-    "crop-harvest"
+    "crop-harvest",
+    "polar-ice",
+    "iceberg",
+    "xellent",
+    "vox",
+    "deep-eddy",
+    "western-son",
+    "rain-organics",
+    "biala-dama",
+    "absolwent",
+    "romanoff"
    ],
    "sources": [
     {
@@ -305,6 +315,18 @@
   "whey-2": [
    "vodka-o",
    "broken-shed"
+  ],
+  "grain-7": [
+   "polar-ice",
+   "iceberg",
+   "xellent",
+   "vox",
+   "deep-eddy",
+   "western-son",
+   "rain-organics",
+   "biala-dama",
+   "absolwent",
+   "romanoff"
   ]
  }
 }
