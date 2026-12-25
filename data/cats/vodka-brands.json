@@ -1958,6 +1958,306 @@
     "confidence": "none",
     "note": "ภาพมาจาก manifest data/img-vodka.json"
    }
+  },
+  {
+   "id": "polar-ice",
+   "name": "Polar Ice Vodka",
+   "name_th": "โพลาร์ ไอซ์",
+   "name_en": "Polar Ice Vodka",
+   "abv": "40%",
+   "country": "แคนาดา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืชแคนาดา (ไม่ระบุชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "iceberg",
+   "name": "Iceberg Vodka",
+   "name_th": "ไอซ์เบิร์ก",
+   "name_en": "Iceberg Vodka",
+   "abv": "40%",
+   "country": "แคนาดา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืชจากที่ราบแคนาดา",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "xellent",
+   "name": "Xellent Swiss Vodka",
+   "name_th": "เซลเลนต์",
+   "name_en": "Xellent Swiss Vodka",
+   "abv": "40%",
+   "country": "สวิตเซอร์แลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลีออร์แกนิกสวิส",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://xellent.com/en/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "vox",
+   "name": "Vox Vodka",
+   "name_th": "ว็อกซ์",
+   "name_en": "Vox Vodka",
+   "abv": "40%",
+   "country": "เนเธอร์แลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวสาลี",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "deep-eddy",
+   "name": "Deep Eddy Straight Vodka",
+   "name_th": "ดีพ เอ็ดดี้",
+   "name_en": "Deep Eddy Straight Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวโพด",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "western-son",
+   "name": "Western Son Texas Vodka",
+   "name_th": "เวสเทิร์น ซัน",
+   "name_en": "Western Son Texas Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวโพด",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "rain-organics",
+   "name": "Rain Organics Vodka",
+   "name_th": "เรน ออร์แกนิก",
+   "name_en": "Rain Organics Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ข้าวโพดออร์แกนิก",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 2,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "biala-dama",
+   "name": "Biała Dama Luxury Vodka",
+   "name_th": "เบียวา ดามา",
+   "name_en": "Biała Dama Luxury Vodka",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://whisky.auction/auctions/lot/121199/biala-dama-luxury-vodka",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "absolwent",
+   "name": "Absolwent Vodka",
+   "name_th": "แอบซอลเวนต์",
+   "name_en": "Absolwent Vodka",
+   "abv": "40%",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ไรย์",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 2,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 2,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2656/absolwent-vodka",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "romanoff",
+   "name": "Romanoff Vodka",
+   "name_th": "โรมาออฟ",
+   "name_en": "Romanoff Vodka",
+   "abv": "37.5%",
+   "country": "โปแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://staustellbrewerywholesale.co.uk/spirits-and-liqueurs/vodka/romanoff-vodka-1-700ml-glass-bottle/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
   }
  ]
 }
