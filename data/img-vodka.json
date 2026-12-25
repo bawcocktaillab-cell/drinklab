@@ -174,5 +174,37 @@
   "w": 270,
   "h": 360
  },
- "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file.",
+ "russian-standard": {
+  "url": "https://sipnow.com.au/cdn/shop/files/russian-standard-vodka-700ml.png",
+  "source": "https://sipnow.com.au/products/russian-standard-vodka-700ml",
+  "w": 1024,
+  "h": 1280
+ },
+ "boyd-blair": {
+  "url": "https://shop.boydandblair.com/cdn/shop/files/c46d02_ba4c9c92931949cba4600ea18e5362b9_mv2.jpg",
+  "source": "https://shop.boydandblair.com/products/boyd-blair-potato-vodka",
+  "w": 347,
+  "h": 900,
+  "note": "Brand shop image; neck carries a 98-point award tag, bottle itself is plain."
+ },
+ "three-olives": {
+  "url": "https://www.threeolives.com/cdn/shop/files/Three_Olives_Vodka_Original_750_ml.jpg",
+  "source": "https://www.threeolives.com/products/three-olives%C2%AE-vodka-original",
+  "w": 2200,
+  "h": 2200
+ },
+ "new-amsterdam": {
+  "url": "https://www.totalwine.com/dynamic/1000x/images/118220175/118220175-1-fr.png",
+  "source": "https://www.totalwine.com/spirits/vodka/vodka/new-amsterdam-vodka/p/118220175",
+  "w": 1000,
+  "h": 3000
+ },
+ "smirnoff-black": {
+  "url": "https://www.gerrys.uk.com/images/thumbs/0004387_smirnoff-small-batch-55-70cl_600.jpeg",
+  "source": "https://www.gerrys.uk.com/smirnoff-black",
+  "w": 600,
+  "h": 600,
+  "note": "Label reads Smirnoff Small Batch vodka; that is the Black No. 55 bottling."
+ }
 }
