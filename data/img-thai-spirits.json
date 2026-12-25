@@ -19,10 +19,10 @@
   "h": 700
  },
  "sangsom": {
-  "url": "https://img.wongnai.com/p/1920x0/2019/11/23/0f8bce581f3e40cb964299ff932721ee.jpg",
-  "source": "https://www.wongnai.com/restaurants/448543xZ-กับแกล้ม-วงเหล้า/photos/0f8bce581f3e40cb964299ff932721ee",
-  "w": 480,
-  "h": 480
+  "url": "https://www.conalco.de/media/ac/22/d1/1737401789/SangSom_Special_Rum___0_7L_40__vol.jpg?ts=1737401789",
+  "source": "https://www.conalco.de/sangsom-special-rum-0-7l-40-vol",
+  "w": 897,
+  "h": 1346
  },
  "hong-thong": {
   "url": "https://menu.in.th/storage/menu/1645294529621133c139e27.png",
@@ -40,5 +40,6 @@
   "kind": "shop product page",
   "source": "https://www.time2drink.net/products/regency-vsop-brandy-500ml-35-0",
   "url": "https://www.time2drink.net/cdn/shop/files/Regency_VSOP_Brandy_500ml_35.0.jpg"
- }
+ },
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
 }
