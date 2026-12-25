@@ -209,5 +209,23 @@
   "source": "https://www.diffordsguide.com/beer-wine-spirits/1450/ron-barcelo-imperial-rum",
   "kind": "retailer/reference"
  },
- "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file.",
+ "massenez-framboise-sauvage": {
+  "url": "https://produits.bienmanger.com/2638-0w600h600_Eau_Vie_Framboise_Sauvage.jpg",
+  "source": "https://www.bienmanger.com/1F2638_Eau_Vie_Framboise_Sauvage.html",
+  "w": 600,
+  "h": 600
+ },
+ "trimbach-mirabelle": {
+  "url": "https://www.jacopini-weinhandel.de/media/image/product/3543/lg/mirabelle-reserve-07-trimbach.jpg",
+  "source": "https://www.jacopini-weinhandel.de/Mirabelle-Reserve-07-trimbach",
+  "w": 717,
+  "h": 800
+ },
+ "reisetbauer-williams": {
+  "url": "https://www.edelbraende.de/media/e4/d7/95/1760202513/oxid-0190165d932070df99ee855fde3ca38c-1-reisetbauer_williams_gross(1).jpg?ts=1760202513",
+  "source": "https://www.edelbraende.de/Reisetbauer-Williamsbrand-41-5-vol./Rb2819000",
+  "w": 1500,
+  "h": 1500
+ }
 }
