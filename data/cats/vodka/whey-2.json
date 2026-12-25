@@ -1,0 +1,476 @@
+{
+ "en": [
+  {
+   "id": "vodka-o",
+   "name_th": "วอดก้า โอ",
+   "name_en": "Vodka O",
+   "abv": "37.5%",
+   "abv_note": "",
+   "country": "ออสเตรเลีย",
+   "region": "ออสเตรเลีย",
+   "base_material": "เวย์ (whey) จากนม",
+   "distillation": "กลั่นสามครั้ง",
+   "style_family": "วอดก้าเวย์",
+   "style_key": "whey",
+   "what_makes_it_different": "วอดก้าออสเตรเลียที่ทำจากเวย์นมแทนธัญพืช ให้เนื้อเนียนและปลายสะอาดกว่า และดีกรี 37.5% จึงเบา",
+   "production": {
+    "method": "หมักเวย์ กลั่นสามครั้ง กรองถ่าน เจือจางด้วยน้ำบริสุทธิ์",
+    "still": "หอกลั่นต่อเนื่องกลั่นสามรอบ",
+    "ageing": "ไม่มี",
+    "defining_step": "วัตถุดิบเวย์นมและการกลั่นสามครั้ง",
+    "detail": "วัตถุดิบ: เวย์จากอุตสาหกรรมนมและน้ำบริสุทธิ์ของออสเตรเลีย การกลั่น: กลั่นสามครั้ง (triple distilled) แล้วกรองถ่าน การกรอง: กรองถ่าน แหล่งน้ำ: น้ำบริสุทธิ์ของออสเตรเลีย โรงกลั่นและที่ตั้ง: ออสเตรเลีย ดีกรี: 37.5% (700 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ครีมจางและธัญพืช",
+    "palate": "เนียน สะอาด ปลายหวานเบา",
+    "finish": "สั้น",
+    "overall": "กลิ่น: ครีมจางและธัญพืช รส: เนียน สะอาด ปลายหวานเบา ปลาย: สั้น เนื้อและปาก: เนื้อเนียนเป็นเอกลักษณ์ของวอดก้าเวย์"
+   },
+   "bartender_use": {
+    "role": "well vodka ราคาดีที่เนียนพอใช้ในมาร์ตินี่",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Vodka Tonic",
+     "Moscow Mule"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการกลิ่นธัญพืชชัด",
+    "thai_bar_note": "เป็นวอดก้าเวย์ที่ราคาไม่สูงและเนียน ใช้เป็น well ได้ และเป็นตัวอย่างดี ๆ ของวอดก้าที่ไม่ได้ทำจากธัญพืช"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.cellarbrations.com.au/sm/planning/rsid/248818/product/vodka-o-vodka-700ml-bottle-id-585136",
+     "publisher": "Cellarbrations",
+     "supports": "ทำจากเวย์ กลั่นสามครั้ง กรองถ่าน น้ำออสเตรเลีย"
+    },
+    {
+     "url": "https://www.ourcellar.com.au/vodka-o-700ml/",
+     "publisher": "Our Cellar",
+     "supports": "ภาพ packshot 700 ml 37.5% ALC/VOL"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "verified",
+    "distillation": "verified",
+    "filtration": "verified",
+    "water": "verified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ออสเตรเลีย",
+    "why": "เป็นวอดก้าออสเตรเลียที่เลือกใช้เวย์จากนมเป็นวัตถุดิบแทนธัญพืช เพื่อให้ได้เนื้อเนียนและต้นทุนต่ำ",
+    "sources": [
+     "https://www.cellarbrations.com.au/sm/planning/rsid/248818/product/vodka-o-vodka-700ml-bottle-id-585136",
+     "https://www.ourcellar.com.au/vodka-o-700ml/"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ครีมจาง",
+    "aroma_mid": "ธัญพืช",
+    "aroma_late": "แอลกอฮอล์อ่อน",
+    "texture_body": "กลางถึงเนียน",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้น",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.cellarbrations.com.au/sm/planning/rsid/248818/product/vodka-o-vodka-700ml-bottle-id-585136",
+     "https://www.ourcellar.com.au/vodka-o-700ml/"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Black Cow Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: นมวัว (เวย์นม) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นสามครั้ง; ดีกรี: 40% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Absolut Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ เวย์ (whey) จากนม; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสามครั้ง; ดีกรี: 40% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Tito's Handmade Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นสามครั้ง; ดีกรี: 40% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "เนื้อเนียนทำให้มาร์ตินี่นุ่ม",
+     "beginner_mistake": "คนนานจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 50 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "50 มล. เพราะดีกรี 37.5%",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "เวย์ (whey)",
+     "meaning": "ของเหลวที่เหลือจากกระบวนการทำเนยแข็ง ใช้หมักเป็นแอลกอฮอล์ได้ ให้เนื้อเนียนกว่ำธัญพืช",
+     "source": "https://www.cellarbrations.com.au/sm/planning/rsid/248818/product/vodka-o-vodka-700ml-bottle-id-585136"
+    },
+    {
+     "term": "กรอง: กรองถ่าน",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.cellarbrations.com.au/sm/planning/rsid/248818/product/vodka-o-vodka-700ml-bottle-id-585136"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 1
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "วอดก้า โอ ครับ 37.5% ทำจากเวย์นม กลั่นสามครั้ง เนื้อเนียน เบา ดื่มง่ายครับ",
+    "phonetic": "Vodka O: VOD-ka OH",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "เวย์นมและน้ำบริสุทธิ์ออสเตรเลีย กลั่นสามครั้ง",
+    "note": "อ่านฉลาก: ระบุ 37.5% และทำจากเวย์, เกณฑ์แยกของดีกับของธรรมดา: เนื้อเนียนปลายสะอาด ตรงข้ามกับกลิ่นนมเปรี้ยว ใช้ในบาร์: well ที่เนียน"
+   },
+   "images": {
+    "bottle_image_url": "https://cdn11.bigcommerce.com/s-kkxmb/images/stencil/1280x1280/products/5617/8374/0002688_vodka_o_700ml__01728.1425435040.jpg?c=2",
+    "source_page": "https://www.ourcellar.com.au/vodka-o-700ml/",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "vodka o Vodka O 37.5% วอดก้า โอ",
+   "base_detail": "เวย์จากอุตสาหกรรมนมและน้ำบริสุทธิ์ของออสเตรเลีย",
+   "distillation_detail": "กลั่นสามครั้ง (triple distilled) แล้วกรองถ่าน",
+   "filtration": "กรองถ่าน",
+   "water_source": "น้ำบริสุทธิ์ของออสเตรเลีย",
+   "made_in": "ออสเตรเลีย",
+   "abv_variants": "37.5% (700 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Black Cow Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: นมวัว (เวย์นม) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นสามครั้ง; ดีกรี: 40% กับ 37.5%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ เวย์ (whey) จากนม; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสามครั้ง; ดีกรี: 40% กับ 37.5%. เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นสามครั้ง; ดีกรี: 40% กับ 37.5%.",
+   "all_expressions": [
+    {
+     "name": "Vodka O",
+     "abv": "37.5%",
+     "production_difference": "เวย์ กลั่นสามครั้ง",
+     "taste_difference": "เนียน เบา",
+     "when_to_use": "ผสมและดื่มเดี่ยว",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Vodka O 37.5% ขวด 700 ml",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: 37.5% ALC/VOL, PASSION FOR PURITY, 700 ml",
+   "name": "Vodka O"
+  },
+  {
+   "id": "broken-shed",
+   "name_th": "โบรกเคน เชด",
+   "name_en": "Broken Shed Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "นิวซีแลนด์",
+   "region": "นิวซีแลนด์",
+   "base_material": "เวย์ (whey) จากนม",
+   "distillation": "กลั่นแบบ small batch",
+   "style_family": "วอดก้าเวย์",
+   "style_key": "whey",
+   "what_makes_it_different": "วอดก้านิวซีแลนด์ที่ทำจากเวย์นมและน้ำแร่ภูเขา ไม่เติมกลิ่นหรือน้ำตาล ให้เนื้อเนียนและปลายสะอาด",
+   "production": {
+    "method": "หมักเวย์ กลั่นแบบ small batch เจือจางด้วยน้ำแร่ภูเขาและน้ำสปริง",
+    "still": "หม้อกลั่น",
+    "ageing": "ไม่มี",
+    "defining_step": "เวย์นมกับน้ำแร่ภูเขานิวซีแลนด์ และการไม่เติมสารใด ๆ",
+    "detail": "วัตถุดิบ: เวย์คุณภาพสูง น้ำแร่จากภูเขา และน้ำสปริงของนิวซีแลนด์ การกลั่น: กลั่นแบบ small batch จากเวย์ (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: น้ำแร่ภูเขาและน้ำสปริงของนิวซีแลนด์ โรงกลั่นและที่ตั้ง: นิวซีแลนด์ ดีกรี: 40% (750 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ครีมจางและผลไม้ขาว",
+    "palate": "เนียน สะอาด ปลายอุ่นเล็ก",
+    "finish": "กลาง",
+    "overall": "กลิ่น: ครีมจางและผลไม้ขาว รส: เนียน สะอาด ปลายอุ่นเล็ก ปลาย: กลาง เนื้อและปาก: เนื้อเนียนจากเวย์ ปลายสะอาด"
+   },
+   "bartender_use": {
+    "role": "วอดก้าเวย์สำหรับดื่มเดี่ยวและมาร์ตินี่",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Vodka Soda",
+     "Cosmopolitan"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการกลิ่นธัญพืช",
+    "thai_bar_note": "เป็นวอดก้าเวย์อีกขวดที่เนื้อเนียน ใช้เล่าเรื่องวัตถุดิบนมและน้ำแร่ได้ และเป็นทางเลือกให้ลูกค้าที่ไม่ชอบกลิ่นธัญพืช"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://shopus.brokenshed.com/broken-shed-vodka-750ml",
+     "publisher": "Broken Shed",
+     "supports": "40% ABV, เวย์และน้ำแร่ภูเขานิวซีแลนด์ ไม่เติมสาร"
+    },
+    {
+     "url": "https://internetwines.com/products/broken-shed-new-zealand-vodka",
+     "publisher": "Internet Wines",
+     "supports": "ภาพ packshot Broken Shed Vodka"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "verified",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "verified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "นิวซีแลนด์",
+    "why": "เป็นวอดก้านิวซีแลนด์ที่ใช้เวย์จากนมซึ่งเป็นผลพลอยได้จากอุตสาหกรรมนมของประเทศ และตั้งใจทำโดยไม่เติมสารใด ๆ",
+    "sources": [
+     "https://shopus.brokenshed.com/broken-shed-vodka-750ml",
+     "https://internetwines.com/products/broken-shed-new-zealand-vodka"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ครีมจาง",
+    "aroma_mid": "ผลไม้ขาว",
+    "aroma_late": "แอลกอฮอล์อ่อน",
+    "texture_body": "กลางถึงเนียน",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://shopus.brokenshed.com/broken-shed-vodka-750ml",
+     "https://internetwines.com/products/broken-shed-new-zealand-vodka"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Black Cow Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: นมวัว (เวย์นม) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Tito's Handmade Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "เนื้อเนียนทำให้มาร์ตินี่กลม",
+     "beginner_mistake": "คนนานจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vodka Soda",
+     "ratio": "วอดก้า 45 มล. โซดา 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "ไม่เติมสาร (no additives)",
+     "meaning": "ฉลากระบุว่าไม่มีกลิ่น สารให้ความหวาน หรือกลีเซอรีนเติม ต่างจากวอดก้าหลายแบรนด์ที่เติมเพื่อความนุ่ม",
+     "source": "https://shopus.brokenshed.com/broken-shed-vodka-750ml"
+    },
+    {
+     "term": "กรอง: กรองก่อนบรรจุ",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://shopus.brokenshed.com/broken-shed-vodka-750ml"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 1,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "โบรกเคน เชดครับ 40% ทำจากเวย์นมกับน้ำแร่ภูเขานิวซีแลนด์ ไม่เติมอะไรเลย เนื้อเนียนครับ",
+    "phonetic": "Broken Shed: BRO-ken SHED",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "เวย์นมนิวซีแลนด์กับน้ำแร่ภูเขา และการไม่เติมสารใด ๆ",
+    "note": "อ่านฉลาก: ระบุ New Zealand และ 40%, เกณฑ์แยกของดีกับของธรรมดา: เนื้อเนียนจากเวย์จริง ตรงข้ามกับความเนียนจากกลีเซอรีน ใช้ในบาร์: ขวดเวย์สำหรับดื่มเดี่ยว"
+   },
+   "images": {
+    "bottle_image_url": "https://internetwines.com/cdn/shop/products/BrokenShedVodka_900x.jpg?v=1649717094",
+    "source_page": "https://internetwines.com/products/broken-shed-new-zealand-vodka",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "broken shed Broken Shed Vodka 40% โบรกเคน เชด",
+   "base_detail": "เวย์คุณภาพสูง น้ำแร่จากภูเขา และน้ำสปริงของนิวซีแลนด์",
+   "distillation_detail": "กลั่นแบบ small batch จากเวย์ (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
+   "filtration": "กรองก่อนบรรจุ",
+   "water_source": "น้ำแร่ภูเขาและน้ำสปริงของนิวซีแลนด์",
+   "made_in": "นิวซีแลนด์",
+   "abv_variants": "40% (750 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Black Cow Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: นมวัว (เวย์นม) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 40%. เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ เวย์ (whey) จากนม; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Broken Shed Vodka",
+     "abv": "40%",
+     "production_difference": "เวย์และน้ำแร่ภูเขา",
+     "taste_difference": "เนียน สะอาด",
+     "when_to_use": "ดื่มเดี่ยวและผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Broken Shed Vodka 40% ขวด 750 ml",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: 40% ABV, 750 ml, New Zealand, sustainable whey",
+   "name": "Broken Shed Vodka"
+  }
+ ],
+ "th": {}
+}
