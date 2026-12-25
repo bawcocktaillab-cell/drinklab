@@ -1,0 +1,939 @@
+{
+ "en": [
+  {
+   "id": "blue-duck",
+   "name_th": "บลู ดัค",
+   "name_en": "Blue Duck Rare Vodka",
+   "abv": "43%",
+   "abv_note": "",
+   "country": "นิวซีแลนด์",
+   "region": "Fiordland",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "distillation": "กลั่นเจ็ดครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้านิวซีแลนด์ที่กลั่นเจ็ดครั้งและบรรจุที่ 43% สูงกว่าวอดก้าทั่วไป จึงมีเนื้อและแอลกอฮอล์ชัดกว่า",
+   "production": {
+    "method": "หมักธัญพืช กลั่นเจ็ดครั้ง กรองก่อนบรรจุที่ 43%",
+    "still": "หอกลั่นต่อเนื่องกลั่นเจ็ดรอบ",
+    "ageing": "ไม่มี",
+    "defining_step": "การกลั่นเจ็ดครั้งและดีกรี 43%",
+    "detail": "วัตถุดิบ: ธัญพืชและน้ำจากฟยอร์ดแลนด์ (ผู้ผลิตไม่ระบุชนิดธัญพืช) การกลั่น: กลั่นเจ็ดครั้ง (7x distilled) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: น้ำจากฟยอร์ดแลนด์ โรงกลั่นและที่ตั้ง: ฟยอร์ดแลนด์ นิวซีแลนด์ ดีกรี: 43% Alc/Vol (700 และ 750 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชสะอาดและแอลกอฮอล์ชัด",
+    "palate": "หนากว่าปกติ สะอาด ปลายอุ่น",
+    "finish": "กลาง",
+    "overall": "กลิ่น: ธัญพืชสะอาดและแอลกอฮอล์ชัด รส: หนากว่าปกติ สะอาด ปลายอุ่น ปลาย: กลาง เนื้อและปาก: เนื้อหนากว่าวอดก้า 40% เพราะดีกรีสูงกว่า"
+   },
+   "bartender_use": {
+    "role": "วอดก้าดีกรีสูงสำหรับมาร์ตินี่และค็อกเทลที่ต้องการพลัง",
+    "classic_drinks": [
+     "Vodka Martini",
+     "Vesper"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่ควรใช้ปริมาณเท่าวอดก้า 40% ในเมนูที่เสิร์ฟตรง ๆ",
+    "thai_bar_note": "ขวดสวยและมีเรื่องนกเป็ดน้ำใกล้สูญพันธุ์ ใช้เป็นขวดเล่าเรื่องได้ และต้องลดปริมาณในสูตรที่ออกแบบสำหรับ 40%"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://neatdrinks.co.nz/products/blue-duck-rare-vodka-700ml",
+     "publisher": "Neat Drinks",
+     "supports": "ภาพ packshot และข้อความบนฉลาก 7x distilled, 43% Alc/Vol, New Zealand"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "verified",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "verified",
+    "filtration": "partial",
+    "water": "partial",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "ฟยอร์ดแลนด์ นิวซีแลนด์",
+    "why": "เป็นวอดก้านิวซีแลนด์ที่ตั้งชื่อตามเป็ดน้ำฟยอร์ดแลนด์ซึ่งเป็นนกใกล้สูญพันธุ์ และกลั่นเจ็ดครั้งก่อนบรรจุที่ 43%",
+    "sources": [
+     "https://neatdrinks.co.nz/products/blue-duck-rare-vodka-700ml"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชสะอาด",
+    "aroma_mid": "แอลกอฮอล์",
+    "aroma_late": "พริกไทยขาว",
+    "texture_body": "กลางถึงหนา",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "กลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://neatdrinks.co.nz/products/blue-duck-rare-vodka-700ml"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Broken Shed Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: เวย์ (whey) จากนม กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นแบบ small batch กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 43%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Vodka O",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: เวย์ (whey) จากนม กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นเจ็ดครั้ง; ดีกรี: 37.5% กับ 43%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Absolut Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 43%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Martini",
+     "ratio": "วอดก้า 55 มล. ดรายเวอร์มุธ 10 มล.",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "ดีกรี 43% ทำให้มาร์ตินี่มีพลังโดยไม่ต้องเพิ่มปริมาณ",
+     "beginner_mistake": "ใช้ 60 มล. ตามสูตร 40% จนร้อนคอ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vesper",
+     "ratio": "วอดก้า 40 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
+     "method": "Shake",
+     "glass": "Coupe",
+     "adjustment": "40 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "43% Alc/Vol",
+     "meaning": "ดีกรีสูงกว่าวอดก้ามาตรฐาน 40% ต้องใช้ปริมาณน้อยลงในค็อกเทลสูตรเดิม",
+     "source": "https://neatdrinks.co.nz/products/blue-duck-rare-vodka-700ml"
+    },
+    {
+     "term": "กรอง: กรองหลายขั้น",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://neatdrinks.co.nz/products/blue-duck-rare-vodka-700ml"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "บลู ดัค ครับ 43% จากนิวซีแลนด์ กลั่นเจ็ดครั้ง กลิ่นสะอาด เนื้อหนากว่าปกติครับ",
+    "phonetic": "Blue Duck: bloo DUK",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "กลั่นเจ็ดครั้งและบรรจุที่ 43% จากนิวซีแลนด์",
+    "note": "อ่านฉลาก: ระบุ 7x distilled และ 43%, เกณฑ์แยกของดีกับของธรรมดา: กลิ่นสะอาดแม้ดีกรีสูง ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: มาร์ตินี่ที่ต้องการพลัง"
+   },
+   "images": {
+    "bottle_image_url": "https://neatdrinks.co.nz/cdn/shop/files/Blue-Duck-Rare-Vodka-700ml.jpg?v=1723156410",
+    "source_page": "https://neatdrinks.co.nz/products/blue-duck-rare-vodka-700ml",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "blue duck Blue Duck Rare Vodka 43% บลู ดัค",
+   "base_detail": "ธัญพืชและน้ำจากฟยอร์ดแลนด์ (ผู้ผลิตไม่ระบุชนิดธัญพืช)",
+   "distillation_detail": "กลั่นเจ็ดครั้ง (7x distilled) ตามที่ฉลากระบุ",
+   "filtration": "กรองหลายขั้น",
+   "water_source": "น้ำจากฟยอร์ดแลนด์",
+   "made_in": "ฟยอร์ดแลนด์ นิวซีแลนด์",
+   "abv_variants": "43% Alc/Vol (700 และ 750 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Broken Shed Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: เวย์ (whey) จากนม กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นแบบ small batch กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 43%. เทียบกับ Vodka O: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: เวย์ (whey) จากนม กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นเจ็ดครั้ง; ดีกรี: 37.5% กับ 43%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 43%.",
+   "all_expressions": [
+    {
+     "name": "Blue Duck Rare Vodka",
+     "abv": "43%",
+     "production_difference": "กลั่นเจ็ดครั้ง",
+     "taste_difference": "สะอาด เนื้อหนา",
+     "when_to_use": "มาร์ตินี่",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Blue Duck Rare Vodka 43%",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: FIORDLAND BLUE DUCK RARE VODKA, 7x distilled, 43% Alc/Vol, NEW ZEALAND",
+   "name": "Blue Duck Rare Vodka"
+  },
+  {
+   "id": "boris-jelzin",
+   "name_th": "บอริส เยลต์ซิน",
+   "name_en": "Boris Jelzin Vodka",
+   "abv": "37.5%",
+   "abv_note": "",
+   "country": "ฝรั่งเศส (ผลิตเพื่อแบรนด์ยุโรป)",
+   "region": "Petersbach, Alsace",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "distillation": "กลั่นหลายครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าที่ใช้ชื่ออดีตประธานาธิบดีรัสเซียเป็นแบรนด์ แต่ผลิตและบรรจุที่แคว้นอาลซัส ประเทศฝรั่งเศส ดีกรี 37.5% จึงเบา",
+   "production": {
+    "method": "หมักธัญพืช กลั่นหลายรอบ กรองและบรรจุที่ฝรั่งเศส",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "การผลิตและบรรจุที่ฝรั่งเศสแม้ชื่อแบรนด์อ้างถึงรัสเซีย",
+    "detail": "วัตถุดิบ: ธัญพืช (ผู้ผลิตไม่ระบุชนิด) การกลั่น: กลั่นหลายรอบและกรองก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: Petersbach แคว้นอาลซัส ฝรั่งเศส ดีกรี: 37.5% vol. (700 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชอ่อนและแอลกอฮอล์เบา",
+    "palate": "บาง สะอาด ปลายหวานเล็ก",
+    "finish": "สั้น",
+    "overall": "กลิ่น: ธัญพืชอ่อนและแอลกอฮอล์เบา รส: บาง สะอาด ปลายหวานเล็ก ปลาย: สั้น เนื้อและปาก: เนื้อบาง เบา เหมาะกับมิกเซอร์"
+   },
+   "bartender_use": {
+    "role": "well vodka ราคาประหยัด",
+    "classic_drinks": [
+     "Vodka Tonic",
+     "Moscow Mule",
+     "Screwdriver"
+    ],
+    "mixing_or_sipping": "ผสมเป็นหลัก",
+    "avoid": "ไม่ควรใช้เดี่ยวในมาร์ตินี่เพราะเนื้อบาง",
+    "thai_bar_note": "ชื่อแบรนด์ทำให้ลูกค้าคิดว่าเป็นวอดก้ารัสเซีย แต่ฉลากบอกว่าผลิตที่ฝรั่งเศส ใช้เป็นตัวอย่างสอนการอ่านฉลากได้ดี"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.vinmonopolet.no/Land/Frankrike/Boris-Jelzin-Vodka/p/3428503",
+     "publisher": "Vinmonopolet",
+     "supports": "ภาพ packshot และข้อความบนฉลาก 37.5% vol. ผลิตที่ Petersbach ฝรั่งเศส"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "Petersbach ฝรั่งเศส",
+    "why": "เป็นแบรนด์ที่ใช้ชื่อบอริส เยลต์ซิน ทำตลาดในยุโรป แต่ระบุบนฉลากว่าผลิตและบรรจุที่เมือง Petersbach ประเทศฝรั่งเศส",
+    "sources": [
+     "https://www.vinmonopolet.no/Land/Frankrike/Boris-Jelzin-Vodka/p/3428503"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชอ่อน",
+    "aroma_mid": "แอลกอฮอล์เบา",
+    "aroma_late": "ไม่มีกลิ่นเด่น",
+    "texture_body": "บาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้น",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.vinmonopolet.no/Land/Frankrike/Boris-Jelzin-Vodka/p/3428503"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Gorbatschow Wodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Eristoff Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Romanoff Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่ระบุชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 50 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "why": "ดีกรี 37.5% จึงใช้ 50 มล. ได้",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "PRODUCED AND BOTTLED FOR ... F-67290 PETERSBACH-FRANCE",
+     "meaning": "ข้อความบนฉลากที่บอกว่าผลิตและบรรจุที่ฝรั่งเศส แม้ชื่อแบรนด์จะทำให้คิดถึงรัสเซีย",
+     "source": "https://www.vinmonopolet.no/Land/Frankrike/Boris-Jelzin-Vodka/p/3428503"
+    },
+    {
+     "term": "กรอง: กรองก่อนบรรจุ",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.vinmonopolet.no/Land/Frankrike/Boris-Jelzin-Vodka/p/3428503"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "บอริส เยลต์ซินครับ 37.5% ผลิตที่ฝรั่งเศส แคว้นอาลซัส กลิ่นเบา ๆ ใช้ผสมครับ",
+    "phonetic": "Boris Jelzin: BO-ris YEL-tsin",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "วอดก้ายุโรปที่ผลิตในฝรั่งเศส ราคาประหยัด",
+    "note": "อ่านฉลาก: ดูประเทศผู้ผลิตจริง ไม่ใช่แค่ชื่อแบรนด์, 37.5% เกณฑ์แยกของดีกับของธรรมดา: กลิ่นสะอาด ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: well ไฮบอล"
+   },
+   "images": {
+    "bottle_image_url": "https://bilder.vinmonopolet.no/cache/1500x1500-0/3428503-1.jpg",
+    "source_page": "https://www.vinmonopolet.no/Land/Frankrike/Boris-Jelzin-Vodka/p/3428503",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "boris jelzin Boris Jelzin Vodka 37.5% บอริส เยลต์ซิน",
+   "base_detail": "ธัญพืช (ผู้ผลิตไม่ระบุชนิด)",
+   "distillation_detail": "กลั่นหลายรอบและกรองก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "filtration": "กรองก่อนบรรจุ",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "Petersbach แคว้นอาลซัส ฝรั่งเศส",
+   "abv_variants": "37.5% vol. (700 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Gorbatschow Wodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%. เทียบกับ Eristoff Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%. เทียบกับ Romanoff Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่ระบุชนิด) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นหลายครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 37.5%.",
+   "all_expressions": [
+    {
+     "name": "Boris Jelzin Vodka",
+     "abv": "37.5%",
+     "production_difference": "ผลิตที่ฝรั่งเศส",
+     "taste_difference": "เบา สะอาด",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Boris Jelzin Vodka 37.5% ขวด 700 ml",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: 37.5% vol., PRODUCED AND BOTTLED FOR GCF AT F-67290 PETERSBACH-FRANCE",
+   "name": "Boris Jelzin Vodka"
+  },
+  {
+   "id": "seagrams-extra-smooth",
+   "name_th": "ซีแกรมส์ เอ็กซ์ตรา สมูธ",
+   "name_en": "Seagram's Extra Smooth Vodka",
+   "abv": "40%",
+   "abv_note": "",
+   "country": "สหรัฐอเมริกา",
+   "region": "สหรัฐอเมริกา",
+   "base_material": "ธัญพืช",
+   "distillation": "กลั่นหลายครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าตลาดใหญ่ของสหรัฐฯ ที่เน้นความนุ่มและราคาเข้าถึง เป็น well ที่พบได้ทั่วไปในบาร์อเมริกา",
+   "production": {
+    "method": "หมักธัญพืช กลั่นหลายรอบ กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "การกรองเพื่อความนุ่มในราคาเข้าถึง",
+    "detail": "วัตถุดิบ: ธัญพืช (ผู้ผลิตไม่ระบุชนิด) การกลั่น: กลั่นหลายรอบและกรองก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: สหรัฐอเมริกา ดีกรี: 40% (750 ml)",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชอ่อนและวานิลลาจาง",
+    "palate": "นุ่ม หวานอ่อน ปลายสั้น",
+    "finish": "สั้น",
+    "overall": "กลิ่น: ธัญพืชอ่อนและวานิลลาจาง รส: นุ่ม หวานอ่อน ปลายสั้น ปลาย: สั้น เนื้อและปาก: เนื้อกลาง ค่อนไปทางนุ่ม"
+   },
+   "bartender_use": {
+    "role": "well vodka ราคาประหยัดของบาร์อเมริกา",
+    "classic_drinks": [
+     "Moscow Mule",
+     "Vodka Tonic",
+     "Screwdriver"
+    ],
+    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
+    "thai_bar_note": "ราคาถูกและหาง่าย ใช้เป็น well สำหรับเมนูมิกเซอร์ และเป็นตัวอย่างวอดก้าตลาดใหญ่ที่เน้นความนุ่ม"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://www.walmart.com/ip/Seagram-s-Extra-Smooth-Vodka/187891529",
+     "publisher": "Walmart",
+     "supports": "ภาพ packshot Seagram's Extra Smooth Vodka 750 ml"
+    }
+   ],
+   "confidence": {
+    "abv": "partial",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "unverified",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "ไม่ระบุ",
+    "year": "ไม่ระบุ",
+    "place": "สหรัฐอเมริกา",
+    "why": "เป็นวอดก้าในเครือซีแกรมส์ที่ทำตลาดสหรัฐฯ ในราคาเข้าถึง และเน้นความนุ่มเป็นจุดขาย",
+    "sources": [
+     "https://www.walmart.com/ip/Seagram-s-Extra-Smooth-Vodka/187891529"
+    ],
+    "confidence": "unverified"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชอ่อน",
+    "aroma_mid": "วานิลลาจาง",
+    "aroma_late": "แอลกอฮอล์อ่อน",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำถึงกลาง",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้น",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://www.walmart.com/ip/Seagram-s-Extra-Smooth-Vodka/187891529"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Tito's Handmade Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ธัญพืช; การกลั่น: หม้อกลั่น กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "New Amsterdam Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืช; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Skyy Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ธัญพืช; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "why": "ความนุ่มทำให้มิกเซอร์กลม",
+     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Screwdriver",
+     "ratio": "วอดก้า 45 มล. น้ำส้ม 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "45 มล.",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "Extra Smooth",
+     "meaning": "คำบนฉลากที่บอกจุดขายด้านเนื้อสัมผัส ไม่ใช่ระดับความหวานหรือการปรุงกลิ่น",
+     "source": "https://www.walmart.com/ip/Seagram-s-Extra-Smooth-Vodka/187891529"
+    },
+    {
+     "term": "กรอง: กรองหลายขั้น",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://www.walmart.com/ip/Seagram-s-Extra-Smooth-Vodka/187891529"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ซีแกรมส์ เอ็กซ์ตรา สมูธครับ 40% ธัญพืช กลิ่นอ่อน นุ่ม ใช้ผสมครับ",
+    "phonetic": "Seagram's: SEE-gramz",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "วอดก้าตลาดใหญ่ที่เน้นความนุ่มและราคาเข้าถึง",
+    "note": "อ่านฉลาก: ระบุ 40% ALC/VOL, เกณฑ์แยกของดีกับของธรรมดา: นุ่มโดยไม่หวาน ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: well มิกเซอร์"
+   },
+   "images": {
+    "bottle_image_url": "https://i5.walmartimages.com/seo/Seagram-s-Extra-Smooth-Vodka_d1fe25c0-a39e-410d-9121-95ceb2621681.5aee860443473214653fe35de78daf49.jpeg",
+    "source_page": "https://www.walmart.com/ip/Seagram-s-Extra-Smooth-Vodka/187891529",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "seagrams extra smooth Seagram's Extra Smooth Vodka 40% ซีแกรมส์ เอ็กซ์ตรา สมูธ",
+   "base_detail": "ธัญพืช (ผู้ผลิตไม่ระบุชนิด)",
+   "distillation_detail": "กลั่นหลายรอบและกรองก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "filtration": "กรองหลายขั้น",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "สหรัฐอเมริกา",
+   "abv_variants": "40% (750 ml)",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ธัญพืช; การกลั่น: หม้อกลั่น กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืช; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Skyy Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ธัญพืช; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "all_expressions": [
+    {
+     "name": "Seagram's Extra Smooth",
+     "abv": "40%",
+     "production_difference": "กลั่นหลายรอบ กรองเพื่อความนุ่ม",
+     "taste_difference": "นุ่ม ปลายสั้น",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ Seagram's Extra Smooth Vodka 40%",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: EXTRA SMOOTH, 40% ALC/VOL, 750 ml",
+   "name": "Seagram's Extra Smooth Vodka"
+  },
+  {
+   "id": "white-mischief",
+   "name_th": "ไวท์ มิสชีฟ",
+   "name_en": "White Mischief Vodka",
+   "abv": "42.8%",
+   "abv_note": "",
+   "country": "อินเดีย",
+   "region": "อินเดีย",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "distillation": "กลั่นหลายครั้ง",
+   "style_family": "วอดก้าธัญพืช",
+   "style_key": "grain",
+   "what_makes_it_different": "วอดก้าอินเดียของ United Spirits ที่ขายในราคาเข้าถึง ดีกรี 42.8% ตามมาตรฐานตลาดอินเดีย จึงเผ็ดกว่าวอดก้ายุโรป",
+   "production": {
+    "method": "หมักธัญพืช กลั่นหลายรอบ กรองก่อนบรรจุ",
+    "still": "หอกลั่นต่อเนื่อง",
+    "ageing": "ไม่มี",
+    "defining_step": "ดีกรี 42.8% ตามมาตรฐานตลาดอินเดีย",
+    "detail": "วัตถุดิบ: ธัญพืช (ผู้ผลิตไม่ระบุชนิด) การกลั่น: กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: อินเดีย (United Spirits) ดีกรี: 42.8% ABV",
+    "not_published": [
+     "รายละเอียดการกรอง",
+     "อุณหภูมิการกลั่น"
+    ]
+   },
+   "tasting": {
+    "nose": "ธัญพืชอ่อนและแอลกอฮอล์",
+    "palate": "สะอาด เผ็ด ปลายสั้น",
+    "finish": "สั้นถึงกลาง",
+    "overall": "กลิ่น: ธัญพืชอ่อนและแอลกอฮอล์ รส: สะอาด เผ็ด ปลายสั้น ปลาย: สั้นถึงกลาง เนื้อและปาก: เนื้อกลางและร้อนกว่าเพราะดีกรีสูง"
+   },
+   "bartender_use": {
+    "role": "วอดก้าราคาประหยัดสำหรับค็อกเทลมิกเซอร์",
+    "classic_drinks": [
+     "Moscow Mule",
+     "Vodka Tonic",
+     "Screwdriver"
+    ],
+    "mixing_or_sipping": "ผสมเป็นหลัก",
+    "avoid": "ไม่ควรใช้เดี่ยวในมาร์ตินี่เพราะแอลกอฮอล์นำ",
+    "thai_bar_note": "เป็นวอดก้าตลาดอินเดียที่ราคาต่ำและดีกรีสูง ต้องลดปริมาณในสูตรที่ออกแบบสำหรับ 40%"
+   },
+   "thai_availability": {
+    "verified_listing": null,
+    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+   },
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/White_Mischief_(liquor)",
+     "publisher": "Wikipedia",
+     "supports": "ผลิตโดย United Spirits ประเทศอินเดีย ABV 42.8%"
+    },
+    {
+     "url": "https://talepost.com/best-vodka-brands-india/",
+     "publisher": "Tale Post",
+     "supports": "ภาพ packshot White Mischief"
+    }
+   ],
+   "confidence": {
+    "abv": "verified",
+    "production": "partial",
+    "tasting": "partial",
+    "history": "partial",
+    "comparison": "partial",
+    "recipes": "practice",
+    "base": "partial",
+    "distillation": "partial",
+    "filtration": "partial",
+    "water": "unverified",
+    "expressions": "partial",
+    "glossary": "partial"
+   },
+   "history": {
+    "founded_by": "United Spirits",
+    "year": "ไม่ระบุ",
+    "place": "อินเดีย",
+    "why": "เป็นวอดก้าของ United Spirits ที่ทำตลาดอินเดียในราคาเข้าถึง และมีดีกรี 42.8% ตามมาตรฐานท้องถิ่น",
+    "sources": [
+     "https://en.wikipedia.org/wiki/White_Mischief_(liquor)",
+     "https://talepost.com/best-vodka-brands-india/"
+    ],
+    "confidence": "partial"
+   },
+   "tasting_deep": {
+    "aroma_initial": "ธัญพืชอ่อน",
+    "aroma_mid": "แอลกอฮอล์",
+    "aroma_late": "ซิตรัสจาง",
+    "texture_body": "กลาง",
+    "sweetness": "ต่ำ",
+    "acidity": "ต่ำ",
+    "bitterness": "ต่ำ",
+    "finish_length": "สั้นถึงกลาง",
+    "how_to_taste": {
+     "glass": "copita หรือแก้วไวน์เล็ก",
+     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+     "water": "ไม่ต้องเติมน้ำ"
+    },
+    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "sources": [
+     "https://en.wikipedia.org/wiki/White_Mischief_(liquor)",
+     "https://talepost.com/best-vodka-brands-india/"
+    ],
+    "confidence": "partial"
+   },
+   "category_comparison": [
+    {
+     "vs": "Magic Moments Pure Grain Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 42.8% กับ 42.8%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "Smirnoff Red No. 21",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 42.8%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    },
+    {
+     "vs": "New Amsterdam Vodka",
+     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+     "different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 42.8%",
+     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+    }
+   ],
+   "must_know_recipes": [
+    {
+     "name": "Moscow Mule",
+     "ratio": "วอดก้า 45 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "method": "Build",
+     "glass": "Mug",
+     "why": "ดีกรีสูงจึงยังได้กลิ่นวอดก้าหลังผสม",
+     "beginner_mistake": "ใช้ 50 มล. ตามสูตร 40% จนร้อนคอ",
+     "source": "practice"
+    }
+   ],
+   "cocktails": [
+    {
+     "name": "Vodka Tonic",
+     "ratio": "วอดก้า 40 มล. โทนิก 120 มล.",
+     "method": "Build",
+     "glass": "Highball",
+     "adjustment": "40 มล. (ลดจาก 45 เพราะดีกรีสูง)",
+     "source": "practice"
+    }
+   ],
+   "food_pairing": {
+    "works_with": [
+     "คาเวียร์",
+     "ปลาเค็ม",
+     "ของว่างรสเค็ม"
+    ],
+    "avoid": [
+     "ของหวาน",
+     "อาหารรสเผ็ดจัด"
+    ],
+    "basis": "แนวปฏิบัติของบาร์",
+    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+   },
+   "label_glossary": [
+    {
+     "term": "วอดก้า (vodka)",
+     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "source": "https://eur-lex.europa.eu/"
+    },
+    {
+     "term": "ดีกรี 42.8%",
+     "meaning": "ดีกรีมาตรฐานตลาดอินเดีย สูงกว่าวอดก้าส่งออกทั่วไปที่ 40%",
+     "source": "https://en.wikipedia.org/wiki/White_Mischief_(liquor)"
+    },
+    {
+     "term": "กรอง: กรองก่อนบรรจุ",
+     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "source": "https://en.wikipedia.org/wiki/White_Mischief_(liquor)"
+    }
+   ],
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "history_timeline": [],
+   "guest_script": {
+    "thai": "ไวท์ มิสชีฟครับ 42.8% จากอินเดีย กลิ่นสะอาด เผ็ดกว่าปกติ ใช้ผสมครับ",
+    "phonetic": "White Mischief: wite MIS-chif",
+    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+   },
+   "selection_guide": {
+    "label_checks": [
+     "วัตถุดิบและโรงกลั่นบนฉลาก",
+     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+     "คำว่า distilled และ filtered ถ้าระบุ"
+    ],
+    "good_vs_mediocre": [
+     "วัตถุดิบชัดและปลายสะอาด",
+     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+    ],
+    "misconceptions": [],
+    "bar_value": "วอดก้าอินเดียของ United Spirits ในราคาเข้าถึง",
+    "note": "อ่านฉลาก: ระบุ 42.8% ABV และ United Spirits, เกณฑ์แยกของดีกับของธรรมดา: กลิ่นสะอาดแม้ดีกรีสูง ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: well มิกเซอร์"
+   },
+   "images": {
+    "bottle_image_url": "https://talepost.com/wp-content/uploads/2019/01/white.jpg",
+    "source_page": "https://talepost.com/best-vodka-brands-india/",
+    "confidence": "verified",
+    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+   },
+   "hay": "white mischief White Mischief Vodka 42.8% ไวท์ มิสชีฟ",
+   "base_detail": "ธัญพืช (ผู้ผลิตไม่ระบุชนิด)",
+   "distillation_detail": "กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "filtration": "กรองก่อนบรรจุ",
+   "water_source": "ไม่เปิดเผย",
+   "made_in": "อินเดีย (United Spirits)",
+   "abv_variants": "42.8% ABV",
+   "flavour_note": "",
+   "rivals_note": "เทียบกับ Magic Moments Pure Grain Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: กลั่นสามครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 42.8% กับ 42.8%. เทียบกับ Smirnoff Red No. 21: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 42.8%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืช (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 42.8%.",
+   "all_expressions": [
+    {
+     "name": "White Mischief Vodka",
+     "abv": "42.8%",
+     "production_difference": "ธัญพืช กลั่นหลายรอบ",
+     "taste_difference": "สะอาด เผ็ด",
+     "when_to_use": "ผสม",
+     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    }
+   ],
+   "all_expressions_note": "รุ่นที่ตรวจพบคือ White Mischief Vodka 42.8%",
+   "label_glossary_note": "คำบนฉลากที่ควรรู้: WHITE MISCHIEF, ULTRA PURE VODKA, 42.8% ABV, United Spirits",
+   "name": "White Mischief Vodka"
+  }
+ ],
+ "th": {}
+}
