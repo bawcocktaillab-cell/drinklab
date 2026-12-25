@@ -2258,6 +2258,156 @@
     "confidence": "none",
     "note": "ภาพมาจาก manifest data/img-vodka.json"
    }
+  },
+  {
+   "id": "hanson-of-sonoma",
+   "name": "Hanson of Sonoma Organic Vodka",
+   "name_th": "แฮนสัน ออฟ โซโนมา",
+   "name_en": "Hanson of Sonoma Organic Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grape",
+   "style_family": "วอดก้าองุ่น",
+   "base_material": "องุ่นออร์แกนิก",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 1,
+    "fruity": 2,
+    "woody": 0,
+    "earthy": 0,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://elcerritoliquor.com/products/hanson-orignal-vodka-750ml",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "blue-duck",
+   "name": "Blue Duck Rare Vodka",
+   "name_th": "บลู ดัค",
+   "name_en": "Blue Duck Rare Vodka",
+   "abv": "43%",
+   "country": "นิวซีแลนด์",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://neatdrinks.co.nz/products/blue-duck-rare-vodka-700ml",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "boris-jelzin",
+   "name": "Boris Jelzin Vodka",
+   "name_th": "บอริส เยลต์ซิน",
+   "name_en": "Boris Jelzin Vodka",
+   "abv": "37.5%",
+   "country": "ฝรั่งเศส (ผลิตเพื่อแบรนด์ยุโรป)",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.vinmonopolet.no/Land/Frankrike/Boris-Jelzin-Vodka/p/3428503",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "seagrams-extra-smooth",
+   "name": "Seagram's Extra Smooth Vodka",
+   "name_th": "ซีแกรมส์ เอ็กซ์ตรา สมูธ",
+   "name_en": "Seagram's Extra Smooth Vodka",
+   "abv": "40%",
+   "country": "สหรัฐอเมริกา",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 1,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 0,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 2
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://www.walmart.com/ip/Seagram-s-Extra-Smooth-Vodka/187891529",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
+  },
+  {
+   "id": "white-mischief",
+   "name": "White Mischief Vodka",
+   "name_th": "ไวท์ มิสชีฟ",
+   "name_en": "White Mischief Vodka",
+   "abv": "42.8%",
+   "country": "อินเดีย",
+   "style_key": "grain",
+   "style_family": "วอดก้าธัญพืช",
+   "base_material": "ธัญพืช (ไม่ระบุชนิด)",
+   "intensity_scores": {
+    "scale": "0-5",
+    "basis": "อนุมานจาก tasting note",
+    "sweet": 0,
+    "sour": 0,
+    "bitter": 0,
+    "spicy": 1,
+    "floral": 0,
+    "fruity": 0,
+    "woody": 0,
+    "earthy": 1,
+    "alcohol_heat": 3
+   },
+   "images": {
+    "bottle_image_url": null,
+    "source_page": "https://talepost.com/best-vodka-brands-india/",
+    "confidence": "none",
+    "note": "ภาพมาจาก manifest data/img-vodka.json"
+   }
   }
  ]
 }
