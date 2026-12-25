@@ -4,7 +4,7 @@
   "category_th": "วอดก้า",
   "language": "th",
   "version": "2.0",
-  "brand_count": 45,
+  "brand_count": 55,
   "style_count": 5,
   "standard": "โครงเดียวกับหมวดอื่น: ต่อขวดมีที่มา วัตถุดิบ วิธีกลั่น tasting เชิงลึก การใช้ในบาร์ และคำพูดกับลูกค้า",
   "no_pricing": "ไม่มีข้อมูลราคา"
@@ -69,7 +69,16 @@
     "koskenkorva",
     "moskovskaya",
     "nemiroff",
-    "vestal"
+    "vestal",
+    "soplica",
+    "krupnik",
+    "rs-platinum",
+    "rs-gold",
+    "stoli-gold",
+    "beluga-transatlantic",
+    "st-george",
+    "square-one",
+    "prairie"
    ],
    "sources": [
     {
@@ -137,7 +146,8 @@
     "zubrowka",
     "ketel-one-citroen",
     "van-gogh",
-    "absolut-citron"
+    "absolut-citron",
+    "zoladkowa-gorzka"
    ],
    "sources": [
     {
@@ -252,10 +262,20 @@
    "koskenkorva",
    "moskovskaya",
    "nemiroff",
-   "vestal"
+   "vestal",
+   "soplica",
+   "krupnik",
+   "rs-platinum",
+   "rs-gold",
+   "stoli-gold",
+   "beluga-transatlantic",
+   "st-george",
+   "square-one",
+   "prairie"
   ],
   "flavoured-2": [
-   "absolut-citron"
+   "absolut-citron",
+   "zoladkowa-gorzka"
   ],
   "potato-2": [
    "karlssons-gold"
