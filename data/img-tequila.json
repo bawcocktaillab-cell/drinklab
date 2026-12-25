@@ -270,5 +270,11 @@
   "w": 540,
   "h": 720
  },
- "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file."
+ "_coverage": "counts here are entries in this file, not coverage. what renders is the app resolving these on top of the records, so measure coverage on live pages, never from this file.",
+ "patron-anejo": {
+  "url": "https://www.patrontequila.com/binaries/content/gallery/patrontequila/products/patron-anejo/2025_bottle_anejo.png",
+  "source": "https://www.patrontequila.com/products/patron-anejo",
+  "w": 899,
+  "h": 1500
+ }
 }
