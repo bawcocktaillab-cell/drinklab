@@ -257,11 +257,11 @@ function invParse(raws) {
 /* ---------------- five labelled slots ---------------- */
 const SLOT_KEYS = ['base', 'sec', 'juice', 'syrup', 'puree'];
 const SLOT_DEFS = [
-  { k: 'base', th: 'เหล้าหลัก', en: 'Primary spirit', ph: 'เช่น Havana 3, จิน, รัม' },
-  { k: 'sec', th: 'เหล้ารอง', en: 'Secondary spirit or liqueur', ph: 'เช่น คัมปารี, กูราโซ, วิสกี้' },
-  { k: 'juice', th: 'น้ำผลไม้หรือสมุนไพร', en: 'Juice or herb', ph: 'เช่น มะนาว, เสาวรส, สะระแหน่' },
-  { k: 'syrup', th: 'น้ำเชื่อม', en: 'Syrup', ph: 'เช่น น้ำเชื่อม, ออร์เจียต, น้ำผึ้ง' },
-  { k: 'puree', th: 'เพียวเร่', en: 'Puree', ph: 'เช่น เพียวเร่เสาวรส, เพียวเร่มะม่วง' }
+  { k: 'base', th: 'เหล้าหลัก', en: 'Primary spirit', ph: 'เช่น Havana 3, จิน, รัม', phEn: 'e.g. Havana 3, gin, rum' },
+  { k: 'sec', th: 'เหล้ารอง', en: 'Secondary spirit or liqueur', ph: 'เช่น คัมปารี, กูราโซ, วิสกี้', phEn: 'e.g. Campari, curaçao, whisky' },
+  { k: 'juice', th: 'น้ำผลไม้หรือสมุนไพร', en: 'Juice or herb', ph: 'เช่น มะนาว, เสาวรส, สะระแหน่', phEn: 'e.g. lime, passion fruit, mint' },
+  { k: 'syrup', th: 'น้ำเชื่อม', en: 'Syrup', ph: 'เช่น น้ำเชื่อม, ออร์เจียต, น้ำผึ้ง', phEn: 'e.g. simple syrup, orgeat, honey' },
+  { k: 'puree', th: 'เพียวเร่', en: 'Puree', ph: 'เช่น เพียวเร่เสาวรส, เพียวเร่มะม่วง', phEn: 'e.g. passion fruit puree, mango puree' }
 ];
 function invSlotsActive() {
   const s = S.mixer.slots || {};
@@ -333,7 +333,7 @@ function invSlotHTML() {
     return `<div class="slot">
       <label class="slot-lab" for="slot-${d.k}">${esc(g2(d.th, d.en))}</label>
       <div class="slot-in">
-        <input id="slot-${d.k}" data-slot="${d.k}" type="text" list="dl-${d.k}" value="${esc(val)}" autocomplete="off" placeholder="${esc(d.ph)}">
+        <input id="slot-${d.k}" data-slot="${d.k}" type="text" list="dl-${d.k}" value="${esc(val)}" autocomplete="off" placeholder="${esc(g2(d.ph, d.phEn || d.ph))}">
         ${val ? `<button type="button" class="slot-x" data-clearslot="${d.k}" aria-label="${esc(g2('ลบ', 'Clear'))}">×</button>` : ''}
       </div>
       <datalist id="dl-${d.k}">${invSlotOptions(d.k).map(o => `<option value="${esc(o)}"></option>`).join('')}</datalist>

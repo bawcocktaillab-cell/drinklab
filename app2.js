@@ -715,10 +715,20 @@ function viewSpirits() {
   };
   const spirits = list.filter(c => c.kind !== 'modifier');
   const mods = list.filter(c => c.kind === 'modifier');
-  const rows = spirits.map(row).join('');
+  /* rum is the app's home shelf, so it is not in the category index: it leads this page */
+  const rumCount = (S.en && S.en.brands ? S.en.brands.length : 0) || 78;
+  const rumRow = `<a class="card catrow" href="#/">
+    <div class="body">
+      <h3>${esc(g2('รัม', 'Rum'))}</h3>
+      <div class="th-name">${esc(isTH() ? 'Rum' : '')}</div>
+      <div class="meta">${esc(g2('เกาะและประเทศผู้ผลิต', 'islands and countries'))} · 9 ${esc(g2('กลุ่ม', 'groups'))}</div>
+      <div class="style">${esc(rumCount + ' ' + g2('ขวด', 'bottles'))}</div>
+    </div>
+  </a>`;
+  const rows = rumRow + spirits.map(row).join('');
   const modRows = mods.map(row).join('');
   return `<div class="hero">
-    <div class="eyebrow">${esc(g2('เหล้าอื่น', 'OTHER SPIRITS'))} · ${spirits.length}</div>
+    <div class="eyebrow">${esc(g2('เหล้าอื่น', 'OTHER SPIRITS'))} · ${spirits.length + 1}</div>
     <h1>${esc(g2('เหล้าหลายชนิด หนึ่งคลัง', 'Every spirit, one library'))}</h1>
     <p>${esc(g2('แต่ละชนิดมีหน้าของตัวเอง แบ่งกลุ่มตามแกนที่สำคัญจริงของมัน พร้อมประวัติ การผลิต การชิม ค็อกเทล และคำพูดกับแขก และจะค่อย ๆ เติมขวดลงไปเมื่อข้อมูลผ่านการตรวจแล้ว',
       'Each spirit has its own page, grouped by the axis that actually matters for it, with history, production, tasting, cocktails and the words for a guest. Bottles land in as the researched data arrives.'))}</p>

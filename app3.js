@@ -348,7 +348,7 @@ function renderNow() {
   if (!DR.idx && document.getElementById('statDrinks')) {
     ensureDrinks().then(() => { const e = document.getElementById('statDrinks'); if (e && DR.idx) e.textContent = Object.keys(DR.idx).length; }).catch(() => { });
   }
-  $$('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
+  $$('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === ((tab === 'home' || tab === 'gin') ? 'spirits' : tab)));
   window.scrollTo(0, 0);
   if (q.get('only')) {
     const id = q.get('only').indexOf('s-') === 0 ? q.get('only') : 's-' + q.get('only');
