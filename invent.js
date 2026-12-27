@@ -645,6 +645,34 @@ function invTitleWord(s) {
   if (hit) return INV_TITLE[hit];
   return t.split(/\s+/).filter(w => !/^[&+]/.test(w)).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 }
+/* Generated text is built once and kept on the result object, so it has to be built in
+   both languages here; the card and the copy button then pick one with isTH(). */
+function bothLangs(fn) {
+  const cur = S.lang;
+  S.lang = 'th'; const th = fn();
+  S.lang = 'en'; const en = fn();
+  S.lang = cur;
+  return { th: th, en: en };
+}
+function invPick(pair) {
+  if (pair == null) return '';
+  if (typeof pair === 'object' && !Array.isArray(pair) && 'th' in pair && 'en' in pair) return isTH() ? pair.th : pair.en;
+  return pair;
+}
+/* the English name of an ingredient we only hold in Thai */
+function enOf(th) {
+  try {
+    const h = (typeof ilxFind === 'function') ? ilxFind(th)[0] : null;
+    if (h && h.e && h.e.keys && h.e.keys.length) return h.e.keys[0];
+  } catch (e) { }
+  return th;
+}
+function ingLabel(p) {
+  if (isTH()) return p.th;
+  if (p.en && p.en !== p.th) return p.en;
+  return enOf(p.th);
+}
+
 function invName(d, dirs) {
   const named = d.parts.filter(p => !p.auto);
   const aroma = named.filter(p => p.role === 'aroma' || p.role === 'accent')[0];
@@ -710,19 +738,25 @@ function invWhyList(d, bal, dirs, comps) {
     const s = b.intensity_scores || {};
     const dirWord = (dirs && dirs.length ? dirs : ['fruity']).filter(x => x !== 'spirit').slice(0, 2);
     const bits = dirWord.map(x => `${u('intensity.' + x)} ${Math.round(Number(s[x] || 0))}/5`);
-    out.push(`${b.name}${bits.length ? ' ได้' + bits.join(' · ') : ''}${d.pairNote ? ' · ' + d.pairNote : ''}`);
+    const bitsEn = dirWord.map(x => `${u('intensity.' + x)} ${Math.round(Number(s[x] || 0))}/5`);
+    out.push(g2(`${b.name}${bits.length ? ' ได้' + bits.join(' · ') : ''}${d.pairNote ? ' · ' + invPick(d.pairNote) : ''}`,
+      `${b.name}${bitsEn.length ? ' scores ' + bitsEn.join(' · ') : ''}${d.pairNote ? ' · ' + invPick(d.pairNote) : ''}`));
   } else if (d.baseName) {
-    out.push(`ฐานคือ ${d.baseName} ${d.baseAbv}% ตามที่พิมพ์ไว้`);
+    out.push(g2(`ฐานคือ ${d.baseName} ${d.baseAbv}% ตามที่พิมพ์ไว้`, `the base is ${enOf(d.baseName)} at ${d.baseAbv}%, as typed`));
   }
   if (bal.acidEq >= 3) {
     const rr = bal.sugar / bal.acidEq;
-    const verdict = rr > 0.42 ? 'หวานนำ' : rr < 0.28 ? 'เปรี้ยวนำ' : 'สมดุลแบบซาวร์';
-    out.push(`น้ำตาล ${bal.sugar.toFixed(0)} กรัม ต่อกรดระดับมะนาว ${bal.acidEq.toFixed(0)} มล. = ${rr.toFixed(2)} กรัม/มล. → ${verdict}${bal.wantSweet && rr > 0.42 ? ' ตามที่เลือกให้หวาน' : bal.wantSour && rr < 0.28 ? ' ตามที่เลือกให้เปรี้ยว' : ''}`);
+    const sweet = rr > 0.42, sour = rr < 0.28;
+    out.push(g2(
+      `น้ำตาล ${bal.sugar.toFixed(0)} กรัม ต่อกรดระดับมะนาว ${bal.acidEq.toFixed(0)} มล. = ${rr.toFixed(2)} กรัม/มล. → ${sweet ? 'หวานนำ' : sour ? 'เปรี้ยวนำ' : 'สมดุลแบบซาวร์'}${bal.wantSweet && sweet ? ' ตามที่เลือกให้หวาน' : bal.wantSour && sour ? ' ตามที่เลือกให้เปรี้ยว' : ''}`,
+      `${bal.sugar.toFixed(0)} g sugar to ${bal.acidEq.toFixed(0)} ml lime-level acid = ${rr.toFixed(2)} g/ml -> ${sweet ? 'sweet-leaning' : sour ? 'sour-leaning' : 'sour-balanced'}${bal.wantSweet && sweet ? ', as you asked for sweet' : bal.wantSour && sour ? ', as you asked for sour' : ''}`));
   } else {
-    out.push(`สูตรนี้ไม่ใช้มะนาวหรือน้ำส้มสายชู ความสมดุลจึงมาจากความขมและน้ำตาลแค่แตะปาก`);
+    out.push(g2(`สูตรนี้ไม่ใช้มะนาวหรือน้ำส้มสายชู ความสมดุลจึงมาจากความขมและน้ำตาลแค่แตะปาก`,
+      `No lime or vinegar here, so the balance comes from bitterness and only a touch of sugar`));
   }
-  out.push(INV_STYLES[d.styleKey].why);
-  out.push(`เสิร์ฟในแก้ว${glassTH(d.glass) || d.glass} เพราะ${d.glassWhy}`);
+  out.push(g2(INV_STYLES[d.styleKey].why, STYLE_WHY_EN[d.styleKey] || INV_STYLES[d.styleKey].why));
+  out.push(g2(`เสิร์ฟในแก้ว${glassTH(d.glass) || d.glass} เพราะ${d.glassWhy}`,
+    `Served in a ${String(d.glass).toLowerCase()} because ${d.glassWhyEn || ''}`));
   return out;
 }
 
@@ -783,14 +817,14 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   d.shrunk = shrunk;
   const nm = invName(d, dirs);
   d.name = nm.en; d.nameTh = nm.th;
-  d.method = invMethodText(d);
-  d.styleLabel = (styleKey === 'rocks' && /เขย่า/.test(d.method)) ? 'ร็อกส์ เขย่า' : (STYLE_TH[styleKey] || '');
-  d.styleLabelEn = (styleKey === 'rocks' && /เขย่า/.test(d.method)) ? 'Rocks, shaken' : (STYLE_EN[styleKey] || '');
+  d.method = bothLangs(() => invMethodText(d));
+  d.styleLabel = (styleKey === 'rocks' && /เขย่า/.test(d.method.th)) ? 'ร็อกส์ เขย่า' : (STYLE_TH[styleKey] || '');
+  d.styleLabelEn = (styleKey === 'rocks' && /เขย่า/.test(d.method.th)) ? 'Rocks, shaken' : (STYLE_EN[styleKey] || '');
   const sweetPart0 = d.parts.filter(p => p.role === 'sweet')[0];
   d.sweetEn = sweetPart0 ? (sweetPart0.en || sweetPart0.th) : d.sweetName;
-  d.garnish = invGarnish(d);
-  d.steps = invSteps(d);
-  d.why = invWhyList(d, bal, dirs, comps);
+  d.garnish = bothLangs(() => invGarnish(d));
+  d.steps = bothLangs(() => invSteps(d));
+  d.why = bothLangs(() => invWhyList(d, bal, dirs, comps));
   d.index = i;
   return d;
 }
@@ -851,20 +885,24 @@ function invAll() {
         const o = pr[sec2] || {};
         Object.keys(o).forEach(k => (o[k] || []).forEach(x => {
           const nx = normIng(x);
-          if (nx.length >= 3 && have.indexOf(nx) >= 0) pn = pn || `คู่จับคู่ที่บันทึกไว้มี ${x}`;
+          if (nx.length >= 3 && have.indexOf(nx) >= 0) pn = pn || { th: `คู่จับคู่ที่บันทึกไว้มี ${x}`, en: `the recorded pairings list ${x}` };
         }));
       });
       d.pairNote = pn;
     }
 
     const rawNames = comps.map(c => normIng(c.raw));
-    d.notes = invNoteText(d, band, comps).concat(
+    d.notes = bothLangs(() => invNoteText(d, band, comps).concat(
       parsed.notes.filter(x => x.k === 'unknown' && rawNames.indexOf(normIng(x.raw)) >= 0)
-        .map(x => x.r === 'sweet' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นไซรัป จึงใช้เป็นตัวหวาน (ถือว่าน้ำตาล 50%)`
-          : x.r === 'mod' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นลิเคียว จึงใช้เป็นตัวกลาง (ถือว่ามีน้ำตาล 25%)`
-          : x.r === 'acid' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นน้ำผลไม้ จึงใช้เป็นตัวเปรี้ยว`
-          : `ไม่รู้จัก "${x.raw}" จึงใส่เป็นตัวเสริมกลิ่น และถือว่าเป็นไซรัปหรือน้ำผลไม้ ถ้าเป็นอย่างอื่นบอกได้`)
-    );
+        .map(x => x.r === 'sweet' ? g2(`ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นไซรัป จึงใช้เป็นตัวหวาน (ถือว่าน้ำตาล 50%)`,
+          `"${x.raw}" is not in the lexicon, but the name says syrup, so it sweetens (counted as 50% sugar)`)
+          : x.r === 'mod' ? g2(`ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นลิเคียว จึงใช้เป็นตัวกลาง (ถือว่ามีน้ำตาล 25%)`,
+            `"${x.raw}" is not in the lexicon, but the name says liqueur, so it sits in the middle (counted as 25% sugar)`)
+          : x.r === 'acid' ? g2(`ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นน้ำผลไม้ จึงใช้เป็นตัวเปรี้ยว`,
+            `"${x.raw}" is not in the lexicon, but the name says juice, so it supplies the acid`)
+          : g2(`ไม่รู้จัก "${x.raw}" จึงใส่เป็นตัวเสริมกลิ่น และถือว่าเป็นไซรัปหรือน้ำผลไม้ ถ้าเป็นอย่างอื่นบอกได้`,
+            `"${x.raw}" is not in the lexicon, so it goes in as an accent and is counted as a syrup or juice; say so if it is something else`))
+    ));
     out.push(d);
   }
   S.invResults = out;
@@ -880,8 +918,8 @@ function invText(d) {
   d.parts.forEach(p => L.push(isTH()
     ? `· ${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} (${ROLE_TH[p.role] || ''})`
     : `· ${p.en || p.th} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} (${ROLE_EN[p.role] || ''})`));
-  L.push(g2('วิธี: ', 'Method: ') + d.method);
-  L.push(g2('ตกแต่ง: ', 'Garnish: ') + d.garnish);
+  L.push(g2('วิธี: ', 'Method: ') + invPick(d.method));
+  L.push(g2('ตกแต่ง: ', 'Garnish: ') + invPick(d.garnish));
   L.push(isTH()
     ? `สมดุล: น้ำตาล ${d.bal.sugar.toFixed(0)} ก. · กรด ${d.bal.acidEq.toFixed(0)} มล. · ${(d.bal.sugar / Math.max(1, d.bal.acidEq)).toFixed(2)} ก./มล.`
     : `Balance: ${d.bal.sugar.toFixed(0)} g sugar · ${d.bal.acidEq.toFixed(0)} ml acid · ${(d.bal.sugar / Math.max(1, d.bal.acidEq)).toFixed(2)} g/ml`);
@@ -889,19 +927,20 @@ function invText(d) {
 }
 function invCard(d, i) {
   const mlTxt = p => p.dash ? p.ml + g2(' แดช', ' dash') : p.ml + ' ' + g2('มล.', 'ml');
-  const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(g2(p.th, p.en || p.th))}</td><td class="role">${esc(g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || ''))}</td></tr>`).join('');
-  const why = d.why.map(x => `<li>${esc(x)}</li>`).join('');
-  const notes = d.notes.length ? `<div class="mixnote">${d.notes.map(esc).join('<br>')}</div>` : '';
-  const steps = d.steps.map(x => `<li>${esc(x)}</li>`).join('');
+  const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(ingLabel(p))}</td><td class="role">${esc(g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || ''))}</td></tr>`).join('');
+  const why = invPick(d.why).map(x => `<li>${esc(x)}</li>`).join('');
+  const notesArr = invPick(d.notes) || [];
+  const notes = notesArr.length ? `<div class="mixnote">${notesArr.map(esc).join('<br>')}</div>` : '';
+  const steps = invPick(d.steps).map(x => `<li>${esc(x)}</li>`).join('');
   const b = d.bal;
   return `<div class="result inv">
     <div class="rank"><span>#${i + 1} · ${esc(g2(d.styleLabel || STYLE_TH[d.styleKey], d.styleLabelEn || STYLE_EN[d.styleKey]))}</span><span class="abvtag">~${b.abv.toFixed(0)}% ABV</span></div>
     <h3>${biText(d.nameTh, d.name)}</h3>
-    <div class="by">${d.base ? `<a href="#/brand/${esc(d.base.id)}" style="color:var(--gold-2)">${esc(d.base.name)}</a> · ${d.baseAbv}%` : esc(d.baseName)}</div>
+    <div class="by">${d.base ? `<a href="#/brand/${esc(d.base.id)}" style="color:var(--gold-2)">${esc(d.base.name)}</a> · ${d.baseAbv}%` : esc(isTH() ? d.baseName : enOf(d.baseName))}</div>
     <table class="spec"><tbody>${rows}</tbody></table>
-    <div class="line"><b>${esc(g2('วิธี', 'Method'))}</b>${esc(d.method)}</div>
+    <div class="line"><b>${esc(g2('วิธี', 'Method'))}</b>${esc(invPick(d.method))}</div>
     <div class="line"><b>${esc(g2('แก้ว', 'Glass'))}</b>${esc(g2(glassTH(d.glass) || d.glass, d.glass))}</div>
-    <div class="line"><b>${esc(g2('ตกแต่ง', 'Garnish'))}</b>${esc(d.garnish)}</div>
+    <div class="line"><b>${esc(g2('ตกแต่ง', 'Garnish'))}</b>${esc(invPick(d.garnish))}</div>
     <div class="balance">
       <div><span>ABV</span><b>${b.abv.toFixed(1)}%</b></div>
       <div><span>${esc(g2('น้ำตาล', 'Sugar'))}</span><b>${b.sugar.toFixed(0)} ${esc(g2('ก.', 'g'))}</b></div>
