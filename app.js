@@ -751,10 +751,11 @@ const DEEP_KEYS = [['aroma_initial', 'labels.aromaInitial'], ['aroma_mid', 'labe
   ['acidity', 'labels.acidity'], ['bitterness', 'labels.bitterness'], ['astringency', 'labels.astringency'],
   ['finish_length', 'labels.finishLength']];
 
-function npList(items) {
+function npList(items, base) {
   if (!items || !items.length) return '';
+  /* each item is its own overlay key so the Thai mode can translate the list too */
   return `<div class="subsec-label">${esc(u('common.notPublished'))}</div>
-    <div class="src-list">${items.map(i => esc(i)).join(' · ')}</div>`;
+    <div class="src-list">${items.map((i, k) => fld(base + '[' + k + ']', i, 'span', '')).join(' · ')}</div>`;
 }
 function sourcesBlock(list) {
   if (!list || !list.length) return '';
@@ -852,11 +853,11 @@ function brandProduction(b) {
     ${p.defining_step ? kv('labels.note', fld('b.' + b.id + '.production.defining_step', p.defining_step)) : ''}
     <div class="subsec-label">${esc(u('brand.distillation'))}</div>
     ${dist}
-    ${npList(dd.not_published)}
+    ${npList(dd.not_published, 'b.' + b.id + '.distillation_detail.not_published')}
     ${sourcesBlock(dd.sources)}
     <div class="subsec-label">${esc(u('brand.fermentation'))}</div>
     ${ferm}
-    ${npList(fc.not_published)}
+    ${npList(fc.not_published, 'b.' + b.id + '.fermentation_and_cask.not_published')}
     ${sourcesBlock(fc.sources)}`);
 }
 
