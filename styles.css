@@ -362,6 +362,28 @@ td.num b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:
 .opt .en{font-size:11px;color:var(--muted)}
 .opt.on{background:var(--gold);border-color:var(--gold);color:#1a1208;font-weight:600}
 .opt.on .en{color:rgba(26,18,8,.62)}
+.ingadd{display:flex;gap:8px;align-items:stretch}
+.ingadd input{
+  flex:1;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.03);color:var(--cream);font-size:15.5px;font-family:var(--sans);outline:0;
+}
+.ingadd input::placeholder{color:var(--muted)}
+.ingadd input:focus{border-color:rgba(199,154,63,.6)}
+.ingadd button{
+  padding:0 18px;border-radius:12px;border:1px solid rgba(199,154,63,.45);
+  background:rgba(199,154,63,.12);color:var(--gold-2);font-size:15px;font-weight:600;cursor:pointer;
+}
+.ingchips{margin-top:10px}
+.ingchip .x{margin-left:2px;font-size:15px;line-height:1;opacity:.7}
+.hint{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.45}
+.buildline{font-size:13px;color:var(--muted);margin-top:10px}
+.buildline b{color:var(--gold-2);font-weight:400}
+.mixnote{
+  margin-top:10px;font-size:12.5px;color:var(--muted);line-height:1.5;
+  padding:10px 12px;border-left:2px solid rgba(199,154,63,.5);background:rgba(199,154,63,.05);
+}
+.result .hits{font-size:12.5px;color:var(--gold-2);margin-top:8px}
+.result .hits b{font-weight:600}
 .stepper{display:flex;align-items:center;gap:14px}
 .stepper button{
   width:44px;height:44px;border-radius:12px;border:1px solid var(--line);

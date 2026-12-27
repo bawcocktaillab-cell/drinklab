@@ -317,10 +317,13 @@ function renderNow() {
   else if (seg[0] === 'regions') html = viewRegions(seg[1]);
   else if (seg[0] === 'compare') { html = viewCompare(); tab = 'compare'; }
   else if (seg[0] === 'mixer') {
-    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('str') || q.get('n'))) {
+    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('dirs') || q.get('str') || q.get('strs') || q.get('ing') || q.get('glass') || q.get('n'))) {
       S.mixerHash = location.hash;
-      if (q.get('dir')) S.mixer.dir = q.get('dir');
-      if (q.get('str')) S.mixer.strength = q.get('str');
+      const qd = q.get('dirs') || q.get('dir'), qs = q.get('strs') || q.get('str');
+      if (qd) S.mixer.dirs = qd.split(',').map(x => x.trim()).filter(x => DIRS.indexOf(x) >= 0);
+      if (qs) S.mixer.strs = qs.split(',').map(x => x.trim()).filter(x => STR_TARGET[x] !== undefined);
+      if (q.get('ing')) S.mixer.ings = q.get('ing').split(',').map(x => x.trim()).filter(Boolean);
+      if (q.get('glass')) S.mixer.glass = q.get('glass').split(',').map(x => x.trim()).filter(x => GLASSES.indexOf(x) >= 0);
       if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 2));
       S.mixerResults = generate();
     }
@@ -373,6 +376,33 @@ function applyLang(l) {
 }
 
 /* ---------------- events ---------------- */
+function mixerChanged() {
+  if (S.mixerResults) S.mixerResults = generate();
+  render();
+}
+function addIngredient() {
+  const box = $('#inging');
+  if (!box) return;
+  const raw = box.value.trim().replace(/\s+/g, ' ');
+  if (!raw) return;
+  const terms = ingTerms(raw);
+  const dup = (S.mixer.ings || []).some(x => {
+    const t = ingTerms(x);
+    return t.length && t.length === terms.length && t.every(v => terms.indexOf(v) >= 0);
+  });
+  if (!dup && S.mixer.ings.length < 8) S.mixer.ings.push(raw.slice(0, 32));
+  box.value = '';
+  S.mixerResults = generate();
+  render();
+  const again = $('#inging');
+  if (again) again.focus();
+}
+function onKey(e) {
+  if (e.target && e.target.id === 'inging' && e.key === 'Enter') {
+    e.preventDefault();
+    addIngredient();
+  }
+}
 function onClick(e) {
   const t = e.target;
   const langBtn = t.closest('[data-lang-btn]');
@@ -400,12 +430,18 @@ function onClick(e) {
     return;
   }
   const dirBtn = t.closest('[data-dir]');
-  if (dirBtn) { S.mixer.dir = dirBtn.dataset.dir; S.mixerResults = null; render(); return; }
+  if (dirBtn) { toggleIn(S.mixer.dirs, dirBtn.dataset.dir); mixerChanged(); return; }
   const strBtn = t.closest('[data-str]');
-  if (strBtn) { S.mixer.strength = strBtn.dataset.str; S.mixerResults = null; render(); return; }
+  if (strBtn) { toggleIn(S.mixer.strs, strBtn.dataset.str); mixerChanged(); return; }
+  const glassBtn = t.closest('[data-glass]');
+  if (glassBtn) { toggleIn(S.mixer.glass, glassBtn.dataset.glass); mixerChanged(); return; }
+  const rmIng = t.closest('[data-rming]');
+  if (rmIng) { S.mixer.ings.splice(Number(rmIng.dataset.rming), 1); mixerChanged(); return; }
+  if (t.closest('#inggo')) { addIngredient(); return; }
   const step = t.closest('[data-step]');
   if (step) {
     S.mixer.count = Math.max(1, Math.min(5, S.mixer.count + Number(step.dataset.step)));
+    if (S.mixerResults) S.mixerResults = generate();
     render();
     return;
   }
@@ -698,6 +734,7 @@ async function boot() {
     buildIndex();
     document.addEventListener('click', onClick);
     document.addEventListener('input', onInput);
+    document.addEventListener('keydown', onKey);
     window.addEventListener('hashchange', render);
     applyLang(S.lang);
     /* Rum packshots live in data/img-rum.json but the rum records render before it loads,

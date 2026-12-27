@@ -136,36 +136,142 @@ function pairingHit(b, a) {
   const names = a.parts.map(p => p.name).join(' ');
   return lists.filter(x => x.length > 3 && names.includes(x.slice(0, 6))).slice(0, 2);
 }
-function scoreDrink(b, c, dir, strength) {
-  const s = b.intensity_scores || {};
-  const a = analyse(b, c);
-  let rumPart, mixPart, dimUsed;
-  if (dir === 'spirit') {
-    rumPart = ((Number(s.alcohol_heat || 0) + Number(s.woody || 0)) / 10);
-    mixPart = Math.min(1, Math.max(0, (a.spiritShare - 0.5) * 2.2));
-    dimUsed = 'alcohol_heat';
-  } else {
-    rumPart = Number(s[dir] || 0) / 5;
-    mixPart = a.f[dir] || 0;
-    dimUsed = dir;
+const STR_TARGET = { light: 9, medium: 17, strong: 27 };
+const GLASSES = ['Coupe', 'Rocks', 'Highball', 'Collins', 'Hurricane', 'Tiki mug', 'Copper mug', 'Toddy', 'Copita'];
+const GLASS_TH_EXTRA = { 'Copper mug': 'ถ้วยทองแดง' };
+function glassTH(g) { return S.th.glasses[g] || GLASS_TH_EXTRA[g] || ''; }
+
+function toggleIn(arr, v) {
+  const i = arr.indexOf(v);
+  if (i >= 0) arr.splice(i, 1); else arr.push(v);
+}
+function glassKey(g) {
+  if (!g) return '';
+  if (/toddy|heatproof/i.test(g)) return 'Toddy';
+  if (/tiki/i.test(g)) return 'Tiki mug';
+  if (/copper/i.test(g)) return 'Copper mug';
+  if (/collins/i.test(g)) return 'Collins';
+  if (/highball/i.test(g)) return 'Highball';
+  if (/coupe/i.test(g)) return 'Coupe';
+  if (/rocks/i.test(g)) return 'Rocks';
+  if (/hurricane/i.test(g)) return 'Hurricane';
+  if (/copita/i.test(g)) return 'Copita';
+  return '';
+}
+function strBand(strs) {
+  const vals = (strs || []).map(k => STR_TARGET[k]).filter(v => v !== undefined);
+  if (!vals.length) return { lo: 0, hi: 99, any: true };
+  return { lo: Math.min.apply(null, vals), hi: Math.max.apply(null, vals), any: false };
+}
+/* ingredient text -> match terms. Thai input is mapped back through the LEX
+   lexicon so "มะนาว" finds "lime juice"; anything unmatched stays as-is and is
+   reported to the user instead of silently doing nothing. */
+function normIng(s) {
+  return String(s == null ? '' : s).toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9ก-๙ ]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function ingTerms(raw) {
+  const t = normIng(raw);
+  if (!t) return [];
+  if (/[ก-๙]/.test(t)) {
+    const hits = [];
+    LEX_KEYS.forEach(k => {
+      const th = normIng(LEX[k]);
+      if (th && th.length >= 2 && t.indexOf(th) >= 0 && hits.indexOf(normIng(k)) < 0) hits.push(normIng(k));
+    });
+    return hits.length ? hits : [t];
   }
+  return [t];
+}
+function partHas(name, term) {
+  if (!term) return false;
+  const p = normIng(name);
+  if (!p) return false;
+  if (p.indexOf(term) >= 0) return true;
+  if (term.length >= 4 && p.length >= 3 && term.indexOf(p) >= 0) return true;
+  return false;
+}
+function ingHitNames(a, raw) {
+  const terms = ingTerms(raw);
+  if (!terms.length) return [];
+  return (a.parts || []).filter(p => terms.some(t => partHas(p.name, t))).map(p => p.name);
+}
+function hitCount(a, raws) {
+  return (raws || []).filter(raw => ingHitNames(a, raw).length).length;
+}
+function ingLexicon() {
+  if (S.ingLex) return S.ingLex;
+  const count = {};
+  (S.mix || []).forEach(b => (b.cocktails || []).forEach(c => {
+    parseParts(c.ratio).forEach(p => {
+      const n = String(p.name || '').trim();
+      if (n.length >= 3 && n.length <= 28) count[n] = (count[n] || 0) + 1;
+    });
+  }));
+  S.ingLex = Object.keys(count).sort((x, y) => count[y] - count[x]).slice(0, 260);
+  return S.ingLex;
+}
+function dirScoreOf(b, c, a, dir, pair) {
+  const s = b.intensity_scores || {};
+  const bonus = pair.length ? 0.12 : 0;
+  if (dir === 'spirit') {
+    const rumPart = ((Number(s.alcohol_heat || 0) + Number(s.woody || 0)) / 10);
+    const mixPart = Math.min(1, Math.max(0, (a.spiritShare - 0.5) * 2.2));
+    return { sc: Math.min(1, 0.44 * rumPart + 0.46 * mixPart + bonus), rumPart, mixPart, dim: 'alcohol_heat', mixShare: 0 };
+  }
+  const rumPart = Number(s[dir] || 0) / 5;
+  const mixPart = a.f[dir] || 0;
+  return { sc: Math.min(1, 0.44 * rumPart + 0.46 * mixPart + bonus), rumPart, mixPart, dim: dir, mixShare: a.share[dir] || 0 };
+}
+function scoreDrink(b, c, dirs, band, raws) {
+  const a = analyse(b, c);
   const pair = pairingHit(b, a);
-  const dirScore = Math.min(1, 0.44 * rumPart + 0.46 * mixPart + (pair.length ? 0.12 : 0));
-  const target = strength === 'light' ? 9 : strength === 'medium' ? 17 : 27;
-  const strScore = Math.max(0, 1 - Math.abs(a.abv - target) / 11);
-  const total = 0.62 * dirScore + 0.38 * strScore;
-  return { b, c, a, total, dirScore, strScore, rumPart, mixPart, dimUsed, pair, mixShare: (dir === 'spirit' ? 0 : (a.share[dir] || 0)) };
+  let dirScore = 0, best = null;
+  (dirs || []).forEach(d => {
+    const r = dirScoreOf(b, c, a, d, pair);
+    dirScore += r.sc;
+    if (!best || r.sc > best.sc) best = r;
+  });
+  if (dirs && dirs.length) dirScore = dirScore / dirs.length;
+  let strScore;
+  if (band.any) strScore = 1;
+  else if (band.lo === band.hi) strScore = Math.max(0, 1 - Math.abs(a.abv - band.lo) / 11);
+  else if (a.abv >= band.lo && a.abv <= band.hi) strScore = 1;
+  else strScore = Math.max(0, 1 - Math.min(Math.abs(a.abv - band.lo), Math.abs(a.abv - band.hi)) / 11);
+  const quality = (dirs && dirs.length) ? (0.62 * dirScore + 0.38 * strScore) : strScore;
+  return {
+    b, c, a, dirScore, strScore, quality, pair,
+    hit: hitCount(a, raws),
+    dimUsed: best ? best.dim : 'sweet',
+    rumPart: best ? best.rumPart : 0,
+    mixPart: best ? best.mixPart : 0,
+    mixShare: best ? best.mixShare : 0
+  };
 }
 function generate() {
-  const dir = S.mixer.dir, strength = S.mixer.strength, n = S.mixer.count;
+  const dirs = (S.mixer.dirs || []).slice();
+  const band = strBand(S.mixer.strs);
+  const glass = (S.mixer.glass || []).slice();
+  const raws = (S.mixer.ings || []).slice();
+  const n = S.mixer.count;
   const pool = [];
   (S.mix || []).forEach(b => (b.cocktails || []).forEach(c => {
     if (/not recommended|^neat/i.test(c.name)) return;
-    pool.push(scoreDrink(b, c, dir, strength));
+    pool.push(scoreDrink(b, c, dirs, band, raws));
   }));
-  pool.sort((x, y) => y.total - x.total);
+  let cand = pool, glassRelaxed = false, ingRelaxed = false;
+  if (glass.length) {
+    const g = pool.filter(r => glass.indexOf(glassKey(r.c.glass)) >= 0);
+    if (g.length >= Math.max(3, n)) cand = g; else glassRelaxed = true;
+  }
+  if (raws.length) {
+    const full = cand.filter(r => r.hit > 0);
+    if (full.length >= Math.max(2, Math.min(n, 3))) cand = full; else ingRelaxed = true;
+  }
+  cand.sort((x, y) => (raws.length && y.hit !== x.hit) ? (y.hit - x.hit) : (y.quality - x.quality));
   const seen = new Set(), first = [], rest = [], usedB = new Set();
-  for (const s of pool) {
+  for (const s of cand) {
     const k = s.c.name.toLowerCase().replace(/\s*\(.*?\)/g, '');
     if (seen.has(k)) continue;
     seen.add(k);
@@ -173,16 +279,28 @@ function generate() {
   }
   const out = first.slice(0, n);
   while (out.length < n && rest.length) out.push(rest.shift());
+  const unmatched = raws.filter(raw => !pool.some(r => ingHitNames(r.a, raw).length));
+  if (unmatched.length === raws.length) ingRelaxed = false;
+  S.mixerNotes = { glassRelaxed, ingRelaxed, unmatched };
   return out;
 }
+function mixerNotes() {
+  const n = S.mixerNotes || {};
+  const out = [];
+  if (n.glassRelaxed) out.push(esc(u('mixer.glassRelaxed')));
+  if (n.ingRelaxed) out.push(esc(u('mixer.ingRelaxed')));
+  (n.unmatched || []).forEach(x => out.push(esc(u('mixer.noIng')) + ' "' + esc(x) + '"'));
+  return out.length ? `<div class="mixnote">${out.join('<br>')}</div>` : '';
+}
 function whyText(r) {
-  const dir = S.mixer.dir;
   const dimTH = u('intensity.' + r.dimUsed);
   const pct = Math.min(100, Math.round((r.mixShare || 0) * 100));
+  const hn = (S.mixer.ings || []).filter(raw => ingHitNames(r.a, raw).length);
   if (isTH()) {
     const bits = [];
     if (r.mixPart >= 0.35) bits.push(`ส่วนผสมในสูตรดึงรส${dimTH}อยู่แล้ว (ราว ${pct}% ของแก้ว)`);
     if (r.rumPart >= 0.4) bits.push(`รัมขวดนี้ได้คะแนน${dimTH} ${Math.round(r.rumPart * 5)}/5`);
+    if (hn.length) bits.push(`มี ${hn.map(ingTH).join(', ')} ตามที่เลือก`);
     if (r.pair) bits.push(`วัตถุดิบ ${r.pair.map(ingTH).join(', ')} อยู่ในคู่จับคู่ที่บันทึกไว้ของขวดนี้`);
     if (!bits.length) bits.push(`คะแนนรวมใกล้ที่สุดในบรรดาสูตรที่เหลือ`);
     return bits.join(' · ');
@@ -190,6 +308,7 @@ function whyText(r) {
   const bits = [];
   if (r.mixPart >= 0.35) bits.push(`the spec already pulls ${dimTH} (about ${pct}% of the glass)`);
   if (r.rumPart >= 0.4) bits.push(`this rum scores ${Math.round(r.rumPart * 5)}/5 on ${dimTH}`);
+  if (hn.length) bits.push(`it uses ${hn.join(', ')} as you asked`);
   if (r.pair) bits.push(`${r.pair.join(', ')} is a recorded pairing for this bottle`);
   if (!bits.length) bits.push('closest overall score among the remaining drinks');
   return bits.join(' · ');
@@ -197,6 +316,8 @@ function whyText(r) {
 function resultCard(r, i) {
   const b = r.b, c = r.c;
   const nm = S.th.drinks[c.name];
+  const raws = S.mixer.ings || [];
+  const mine = raws.length ? `<div class="hits">${esc(u('mixer.matchSome'))} <b>${r.hit}/${raws.length}</b>${r.hit ? ' · ' + raws.filter(raw => ingHitNames(r.a, raw).length).map(esc).join(', ') : ''}</div>` : '';
   return `<div class="result">
     <div class="rank"><span>#${i + 1} · ${esc(u('mixer.why'))} ${esc(u('intensity.' + r.dimUsed))}</span>
       <span class="abvtag">~${r.a.abv.toFixed(0)}% ABV</span></div>
@@ -207,15 +328,39 @@ function resultCard(r, i) {
     <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.methods[c.method], c.method)}</div>
     ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(S.th.glasses[c.glass], c.glass)}</div>` : ''}
     ${c.adjustment ? `<div class="adj">${fld('b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment', c.adjustment, 'span')}</div>` : ''}
+    ${mine}
     <div class="why"><b>${esc(u('mixer.why'))}:</b> ${esc(whyText(r))}</div>
   </div>`;
 }
+function buildSummary() {
+  const bits = [];
+  const dirs = S.mixer.dirs || [], strs = S.mixer.strs || [], gl = S.mixer.glass || [], raws = S.mixer.ings || [];
+  if (dirs.length) bits.push(dirs.map(d => u('mixer.dir.' + d)).join(' + '));
+  if (strs.length) bits.push(strs.map(k => u('mixer.str.' + k)).join('–'));
+  if (gl.length) bits.push(gl.map(g => (isTH() ? (glassTH(g) || g) : g)).join(' + '));
+  if (raws.length) bits.push(raws.join(', '));
+  return bits.join(' · ');
+}
 function viewMixer() {
-  const dirs = DIRS.map(d => `<button type="button" class="opt ${S.mixer.dir === d ? 'on' : ''}" data-dir="${d}">${esc(u('mixer.dir.' + d))}<span class="en">${esc((UI['mixer.dir.' + d] || ['', ''])[1])}</span></button>`).join('');
-  const strs = ['light', 'medium', 'strong'].map(k => `<button type="button" class="opt ${S.mixer.strength === k ? 'on' : ''}" data-str="${k}">${esc(u('mixer.str.' + k))}</button>`).join('');
+  const dirs = DIRS.map(d => {
+    const on = (S.mixer.dirs || []).indexOf(d) >= 0;
+    return `<button type="button" class="opt ${on ? 'on' : ''}" data-dir="${d}" aria-pressed="${on ? 'true' : 'false'}">${esc(u('mixer.dir.' + d))}<span class="en">${esc((UI['mixer.dir.' + d] || ['', ''])[1])}</span></button>`;
+  }).join('');
+  const strs = ['light', 'medium', 'strong'].map(k => {
+    const on = (S.mixer.strs || []).indexOf(k) >= 0;
+    return `<button type="button" class="opt ${on ? 'on' : ''}" data-str="${k}" aria-pressed="${on ? 'true' : 'false'}">${esc(u('mixer.str.' + k))}</button>`;
+  }).join('');
+  const glassOpts = GLASSES.map(g => {
+    const on = (S.mixer.glass || []).indexOf(g) >= 0;
+    return `<button type="button" class="opt ${on ? 'on' : ''}" data-glass="${esc(g)}" aria-pressed="${on ? 'true' : 'false'}">${biText(glassTH(g), g)}</button>`;
+  }).join('');
+  const ingChips = (S.mixer.ings || []).map((x, i) =>
+    `<button type="button" class="opt on ingchip" data-rming="${i}" aria-label="remove ${esc(x)}">${esc(x)}<span class="x">×</span></button>`).join('');
+  const lex = ingLexicon().map(n => `<option value="${esc(n)}"></option>`).join('');
   const results = S.mixerResults
     ? (S.mixerResults.length ? S.mixerResults.map(resultCard).join('') : `<div class="empty">${esc(u('mixer.none'))}</div>`)
     : `<div class="empty">${esc(u('mixer.empty'))}</div>`;
+  const summary = buildSummary();
   return `<div class="hero" style="padding:22px 0 6px">
       <div class="eyebrow">MIXER</div>
       <h1 style="font-size:30px">${biU('nav.mixer')}</h1>
@@ -225,6 +370,16 @@ function viewMixer() {
       <div class="opts">${dirs}</div>
       <div class="pick-label">${esc(u('mixer.strength'))}</div>
       <div class="opts">${strs}</div>
+      <div class="pick-label">${esc(u('mixer.ings'))}</div>
+      <div class="ingadd">
+        <input id="inging" type="text" list="inglist" autocomplete="off" placeholder="${esc(u('mixer.ingsPh'))}">
+        <button type="button" id="inggo">${esc(u('mixer.add'))}</button>
+      </div>
+      <datalist id="inglist">${lex}</datalist>
+      ${ingChips ? `<div class="opts ingchips">${ingChips}</div>` : ''}
+      <div class="hint">${esc(u('mixer.ingsHint'))}</div>
+      <div class="pick-label">${esc(u('mixer.glass'))}</div>
+      <div class="opts">${glassOpts}</div>
       <div class="pick-label">${esc(u('mixer.count'))}</div>
       <div class="stepper">
         <button type="button" data-step="-1" aria-label="less">−</button>
@@ -235,6 +390,8 @@ function viewMixer() {
       <div class="honest">${esc(u('mixer.honest'))}</div>
     </div>
     <div class="sec-head" style="margin-top:26px"><span class="sec-label">RESULTS</span><h2>${biU('mixer.results')}</h2></div>
+    ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
+    ${mixerNotes()}
     <div class="results">${results}</div>`;
 }
 
