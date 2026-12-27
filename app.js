@@ -44,7 +44,7 @@ const UI = {
   'common.notPublished': ['ไม่เปิดเผย', 'Not published'],
   'common.optional': ['ไม่บังคับ', 'optional'],
 
-  'home.eyebrow': ['RUM · คลังความรู้', 'RUM · KNOWLEDGE BASE'],
+  'home.eyebrow': ['รัม · คลังความรู้', 'RUM · KNOWLEDGE BASE'],
   'home.title': ['รู้จักรัมให้ลึก<br>ถึงก้นขวด', 'Know rum<br>to the bottom of the bottle'],
   'home.lead': ['ขวดที่คุณเจอบ่อยที่สุดในไทย จัดกลุ่มตามสไตล์การผลิต พร้อมประวัติ การกลั่น การชิม ค็อกเทลที่ใช้จริง และประโยคที่พูดกับแขกได้ทันที',
                 'The bottles you meet most often in Thailand, grouped by how they are made: history, distillation, tasting, the cocktails that use them, and the words to say to a guest.'],
@@ -292,6 +292,21 @@ const UI = {
 };
 
 function u(k) { const v = UI[k]; return v ? (isTH() ? v[0] : v[1]) : k; }
+/* section labels: the templates carry the English one, this gives the Thai */
+const LB = {
+  'COCKTAILS': 'ค็อกเทล', 'EXPRESSIONS': 'รุ่นที่ขาย', 'MORE': 'เพิ่มเติม', 'LABELS': 'ฉลาก',
+  'HISTORY': 'ประวัติ', 'HOW TO USE': 'วิธีใช้', 'INTENSITY 0-5': 'ความเข้ม 0-5', 'MECHANISM': 'กลไก',
+  'OVERVIEW': 'ภาพรวม', 'PAIRING': 'การจับคู่', 'PRODUCTION': 'การผลิต', 'RECIPES': 'สูตร',
+  'RIVALS': 'ขวดที่เทียบได้', 'SCRIPT': 'บทพูดกับแขก', 'BUYING': 'การเลือกซื้อ', 'STORAGE': 'การเก็บ',
+  'STYLES': 'สไตล์', 'TASTING': 'การชิม', 'THAILAND': 'ในไทย', 'BOTANICALS': 'โบตานิคอล',
+  'THE LAW FIRST': 'กฎหมายก่อน', 'HOW TO READ': 'วิธีอ่าน', 'WHICH BOTTLE': 'ใช้ขวดไหน',
+  'ERA AND GARNISH': 'ยุคและของแต่ง', 'RECIPE': 'สูตร', 'METHOD': 'วิธีทำ', 'RESULTS': 'ผลลัพธ์',
+  'THE SHELF': 'ชั้นขวด', 'STYLE': 'สไตล์', 'TRADITION': 'ประเพณี', 'REGION': 'แหล่งผลิต',
+  'COMPARE': 'เทียบ', 'MIXER': 'มิกซ์เซอร์', 'SEARCH': 'ค้นหา', 'TERROIR': 'แหล่งผลิต',
+  'GUEST SCRIPT': 'บทพูดกับแขก'
+};
+function lb(en) { return isTH() ? (LB[en] || en) : en; }
+function cnt(n, th, en) { return n + ' ' + (isTH() ? th : en); }
 function biU(k, cls = '') {
   const v = UI[k] || [k, k];
   return `<span class="bi ${cls}"><span class="th">${v[0]}</span><span class="en">${esc(v[1])}</span></span>`;
@@ -300,7 +315,13 @@ function biU(k, cls = '') {
 /* ---------------- translated data field ---------------- */
 function fld(path, en, tag = 'div', cls = 'f') {
   const t = S.th.fields[path];
-  if (!t) return `<${tag} class="bi en-fallback ${cls}"><span class="en">${esc(en)}</span></${tag}>`;
+  if (!t) {
+    /* no Thai overlay for this string: fall back to the vocabulary, which covers the
+       style families, countries and comparison cells the other spirits ship in English */
+    const tv = isTH() ? thOf(en) : '';
+    if (tv) return `<${tag} class="bi ${cls}"><span class="th">${esc(tv)}</span><span class="en">${esc(en)}</span></${tag}>`;
+    return `<${tag} class="bi en-fallback ${cls}"><span class="en">${esc(en)}</span></${tag}>`;
+  }
   return `<${tag} class="bi ${cls}"><span class="th">${esc(t)}</span><span class="en">${esc(en)}</span></${tag}>`;
 }
 function np(path, en) {                       // not-published aware text
@@ -372,7 +393,8 @@ const COUNTRY = {
   'Venezuela': 'เวเนซุเอลา', 'Guatemala': 'กัวเตมาลา', 'Thailand': 'ไทย',
   'Caribbean blend': 'คาริบเบียน (ผสม)', 'Produced for Pernod Ricard': 'ผลิตให้เปอร์โนด์ ริคาร์'
 };
-const countryTH = c => COUNTRY[c] || c;
+if (typeof TH_COUNTRY === 'object') Object.assign(COUNTRY, TH_COUNTRY);
+const countryTH = c => COUNTRY[c] || thOf(c) || c;
 /* Where the source's abv_note records a different Thai-market strength, that figure leads
    and the export figure moves to the note. Values come from each brand's abv_note. */
 const ABV_TH = {
@@ -550,7 +572,13 @@ function thName(b) { return S.th.fields['b.' + b.id + '.name_th'] || ''; }
 const IMGX = {};
 function shelf(b, big = false) {
   const url = IMGX[b.id] || (b.images && b.images.bottle_image_url);
-  const mono = `<div class="mono">${esc(initials(b.name))}<small>${esc(b.style_family ? b.style_family.split(' ')[0].toUpperCase() : 'RUM')}</small></div>`;
+  const styleWord = (() => {
+    if (!b.style_family) return 'RUM';
+    if (!isTH()) return b.style_family.split(' ')[0].toUpperCase();
+    const tv = thOf(b.style_family);
+    return tv ? tv.split(' ')[0] : '';
+  })();
+  const mono = `<div class="mono">${esc(initials(b.name))}${styleWord ? `<small>${esc(styleWord)}</small>` : ''}</div>`;
   return `<div class="shelf ${big ? 'big' : ''}">${mono}${url
     ? `<img src="${esc(url)}" alt="${esc(b.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`;
 }
@@ -568,7 +596,7 @@ function bars(b) {
 
 function sec(id, labelEn, titleKey, body) {
   return `<section class="sec" id="s-${id}">
-  <div class="sec-head"><span class="sec-label">${esc(labelEn)}</span><h2>${biU(titleKey)}</h2>
+  <div class="sec-head"><span class="sec-label">${esc(lb(labelEn))}</span><h2>${biU(titleKey)}</h2>
   <button class="en-chip" type="button" data-toggle-en aria-label="English">EN</button></div>
   ${body}</section>`;
 }
@@ -628,7 +656,7 @@ function viewHome() {
     <a class="chip gold" href="#/spirits">${esc(g2('เหล้าอีก 6 ชนิด', 'Six more spirits'))} →</a>
     <button type="button" class="chip gold installbtn" id="installbtn">${esc(u('home.install'))}</button>
   </div>
-  <div class="sec-head" id="shelfTop" style="margin-top:6px"><span class="sec-label">THE SHELF</span><h2>${biU('home.allRums')}</h2></div>
+  <div class="sec-head" id="shelfTop" style="margin-top:6px"><span class="sec-label">${esc(lb('THE SHELF'))}</span><h2>${biU('home.allRums')}</h2></div>
   ${blocks}
   <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v8 · RUM DEEP v8</footer>`;
 }
@@ -643,9 +671,9 @@ function card(b) {
   return `<a class="card" href="#/brand/${b.id}">
     ${shelf(b)}
     <div class="body">
-      <h3>${esc(b.name)}</h3>
+      <h3>${esc(nameOnly(b.name))}</h3>
       ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
-      <div class="meta"><b>${esc(abvMain(b))}</b> · ${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</div>
+      <div class="meta"><b>${esc(isTH() ? (thOf(abvMain(b)) || abvMain(b)) : abvMain(b))}</b> · ${esc(isTH() ? countryTH(shortCountry(b.country)) : enData(shortCountry(b.country)))}</div>
       <div class="style">${fld('b.' + b.id + '.style_family', b.style_family, 'span')}</div>
       <div class="minibars">${mini}</div>
     </div>
@@ -665,7 +693,7 @@ function viewRegions(focus) {
     }).join('');
     const row = (labelKey, field, path) => `<div class="kv"><div class="k">${esc(u(labelKey))}</div><div class="v">${fld('r.groups[' + gi + '].' + path, field, 'span')}</div></div>`;
     return `<section class="sec region" id="r-${esc(g.id)}">
-      <div class="sec-head"><span class="sec-label">REGION</span><h2>${groupLabel(gi, g)}</h2></div>
+      <div class="sec-head"><span class="sec-label">${esc(lb('REGION'))}</span><h2>${groupLabel(gi, g)}</h2></div>
       ${row('regions.where', g.where, 'where')}
       ${row('regions.raw', g.raw_material, 'raw_material')}
       ${row('regions.stills', g.stills, 'stills')}
@@ -681,7 +709,7 @@ function viewRegions(focus) {
   }).join('');
   return `<div class="crumbs"><a href="#/">← ${esc(u('common.back'))}</a></div>
     <div class="hero" style="padding-top:10px">
-      <div class="eyebrow">TERROIR · ${r.groups.length}</div>
+      <div class="eyebrow">${esc(lb('TERROIR'))} · ${r.groups.length}</div>
       <h1 style="font-size:30px">${biU('regions.title')}</h1>
       <p>${fld('r.intro', r.intro, 'span', 'f lead')}</p>
     </div>
@@ -765,7 +793,7 @@ function brandHero(b) {
 function brandScript(b) {
   const gs = b.guest_script || {};
   return `<div class="script">
-    <div class="sec-label">GUEST SCRIPT · ${esc(u('brand.guest'))}</div>
+    <div class="sec-label">${esc(lb('GUEST SCRIPT'))} · ${esc(u('brand.guest'))}</div>
     <div style="font-size:17.5px;line-height:1.75;margin-top:8px">${esc(gs.thai || '')}</div>
     ${gs.phonetic ? `<div class="phon">${esc(gs.phonetic)}</div>` : ''}
     ${gs.note ? `<div class="note">${fld('b.' + b.id + '.guest_script.note', gs.note, 'span')}</div>` : ''}
@@ -856,7 +884,7 @@ function drinkBlock(b, c, i, base) {
   const gth = S.th.glasses[c.glass];
   return `<div class="drink">
     <h4>${drinkLink(c.name, "dl")}</h4>
-    ${nm ? `<div class="dth">${esc(nm)}</div>` : ''}
+    ${nm && isTH() ? `<div class="dth">${esc(nm)}</div>` : ''}
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
     <div class="line"><b>${esc(u('labels.method'))}</b>${biText(mth, c.method)}</div>
     ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(gth, c.glass)}</div>` : ''}
@@ -915,7 +943,7 @@ function brandRecipes(b) {
   const rows = (b.must_know_recipes || []).map((c, i) => {
     const nm = S.th.drinks[c.name];
     return `<div class="drink">
-      <h4>${drinkLink(c.name, "dl")}</h4>${nm ? `<div class="dth">${esc(nm)}</div>` : ''}
+      <h4>${drinkLink(c.name, "dl")}</h4>${nm && isTH() ? `<div class="dth">${esc(nm)}</div>` : ''}
       <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
       <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.methods[c.method], c.method)}</div>
       ${c.why ? `<div class="line"><b>${esc(u('labels.why'))}</b>${fld('b.' + b.id + '.must_know_recipes[' + i + '].why', c.why, 'span')}</div>` : ''}

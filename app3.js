@@ -208,7 +208,7 @@ function viewDrink(id) {
   const brands = (d.brands || []).map(b => `<a class="kv rowlink" href="${esc(brandHref(b.id))}"><div class="k">${esc(b.name)}</div><div class="v" style="font-size:13px">${esc(b.adjustment || '')}</div></a>`).join('');
   return `<div class="hero" style="padding:18px 0 4px">
     <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
-    <div class="eyebrow" style="margin-top:14px">COCKTAIL · ${esc(g2('สูตร', 'RECIPE'))}</div>
+    <div class="eyebrow" style="margin-top:14px">${esc(g2('ค็อกเทล', 'COCKTAIL'))} · ${esc(g2('สูตร', 'RECIPE'))}</div>
     <h1 style="font-size:30px">${esc(d.name)}</h1>
     ${th ? `<div class="th-name" style="font-size:16px">${esc(th)}</div>` : ''}
     <div class="tags" style="margin-top:10px"><span class="chip gold">${esc(d.glass || '—')}</span><span class="chip">${esc(mshort)}</span>${d.n_brands ? `<span class="chip">${d.n_brands} ${esc(g2('ขวดที่ใช้ได้', 'bottles'))}</span>` : `<span class="chip gold">${esc(g2('ใช้' + baseLabel(baseKeyOf(d)) + 'อะไรก็ได้', 'works with any ' + baseKeyOf(d).toLowerCase()))}</span>`}${(d.type && d.type !== 'mixed' && typeLabel(d.type) !== baseLabel(baseKeyOf(d))) ? `<span class="chip">${esc(typeLabel(d.type))}</span>` : ''}${eraBadge(d)}</div>
@@ -251,12 +251,12 @@ function viewDrinks(q, base) {
     if (!list.length) return '';
     return `<div class="group-head"><h2>${esc(baseLabel(b))}</h2><div class="group-meta"><span class="group-count">${list.length} ${esc(g2('สูตร', 'recipes'))}</span></div></div>
       <div class="drinklist">${list.map(d => `<a class="drinkrow" href="#/drink/${esc(d.id)}">
-        <b>${esc(d.name)}</b>${(S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
+        <b>${esc(d.name)}</b>${isTH() && (S.th.drinks || {})[d.name] ? `<span class="dth">${esc(S.th.drinks[d.name])}</span>` : ''}
         <span class="dmeta">${esc(d.glass || '')}${d.n_brands ? ' · ' + d.n_brands + ' ' + esc(g2('ขวด', 'bottles')) : ''} · ${esc(eraLabel(eraOf(d)) + ((eraOf(d) && eraOf(d).year && eraOf(d).year !== 'not established') ? ' ' + eraOf(d).year : ''))}</span></a>`).join('')}</div>`;
   }).join('');
   return `<div class="hero" style="padding:18px 0 4px">
     <a href="#" onclick="history.back();return false" class="chip">← ${esc(g2('กลับ', 'Back'))}</a>
-    <div class="eyebrow" style="margin-top:14px">COCKTAILS · ${all.length}</div>
+    <div class="eyebrow" style="margin-top:14px">${esc(g2('ค็อกเทล', 'COCKTAILS'))} · ${all.length}</div>
     <h1 style="font-size:30px">${esc(g2('ค็อกเทลทั้งหมด', 'Every cocktail'))}</h1>
     <p>${esc(g2('ทุกสูตรที่อยู่ในคลัง แยกตามเหล้าหลัก แตะชื่อเพื่อเปิดสูตรเต็ม', 'Every recipe in the library, grouped by base spirit. Tap a name for the full recipe.'))}</p>
   </div>

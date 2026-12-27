@@ -49,20 +49,20 @@ function viewCompare() {
     const rows = t.rows.filter(r => gOf(r) === gi);
     if (!rows.length) return '';
     return `<section class="sec" id="c-${esc(grp.id)}">
-      <div class="sec-head"><span class="sec-label">${rows.length} RUMS</span><h2>${groupLabel(gi, grp)}</h2></div>
+      <div class="sec-head"><span class="sec-label">${rows.length} ${esc(cnt(rows.length, 'รัม', 'RUMS'))}</span><h2>${groupLabel(gi, grp)}</h2></div>
       ${cmpTable(rows, ri)}
     </section>`;
   }).join('');
   const toggle = `<button type="button" class="chip gold cmptoggle" data-toggle-all>${esc(S.cmpAll ? u('compare.allHide') : u('compare.all'))} · ${t.rows.length}</button>`;
   const all = S.cmpAll ? `<section class="sec" id="cmpall">
-      <div class="sec-head"><span class="sec-label">ALL ${t.rows.length}</span><h2>${biU('compare.all')}</h2></div>
+      <div class="sec-head"><span class="sec-label">${esc(isTH() ? 'ทั้งหมด ' + t.rows.length : 'ALL ' + t.rows.length)}</span><h2>${biU('compare.all')}</h2></div>
       ${cmpTable(t.rows, ri)}
       <div class="scrollhint">↔ ${esc(u('compare.scrollHint'))}</div>
     </section>` : '';
   const notes = Object.keys(t.column_notes).map(k => `<div class="kv"><div class="k">${esc(k.replace('_0_5', ''))}</div><div class="v" style="font-size:14px">${fld('t.column_notes.' + k, t.column_notes[k], 'span')}</div></div>`).join('');
   const gl = (arr, key, cls) => (arr || []).length ? list(arr.map((x, i) => fld('c.category_selection_guide.' + key + '[' + i + ']', x, 'span', '')), cls) : '';
   return `<div class="hero" style="padding:22px 0 6px">
-      <div class="eyebrow">COMPARE · ${esc(d.brands.length)} RUMS</div>
+      <div class="eyebrow">${esc(lb('COMPARE'))} · ${esc(cnt(d.brands.length, 'รัม', 'RUMS'))}</div>
       <h1 style="font-size:30px">${biU('compare.title')}</h1>
       <p>${esc(u('compare.lead'))}</p>
       <div class="heroacts" style="margin-top:14px">${toggle}</div>
@@ -322,8 +322,8 @@ function resultCard(r, i) {
     <div class="rank"><span>#${i + 1} · ${esc(u('mixer.why'))} ${esc(u('intensity.' + r.dimUsed))}</span>
       <span class="abvtag">~${r.a.abv.toFixed(0)}% ABV</span></div>
     <h3>${drinkLink(c.name, "dl")}</h3>
-    ${nm ? `<div class="dth">${esc(nm)}</div>` : ''}
-    <div class="by"><a href="#/brand/${b.id}" style="color:var(--gold-2)">${esc(b.name)}</a>${thName(b) ? ' · ' + esc(thName(b)) : ''}</div>
+    ${nm && isTH() ? `<div class="dth">${esc(nm)}</div>` : ''}
+    <div class="by"><a href="#/brand/${b.id}" style="color:var(--gold-2)">${esc(b.name)}</a>${isTH() && thName(b) ? ' · ' + esc(thName(b)) : ''}</div>
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
     <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.methods[c.method], c.method)}</div>
     ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(S.th.glasses[c.glass], c.glass)}</div>` : ''}
@@ -345,11 +345,11 @@ function buildSummary() {
 function viewMixer() {
   const dirs = DIRS.map(d => {
     const on = (S.mixer.dirs || []).indexOf(d) >= 0;
-    return `<button type="button" class="opt ${on ? 'on' : ''}" data-dir="${d}" aria-pressed="${on ? 'true' : 'false'}">${esc(u('mixer.dir.' + d))}<span class="en">${esc((UI['mixer.dir.' + d] || ['', ''])[1])}</span></button>`;
+    return `<button type="button" class="opt ${on ? 'on' : ''}" data-dir="${d}" aria-pressed="${on ? 'true' : 'false'}">${biText((UI['mixer.dir.' + d] || ['', ''])[0], (UI['mixer.dir.' + d] || ['', ''])[1])}</button>`;
   }).join('');
   const strs = ['light', 'medium', 'strong'].map(k => {
     const on = (S.mixer.strs || []).indexOf(k) >= 0;
-    return `<button type="button" class="opt ${on ? 'on' : ''}" data-str="${k}" aria-pressed="${on ? 'true' : 'false'}">${esc(u('mixer.str.' + k))}</button>`;
+    return `<button type="button" class="opt ${on ? 'on' : ''}" data-str="${k}" aria-pressed="${on ? 'true' : 'false'}">${biText((UI['mixer.str.' + k] || ['', ''])[0], (UI['mixer.str.' + k] || ['', ''])[1])}</button>`;
   }).join('');
   const glassOpts = GLASSES.map(g => {
     const on = (S.mixer.glass || []).indexOf(g) >= 0;
@@ -367,12 +367,12 @@ function viewMixer() {
   const summary = buildSummary();
   const sug = invent ? invSuggest() : [];
   const modeOpts = ['invent', 'library'].map(k =>
-    `<button type="button" class="opt ${S.mixer.mode === k ? 'on' : ''}" data-mode="${k}" aria-pressed="${S.mixer.mode === k ? 'true' : 'false'}">${esc(u(k === 'invent' ? 'inv.mInvent' : 'inv.mLibrary'))}<span class="en">${esc((UI[k === 'invent' ? 'inv.mInvent' : 'inv.mLibrary'] || ['', ''])[1])}</span></button>`).join('');
+    `<button type="button" class="opt ${S.mixer.mode === k ? 'on' : ''}" data-mode="${k}" aria-pressed="${S.mixer.mode === k ? 'true' : 'false'}">${biText((UI[k === 'invent' ? 'inv.mInvent' : 'inv.mLibrary'] || ['', ''])[0], (UI[k === 'invent' ? 'inv.mInvent' : 'inv.mLibrary'] || ['', ''])[1])}</button>`).join('');
   const sugChips = sug.length
-    ? `<div class="pick-label">${esc(u('inv.sug'))}</div><div class="opts sugg">${sug.map(x => `<button type="button" class="opt sugtag" data-sug="${esc(x)}">＋ ${esc(x)}</button>`).join('')}</div>`
+    ? `<div class="pick-label">${esc(u('inv.sug'))}</div><div class="opts sugg">${sug.map(x => `<button type="button" class="opt sugtag" data-sug="${esc(g2(x.th, x.en))}">＋ ${esc(g2(x.th, x.en))}</button>`).join('')}</div>`
     : '';
   return `<div class="hero" style="padding:22px 0 6px">
-      <div class="eyebrow">MIXER</div>
+      <div class="eyebrow">${esc(lb('MIXER'))}</div>
       <h1 style="font-size:30px">${biU('nav.mixer')}</h1>
       ${invent ? `<p>${esc(u('inv.lead'))}</p>` : ''}
     </div>
@@ -409,7 +409,7 @@ function viewMixer() {
       ${invent ? `<button type="button" class="shufflebtn" data-shuffle="1">${esc(u('inv.shuffle'))}</button>` : ''}
       <div class="honest">${esc(u(invent ? 'inv.honest' : 'mixer.honest'))}</div>
     </div>
-    <div class="sec-head" style="margin-top:26px"><span class="sec-label">RESULTS</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
+    <div class="sec-head" style="margin-top:26px"><span class="sec-label">${esc(lb('RESULTS'))}</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
     ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
     ${mixerNotes()}
     <div class="results">${results}</div>`;
@@ -460,11 +460,11 @@ function searchResults(q) {
   const item = h => `<a class="res-item" href="#/brand/${h.brand.id}">
       ${shelf(h.brand)}
       <div><h4>${esc(h.name)}</h4>
-      <div class="sub">${h.th ? esc(h.th) : ''}${h.type === 'drink' ? (h.th ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
+      <div class="sub">${(isTH() && h.th) ? esc(h.th) : ''}${h.type === 'drink' ? ((isTH() && h.th) ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
     </a>`;
   const catRows = cats.map(b => `<a class="res-item" href="#/cat/${esc(b.cat)}/brand/${esc(b.id)}">
       <div><h4>${esc(isTH() ? (b.name_th || b.name) : b.name)}</h4>
-      <div class="sub">${esc(isTH() ? b.name : (b.name_th || ''))}${b.abv ? ' · ' + esc(b.abv) : ''}${b.style ? ' · ' + esc(b.style) : ''}</div></div>
+      <div class="sub">${isTH() ? esc(b.name) : ''}${b.abv ? (isTH() ? ' · ' : '') + esc(isTH() ? b.abv : enData(b.abv)) : ''}${b.style ? ' · ' + esc(isTH() ? (thOf(b.style) || b.style) : (THAI_RE.test(b.style) ? '' : b.style)) : ''}</div></div>
     </a>`).join('');
   return `${catRows ? `<div class="res-group"><div class="sec-label">${esc(g2('เหล้าอื่น', 'Other spirits'))} · ${cats.length}</div>${catRows}</div>` : ''}
     ${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
@@ -472,7 +472,7 @@ function searchResults(q) {
 }
 function viewSearch(q) {
   q = q || '';
-  return `<div class="hero" style="padding:22px 0 4px"><div class="eyebrow">SEARCH</div>
+  return `<div class="hero" style="padding:22px 0 4px"><div class="eyebrow">${esc(lb('SEARCH'))}</div>
       <h1 style="font-size:30px">${biU('nav.search')}</h1></div>
     <div class="searchbox">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--muted)"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
@@ -523,7 +523,7 @@ function ginCard(b) {
     <div class="body">
       <h3>${esc(b.name)}</h3>
       ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
-      <div class="meta"><b>${esc(b.abv || '')}</b> · ${esc(shortCountry(b.country || ''))}</div>
+      <div class="meta"><b>${esc(b.abv || '')}</b> · ${esc(isTH() ? countryTH(shortCountry(b.country || '')) : shortCountry(b.country || ''))}</div>
       <div class="style">${fld('b.' + b.id + '.style_family', b.style_family || '', 'span')}</div>
       <div class="minibars">${mini}</div>
     </div>
@@ -546,7 +546,7 @@ function viewGin() {
   }).join('');
   return `
   <div class="hero">
-    <div class="eyebrow">GIN · ${esc(g2('คลังความรู้', 'KNOWLEDGE'))}</div>
+    <div class="eyebrow">${esc(g2('จิน', 'GIN'))} · ${esc(g2('คลังความรู้', 'KNOWLEDGE'))}</div>
     <h1>${g2('จิน ทุกสไตล์', 'Gin, style by style')}</h1>
     <p>${esc(g2('จินคือสุราที่มีกลิ่นจูนิเปอร์เป็นแกน และสิ่งที่แยกขวดหนึ่งออกจากอีกขวดเกือบทั้งหมดอยู่ที่บัญชี botanicals กับกฎหมายที่กำหนดว่าจินแบบไหนเรียกว่าอะไร',
       'Gin is a juniper-flavoured spirit, and almost everything that separates one bottle from another sits in the botanical bill and in the legal definitions of each style.'))}</p>
@@ -566,7 +566,7 @@ function viewGinStyles() {
   const legal = gs.legal_key || {};
   const legalRows = Object.keys(legal).map(k => `<div class="kv"><div class="k">${esc(k)}</div><div class="v" style="font-size:14px">${esc(String(legal[k]))}</div></div>`).join('');
   const groups = (gs.groups || []).map(g => `<section class="sec" id="gs-${esc(g.id)}">
-    <div class="sec-head"><span class="sec-label">STYLE</span><h2>${esc(g.name)}</h2></div>
+    <div class="sec-head"><span class="sec-label">${esc(lb('STYLE'))}</span><h2>${esc(g.name)}</h2></div>
     ${g.what_it_is ? `<p class="f">${esc(g.what_it_is)}</p>` : ''}
     ${g.legal_position ? `<div class="kv"><div class="k">${esc(g2('กฎหมาย', 'Legal'))}</div><div class="v">${esc(g.legal_position)}</div></div>` : ''}
     ${g.drink_consequence ? `<div class="kv"><div class="k">${esc(g2('ผลในแก้ว', 'In the glass'))}</div><div class="v">${esc(g.drink_consequence)}</div></div>` : ''}
@@ -575,7 +575,7 @@ function viewGinStyles() {
     <a class="chip" href="#/gin">${esc(g2('ดูขวดในสไตล์นี้', 'Bottles in this style'))} →</a>
   </section>`).join('');
   return `<div class="hero" style="padding:22px 0 6px">
-    <div class="eyebrow">STYLES · ${(gs.groups || []).length}</div>
+    <div class="eyebrow">${esc(lb('STYLES'))} · ${(gs.groups || []).length}</div>
     <h1 style="font-size:30px">${esc(g2('สไตล์จิน', 'Gin styles'))}</h1>
     <p>${esc(gs.intro || '')}</p>
   </div>
@@ -596,7 +596,7 @@ function viewGinBrand(id) {
   const use = full.bartender_use || {};
   return `<div class="brandhead">${shelf(full, true)}
     <div>
-      <div class="eyebrow">${esc(full.gin_style_group || '')}</div>
+      <div class="eyebrow">${esc(isTH() ? (thOf(full.gin_style_group || '') || full.gin_style_group || '') : (full.gin_style_group || ''))}</div>
       <h1>${esc(full.name)}</h1>
       <div class="tags"><span class="chip gold">${esc(full.abv || '')}</span><span class="chip">${esc(shortCountry(full.country || ''))}</span></div>
       <div class="style">${fld('b.' + id + '.style_family', full.style_family || '', 'span')}</div>
@@ -681,16 +681,16 @@ function comingChip() { return `<span class="chip coming">${esc(g2('ข้อม
 function catName(b) {
   const en = b.name_en || b.name || b.id;
   const th = b.name_th || S.th.fields['b.' + b.id + '.name_th'] || '';
-  return { en: en, th: th, show: isTH() ? (th || en) : en, sub: isTH() ? (th ? en : '') : th };
+  return { en: en, th: th, show: isTH() ? (th || en) : en, sub: isTH() ? (th ? en : '') : '' };
 }
 function catCard(b, slug) {
   const n = catName(b);
   return `<a class="card" href="#/cat/${esc(slug)}/brand/${esc(b.id)}">
     ${shelf(b)}
     <div class="body">
-      <h3>${esc(n.show)}</h3>
+      <h3>${esc(isTH() ? n.show : nameOnly(n.show))}</h3>
       ${n.sub ? `<div class="th-name">${esc(n.sub)}</div>` : ''}
-      <div class="meta"><b>${esc(b.abv || '')}</b>${b.country ? ' · ' + esc(shortCountry(b.country)) : ''}</div>
+      <div class="meta"><b>${esc(isTH() ? (b.abv || '') : enData(b.abv || ''))}</b>${b.country ? ' · ' + esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country)) : ''}</div>
       <div class="style">${fld('b.' + b.id + '.style_family', b.style_family || b.style_group || '', 'span')}</div>
     </div>
   </a>`;
@@ -762,9 +762,9 @@ function viewCat(slug) {
       </div>` + groups.filter(g => g.family === f.id).map(shelf).join('')).join('')
     : groups.map(shelf).join('');
   return `<div class="hero">
-    <div class="eyebrow">${esc((c.name || '').toUpperCase())} · ${esc(g2('คลังความรู้', 'KNOWLEDGE'))}</div>
+    <div class="eyebrow">${esc(catTH(c.name || ''))} · ${esc(g2('คลังความรู้', 'KNOWLEDGE'))}</div>
     <h1>${esc(isTH() ? (c.name_th || c.name) : c.name)}</h1>
-    <p>${esc(isTH() ? ((d.styles || {}).intro_th || (d.styles || {}).intro || '') : ((d.styles || {}).intro || ''))}</p>
+    <p>${esc(isTH() ? ((d.styles || {}).intro_th || (d.styles || {}).intro || '') : ((d.styles || {}).intro_en || ''))}</p>
     <div class="stats">
       <div class="stat"><b>${brands.length}</b><span>${esc(g2('แบรนด์', 'brands'))}</span></div>
       <div class="stat"><b>${fams ? fams.length : groups.length}</b><span>${esc(g2(fams ? 'สาย' : 'กลุ่ม', fams ? 'traditions' : 'groups'))}</span></div>
@@ -794,7 +794,7 @@ function viewCatStyles(slug) {
   const claimList = (arr, arrth, cls) => (arr || []).length
     ? `<ul class="${cls}">${arr.map((x, i) => `<li>${biText((arrth || [])[i], x)}</li>`).join('')}</ul>` : '';
   const famBlocks = fams ? fams.map(f => `<section class="sec" id="cfam-${esc(f.id)}">
-      <div class="sec-head"><span class="sec-label">TRADITION</span><h2>${esc(isTH() ? (f.name_th || f.name) : f.name)}</h2></div>
+      <div class="sec-head"><span class="sec-label">${esc(lb('TRADITION'))}</span><h2>${esc(isTH() ? (f.name_th || f.name) : f.name)}</h2></div>
       ${biText(f.intro_th, f.intro, 'f')}
       ${f.how_to_use_this ? `<div class="kv"><div class="k">${esc(g2('วิธีใช้หน้านี้', 'How to use this'))}</div><div class="v">${biText(f.how_to_use_this_th, f.how_to_use_this)}</div></div>` : ''}
       ${Object.keys(f.legal_key || {}).length ? `<div class="subsec-label">${esc(g2('กฎหมายก่อน', 'The law first'))}</div>${legalRows(f)}` : ''}
@@ -812,7 +812,7 @@ function viewCatStyles(slug) {
       <a class="chip" href="#/cat/${esc(slug)}#cg-${esc(g.id)}">${esc(g2('ดูขวดในกลุ่มนี้', 'Bottles in this group'))} →</a>
     </section>`).join('');
   return `<div class="hero" style="padding:22px 0 6px">
-    <div class="eyebrow">STYLES · ${groups.length}</div>
+    <div class="eyebrow">${esc(lb('STYLES'))} · ${groups.length}</div>
     <h1 style="font-size:30px">${esc(isTH() ? (c.name_th || c.name) : c.name)} · ${esc(g2('สไตล์', 'styles'))}</h1>
     <p>${esc(isTH() ? (st.intro_th || st.intro || '') : (st.intro || ''))}</p>
   </div>
@@ -854,7 +854,7 @@ function catBrandHero(slug, c, b) {
       ${n.sub ? `<div class="th-name">${esc(n.sub)}</div>` : ''}
       <div class="chips">
         <span class="chip gold">${esc(b.abv || '')}</span>
-        ${b.country ? `<span class="chip">${esc(shortCountry(b.country))}</span>` : ''}
+        ${b.country ? `<span class="chip">${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</span>` : ''}
         ${fam ? `<span class="chip">${esc(isTH() ? (fam.name_th || fam.name) : fam.name)}</span>` : ''}
         <span class="chip">${fld('b.' + b.id + '.style_family', b.style_family || '', 'span', '')}</span>
       </div>
@@ -958,9 +958,9 @@ function viewCatBrand(slug, id) {
   const kvrow = (k, v) => v ? `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>` : '';
   return `<div class="brandhead">${shelf(b, true)}
     <div>
-      <div class="eyebrow">${esc(b.style_family || b.style_group || c.name || '')}</div>
+      <div class="eyebrow">${esc(isTH() ? (thOf(b.style_family || b.style_group || '') || b.style_family || b.style_group || catTH(c.name || '')) : (b.style_family || b.style_group || c.name || ''))}</div>
       <h1>${esc(catName(b).show)}</h1>
-      <div class="tags"><span class="chip gold">${esc(b.abv || '')}</span>${b.country ? `<span class="chip">${esc(shortCountry(b.country))}</span>` : ''}</div>
+      <div class="tags"><span class="chip gold">${esc(b.abv || '')}</span>${b.country ? `<span class="chip">${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</span>` : ''}</div>
     </div></div>
   ${secBlock(g2('การผลิต', 'PRODUCTION'), kvrow(g2('วัตถุดิบ', 'Raw material'), pr.raw_material || b.raw_material) + kvrow(g2('วิธี', 'Method'), pr.method) + kvrow(g2('จุดที่ทำให้ต่าง', 'What sets it apart'), pr.defining_step))}
   ${secBlock(g2('การชิม', 'TASTING'), kvrow(g2('กลิ่น', 'Nose'), t.nose) + kvrow(g2('รส', 'Palate'), t.palate) + kvrow(g2('ท้าย', 'Finish'), t.finish))}
@@ -1007,12 +1007,12 @@ function viewCatCompare(slug) {
       return `<tr>${cells}</tr>`;
     }).join('');
     return `<section class="sec" id="cc-${esc(k)}">
-      <div class="sec-head"><span class="sec-label">COMPARE</span><h2>${esc(fam ? (isTH() ? (fam.name_th || fam.name) : fam.name) : k)}</h2></div>
+      <div class="sec-head"><span class="sec-label">${esc(lb('COMPARE'))}</span><h2>${esc(fam ? (isTH() ? (fam.name_th || fam.name) : fam.name) : k)}</h2></div>
       <div class="tablewrap"><table class="cmp"><thead><tr>${t.columns.map(col => `<th>${esc(colLabel(t, col))}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>
     </section>`;
   }).join('');
   return `<div class="hero" style="padding:22px 0 6px">
-    <div class="eyebrow">COMPARE · ${(d.brands || []).length}</div>
+    <div class="eyebrow">${esc(lb('COMPARE'))} · ${(d.brands || []).length}</div>
     <h1 style="font-size:30px">${esc(isTH() ? (c.name_th || c.name) : c.name)} · ${esc(g2('ตารางเทียบ', 'side by side'))}</h1>
     <p>${esc(g2('ทุกขวดในหมวดนี้ เทียบกันบนแกนเดียวกัน ปัดตารางไปข้างเพื่อดูคอลัมน์ที่เหลือ ชื่อขวดจะอยู่กับที่',
       'Every bottle in the category on the same axes. Swipe the table sideways; the bottle name stays put.'))}</p>
@@ -1102,7 +1102,7 @@ function viewRumCocktails() {
     </div>`;
   }).join('');
   return `<div class="hero">
-    <div class="eyebrow">RUM · ${esc(g2('ค็อกเทล', 'COCKTAILS'))}</div>
+    <div class="eyebrow">${esc(g2('รัม', 'RUM'))} · ${esc(g2('ค็อกเทล', 'COCKTAILS'))}</div>
     <h1>${esc(g2('ค็อกเทลรัม', 'Rum cocktails'))}</h1>
     <p>${esc(g2('สูตรที่บาร์ใช้จริง ' + ids.length + ' สูตร พร้อมอัตราส่วน วิธีทำ และขวดในไฟล์นี้ที่ใช้ได้',
       'The ' + ids.length + ' drinks a bar actually uses, with ratios, method and the bottles in this file that work.'))}</p>

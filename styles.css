@@ -614,3 +614,9 @@ ol.steps li{margin-bottom:3px}
   position:absolute;right:7px;width:30px;height:30px;border-radius:50%;border:0;cursor:pointer;
   background:rgba(255,255,255,.07);color:var(--cream);font-size:17px;line-height:1;
 }
+
+/* one language at a time: the chips carry both, show only the active one */
+body[data-lang="th"] .opt > .en{display:none}
+body[data-lang="en"] .opt > .th{display:none}
+/* the Thai bottle name under a Latin one is a Thai-mode convenience only */
+body[data-lang="en"] .th-name{display:none}
