@@ -654,6 +654,7 @@ function viewHome() {
     <a class="chip gold" href="#/basics">${esc(u('home.basics'))} →</a>
     <a class="chip gold" href="#/regions">${esc(u('home.regions'))} →</a>
     <a class="chip gold" href="#/spirits">${esc(g2('เหล้าอีก 6 ชนิด', 'Six more spirits'))} →</a>
+    <a class="chip gold" href="#/techniques">${esc(g2('เทคนิคบาร์ 12 วิธี', 'Twelve bar techniques'))} →</a>
     <button type="button" class="chip gold installbtn" id="installbtn">${esc(u('home.install'))}</button>
   </div>
   <div class="sec-head" id="shelfTop" style="margin-top:6px"><span class="sec-label">${esc(lb('THE SHELF'))}</span><h2>${biU('home.allRums')}</h2></div>

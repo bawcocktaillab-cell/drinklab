@@ -645,3 +645,16 @@ body[data-lang="th"] .opt > .en{display:none}
 body[data-lang="en"] .opt > .th{display:none}
 /* the Thai bottle name under a Latin one is a Thai-mode convenience only */
 body[data-lang="en"] .th-name{display:none}
+
+
+/* ---------- bar techniques ---------- */
+.techlist{display:grid;gap:14px;margin-top:18px}
+.tech h3{font-size:20px;margin:2px 0 8px}
+.tech .tech-lead{color:var(--gold-2);font-size:14.5px;margin-bottom:12px}
+.tech .subsec-label{margin-top:14px}
+.tech .proscons{display:grid;gap:10px;margin-top:12px}
+.tech .pc{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.tech .pc .subsec-label{margin-top:0}
+.tech .pc ul{margin:6px 0 0}
+.tech .pc.pros{border-color:rgba(199,154,63,.35)}
+@media(min-width:620px){.tech .proscons{grid-template-columns:1fr 1fr}}

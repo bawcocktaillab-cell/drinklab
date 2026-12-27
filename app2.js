@@ -697,6 +697,57 @@ function catCard(b, slug) {
 }
 function catFams(c) { return (c && c.families && c.families.length) ? c.families : null; }
 function catFam(c, id) { return (catFams(c) || []).find(f => f.id === id) || null; }
+/* ---------------- bar techniques ---------------- */
+function techPick(t, k) { return isTH() ? t[k + '_th'] : t[k + '_en']; }
+function techUL(arr) {
+  return `<ul class="clean">${(arr || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+}
+function techCard(t, i) {
+  const label = k => esc(g2(k[0], k[1]));
+  return `<section class="card tech" id="t-${esc(t.id)}">
+    <div class="rank"><span>#${i + 1} · ${esc(techPick(t, 'tag'))}</span></div>
+    <h3>${esc(techPick(t, 'th') || '')}${isTH() ? '' : ''}</h3>
+    <p class="f tech-lead">${esc(techPick(t, 'lead'))}</p>
+
+    <div class="subsec-label">${label(['คืออะไร', 'What it is'])}</div>
+    <p class="f">${esc(techPick(t, 'what'))}</p>
+
+    <div class="subsec-label">${label(['ทำไมต้องทำ และเมื่อไรคุ้ม', 'Why and when'])}</div>
+    <p class="f">${esc(techPick(t, 'why'))}</p>
+
+    <div class="proscons">
+      <div class="pc pros"><div class="subsec-label">${label(['ข้อดี', 'Advantages'])}</div>${techUL(isTH() ? t.pros_th : t.pros_en)}</div>
+      <div class="pc cons"><div class="subsec-label">${label(['ข้อเสีย', 'Disadvantages'])}</div>${techUL(isTH() ? t.cons_th : t.cons_en)}</div>
+    </div>
+
+    <div class="subsec-label">${label(['วิธีทำ', 'Method'])}</div>
+    <ol class="steps">${(isTH() ? t.steps_th : t.steps_en).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+
+    <div class="subsec-label">${label(['สัดส่วน', 'Ratios'])}</div>
+    ${techUL(isTH() ? t.ratios_th : t.ratios_en)}
+
+    <div class="subsec-label">${label(['อุปกรณ์', 'Equipment'])}</div>
+    ${techUL(isTH() ? t.kit_th : t.kit_en)}
+
+    <div class="subsec-label">${label(['เก็บได้นานและวิธีเก็บ', 'Keeping and storage'])}</div>
+    <p class="f">${esc(techPick(t, 'keeps'))}</p>
+
+    <div class="subsec-label">${label(['ข้อผิดพลาดที่เจอบ่อย', 'Common mistakes'])}</div>
+    ${techUL(isTH() ? t.notes_th : t.notes_en)}
+  </section>`;
+}
+function viewTechniques() {
+  const list = (typeof TECHNIQUES !== 'undefined') ? TECHNIQUES : [];
+  return `<div class="crumbs"><a href="#/">← ${esc(u('common.back'))}</a></div>
+  <div class="hero" style="padding-top:10px">
+    <div class="eyebrow">${esc(g2('เทคนิคบาร์', 'BAR TECHNIQUES'))} · ${list.length}</div>
+    <h1 style="font-size:30px">${esc(g2('เทคนิคหลังบาร์', 'Techniques behind the bar'))}</h1>
+    <p>${esc(g2('สิบสองวิธีที่ใช้จริงในบาร์ แต่ละวิธีบอกว่าคืออะไร ทำไมต้องทำ คุ้มหรือไม่คุ้มสำหรับบาร์คนเดียว แล้วจึงเป็นขั้นตอน สัดส่วน อุปกรณ์ การเก็บ และข้อผิดพลาดที่เจอบ่อย ตัวเลขที่เป็นธรรมเนียมของวงการบอกว่าเป็นธรรมเนียม ตัวเลขที่ขึ้นกับวัตถุดิบบอกว่าขึ้นกับอะไร',
+      'Twelve methods that get used behind a bar. Each one says what it is, why you bother, and whether it earns its place in a one-person bar, then the steps, ratios, equipment, storage and the mistakes people actually make. Where a number is a trade convention it says so; where it depends on the ingredient, it says what it depends on.'))}</p>
+  </div>
+  <div class="techlist">${list.map(techCard).join('')}</div>`;
+}
+
 function viewSpirits() {
   const list = catList();
   const row = c => {
@@ -733,7 +784,10 @@ function viewSpirits() {
     <p>${esc(g2('แต่ละชนิดมีหน้าของตัวเอง แบ่งกลุ่มตามแกนที่สำคัญจริงของมัน พร้อมประวัติ การผลิต การชิม ค็อกเทล และคำพูดกับแขก และจะค่อย ๆ เติมขวดลงไปเมื่อข้อมูลผ่านการตรวจแล้ว',
       'Each spirit has its own page, grouped by the axis that actually matters for it, with history, production, tasting, cocktails and the words for a guest. Bottles land in as the researched data arrives.'))}</p>
   </div>
-  <div class="heroacts"><a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a></div>
+  <div class="heroacts">
+    <a class="chip gold" href="#/techniques">${esc(g2('เทคนิคบาร์ 12 วิธี', 'Twelve bar techniques'))} →</a>
+    <a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a>
+  </div>
   <div class="cards">${rows}</div>
   ${mods.length ? `<div class="group-head" style="margin-top:26px"><h2>${esc(g2('ตัวปรับรส ไม่ใช่เหล้า', 'Modifiers, not spirits'))}</h2>
     <div class="group-meta"><span class="group-count">${esc(g2('ดีกรีต่ำ 15-16.5% · เก็บในตู้เย็นหลังเปิด', 'Low ABV 15-16.5% · fridge after opening'))}</span></div></div>

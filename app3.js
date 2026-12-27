@@ -333,6 +333,7 @@ function renderNow() {
   else if (seg[0] === 'search') { html = viewSearch(q.get('q') || ''); tab = 'search'; }
   else if (seg[0] === 'rum' && seg[1] === 'cocktails') html = viewRumCocktails();
   else if (seg[0] === 'spirits') { html = viewSpirits(); tab = 'spirits'; }
+  else if (seg[0] === 'techniques') { html = viewTechniques(); tab = 'spirits'; }
   else if (seg[0] === 'nophoto') { html = viewNoPhoto(); tab = 'spirits'; }
   else if (seg[0] === 'cat' && seg[1]) {
     if (seg[2] === 'styles') html = viewCatStyles(seg[1]);
