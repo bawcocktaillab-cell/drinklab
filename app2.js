@@ -994,8 +994,14 @@ function viewCatBrand(slug, id) {
   if (!b || !c) return `<div class="empty">—</div>`;
   const deep = b.tasting || b.intensity_scores || b.history || b.all_expressions || b.cocktails;
   if (deep) {
-    const deepNote = `<div class="bar-note" style="margin:10px 0 0">${esc(g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แสดงเป็นภาษาอังกฤษตามต้นฉบับ',
-      'The deep notes on this page (history, distillation, tasting) are the English source text.'))}</div>`;
+    /* Where the Thai exists, the deep notes are a translation of the English source and the
+       page says so; where it does not, the English source is shown as it is and says that. */
+    const translated = !!(S.th.fields['b.' + b.id + '.history.why'] || S.th.fields['b.' + b.id + '.what_makes_it_different']);
+    const deepNote = `<div class="bar-note" style="margin:10px 0 0">${esc(translated
+      ? g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แปลจากต้นฉบับภาษาอังกฤษ',
+        'The deep notes on this page (history, distillation, tasting) are translated from the English source.')
+      : g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แสดงเป็นภาษาอังกฤษตามต้นฉบับ',
+        'The deep notes on this page (history, distillation, tasting) are the English source text.'))}</div>`;
     return catBrandHero(slug, c, b) + deepNote
       + sec('script', 'SCRIPT', 'brand.guest', brandScript(b))
       + brandStorage(b)
