@@ -208,7 +208,7 @@ const INV_STYLES = {
   rocks: {
     band: [26, 34], dil: 1.18, method: 'stir', glasses: ['Rocks', 'Copita', 'Coupe'], base: [40, 75],
     slots: { acid: 0, sweet: 7.5, mod: 10, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
-    why: 'สไตล์ spirit-forward ไม่มีน้ำผลไม้ กวนกับน้ำแข็งให้เจือจางราว 18% แล้วกรองลงแก้ว'
+    why: 'สไตล์ spirit-forward ที่มีของเหลวน้อย กวนกับน้ำแข็งให้เจือจางราว 18% แล้วกรองลงแก้ว'
   },
   tiki: {
     band: [11, 16], dil: 1.25, method: 'shake', glasses: ['Hurricane', 'Tiki mug', 'Collins'], base: [40, 65],
@@ -644,6 +644,7 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   const nm = invName(d, dirs);
   d.name = nm.en; d.nameTh = nm.th;
   d.method = invMethodText(d);
+  d.styleLabel = (styleKey === 'rocks' && /เขย่า/.test(d.method)) ? 'ร็อกส์ เขย่า' : (STYLE_TH[styleKey] || '');
   d.garnish = invGarnish(d);
   d.steps = invSteps(d);
   d.why = invWhyList(d, bal, dirs, comps);
@@ -737,7 +738,7 @@ function invCard(d, i) {
   const steps = d.steps.map((x, k) => `<li>${esc(x)}</li>`).join('');
   const b = d.bal;
   return `<div class="result inv">
-    <div class="rank"><span>#${i + 1} · ${esc(STYLE_TH[d.styleKey])}</span><span class="abvtag">~${b.abv.toFixed(0)}% ABV</span></div>
+    <div class="rank"><span>#${i + 1} · ${esc(d.styleLabel || STYLE_TH[d.styleKey])}</span><span class="abvtag">~${b.abv.toFixed(0)}% ABV</span></div>
     <h3>${esc(d.name)}</h3>
     <div class="dth">${esc(d.nameTh)}</div>
     <div class="by">${d.base ? `<a href="#/brand/${esc(d.base.id)}" style="color:var(--gold-2)">${esc(d.base.name)}</a> · ${d.baseAbv}%` : esc(d.baseName)}</div>
