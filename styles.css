@@ -649,6 +649,8 @@ body[data-lang="en"] .th-name{display:none}
 
 /* ---------- bar techniques ---------- */
 .techlist{display:grid;gap:14px;margin-top:18px}
+/* the technique card is a text card, not the bottle-card grid */
+.card.tech{display:block;grid-template-columns:none;padding:16px}
 .tech h3{font-size:20px;margin:2px 0 8px}
 .tech .tech-lead{color:var(--gold-2);font-size:14.5px;margin-bottom:12px}
 .tech .subsec-label{margin-top:14px}
