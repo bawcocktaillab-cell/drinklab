@@ -334,7 +334,8 @@ function resultCard(r, i) {
 }
 function buildSummary() {
   const bits = [];
-  const dirs = S.mixer.dirs || [], strs = S.mixer.strs || [], gl = S.mixer.glass || [], raws = S.mixer.ings || [];
+  const dirs = S.mixer.dirs || [], strs = S.mixer.strs || [], gl = S.mixer.glass || [];
+  const raws = (S.mixer.mode === 'invent' && typeof invInputList === 'function') ? invInputList() : (S.mixer.ings || []);
   if (dirs.length) bits.push(dirs.map(d => u('mixer.dir.' + d)).join(' + '));
   if (strs.length) bits.push(strs.map(k => u('mixer.str.' + k)).join('–'));
   if (gl.length) bits.push(gl.map(g => (isTH() ? (glassTH(g) || g) : g)).join(' + '));
@@ -383,7 +384,11 @@ function viewMixer() {
       <div class="opts">${dirs}</div>
       <div class="pick-label">${esc(u('mixer.strength'))}</div>
       <div class="opts">${strs}</div>
-      <div class="pick-label">${esc(u('mixer.ings'))}</div>
+      ${invent ? `<div class="pick-label">${esc(u('inv.slots'))}</div>
+      ${invSlotHTML()}
+      ${sugChips}
+      <div class="hint">${esc(u('inv.slotsHint'))}</div>`
+      : `<div class="pick-label">${esc(u('mixer.ings'))}</div>
       <div class="ingadd">
         <input id="inging" type="text" list="inglist" autocomplete="off" placeholder="${esc(u('mixer.ingsPh'))}">
         <button type="button" id="inggo">${esc(u('mixer.add'))}</button>
@@ -391,7 +396,7 @@ function viewMixer() {
       <datalist id="inglist">${lex}</datalist>
       ${ingChips ? `<div class="opts ingchips">${ingChips}</div>` : ''}
       ${sugChips}
-      <div class="hint">${esc(u('mixer.ingsHint'))}</div>
+      <div class="hint">${esc(u('mixer.ingsHint'))}</div>`}
       <div class="pick-label">${esc(u('mixer.glass'))}</div>
       <div class="opts">${glassOpts}</div>
       <div class="pick-label">${esc(u(invent ? 'inv.count' : 'mixer.count'))}</div>

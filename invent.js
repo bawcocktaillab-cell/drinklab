@@ -253,6 +253,108 @@ function invParse(raws) {
   });
   return { comps, notes };
 }
+/* ---------------- five labelled slots ---------------- */
+const SLOT_KEYS = ['base', 'sec', 'juice', 'syrup', 'puree'];
+const SLOT_DEFS = [
+  { k: 'base', th: 'เหล้าหลัก', en: 'Primary spirit', ph: 'เช่น Havana 3, จิน, รัม' },
+  { k: 'sec', th: 'เหล้ารอง', en: 'Secondary spirit or liqueur', ph: 'เช่น คัมปารี, กูราโซ, วิสกี้' },
+  { k: 'juice', th: 'น้ำผลไม้หรือสมุนไพร', en: 'Juice or herb', ph: 'เช่น มะนาว, เสาวรส, สะระแหน่' },
+  { k: 'syrup', th: 'น้ำเชื่อม', en: 'Syrup', ph: 'เช่น น้ำเชื่อม, ออร์เจียต, น้ำผึ้ง' },
+  { k: 'puree', th: 'เพียวเร่', en: 'Puree', ph: 'เช่น เพียวเร่เสาวรส, เพียวเร่มะม่วง' }
+];
+function invSlotsActive() {
+  const s = S.mixer.slots || {};
+  return SLOT_KEYS.some(k => String(s[k] || '').trim()) || invOtherList().length > 0;
+}
+function invOtherList() {
+  const s = S.mixer.slots || {};
+  return (s.other || []).map(x => String(x || '').trim()).filter(Boolean);
+}
+function invInputList() {
+  if (invSlotsActive()) {
+    const s = S.mixer.slots || {};
+    return SLOT_KEYS.map(k => String(s[k] || '').trim()).filter(Boolean).concat(invOtherList());
+  }
+  return (S.mixer.ings || []).slice();
+}
+/* a filled slot is a constraint: the slot decides the role, and the entry only
+   supplies the numbers (ABV, sugar, acid) */
+function invParseSlots() {
+  const comps = [], notes = [];
+  const s = S.mixer.slots || {};
+  SLOT_KEYS.forEach(k => {
+    const raw = String(s[k] || '').trim();
+    if (!raw) return;
+    const hits = ilxFind(raw);
+    const e = hits.length ? hits[0].e : null;
+    const th = e ? e.th : raw;
+    if (comps.some(c => c.th === th)) return;
+    let c = { raw, th, r: 'juice', abv: 0, sugar: 9, acid: 0.3, slot: k };
+    if (e) c = { raw, th, r: e.r, abv: e.abv, sugar: e.sugar, acid: e.acid, e, slot: k };
+    if (k === 'base') { c.r = 'base'; c.abv = e ? (e.abv || 40) : 40; }
+    else if (k === 'sec') { c.r = 'mod'; c.abv = e ? (e.abv || 0) : 20; c.sugar = e ? e.sugar : 25; c.acid = e ? e.acid : 0; }
+    else if (k === 'syrup') { c.r = 'sweet'; c.abv = e ? e.abv : 0; c.sugar = e ? e.sugar : 50; c.acid = e ? e.acid : 0; }
+    else if (k === 'puree') { c.r = 'juice'; c.abv = e ? e.abv : 0; c.sugar = (e ? e.sugar : 12) + 5; c.acid = e ? e.acid : 0.15; c.puree = true; c.th = e ? e.th + ' (เพียวเร่)' : raw; }
+    else if (k === 'juice' && e) c.r = e.r === 'aroma' ? 'aroma' : (e.r === 'acid' || e.r === 'juice' ? e.r : 'juice');
+    if (!e) notes.push({ k: 'unknown', raw, r: c.r, slot: k });
+    comps.push(c);
+  });
+  /* the Other list: no fixed role, so the lexicon decides it */
+  const extra = invParse(invOtherList());
+  extra.comps.forEach(c => {
+    if (comps.some(x => x.th === c.th)) return;
+    c.slot = 'other';
+    comps.push(c);
+  });
+  extra.notes.forEach(n => notes.push(n));
+  return { comps, notes };
+}
+function invSlotOptions(k) {
+  const out = [];
+  const addE = e => { out.push(e.th); if (e.keys[0] && e.keys[0] !== e.th) out.push(e.keys[0]); };
+  if (k === 'base') {
+    (S.mix || []).forEach(b => out.push(b.name));
+    ILX.filter(e => e.r === 'base').forEach(addE);
+  } else if (k === 'sec') {
+    ILX.filter(e => e.r === 'mod' || e.r === 'base').forEach(addE);
+  } else if (k === 'syrup') {
+    ILX.filter(e => e.r === 'sweet').forEach(addE);
+  } else {
+    ILX.filter(e => e.r === 'acid' || e.r === 'juice' || e.r === 'aroma').forEach(addE);
+  }
+  return out.filter((x, i, a) => a.indexOf(x) === i).slice(0, 400);
+}
+function invSlotHTML() {
+  const s = S.mixer.slots || {};
+  const rows = SLOT_DEFS.map(d => {
+    const val = String(s[d.k] || '');
+    return `<div class="slot">
+      <label class="slot-lab" for="slot-${d.k}">${esc(g2(d.th, d.en))}</label>
+      <div class="slot-in">
+        <input id="slot-${d.k}" data-slot="${d.k}" type="text" list="dl-${d.k}" value="${esc(val)}" autocomplete="off" placeholder="${esc(d.ph)}">
+        ${val ? `<button type="button" class="slot-x" data-clearslot="${d.k}" aria-label="${esc(g2('ลบ', 'Clear'))}">×</button>` : ''}
+      </div>
+      <datalist id="dl-${d.k}">${invSlotOptions(d.k).map(o => `<option value="${esc(o)}"></option>`).join('')}</datalist>
+    </div>`;
+  }).join('');
+  const others = invOtherList();
+  const otherChips = others.map((x, i) =>
+    `<button type="button" class="opt on ingchip" data-rmother="${i}" aria-label="remove ${esc(x)}">${esc(x)}<span class="x">×</span></button>`).join('');
+  const otherOpts = ILX.map(e => {
+    const out = [e.th];
+    if (e.keys[0] && e.keys[0] !== e.th) out.push(e.keys[0]);
+    return out;
+  }).reduce((a, b) => a.concat(b), []).filter((x, i, a) => a.indexOf(x) === i);
+  return `<div class="slots">${rows}</div>
+    <div class="pick-label">${esc(g2('อื่น ๆ', 'Other'))}</div>
+    <div class="ingadd">
+      <input id="othering" type="text" list="dl-other" autocomplete="off" placeholder="${esc(g2('พิมพ์อะไรก็ได้ แล้วกดเพิ่ม', 'Type anything, then add'))}">
+      <button type="button" id="otheradd">${esc(g2('เพิ่ม', 'Add'))}</button>
+    </div>
+    <datalist id="dl-other">${otherOpts.map(o => `<option value="${esc(o)}"></option>`).join('')}</datalist>
+    ${otherChips ? `<div class="opts ingchips">${otherChips}</div>` : ''}
+    <div class="hint">${esc(g2('ใส่ได้ไม่จำกัด และของที่ใส่ไว้ทุกช่องจะถูกใช้ในสูตร', 'As many as you like; everything you add is used in the spec'))}</div>`;
+}
 function invSpiritWord(comps) {
   const b = comps.filter(c => c.r === 'base');
   return b.length ? b[0] : null;
@@ -295,17 +397,20 @@ function invPickBase(dirs, comps, seed, used, band) {
   return scored[i];
 }
 function invAbvOf(b) { return b ? brandAbv(b) : 40; }
+const BOTTLE_STOP = ['rum', 'rhum', 'white', 'dark', 'black', 'gold', 'spiced', 'aged', 'overproof', 'silver', 'original', 'classic', 'reserve', 'blend', 'estate', 'year', 'years', 'old', 'the', 'and', 'signature', 'tradition', 'traditional', 'premium', 'extra'];
 function invNamedBottle() {
-  const txt = ' ' + (S.mixer.ings || []).map(normIng).join(' ') + ' ';
+  const txt = ' ' + invInputList().map(normIng).join(' ') + ' ';
   let best = null;
   (S.mix || []).forEach(b => {
     const nm = normIng(b.name);
-    const words = nm.split(' ').filter(w => w.length >= 4);
+    const words = nm.split(' ').filter(w => w.length >= 4 && BOTTLE_STOP.indexOf(w) < 0);
     if (!words.length) return;
-    const brand = words[0];
-    if (brand && txt.indexOf(' ' + brand) >= 0) {
-      if (!best || nm.length < best.len) best = { b, len: nm.length };
-    }
+    let hits = 0;
+    words.forEach(w => { if (txt.indexOf(w) >= 0) hits++; });
+    if (!hits) return;
+    /* the bottle whose own name matches the most words wins, not just the first */
+    const score = hits * 100 - nm.length / 100;
+    if (!best || score > best.score) best = { b, score };
   });
   return best ? best.b : null;
 }
@@ -391,7 +496,7 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
     acidMeta = { sugar: 2.5, acid: 1, abv: 0 };
     acidAuto = true;
   }
-  const juiceExtra = juices.filter(j => acidSrc.indexOf(j) < 0);
+  const juiceExtra = juices.filter(j => j !== acidSrc[0]);
 
   /* sweet */
   const userSweet = invSweetComp(comps);
@@ -432,7 +537,7 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   if (acidName) { add(acidName, invRound(acidMl), 'acid', acidMeta); if (acidAuto) parts[parts.length - 1].auto = true; }
   if (supportMl) add(supportName, invRound(supportMl), 'acid', { sugar: 2.5, acid: 1, abv: 0 });
   juiceExtra.forEach(j => add(j.th, 30, 'juice', { sugar: j.sugar, acid: j.acid, abv: j.abv || 0 }));
-  if (sweetMl > 0 && styleKey !== 'mule') add(sweetComp.th, invRound(sweetMl), 'sweet', sweetMeta);
+  if (sweetMl > 0 && (styleKey !== 'mule' || sweetSource === 'user')) add(sweetComp.th, invRound(sweetMl), 'sweet', sweetMeta);
   if (modName) add(modName, invRound(modMl), 'mod', modMeta);
   if (aromaMl > 0) aromas.slice(0, 2).forEach(a => add(a.th, invRound(aromaMl / Math.min(2, aromas.length)), a.r === 'accent' ? 'accent' : 'aroma', { sugar: a.sugar, acid: a.acid, abv: a.abv || 0 }));
   if (fizzMl > 0) add(fizzName || 'โซดา', invRound(fizzMl), 'fizz', fizzMeta);
@@ -667,16 +772,16 @@ function invAll() {
   const dirs = (S.mixer.dirs || []).slice();
   const band = strBand(S.mixer.strs);
   const glasses = (S.mixer.glass || []).slice();
-  const raws = (S.mixer.ings || []).slice();
+  const raws = invInputList();
   const n = S.mixer.count;
-  const parsed = invParse(raws);
+  const parsed = invSlotsActive() ? invParseSlots() : invParse(raws);
   const comps = parsed.comps;
   const styles = invPickStyles(band, glasses, dirs, comps);
   const seed = S.mixer.seed || 0;
   const used = [];
   const out = [];
   const spiritWord = invSpiritWord(comps);
-  const named = spiritWord ? null : invNamedBottle();
+  const named = invNamedBottle();
   if (named) {
     const brand = normIng(named.name).split(' ').filter(w => w.length >= 4)[0];
     for (let i = comps.length - 1; i >= 0; i--) if (normIng(comps[i].raw).indexOf(brand) >= 0) comps.splice(i, 1);
@@ -684,8 +789,8 @@ function invAll() {
   for (let i = 0; i < n; i++) {
     const styleKey = styles[i % Math.min(styles.length, Math.max(n, 3))];
     let base = null, generic = false;
-    if (spiritWord) generic = true;
-    else if (named) base = named;
+    if (named) base = named;
+    else if (spiritWord) generic = true;
     else {
       const pick = invPickBase(dirs, comps, seed + i, used, band);
       base = pick ? pick.b : null;
@@ -710,10 +815,10 @@ function invAll() {
     const rawNames = comps.map(c => normIng(c.raw));
     d.notes = invNoteText(d, band, comps).concat(
       parsed.notes.filter(x => x.k === 'unknown' && rawNames.indexOf(normIng(x.raw)) >= 0)
-        .map(x => x.r === 'sweet' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นไซรัป จึงใช้เป็นตัวหวาน 15 มล. (ถือว่าน้ำตาล 50%)`
-          : x.r === 'mod' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นลิเคียว จึงใช้เป็นตัวกลาง 20 มล. (ถือว่ามีน้ำตาล 25%)`
-          : x.r === 'acid' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นน้ำผลไม้ จึงใช้เป็นตัวเปรี้ยว 20 มล.`
-          : `ไม่รู้จัก "${x.raw}" จึงใส่เป็นตัวเสริมกลิ่น 10 มล. และถือว่าเป็นไซรัปหรือน้ำผลไม้ ถ้าเป็นอย่างอื่นบอกได้`)
+        .map(x => x.r === 'sweet' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นไซรัป จึงใช้เป็นตัวหวาน (ถือว่าน้ำตาล 50%)`
+          : x.r === 'mod' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นลิเคียว จึงใช้เป็นตัวกลาง (ถือว่ามีน้ำตาล 25%)`
+          : x.r === 'acid' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นน้ำผลไม้ จึงใช้เป็นตัวเปรี้ยว`
+          : `ไม่รู้จัก "${x.raw}" จึงใส่เป็นตัวเสริมกลิ่น และถือว่าเป็นไซรัปหรือน้ำผลไม้ ถ้าเป็นอย่างอื่นบอกได้`)
     );
     out.push(d);
   }
@@ -767,9 +872,17 @@ function invResultsHTML() {
 }
 
 /* ---------------- suggestions drawn from the bottle's own pairings ---------------- */
+function invSugSlot(name) {
+  const e = (ilxFind(name)[0] || {}).e;
+  if (!e) return 'juice';
+  if (e.r === 'sweet') return 'syrup';
+  if (e.r === 'mod') return 'sec';
+  if (e.r === 'base') return 'base';
+  return 'juice';
+}
 function invSuggest() {
   const dirs = (S.mixer.dirs || []).slice();
-  const comps = invParse(S.mixer.ings || []).comps;
+  const comps = (invSlotsActive() ? invParseSlots() : invParse(S.mixer.ings || [])).comps;
   const pick = invPickBase(dirs, comps, 0, null, strBand(S.mixer.strs));
   const out = [];
   const push = x => { const n = String(x).trim(); if (n && out.indexOf(n) < 0 && out.length < 10) out.push(n); };
@@ -781,7 +894,7 @@ function invSuggest() {
     });
   }
   ['มะนาว', 'น้ำเชื่อม', 'สะระแหน่', 'เสาวรส', 'กาแฟ', 'ขิง', 'มะกรูด', 'โซดา'].forEach(push);
-  const have = (S.mixer.ings || []).map(normIng);
+  const have = invInputList().map(normIng);
   return out.filter(x => have.indexOf(normIng(x)) < 0)
     .map(x => { const h = ilxFind(x)[0]; return h ? h.e.th : x; })
     .filter((x, i, a) => a.indexOf(x) === i)

@@ -598,3 +598,19 @@ ol.steps li{margin-bottom:3px}
   display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
   color:var(--gold);font-weight:400;margin-bottom:2px;
 }
+
+/* ---------- invent slots ---------- */
+.slots{display:grid;gap:11px;margin:2px 0 4px}
+.slot{display:grid;gap:5px}
+.slot-lab{font-size:12.5px;letter-spacing:.02em;color:var(--gold-2);padding-left:2px}
+.slot-in{position:relative;display:flex;align-items:center}
+.slot-in input{
+  flex:1;min-width:0;padding:12px 40px 12px 14px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.03);color:var(--cream);font-size:15.5px;font-family:var(--sans);outline:0;
+}
+.slot-in input::placeholder{color:var(--muted)}
+.slot-in input:focus{border-color:rgba(199,154,63,.6)}
+.slot-x{
+  position:absolute;right:7px;width:30px;height:30px;border-radius:50%;border:0;cursor:pointer;
+  background:rgba(255,255,255,.07);color:var(--cream);font-size:17px;line-height:1;
+}

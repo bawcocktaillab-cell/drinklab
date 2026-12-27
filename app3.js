@@ -398,6 +398,21 @@ function addIngName(value) {
   invRefresh();
   render();
 }
+function addOther() {
+  const box = $('#othering');
+  if (!box) return;
+  const raw = String(box.value || '').trim().replace(/\s+/g, ' ');
+  if (!raw) return;
+  S.mixer.slots = S.mixer.slots || {};
+  const list = S.mixer.slots.other || (S.mixer.slots.other = []);
+  const n = normIng(raw);
+  if (!list.some(x => normIng(x) === n)) list.push(raw.slice(0, 40));
+  box.value = '';
+  invRefresh();
+  render();
+  const again = $('#othering');
+  if (again) again.focus();
+}
 function addIngredient() {
   const box = $('#inging');
   if (!box) return;
@@ -430,7 +445,21 @@ function copyInv(i, btn) {
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(fallback);
   else fallback();
 }
+function onChange(e) {
+  if (e.target && e.target.dataset && e.target.dataset.slot) { invRefresh(); render(); }
+}
 function onKey(e) {
+  if (e.target && e.target.id === 'othering' && e.key === 'Enter') {
+    e.preventDefault();
+    addOther();
+    return;
+  }
+  if (e.target && e.target.dataset && e.target.dataset.slot && e.key === 'Enter') {
+    e.preventDefault();
+    invRefresh();
+    render();
+    return;
+  }
   if (e.target && e.target.id === 'inging' && e.key === 'Enter') {
     e.preventDefault();
     addIngredient();
@@ -476,7 +505,33 @@ function onClick(e) {
     return;
   }
   const sugBtn = t.closest('[data-sug]');
-  if (sugBtn) { addIngName(sugBtn.dataset.sug); return; }
+  if (sugBtn) {
+    if (S.mixer.mode === 'invent') {
+      const k = invSugSlot(sugBtn.dataset.sug);
+      S.mixer.slots = S.mixer.slots || {};
+      S.mixer.slots[k] = sugBtn.dataset.sug;
+      invRefresh();
+      render();
+      return;
+    }
+    addIngName(sugBtn.dataset.sug);
+    return;
+  }
+  const rmOther = t.closest('[data-rmother]');
+  if (rmOther) {
+    if (S.mixer.slots && S.mixer.slots.other) S.mixer.slots.other.splice(Number(rmOther.dataset.rmother), 1);
+    invRefresh();
+    render();
+    return;
+  }
+  if (t.closest('#otheradd')) { addOther(); return; }
+  const clearBtn = t.closest('[data-clearslot]');
+  if (clearBtn) {
+    if (S.mixer.slots) S.mixer.slots[clearBtn.dataset.clearslot] = '';
+    invRefresh();
+    render();
+    return;
+  }
   const copyBtn = t.closest('[data-copy]');
   if (copyBtn) { copyInv(Number(copyBtn.dataset.copy), copyBtn); return; }
   const dirBtn = t.closest('[data-dir]');
@@ -505,6 +560,11 @@ function onClick(e) {
   }
 }
 function onInput(e) {
+  if (e.target && e.target.dataset && e.target.dataset.slot) {
+    S.mixer.slots = S.mixer.slots || {};
+    S.mixer.slots[e.target.dataset.slot] = String(e.target.value || '').slice(0, 40);
+    return;
+  }
   if (e.target.id === 'drinkq') {
     const term = e.target.value.toLowerCase().trim();
     document.querySelectorAll('#view .drinkrow').forEach(a => {
@@ -785,6 +845,7 @@ async function boot() {
     buildIndex();
     document.addEventListener('click', onClick);
     document.addEventListener('input', onInput);
+    document.addEventListener('change', onChange);
     document.addEventListener('keydown', onKey);
     window.addEventListener('hashchange', render);
     applyLang(S.lang);
