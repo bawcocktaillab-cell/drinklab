@@ -506,8 +506,12 @@ function taShow(input, term) {
   TA.input = input;
   TA.items = items;
   TA.active = 0;
-  el.innerHTML = items.map((it, i) =>
-    `<button type="button" class="ta-item${i === 0 ? ' active' : ''}" role="option" data-i="${i}">${esc(it.label)}</button>`).join('');
+  el.innerHTML = items.map((it, i) => {
+    const badge = it.own ? `<span class="ta-badge">${esc(g2('ของฉัน', 'mine'))}</span>` : '';
+    const note = it.note ? `<span class="ta-note">${esc(it.note)}</span>` : '';
+    return `<button type="button" class="ta-item${i === 0 ? ' active' : ''}" role="option" data-i="${i}">
+      <span class="ta-name">${esc(it.label)}${badge}</span>${note}</button>`;
+  }).join('');
   /* below the field normally, above it when the field sits low on the screen */
   const r = input.getBoundingClientRect();
   const below = window.innerHeight - r.bottom > 220;

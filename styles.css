@@ -630,6 +630,15 @@ ol.steps li{margin-bottom:3px}
 }
 .ta-item:last-child{border-bottom:0}
 .ta-item.active,.ta-item:hover{background:rgba(199,154,63,.16);color:var(--gold-2)}
+.ta-name{display:flex;align-items:baseline;gap:8px;justify-content:space-between}
+.ta-badge{
+  flex:none;font-size:10px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--gold-2);border:1px solid rgba(199,154,63,.45);border-radius:999px;padding:2px 7px;
+}
+.ta-note{
+  display:block;margin-top:3px;font-size:12px;line-height:1.35;color:var(--muted);
+  font-weight:400;letter-spacing:0;
+}
 
 /* one language at a time: the chips carry both, show only the active one */
 body[data-lang="th"] .opt > .en{display:none}

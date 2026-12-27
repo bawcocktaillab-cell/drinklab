@@ -68,6 +68,33 @@ sweet|0|50|0.3|น้ำเชื่อมราสเบอร์รี|raspber
 sweet|0|50|0|น้ำเชื่อมอบเชย|cinnamon syrup,น้ำเชื่อมอบเชย
 sweet|0|55|0|นมข้นหวาน|condensed milk,นมข้นหวาน,นมข้น
 sweet|0|25|0|ครีมมะพร้าว|cream of coconut,ครีมมะพร้าว
+sweet|0|65|0|น้ำเชื่อมวานิลลา Monin|Monin Vanilla,monin vanilla,vanilla syrup,vanilla|own|วานิลลากลิ่นครีม หวานกลม 65% เข้ากับรัมขาวและเบอร์เบิน|Creamy vanilla, round and sweet at 65% sugar; sits well with white rum and bourbon
+sweet|0|65|0|น้ำเชื่อมออร์เจียต Monin|Monin Orgeat,monin orgeat,orgeat syrup|own|อัลมอนด์คั่วกับน้ำตาล หวานมัน มีกลิ่นดอกไม้บาง ๆ เข้ากับรัมและจิน|Toasted almond and sugar, a faint floral edge; suits rum and gin
+sweet|0|60|0|น้ำเชื่อมคุกกี้ช็อกโกแลต Monin|Monin Chocolate Cookies,monin chocolate cookies,chocolate cookie|own|ช็อกโกแลตกับบิสกิต หวานมัน กลิ่นผสม ไม่ใช่โกโก้ล้วน|Chocolate and biscuit, sweet and buttery; a compound flavour, not plain cocoa
+sweet|0|58|0|น้ำเชื่อมชีสเค้ก Monin|Monin Cheesecake,monin cheesecake,cheesecake syrup|own|ครีมชีสกับบิสกิต หวานมัน มีเปรี้ยวเล็ก ๆ ปลายลิ้น|Cream cheese and biscuit, rich and sweet with a faint tang
+sweet|0|60|0|น้ำเชื่อมทอฟฟี่ Monin|Monin Toffee,monin toffee,toffee syrup|own|คาราเมลเนยกับเกลืออ่อน หวานเข้ม|Buttery caramel with a light salt edge, deeply sweet
+sweet|0|55|0|น้ำเชื่อมสโมกโอ๊ควู้ด Monin|Monin Smoke Oak Wood,monin smoke oak wood,smoked oak|own|ควันไม้โอ๊กแห้ง ๆ ไม่หวานมาก ใส่แต่น้อย ๆ|Dry oak smoke, not very sweet; use it in small amounts
+sweet|0|65|0|น้ำเชื่อมฟรอสต์มินต์ Monin|Monin Frosted Mint,monin frosted mint,frosted mint|own|มิ้นต์เย็นสดชื่น หวานโปร่ง เข้ากับรัมขาวและจิน|Cool fresh mint, light sweetness; good with white rum and gin
+sweet|0|60|0|น้ำเชื่อมป๊อปคอร์น Monin|Monin Popcorn,monin popcorn,popcorn syrup|own|ข้าวโพดคั่วเนย หวานมัน กลิ่นแรงและชัด ใช้แต่น้อย|Buttered popcorn, sweet and savoury, a bold flavour; use sparingly
+sweet|0|60|0|น้ำเชื่อมบัตเตอร์สก็อตช์ Monin|Monin Butterscotch,monin butterscotch,butterscotch syrup|own|เนยกับน้ำตาลไหม้ หวานหนัก เข้ากับรัมบ่มไม้|Butter and burnt sugar, heavy sweetness; works with aged rum
+sweet|0|62|0|น้ำเชื่อมคาราเมล Monin|Monin Caramel,monin caramel,caramel syrup|own|คาราเมลน้ำตาลไหม้ หวานตรง ๆ เข้ากับรัมและวิสกี้|Straight burnt-sugar caramel; suits rum and whisky
+sweet|0|58|0|น้ำเชื่อมแอปเปิลพาย Monin|Monin Apple Pie,monin apple pie,apple pie syrup|own|แอปเปิลอบกับอบเชยและบิสกิต กลิ่นผสม หวานกลาง|Baked apple with cinnamon and pastry, a compound flavour, medium sweet
+sweet|0|65|0|น้ำเชื่อมบับเบิลกัม Monin|Monin Bubble Gum,monin bubble gum,bubblegum syrup|own|กลิ่นบับเบิลกัมสังเคราะห์ หวานจัด ใช้แต่น้อย|Synthetic bubble gum, very sweet; use sparingly
+sweet|0|60|0|น้ำเชื่อมมะพร้าว Monin|Monin Coconut,monin coconut,coconut syrup|own|มะพร้าวหวานแบบครีม ไม่ใช่มะพร้าวสด เข้ากับรัม|Creamy sweet coconut rather than fresh; made for rum
+sweet|0|58|0|น้ำเชื่อมไวต์ช็อกโกแลต Monin|Monin White Chocolate,monin white chocolate,white chocolate syrup|own|ไวต์ช็อกโกแลตเนยและวานิลลา หวานมัน เข้ากับรัมและคอนยัค|White chocolate: butter and vanilla, sweet and rich; suits rum and cognac
+sweet|0|60|0|น้ำเชื่อมฟาเลอร์นัม Monin|Monin Falernum,monin falernum,falernum syrup|own|กานพลู ขิง และมะนาวบนความหวาน แบบฟาเลอร์นัมไซรัป|Clove, ginger and lime over sweetness, syrup-style falernum
+sweet|0|65|0|น้ำเชื่อมเมเปิล Monin|Monin Maple,monin maple,maple syrup|own|เมเปิลไม้ ๆ หวานลึก เข้ากับวิสกี้และรัมบ่มไม้|Woody maple, deep sweetness; good with whisky and aged rum
+sweet|0|58|0|น้ำเชื่อมทิรามิสุ Monin|Monin Tiramisu,monin tiramisu,tiramisu syrup|own|กาแฟ โกโก้ และมาสคาร์โปเน กลิ่นผสม หวานมัน|Coffee, cocoa and mascarpone; a compound flavour, sweet and rich
+sweet|0|58|0|น้ำเชื่อมครีมบรูเล Monin|Monin Creme Brulee,monin creme brulee,creme brulee syrup|own|ครีมวานิลลากับน้ำตาลไหม้ หวานมัน เข้ากับรัมและคอนยัค|Vanilla custard under burnt sugar; suits rum and cognac
+sweet|0|58|0|น้ำเชื่อมมะคาเดเมีย Monin|Monin Macadamia,monin macadamia,macadamia syrup|own|แมคคาเดเมียคั่ว หวานมันอ่อน ๆ|Toasted macadamia, gently sweet and nutty
+sweet|0|65|0|น้ำเชื่อมพีช Giffard|Giffard Peach,giffard peach,peach syrup|own|พีชสุกหอม หวานฉ่ำ เข้ากับรัมขาวและสปาร์กลิงไวน์|Ripe peach, juicy and sweet; suits white rum and sparkling wine
+sweet|0|65|0|น้ำเชื่อมออร์เจียต Giffard|Giffard Orgeat,giffard orgeat|own|อัลมอนด์หวาน เข้มกว่าออร์เจียตทั่วไปเล็กน้อย|Sweet almond, a touch richer than a standard orgeat
+sweet|0|60|0|น้ำเชื่อมแฟรมบัวส์ Giffard|Giffard Framboise,giffard framboise,framboise syrup|own|ราสเบอร์รีเข้ม หวานอมเปรี้ยว|Concentrated raspberry, sweet with a tart edge
+sweet|0|60|0|น้ำเชื่อมสับปะรด ติงฟง|Ding Fong Pineapple,ding fong pineapple,ding fong|own|สับปะรดหวานอมเปรี้ยว ใกล้สับปะรดกระป๋องมากกว่าสับปะรดสด|Sweet-sour pineapple, closer to canned than fresh
+sweet|0|55|0|น้ำเชื่อมมะขาม|cordial tamarind,tamarind cordial,tamarind syrup|own|มะขามเปียก เปรี้ยวหวานเข้ม เข้ากับรัมและเตกีลา|Tamarind: deep sweet-sour; works with rum and tequila
+sweet|0|55|0|น้ำเชื่อมแครนเบอร์รี|cordial cranberry,cranberry cordial,cranberry syrup|own|แครนเบอร์รีเปรี้ยวแดง หวานตามมา|Tart red cranberry with sweetness behind it
+sweet|0|55|0|น้ำเชื่อมมะม่วง|cordial mango,mango cordial,mango syrup|own|มะม่วงสุกหวาน หอมอ่อน ๆ|Ripe mango, sweet with a soft aroma
+sweet|0|55|0|น้ำเชื่อมราสเบอร์รี|cordial raspberry,raspberry cordial,raspberry syrup|own|ราสเบอร์รีสด เปรี้ยวอมหวาน|Fresh raspberry, tart with sweetness behind it
 sweet|0|100|0|น้ำตาล|sugar,cane syrup,น้ำตาล
 mod|40|25|0|กงโตว์|cointreau,กงโตว์
 mod|30|30|0|ทริปเปิลเซก|triple sec,ทริปเปิลเซก
@@ -166,7 +193,11 @@ base|25|0|0|โชจู|shochu,โชจู
 `;
 const ILX = ILX_RAW.trim().split('\n').map(line => {
   const f = line.split('|');
-  return { r: f[0], abv: Number(f[1]) || 0, sugar: Number(f[2]) || 0, acid: Number(f[3]) || 0, th: f[4], keys: f[5].split(',') };
+  return {
+    r: f[0], abv: Number(f[1]) || 0, sugar: Number(f[2]) || 0, acid: Number(f[3]) || 0,
+    th: f[4], keys: f[5].split(',').concat([f[4]]),
+    own: f[6] === 'own', noteTh: f[7] || '', noteEn: f[8] || ''
+  };
 });
 const ILX_KEYS = [];
 ILX.forEach(e => e.keys.forEach(k => ILX_KEYS.push({ k: normIng(k), e })));
@@ -340,10 +371,10 @@ function invSlotKindRoles(k) {
 function invSlotItems(k) {
   const out = [];
   const seen = {};
-  const push = (v, label, keys) => {
+  const push = (v, label, keys, own, note) => {
     if (!v || seen[v]) return;
     seen[v] = 1;
-    out.push({ v: v, label: label, keys: keys.filter(Boolean) });
+    out.push({ v: v, label: label, keys: keys.filter(Boolean), own: !!own, note: note || '' });
   };
   const roles = invSlotKindRoles(k);
   if (!roles || roles.indexOf('base') >= 0) {
@@ -351,7 +382,7 @@ function invSlotItems(k) {
   }
   ILX.filter(e => !roles || roles.indexOf(e.r) >= 0).forEach(e => {
     const en = (e.keys && e.keys[0]) || e.th;
-    push(e.th, isTH() ? e.th : en, [e.th, en].concat(e.keys || []));
+    push(e.th, isTH() ? e.th : en, [e.th, en].concat(e.keys || []), e.own, isTH() ? e.noteTh : e.noteEn);
   });
   return out;
 }
