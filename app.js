@@ -1014,7 +1014,16 @@ function brandExtras(b) {
 function viewBrand(id) {
   const b = brandById(id);
   if (!b) return `<div class="empty">${esc(u('search.none'))}</div>`;
+  /* The disclosure appears only on a bottle whose two languages are both finished, and it names
+     the direction the translation actually went. A bottle with no i18n_source is still mixed, so
+     it says nothing rather than claiming something untrue. */
+  const deepNote = b.i18n_source
+    ? `<div class="bar-note" style="margin:10px 0 0">${esc(b.i18n_source === 'en'
+      ? g2('\u0e42\u0e19\u0e49\u0e15\u0e40\u0e0a\u0e34\u0e07\u0e25\u0e36\u0e01\u0e02\u0e2d\u0e07\u0e02\u0e27\u0e14\u0e19\u0e35\u0e49 \u0e41\u0e1b\u0e25\u0e08\u0e32\u0e01\u0e15\u0e49\u0e19\u0e09\u0e1a\u0e31\u0e1a\u0e20\u0e32\u0e29\u0e32\u0e2d\u0e31\u0e07\u0e01\u0e24\u0e29', 'The deep notes on this page are the English source text.')
+      : g2('\u0e42\u0e19\u0e49\u0e15\u0e40\u0e0a\u0e34\u0e07\u0e25\u0e36\u0e01\u0e02\u0e2d\u0e07\u0e02\u0e27\u0e14\u0e19\u0e35\u0e49 \u0e40\u0e02\u0e35\u0e22\u0e19\u0e02\u0e36\u0e49\u0e19\u0e40\u0e1b\u0e47\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22', 'The deep notes on this page (history, distillation, tasting) are translated from the Thai source.'))}</div>`
+    : '';
   return brandHero(b)
+    + deepNote
     + sec('script', 'SCRIPT', 'brand.guest', brandScript(b))
     + brandIntensity(b)
     + brandTasting(b)
