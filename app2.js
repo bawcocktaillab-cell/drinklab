@@ -375,6 +375,7 @@ function viewMixer() {
       <div class="eyebrow">${esc(lb('MIXER'))}</div>
       <h1 style="font-size:30px">${biU('nav.mixer')}</h1>
       ${invent ? `<p>${esc(u('inv.lead'))}</p>` : ''}
+      <div class="chips" style="margin-top:10px"><a class="chip gold" href="#/syrups">${esc(g2('\u0e2a\u0e15\u0e47\u0e2d\u0e01\u0e19\u0e49\u0e33\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19', 'My syrup stock'))} \u00b7 ${ownSyrups().length} \u2192</a></div>
     </div>
     <div class="mixer-panel">
       <div class="pick-label">${esc(u('inv.mode'))}</div>
@@ -610,7 +611,7 @@ function viewGinBrand(id) {
 
 
 /* ---------------- other spirit categories (scaffold: eau de vie, vermouth, grappa, shochu, soju, sake) ---------------- */
-const CATS = { idx: null, files: {}, full: {}, loaded: {} };
+const CATS = { idx: null, files: {}, full: {}, loaded: {}, parts: {} };
 function catList() { return ((CATS.idx || {}).categories || []); }
 function catMeta(slug) { return catList().find(c => c.id === slug) || null; }
 async function ensureCats() {
@@ -664,14 +665,31 @@ async function ensureCatBrand(slug, id) {
   if (CATS.full[slug + '/' + id]) return CATS.full[slug + '/' + id];
   const base = ((CATS.files[slug] || {}).brands || []).find(b => b.id === id) || null;
   const chunk = catChunkFor(slug, id);
-  if (!chunk || CATS.loaded[slug + '/' + chunk]) return base;
+  if (!chunk || CATS.loaded[slug + '/' + chunk] || CATS.parts[slug + '/' + id]) return base;
   try {
-    const res = await fetch(stamped('data/cats/' + slug + '/' + chunk + '.json'), { cache: 'no-cache' });
-    if (!res.ok) return base;
-    const j = await res.json();
-    (j.en || []).forEach(b => { CATS.full[slug + '/' + b.id] = b; });
-    if (j.th) mergeTH(j.th);
-    CATS.loaded[slug + '/' + chunk] = true;
+    /* The bottle's own part file first: it is a few KB, which is the size the uploader and a
+       paste both handle. The chunk file stays as the fallback for bottles not split yet, and
+       reading one part does not mark the whole chunk as loaded. */
+    let j = null;
+    try {
+      const pr = await fetch(stamped('data/cats/' + slug + '/parts/' + chunk + '/' + id + '.json'), { cache: 'no-cache' });
+      if (pr.ok) {
+        const part = await pr.json();
+        if (part && part.en) j = { en: [part.en], th: part.th };
+      }
+    } catch (e) { }
+    if (j) {
+      (j.en || []).forEach(b => { CATS.full[slug + '/' + b.id] = b; });
+      if (j.th) mergeTH(j.th);
+      CATS.parts[slug + '/' + id] = true;
+    } else {
+      const res = await fetch(stamped('data/cats/' + slug + '/' + chunk + '.json'), { cache: 'no-cache' });
+      if (!res.ok) return base;
+      j = await res.json();
+      (j.en || []).forEach(b => { CATS.full[slug + '/' + b.id] = b; });
+      if (j.th) mergeTH(j.th);
+      CATS.loaded[slug + '/' + chunk] = true;
+    }
     try { mergeTH(await ensureJSON('data/th/' + slug + '-' + chunk + '.json')); } catch (e) { }
   } catch (e) { }
   return CATS.full[slug + '/' + id] || base;
@@ -745,9 +763,57 @@ function viewTechniques() {
     <p>${esc(g2('สิบสองวิธีที่ใช้จริงในบาร์ แต่ละวิธีบอกว่าคืออะไร ทำไมต้องทำ คุ้มหรือไม่คุ้มสำหรับบาร์คนเดียว แล้วจึงเป็นขั้นตอน สัดส่วน อุปกรณ์ การเก็บ และข้อผิดพลาดที่เจอบ่อย ตัวเลขที่เป็นธรรมเนียมของวงการบอกว่าเป็นธรรมเนียม ตัวเลขที่ขึ้นกับวัตถุดิบบอกว่าขึ้นกับอะไร',
       'Twelve methods that get used behind a bar. Each one says what it is, why you bother, and whether it earns its place in a one-person bar, then the steps, ratios, equipment, storage and the mistakes people actually make. Where a number is a trade convention it says so; where it depends on the ingredient, it says what it depends on.'))}</p>
   </div>
+  <div class="chips" style="margin-top:10px"><a class="chip gold" href="#/syrups">${esc(g2('\u0e2a\u0e15\u0e47\u0e2d\u0e01\u0e19\u0e49\u0e33\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19', 'My syrup stock'))} \u00b7 ${ownSyrups().length} \u2192</a></div>
   <div class="techlist">${list.map(techCard).join('')}</div>`;
 }
 
+/* ---------------- his own syrup stock ---------------- */
+/* Every bottle he actually owns, from the same ingredient table the mixer reads, so the page
+   and the syrup slot can never disagree about what is in the cupboard. */
+function ownSyrups() {
+  return (typeof ILX !== 'undefined' ? ILX : []).filter(e => e.own);
+}
+function stockGroupName(e) {
+  const k = ((e.keys || []).join(' ') + ' ' + (e.th || '')).toLowerCase();
+  if (k.indexOf('monin') >= 0) return 'Monin';
+  if (k.indexOf('giffard') >= 0) return 'Giffard';
+  if (k.indexOf('ding fong') >= 0 || k.indexOf('\u0e15\u0e34\u0e07\u0e1f\u0e07') >= 0) return 'Ding Fong';
+  if (k.indexOf('cordial') >= 0) return g2('\u0e04\u0e2d\u0e23\u0e4c\u0e40\u0e14\u0e35\u0e22\u0e25\u0e17\u0e33\u0e40\u0e2d\u0e07', 'House cordials');
+  return g2('\u0e2d\u0e37\u0e48\u0e19 \u0e46', 'Other');
+}
+function viewSyrupStock() {
+  const all = ownSyrups();
+  const order = ['Monin', 'Giffard', 'Ding Fong'];
+  const groups = {};
+  all.forEach(e => { const b = stockGroupName(e); (groups[b] = groups[b] || []).push(e); });
+  const names = Object.keys(groups).sort((a, b) => {
+    const ia = order.indexOf(a), ib = order.indexOf(b);
+    return ((ia < 0 ? 90 : ia) - (ib < 0 ? 90 : ib)) || a.localeCompare(b);
+  });
+  const row = e => {
+    const en = (e.keys && e.keys[0]) || e.th;
+    const note = isTH() ? e.noteTh : e.noteEn;
+    return `<div style="padding:12px 0;border-top:1px solid rgba(255,255,255,.07)">
+      <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap">
+        <span style="font-size:16px">${esc(isTH() ? e.th : en)}</span>
+        <span class="chip gold" style="font-size:11px;padding:2px 8px;min-height:0">${esc(g2('\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19', 'Mine'))}</span>
+        <span style="font-size:12px;opacity:.6">${e.sugar}% ${esc(g2('\u0e19\u0e49\u0e33\u0e15\u0e32\u0e25', 'sugar'))}</span>
+      </div>
+      ${note ? `<div style="font-size:14px;line-height:1.6;opacity:.85;margin-top:4px">${esc(note)}</div>` : ''}
+      <a class="chip" style="margin-top:8px;font-size:12px" href="#/mixer?syrup=${encodeURIComponent(e.th)}">${esc(g2('\u0e43\u0e2a\u0e48\u0e43\u0e19\u0e0a\u0e48\u0e2d\u0e07\u0e19\u0e49\u0e33\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21', 'Use in the syrup slot'))} \u2192</a>
+    </div>`;
+  };
+  const body = names.map(n => `<div class="subsec-label" style="margin-top:22px">${esc(n)} \u00b7 ${groups[n].length}</div>
+    ${groups[n].map(row).join('')}`).join('');
+  return `<div class="crumbs"><a href="#/mixer">\u2190 ${esc(g2('\u0e01\u0e25\u0e31\u0e1a', 'Back'))}</a></div>
+  <div class="hero" style="padding-top:10px">
+    <div class="eyebrow">${esc(g2('\u0e2a\u0e15\u0e47\u0e2d\u0e01\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19', 'MY STOCK'))} \u00b7 ${all.length}</div>
+    <h1 style="font-size:30px">${esc(g2('\u0e19\u0e49\u0e33\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e17\u0e35\u0e48\u0e21\u0e35\u0e2d\u0e22\u0e39\u0e48\u0e08\u0e23\u0e34\u0e07', 'The syrups I actually have'))}</h1>
+    <p>${esc(g2('\u0e17\u0e38\u0e01\u0e02\u0e27\u0e14\u0e17\u0e35\u0e48\u0e23\u0e30\u0e1a\u0e38\u0e44\u0e27\u0e49\u0e43\u0e19\u0e15\u0e39\u0e49 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e42\u0e19\u0e49\u0e15\u0e0a\u0e34\u0e21\u0e41\u0e25\u0e30\u0e1b\u0e23\u0e34\u0e21\u0e32\u0e13\u0e19\u0e49\u0e33\u0e15\u0e32\u0e25 \u0e01\u0e14\u0e43\u0e2a\u0e48\u0e43\u0e19\u0e0a\u0e48\u0e2d\u0e07\u0e19\u0e49\u0e33\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e44\u0e14\u0e49\u0e17\u0e31\u0e19\u0e17\u0e35 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e0a\u0e37\u0e48\u0e2d',
+      'Every bottle on the shelf, with its tasting note and its sugar percentage. Tap one to drop it straight into the syrup slot, no typing.'))}</p>
+  </div>
+  ${body}`;
+}
 function viewSpirits() {
   const list = catList();
   const row = c => {
