@@ -794,8 +794,7 @@ function brandHero(b) {
 function brandScript(b) {
   const gs = b.guest_script || {};
   return `<div class="script">
-    <div class="sec-label">${esc(lb('GUEST SCRIPT'))} · ${esc(u('brand.guest'))}</div>
-    <div style="font-size:17.5px;line-height:1.75;margin-top:8px">${esc(isTH() ? (gs.thai || '') : (gs.english || gs.thai || ''))}</div>
+    <div style="font-size:17.5px;line-height:1.75;margin-top:2px">${esc(isTH() ? (gs.thai || '') : (gs.english || gs.thai || ''))}</div>
     ${gs.phonetic ? `<div class="phon">${esc(gs.phonetic)}</div>` : ''}
     ${gs.note ? `<div class="note">${fld('b.' + b.id + '.guest_script.note', gs.note, 'span')}</div>` : ''}
   </div>`;

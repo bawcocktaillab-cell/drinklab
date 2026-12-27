@@ -994,14 +994,20 @@ function viewCatBrand(slug, id) {
   if (!b || !c) return `<div class="empty">—</div>`;
   const deep = b.tasting || b.intensity_scores || b.history || b.all_expressions || b.cocktails;
   if (deep) {
-    /* Where the Thai exists, the deep notes are a translation of the English source and the
-       page says so; where it does not, the English source is shown as it is and says that. */
-    const translated = !!(S.th.fields['b.' + b.id + '.history.why'] || S.th.fields['b.' + b.id + '.what_makes_it_different']);
-    const deepNote = `<div class="bar-note" style="margin:10px 0 0">${esc(translated
-      ? g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แปลจากต้นฉบับภาษาอังกฤษ',
-        'The deep notes on this page (history, distillation, tasting) are translated from the English source.')
-      : g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แสดงเป็นภาษาอังกฤษตามต้นฉบับ',
-        'The deep notes on this page (history, distillation, tasting) are the English source text.'))}</div>`;
+    /* The disclosure says what is actually on screen: in Thai mode a translated bottle says it is
+       a translation; in English mode the English is named as the source, unless the bottle was
+       written in Thai first, in which case the English on screen is the translation. */
+    const thDeep = !!(S.th.fields['b.' + b.id + '.history.why'] || S.th.fields['b.' + b.id + '.what_makes_it_different']);
+    const thSource = b.i18n_source === 'th';
+    const deepLine = thSource
+      ? g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) เขียนขึ้นเป็นภาษาไทย',
+        'The deep notes on this page (history, distillation, tasting) are translated from the Thai source.')
+      : (thDeep
+        ? g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แปลจากต้นฉบับภาษาอังกฤษ',
+          'The deep notes on this page (history, distillation, tasting) are the English source text.')
+        : g2('โน้ตเชิงลึกของขวดนี้ (ประวัติ การกลั่น โน้ตชิม) แสดงเป็นภาษาอังกฤษตามต้นฉบับ ยังไม่ได้แปล',
+          'The deep notes on this page (history, distillation, tasting) are the English source text, not yet translated.'));
+    const deepNote = `<div class="bar-note" style="margin:10px 0 0">${esc(deepLine)}</div>`;
     return catBrandHero(slug, c, b) + deepNote
       + sec('script', 'SCRIPT', 'brand.guest', brandScript(b))
       + brandStorage(b)
