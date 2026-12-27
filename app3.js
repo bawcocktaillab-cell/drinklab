@@ -324,7 +324,7 @@ function renderNow() {
       if (qs) S.mixer.strs = qs.split(',').map(x => x.trim()).filter(x => STR_TARGET[x] !== undefined);
       if (q.get('ing')) S.mixer.ings = q.get('ing').split(',').map(x => x.trim()).filter(Boolean);
       if (q.get('glass')) S.mixer.glass = q.get('glass').split(',').map(x => x.trim()).filter(x => GLASSES.indexOf(x) >= 0);
-      if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 2));
+      if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 3));
       if (q.get('mode')) S.mixer.mode = q.get('mode') === 'library' ? 'library' : 'invent';
       if (S.mixer.mode === 'invent') S.invResults = invAll(); else S.mixerResults = generate();
     }
@@ -385,6 +385,29 @@ function mixerChanged() {
 function invRefresh() {
   if (S.mixer.mode === 'invent') { if (S.invResults) S.invResults = invAll(); }
   else S.mixerResults = generate();
+}
+/* After Invent, take the reader to the first card itself, not to the empty top of the
+   results block: wait until a card is in the DOM so the scroll cannot land on nothing. */
+function scrollToFirstResult() {
+  const jump = () => {
+    const el = document.querySelector('.results .result') || document.querySelector('.result.inv') || document.querySelector('.result');
+    if (!el) return false;
+    /* scrollIntoView works whichever element actually scrolls; the card's scroll-margin-top
+       in styles.css keeps it clear of the sticky top bar */
+    el.scrollIntoView({ block: 'start', behavior: 'auto' });
+    return true;
+  };
+  let tries = 0;
+  const step = () => {
+    if (jump()) {
+      /* the results can re-render a beat later (data still arriving), so settle twice more */
+      setTimeout(jump, 150);
+      setTimeout(jump, 450);
+      return;
+    }
+    if (tries++ < 60) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 function addIngName(value) {
   const raw = String(value || '').trim().replace(/\s+/g, ' ');
@@ -554,8 +577,7 @@ function onClick(e) {
     if (S.mixer.mode === 'invent') S.invResults = invAll();
     else S.mixerResults = generate();
     render();
-    const el = $('.results');
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    scrollToFirstResult();
     return;
   }
 }

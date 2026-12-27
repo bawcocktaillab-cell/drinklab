@@ -405,6 +405,7 @@ td.num b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:
 .result{
   border:1px solid var(--line);border-radius:var(--r);padding:14px;
   background:linear-gradient(160deg,var(--panel-2),var(--panel));
+  scroll-margin-top:74px;
 }
 .result .rank{
   font-size:10px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;

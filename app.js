@@ -9,7 +9,7 @@ const S = {
   lang: 'th',
   en: null,
   th: { fields: {}, drinks: {}, methods: {}, glasses: {} },
-  mixer: { mode: 'invent', dirs: ['sweet'], strs: ['medium'], ings: [], glass: [], count: 2, seed: 0, slots: { base: '', sec: '', juice: '', syrup: '', puree: '', other: [] } },
+  mixer: { mode: 'invent', dirs: ['sweet'], strs: ['medium'], ings: [], glass: [], count: 3, seed: 0, slots: { base: '', sec: '', juice: '', syrup: '', puree: '', other: [] } },
   invResults: null,
   invComps: null,
   built: false,
