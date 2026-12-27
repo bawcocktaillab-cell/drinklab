@@ -616,6 +616,21 @@ ol.steps li{margin-bottom:3px}
   background:rgba(255,255,255,.07);color:var(--cream);font-size:17px;line-height:1;
 }
 
+/* typeahead: sits inside the field's own box, so it never covers what he is typing in */
+.typeahead{
+  position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:70;
+  background:var(--panel-2);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 18px 40px rgba(0,0,0,.55);overflow:auto;-webkit-overflow-scrolling:touch;
+}
+.typeahead.up{top:auto;bottom:calc(100% + 6px)}
+.ta-item{
+  display:block;width:100%;text-align:left;padding:11px 13px;background:none;border:0;
+  border-bottom:1px solid rgba(255,255,255,.05);color:var(--cream);
+  font-family:var(--sans);font-size:15px;line-height:1.25;cursor:pointer;
+}
+.ta-item:last-child{border-bottom:0}
+.ta-item.active,.ta-item:hover{background:rgba(199,154,63,.16);color:var(--gold-2)}
+
 /* one language at a time: the chips carry both, show only the active one */
 body[data-lang="th"] .opt > .en{display:none}
 body[data-lang="en"] .opt > .th{display:none}

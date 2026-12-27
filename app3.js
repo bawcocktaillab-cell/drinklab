@@ -468,10 +468,100 @@ function copyInv(i, btn) {
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(fallback);
   else fallback();
 }
+/* ---------------- slot typeahead ----------------
+   The dropdown lives inside the field's own box, so it can never cover the field being
+   typed in, and it moves with the page. Items come from invTypeahead(), which filters the
+   library to that slot's kind and matches Thai and English names on substrings. */
+const TA = { el: null, input: null, items: [], active: -1 };
+function taEl() {
+  if (!TA.el) {
+    const d = document.createElement('div');
+    d.className = 'typeahead';
+    d.setAttribute('role', 'listbox');
+    d.hidden = true;
+    d.addEventListener('mousedown', ev => ev.preventDefault());
+    d.addEventListener('click', ev => {
+      const b = ev.target.closest('.ta-item');
+      if (!b) return;
+      ev.preventDefault();
+      taPick(Number(b.dataset.i));
+    });
+    TA.el = d;
+  }
+  return TA.el;
+}
+function taHost(input) {
+  const host = input.parentElement;
+  if (host && getComputedStyle(host).position === 'static') host.style.position = 'relative';
+  return host;
+}
+function taShow(input, term) {
+  const k = input.dataset.slot || 'other';
+  const items = invTypeahead(term, k, 8);
+  const el = taEl();
+  if (!items.length) { taHide(); return; }
+  const host = taHost(input);
+  if (!host) return;
+  if (el.parentElement !== host) host.appendChild(el);
+  TA.input = input;
+  TA.items = items;
+  TA.active = 0;
+  el.innerHTML = items.map((it, i) =>
+    `<button type="button" class="ta-item${i === 0 ? ' active' : ''}" role="option" data-i="${i}">${esc(it.label)}</button>`).join('');
+  /* below the field normally, above it when the field sits low on the screen */
+  const r = input.getBoundingClientRect();
+  const below = window.innerHeight - r.bottom > 220;
+  el.classList.toggle('up', !below);
+  el.style.maxHeight = Math.min(window.innerHeight * 0.42, 320) + 'px';
+  el.hidden = false;
+  input.setAttribute('aria-expanded', 'true');
+}
+function taHide() {
+  if (TA.el) TA.el.hidden = true;
+  if (TA.input) TA.input.setAttribute('aria-expanded', 'false');
+  TA.input = null; TA.items = []; TA.active = -1;
+}
+function taMove(delta) {
+  if (!TA.el || TA.el.hidden || !TA.items.length) return;
+  TA.active = (TA.active + delta + TA.items.length) % TA.items.length;
+  [...TA.el.querySelectorAll('.ta-item')].forEach((b, i) => b.classList.toggle('active', i === TA.active));
+  const act = TA.el.querySelector('.ta-item.active');
+  if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest' });
+}
+function taPick(i) {
+  const it = TA.items[i];
+  const input = TA.input;
+  if (!it || !input) return;
+  const k = input.dataset.slot;
+  input.value = it.label;
+  if (k) {
+    S.mixer.slots = S.mixer.slots || {};
+    S.mixer.slots[k] = it.v;
+  } else {
+    input.value = it.v;
+    input.dataset.pending = it.v;
+  }
+  taHide();
+  if (k) { invRefresh(); render(); }
+}
+
+document.addEventListener('focusin', e => {
+  const t = e.target;
+  if (t && t.dataset && t.dataset.slot) taShow(t, t.value || '');
+  else if (t && t.id === 'othering') taShow(t, t.value || '');
+});
+
 function onChange(e) {
   if (e.target && e.target.dataset && e.target.dataset.slot) { invRefresh(); render(); }
 }
 function onKey(e) {
+  const inTA = TA.el && !TA.el.hidden && TA.input === e.target;
+  if (inTA) {
+    if (e.key === 'ArrowDown') { e.preventDefault(); taMove(1); return; }
+    if (e.key === 'ArrowUp') { e.preventDefault(); taMove(-1); return; }
+    if (e.key === 'Enter') { e.preventDefault(); taPick(TA.active < 0 ? 0 : TA.active); return; }
+    if (e.key === 'Escape') { e.preventDefault(); taHide(); return; }
+  }
   if (e.target && e.target.id === 'othering' && e.key === 'Enter') {
     e.preventDefault();
     addOther();
@@ -490,6 +580,7 @@ function onKey(e) {
 }
 function onClick(e) {
   const t = e.target;
+  if (!(t.closest && t.closest('.ta-item')) && !(t.dataset && t.dataset.slot) && !(t.id === 'othering')) taHide();
   const langBtn = t.closest('[data-lang-btn]');
   if (langBtn) { applyLang(langBtn.dataset.langBtn); return; }
 
@@ -585,6 +676,11 @@ function onInput(e) {
   if (e.target && e.target.dataset && e.target.dataset.slot) {
     S.mixer.slots = S.mixer.slots || {};
     S.mixer.slots[e.target.dataset.slot] = String(e.target.value || '').slice(0, 40);
+    taShow(e.target, e.target.value);
+    return;
+  }
+  if (e.target && e.target.id === 'othering') {
+    taShow(e.target, e.target.value);
     return;
   }
   if (e.target.id === 'drinkq') {

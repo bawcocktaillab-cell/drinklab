@@ -326,6 +326,53 @@ function invSlotOptions(k) {
   }
   return out.filter((x, i, a) => a.indexOf(x) === i).slice(0, 400);
 }
+/* The library list behind each slot's typeahead. Every slot is filtered to its own kind,
+   so the primary spirit field never offers syrups. Matching runs over the Thai name and
+   every English name we hold, on substrings, so "beer" and "เบีย" both land. */
+function invSlotKindRoles(k) {
+  if (k === 'base') return ['base'];
+  if (k === 'sec') return ['mod', 'base'];
+  if (k === 'syrup') return ['sweet'];
+  if (k === 'juice') return ['acid', 'juice', 'aroma'];
+  if (k === 'puree') return ['juice', 'acid', 'aroma'];
+  return null;                       /* other: everything */
+}
+function invSlotItems(k) {
+  const out = [];
+  const seen = {};
+  const push = (v, label, keys) => {
+    if (!v || seen[v]) return;
+    seen[v] = 1;
+    out.push({ v: v, label: label, keys: keys.filter(Boolean) });
+  };
+  const roles = invSlotKindRoles(k);
+  if (!roles || roles.indexOf('base') >= 0) {
+    (S.mix || []).forEach(b => push(b.name, b.name, [b.name]));
+  }
+  ILX.filter(e => !roles || roles.indexOf(e.r) >= 0).forEach(e => {
+    const en = (e.keys && e.keys[0]) || e.th;
+    push(e.th, isTH() ? e.th : en, [e.th, en].concat(e.keys || []));
+  });
+  return out;
+}
+function taNorm(x) { return String(x || '').toLowerCase().replace(/[\s\u200b]/g, ''); }
+function invTypeahead(term, k, limit) {
+  const q = taNorm(term);
+  const items = invSlotItems(k);
+  const hits = [];
+  items.forEach(it => {
+    if (!q) { hits.push(it); return; }
+    const hay = it.keys.map(taNorm);
+    if (hay.some(h => h.indexOf(q) >= 0)) {
+      /* names that start with what he typed come first */
+      it.rank = hay.some(h => h.indexOf(q) === 0) ? 0 : 1;
+      hits.push(it);
+    }
+  });
+  hits.sort((a, b) => (a.rank || 0) - (b.rank || 0));
+  return hits.slice(0, limit || 8);
+}
+
 function invSlotHTML() {
   const s = S.mixer.slots || {};
   const rows = SLOT_DEFS.map(d => {
@@ -333,10 +380,9 @@ function invSlotHTML() {
     return `<div class="slot">
       <label class="slot-lab" for="slot-${d.k}">${esc(g2(d.th, d.en))}</label>
       <div class="slot-in">
-        <input id="slot-${d.k}" data-slot="${d.k}" type="text" list="dl-${d.k}" value="${esc(val)}" autocomplete="off" placeholder="${esc(g2(d.ph, d.phEn || d.ph))}">
+        <input id="slot-${d.k}" data-slot="${d.k}" type="text" value="${esc(val)}" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="${esc(g2(d.ph, d.phEn || d.ph))}">
         ${val ? `<button type="button" class="slot-x" data-clearslot="${d.k}" aria-label="${esc(g2('ลบ', 'Clear'))}">×</button>` : ''}
       </div>
-      <datalist id="dl-${d.k}">${invSlotOptions(d.k).map(o => `<option value="${esc(o)}"></option>`).join('')}</datalist>
     </div>`;
   }).join('');
   const others = invOtherList();
@@ -353,10 +399,10 @@ function invSlotHTML() {
   return `<div class="slots">${rows}</div>
     <div class="pick-label">${esc(g2('อื่น ๆ', 'Other'))}</div>
     <div class="ingadd">
-      <input id="othering" type="text" list="dl-other" autocomplete="off" placeholder="${esc(g2('พิมพ์อะไรก็ได้ แล้วกดเพิ่ม', 'Type anything, then add'))}">
+      <input id="othering" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="${esc(g2('พิมพ์อะไรก็ได้ แล้วกดเพิ่ม', 'Type anything, then add'))}">
       <button type="button" id="otheradd">${esc(g2('เพิ่ม', 'Add'))}</button>
     </div>
-    <datalist id="dl-other">${otherOpts.map(o => `<option value="${esc(o)}"></option>`).join('')}</datalist>
+
     ${otherChips ? `<div class="opts ingchips">${otherChips}</div>` : ''}
     <div class="hint">${esc(g2('ใส่ได้ไม่จำกัด และของที่ใส่ไว้ทุกช่องจะถูกใช้ในสูตร', 'As many as you like; everything you add is used in the spec'))}</div>`;
 }
