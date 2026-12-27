@@ -317,7 +317,7 @@ function renderNow() {
   else if (seg[0] === 'regions') html = viewRegions(seg[1]);
   else if (seg[0] === 'compare') { html = viewCompare(); tab = 'compare'; }
   else if (seg[0] === 'mixer') {
-    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('dirs') || q.get('str') || q.get('strs') || q.get('ing') || q.get('glass') || q.get('n') || q.get('mode'))) {
+    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('dirs') || q.get('str') || q.get('strs') || q.get('ing') || q.get('glass') || q.get('n') || q.get('mode') || q.get('syrup'))) {
       S.mixerHash = location.hash;
       const qd = q.get('dirs') || q.get('dir'), qs = q.get('strs') || q.get('str');
       if (qd) S.mixer.dirs = qd.split(',').map(x => x.trim()).filter(x => DIRS.indexOf(x) >= 0);
@@ -326,6 +326,8 @@ function renderNow() {
       if (q.get('glass')) S.mixer.glass = q.get('glass').split(',').map(x => x.trim()).filter(x => GLASSES.indexOf(x) >= 0);
       if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 3));
       if (q.get('mode')) S.mixer.mode = q.get('mode') === 'library' ? 'library' : 'invent';
+      /* a syrup picked from the stock page lands in the syrup slot and the results are rebuilt */
+      if (q.get('syrup')) S.mixer.slots.syrup = q.get('syrup');
       if (S.mixer.mode === 'invent') S.invResults = invAll(); else S.mixerResults = generate();
     }
     html = viewMixer(); tab = 'mixer';
@@ -334,6 +336,7 @@ function renderNow() {
   else if (seg[0] === 'rum' && seg[1] === 'cocktails') html = viewRumCocktails();
   else if (seg[0] === 'spirits') { html = viewSpirits(); tab = 'spirits'; }
   else if (seg[0] === 'techniques') { html = viewTechniques(); tab = 'spirits'; }
+  else if (seg[0] === 'syrups') { html = viewSyrupStock(); tab = 'mixer'; }
   else if (seg[0] === 'nophoto') { html = viewNoPhoto(); tab = 'spirits'; }
   else if (seg[0] === 'cat' && seg[1]) {
     if (seg[2] === 'styles') html = viewCatStyles(seg[1]);
