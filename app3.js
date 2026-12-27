@@ -317,7 +317,7 @@ function renderNow() {
   else if (seg[0] === 'regions') html = viewRegions(seg[1]);
   else if (seg[0] === 'compare') { html = viewCompare(); tab = 'compare'; }
   else if (seg[0] === 'mixer') {
-    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('dirs') || q.get('str') || q.get('strs') || q.get('ing') || q.get('glass') || q.get('n'))) {
+    if (location.hash !== S.mixerHash && (q.get('dir') || q.get('dirs') || q.get('str') || q.get('strs') || q.get('ing') || q.get('glass') || q.get('n') || q.get('mode'))) {
       S.mixerHash = location.hash;
       const qd = q.get('dirs') || q.get('dir'), qs = q.get('strs') || q.get('str');
       if (qd) S.mixer.dirs = qd.split(',').map(x => x.trim()).filter(x => DIRS.indexOf(x) >= 0);
@@ -325,7 +325,8 @@ function renderNow() {
       if (q.get('ing')) S.mixer.ings = q.get('ing').split(',').map(x => x.trim()).filter(Boolean);
       if (q.get('glass')) S.mixer.glass = q.get('glass').split(',').map(x => x.trim()).filter(x => GLASSES.indexOf(x) >= 0);
       if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 2));
-      S.mixerResults = generate();
+      if (q.get('mode')) S.mixer.mode = q.get('mode') === 'library' ? 'library' : 'invent';
+      if (S.mixer.mode === 'invent') S.invResults = invAll(); else S.mixerResults = generate();
     }
     html = viewMixer(); tab = 'mixer';
   }
@@ -372,18 +373,21 @@ function applyLang(l) {
   document.documentElement.lang = l;
   $$('[data-lang-btn]').forEach(b => b.classList.toggle('on', b.dataset.langBtn === l));
   try { localStorage.setItem('dl-lang', l); } catch (e) { }
-  if (S.en) { S.mixerResults = null; render(); }
+  if (S.en) { S.mixerResults = null; S.invResults = null; render(); }
 }
 
 /* ---------------- events ---------------- */
 function mixerChanged() {
-  if (S.mixerResults) S.mixerResults = generate();
+  if (S.mixer.mode === 'invent') { if (S.invResults) S.invResults = invAll(); }
+  else if (S.mixerResults) S.mixerResults = generate();
   render();
 }
-function addIngredient() {
-  const box = $('#inging');
-  if (!box) return;
-  const raw = box.value.trim().replace(/\s+/g, ' ');
+function invRefresh() {
+  if (S.mixer.mode === 'invent') { if (S.invResults) S.invResults = invAll(); }
+  else S.mixerResults = generate();
+}
+function addIngName(value) {
+  const raw = String(value || '').trim().replace(/\s+/g, ' ');
   if (!raw) return;
   const terms = ingTerms(raw);
   const dup = (S.mixer.ings || []).some(x => {
@@ -391,11 +395,40 @@ function addIngredient() {
     return t.length && t.length === terms.length && t.every(v => terms.indexOf(v) >= 0);
   });
   if (!dup && S.mixer.ings.length < 8) S.mixer.ings.push(raw.slice(0, 32));
-  box.value = '';
-  S.mixerResults = generate();
+  invRefresh();
   render();
+}
+function addIngredient() {
+  const box = $('#inging');
+  if (!box) return;
+  const v = box.value;
+  box.value = '';
+  addIngName(v);
   const again = $('#inging');
   if (again) again.focus();
+}
+function copyInv(i, btn) {
+  const d = (S.invResults || [])[i];
+  if (!d) return;
+  const txt = invText(d);
+  const done = () => {
+    if (!btn) return;
+    const old = btn.textContent;
+    btn.textContent = u('inv.copied');
+    setTimeout(() => { btn.textContent = old; }, 1600);
+  };
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) { }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(fallback);
+  else fallback();
 }
 function onKey(e) {
   if (e.target && e.target.id === 'inging' && e.key === 'Enter') {
@@ -429,6 +462,23 @@ function onClick(e) {
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     return;
   }
+  const modeBtn = t.closest('[data-mode]');
+  if (modeBtn) {
+    S.mixer.mode = modeBtn.dataset.mode === 'library' ? 'library' : 'invent';
+    invRefresh();
+    render();
+    return;
+  }
+  if (t.closest('[data-shuffle]')) {
+    S.mixer.seed = (S.mixer.seed || 0) + 1;
+    S.invResults = invAll();
+    render();
+    return;
+  }
+  const sugBtn = t.closest('[data-sug]');
+  if (sugBtn) { addIngName(sugBtn.dataset.sug); return; }
+  const copyBtn = t.closest('[data-copy]');
+  if (copyBtn) { copyInv(Number(copyBtn.dataset.copy), copyBtn); return; }
   const dirBtn = t.closest('[data-dir]');
   if (dirBtn) { toggleIn(S.mixer.dirs, dirBtn.dataset.dir); mixerChanged(); return; }
   const strBtn = t.closest('[data-str]');
@@ -446,7 +496,8 @@ function onClick(e) {
     return;
   }
   if (t.closest('#build')) {
-    S.mixerResults = generate();
+    if (S.mixer.mode === 'invent') S.invResults = invAll();
+    else S.mixerResults = generate();
     render();
     const el = $('.results');
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });

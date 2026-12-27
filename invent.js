@@ -1,0 +1,788 @@
+/* ============================================================
+   DRINKLAB — INVENT: build a new drink from what you put in
+   Not a filter over the library: a spec is computed from the
+   ingredients, the taste direction, the strength band and the
+   glass, with proportions, method, ABV and the balance stated.
+   ============================================================ */
+
+/* role | abv% | sugar g/100ml | acid (1 = lime juice) | Thai | keys */
+const ILX_RAW = `
+acid|0|2.5|1|มะนาว|lime,lime juice,น้ำมะนาว,มะนาว
+acid|0|2.5|1|เลมอน|lemon,lemon juice,น้ำเลมอน
+acid|0|7|0.6|เกรปฟรุต|grapefruit,เกรปฟรุต
+acid|0|8|0.5|ส้มโอ|pomelo,ส้มโอ
+acid|0|5|0.9|มะนาวควาย|calamansi,มะนาวควาย
+acid|0|3|0.9|ยูซุ|yuzu,ยูซุ
+acid|0|2|0.8|มะกรูด|kaffir lime,kaffir,มะกรูด
+acid|0|20|0.5|มะขาม|tamarind,น้ำมะขาม,มะขาม
+acid|0|3|1.2|น้ำส้มสายชู|vinegar,shrub,น้ำส้มสายชู
+acid|0|11|0.5|เสาวรส|passion fruit,passionfruit,เสาวรส,น้ำเสาวรส
+acid|0|10|0.28|สับปะรด|pineapple,สับปะรด
+acid|0|12|0.4|แครนเบอร์รี|cranberry,แครนเบอร์รี
+acid|0|9|0.25|ส้ม|orange juice,orange,ส้ม
+acid|0|9|0.3|ส้มแมนดาริน|mandarin,tangerine,ส้มแมนดาริน
+acid|0|9|0.3|ส้มเลือดหมู|blood orange,ส้มเลือดหมู
+acid|0|14|0.07|มะม่วง|mango,มะม่วง
+acid|0|15|0.05|ลิ้นจี่|lychee,ลิ้นจี่
+acid|0|9|0.15|ฝรั่ง|guava,ฝรั่ง
+acid|0|15|0.05|กล้วย|banana,กล้วย
+acid|0|10|0.3|แอปเปิล|apple,แอปเปิล
+acid|0|15|0.2|องุ่น|grape,องุ่น
+acid|0|6|0.05|แตงโม|watermelon,แตงโม
+acid|0|2|0.02|แตงกวา|cucumber,แตงกวา
+acid|0|3|0.02|น้ำมะพร้าว|coconut water,น้ำมะพร้าว
+acid|0|3|0.1|มะเขือเทศ|tomato,มะเขือเทศ
+acid|0|5|0.05|แครอท|carrot,แครอท
+acid|0|7|0.05|บีทรูท|beetroot,beet,บีทรูท
+acid|0|7|0.4|สตรอว์เบอร์รี|strawberry,สตรอว์เบอร์รี
+acid|0|5|0.5|ราสเบอร์รี|raspberry,ราสเบอร์รี
+acid|0|10|0.3|บลูเบอร์รี|blueberry,บลูเบอร์รี
+acid|0|5|0.4|แบล็กเบอร์รี|blackberry,แบล็กเบอร์รี
+acid|0|9|0.2|พีช|peach,พีช
+acid|0|9|0.3|แอปริคอต|apricot,แอปริคอต
+acid|0|10|0.2|แพร์|pear,แพร์
+acid|0|9|0.1|แก้วมังกร|dragon fruit,dragonfruit,แก้วมังกร
+acid|0|15|0.05|ลำไย|longan,ลำไย
+acid|0|12|0.3|กระท้อน|santol,กระท้อน
+acid|0|7|0.05|ชมพู่|rose apple,ชมพู่
+sweet|0|50|0|น้ำเชื่อม|simple syrup,simple,น้ำเชื่อม
+sweet|0|67|0|น้ำเชื่อมเข้มข้น|rich syrup,rich,n​้ำเชื่อมเข้มข้น
+sweet|0|50|0|น้ำเชื่อมดีเมอารา|demerara syrup,demerara,น้ำเชื่อมดีเมอารา
+sweet|0|80|0|น้ำผึ้ง|honey,น้ำผึ้ง
+sweet|0|40|0|น้ำเชื่อมน้ำผึ้ง|honey syrup,น้ำเชื่อมน้ำผึ้ง
+sweet|0|65|0|อากาเว|agave,อากาเว
+sweet|0|65|0|เมเปิล|maple,เมเปิล
+sweet|0|45|0|น้ำตาลปี๊บ|palm sugar,น้ำตาลปี๊บ
+sweet|0|50|0|น้ำตาลอ้อย|brown sugar,cane sugar,น้ำตาลอ้อย
+sweet|0|55|0.4|เกรนาดีน|grenadine,เกรนาดีน
+sweet|0|45|0|ออร์เจียต|orgeat,ออร์เจียต
+sweet|11|40|0.1|ฟาเลอร์นัม|falernum,ฟาเลอร์นัม
+sweet|0|45|0|น้ำเชื่อมมะพร้าว|coconut syrup,น้ำเชื่อมมะพร้าว
+sweet|0|50|0|น้ำเชื่อมใบเตย|pandan syrup,น้ำเชื่อมใบเตย
+sweet|0|50|0|น้ำเชื่อมวานิลลา|vanilla syrup,น้ำเชื่อมวานิลลา
+sweet|0|55|0|น้ำเชื่อมคาราเมล|caramel syrup,น้ำเชื่อมคาราเมล
+sweet|0|45|0|น้ำเชื่อมขิง|ginger syrup,น้ำเชื่อมขิง
+sweet|0|50|0.3|น้ำเชื่อมเสาวรส|passion fruit syrup,น้ำเชื่อมเสาวรส
+sweet|0|50|0.3|น้ำเชื่อมราสเบอร์รี|raspberry syrup,น้ำเชื่อมราสเบอร์รี
+sweet|0|50|0|น้ำเชื่อมอบเชย|cinnamon syrup,น้ำเชื่อมอบเชย
+sweet|0|55|0|นมข้นหวาน|condensed milk,นมข้นหวาน,นมข้น
+sweet|0|25|0|ครีมมะพร้าว|cream of coconut,ครีมมะพร้าว
+sweet|0|100|0|น้ำตาล|sugar,cane syrup,น้ำตาล
+mod|40|25|0|กงโตว์|cointreau,กงโตว์
+mod|30|30|0|ทริปเปิลเซก|triple sec,ทริปเปิลเซก
+mod|20|30|0|กูราโซ|curacao,curaçao,กูราโซ,blue curacao
+mod|32|30|0|มาราสคีโน|maraschino,มาราสคีโน
+mod|55|25|0|ชาร์ทรูส|chartreuse,ชาร์ทรูส
+mod|40|30|0|เบเนดิกทีน|benedictine,เบเนดิกทีน
+mod|40|30|0|แดรมบอย|drambuie,แดรมบอย
+mod|28|35|0|อามาเรตโต|amaretto,อามาเรตโต
+mod|20|35|0|ลิเคียวคอฟฟี่|coffee liqueur,kahlua,kahlúa,กาแฟลิเคียว,ลิเคียวคอฟฟี่
+mod|25|30|0|ครีมเดอคาคาว|creme de cacao,crème de cacao,ครีมเดอคาคาว
+mod|25|30|0|ครีมเดอรองต์|creme de menthe,ครีมเดอรองต์
+mod|16|40|0|ครีมเดอคาซิส|creme de cassis,ครีมเดอคาซิส
+mod|20|30|0|ครีมเดอไวโอเลต|creme de violette,ครีมเดอไวโอเลต
+mod|18|25|0|พีชชแนปส์|peach schnapps,พีชชแนปส์
+mod|18|25|0|แอปเปิลชแนปส์|apple schnapps,แอปเปิลชแนปส์
+mod|20|25|0|เอลเดอร์ฟลาวเวอร์|elderflower,st germain,st-germain,เอลเดอร์ฟลาวเวอร์
+mod|25|20|0.15|คัมปารี|campari,คัมปารี
+mod|11|25|0.1|อเพอรอล|aperol,อเพอรอล
+mod|15|10|0|ซูส|suze,ซูส
+mod|17|10|0|ชีนาร์|cynar,ชีนาร์
+mod|40|5|0|เฟอร์เนต|fernet,เฟอร์เนต
+mod|25|15|0|อามาโร|amaro,อามาโร
+mod|25|20|0|พิมส์|pimm's,พิมส์
+mod|16|12|0|เวอร์มุตหวาน|sweet vermouth,vermouth,เวอร์มุตหวาน,เวอร์มุต
+mod|15|3|0|เวอร์มุตแห้ง|dry vermouth,เวอร์มุตแห้ง
+mod|15|10|0|เวอร์มุตเบียงโก|bianco vermouth,เวอร์มุตเบียงโก
+mod|17|12|0|ลิลเลต์|lillet,ลิลเลต์
+mod|15|3|0|เชอร์รี|sherry,เชอร์รี
+mod|20|10|0|พอร์ต|port,พอร์ต
+mod|15|3|0|สาเก|sake,สาเก
+mod|20|2|0|โซจู|soju,โซจู
+mod|11|2|0.15|โปรเซคโค|prosecco,โปรเซคโค
+mod|11|2|0.15|สปาร์กลิงไวน์|sparkling wine,champagne,สปาร์กลิงไวน์
+mod|5|3|0|เบียร์|beer,เบียร์
+mod|5|6|0.2|ไซเดอร์|cider,ไซเดอร์
+mod|68|0|0|แอ็บซินธ์|absinthe,แอ็บซินธ์
+fizz|0|0|0|โซดา|soda,soda water,sparkling water,น้ำโซดา,โซดา
+fizz|0|9|0.1|จินเจอร์เบียร์|ginger beer,จินเจอร์เบียร์
+fizz|0|9|0.05|จินเจอร์เอล|ginger ale,จินเจอร์เอล
+fizz|0|10.6|0.1|โคล่า|cola,coke,โคล่า
+fizz|0|9|0.3|เลมอนเนด|lemonade,เลมอนเนด
+fizz|0|8.5|0.2|โทนิก|tonic,tonic water,โทนิก
+bitter|45|0|0.2|บิตเทอร์ส|bitters,บิตเทอร์ส
+bitter|45|0|0.2|แองโกสตูรา|angostura,แองโกสตูรา
+bitter|40|0|0.2|ออเรนจ์บิตเทอร์ส|orange bitters,ออเรนจ์บิตเทอร์ส
+bitter|35|0|0.2|เปย์โชด์|peychaud,เปย์โชด์
+bitter|40|0|0.1|ช็อกโกแลตบิตเทอร์ส|chocolate bitters,ช็อกโกแลตบิตเทอร์ส
+aroma|0|0|0.05|กาแฟ|coffee,espresso,cold brew,กาแฟ,เอสเปรสโซ,โคลด์บรู
+aroma|0|0|0.05|ชา|tea,ชา
+aroma|0|7|0.05|ชาไทย|thai tea,ชาไทย
+aroma|0|0|0|มัทฉะ|matcha,มัทฉะ
+aroma|0|10|0.05|โกโก้|cocoa,cacao,โกโก้
+aroma|0|30|0|ช็อกโกแลต|chocolate,ช็อกโกแลต
+aroma|0|0|0|สะระแหน่|mint,สะระแหน่
+aroma|0|0|0|โหระพา|thai basil,basil,โหระพา
+aroma|0|0|0|ผักชี|coriander,cilantro,ผักชี
+aroma|0|0|0|ตะไคร้|lemongrass,ตะไคร้
+aroma|0|5|0|ขิง|ginger,ขิง
+aroma|0|3|0|ข่า|galangal,ข่า
+aroma|0|3|0|ขมิ้น|turmeric,ขมิ้น
+aroma|0|3|0|พริก|chilli,chili,พริก
+aroma|0|0|0|พริกไทย|pepper,พริกไทย
+aroma|0|2|0|อบเชย|cinnamon,อบเชย
+aroma|0|0|0|กานพลู|clove,กานพลู
+aroma|0|0|0|กระวาน|cardamom,กระวาน
+aroma|0|3|0|จันทน์เทศ|nutmeg,จันทน์เทศ
+aroma|0|0|0|โป๊ยกั้ก|star anise,โป๊ยกั้ก
+aroma|0|0|0|ออลสไปซ์|allspice,ออลสไปซ์
+aroma|0|10|0|วานิลลา|vanilla,วานิลลา
+aroma|0|3|0|ใบเตย|pandan,ใบเตย
+aroma|0|0|0|อัญชัญ|butterfly pea,อัญชัญ
+aroma|0|0|0|เกลือ|salt,saline,เกลือ
+aroma|0|6|0|มะพร้าว|coconut,มะพร้าว
+dairy|0|5|0|นม|milk,นม
+dairy|0|4|0|ครีม|cream,ครีม
+dairy|0|5|0.3|โยเกิร์ต|yogurt,yoghurt,โยเกิร์ต
+egg|0|0|0|ไข่ขาว|egg white,ไข่ขาว
+base|40|0|0|รัม|rum,รัม
+base|40|0|0|รัมขาว|white rum,light rum,รัมขาว
+base|40|0|0|รัมบ่ม|aged rum,dark rum,รัมบ่ม,รัมดำ
+base|63|0|0|รัมโอเวอร์พรูฟ|overproof rum,overproof,รัมโอเวอร์พรูฟ
+base|40|0|0|วอดก้า|vodka,วอดก้า
+base|42|0|0|จิน|gin,จิน
+base|40|0|0|วิสกี้|whisky,whiskey,scotch,วิสกี้
+base|45|0|0|เบอร์เบิน|bourbon,เบอร์เบิน
+base|45|0|0|ไรย์|rye,ไรย์
+base|40|0|0|เตกีลา|tequila,เตกีลา
+base|45|0|0|เมซกัล|mezcal,เมซกัล
+base|40|0|0|คอนยัค|cognac,คอนยัค
+base|40|0|0|บรั่นดี|brandy,บรั่นดี
+base|40|0|0|พิสโก|pisco,พิสโก
+base|40|0|0|กาชาซา|cachaca,cachaça,กาชาซา
+base|40|0|0|กราปปา|grappa,กราปปา
+base|25|0|0|โชจู|shochu,โชจู
+`;
+const ILX = ILX_RAW.trim().split('\n').map(line => {
+  const f = line.split('|');
+  return { r: f[0], abv: Number(f[1]) || 0, sugar: Number(f[2]) || 0, acid: Number(f[3]) || 0, th: f[4], keys: f[5].split(',') };
+});
+const ILX_KEYS = [];
+ILX.forEach(e => e.keys.forEach(k => ILX_KEYS.push({ k: normIng(k), e })));
+ILX_KEYS.sort((a, b) => b.k.length - a.k.length);
+
+function ilxFind(txt) {
+  const t = normIng(txt);
+  if (!t) return [];
+  const out = [];
+  ILX_KEYS.forEach(({ k, e }) => {
+    if (k.length < 3 && !/[ก-๙]/.test(k)) return;
+    if (t.indexOf(k) < 0) return;
+    if (out.some(o => o.e === e)) return;
+    if (out.some(o => o.k.length >= k.length && o.k.indexOf(k) >= 0 && o.e.r === e.r)) return;
+    out.push({ k, e });
+  });
+  return out;
+}
+
+/* ---------------- styles ---------------- */
+/* band = the ABV range this shape lands in for a normal 40% base.
+   slots = template millilitres before tuning; a user ingredient with the
+   matching role replaces the slot's default and keeps its own name. */
+const INV_STYLES = {
+  sour: {
+    band: [14, 20], dil: 1.22, method: 'shake', glasses: ['Coupe', 'Rocks'], base: [35, 65],
+    slots: { acid: 22, sweet: 16, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
+    why: 'มีน้ำผลไม้กับน้ำเชื่อม ต้องเขย่ากับน้ำแข็งเพื่อให้เย็นเร็วและเจือจางพอดี'
+  },
+  collins: {
+    band: [7, 12], dil: 1.06, method: 'build', glasses: ['Collins', 'Highball'], base: [30, 55],
+    slots: { acid: 20, sweet: 15, mod: 0, juice: 0, fizz: 70, aroma: 0, bitter: 0 },
+    why: 'เป็นลองดริงก์ เติมโซดาให้เต็มแก้วแล้วปล่อยให้เย็นช้า ๆ ไม่ต้องเขย่า'
+  },
+  highball: {
+    band: [9, 15], dil: 1.12, method: 'build', glasses: ['Highball', 'Collins'], base: [30, 55],
+    slots: { acid: 0, sweet: 5, mod: 10, juice: 0, fizz: 90, aroma: 0, bitter: 0 },
+    why: 'ฐานเหล้าหนึ่งส่วนต่อโซดาสองส่วน น้ำแข็งเต็มแก้วแล้วคนเบา ๆ ครั้งเดียว'
+  },
+  rocks: {
+    band: [26, 34], dil: 1.18, method: 'stir', glasses: ['Rocks', 'Copita', 'Coupe'], base: [40, 75],
+    slots: { acid: 0, sweet: 7.5, mod: 10, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
+    why: 'สไตล์ spirit-forward ไม่มีน้ำผลไม้ กวนกับน้ำแข็งให้เจือจางราว 18% แล้วกรองลงแก้ว'
+  },
+  tiki: {
+    band: [11, 16], dil: 1.25, method: 'shake', glasses: ['Hurricane', 'Tiki mug', 'Collins'], base: [40, 65],
+    slots: { acid: 20, sweet: 15, mod: 15, juice: 45, fizz: 0, aroma: 0, bitter: 0 },
+    why: 'ติกิคือน้ำผลไม้มากกับน้ำแข็งป่น เขย่าให้เข้ากันแล้วเททั้งน้ำแข็ง'
+  },
+  spritz: {
+    band: [8, 13], dil: 1.1, method: 'build', glasses: ['Rocks', 'Highball', 'Collins'], base: [0, 40],
+    slots: { acid: 0, sweet: 0, mod: 30, juice: 0, fizz: 60, aroma: 0, bitter: 0 },
+    why: 'สปริตซ์อาศัยความขมของลิเคียวกับฟองโซดา ไม่ต้องใช้น้ำเชื่อม'
+  },
+  mule: {
+    band: [8, 12], dil: 1.08, method: 'build', glasses: ['Copper mug', 'Highball'], base: [40, 55],
+    slots: { acid: 15, sweet: 0, mod: 0, juice: 0, fizz: 90, aroma: 0, bitter: 0 },
+    why: 'จินเจอร์เบียร์ให้น้ำตาลและความเผ็ดเอง จึงไม่ต้องเติมน้ำเชื่อม'
+  }
+};
+const GLASS_CAP = { 'Coupe': 130, 'Copita': 100, 'Rocks': 200, 'Highball': 280, 'Collins': 330, 'Hurricane': 380, 'Tiki mug': 340, 'Copper mug': 280, 'Toddy': 200 };
+const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ กวน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
+const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule' };
+
+/* ---------------- read the user's ingredients ---------------- */
+function invParse(raws) {
+  const comps = [];
+  const notes = [];
+  (raws || []).forEach(raw => {
+    const hits = ilxFind(raw);
+    if (!hits.length) {
+      const t = normIng(raw);
+      let r = 'accent', abv = 0, sugar = 10, acid = 0.1;
+      if (/syrup|ไซรัป|เชื่อม|cordial|คอร์เดียล|puree|เพียวเร/.test(t)) { r = 'sweet'; sugar = 50; acid = 0; }
+      else if (/liqueur|ลิเคียว|schnapps|amaretto|triple sec/.test(t)) { r = 'mod'; abv = 25; sugar = 25; acid = 0; }
+      else if (/juice/.test(t)) { r = 'acid'; sugar = 9; acid = 0.3; }
+      comps.push({ raw, th: raw, r, abv, sugar, acid, guessed: true });
+      notes.push({ k: 'unknown', raw, r });
+      return;
+    }
+    hits.forEach(({ e }) => {
+      if (comps.some(c => c.e === e)) return;
+      comps.push({ raw, th: e.th, r: e.r, abv: e.abv, sugar: e.sugar, acid: e.acid, e });
+    });
+  });
+  return { comps, notes };
+}
+function invSpiritWord(comps) {
+  const b = comps.filter(c => c.r === 'base');
+  return b.length ? b[0] : null;
+}
+/* pick a bottle from the library: best average score on the chosen directions,
+   with a bonus when the bottle's own recorded pairings include what he typed */
+function invPickBase(dirs, comps, seed, used, band) {
+  const have = comps.map(c => normIng(c.th)).join(' ') + ' ' + comps.map(c => normIng(c.raw)).join(' ');
+  const scored = (S.mix || []).map(b => {
+    const s = b.intensity_scores || {};
+    let sc = 0, n = 0;
+    (dirs && dirs.length ? dirs : ['fruity']).forEach(d => {
+      const k = d === 'spirit' ? 'alcohol_heat' : d;
+      sc += Number(s[k] || 0) / 5; n++;
+    });
+    sc = n ? sc / n : 0.5;
+    let pairBonus = 0;
+    const pr = b.pairings || {};
+    ['established', 'practice'].forEach(sec2 => {
+      const o = pr[sec2] || {};
+      Object.keys(o).forEach(k => (o[k] || []).forEach(x => {
+        const nx = normIng(x);
+        if (nx.length >= 3 && have.indexOf(nx) >= 0) pairBonus = Math.max(pairBonus, sec2 === 'established' ? 0.25 : 0.12);
+      }));
+    });
+    const avoid = (pr.avoid || []).join(' ').toLowerCase();
+    let penalty = 0;
+    const premium = /\b(xo|xxo|23|21|18|15|12|25|centenario|exclusiva|vintage)\b/i.test(b.name);
+    if (premium) penalty += comps.some(c => c.r === 'acid' || c.r === 'juice') ? 0.3 : 0.15;
+    const bt = band && !band.any ? (band.lo + band.hi) / 2 : 17;
+    const bab = brandAbv(b);
+    penalty += Math.min(0.45, Math.abs(bab - (bt + 12)) / 90);
+    if (bab < 28 && bt > 14) penalty += 0.5;
+    comps.forEach(c => { if (avoid.indexOf(normIng(c.th).slice(0, 4)) >= 0 && normIng(c.th).length >= 3) penalty += 0.35; });
+    return { b, sc: sc + pairBonus - penalty, pairBonus };
+  }).filter(x => !used || used.indexOf(x.b.id) < 0);
+  scored.sort((x, y) => y.sc - x.sc || x.b.name.localeCompare(y.b.name));
+  if (!scored.length) return null;
+  const i = Math.min(scored.length - 1, (seed || 0) % Math.min(4, scored.length));
+  return scored[i];
+}
+function invAbvOf(b) { return b ? brandAbv(b) : 40; }
+function invNamedBottle() {
+  const txt = ' ' + (S.mixer.ings || []).map(normIng).join(' ') + ' ';
+  let best = null;
+  (S.mix || []).forEach(b => {
+    const nm = normIng(b.name);
+    const words = nm.split(' ').filter(w => w.length >= 4);
+    if (!words.length) return;
+    const brand = words[0];
+    if (brand && txt.indexOf(' ' + brand) >= 0) {
+      if (!best || nm.length < best.len) best = { b, len: nm.length };
+    }
+  });
+  return best ? best.b : null;
+}
+
+/* ---------------- assemble one drink ---------------- */
+function invPickStyles(band, glasses, dirs, comps) {
+  const keys = Object.keys(INV_STYLES);
+  const hasAcid = comps.some(c => c.r === 'acid');
+  const hasJuice = comps.some(c => c.r === 'juice') || comps.some(c => c.r === 'acid' && /passion|pineapple|orange|cranberry|mango|guava|tomato|tamarind|สับปะรด|เสาวรส|ส้ม|มะขาม/.test(c.raw + c.th));
+  const hasBitter = comps.some(c => c.r === 'bitter') || comps.some(c => /campari|aperol|คัมปารี|อเพอรอล|bitter/.test(c.raw));
+  const hasMod = comps.some(c => c.r === 'mod') || (dirs && dirs.indexOf('bitter') >= 0);
+  return keys.map(k => {
+    const st = INV_STYLES[k];
+    let s = 0;
+    if (glasses && glasses.length) s += st.glasses.some(g => glasses.indexOf(g) >= 0) ? 3 : -1.5;
+    if (!band.any) s += (band.lo <= st.band[0] && band.hi >= st.band[1]) ? 4 : (band.lo <= st.band[1] && band.hi >= st.band[0]) ? 1.5 : -2.5;
+    else s += 1;
+    if (hasAcid && k === 'rocks') s -= 2;
+    if (hasAcid) s += (st.slots.acid > 0 ? 0.8 : 0);
+    if (hasJuice) s += (st.slots.juice > 0 || k === 'tiki' ? 0.6 : 0);
+    if (hasBitter) s += (k === 'spritz' || st.slots.bitter > 0 ? 0.6 : 0);
+    if (k === 'spritz' && !hasMod) s -= 2.5;
+    if (dirs && dirs.indexOf('spirit') >= 0) s += (k === 'rocks' ? 1.4 : 0);
+    if (dirs && dirs.indexOf('fruity') >= 0) s += (k === 'tiki' || k === 'collins' ? 0.7 : 0);
+    return { k, s };
+  }).sort((a, b) => b.s - a.s).map(x => x.k);
+}
+function invSweetComp(comps) { return comps.filter(c => c.r === 'sweet' || c.r === 'dairy')[0] || null; }
+function invSweetFromBase(b, comps) {
+  if (!b) return null;
+  const have = comps.map(c => normIng(c.raw)).join(' ');
+  const pr = b.pairings || {};
+  for (const sec2 of ['established', 'practice']) {
+    const list = ((pr[sec2] || {}).sweet_syrups || []);
+    const ordered = list.slice().sort((a, b) => (/simple|rich|demerara|น้ำเชื่อม/i.test(b) ? 1 : 0) - (/simple|rich|demerara|น้ำเชื่อม/i.test(a) ? 1 : 0));
+    for (const x of ordered) {
+      if (have.indexOf(normIng(x)) >= 0) return null;
+      const hit = ilxFind(x).filter(h => h.e.r === 'sweet')[0];
+      if (hit) return { th: hit.e.th, r: 'sweet', abv: hit.e.abv, sugar: hit.e.sugar, acid: hit.e.acid, e: hit.e, fromPair: sec2, pairName: x };
+    }
+  }
+  return null;
+}
+function invRound(ml) {
+  if (ml <= 0) return 0;
+  if (ml < 5) return Math.round(ml * 2) / 2;
+  if (ml < 20) return Math.round(ml / 2.5) * 2.5;
+  return Math.round(ml / 5) * 5;
+}
+
+function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
+  const st = INV_STYLES[styleKey];
+  const byRole = r => comps.filter(c => c.r === r);
+  const parts = [];
+  const add = (th, ml, role, meta) => { if (ml > 0.4) parts.push(Object.assign({ th, ml, role }, meta || {})); };
+
+  /* base spirit */
+  const spiritWord = invSpiritWord(comps);
+  const baseName = spiritWord ? spiritWord.raw : (base ? base.name : 'รัม');
+  const baseAbv = spiritWord ? (spiritWord.abv || 40) : invAbvOf(base);
+  let baseMl = (st.base[0] + st.base[1]) / 2;
+
+  /* acid: a fruit juice on its own is not acid enough for a sour, so lime or
+     lemon comes in beside it — that is what a bartender would do */
+  const acids = byRole('acid');
+  const juices = byRole('juice');
+  let acidMl = st.slots.acid, acidName = '', acidMeta = null;
+  const acidSrc = acids.concat(juices.filter(j => /passion|pineapple|tamarind|เสาวรส|สับปะรด|มะขาม|cranberry|แครนเบอร์รี/.test(j.raw + j.th)));
+  let supportName = '', supportMl = 0;
+  if (acidSrc.length) {
+    acidName = acidSrc[0].th;
+    acidMl = st.slots.acid || 20;
+    acidMeta = { sugar: acidSrc[0].sugar, acid: acidSrc[0].acid, abv: acidSrc[0].abv || 0 };
+    if ((acidSrc[0].acid || 0) < 0.65) {
+      supportMl = 15;
+      supportName = acids.some(a => /เลมอน|lemon/.test(a.th)) ? 'เลมอน' : 'มะนาว';
+    }
+  }
+  let acidAuto = false;
+  if (!acidSrc.length && (st.slots.acid || 0) > 0) {
+    acidName = 'มะนาว';
+    acidMl = st.slots.acid;
+    acidMeta = { sugar: 2.5, acid: 1, abv: 0 };
+    acidAuto = true;
+  }
+  const juiceExtra = juices.filter(j => acidSrc.indexOf(j) < 0);
+
+  /* sweet */
+  const userSweet = invSweetComp(comps);
+  const pairSweet = userSweet ? null : invSweetFromBase(base, comps);
+  let sweetComp = userSweet || pairSweet || { th: 'น้ำเชื่อม', r: 'sweet', sugar: 50, acid: 0, abv: 0 };
+  const sweetSource = userSweet ? 'user' : pairSweet ? 'pair' : 'default';
+  let sweetMl = st.slots.sweet || 15;
+  const sweetMeta = { sugar: sweetComp.sugar, acid: sweetComp.acid || 0, abv: sweetComp.abv || 0 };
+
+  /* modifier */
+  const mods = byRole('mod');
+  let modMl = st.slots.mod, modName = '', modMeta = null;
+  if (mods.length) { modName = mods[0].th; modMl = st.slots.mod || 20; modMeta = { sugar: mods[0].sugar, acid: mods[0].acid, abv: mods[0].abv || 0 }; }
+  else if (dirs && dirs.indexOf('bitter') >= 0 && !byRole('bitter').length) {
+    modName = 'คัมปารี'; modMl = Math.max(st.slots.mod || 0, 20); modMeta = { sugar: 20, acid: 0.15, abv: 25, auto: true };
+  }
+
+  /* aroma / accent */
+  const aromas = byRole('aroma').concat(byRole('accent')).concat(byRole('egg'));
+  let aromaMl = st.slots.aroma;
+  if (aromas.length) aromaMl = st.slots.aroma || 10;
+
+  /* bitter */
+  const bitters = byRole('bitter');
+  let bitterDash = st.slots.bitter;
+  if (bitters.length) bitterDash = Math.max(2, bitterDash || 2);
+
+  /* fizz */
+  const fizzes = byRole('fizz');
+  let fizzMl = st.slots.fizz, fizzName = '';
+  if (fizzes.length) { fizzName = fizzes[0].th; fizzMl = st.slots.fizz || 60; }
+  const fizzMeta = fizzes.length ? { sugar: fizzes[0].sugar, acid: fizzes[0].acid } : { sugar: 0, acid: 0 };
+
+  /* target: middle of the band the user picked */
+  const target = band.any ? (st.band[0] + st.band[1]) / 2 : Math.min(band.hi, Math.max(band.lo, (st.band[0] + st.band[1]) / 2));
+
+  add(baseName, baseMl, 'base', { abv: baseAbv });
+  if (acidName) { add(acidName, invRound(acidMl), 'acid', acidMeta); if (acidAuto) parts[parts.length - 1].auto = true; }
+  if (supportMl) add(supportName, invRound(supportMl), 'acid', { sugar: 2.5, acid: 1, abv: 0 });
+  juiceExtra.forEach(j => add(j.th, 30, 'juice', { sugar: j.sugar, acid: j.acid, abv: j.abv || 0 }));
+  if (sweetMl > 0 && styleKey !== 'mule') add(sweetComp.th, invRound(sweetMl), 'sweet', sweetMeta);
+  if (modName) add(modName, invRound(modMl), 'mod', modMeta);
+  if (aromaMl > 0) aromas.slice(0, 2).forEach(a => add(a.th, invRound(aromaMl / Math.min(2, aromas.length)), a.r === 'accent' ? 'accent' : 'aroma', { sugar: a.sugar, acid: a.acid, abv: a.abv || 0 }));
+  if (fizzMl > 0) add(fizzName || 'โซดา', invRound(fizzMl), 'fizz', fizzMeta);
+  if (bitterDash > 0) parts.push({ th: bitters.length ? bitters[0].th : 'แองโกสตูรา', ml: bitterDash, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
+
+  return { styleKey, base, baseName, baseAbv, parts, target, glassWanted, seed, sweetSource, sweetName: sweetComp.th };
+}
+
+/* ---------------- balance ---------------- */
+function invBalance(d, dirs) {
+  let sugar = 0, acidEq = 0, eth = 0, vol = 0;
+  d.parts.forEach(p => {
+    if (p.dash) return;
+    if (p.role === 'base') eth += p.ml * d.baseAbv / 100;
+    else { sugar += p.ml * (p.sugar || 0) / 100; acidEq += p.ml * (p.acid || 0); eth += p.ml * (p.abv || 0) / 100; }
+    vol += p.ml;
+  });
+  const st = INV_STYLES[d.styleKey];
+  const total = vol * st.dil;
+  const abv = total > 0 ? eth / total * 100 : 0;
+  const wantSweet = dirs && dirs.indexOf('sweet') >= 0;
+  const wantSour = dirs && dirs.indexOf('sour') >= 0;
+  const wantBitter = dirs && dirs.indexOf('bitter') >= 0;
+  let ratio = wantSweet ? 0.45 : wantSour ? 0.26 : 0.34;
+  if (wantSweet && wantSour) ratio = 0.36;
+  return { sugar, acidEq, eth, vol, total, abv, ratio, wantSweet, wantSour, wantBitter };
+}
+function invTuneSweet(d, dirs) {
+  /* sugar grams per unit of lime-strength acid. A Daiquiri sits at 0.30, a
+     sweet-leaning sour at 0.45. Pull the sweet component to that line. */
+  const st = INV_STYLES[d.styleKey];
+  const sweetPart = d.parts.filter(p => p.role === 'sweet')[0];
+  if (!sweetPart || st.slots.acid === 0) return null;
+  const bal = invBalance(d, dirs);
+  if (bal.acidEq < 3) return null;
+  const density = (sweetPart.sugar || 50) / 100;
+  const otherSugar = d.parts.filter(p => p !== sweetPart && !p.dash && p.role !== 'base')
+    .reduce((a, p) => a + p.ml * (p.sugar || 0) / 100, 0);
+  const need = bal.ratio * bal.acidEq - otherSugar;
+  const ml = Math.max(5, Math.min(30, need / density));
+  const rounded = invRound(ml);
+  const before = sweetPart.ml;
+  sweetPart.ml = rounded;
+  return { before, after: rounded };
+}
+function invResolve(d) {
+  /* solve the base pour (and the soda, if the clamp bites) so the finished
+     drink lands on the target ABV for the chosen band */
+  const st = INV_STYLES[d.styleKey];
+  const t = d.target / 100;
+  const basePart = d.parts.filter(p => p.role === 'base')[0];
+  if (!basePart) return;
+  const fizzPart = d.parts.filter(p => p.role === 'fizz')[0];
+  const others = d.parts.filter(p => p !== basePart && p !== fizzPart && !p.dash);
+  const ethMods = others.reduce((a, p) => a + p.ml * (p.abv || 0) / 100, 0);
+  const fixed = others.reduce((a, p) => a + p.ml, 0);
+  const solveVs = F => {
+    const den = d.baseAbv / 100 - t * st.dil;
+    if (den <= 0.02) return st.base[1];
+    return (t * st.dil * (fixed + F) - ethMods) / den;
+  };
+  const abvOf = (vs, F) => {
+    const tot = (vs + fixed + F) * st.dil;
+    return tot > 0 ? (vs * d.baseAbv / 100 + ethMods) / tot * 100 : 0;
+  };
+  const curF = fizzPart ? fizzPart.ml : 0;
+  const cands = fizzPart ? [] : [0];
+  if (fizzPart) for (let f = 0; f <= 150; f += 5) cands.push(f);
+  let best = null;
+  cands.forEach(F => {
+    const raw = solveVs(F);
+    const vs = Math.max(st.base[0], Math.min(st.base[1], raw));
+    const err = Math.abs(abvOf(vs, F) - d.target);
+    const move = Math.abs(F - curF);
+    const score = err * 10 + move * 0.02;
+    if (!best || score < best.score) best = { vs, F, score };
+  });
+  basePart.ml = invRound(best.vs) || 0;
+  if (fizzPart) fizzPart.ml = invRound(best.F);
+  d.baseMl = basePart.ml;
+}
+function invFitGlass(d) {
+  const st = INV_STYLES[d.styleKey];
+  const glass = d.glass;
+  const cap = GLASS_CAP[glass] || 0;
+  if (!cap) return false;
+  let bal = invBalance(d, []);
+  if (bal.total <= cap) return false;
+  const k = cap / bal.total;
+  d.parts.forEach(p => { if (!p.dash) p.ml = invRound(p.ml * k); });
+  return true;
+}
+
+/* ---------------- name, method, garnish, reasoning ---------------- */
+const INV_TITLE = { coffee: 'Coffee', 'กาแฟ': 'Coffee', passion: 'Passion', 'เสาวรส': 'Passion', pineapple: 'Pineapple', 'สับปะรด': 'Pineapple', mango: 'Mango', 'มะม่วง': 'Mango', lychee: 'Lychee', 'ลิ้นจี่': 'Lychee', mint: 'Mint', 'สะระแหน่': 'Mint', ginger: 'Ginger', 'ขิง': 'Ginger', tamarind: 'Tamarind', 'มะขาม': 'Tamarind', cranberry: 'Cranberry', 'แครนเบอร์รี': 'Cranberry', coconut: 'Coconut', 'มะพร้าว': 'Coconut', lemongrass: 'Lemongrass', 'ตะไคร้': 'Lemongrass', chilli: 'Chilli', 'พริก': 'Chilli', basil: 'Basil', 'โหระพา': 'Basil', pandan: 'Pandan', 'ใบเตย': 'Pandan', orange: 'Orange', 'ส้ม': 'Orange', grapefruit: 'Grapefruit', 'เกรปฟรุต': 'Grapefruit', lime: 'Lime', 'มะนาว': 'Lime', kaffir: 'Kaffir', 'มะกรูด': 'Kaffir', strawberry: 'Strawberry', 'สตรอว์เบอร์รี': 'Strawberry', raspberry: 'Raspberry', 'ราสเบอร์รี': 'Raspberry', tea: 'Tea', 'ชา': 'Tea', vanilla: 'Vanilla', 'วานิลลา': 'Vanilla', cinnamon: 'Cinnamon', 'อบเชย': 'Cinnamon', honey: 'Honey', 'น้ำผึ้ง': 'Honey' };
+function invTitleWord(s) {
+  const t = String(s || '').trim();
+  if (INV_TITLE[t]) return INV_TITLE[t];
+  const hit = Object.keys(INV_TITLE).filter(k => t.toLowerCase().indexOf(k) >= 0)[0];
+  if (hit) return INV_TITLE[hit];
+  return t.split(/\s+/).filter(w => !/^[&+]/.test(w)).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+}
+function invName(d, dirs) {
+  const pick = [];
+  const named = d.parts.filter(p => !p.auto);
+  const aroma = named.filter(p => p.role === 'aroma' || p.role === 'accent')[0];
+  const fruit = named.filter(p => p.role === 'acid' || p.role === 'juice')[0];
+  const mod = named.filter(p => p.role === 'mod')[0];
+  if (aroma) pick.push(invTitleWord(aroma.th));
+  if (fruit && pick.length < 2) pick.push(invTitleWord(fruit.th));
+  if (!pick.length && mod) pick.push(invTitleWord(mod.th));
+  if (!pick.length) pick.push(invTitleWord(d.base ? d.base.name.split(' ').filter(w => !/^[&+]/.test(w)).slice(0, 2).join(' ') : 'Rum'));
+  const en = pick.slice(0, 2).join(' ') + ' ' + STYLE_EN[d.styleKey];
+  const thPick = [];
+  if (aroma) thPick.push(aroma.th);
+  if (fruit && thPick.length < 2) thPick.push(fruit.th);
+  if (!thPick.length && mod) thPick.push(mod.th);
+  if (!thPick.length) thPick.push(d.base ? d.base.name.split(' ').filter(w => !/^[&+]/.test(w)).slice(0, 2).join(' ') : 'รัม');
+  const th = thPick.slice(0, 2).join(' ') + ' ' + (STYLE_TH[d.styleKey] || '').split(' ')[0];
+  return { en, th: th.trim() };
+}
+function invMethodText(d) {
+  const st = INV_STYLES[d.styleKey];
+  const acidMl = d.parts.filter(p => p.role === 'acid' || p.role === 'juice').reduce((a, p) => a + p.ml, 0);
+  if (st.method === 'stir' && acidMl >= 8) return 'มีน้ำมะนาวและน้ำผลไม้ในสูตรนี้ จึงเขย่าแรงกับน้ำแข็ง 12 วินาทีแทนการกวน แล้วกรองลงแก้วที่มีน้ำแข็งก้อนใหญ่';
+  if (st.method === 'shake') {
+    const cream = d.parts.some(p => /นม|ครีม|ไข่ขาว/.test(p.th));
+    return cream
+      ? 'เขย่าแห้ง (ไม่ใส่น้ำแข็ง) 10 วินาทีก่อน แล้วเติมน้ำแข็งเขย่าอีก 12 วินาที กรองสองชั้น'
+      : 'เขย่าแรงกับน้ำแข็ง 12 วินาที กรองสองชั้นลงแก้วที่แช่เย็น';
+  }
+  if (st.method === 'stir') return 'กวนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่แช่เย็น';
+  return 'เติมน้ำแข็งเต็มแก้ว ตวงของเหลวเทลงไป เติมโซดาช้า ๆ คนเบา ๆ 1 ครั้ง';
+}
+function invGarnish(d) {
+  const has = re => d.parts.some(p => re.test(p.th));
+  if (has(/กาแฟ|coffee/)) return 'เมล็ดกาแฟ 3 เมล็ดลอยหน้า';
+  if (has(/สะระแหน่|mint/)) return 'ยอดสะระแหน่หนึ่งยอด ตบฝ่ามือก่อนปัก';
+  if (has(/เสาวรส|passion/)) return 'เสาวรสผ่าครึ่งวางบนปากแก้ว';
+  if (has(/สับปะรด|pineapple/)) return 'ใบสับปะรดหนึ่งใบเสียบข้างแก้ว';
+  if (has(/มะนาว|lime/)) return 'มะนาวฝานหรือผิวมะนาวบีบน้ำมันลงหน้าแก้ว';
+  if (has(/ส้ม|orange/)) return 'ผิวมะนาวหรือส้มบีบน้ำมันลงหน้าแก้ว';
+  if (has(/พริก|chilli/)) return 'พริกหนึ่งแว่นวางบนน้ำแข็ง';
+  if (has(/มะกรูด|kaffir|ตะไคร้|lemongrass/)) return 'ใบมะกรูดฉีกหนึ่งใบหรือตะไคร้ทุบ';
+  return 'ผิวมะนาวบีบน้ำมันลงหน้าแก้ว';
+}
+function invSteps(d) {
+  const st = INV_STYLES[d.styleKey];
+  if (st.method === 'shake') return ['แช่แก้วไว้ในตู้เย็นหรือเติมน้ำแข็งรอ', 'ตวงทุกอย่างลงเชคเกอร์ตามลำดับ', 'เติมน้ำแข็งให้เต็ม 3/4 ของเชคเกอร์', 'เขย่าแรง 12 วินาที', 'กรองสองชั้นลงแก้ว', 'ตกแต่งแล้วเสิร์ฟทันที'];
+  if (st.method === 'stir') return ['แช่แก้วและคนให้เย็น', 'ตวงทุกอย่างลงแก้วคน', 'เติมน้ำแข็ง กวน 20 วินาที', 'กรองลงแก้วที่แช่เย็น', 'ตกแต่ง'];
+  return ['เติมน้ำแข็งเต็มแก้ว', 'ตวงของเหลวเทลงไป', 'เติมโซดาช้า ๆ จนเกือบเต็ม', 'คนเบา ๆ 1 ครั้งให้เข้ากัน', 'ตกแต่งแล้วเสิร์ฟ'];
+}
+function invWhyList(d, bal, dirs, comps) {
+  const out = [];
+  const b = d.base;
+  if (b) {
+    const s = b.intensity_scores || {};
+    const dirWord = (dirs && dirs.length ? dirs : ['fruity']).filter(x => x !== 'spirit').slice(0, 2);
+    const bits = dirWord.map(x => `${u('intensity.' + x)} ${Math.round(Number(s[x] || 0))}/5`);
+    out.push(`${b.name}${bits.length ? ' ได้' + bits.join(' · ') : ''}${d.pairNote ? ' · ' + d.pairNote : ''}`);
+  } else if (d.baseName) {
+    out.push(`ฐานคือ ${d.baseName} ${d.baseAbv}% ตามที่พิมพ์ไว้`);
+  }
+  if (bal.acidEq >= 3) {
+    const rr = bal.sugar / bal.acidEq;
+    const verdict = rr > 0.42 ? 'หวานนำ' : rr < 0.28 ? 'เปรี้ยวนำ' : 'สมดุลแบบซาวร์';
+    out.push(`น้ำตาล ${bal.sugar.toFixed(0)} กรัม ต่อกรดระดับมะนาว ${bal.acidEq.toFixed(0)} มล. = ${rr.toFixed(2)} กรัม/มล. → ${verdict}${bal.wantSweet && rr > 0.42 ? ' ตามที่เลือกให้หวาน' : bal.wantSour && rr < 0.28 ? ' ตามที่เลือกให้เปรี้ยว' : ''}`);
+  } else {
+    out.push(`สูตรนี้ไม่ใช้มะนาวหรือน้ำส้มสายชู ความสมดุลจึงมาจากความขมและน้ำตาลแค่แตะปาก`);
+  }
+  out.push(INV_STYLES[d.styleKey].why);
+  out.push(`เสิร์ฟในแก้ว${glassTH(d.glass) || d.glass} เพราะ${d.glassWhy}`);
+  return out;
+}
+
+/* ---------------- one drink, end to end ---------------- */
+const ROLE_TH = { base: 'ฐาน', acid: 'กรด', sweet: 'หวาน', mod: 'ลิเคียว', aroma: 'กลิ่น', accent: 'กลิ่น', fizz: 'โซดา', bitter: 'ขม', juice: 'น้ำผลไม้', dairy: 'เนื้อ', egg: 'เนื้อ' };
+const GLASS_WHY = {
+  'Coupe': 'เป็นซาวร์ที่ไม่มีน้ำแข็งในแก้ว ดื่มเร็วและไม่เจือจางเพิ่ม',
+  'Rocks': 'มีน้ำแข็งก้อนใหญ่ในแก้ว เย็นต่อเนื่องและเจือจางช้า',
+  'Highball': 'ต้องน้ำแข็งเต็มแก้วและโซดาเพื่อให้เย็นเร็ว',
+  'Collins': 'ยาวกว่าไฮบอล รับน้ำแข็งและโซดาได้มากกว่า',
+  'Hurricane': 'เป็นติกิที่ต้องน้ำแข็งป่นเต็มแก้ว',
+  'Tiki mug': 'เก็บความเย็นได้นานและเป็นภาชนะของติกิ',
+  'Copper mug': 'ทองแดงนำความเย็นจัดและเป็นภาชนะของมู้ล',
+  'Copita': 'แก้วเล็กปากกว้างสำหรับเหล้าเปล่า ๆ ไม่มีน้ำแข็ง',
+  'Toddy': 'เป็นเครื่องดื่มร้อน ต้องแก้วทนความร้อน'
+};
+function invGlassFor(styleKey, glasses) {
+  const st = INV_STYLES[styleKey];
+  if (glasses && glasses.length) {
+    const hit = st.glasses.filter(g => glasses.indexOf(g) >= 0)[0];
+    if (hit) return hit;
+    return glasses[0];
+  }
+  return st.glasses[0];
+}
+function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
+  const d = invBuild(styleKey, base, comps, dirs, band, glasses, seed);
+  d.glass = invGlassFor(styleKey, glasses);
+  const stirInCoupe = /^(rocks)$/.test(styleKey) && /Coupe|Copita/.test(d.glass);
+  d.glassWhy = stirInCoupe ? 'เสิร์ฟไม่ใส่น้ำแข็งในแก้วที่แช่เย็น กวนให้เจือจางพอดีแล้วกรอง' : (GLASS_WHY[d.glass] || 'เข้ากับสไตล์นี้');
+  invTuneSweet(d, dirs);
+  invResolve(d);
+  const shrunk = invFitGlass(d);
+  const bal = invBalance(d, dirs);
+  d.bal = bal;
+  d.shrunk = shrunk;
+  const nm = invName(d, dirs);
+  d.name = nm.en; d.nameTh = nm.th;
+  d.method = invMethodText(d);
+  d.garnish = invGarnish(d);
+  d.steps = invSteps(d);
+  d.why = invWhyList(d, bal, dirs, comps);
+  d.index = i;
+  return d;
+}
+function invNoteText(d, band, comps) {
+  const out = [];
+  if (band.any) out.push('ยังไม่ได้เลือกความแรง สูตรนี้จึงตั้งไว้กลาง ๆ');
+  else if (d.bal.abv < band.lo - 1) out.push(`ABV ที่ได้ ${d.bal.abv.toFixed(1)}% ต่ำกว่าช่วงที่เลือกเล็กน้อย เพราะฐานเหล้าหรือโซดาดึงลงไปแล้ว`);
+  else if (d.bal.abv > band.hi + 1) out.push(`ABV ที่ได้ ${d.bal.abv.toFixed(1)}% สูงกว่าช่วงที่เลือกเล็กน้อย เพราะสูตรนี้มีของเหลวไม่หวานมาก`);
+  if (d.shrunk) out.push(`ปริมาณถูกลดให้พอดีแก้ว${glassTH(d.glass) || d.glass} (${(GLASS_CAP[d.glass] || 0)} มล.) สัดส่วนและ ABV ยังเท่าเดิม`);
+  if (d.sweetSource === 'pair') out.push(`ไม่ได้ใส่น้ำเชื่อมมา จึงใช้${d.sweetName}จากคู่จับคู่ที่บันทึกไว้ของขวดนี้`);
+  if (d.sweetSource === 'default') out.push(`ไม่ได้ใส่น้ำเชื่อมมา จึงใช้${d.sweetName} 1:1 มาตรฐาน`);
+  if (d.baseGeneric) out.push(`ฐานใช้ ${d.baseName} ${d.baseAbv}% ตามที่พิมพ์ ไม่ได้เลือกขวดจากคลัง`);
+  if (d.parts.some(p => /กาแฟ/.test(p.th))) out.push('กาแฟในสูตรนี้ถือว่าเป็นเอสเปรสโซหรือโคลด์บรู ไม่ใช่ลิเคียว ถ้าใช้ลิเคียวคอฟฟี่ให้ลดน้ำเชื่อมลงครึ่งหนึ่ง');
+  return out;
+}
+function invAll() {
+  const dirs = (S.mixer.dirs || []).slice();
+  const band = strBand(S.mixer.strs);
+  const glasses = (S.mixer.glass || []).slice();
+  const raws = (S.mixer.ings || []).slice();
+  const n = S.mixer.count;
+  const parsed = invParse(raws);
+  const comps = parsed.comps;
+  const styles = invPickStyles(band, glasses, dirs, comps);
+  const seed = S.mixer.seed || 0;
+  const used = [];
+  const out = [];
+  const spiritWord = invSpiritWord(comps);
+  const named = spiritWord ? null : invNamedBottle();
+  if (named) {
+    const brand = normIng(named.name).split(' ').filter(w => w.length >= 4)[0];
+    for (let i = comps.length - 1; i >= 0; i--) if (normIng(comps[i].raw).indexOf(brand) >= 0) comps.splice(i, 1);
+  }
+  for (let i = 0; i < n; i++) {
+    const styleKey = styles[i % Math.min(styles.length, Math.max(n, 3))];
+    let base = null, generic = false;
+    if (spiritWord) generic = true;
+    else if (named) base = named;
+    else {
+      const pick = invPickBase(dirs, comps, seed + i, used, band);
+      base = pick ? pick.b : null;
+      if (base) used.push(base.id);
+    }
+    const d = invMake(i, styleKey, base, comps, dirs, band, glasses, seed + i);
+    if (generic) { d.baseGeneric = true; }
+    if (!spiritWord && base) {
+      const pr = base.pairings || {};
+      const have = comps.map(c => normIng(c.raw)).join(' ');
+      let pn = '';
+      ['established', 'practice'].forEach(sec2 => {
+        const o = pr[sec2] || {};
+        Object.keys(o).forEach(k => (o[k] || []).forEach(x => {
+          const nx = normIng(x);
+          if (nx.length >= 3 && have.indexOf(nx) >= 0) pn = pn || `คู่จับคู่ที่บันทึกไว้มี ${x}`;
+        }));
+      });
+      d.pairNote = pn;
+    }
+
+    const rawNames = comps.map(c => normIng(c.raw));
+    d.notes = invNoteText(d, band, comps).concat(
+      parsed.notes.filter(x => x.k === 'unknown' && rawNames.indexOf(normIng(x.raw)) >= 0)
+        .map(x => x.r === 'sweet' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นไซรัป จึงใช้เป็นตัวหวาน 15 มล. (ถือว่าน้ำตาล 50%)`
+          : x.r === 'mod' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นลิเคียว จึงใช้เป็นตัวกลาง 20 มล. (ถือว่ามีน้ำตาล 25%)`
+          : x.r === 'acid' ? `ไม่รู้จัก "${x.raw}" แต่ชื่อบอกว่าเป็นน้ำผลไม้ จึงใช้เป็นตัวเปรี้ยว 20 มล.`
+          : `ไม่รู้จัก "${x.raw}" จึงใส่เป็นตัวเสริมกลิ่น 10 มล. และถือว่าเป็นไซรัปหรือน้ำผลไม้ ถ้าเป็นอย่างอื่นบอกได้`)
+    );
+    out.push(d);
+  }
+  S.invResults = out;
+  S.invComps = comps;
+  return out;
+}
+function invText(d) {
+  const L = [];
+  L.push(d.name + ' / ' + d.nameTh);
+  L.push(`สไตล์ ${STYLE_TH[d.styleKey]} · แก้ว${glassTH(d.glass) || d.glass} · ~${d.bal.abv.toFixed(0)}% ABV · ${Math.round(d.bal.total)} มล.`);
+  d.parts.forEach(p => L.push(`· ${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} (${ROLE_TH[p.role] || ''})`));
+  L.push('วิธี: ' + d.method);
+  L.push('ตกแต่ง: ' + d.garnish);
+  L.push(`สมดุล: น้ำตาล ${d.bal.sugar.toFixed(0)} ก. · กรด ${d.bal.acidEq.toFixed(0)} มล. · ${(d.bal.sugar / Math.max(1, d.bal.acidEq)).toFixed(2)} ก./มล.`);
+  return L.join('\n');
+}
+function invCard(d, i) {
+  const rows = d.parts.map(p => `<tr><td class="ml">${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'}</td><td class="ing">${esc(p.th)}</td><td class="role">${esc(ROLE_TH[p.role] || '')}</td></tr>`).join('');
+  const why = d.why.map(x => `<li>${esc(x)}</li>`).join('');
+  const notes = d.notes.length ? `<div class="mixnote">${d.notes.map(esc).join('<br>')}</div>` : '';
+  const steps = d.steps.map((x, k) => `<li>${esc(x)}</li>`).join('');
+  const b = d.bal;
+  return `<div class="result inv">
+    <div class="rank"><span>#${i + 1} · ${esc(STYLE_TH[d.styleKey])}</span><span class="abvtag">~${b.abv.toFixed(0)}% ABV</span></div>
+    <h3>${esc(d.name)}</h3>
+    <div class="dth">${esc(d.nameTh)}</div>
+    <div class="by">${d.base ? `<a href="#/brand/${esc(d.base.id)}" style="color:var(--gold-2)">${esc(d.base.name)}</a> · ${d.baseAbv}%` : esc(d.baseName)}</div>
+    <table class="spec"><tbody>${rows}</tbody></table>
+    <div class="line"><b>วิธี</b>${esc(d.method)}</div>
+    <div class="line"><b>${esc(g2('แก้ว', 'Glass'))}</b>${esc(glassTH(d.glass) || d.glass)}</div>
+    <div class="line"><b>${esc(g2('ตกแต่ง', 'Garnish'))}</b>${esc(d.garnish)}</div>
+    <div class="balance">
+      <div><span>ABV</span><b>${b.abv.toFixed(1)}%</b></div>
+      <div><span>น้ำตาล</span><b>${b.sugar.toFixed(0)} ก.</b></div>
+      <div><span>กรด</span><b>${b.acidEq.toFixed(0)} มล.</b></div>
+      <div><span>สัดส่วน</span><b>${b.acidEq >= 1 ? (b.sugar / b.acidEq).toFixed(2) : '—'}</b></div>
+      <div><span>ปริมาณ</span><b>${Math.round(b.total)} มล.</b></div>
+    </div>
+    <div class="why"><b>ทำไมสูตรนี้:</b><ul>${why}</ul></div>
+    <div class="subsec-label">ขั้นตอน</div>
+    <ol class="steps">${steps}</ol>
+    ${notes}
+    <button type="button" class="chip gold copybtn" data-copy="${i}">คัดลอกสูตร</button>
+  </div>`;
+}
+function invResultsHTML() {
+  const list = S.invResults || [];
+  if (!list.length) return `<div class="empty">${esc(u('inv.empty'))}</div>`;
+  return list.map(invCard).join('');
+}
+
+/* ---------------- suggestions drawn from the bottle's own pairings ---------------- */
+function invSuggest() {
+  const dirs = (S.mixer.dirs || []).slice();
+  const comps = invParse(S.mixer.ings || []).comps;
+  const pick = invPickBase(dirs, comps, 0, null, strBand(S.mixer.strs));
+  const out = [];
+  const push = x => { const n = String(x).trim(); if (n && out.indexOf(n) < 0 && out.length < 10) out.push(n); };
+  if (pick && pick.b.pairings) {
+    const pr = pick.b.pairings;
+    ['established', 'practice'].forEach(s => {
+      const o = pr[s] || {};
+      ['fruit', 'botanicals_herbs', 'sweet_syrups', 'spices', 'bitters'].forEach(k => (o[k] || []).forEach(push));
+    });
+  }
+  ['มะนาว', 'น้ำเชื่อม', 'สะระแหน่', 'เสาวรส', 'กาแฟ', 'ขิง', 'มะกรูด', 'โซดา'].forEach(push);
+  const have = (S.mixer.ings || []).map(normIng);
+  return out.filter(x => have.indexOf(normIng(x)) < 0)
+    .map(x => { const h = ilxFind(x)[0]; return h ? h.e.th : x; })
+    .filter((x, i, a) => a.indexOf(x) === i)
+    .slice(0, 8);
+}

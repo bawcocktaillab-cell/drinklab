@@ -357,15 +357,28 @@ function viewMixer() {
   const ingChips = (S.mixer.ings || []).map((x, i) =>
     `<button type="button" class="opt on ingchip" data-rming="${i}" aria-label="remove ${esc(x)}">${esc(x)}<span class="x">×</span></button>`).join('');
   const lex = ingLexicon().map(n => `<option value="${esc(n)}"></option>`).join('');
-  const results = S.mixerResults
-    ? (S.mixerResults.length ? S.mixerResults.map(resultCard).join('') : `<div class="empty">${esc(u('mixer.none'))}</div>`)
-    : `<div class="empty">${esc(u('mixer.empty'))}</div>`;
+  const invent = S.mixer.mode === 'invent';
+  const results = invent
+    ? (S.invResults ? invResultsHTML() : `<div class="empty">${esc(u('inv.empty'))}</div>`)
+    : (S.mixerResults
+      ? (S.mixerResults.length ? S.mixerResults.map(resultCard).join('') : `<div class="empty">${esc(u('mixer.none'))}</div>`)
+      : `<div class="empty">${esc(u('mixer.empty'))}</div>`);
   const summary = buildSummary();
+  const sug = invent ? invSuggest() : [];
+  const modeOpts = ['invent', 'library'].map(k =>
+    `<button type="button" class="opt ${S.mixer.mode === k ? 'on' : ''}" data-mode="${k}" aria-pressed="${S.mixer.mode === k ? 'true' : 'false'}">${esc(u(k === 'invent' ? 'inv.mInvent' : 'inv.mLibrary'))}<span class="en">${esc((UI[k === 'invent' ? 'inv.mInvent' : 'inv.mLibrary'] || ['', ''])[1])}</span></button>`).join('');
+  const sugChips = sug.length
+    ? `<div class="pick-label">${esc(u('inv.sug'))}</div><div class="opts sugg">${sug.map(x => `<button type="button" class="opt sugtag" data-sug="${esc(x)}">＋ ${esc(x)}</button>`).join('')}</div>`
+    : '';
   return `<div class="hero" style="padding:22px 0 6px">
       <div class="eyebrow">MIXER</div>
       <h1 style="font-size:30px">${biU('nav.mixer')}</h1>
+      ${invent ? `<p>${esc(u('inv.lead'))}</p>` : ''}
     </div>
     <div class="mixer-panel">
+      <div class="pick-label">${esc(u('inv.mode'))}</div>
+      <div class="opts modesel">${modeOpts}</div>
+      <div class="hint">${esc(u('inv.modeHint'))}</div>
       <div class="pick-label">${esc(u('mixer.taste'))}</div>
       <div class="opts">${dirs}</div>
       <div class="pick-label">${esc(u('mixer.strength'))}</div>
@@ -377,19 +390,21 @@ function viewMixer() {
       </div>
       <datalist id="inglist">${lex}</datalist>
       ${ingChips ? `<div class="opts ingchips">${ingChips}</div>` : ''}
+      ${sugChips}
       <div class="hint">${esc(u('mixer.ingsHint'))}</div>
       <div class="pick-label">${esc(u('mixer.glass'))}</div>
       <div class="opts">${glassOpts}</div>
-      <div class="pick-label">${esc(u('mixer.count'))}</div>
+      <div class="pick-label">${esc(u(invent ? 'inv.count' : 'mixer.count'))}</div>
       <div class="stepper">
         <button type="button" data-step="-1" aria-label="less">−</button>
         <output>${S.mixer.count}</output>
         <button type="button" data-step="1" aria-label="more">+</button>
       </div>
-      <button type="button" class="go" id="build">${esc(u('mixer.build'))}</button>
-      <div class="honest">${esc(u('mixer.honest'))}</div>
+      <button type="button" class="go" id="build">${esc(u(invent ? 'inv.build' : 'mixer.build'))}</button>
+      ${invent ? `<button type="button" class="shufflebtn" data-shuffle="1">${esc(u('inv.shuffle'))}</button>` : ''}
+      <div class="honest">${esc(u(invent ? 'inv.honest' : 'mixer.honest'))}</div>
     </div>
-    <div class="sec-head" style="margin-top:26px"><span class="sec-label">RESULTS</span><h2>${biU('mixer.results')}</h2></div>
+    <div class="sec-head" style="margin-top:26px"><span class="sec-label">RESULTS</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
     ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
     ${mixerNotes()}
     <div class="results">${results}</div>`;
