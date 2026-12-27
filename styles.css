@@ -591,3 +591,10 @@ table.spec td.role{width:58px;text-align:right;font-size:10.5px;letter-spacing:.
 ol.steps{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--muted);line-height:1.6}
 ol.steps li{margin-bottom:3px}
 .copybtn{margin-top:14px;width:auto;display:inline-flex}
+
+/* result cards: the label on its own line, like the drink pages */
+.result .line{font-size:14px;color:var(--cream);margin:0 0 7px;line-height:1.5}
+.result .line b{
+  display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold);font-weight:400;margin-bottom:2px;
+}
