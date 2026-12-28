@@ -583,8 +583,8 @@
     }
    ],
    "guest_script": {
-    "thai": "",
-    "phonetic": "",
+    "thai": "คูเอร์โว เอสเปเชียล ซิลเวอร์ ครับ 38% เป็น mixto ไม่ใช่ 100% อากาเว ใช้เป็น well สำหรับเมนูมิกเซอร์ครับ",
+    "phonetic": "Jose Cuervo Especial: ho-SE kwer-vo es-PE-syal",
     "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
     "english": "Jose Cuervo Especial Silver is a mixto, not a 100% agave tequila, and that is the first thing to say to a guest: up to 49% of the sugar can come from outside agave. White chocolate and vanilla on the nose, a light agave palate with sharp alcohol and a sweet finish. It is a well pour for high-volume drinks, and if a guest asks for 100% agave, pour them something else."
    },
@@ -914,8 +914,8 @@
     }
    ],
    "guest_script": {
-    "thai": "",
-    "phonetic": "",
+    "thai": "1800 บลังโก ครับ 38% 100% อากาเว ใช้ทำมาร์การิตาครับ",
+    "phonetic": "1800: eighteen hundred",
     "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
     "english": "1800 Blanco is a 100% agave blanco at 38%, made at Casa 1800 and part of the Cuervo group. The sources checked publish no tasting note and no cooking method, so this entry says that rather than describing a flavour nobody published. It is a mid-price bottle for a margarita, and at 38% a recipe written for 40% needs a slightly larger pour."
    },
@@ -2683,7 +2683,9 @@
    "b.tres-generaciones-plata.guest_script.thai": "เทรส เฮเนราเซียเนส ปลาตา ครับ 38% 100% อากาเว ครับ",
    "b.tres-generaciones-plata.bartender_use.role": "บลังโกเบา ใช้ในค็อกเทลที่ต้องการฐานกลาง",
    "b.cuervo-especial-silver.bartender_use.role": "mixto blanco ราคาต่ำ ใช้เป็น well tequila",
-   "b.cuervo-1800-blanco.bartender_use.role": "บลังโก 100% อากาเวราคากลาง ใช้ในมาร์การิตา"
+   "b.cuervo-1800-blanco.bartender_use.role": "บลังโก 100% อากาเวราคากลาง ใช้ในมาร์การิตา",
+   "b.cuervo-especial-silver.guest_script.thai": "คูเอร์โว เอสเปเชียล ซิลเวอร์ ครับ 38% เป็น mixto ไม่ใช่ 100% อากาเว ใช้เป็น well สำหรับเมนูมิกเซอร์ครับ",
+   "b.cuervo-1800-blanco.guest_script.thai": "1800 บลังโก ครับ 38% 100% อากาเว ใช้ทำมาร์การิตาครับ"
   }
  }
 }
