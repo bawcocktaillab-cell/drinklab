@@ -242,7 +242,7 @@
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "เซนเตนาริโอ เรโปซาโด ครับ 38% เป็น 100% อากาเว ผลิตที่โรงกลั่น Cuervo เมืองเตกีลา บ่มในไม้อย่างน้อย 2 เดือนครับ แหล่งที่ตรวจไม่มีการเผยแพร่บันทึกการชิมครับ",
     "phonetic": "",
     "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
     "english": "Gran Centenario Reposado is a 100% agave reposado at 38%, made in the Cuervo house at Tequila, with at least two months in wood. The sources checked publish no tasting note for it, so the entry says that rather than inventing flavours, and it also does not disclose the cooking method. It is the bottle for a guest who wants a real agave reposado at a lower strength."
@@ -539,7 +539,7 @@
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "ฮัวเรซ โกลด์ ครับ 38% เป็น mixto เติมสี ผู้ผลิตไม่เปิดเผย และเลข NOM ในฐานข้อมูลไม่ปรากฏว่ายังขึ้นทะเบียนครับ ใช้ผสมมากกว่าดื่มเดี่ยว",
     "phonetic": "",
     "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
     "english": "Juárez Gold is a mixto at 38% with colour added, from a producer the sources do not name, in central Jalisco. The NOM on record is one the database does not show as still registered, so nobody can tell you which distillery made the bottle in front of you. Keep it in the well, and never pour it as a sipping tequila or as 100% agave."
@@ -841,7 +841,7 @@
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "เปเป โลเปซ โกลด์ ครับ 38% เป็น mixto เติมสี แบรนด์เก่าสมัย Domecq แหล่งข้อมูลไม่ยืนยันว่าใครผลิตตอนนี้ครับ ใช้เป็น well",
     "phonetic": "",
     "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
     "english": "Pepe López Gold is a mixto at 38% with colour added, an old brand from the Domecq years that still turns up in Thai bars. The sources do not confirm who makes it now. It is a well bottle, and the thing to be careful about is that it is often poured as if it were 100% agave when it is not."
@@ -1122,7 +1122,7 @@
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "เอล โทโร โกลด์ ครับ 38% เป็น mixto เติมสี ราคาถูกที่สุดในลิสต์ และไม่เปิดเผยผู้ผลิตครับ",
     "phonetic": "",
     "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
     "english": "El Toro Gold is the cheapest mixto on this list: 38%, colour added, and no producer disclosed. It carries the same NOM number as Juárez Gold, which suggests the two come off the same line. It is a well tequila for high-volume drinks and nothing more."
@@ -1667,16 +1667,12 @@
    "b.centenario-reposado.region": "ฮาลิสโก",
    "b.centenario-reposado.agave_note": "อากาเวเวเบอร์บลู 100%",
    "b.centenario-reposado.bartender_use.role": "เรโปซาโด 100% อากาเว สำหรับดื่มเดี่ยวและมาร์การิตา",
-   "b.centenario-reposado.guest_script.thai": "เซนเตนาริโอ เรโปซาโด ครับ 38% เป็น 100% อากาเว ผลิตที่โรงกลั่น Cuervo เมืองเตกีลา บ่มในไม้อย่างน้อย 2 เดือนครับ แหล่งที่ตรวจไม่มีการเผยแพร่บันทึกการชิมครับ",
    "b.juarez-gold.region": "ฮาลิสโก",
    "b.juarez-gold.bartender_use.role": "mixto ราคาต่ำสำหรับ well",
-   "b.juarez-gold.guest_script.thai": "ฮัวเรซ โกลด์ ครับ 38% เป็น mixto เติมสี ผู้ผลิตไม่เปิดเผย และเลข NOM ในฐานข้อมูลไม่ปรากฏว่ายังขึ้นทะเบียนครับ ใช้ผสมมากกว่าดื่มเดี่ยว",
    "b.pepe-lopez-gold.region": "ฮาลิสโก",
    "b.pepe-lopez-gold.bartender_use.role": "mixto แบรนด์เก่าสำหรับ well",
-   "b.pepe-lopez-gold.guest_script.thai": "เปเป โลเปซ โกลด์ ครับ 38% เป็น mixto เติมสี แบรนด์เก่าสมัย Domecq แหล่งข้อมูลไม่ยืนยันว่าใครผลิตตอนนี้ครับ ใช้เป็น well",
    "b.el-toro-gold.region": "ฮาลิสโก",
-   "b.el-toro-gold.bartender_use.role": "mixto ราคาถูกที่สุด สำหรับ well เท่านั้น",
-   "b.el-toro-gold.guest_script.thai": "เอล โทโร โกลด์ ครับ 38% เป็น mixto เติมสี ราคาถูกที่สุดในลิสต์ และไม่เปิดเผยผู้ผลิตครับ"
+   "b.el-toro-gold.bartender_use.role": "mixto ราคาถูกที่สุด สำหรับ well เท่านั้น"
   }
  }
 }
