@@ -172,10 +172,19 @@ function eraSection(d) {
   return sec('drera', 'ERA AND GARNISH', 'drink.era', body + garnish + history + sourceRow + `<div class="subsec-label">${esc(g2('เกณฑ์ที่ใช้', 'The rule used'))}</div>${legend}${DR.generalSource ? `<div class="kv"><div class="k">${esc(g2('แหล่งอ้างอิงหลัก', 'General source'))}</div><div class="v src-list"><a href="${esc(DR.generalSource)}" target="_blank" rel="noopener">${esc(DR.generalSource)}</a></div></div>` : ''}`);
 }
 
+const DRINK_NAME_TH = {
+  'Sipping neat': 'ดื่มเพียว', 'Whisky Highball': 'ไฮบอลวิสกี้', 'Old Fashioned': 'ออลด์แฟชั่น',
+  'Whisky Sour': 'วิสกี้ซาวร์', 'Rob Roy': 'ร็อบรอย', 'Rusty Nail': 'รัสตีเนล',
+  'Godfather': 'กอดฟาเธอร์', 'Manhattan': 'แมนฮัตตัน', 'Boulevardier': 'บูเลอวาร์ดิเย',
+  'Mint Julep': 'มินต์จูเลป', 'Penicillin': 'เพนิซิลลิน', 'Blood and Sand': 'บลัดแอนด์แซนด์',
+  'Hot Toddy': 'ฮอตทอดดี', 'Whisky Soda': 'วิสกี้โซดา'
+};
+function drinkTH(name) { return (S.th.drinks || {})[name] || DRINK_NAME_TH[name] || ''; }
 function drinkLink(name, cls) {
   const sl = drinkSlug(name);
-  if (!sl) return esc(name);
-  return `<a class="${cls || 'drinklink'}" href="#/drink/${sl}">${esc(name)}</a>`;
+  const label = (isTH() && drinkTH(name)) || name;
+  if (!sl) return esc(label);
+  return `<a class="${cls || 'drinklink'}" href="#/drink/${sl}">${esc(label)}</a>`;
 }
 function needsBlock(d) {
   const needs = Array.isArray(d.needs_bottles) ? d.needs_bottles : [];
