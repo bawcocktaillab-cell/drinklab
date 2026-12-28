@@ -1,6 +1,11 @@
 {
  "fields": {
   "b.nikka-coffey-vodka.abv_note": "หน้าผู้ผลิตไม่ระบุดีกรี",
-  "b.reyka.abv_note": "หน้า Difford's ไม่ระบุดีกรี"
+  "b.reyka.abv_note": "หน้า Difford's ไม่ระบุดีกรี",
+  "b.three-olives.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.purity.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.haku.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.nikka-coffey-vodka.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.reyka.intensity_scores.basis": "ประเมินจากบันทึกการชิม"
  }
 }
