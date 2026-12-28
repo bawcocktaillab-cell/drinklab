@@ -1,6 +1,16 @@
 {
  "fields": {
   "b.taketsuru-pure-malt.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
-  "b.kurayoshi-pure-malt.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ"
+  "b.kurayoshi-pure-malt.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.taketsuru-pure-malt.tasting_deep.texture_body": "ปานกลางถึงเต็ม เนื้อน้ำมัน",
+  "b.taketsuru-pure-malt.tasting_deep.sweetness": "ปานกลาง",
+  "b.taketsuru-pure-malt.tasting_deep.bitterness": "ปานกลาง",
+  "b.taketsuru-pure-malt.tasting_deep.astringency": "ปานกลาง",
+  "b.taketsuru-pure-malt.tasting_deep.finish_length": "สั้นถึงปานกลาง",
+  "b.kurayoshi-pure-malt.tasting_deep.texture_body": "ปานกลาง",
+  "b.kurayoshi-pure-malt.tasting_deep.sweetness": "ปานกลาง",
+  "b.kurayoshi-pure-malt.tasting_deep.bitterness": "ปานกลาง",
+  "b.kurayoshi-pure-malt.tasting_deep.astringency": "ปานกลาง",
+  "b.kurayoshi-pure-malt.tasting_deep.finish_length": "ปานกลาง"
  }
 }
