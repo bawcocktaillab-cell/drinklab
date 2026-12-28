@@ -1086,7 +1086,13 @@ function brandSelection(b) {
 function brandExtras(b) {
   const av = b.thai_availability || {};
   const conf = b.confidence || {};
-  const confRows = Object.keys(conf).map(k => `<div>${esc(k)}: <span style="color:var(--gold-2)">${esc(confTH(conf[k]))}</span></div>`).join('');
+  const CONF_LB = {
+    abv: 'ดีกรี', production: 'การผลิต', tasting: 'การชิม', pairings: 'การจับคู่',
+    history: 'ประวัติ', distillation: 'การกลั่น', fermentation_cask: 'การหมักและถัง',
+    tasting_deep: 'การชิมละเอียด', comparison: 'การเทียบ', recipes: 'สูตร',
+    food: 'อาหาร', glossary: 'คำศัพท์บนฉลาก'
+  };
+  const confRows = Object.keys(conf).map(k => `<div>${esc(isTH() ? (CONF_LB[k] || k) : k)}: <span style="color:var(--gold-2)">${esc(confTH(conf[k]))}</span></div>`).join('');
   return sec('extras', 'MORE', 'brand.availability', `
     ${av.note ? fld('b.' + b.id + '.thai_availability.note', av.note, 'p', 'f') : ''}
     ${av.verified_listing ? `<div class="src-list"><a href="${esc(av.verified_listing)}" target="_blank" rel="noopener">${esc(av.verified_listing)}</a></div>` : ''}
