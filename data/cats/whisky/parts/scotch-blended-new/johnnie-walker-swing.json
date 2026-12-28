@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "johnnie-walker-swing",
+  "name": "Johnnie Walker Swing",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (deluxe)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "First sold in 1932 in a bottle with a rocking base so it would not slide on a ship's table. A Speyside-leaning blend of more than 35 whiskies, and a duty-free staple in Thailand.",
+  "production": {
+   "method": "Blend of more than 35 malt and grain whiskies",
+   "ageing": "No age statement",
+   "defining_step": "Speyside-led blend in the rocking bottle"
+  },
+  "tasting": {
+   "nose": "Biscuit, caramel and a floral note",
+   "palate": "Soft caramel, malt, a little orange and spice",
+   "finish": "Medium and gently sweet",
+   "overall": "Soft and caramel-led: a smooth blend in a bottle guests remember"
+  },
+  "history": "Created in 1932 for ocean travel; the swing base is the reason for the name, and it has stayed a travel-retail bottle ever since.",
+  "bartender_use": {
+   "role": "The gift and duty-free blend",
+   "classic_drinks": [
+    "Whisky Highball",
+    "Rusty Nail"
+   ],
+   "mixing_or_sipping": "Neat or on ice; the bottle is half the sell.",
+   "thai_bar_note": "A Thai duty-free and gift bottle; guests recognise the shape before they read the label."
+  },
+  "thai_availability": {
+   "note": "Thai duty-free and shops: sabaidutyfree about 1,600 baht."
+  },
+  "guest_script": {
+   "thai": "จอห์นนี่ วอล์กเกอร์ สวิง ครับ ขวดก้นกลิ้งได้ คาราเมลนุ่ม มอลต์ สเปย์ไซด์นำ กล่องนี้ซื้อฝากได้เลยครับ",
+   "phonetic": "Johnnie Walker Swing: joh-nii wok-koer swing",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Johnnie Walker Swing: the bottle with the rocking base. Soft caramel and malt, Speyside-led. A bottle worth bringing as a gift."
+  },
+  "selection_guide": {
+   "bar_value": "One gift bottle, kept where guests can see the shape."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://sabaidutyfree.com/",
+    "publisher": "Sabai Duty Free",
+    "supports": "40%, Thai duty-free listing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "johnnie walker swing 40% สวิง",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.johnnie-walker-swing.name_th": "จอห์นนี่ วอล์กเกอร์ สวิง",
+   "b.johnnie-walker-swing.style_family": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "b.johnnie-walker-swing.what_makes_it_different": "ขายครั้งแรกปี 1932 ในขวดที่ก้นกลิ้งได้เพื่อไม่ให้ไถลบนโต๊ะบนเรือ เป็นเบลนด์ที่เอนไปทางสเปย์ไซด์จากวิสกี้กว่า 35 ตัว และเป็นขวดประจำดิวตี้ฟรีไทย",
+   "b.johnnie-walker-swing.tasting.nose": "บิสกิต คาราเมล และกลิ่นดอกไม้",
+   "b.johnnie-walker-swing.tasting.palate": "คาราเมลนุ่ม มอลต์ ส้มนิด ๆ และเครื่องเทศ",
+   "b.johnnie-walker-swing.tasting.finish": "กลาง ๆ หวานอ่อน",
+   "b.johnnie-walker-swing.tasting.overall": "นุ่มและนำด้วยคาราเมล เบลนด์เรียบ ๆ ในขวดที่แขกจำได้",
+   "b.johnnie-walker-swing.bartender_use.role": "เบลนด์ของขวัญและดิวตี้ฟรี",
+   "b.johnnie-walker-swing.bartender_use.thai_bar_note": "เป็นขวดของขวัญและดิวตี้ฟรีที่คนไทยรู้จัก แขกจำรูปขวดได้ก่อนอ่านฉลาก",
+   "b.johnnie-walker-swing.thai_availability.note": "มีในดิวตี้ฟรีและร้านไทย sabaidutyfree ประมาณ 1,600 บาท",
+   "b.johnnie-walker-swing.selection_guide.bar_value": "ขวดของขวัญหนึ่งขวด วางให้เห็นรูปทรง",
+   "b.johnnie-walker-swing.production.method": "เบลนด์จากวิสกี้มอลต์และเกรนมากกว่า 35 ตัว",
+   "b.johnnie-walker-swing.production.defining_step": "เบลนด์ที่นำด้วยสเปย์ไซด์ในขวดที่กลิ้งได้",
+   "b.johnnie-walker-swing.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.johnnie-walker-swing.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
