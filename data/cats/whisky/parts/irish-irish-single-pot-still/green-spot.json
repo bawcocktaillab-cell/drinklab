@@ -1,0 +1,512 @@
+{
+ "en": {
+  "id": "green-spot",
+  "name": "Green Spot",
+  "abv": "40%",
+  "abv_note": "40% ABV.",
+  "country": "Ireland",
+  "region": "Midleton, County Cork (brand owned by Mitchell & Son and Irish Distillers)",
+  "base_material": "Malted and unmalted barley",
+  "style_family": "Single pot still Irish whiskey",
+  "what_makes_it_different": "A wine merchant's whiskey that survived: 7 and 8 year old pot still whiskeys, a quarter of them sherry-matured, made in small quantities and still marketed in Ireland by the Mitchell family that created it in the 1920s.",
+  "production": {
+   "method": "Single pot still whiskey from 7 and 8 year old stock, about 25% of it matured in sherry casks, the rest in bourbon; made at Midleton for Mitchell & Son.",
+   "ageing": "No age statement; 7-8 years.",
+   "defining_step": "The sherry fraction is smaller than Redbreast's and the whiskey is younger, so the barley and the pot still spice lead and the fruit sits behind them."
+  },
+  "whiskey_spec": {
+   "type": "Single pot still Irish whiskey",
+   "age_statement": "No age statement (7-8 years)",
+   "mash_bill": "Malted and unmalted barley",
+   "new_charred_oak": "No; ex-bourbon and sherry casks",
+   "filtration": "Not stated",
+   "colouring": "Plain caramel permitted; not stated whether used",
+   "bottling_strength": "40%"
+  },
+  "tasting": {
+   "nose": "Oak-aged cider with vanilla, toasty oak, sherry and linseed.",
+   "palate": "Clove and black pepper spice, dry toasty oak, yet soft and mellow with green apple, rich bready malt and a faint oiliness.",
+   "finish": "Malty, lightly spiced, dry and slightly bitter with a hint of menthol.",
+   "overall": "Dry, spicy and moreish: the pot still whiskey for a guest who finds Redbreast too sweet.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+  },
+  "bartender_use": {
+   "role": "The dry pot still whiskey: the bottle for a Manhattan or for a guest who wants less sweetness.",
+   "classic_drinks": [
+    "Manhattan",
+    "Old Fashioned",
+    "Whiskey Highball",
+    "Tipperary"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want sherry sweetness",
+    "Dessert serves"
+   ],
+   "thai_bar_note": "A connoisseur's bottle in Thailand: less known than Redbreast, so it is a talking point, and its dry spice suits air-conditioned sipping."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "green apple"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "clove",
+     "black pepper"
+    ],
+    "sweet_syrups": [
+     "honey"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth",
+     "green Chartreuse"
+    ],
+    "mixers": [
+     "soda"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "lemon",
+     "pear"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "ginger"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Heavy desserts"
+   ],
+   "note": "Tasting comes from a named source; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, ABV, 7-8 year stock, 25% sherry, 6,000-case limit, Mitchell & Son history, 2011 name change"
+   },
+   {
+    "url": "https://www.redbreastwhiskey.com/en/whiskey-collections/",
+    "publisher": "Irish Distillers",
+    "supports": "The Spot range and its place in the Midleton pot still family"
+   },
+   {
+    "url": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf",
+    "publisher": "Drinks Ireland / Irish Whiskey Association, technical file for Irish Whiskey (GI)",
+    "supports": "Single pot still definition"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Mitchell & Son, wine merchants, with Jameson's Bow Street distillery",
+   "year": "1920s (the blend); the merchant house dates from 1805",
+   "place": "Dublin; made at Midleton today",
+   "why": "Mitchells imported sherry, sent the empty casks to Jameson to be filled with pot still whiskey, matured them in their own bonded warehouses and sold the result under a painted spot on the cask.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot",
+    "https://www.redbreastwhiskey.com/en/whiskey-collections/"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Large copper pot stills at Midleton",
+   "distillations": "Triple distilled",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted and unmalted barley.",
+   "mash_bill": "Malted and unmalted barley",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "exact sherry proportion by batch"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "Ex-bourbon and sherry casks (about 25% sherry)",
+   "cask_size": "Not published.",
+   "char_toast": "Bourbon barrel char; level not published",
+   "years_in_cask": "7-8 years",
+   "finishing_casks": null,
+   "chill_filtration": "Not stated",
+   "bottling_strength": "40%",
+   "not_published": [
+    "fermentation",
+    "yeast",
+    "char level",
+    "batch cask ratios"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Oak-aged cider and vanilla",
+   "aroma_mid": "Toasty oak, sherry, green apple",
+   "aroma_late": "Clove and black pepper",
+   "texture_body": "Light to medium, faintly oily",
+   "sweetness": "Low to medium",
+   "acidity": "Medium",
+   "bitterness": "Medium",
+   "astringency": "Medium",
+   "finish_length": "Medium",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "redbreast-12",
+    "shared": "Both are Midleton single pot still whiskeys.",
+    "different": "Green Spot is younger and drier with less sherry; Redbreast is fuller and fruitier.",
+    "substitute": "Yes, as the drier alternative.",
+    "note": ""
+   },
+   {
+    "vs": "yellow-spot",
+    "shared": "Same brand family and same pot still base.",
+    "different": "Yellow Spot is 12 years, 46%, and adds Malaga casks, so it is sweeter and fuller; Green Spot is the dry, younger one.",
+    "substitute": "No: Yellow Spot is the step up.",
+    "note": ""
+   },
+   {
+    "vs": "powers-gold-label",
+    "shared": "Both are spicy, pot still led and dry-ish.",
+    "different": "Powers is a blend and a touch rounder; Green Spot is all pot still and more barley-forward.",
+    "substitute": "Yes, on style.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 12 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "why": "The Irish signature, and the only hot drink where the whiskey is the point rather than the warmth.",
+    "beginner_mistake": "Cream whipped stiff so it sinks instead of floating.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The everyday Irish serve in a Thai bar, and the cheapest way to show the whiskey to a guest.",
+    "beginner_mistake": "Warm soda and wet ice, which kills the carbonation in a minute.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 3 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the spirit with only sugar and bitters in the way.",
+    "beginner_mistake": "Too much syrup, which turns it into a liqueur drink.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "oysters",
+    "grilled fish",
+    "mild cheese",
+    "apple tart"
+   ],
+   "avoid": [
+    "dark chocolate",
+    "barbecue"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Spot",
+    "meaning": "The painted mark Mitchells put on maturing casks to grade them by age: blue 8, green 10, yellow 12, red 15.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   },
+   {
+    "term": "Single pot still",
+    "meaning": "Malt and unmalted barley, pot stills, one distillery.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Pure pot still",
+    "meaning": "The retired term for the same whiskey, banned on US labels in 2011.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 1,
+   "bitter": 2,
+   "smoky": 0,
+   "spicy": 3,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Green Spot",
+    "abv": "40%",
+    "age": "No age statement (7-8 years)",
+    "production_difference": "25% sherry casks, the rest bourbon",
+    "taste_difference": "The note above",
+    "when_to_use": "Neat, Manhattan",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Yellow Spot 12 Year Old",
+    "abv": "46%",
+    "age": "12 years",
+    "production_difference": "Bourbon, sherry and Malaga casks",
+    "taste_difference": "Sweeter, fuller, more cask influence",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Red Spot 15 Year Old",
+    "abv": "Not stated on the sources checked",
+    "age": "15 years",
+    "production_difference": "The oldest of the Spot range",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 12 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "glass": "Stemmed Irish coffee glass",
+    "adjustment": "45 ml, syrup at 12 ml and cream pourable rather than whipped: the dry pot still spice has to reach through the coffee.",
+    "source": "practice"
+   },
+   {
+    "name": "Irish Whiskey Sour",
+    "ratio": "50 ml whiskey, 25 ml lemon, 20 ml sugar syrup, 1 egg white (optional); dry shake then shake with ice",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "20 ml syrup; the dry body needs all 20 ml to stay in balance.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda; the dry pot still spice still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 3 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "3 ml syrup; the dry pot still spice does the work, so keep the sugar low.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whiskey, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the dry pot still spice can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whiskey, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the dry pot still spice needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "35 ml whiskey, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "35 ml whiskey to 25 ml Campari and 25 ml vermouth; keep the whiskey at 35 ml or the Campari wins.",
+    "source": "practice"
+   },
+   {
+    "name": "Tipperary",
+    "ratio": "40 ml whiskey, 20 ml sweet vermouth, 20 ml green Chartreuse, 2 dashes Angostura; stir, orange peel",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml whiskey and 20 ml Chartreuse; the dry pot still spice and the Chartreuse herbs pull the same way.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whiskey, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink, and the dry pot still spice is lost.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whiskey, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the dry pot still spice and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whiskey, 12 ml sugar syrup, 8 mint leaves; build over crushed ice, churn until the cup frosts",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "12 ml syrup and a full cup of crushed ice; the dry pot still spice gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whiskey, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "15 ml honey; the dry pot still spice is dry, so it takes the full 15 ml.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1805",
+    "event": "Mitchell & Son begins trading as wine merchants in Dublin.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   },
+   {
+    "year": "1920s",
+    "event": "The blend that becomes Green Spot is created by Mitchell & Son.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   },
+   {
+    "year": "2011",
+    "event": "Irish Distillers drops the term 'pure pot still' from the label after a US ruling.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   },
+   {
+    "year": "2021",
+    "event": "Production remains limited to under 6,000 cases a year, mostly sold in Dublin.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot"
+   }
+  ],
+  "guest_script": {
+   "thai": "กรีน สปอท ครับ เป็น single pot still ของไอริช กลิ่นแอปเปิ้ลเขียวและเครื่องเทศ รสแห้งกว่าเรดเบรสท์ เหมาะดื่ม neat หรือทําแมนฮัตตันครับ",
+   "phonetic": "Green Spot (green spot)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Green Spot: single pot still Irish whiskey. Green apple and spice, drier than Redbreast. Neat or in a Manhattan."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/72/green-spot",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "Green Spot is not an age statement; the whiskey inside is 7-8 years.",
+    "The Spot colours grade the range: green, yellow, red.",
+    "40% here, 46% for Yellow Spot."
+   ],
+   "good_vs_mediocre": [
+    "Good: dry barley, green apple and a spicy, slightly bitter finish.",
+    "Mediocre: thin and woody with no fruit."
+   ],
+   "misconceptions": [
+    "'Green Spot is a whisky for beginners.' It is drier and spicier than most Irish blends.",
+    "'The spot means a flavour.' It was an age grade on the cask."
+   ],
+   "bar_value": "Earns a place as the dry pot still: 6-8 drinks, and the bottle a Scotch drinker will respect."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "style_key": "irish-irish-single-pot-still",
+  "name_th": "กรีน สปอต",
+  "family": "irish",
+  "hay": "green spot กรีน สปอต single pot still irish whiskey midleton, county cork (brand owned by mitchell & son and irish distillers) irish-irish-single-pot-still",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.green-spot.name_th": "กรีน สปอต",
+   "b.green-spot.style_family": "ซิงเกิลพอตสติลไอริช",
+   "b.green-spot.what_makes_it_different": "วิสกี้ของพ่อค้าไวน์ที่อยู่รอดมาได้: พอตสติลอายุ 7 และ 8 ปี หนึ่งในสี่บ่มในถังเชอร์รี ทำจำนวนน้อย และยังขายในไอร์แลนด์โดยตระกูลมิตเชลล์ที่สร้างมันขึ้นในทศวรรษ 1920",
+   "b.green-spot.tasting.overall": "แห้ง เผ็ด และกินเพลิน เป็นพอตสติลสำหรับแขกที่คิดว่าเรดบรีสต์หวานเกินไป",
+   "b.green-spot.bartender_use.role": "พอตสติลสายแห้ง สำหรับแมนฮัตตันหรือแขกที่อยากได้ความหวานน้อยลง",
+   "b.green-spot.bartender_use.thai_bar_note": "เป็นขวดของนักชิมในไทย รู้จักน้อยกว่าเรดบรีสต์จึงเป็นเรื่องที่คุยได้ และเครื่องเทศแห้งเข้ากับการจิบในห้องแอร์",
+   "b.green-spot.selection_guide.bar_value": "ควรมีเป็นพอตสติลสายแห้ง ประมาณ 6-8 แก้ว และเป็นขวดที่คนดื่มสก็อตช์จะนับถือ",
+   "b.green-spot.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.green-spot.history.why": "มิทเชลส์นำเข้าเชอร์รี ส่งถังเปล่าให้เจมสันเติมพอตสติลวิสกี้ บ่มในโกดังบอนด์ของตัวเอง แล้วขายผลลัพธ์ภายใต้จุดสีที่ทาสีบนถัง",
+   "b.green-spot.production.method": "ซิงเกิลพอตสติลวิสกี้จากสต็อกอายุ 7 และ 8 ปี ราว 25% บ่มในถังเชอร์รี ที่เหลือในถังเบอร์เบิน ทำที่มิดเดิลตันให้มิทเชลแอนด์ซัน",
+   "b.green-spot.production.defining_step": "สัดส่วนเชอร์รีน้อยกว่าเรดเบรสท์และวิสกี้เด็กกว่า บาร์เลย์และเครื่องเทศพอตสติลจึงนำ และผลไม้อยู่ข้างหลัง",
+   "b.green-spot.tasting.nose": "ไซเดอร์บ่มโอ๊คกับวานิลลา โอ๊คคั่ว เชอร์รี และน้ำมันเมล็ดแฟลกซ์",
+   "b.green-spot.tasting.palate": "กานพลูและพริกไทยดำ โอ๊คคั่วแห้ง แต่นุ่มและกลมด้วยแอปเปิลเขียว มอลต์กลิ่นขนมปังเข้ม และความมันจาง ๆ",
+   "b.green-spot.tasting.finish": "มอลต์ เผ็ดเบา ๆ แห้งและขมเล็กน้อย กับมิ้นต์ทอล์กนิด ๆ",
+   "b.green-spot.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.green-spot.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
