@@ -982,7 +982,7 @@ const SPEC_ROWS = [
   ['type', 'ชนิดตามฉลาก', 'Label type'], ['age_statement', 'อายุบนฉลาก', 'Age statement'],
   ['mash_bill', 'สูตรข้าวโพด/เมล็ด', 'Mash bill'], ['casks', 'ถังที่ใช้', 'Casks'],
   ['new_charred_oak', 'ถังใหม่เผา', 'New charred oak'], ['filtration', 'การกรอง', 'Filtration'],
-  ['chill_filtration', 'chill filtration', 'Chill filtration'], ['colouring', 'การเติมสี', 'Colouring'],
+  ['chill_filtration', 'กรองเย็น', 'Chill filtration'], ['colouring', 'การเติมสี', 'Colouring'],
   ['peat', 'พีท', 'Peat'], ['bottling_strength', 'ดีกรีบรรจุ', 'Bottling strength']
 ];
 /* Jump chips must never point at a section this bottle does not render:
@@ -1088,7 +1088,15 @@ function catSpec(b) {
       + rows.map(([k, v]) => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.specs', String(v), 'span')}</div></div>`).join('');
   }
   if (!sp) return '';
-  const rows = SPEC_ROWS.filter(([k]) => sp[k]).map(([k, th, en]) => `<div class="kv"><div class="k">${esc(g2(th, en))}</div><div class="v">${esc(String(sp[k]))}</div></div>`).join('');
+  /* the value prints the record string directly, so it needs the Thai overlay first:
+     without it a Thai-mode page showed "Single malt Scotch whisky" and "16 years minimum" */
+  const spv = (k) => {
+    const raw = String(sp[k]);
+    if (!isTH()) return raw;
+    const o = S.th.fields['b.' + b.id + '.whisky_spec.' + k];
+    return o || thOf(raw) || raw;
+  };
+  const rows = SPEC_ROWS.filter(([k]) => sp[k]).map(([k, th, en]) => `<div class="kv"><div class="k">${esc(g2(th, en))}</div><div class="v">${esc(spv(k))}</div></div>`).join('');
   return `<div class="subsec-label">${esc(g2('ข้อเท็จจริงบนฉลาก', 'What the label states'))}</div>${rows}`;
 }
 function viewCatBrand(slug, id) {
