@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "cutty-sark",
+  "name": "Cutty Sark",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (light)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "A pale, light blend created in 1923 for the American market, named after the tea clipper. Lighter and grassier than most blends, and still a cheap bottle on Thai shelves.",
+  "production": {
+   "method": "Blended malt and grain Scotch",
+   "ageing": "No age statement",
+   "defining_step": "Deliberately pale, light blend for mixing"
+  },
+  "tasting": {
+   "nose": "Grass, citrus and a little vanilla",
+   "palate": "Light malt, lemon, honey and a soft pepper",
+   "finish": "Short and clean",
+   "overall": "Light and clean: a mixing blend, best with soda or lemon"
+  },
+  "history": "Created by Berry Bros & Rudd in 1923 and named after the Cutty Sark clipper; it became one of the first Scotch brands sold heavily in the United States.",
+  "bartender_use": {
+   "role": "The cheap light blend",
+   "classic_drinks": [
+    "Whisky Highball",
+    "Whisky Sour"
+   ],
+   "mixing_or_sipping": "Mix it.",
+   "thai_bar_note": "About 850 baht on Thai shelves; a well bottle where the guest wants a light Scotch."
+  },
+  "thai_availability": {
+   "note": "Thai shops including dutyfreems at about 850 baht."
+  },
+  "guest_script": {
+   "thai": "คัตตี้ ซาร์ก ครับ เบลนด์สีอ่อน รสเบา หญ้ากับมะนาว เหมาะใส่โซดาหรือทําซาวร์ครับ",
+   "phonetic": "Cutty Sark: kat-tii sak",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Cutty Sark: a pale, light blend with grass and lemon. Good with soda or in a sour."
+  },
+  "selection_guide": {
+   "bar_value": "Cheap light well blend, about 6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://dutyfreems.com/",
+    "publisher": "Duty Free MS",
+    "supports": "40%, Thai listing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "cutty sark blended scotch 40% คัตตี้ ซาร์ก",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.cutty-sark.name_th": "คัตตี้ ซาร์ก",
+   "b.cutty-sark.style_family": "เบลนด์สก็อตช์ (เบา)",
+   "b.cutty-sark.what_makes_it_different": "เบลนด์สีอ่อนรสเบา สร้างปี 1923 เพื่อตลาดอเมริกัน ตั้งชื่อตามเรือสำเภาชา เบาและหญ้าสดกว่าเบลนด์ทั่วไป และยังเป็นขวดราคาถูกบนชั้นไทย",
+   "b.cutty-sark.tasting.nose": "หญ้า ซิตรัส และวานิลลานิด ๆ",
+   "b.cutty-sark.tasting.palate": "มอลต์เบา มะนาว น้ำผึ้ง และพริกไทยอ่อน",
+   "b.cutty-sark.tasting.finish": "สั้นและสะอาด",
+   "b.cutty-sark.tasting.overall": "เบาและสะอาด เป็นเบลนด์ผสมที่เข้ากับโซดาหรือมะนาวที่สุด",
+   "b.cutty-sark.bartender_use.role": "เบลนด์เบาราคาถูก",
+   "b.cutty-sark.bartender_use.thai_bar_note": "ราว 850 บาทบนชั้นไทย เป็นขวดรินเมื่อแขกอยากได้สก็อตช์เบา ๆ",
+   "b.cutty-sark.thai_availability.note": "ร้านไทย เช่น dutyfreems ประมาณ 850 บาท",
+   "b.cutty-sark.selection_guide.bar_value": "เบลนด์เบาขวดริน ประมาณ 6 แก้ว",
+   "b.cutty-sark.production.method": "เบลนด์สก็อตจากมอลต์และเกรน",
+   "b.cutty-sark.production.defining_step": "ตั้งใจให้สีอ่อนและตัวเบาเพื่อใช้ผสม",
+   "b.cutty-sark.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.cutty-sark.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
