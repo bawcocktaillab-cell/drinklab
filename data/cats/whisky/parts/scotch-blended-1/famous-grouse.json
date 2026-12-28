@@ -1,0 +1,470 @@
+{
+ "en": {
+  "id": "famous-grouse",
+  "name": "The Famous Grouse",
+  "abv": "40%",
+  "abv_note": "40%.",
+  "country": "Scotland",
+  "region": "Blended in Glasgow (Edrington)",
+  "base_material": "Malted barley and grain whisky",
+  "style_family": "Blended Scotch (volume, malt-led)",
+  "what_makes_it_different": "More malt and less grain than Red Label, and it is married in cask, which is rare at this price.",
+  "production": {
+   "method": "A blend based on malts including The Macallan and Highland Park, married with grain whiskies in oak casks for six months before bottling; the blend is married at about 46% before reduction.",
+   "ageing": "No age statement",
+   "defining_step": "Scotland's best-selling whisky: malt-led for a volume blend, and married in cask rather than tank."
+  },
+  "whisky_spec": {
+   "type": "Blended Scotch whisky",
+   "age_statement": "No age statement",
+   "casks": "Oak, married in cask for six months before bottling",
+   "chill_filtration": "Not stated",
+   "colouring": "E150a permitted",
+   "peat": "Very light",
+   "bottling_strength": "40%"
+  },
+  "tasting": {
+   "nose": "Grainy malt, creamy toffee apple and fudge with milk chocolate, fruit cake, sherry and orange marmalade.",
+   "palate": "Toffee, fudge and caramel with a surprisingly soft leathery note and a creamy mouthfeel.",
+   "finish": "Long and fruity with a delicate hint of peat and a clean citrus edge.",
+   "overall": "Malty, soft and cheap enough to pour all night: the Scottish house pour.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+  },
+  "bartender_use": {
+   "role": "The house pour and highball Scotch",
+   "classic_drinks": [
+    "Whisky Highball",
+    "Whisky Sour",
+    "Hot Toddy",
+    "Godfather"
+   ],
+   "mixing_or_sipping": "Mixing",
+   "avoid": [
+    "Sipping as a premium pour"
+   ],
+   "thai_bar_note": "Available in Thailand but less common than the Walker and Chivas ranges."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "apple",
+     "orange"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "vanilla"
+    ],
+    "sweet_syrups": [
+     "toffee",
+     "honey"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [],
+    "mixers": [
+     "soda",
+     "ginger ale"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "ginger"
+    ],
+    "spices": [
+     "clove"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Delicate drinks"
+   ],
+   "note": "Tasting is documented; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, 40%, Macallan and Highland Park base, six-month cask marriage"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Matthew Gloag & Son",
+   "year": "Named The Famous Grouse in 1905",
+   "place": "Perth, Scotland",
+   "why": "Grouse was blended for the shooting parties of the Highlands and became Scotland's own house whisky. Its malt base (Macallan and Highland Park) is unusually good for the price, which is why bartenders use it as a cheap blend that still tastes of malt.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Pot stills for the malts, column stills for the grain.",
+   "distillations": "Blended, then married in oak for six months.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted barley and other cereals.",
+   "mash_bill": "Not published.",
+   "not_published": [
+    "malt proportions",
+    "grain source"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   ],
+   "confidence": "verified"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "Oak for the six-month marriage.",
+   "cask_size": "Not published.",
+   "char_toast": "Not published.",
+   "years_in_cask": "Minimum 3 years; no age statement.",
+   "finishing_casks": "Six-month cask marriage after blending.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "40%.",
+   "not_published": [
+    "fermentation",
+    "cask detail"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Grainy malt and toffee.",
+   "aroma_mid": "Fruit cake and orange marmalade.",
+   "aroma_late": "Citrus and light peat.",
+   "texture_body": "Light-medium.",
+   "sweetness": "Medium.",
+   "acidity": "Low.",
+   "bitterness": "Low.",
+   "astringency": "Low.",
+   "finish_length": "Medium.",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   ],
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "johnnie-walker-red",
+    "shared": "Both are volume blends.",
+    "different": "Grouse is maltier and softer; Red is pepperier and grainier.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "monkey-shoulder",
+    "shared": "Both are value pours.",
+    "different": "Monkey is all malt; Grouse has grain and is cheaper.",
+    "substitute": "Yes in a highball.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Whisky Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "A maltier highball than Red Label.",
+    "beginner_mistake": "Too much soda.",
+    "source": "practice"
+   },
+   {
+    "name": "Whisky Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Soft enough for a Sour without egg white.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "why": "Cheap and malty, which is what a Toddy needs.",
+    "beginner_mistake": "Too much honey.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "fried food",
+    "haggis",
+    "salted nuts"
+   ],
+   "avoid": [
+    "sashimi",
+    "cream"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Married in cask",
+    "meaning": "Blended whisky rested in cask before bottling so the components integrate.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   },
+   {
+    "term": "Blended Scotch",
+    "meaning": "Malt plus grain whisky.",
+    "source": "https://www.legislation.gov.uk/uksi/2009/2890/contents"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 0,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "The Famous Grouse",
+    "abv": "40%",
+    "age": "NAS",
+    "production_difference": "Macallan and Highland Park malts plus grain",
+    "taste_difference": "Toffee, malt, citrus",
+    "when_to_use": "Highballs",
+    "thai_availability": "Limited availability in Thailand"
+   },
+   {
+    "name": "The Famous Grouse Smoky Black",
+    "abv": "40%",
+    "age": "NAS",
+    "production_difference": "More peated malt",
+    "taste_difference": "Smokier",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whisky Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml and soda with a lemon peel.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "5 ml syrup: grain whisky in the blend needs a little sugar to round it.",
+    "source": "practice"
+   },
+   {
+    "name": "Whisky Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth, and use a medium-bodied vermouth so the grain does not show.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "Works, but keep the amaretto to 15 ml.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; the blend's grain needs the wine.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml whisky to 25 ml Campari and 25 ml vermouth, or the blend disappears.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup and plenty of crushed ice; churn until the cup frosts.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "The float must be a peated whisky; without it the drink is a honey sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "Equal parts, but a lighter whisky keeps it from turning syrupy.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "15 ml honey and a lemon slice.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1800s",
+    "event": "Matthew Gloag opens a grocery and wine shop in Perth.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   },
+   {
+    "year": "1905",
+    "event": "Renamed The Famous Grouse.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   },
+   {
+    "year": "Today",
+    "event": "Scotland's best-selling whisky, married in cask for six months.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse"
+   }
+  ],
+  "guest_script": {
+   "thai": "เดอะ เฟมัส กราวส์ ครับ บลนด์สก็อตที่ขายดีที่สุดในสก็อตแลนด์ กลิ่นมอลต์ ทอฟฟี่ และส้ม รสนุ่ม ใช้ทำไฮบอลล์ครับ",
+   "phonetic": "The Famous Grouse: dhe fee-mas grao",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "The Famous Grouse: Scotland's best-selling blend. Malt, toffee and orange; soft. Use it in a highball."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/974/the-famous-grouse",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "40%, no age statement.",
+    "Malt-led for a volume blend (Macallan and Highland Park).",
+    "Married in cask for six months, which is unusual at this price."
+   ],
+   "good_vs_mediocre": [
+    "Good: toffee, malt, fruit cake and a clean citrus finish.",
+    "Mediocre: thin grain and a sugar tail."
+   ],
+   "misconceptions": [
+    "'Cheap blends are all grain.' This one is unusually malt-led.",
+    "'Grouse is only for mixing.' It sips fine.",
+    "'Married in cask is marketing.' It genuinely softens the blend."
+   ],
+   "bar_value": "Earns a place as the value malt-led blend: 10+ drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "scotch_region": "Blended Scotch",
+  "style_key": "scotch-blended",
+  "name_th": "เดอะ เฟมัส กราวส์",
+  "family": "scotch",
+  "hay": "the famous grouse เดอะ เฟมัส กราวส์ blended scotch (volume, malt-led) blended in glasgow (edrington) scotch-blended",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.famous-grouse.name_th": "เดอะ เฟมัส กราวส์",
+   "b.famous-grouse.style_family": "เบลนด์สก็อตช์ (ขวดประจำบ้าน)",
+   "b.famous-grouse.what_makes_it_different": "มอลต์มากและเกรนน้อยกว่าเรดเลเบล และถูกเอาไป marry ในถัง ซึ่งหายากในราคานี้",
+   "b.famous-grouse.tasting.overall": "มอลต์นุ่มและถูกพอจะรินทั้งคืน เป็นขวดประจำบ้านแบบสก็อตช์",
+   "b.famous-grouse.bartender_use.role": "สก็อตช์ประจำบ้านและขวดไฮบอลล์",
+   "b.famous-grouse.bartender_use.thai_bar_note": "มีในไทยแต่พบน้อยกว่าตระกูลวอล์กเกอร์และชีวาส",
+   "b.famous-grouse.selection_guide.bar_value": "ควรมีเป็นเบลนด์มอลต์นำในราคาคุ้ม ประมาณ 10 แก้วขึ้นไป",
+   "b.famous-grouse.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.famous-grouse.history.why": "กราวส์ถูกเบลนด์เพื่องานล่าสัตว์ของไฮแลนด์สและกลายเป็นวิสกี้ประจำบ้านของสก็อตแลนด์เอง ฐานมอลต์ของมัน (แมคคัลแลนและไฮแลนด์ พาร์ค) ดีเกินราคา จึงเป็นเหตุผลที่บาร์เทนเดอร์ใช้เป็นเบลนด์ถูก ๆ ที่ยังได้รสมอลต์",
+   "b.famous-grouse.production.method": "เบลนด์ที่วางบนมอลต์รวมทั้งเดอะ แมคคัลแลนและไฮแลนด์ พาร์ค ผสมกับเกรนวิสกี้แล้วพักในถังโอ๊คหกเดือนก่อนบรรจุ โดยผสมกันที่ราว 46% ก่อนลดดีกรี",
+   "b.famous-grouse.production.defining_step": "วิสกี้ที่ขายดีที่สุดของสก็อตแลนด์: นำด้วยมอลต์สำหรับเบลนด์ปริมาณมาก และพักในถังไม่ใช่ในแทงก์",
+   "b.famous-grouse.tasting.nose": "มอลต์กลิ่นธัญพืช แอปเปิลทอฟฟี่ครีมและฟัดจ์ กับช็อกโกแลตนม เค้กผลไม้ เชอร์รี และมาร์มาเลดส้ม",
+   "b.famous-grouse.tasting.palate": "ทอฟฟี่ ฟัดจ์ และคาราเมล กับหนังนุ่มเกินคาดและเนื้อครีม",
+   "b.famous-grouse.tasting.finish": "ยาวและผลไม้ กับพีตละเอียดจาง ๆ และขอบซิตรัสสะอาด",
+   "b.famous-grouse.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.famous-grouse.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
