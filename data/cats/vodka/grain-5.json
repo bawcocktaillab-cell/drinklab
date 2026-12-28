@@ -475,50 +475,50 @@
    "name_en": "Russian Standard Platinum",
    "abv": "40%",
    "abv_note": "",
-   "country": "รัสเซีย",
-   "region": "เซนต์ปีเตอร์สเบิร์ก",
-   "base_material": "ข้าวสาลีฤดูหนาว",
-   "distillation": "กลั่นหลายครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "Russia",
+   "region": "St Petersburg",
+   "base_material": "Winter wheat",
+   "distillation": "Distilled several times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "รุ่นพรีเมียมของ Russian Standard ที่กรองเพิ่มอีกขั้นด้วยซิลเวอร์ (ฉลากระบุ SILVER FILTERED) ให้เนื้อเนียนกว่าขวดน้ำเงินมาตรฐาน",
+   "what_makes_it_different": "The premium tier of Russian Standard, filtered an extra step through silver, which the label states as silver filtered, for a smoother texture than the blue standard bottle.",
    "production": {
-    "method": "หมักข้าวสาลี กลั่นหลายรอบ กรองซิลเวอร์ก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่อง",
-    "ageing": "ไม่มี",
-    "defining_step": "การกรองซิลเวอร์ (silver filtration) เพิ่มจากรุ่นมาตรฐาน",
-    "detail": "วัตถุดิบ: ข้าวสาลีฤดูหนาวรัสเซีย การกลั่น: กลั่นหลายรอบตามวิธีของผู้ผลิต แล้วกรองซิลเวอร์เพิ่มจากรุ่นมาตรฐาน การกรอง: กรองซิลเวอร์ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: เซนต์ปีเตอร์สเบิร์ก รัสเซีย ดีกรี: 40% เป็นมาตรฐาน",
+    "method": "Winter wheat fermented, distilled several rounds and silver filtered before bottling",
+    "still": "Continuous still",
+    "ageing": "None",
+    "defining_step": "The silver filtration added over the standard bottle",
+    "detail": "Base material: winter wheat. Distillation: several rounds by the producer's method. Filtration: through silver, which the label states, one step beyond the standard bottle. Water: not disclosed. Distillery and location: St Petersburg. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ขนมปังและครีมจาง",
-    "palate": "เนียน ขนมปัง ปลายหวานเบา",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ขนมปังและครีมจาง รส: เนียน ขนมปัง ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่าขวดมาตรฐานชัดเจน"
+    "nose": "Bread and a faint cream",
+    "palate": "Smooth, bread, with a lightly sweet finish",
+    "finish": "Medium",
+    "overall": "Nose: bread and a faint cream. Palate: smooth, with bread and a lightly sweet finish. Finish: medium. Body and mouthfeel: the silver filtration step rounds the texture against the standard bottle. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าพรีเมียมสำหรับมาร์ตินี่",
+    "role": "A premium vodka for a martini",
     "classic_drinks": [
      "Vodka Martini",
      "Vesper",
      "Vodka Tonic"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่ควรใช้เป็น well เพราะราคาสูงกว่าขวดมาตรฐาน",
-    "thai_bar_note": "เป็นขั้นกลางระหว่าง Russian Standard ธรรมดากับรุ่นพรีเมียม ใช้เล่าเรื่องการกรองให้ลูกค้าที่ถามความต่างของรุ่นในไลน์เดียวได้"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not one to use as a well pour, because it costs more than the standard bottle",
+    "thai_bar_note": "The middle step between the plain Russian Standard and the top of the line, so it is the bottle to reach for when a guest asks how the releases in one brand differ: the answer is the extra filtration."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-platinum-vodka/",
      "publisher": "Master of Malt",
-     "supports": "40%, เป็นรุ่นพรีเมียมของ Russian Standard"
+     "supports": "40%, the premium tier of Russian Standard"
     }
    ],
    "confidence": {
@@ -536,30 +536,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "Roust (Russian Standard Corporation)",
-    "year": "ไม่ระบุ",
-    "place": "เซนต์ปีเตอร์สเบิร์ก",
-    "why": "เป็นรุ่นยกระดับของ Russian Standard ที่เพิ่มการกรองซิลเวอร์และคัดแอลกอฮอล์ให้เนียนขึ้น เพื่อขายในระดับพรีเมียม",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "St Petersburg",
+    "why": "An upgraded Russian Standard with an extra silver filtration step, sold at a premium tier. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-platinum-vodka/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ขนมปัง",
-    "aroma_mid": "ครีมจาง",
-    "aroma_late": "พริกไทยขาว",
-    "texture_body": "กลางถึงเนียน",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Bread",
+    "aroma_mid": "Faint cream",
+    "aroma_late": "White pepper",
+    "texture_body": "Medium to smooth",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-platinum-vodka/"
     ],
@@ -568,80 +568,80 @@
    "category_comparison": [
     {
      "vs": "Russian Standard Original",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different filtration: the Original is filtered through quartz, this bottle through silver as well. Different distillation: eight times per the producer for the Original, several rounds here. Base and strength are the same: winter wheat, 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Beluga Noble Russian Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Beluga Noble uses wheat with malt spirit; this bottle uses winter wheat alone. Different filtration: sand and honey cloth per some sources for Beluga against silver here. Different distillation: the number is not stated for Beluga, several rounds here. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Kauffman Soft Private Collection Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีฤดูหนาว; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Kauffman Soft Private Collection is a soft-filtered premium vodka; the sources checked do not publish its base material, so the comparison stays at the shared ground and strength (both 40%).",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "เนื้อเนียนรองรับเวอร์มุธ",
-     "beginner_mistake": "คนแรงจนฟองอากาศ",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vesper",
-     "ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "45 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "กรองซิลเวอร์ (silver filtered)",
-     "meaning": "การกรองผ่านตะแกรงซิลเวอร์เพื่อจับอนุภาคละเอียด เป็นคำการตลาดที่ต้องดูคู่กับคำอธิบายกระบวนการ",
+     "term": "Silver filtered",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-platinum-vodka/"
     },
     {
-     "term": "กรอง: กรองซิลเวอร์",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: through silver",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-platinum-vodka/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 1,
     "sour": 0,
     "bitter": 0,
@@ -656,58 +656,60 @@
    "guest_script": {
     "thai": "รัสเซียน สแตนดาร์ด แพลตินัมครับ 40% ข้าวสาลี กรองซิลเวอร์เพิ่มจากรุ่นธรรมดา เนียนกว่าชัดเจนครับ",
     "phonetic": "Russian Standard Platinum: RUSH-an STAN-dard PLA-ti-num",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Russian Standard Platinum is the same winter wheat as the blue bottle with one more filtration step, through silver, which is what the label means by silver filtered. Bread and a faint cream on the nose; a smooth palate with bread and a lightly sweet finish. It is the middle bottle in the line, so use it when a guest asks how the releases differ: the answer is filtration, not a different grain."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ข้าวสาลีฤดูหนาวและการกรองซิลเวอร์เพิ่มจากรุ่นมาตรฐาน",
-    "note": "อ่านฉลาก: แยก Platinum จากขวดน้ำเงินมาตรฐาน, 40% เกณฑ์แยกของดีกับของธรรมดา: เนื้อเนียนปลายสะอาด ตรงข้ามกับความเนียนที่มาจากน้ำตาล ใช้ในบาร์: มาร์ตินี่ระดับกลาง"
+    "bar_value": "Winter wheat with silver filtration added over the standard bottle.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: winter wheat with silver filtration added over the standard bottle.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/19922_source_1761915675.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/roust-inc/russian-standard-platinum-vodka/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "rs platinum Russian Standard Platinum 40% รัสเซียน สแตนดาร์ด แพลตินัม",
-   "base_detail": "ข้าวสาลีฤดูหนาวรัสเซีย",
-   "distillation_detail": "กลั่นหลายรอบตามวิธีของผู้ผลิต แล้วกรองซิลเวอร์เพิ่มจากรุ่นมาตรฐาน",
-   "filtration": "กรองซิลเวอร์",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "เซนต์ปีเตอร์สเบิร์ก รัสเซีย",
-   "abv_variants": "40% เป็นมาตรฐาน",
+   "hay": "russian standard platinum 40% russia",
+   "base_detail": "Winter wheat",
+   "distillation_detail": "Several rounds by the producer's method",
+   "filtration": "Through silver, one step beyond the standard bottle",
+   "water_source": "Not disclosed",
+   "made_in": "St Petersburg, Russia",
+   "abv_variants": "40% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Russian Standard Original: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีฤดูหนาว; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Russian Standard Original: same company, same winter wheat and the same 40%; they differ in filtration (quartz against silver added) and in the number of passes the producer states. Against Beluga Noble: both are Russian premium vodkas; they differ in base (winter wheat alone against wheat with malt spirit) and filtration (silver against sand and honey cloth per some sources), both 40%. Against Kauffman Soft Private Collection: both sell on softness; Kauffman's base is not published on the sources checked, so the comparison stays at the shared ground and both being 40%.",
    "all_expressions": [
     {
      "name": "Russian Standard Platinum",
      "abv": "40%",
-     "production_difference": "กรองซิลเวอร์เพิ่ม",
-     "taste_difference": "เนียนกว่า",
-     "when_to_use": "มาร์ตินี่",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "The added silver filtration",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     },
     {
      "name": "Russian Standard Original",
      "abv": "40%",
-     "production_difference": "รุ่นมาตรฐาน",
-     "taste_difference": "กลิ่นธัญพืชชัดกว่า",
-     "when_to_use": "ผสม",
-     "thai_availability": "มีในแอปแล้ว"
+     "production_difference": "The standard release",
+     "taste_difference": "A clearer grain note",
+     "when_to_use": "Mixed",
+     "thai_availability": "Listed in the app already."
     }
    ],
-   "all_expressions_note": "ขวดนี้คือ Platinum ซึ่งเป็นรุ่นยกระดับของ Russian Standard Original ที่อยู่ในแอปแล้ว",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: Platinum คือชื่อรุ่น, SILVER FILTERED คือการกรองเพิ่ม, 40%",
-   "name": "Russian Standard Platinum"
+   "all_expressions_note": "The releases found for this line: Russian Standard Original (40%), Russian Standard Platinum (40%) and Russian Standard Gold (40%). This bottle is the Platinum. Differences between releases come from filtration and the ginseng extract in Gold, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Russian Standard Platinum",
+   "i18n_source": "th"
   },
   {
    "id": "rs-gold",
@@ -1180,49 +1182,49 @@
    "name_en": "Beluga Transatlantic Racing",
    "abv": "40%",
    "abv_note": "",
-   "country": "รัสเซีย",
-   "region": "มารีอินสค์",
-   "base_material": "ข้าวสาลีและมอลต์ไรย์",
-   "distillation": "กลั่นหลายครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "Russia",
+   "region": "Mariinsk",
+   "base_material": "Wheat and rye malt",
+   "distillation": "Distilled several times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "รุ่นพิเศษของเบลูกาที่ทำขึ้นเพื่อทีมแล่นเรือข้ามแอตแลนติก เนื้อนุ่มและกลิ่นมอลต์ชัดกว่ารุ่น Noble เล็กน้อย",
+   "what_makes_it_different": "A special release Beluga made for its transatlantic sailing team, with a softer texture and slightly more malt on the nose than the Noble bottle.",
    "production": {
-    "method": "หมักข้าวสาลีและมอลต์ไรย์ กลั่นหลายรอบ พักแล้วกรองก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่อง",
-    "ageing": "ไม่มี",
-    "defining_step": "ส่วนผสมมอลต์ไรย์และการพักก่อนบรรจุ",
-    "detail": "วัตถุดิบ: ข้าวสาลีและมอลต์ไรย์ การกลั่น: กลั่นหลายรอบแล้วพักก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: มารีอินสค์ รัสเซีย ดีกรี: 40% เป็นมาตรฐาน",
+    "method": "Wheat and rye malt fermented, distilled several rounds, rested and then filtered before bottling",
+    "still": "Continuous still",
+    "ageing": "None",
+    "defining_step": "The rye malt in the blend and the resting before bottling",
+    "detail": "Base material: wheat and rye malt. Distillation: several rounds, the number not disclosed. Filtration: before bottling, the method not disclosed. Water: not disclosed. Distillery and location: Mariinsk. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ขนมปัง มอลต์ และวานิลลาจาง",
-    "palate": "นุ่ม มอลต์ ปลายหวานเบา",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ขนมปัง มอลต์ และวานิลลาจาง รส: นุ่ม มอลต์ ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อนุ่มกว่าวอดก้าข้าวสาลีล้วนเพราะมีมอลต์ไรย์"
+    "nose": "Bread, malt and a faint vanilla",
+    "palate": "Soft and malty, with a lightly sweet finish",
+    "finish": "Medium",
+    "overall": "Nose: bread, malt and a faint vanilla. Palate: soft and malty, with a lightly sweet finish. Finish: medium. Body and mouthfeel: the rye malt gives it a rounder body than the plain Noble bottle. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าพรีเมียมดื่มเดี่ยว",
+    "role": "A premium vodka to sip neat",
     "classic_drinks": [
      "Vodka Martini",
      "Vesper"
     ],
-    "mixing_or_sipping": "ดื่มเดี่ยวเป็นหลัก",
-    "avoid": "ไม่ควรใช้เป็น well",
-    "thai_bar_note": "เป็นรุ่นพิเศษที่ขวดดูต่างจากเบลูกาทั่วไป ใช้เล่าเรื่องทีมเรือข้ามแอตแลนติกได้ และเป็นของสะสมของลูกค้าบางกลุ่ม"
+    "mixing_or_sipping": "Mostly neat",
+    "avoid": "Not one to use as a well pour",
+    "thai_bar_note": "A special release whose bottle looks different from the regular Beluga, so it gives you the transatlantic team story to tell; some guests buy it as a collectible."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/beluga-/beluga-vodka-transatlantic-racing-special-edition/",
      "publisher": "Master of Malt",
-     "supports": "40%, รุ่นพิเศษเพื่อทีมแล่นเรือข้ามแอตแลนติกของเบลูกา"
+     "supports": "40%, a special edition for Beluga's transatlantic sailing team"
     }
    ],
    "confidence": {
@@ -1240,30 +1242,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "Mariinsk Distillery (Beluga)",
-    "year": "ไม่ระบุ",
-    "place": "มารีอินสค์ รัสเซีย",
-    "why": "เป็นรุ่นพิเศษที่ผลิตเพื่อฉลองความสำเร็จของทีมแล่นเรือของเบลูกาในการแข่งข้ามแอตแลนติก",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Mariinsk, Russia",
+    "why": "A special release made to mark Beluga's sailing team's transatlantic races. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/beluga-/beluga-vodka-transatlantic-racing-special-edition/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ขนมปัง",
-    "aroma_mid": "มอลต์",
-    "aroma_late": "วานิลลาจาง",
-    "texture_body": "กลางถึงเนียน",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Bread",
+    "aroma_mid": "Malt",
+    "aroma_late": "Faint vanilla",
+    "texture_body": "Medium to creamy",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/beluga-/beluga-vodka-transatlantic-racing-special-edition/"
     ],
@@ -1272,73 +1274,73 @@
    "category_comparison": [
     {
      "vs": "Beluga Noble Russian Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Beluga Noble uses wheat with malt spirit and no rye malt; this bottle adds rye malt and rests before bottling. Different distillation: Beluga does not state the number of passes for either. Different filtration: not disclosed for either. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Kauffman Soft Private Collection Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Kauffman Soft Private Collection is a soft-filtered premium vodka; the sources checked do not publish its base material, so the comparison stays at the shared ground and strength (both 40%).",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "มอลต์เข้ากับเวอร์มุธ",
-     "beginner_mistake": "เสิร์ฟไม่เย็นพอ",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vesper",
-     "ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "45 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "มอลต์ไรย์ (rye malt)",
-     "meaning": "ไรย์ที่เพาะงอกแล้วให้กลิ่นมอลต์และขนมปัง ต่างจากไรย์เปล่าที่ให้พริกไทย",
+     "term": "Rye malt",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/beluga-/beluga-vodka-transatlantic-racing-special-edition/"
     },
     {
-     "term": "กรอง: กรองก่อนบรรจุ",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: before bottling",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/beluga-/beluga-vodka-transatlantic-racing-special-edition/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 1,
     "sour": 0,
     "bitter": 0,
@@ -1353,58 +1355,60 @@
    "guest_script": {
     "thai": "เบลูกา ทรานส์แอตแลนติกครับ 40% ข้าวสาลีผสมมอลต์ไรย์ กลิ่นขนมปังกับมอลต์ เนื้อนุ่มครับ",
     "phonetic": "Beluga Transatlantic: be-LOO-ga trans-at-LAN-tik",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Beluga Transatlantic Racing is the special release Beluga made for its sailing team's transatlantic races, and the blend carries rye malt as well as wheat, so it reads maltier and softer than the plain Noble bottle. Bread, malt and a faint vanilla on the nose; a soft malty palate with a lightly sweet finish. Pour it neat from the freezer for a guest who wants something a step up from the standard bottle, and tell them the bottle is a team edition, because that is what they will ask about."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "รุ่นพิเศษของเบลูกาที่มีมอลต์ไรย์ในส่วนผสม",
-    "note": "อ่านฉลาก: ระบุ Transatlantic Racing และ malt, 40% เกณฑ์แยกของดีกับของธรรมดา: มอลต์ชัดและปลายสะอาด ตรงข้ามกับกลิ่นหัวเชื้อ ใช้ในบาร์: ขวดพรีเมียมดื่มเดี่ยว"
+    "bar_value": "A special edition of Beluga with rye malt in the blend.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: a special edition of Beluga with rye malt in the blend.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/34274_source_1783588251.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/beluga-/beluga-vodka-transatlantic-racing-special-edition/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "beluga transatlantic Beluga Transatlantic Racing 40% เบลูกา ทรานส์แอตแลนติก",
-   "base_detail": "ข้าวสาลีและมอลต์ไรย์",
-   "distillation_detail": "กลั่นหลายรอบแล้วพักก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน)",
-   "filtration": "กรองก่อนบรรจุ",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "มารีอินสค์ รัสเซีย",
-   "abv_variants": "40% เป็นมาตรฐาน",
+   "hay": "beluga transatlantic racing 40% russia",
+   "base_detail": "Wheat and rye malt",
+   "distillation_detail": "Several rounds, the number not disclosed",
+   "filtration": "Before bottling, method not disclosed",
+   "water_source": "Not disclosed",
+   "made_in": "Mariinsk, Russia",
+   "abv_variants": "40% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Beluga Noble: both come from the same distillery and share the clean, malty house style; they differ in base (wheat with malt spirit against wheat with rye malt), and this bottle rests before bottling. Against Kauffman Soft Private Collection: both are premium vodkas sold on softness; the base material is not published for Kauffman on the sources checked, so the comparison stays at the shared ground and both being 40%.",
    "all_expressions": [
     {
      "name": "Beluga Transatlantic Racing",
      "abv": "40%",
-     "production_difference": "มอลต์ไรย์และรุ่นพิเศษ",
-     "taste_difference": "มอลต์ชัด เนื้อนุ่ม",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Rye malt and the special-release resting step",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     },
     {
      "name": "Beluga Noble",
      "abv": "40%",
-     "production_difference": "รุ่นมาตรฐาน",
-     "taste_difference": "สะอาดกว่า",
-     "when_to_use": "ผสมและดื่มเดี่ยว",
-     "thai_availability": "มีในแอปแล้ว"
+     "production_difference": "The standard release",
+     "taste_difference": "Cleaner",
+     "when_to_use": "Mixed and neat",
+     "thai_availability": "Listed in the app already."
     }
    ],
-   "all_expressions_note": "ขวดนี้คือรุ่น Transatlantic Racing เทียบกับ Beluga Noble ที่อยู่ในแอปแล้ว",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: Transatlantic Racing คือชื่อรุ่นพิเศษ, ระบุ malt, 40%",
-   "name": "Beluga Transatlantic Racing"
+   "all_expressions_note": "The releases found for this line: Beluga Transatlantic Racing (40%) and Beluga Noble (40%). This bottle is the Transatlantic Racing. Differences between releases come from the base blend and the resting, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Beluga Transatlantic Racing",
+   "i18n_source": "th"
   },
   {
    "id": "st-george",
@@ -1412,50 +1416,50 @@
    "name_en": "St. George All Purpose Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "สหรัฐอเมริกา",
+   "country": "United States",
    "region": "Alameda, California",
-   "base_material": "ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์",
-   "distillation": "กลั่นแยกสองส่วนแล้วผสม",
-   "style_family": "วอดก้าธัญพืช",
+   "base_material": "Non-GMO grain with pear brandy",
+   "distillation": "Two parts distilled separately, then blended",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าที่ผสมบรั่นดีลูกแพร์กลั่นสูงลงไปในสปิริตธัญพืช จึงมีกลิ่นผลไม้อ่อน ๆ ที่วอดก้าทั่วไปไม่มี และเป็นเอกลักษณ์ของโรงกลั่นเล็กในแคลิฟอร์เนีย",
+   "what_makes_it_different": "A pear brandy distilled at high strength is blended into the grain spirit, so the vodka carries a faint fruit note that plain vodka does not have; it is the signature of a small California distillery.",
    "production": {
-    "method": "กลั่นบรั่นดีลูกแพร์ กลั่นสปิริตธัญพืชแยกกัน แล้วผสม กรองและเจือจางถึง 40%",
-    "still": "หม้อกลั่นทองแดงสำหรับบรั่นดีลูกแพร์",
-    "ageing": "ไม่มี",
-    "defining_step": "การผสมบรั่นดีลูกแพร์ลงในสปิริตฐาน",
-    "detail": "วัตถุดิบ: สปิริตธัญพืช non-GMO ผสมบรั่นดีลูกแพร์ที่กลั่นสูง การกลั่น: กลั่นบรั่นดีลูกแพร์แยกจากสปิริตฐาน แล้วผสมกันก่อนกรอง การกรอง: กรองเพื่อจับสิ่งเจือปนที่มองเห็น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: Alameda แคลิฟอร์เนีย สหรัฐอเมริกา ดีกรี: 40% เป็นมาตรฐาน",
+    "method": "Pear brandy distilled and grain spirit distilled separately, blended, then filtered and diluted to 40%",
+    "still": "Copper pot still for the pear brandy",
+    "ageing": "None",
+    "defining_step": "Blending pear brandy into the base spirit",
+    "detail": "Base material: non-GMO grain and pear brandy. Distillation: the pear brandy and the grain spirit are distilled separately and then blended. Filtration: to catch visible impurities. Water: not disclosed. Distillery and location: Alameda, California. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ลูกแพร์สุกและธัญพืช",
-    "palate": "นุ่ม ลูกแพร์จาง ปลายสะอาด",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ลูกแพร์สุกและธัญพืช รส: นุ่ม ลูกแพร์จาง ปลายสะอาด ปลาย: กลาง เนื้อและปาก: เนื้อกลาง มีความนุ่มจากบรั่นดีผลไม้"
+    "nose": "Ripe pear and grain",
+    "palate": "Soft, a faint pear, clean finish",
+    "finish": "Medium",
+    "overall": "Nose: ripe pear and grain. Palate: soft, with a faint pear and a clean finish. Finish: medium. Body and mouthfeel: the pear brandy gives it a softer body than a plain grain vodka. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าคราฟต์สำหรับค็อกเทลที่ต้องการความนุ่มและกลิ่นผลไม้อ่อน",
+    "role": "A craft vodka for cocktails that want softness and a faint fruit note",
     "classic_drinks": [
      "Vodka Martini",
      "Vodka Soda",
      "Cosmopolitan"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่ควรใช้ในเมนูที่ต้องการวอดก้าเป็นกลางสนิท",
-    "thai_bar_note": "เป็นวอดก้าคราฟต์ที่เล่าเรื่องวิธีทำได้สนุก ใช้เป็นขวดทางเลือกให้ลูกค้าที่เบื่อวอดก้าอุตสาหกรรม"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not for a menu that needs a completely neutral vodka",
+    "thai_bar_note": "A craft vodka with a method worth telling, so it works as the alternative bottle for a guest who is tired of industrial vodka."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/st-george-spirits/st-george-all-purpose-vodka/",
      "publisher": "Master of Malt",
-     "supports": "40%, แคลิฟอร์เนีย ผสมบรั่นดีลูกแพร์กับสปิริต non-GMO"
+     "supports": "40%, California, pear brandy blended with non-GMO spirit"
     }
    ],
    "confidence": {
@@ -1473,30 +1477,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "St. George Spirits",
-    "year": "ไม่ระบุ",
-    "place": "Alameda แคลิฟอร์เนีย",
-    "why": "โรงกลั่นคราฟต์เซนต์จอร์จทำบรั่นดีผลไม้มาก่อน แล้วนำบรั่นดีลูกแพร์มาผสมกับสปิริตธัญพืชเพื่อทำวอดก้าที่มีกลิ่นผลไม้อ่อน",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Alameda, California",
+    "why": "St George made fruit brandies first, then blended pear brandy with grain spirit for a vodka with a faint fruit note. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/st-george-spirits/st-george-all-purpose-vodka/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ลูกแพร์สุก",
-    "aroma_mid": "ธัญพืช",
-    "aroma_late": "ดอกไม้จาง",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Ripe pear",
+    "aroma_mid": "Grain",
+    "aroma_late": "Faint floral",
+    "texture_body": "Medium",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/st-george-spirits/st-george-all-purpose-vodka/"
     ],
@@ -1505,80 +1509,80 @@
    "category_comparison": [
     {
      "vs": "Tito's Handmade Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Tito's is made from corn per the brand; this bottle is non-GMO grain blended with pear brandy. Different distillation: Tito's is distilled in a pot still, this bottle in separate parts then blended. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Hangar One Straight",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีและไวน์ Viognier 10-25% กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Hangar One Straight is a California vodka; the sources checked do not publish its base material here, so the comparison stays at the shared ground and strength (both 40%). The difference worth telling a guest is the pear brandy in this bottle.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Purity Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Purity is a Swedish vodka filtered through ceramic; the sources checked do not publish its base material here, so the comparison stays at the shared ground and strength (both 40%). This bottle differs in carrying pear brandy in the blend.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "ความนุ่มของบรั่นดีลูกแพร์เข้ากับเวอร์มุธ",
-     "beginner_mistake": "คนนานจนกลิ่นลูกแพร์หาย",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Cosmopolitan",
-     "ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "40 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
      "term": "non-GMO",
-     "meaning": "วัตถุดิบที่ไม่ผ่านการดัดแปลงพันธุกรรม ระบุบนฉลากเพื่อบอกแหล่งวัตถุดิบ",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/st-george-spirits/st-george-all-purpose-vodka/"
     },
     {
-     "term": "กรอง: กรองเพื่อจับสิ่งเจือปนที่มองเห็น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: to catch visible impurities",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/st-george-spirits/st-george-all-purpose-vodka/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 1,
     "sour": 0,
     "bitter": 0,
@@ -1593,50 +1597,52 @@
    "guest_script": {
     "thai": "เซนต์จอร์จ ออล เพอร์โพสครับ 40% สปิริตธัญพืชผสมบรั่นดีลูกแพร์ กลิ่นลูกแพร์อ่อน ๆ นุ่มครับ",
     "phonetic": "St. George: saint JORJ",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "St George All Purpose Vodka blends a pear brandy into a non-GMO grain spirit, so it is a vodka with a faint fruit note rather than a neutral one. Ripe pear and grain on the nose; a soft palate with a faint pear and a clean finish. It is a craft bottle with a method worth telling, so keep it for the guest who says they are bored of vodka, and mix it where a little fruit will not hurt."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "สปิริตธัญพืชผสมบรั่นดีลูกแพร์จากโรงกลั่นคราฟต์",
-    "note": "อ่านฉลาก: ระบุ non-GMO และผู้ผลิตคราฟต์, 40% เกณฑ์แยกของดีกับของธรรมดา: กลิ่นผลไม้อ่อนจากบรั่นดีจริง ตรงข้ามกับกลิ่นแต่ง ใช้ในบาร์: ขวดเล่าเรื่องสำหรับมาร์ตินี่นุ่ม"
+    "bar_value": "Grain spirit blended with pear brandy from a craft distillery.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: grain spirit blended with pear brandy from a craft distillery.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/25906_source_1784277041.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/st-george-spirits/st-george-all-purpose-vodka/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "st george St. George All Purpose Vodka 40% เซนต์จอร์จ ออล เพอร์โพส",
-   "base_detail": "สปิริตธัญพืช non-GMO ผสมบรั่นดีลูกแพร์ที่กลั่นสูง",
-   "distillation_detail": "กลั่นบรั่นดีลูกแพร์แยกจากสปิริตฐาน แล้วผสมกันก่อนกรอง",
-   "filtration": "กรองเพื่อจับสิ่งเจือปนที่มองเห็น",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "Alameda แคลิฟอร์เนีย สหรัฐอเมริกา",
-   "abv_variants": "40% เป็นมาตรฐาน",
+   "hay": "st george all purpose vodka 40% california",
+   "base_detail": "Non-GMO grain and pear brandy",
+   "distillation_detail": "Distilled in two parts, then blended",
+   "filtration": "To catch visible impurities",
+   "water_source": "Not disclosed",
+   "made_in": "Alameda, California, United States",
+   "abv_variants": "40% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%. เทียบกับ Hangar One Straight: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและไวน์ Viognier 10-25% กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%. เทียบกับ Purity Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Tito's Handmade Vodka: both are American craft vodkas at 40%; they differ in base (corn per the brand against non-GMO grain with pear brandy) and in distillation (a pot still against two parts distilled separately and blended). Against Hangar One Straight: both are California vodkas at 40%; Hangar One's base is not published on the sources checked, so the comparison stays at the shared ground, and the pear brandy in this bottle is the difference worth telling. Against Purity: both are filtered premium vodkas at 40%; Purity's base is not published on the sources checked, so the comparison stays at the shared ground.",
    "all_expressions": [
     {
      "name": "St. George All Purpose Vodka",
      "abv": "40%",
-     "production_difference": "สปิริตธัญพืชผสมบรั่นดีลูกแพร์",
-     "taste_difference": "ลูกแพร์อ่อน เนื้อนุ่ม",
-     "when_to_use": "ผสมและดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Grain spirit blended with pear brandy",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ All Purpose Vodka 40%",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: All Purpose คือชื่อรุ่น, non-GMO base spirit, ระบุ pear brandy ในคำอธิบายผู้ผลิต",
-   "name": "St. George All Purpose Vodka"
+   "all_expressions_note": "The only release found for this line: St. George All Purpose Vodka (40%). Differences between releases come from the pear brandy and the blending, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "St. George All Purpose Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "square-one",
@@ -2404,7 +2410,315 @@
    "b.rs-gold.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
    "b.soplica.guest_script.thai": "ซอปลิกาครับ 40% ไรย์ผสมข้าวสาลีจากโปแลนด์ กรองถ่าน กลิ่นแห้งสะอาด ปลายพริกไทยครับ",
    "b.krupnik.guest_script.thai": "ครุปนิก วอดก้าครับ 40% ไรย์แท้ กลั่นสามครั้ง กลิ่นแห้ง พริกไทย ปลายขนมปังครับ",
-   "b.rs-gold.guest_script.thai": "รัสเซียน สแตนดาร์ด โกลด์ครับ 40% ข้าวสาลี เติมสารสกัดโสมไซบีเรีย กลิ่นสมุนไพรอ่อน ๆ ครับ"
+   "b.rs-gold.guest_script.thai": "รัสเซียน สแตนดาร์ด โกลด์ครับ 40% ข้าวสาลี เติมสารสกัดโสมไซบีเรีย กลิ่นสมุนไพรอ่อน ๆ ครับ",
+   "b.beluga-transatlantic.name_en": "Beluga Transatlantic Racing",
+   "b.beluga-transatlantic.abv": "40%",
+   "b.beluga-transatlantic.country": "รัสเซีย",
+   "b.beluga-transatlantic.region": "มารีอินสค์",
+   "b.beluga-transatlantic.base_material": "ข้าวสาลีและมอลต์ไรย์",
+   "b.beluga-transatlantic.distillation": "กลั่นหลายครั้ง",
+   "b.beluga-transatlantic.style_family": "วอดก้าธัญพืช",
+   "b.beluga-transatlantic.what_makes_it_different": "รุ่นพิเศษของเบลูกาที่ทำขึ้นเพื่อทีมแล่นเรือข้ามแอตแลนติก เนื้อนุ่มและกลิ่นมอลต์ชัดกว่ารุ่น Noble เล็กน้อย",
+   "b.beluga-transatlantic.production.method": "หมักข้าวสาลีและมอลต์ไรย์ กลั่นหลายรอบ พักแล้วกรองก่อนบรรจุ",
+   "b.beluga-transatlantic.production.still": "หอกลั่นต่อเนื่อง",
+   "b.beluga-transatlantic.production.ageing": "ไม่มี",
+   "b.beluga-transatlantic.production.defining_step": "ส่วนผสมมอลต์ไรย์และการพักก่อนบรรจุ",
+   "b.beluga-transatlantic.production.detail": "วัตถุดิบ: ข้าวสาลีและมอลต์ไรย์ การกลั่น: กลั่นหลายรอบแล้วพักก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: มารีอินสค์ รัสเซีย ดีกรี: 40% เป็นมาตรฐาน",
+   "b.beluga-transatlantic.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.beluga-transatlantic.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.beluga-transatlantic.tasting.nose": "ขนมปัง มอลต์ และวานิลลาจาง",
+   "b.beluga-transatlantic.tasting.palate": "นุ่ม มอลต์ ปลายหวานเบา",
+   "b.beluga-transatlantic.tasting.finish": "กลาง",
+   "b.beluga-transatlantic.tasting.overall": "กลิ่น: ขนมปัง มอลต์ และวานิลลาจาง รส: นุ่ม มอลต์ ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อนุ่มกว่าวอดก้าข้าวสาลีล้วนเพราะมีมอลต์ไรย์",
+   "b.beluga-transatlantic.bartender_use.role": "วอดก้าพรีเมียมดื่มเดี่ยว",
+   "b.beluga-transatlantic.bartender_use.mixing_or_sipping": "ดื่มเดี่ยวเป็นหลัก",
+   "b.beluga-transatlantic.bartender_use.avoid": "ไม่ควรใช้เป็น well",
+   "b.beluga-transatlantic.bartender_use.thai_bar_note": "เป็นรุ่นพิเศษที่ขวดดูต่างจากเบลูกาทั่วไป ใช้เล่าเรื่องทีมเรือข้ามแอตแลนติกได้ และเป็นของสะสมของลูกค้าบางกลุ่ม",
+   "b.beluga-transatlantic.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.beluga-transatlantic.history.founded_by": "Mariinsk Distillery (Beluga)",
+   "b.beluga-transatlantic.history.year": "ไม่ระบุ",
+   "b.beluga-transatlantic.history.place": "มารีอินสค์ รัสเซีย",
+   "b.beluga-transatlantic.history.why": "เป็นรุ่นพิเศษที่ผลิตเพื่อฉลองความสำเร็จของทีมแล่นเรือของเบลูกาในการแข่งข้ามแอตแลนติก",
+   "b.beluga-transatlantic.tasting_deep.aroma_initial": "ขนมปัง",
+   "b.beluga-transatlantic.tasting_deep.aroma_mid": "มอลต์",
+   "b.beluga-transatlantic.tasting_deep.aroma_late": "วานิลลาจาง",
+   "b.beluga-transatlantic.tasting_deep.texture_body": "กลางถึงเนียน",
+   "b.beluga-transatlantic.tasting_deep.sweetness": "ต่ำ",
+   "b.beluga-transatlantic.tasting_deep.acidity": "ต่ำ",
+   "b.beluga-transatlantic.tasting_deep.bitterness": "ต่ำ",
+   "b.beluga-transatlantic.tasting_deep.finish_length": "กลาง",
+   "b.beluga-transatlantic.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.beluga-transatlantic.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.beluga-transatlantic.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.beluga-transatlantic.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.beluga-transatlantic.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.beluga-transatlantic.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+   "b.beluga-transatlantic.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.beluga-transatlantic.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.beluga-transatlantic.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.beluga-transatlantic.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+   "b.beluga-transatlantic.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.beluga-transatlantic.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.beluga-transatlantic.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.beluga-transatlantic.must_know_recipes[0].method": "Stir",
+   "b.beluga-transatlantic.must_know_recipes[0].glass": "Coupe",
+   "b.beluga-transatlantic.must_know_recipes[0].why": "มอลต์เข้ากับเวอร์มุธ",
+   "b.beluga-transatlantic.must_know_recipes[0].beginner_mistake": "เสิร์ฟไม่เย็นพอ",
+   "b.beluga-transatlantic.cocktails[0].ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
+   "b.beluga-transatlantic.cocktails[0].method": "Shake",
+   "b.beluga-transatlantic.cocktails[0].glass": "Coupe",
+   "b.beluga-transatlantic.cocktails[0].adjustment": "45 มล.",
+   "b.beluga-transatlantic.food_pairing.works_with[0]": "คาเวียร์",
+   "b.beluga-transatlantic.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.beluga-transatlantic.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.beluga-transatlantic.food_pairing.avoid[0]": "ของหวาน",
+   "b.beluga-transatlantic.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.beluga-transatlantic.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.beluga-transatlantic.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.beluga-transatlantic.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.beluga-transatlantic.label_glossary[1].meaning": "ไรย์ที่เพาะงอกแล้วให้กลิ่นมอลต์และขนมปัง ต่างจากไรย์เปล่าที่ให้พริกไทย",
+   "b.beluga-transatlantic.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.beluga-transatlantic.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.beluga-transatlantic.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.beluga-transatlantic.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.beluga-transatlantic.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.beluga-transatlantic.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.beluga-transatlantic.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.beluga-transatlantic.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.beluga-transatlantic.selection_guide.bar_value": "รุ่นพิเศษของเบลูกาที่มีมอลต์ไรย์ในส่วนผสม",
+   "b.beluga-transatlantic.selection_guide.note": "อ่านฉลาก: ระบุ Transatlantic Racing และ malt, 40% เกณฑ์แยกของดีกับของธรรมดา: มอลต์ชัดและปลายสะอาด ตรงข้ามกับกลิ่นหัวเชื้อ ใช้ในบาร์: ขวดพรีเมียมดื่มเดี่ยว",
+   "b.beluga-transatlantic.hay": "beluga transatlantic Beluga Transatlantic Racing 40% เบลูกา ทรานส์แอตแลนติก",
+   "b.beluga-transatlantic.base_detail": "ข้าวสาลีและมอลต์ไรย์",
+   "b.beluga-transatlantic.distillation_detail": "กลั่นหลายรอบแล้วพักก่อนบรรจุ (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "b.beluga-transatlantic.filtration": "กรองก่อนบรรจุ",
+   "b.beluga-transatlantic.water_source": "ไม่เปิดเผย",
+   "b.beluga-transatlantic.made_in": "มารีอินสค์ รัสเซีย",
+   "b.beluga-transatlantic.abv_variants": "40% เป็นมาตรฐาน",
+   "b.beluga-transatlantic.rivals_note": "เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและมอลต์ไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "b.beluga-transatlantic.all_expressions[0].abv": "40%",
+   "b.beluga-transatlantic.all_expressions[0].production_difference": "มอลต์ไรย์และรุ่นพิเศษ",
+   "b.beluga-transatlantic.all_expressions[0].taste_difference": "มอลต์ชัด เนื้อนุ่ม",
+   "b.beluga-transatlantic.all_expressions[0].when_to_use": "ดื่มเดี่ยว",
+   "b.beluga-transatlantic.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.beluga-transatlantic.all_expressions[1].abv": "40%",
+   "b.beluga-transatlantic.all_expressions[1].production_difference": "รุ่นมาตรฐาน",
+   "b.beluga-transatlantic.all_expressions[1].taste_difference": "สะอาดกว่า",
+   "b.beluga-transatlantic.all_expressions[1].when_to_use": "ผสมและดื่มเดี่ยว",
+   "b.beluga-transatlantic.all_expressions[1].thai_availability": "มีในแอปแล้ว",
+   "b.beluga-transatlantic.all_expressions_note": "ขวดนี้คือรุ่น Transatlantic Racing เทียบกับ Beluga Noble ที่อยู่ในแอปแล้ว",
+   "b.beluga-transatlantic.label_glossary_note": "คำบนฉลากที่ควรรู้: Transatlantic Racing คือชื่อรุ่นพิเศษ, ระบุ malt, 40%",
+   "b.rs-platinum.name_en": "Russian Standard Platinum",
+   "b.rs-platinum.abv": "40%",
+   "b.rs-platinum.country": "รัสเซีย",
+   "b.rs-platinum.region": "เซนต์ปีเตอร์สเบิร์ก",
+   "b.rs-platinum.base_material": "ข้าวสาลีฤดูหนาว",
+   "b.rs-platinum.distillation": "กลั่นหลายครั้ง",
+   "b.rs-platinum.style_family": "วอดก้าธัญพืช",
+   "b.rs-platinum.what_makes_it_different": "รุ่นพรีเมียมของ Russian Standard ที่กรองเพิ่มอีกขั้นด้วยซิลเวอร์ (ฉลากระบุ SILVER FILTERED) ให้เนื้อเนียนกว่าขวดน้ำเงินมาตรฐาน",
+   "b.rs-platinum.production.method": "หมักข้าวสาลี กลั่นหลายรอบ กรองซิลเวอร์ก่อนบรรจุ",
+   "b.rs-platinum.production.still": "หอกลั่นต่อเนื่อง",
+   "b.rs-platinum.production.ageing": "ไม่มี",
+   "b.rs-platinum.production.defining_step": "การกรองซิลเวอร์ (silver filtration) เพิ่มจากรุ่นมาตรฐาน",
+   "b.rs-platinum.production.detail": "วัตถุดิบ: ข้าวสาลีฤดูหนาวรัสเซีย การกลั่น: กลั่นหลายรอบตามวิธีของผู้ผลิต แล้วกรองซิลเวอร์เพิ่มจากรุ่นมาตรฐาน การกรอง: กรองซิลเวอร์ แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: เซนต์ปีเตอร์สเบิร์ก รัสเซีย ดีกรี: 40% เป็นมาตรฐาน",
+   "b.rs-platinum.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.rs-platinum.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.rs-platinum.tasting.nose": "ขนมปังและครีมจาง",
+   "b.rs-platinum.tasting.palate": "เนียน ขนมปัง ปลายหวานเบา",
+   "b.rs-platinum.tasting.finish": "กลาง",
+   "b.rs-platinum.tasting.overall": "กลิ่น: ขนมปังและครีมจาง รส: เนียน ขนมปัง ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่าขวดมาตรฐานชัดเจน",
+   "b.rs-platinum.bartender_use.role": "วอดก้าพรีเมียมสำหรับมาร์ตินี่",
+   "b.rs-platinum.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.rs-platinum.bartender_use.avoid": "ไม่ควรใช้เป็น well เพราะราคาสูงกว่าขวดมาตรฐาน",
+   "b.rs-platinum.bartender_use.thai_bar_note": "เป็นขั้นกลางระหว่าง Russian Standard ธรรมดากับรุ่นพรีเมียม ใช้เล่าเรื่องการกรองให้ลูกค้าที่ถามความต่างของรุ่นในไลน์เดียวได้",
+   "b.rs-platinum.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.rs-platinum.history.founded_by": "Roust (Russian Standard Corporation)",
+   "b.rs-platinum.history.year": "ไม่ระบุ",
+   "b.rs-platinum.history.place": "เซนต์ปีเตอร์สเบิร์ก",
+   "b.rs-platinum.history.why": "เป็นรุ่นยกระดับของ Russian Standard ที่เพิ่มการกรองซิลเวอร์และคัดแอลกอฮอล์ให้เนียนขึ้น เพื่อขายในระดับพรีเมียม",
+   "b.rs-platinum.tasting_deep.aroma_initial": "ขนมปัง",
+   "b.rs-platinum.tasting_deep.aroma_mid": "ครีมจาง",
+   "b.rs-platinum.tasting_deep.aroma_late": "พริกไทยขาว",
+   "b.rs-platinum.tasting_deep.texture_body": "กลางถึงเนียน",
+   "b.rs-platinum.tasting_deep.sweetness": "ต่ำ",
+   "b.rs-platinum.tasting_deep.acidity": "ต่ำ",
+   "b.rs-platinum.tasting_deep.bitterness": "ต่ำ",
+   "b.rs-platinum.tasting_deep.finish_length": "กลาง",
+   "b.rs-platinum.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.rs-platinum.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.rs-platinum.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.rs-platinum.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.rs-platinum.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.rs-platinum.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.rs-platinum.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.rs-platinum.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.rs-platinum.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.rs-platinum.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+   "b.rs-platinum.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.rs-platinum.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.rs-platinum.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.rs-platinum.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีฤดูหนาว; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+   "b.rs-platinum.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.rs-platinum.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.rs-platinum.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.rs-platinum.must_know_recipes[0].method": "Stir",
+   "b.rs-platinum.must_know_recipes[0].glass": "Coupe",
+   "b.rs-platinum.must_know_recipes[0].why": "เนื้อเนียนรองรับเวอร์มุธ",
+   "b.rs-platinum.must_know_recipes[0].beginner_mistake": "คนแรงจนฟองอากาศ",
+   "b.rs-platinum.cocktails[0].ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
+   "b.rs-platinum.cocktails[0].method": "Shake",
+   "b.rs-platinum.cocktails[0].glass": "Coupe",
+   "b.rs-platinum.cocktails[0].adjustment": "45 มล.",
+   "b.rs-platinum.food_pairing.works_with[0]": "คาเวียร์",
+   "b.rs-platinum.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.rs-platinum.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.rs-platinum.food_pairing.avoid[0]": "ของหวาน",
+   "b.rs-platinum.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.rs-platinum.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.rs-platinum.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.rs-platinum.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.rs-platinum.label_glossary[1].meaning": "การกรองผ่านตะแกรงซิลเวอร์เพื่อจับอนุภาคละเอียด เป็นคำการตลาดที่ต้องดูคู่กับคำอธิบายกระบวนการ",
+   "b.rs-platinum.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.rs-platinum.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.rs-platinum.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.rs-platinum.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.rs-platinum.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.rs-platinum.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.rs-platinum.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.rs-platinum.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.rs-platinum.selection_guide.bar_value": "ข้าวสาลีฤดูหนาวและการกรองซิลเวอร์เพิ่มจากรุ่นมาตรฐาน",
+   "b.rs-platinum.selection_guide.note": "อ่านฉลาก: แยก Platinum จากขวดน้ำเงินมาตรฐาน, 40% เกณฑ์แยกของดีกับของธรรมดา: เนื้อเนียนปลายสะอาด ตรงข้ามกับความเนียนที่มาจากน้ำตาล ใช้ในบาร์: มาร์ตินี่ระดับกลาง",
+   "b.rs-platinum.hay": "rs platinum Russian Standard Platinum 40% รัสเซียน สแตนดาร์ด แพลตินัม",
+   "b.rs-platinum.base_detail": "ข้าวสาลีฤดูหนาวรัสเซีย",
+   "b.rs-platinum.distillation_detail": "กลั่นหลายรอบตามวิธีของผู้ผลิต แล้วกรองซิลเวอร์เพิ่มจากรุ่นมาตรฐาน",
+   "b.rs-platinum.filtration": "กรองซิลเวอร์",
+   "b.rs-platinum.water_source": "ไม่เปิดเผย",
+   "b.rs-platinum.made_in": "เซนต์ปีเตอร์สเบิร์ก รัสเซีย",
+   "b.rs-platinum.abv_variants": "40% เป็นมาตรฐาน",
+   "b.rs-platinum.rivals_note": "เทียบกับ Russian Standard Original: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีฤดูหนาว; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีฤดูหนาว; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "b.rs-platinum.all_expressions[0].abv": "40%",
+   "b.rs-platinum.all_expressions[0].production_difference": "กรองซิลเวอร์เพิ่ม",
+   "b.rs-platinum.all_expressions[0].taste_difference": "เนียนกว่า",
+   "b.rs-platinum.all_expressions[0].when_to_use": "มาร์ตินี่",
+   "b.rs-platinum.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.rs-platinum.all_expressions[1].abv": "40%",
+   "b.rs-platinum.all_expressions[1].production_difference": "รุ่นมาตรฐาน",
+   "b.rs-platinum.all_expressions[1].taste_difference": "กลิ่นธัญพืชชัดกว่า",
+   "b.rs-platinum.all_expressions[1].when_to_use": "ผสม",
+   "b.rs-platinum.all_expressions[1].thai_availability": "มีในแอปแล้ว",
+   "b.rs-platinum.all_expressions_note": "ขวดนี้คือ Platinum ซึ่งเป็นรุ่นยกระดับของ Russian Standard Original ที่อยู่ในแอปแล้ว",
+   "b.rs-platinum.label_glossary_note": "คำบนฉลากที่ควรรู้: Platinum คือชื่อรุ่น, SILVER FILTERED คือการกรองเพิ่ม, 40%",
+   "b.st-george.name_en": "St. George All Purpose Vodka",
+   "b.st-george.abv": "40%",
+   "b.st-george.country": "สหรัฐอเมริกา",
+   "b.st-george.region": "Alameda, California",
+   "b.st-george.base_material": "ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์",
+   "b.st-george.distillation": "กลั่นแยกสองส่วนแล้วผสม",
+   "b.st-george.style_family": "วอดก้าธัญพืช",
+   "b.st-george.what_makes_it_different": "วอดก้าที่ผสมบรั่นดีลูกแพร์กลั่นสูงลงไปในสปิริตธัญพืช จึงมีกลิ่นผลไม้อ่อน ๆ ที่วอดก้าทั่วไปไม่มี และเป็นเอกลักษณ์ของโรงกลั่นเล็กในแคลิฟอร์เนีย",
+   "b.st-george.production.method": "กลั่นบรั่นดีลูกแพร์ กลั่นสปิริตธัญพืชแยกกัน แล้วผสม กรองและเจือจางถึง 40%",
+   "b.st-george.production.still": "หม้อกลั่นทองแดงสำหรับบรั่นดีลูกแพร์",
+   "b.st-george.production.ageing": "ไม่มี",
+   "b.st-george.production.defining_step": "การผสมบรั่นดีลูกแพร์ลงในสปิริตฐาน",
+   "b.st-george.production.detail": "วัตถุดิบ: สปิริตธัญพืช non-GMO ผสมบรั่นดีลูกแพร์ที่กลั่นสูง การกลั่น: กลั่นบรั่นดีลูกแพร์แยกจากสปิริตฐาน แล้วผสมกันก่อนกรอง การกรอง: กรองเพื่อจับสิ่งเจือปนที่มองเห็น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: Alameda แคลิฟอร์เนีย สหรัฐอเมริกา ดีกรี: 40% เป็นมาตรฐาน",
+   "b.st-george.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.st-george.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.st-george.tasting.nose": "ลูกแพร์สุกและธัญพืช",
+   "b.st-george.tasting.palate": "นุ่ม ลูกแพร์จาง ปลายสะอาด",
+   "b.st-george.tasting.finish": "กลาง",
+   "b.st-george.tasting.overall": "กลิ่น: ลูกแพร์สุกและธัญพืช รส: นุ่ม ลูกแพร์จาง ปลายสะอาด ปลาย: กลาง เนื้อและปาก: เนื้อกลาง มีความนุ่มจากบรั่นดีผลไม้",
+   "b.st-george.bartender_use.role": "วอดก้าคราฟต์สำหรับค็อกเทลที่ต้องการความนุ่มและกลิ่นผลไม้อ่อน",
+   "b.st-george.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.st-george.bartender_use.avoid": "ไม่ควรใช้ในเมนูที่ต้องการวอดก้าเป็นกลางสนิท",
+   "b.st-george.bartender_use.thai_bar_note": "เป็นวอดก้าคราฟต์ที่เล่าเรื่องวิธีทำได้สนุก ใช้เป็นขวดทางเลือกให้ลูกค้าที่เบื่อวอดก้าอุตสาหกรรม",
+   "b.st-george.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.st-george.history.founded_by": "St. George Spirits",
+   "b.st-george.history.year": "ไม่ระบุ",
+   "b.st-george.history.place": "Alameda แคลิฟอร์เนีย",
+   "b.st-george.history.why": "โรงกลั่นคราฟต์เซนต์จอร์จทำบรั่นดีผลไม้มาก่อน แล้วนำบรั่นดีลูกแพร์มาผสมกับสปิริตธัญพืชเพื่อทำวอดก้าที่มีกลิ่นผลไม้อ่อน",
+   "b.st-george.tasting_deep.aroma_initial": "ลูกแพร์สุก",
+   "b.st-george.tasting_deep.aroma_mid": "ธัญพืช",
+   "b.st-george.tasting_deep.aroma_late": "ดอกไม้จาง",
+   "b.st-george.tasting_deep.texture_body": "กลาง",
+   "b.st-george.tasting_deep.sweetness": "ต่ำ",
+   "b.st-george.tasting_deep.acidity": "ต่ำ",
+   "b.st-george.tasting_deep.bitterness": "ต่ำ",
+   "b.st-george.tasting_deep.finish_length": "กลาง",
+   "b.st-george.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.st-george.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.st-george.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.st-george.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.st-george.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.st-george.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%",
+   "b.st-george.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.st-george.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.st-george.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.st-george.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลีและไวน์ Viognier 10-25% กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%",
+   "b.st-george.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.st-george.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.st-george.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.st-george.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%",
+   "b.st-george.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.st-george.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.st-george.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.st-george.must_know_recipes[0].method": "Stir",
+   "b.st-george.must_know_recipes[0].glass": "Coupe",
+   "b.st-george.must_know_recipes[0].why": "ความนุ่มของบรั่นดีลูกแพร์เข้ากับเวอร์มุธ",
+   "b.st-george.must_know_recipes[0].beginner_mistake": "คนนานจนกลิ่นลูกแพร์หาย",
+   "b.st-george.cocktails[0].ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
+   "b.st-george.cocktails[0].method": "Shake",
+   "b.st-george.cocktails[0].glass": "Coupe",
+   "b.st-george.cocktails[0].adjustment": "40 มล.",
+   "b.st-george.food_pairing.works_with[0]": "คาเวียร์",
+   "b.st-george.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.st-george.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.st-george.food_pairing.avoid[0]": "ของหวาน",
+   "b.st-george.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.st-george.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.st-george.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.st-george.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.st-george.label_glossary[1].meaning": "วัตถุดิบที่ไม่ผ่านการดัดแปลงพันธุกรรม ระบุบนฉลากเพื่อบอกแหล่งวัตถุดิบ",
+   "b.st-george.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.st-george.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.st-george.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.st-george.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.st-george.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.st-george.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.st-george.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.st-george.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.st-george.selection_guide.bar_value": "สปิริตธัญพืชผสมบรั่นดีลูกแพร์จากโรงกลั่นคราฟต์",
+   "b.st-george.selection_guide.note": "อ่านฉลาก: ระบุ non-GMO และผู้ผลิตคราฟต์, 40% เกณฑ์แยกของดีกับของธรรมดา: กลิ่นผลไม้อ่อนจากบรั่นดีจริง ตรงข้ามกับกลิ่นแต่ง ใช้ในบาร์: ขวดเล่าเรื่องสำหรับมาร์ตินี่นุ่ม",
+   "b.st-george.hay": "st george St. George All Purpose Vodka 40% เซนต์จอร์จ ออล เพอร์โพส",
+   "b.st-george.base_detail": "สปิริตธัญพืช non-GMO ผสมบรั่นดีลูกแพร์ที่กลั่นสูง",
+   "b.st-george.distillation_detail": "กลั่นบรั่นดีลูกแพร์แยกจากสปิริตฐาน แล้วผสมกันก่อนกรอง",
+   "b.st-george.filtration": "กรองเพื่อจับสิ่งเจือปนที่มองเห็น",
+   "b.st-george.water_source": "ไม่เปิดเผย",
+   "b.st-george.made_in": "Alameda แคลิฟอร์เนีย สหรัฐอเมริกา",
+   "b.st-george.abv_variants": "40% เป็นมาตรฐาน",
+   "b.st-george.rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%. เทียบกับ Hangar One Straight: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและไวน์ Viognier 10-25% กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%. เทียบกับ Purity Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ธัญพืชไม่ใช่จีเอ็มโอ ผสมบรั่นดีลูกแพร์; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นแยกสองส่วนแล้วผสม; ดีกรี: 40% กับ 40%.",
+   "b.st-george.all_expressions[0].abv": "40%",
+   "b.st-george.all_expressions[0].production_difference": "สปิริตธัญพืชผสมบรั่นดีลูกแพร์",
+   "b.st-george.all_expressions[0].taste_difference": "ลูกแพร์อ่อน เนื้อนุ่ม",
+   "b.st-george.all_expressions[0].when_to_use": "ผสมและดื่มเดี่ยว",
+   "b.st-george.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.st-george.all_expressions_note": "รุ่นที่ตรวจพบคือ All Purpose Vodka 40%",
+   "b.st-george.label_glossary_note": "คำบนฉลากที่ควรรู้: All Purpose คือชื่อรุ่น, non-GMO base spirit, ระบุ pear brandy ในคำอธิบายผู้ผลิต",
+   "b.rs-platinum.sources[0].supports": "40%, เป็นรุ่นพรีเมียมของ Russian Standard",
+   "b.rs-platinum.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.rs-platinum.label_glossary[1].term": "กรองซิลเวอร์ (silver filtered)",
+   "b.rs-platinum.label_glossary[2].term": "กรอง: กรองซิลเวอร์",
+   "b.rs-platinum.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.beluga-transatlantic.sources[0].supports": "40%, รุ่นพิเศษเพื่อทีมแล่นเรือข้ามแอตแลนติกของเบลูกา",
+   "b.beluga-transatlantic.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.beluga-transatlantic.label_glossary[1].term": "มอลต์ไรย์ (rye malt)",
+   "b.beluga-transatlantic.label_glossary[2].term": "กรอง: กรองก่อนบรรจุ",
+   "b.beluga-transatlantic.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.st-george.sources[0].supports": "40%, แคลิฟอร์เนีย ผสมบรั่นดีลูกแพร์กับสปิริต non-GMO",
+   "b.st-george.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.st-george.label_glossary[2].term": "กรอง: กรองเพื่อจับสิ่งเจือปนที่มองเห็น",
+   "b.st-george.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.rs-platinum.guest_script.thai": "รัสเซียน สแตนดาร์ด แพลตินัมครับ 40% ข้าวสาลี กรองซิลเวอร์เพิ่มจากรุ่นธรรมดา เนียนกว่าชัดเจนครับ",
+   "b.beluga-transatlantic.guest_script.thai": "เบลูกา ทรานส์แอตแลนติกครับ 40% ข้าวสาลีผสมมอลต์ไรย์ กลิ่นขนมปังกับมอลต์ เนื้อนุ่มครับ",
+   "b.st-george.guest_script.thai": "เซนต์จอร์จ ออล เพอร์โพสครับ 40% สปิริตธัญพืชผสมบรั่นดีลูกแพร์ กลิ่นลูกแพร์อ่อน ๆ นุ่มครับ"
   }
  }
 }
