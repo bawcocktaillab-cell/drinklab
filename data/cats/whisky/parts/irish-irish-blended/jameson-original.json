@@ -1,0 +1,563 @@
+{
+ "en": {
+  "id": "jameson-original",
+  "name": "Jameson Irish Whiskey",
+  "abv": "40%",
+  "abv_note": "40% ABV.",
+  "country": "Ireland",
+  "region": "Midleton, County Cork",
+  "base_material": "Malted and unmalted barley (pot still); corn and barley (grain)",
+  "style_family": "Blended Irish whiskey",
+  "what_makes_it_different": "The world's best-selling Irish whiskey, and the bottle that defines the category's house style: a pot still whiskey with real spice cut by a light grain whiskey, both triple distilled.",
+  "production": {
+   "method": "Pot still whiskey (malted and unmalted barley, unpeated) blended with column-distilled grain whiskey, both from Midleton, triple distilled and matured in ex-bourbon and some ex-sherry casks.",
+   "ageing": "No age statement. The pot still component is 5-6 years old; the grain component 4 years and up.",
+   "defining_step": "The pot still part is what Irish Distillers calls MMP: first-fill and refill bourbon with a slice of sherry-matured stock for fruit, blended with a corn-and-barley grain whiskey in first-fill bourbon."
+  },
+  "whiskey_spec": {
+   "type": "Blended Irish whiskey",
+   "age_statement": "No age statement",
+   "mash_bill": "Pot still: malted and unmalted barley. Grain: corn and barley.",
+   "new_charred_oak": "No; ex-bourbon and ex-sherry casks",
+   "filtration": "Not stated",
+   "colouring": "Plain caramel permitted; not stated whether used",
+   "bottling_strength": "40%"
+  },
+  "tasting": {
+   "nose": "Linseed, leather, corn-on-the-cob and popcorn with subtle lavender and spicy oak.",
+   "palate": "Mellow, creamy barley and buttery sweetcorn with light cinnamon and nutmeg spice, hints of nutty sherry, vanilla and sweet honey.",
+   "finish": "Spicy notes emerge in the slightly sweet, lightly spiced buttery popcorn finish.",
+   "overall": "Consistent and approachable at enormous volume: soft grain sweetness over a pot still spine, with more spice than the price suggests.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/1335/jameson-irish-whiskey"
+  },
+  "bartender_use": {
+   "role": "The house Irish: the highball, the Irish Coffee and the whiskey for the guest who does not want to think.",
+   "classic_drinks": [
+    "Irish Coffee",
+    "Whiskey Highball",
+    "Irish Whiskey Sour",
+    "Old Fashioned"
+   ],
+   "mixing_or_sipping": "Mixing",
+   "avoid": [
+    "Stirred drinks where the whiskey has to carry the drink alone",
+    "Guests who want smoke"
+   ],
+   "thai_bar_note": "The safest Irish bottle to stock in Thailand: recognised by name, light enough for a highball in the heat, and cheap enough to pour by the shot."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "apple",
+     "pear"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "cinnamon",
+     "nutmeg"
+    ],
+    "sweet_syrups": [
+     "honey"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "soda",
+     "ginger ale",
+     "coffee"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "lime",
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "clove"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "tonic"
+    ]
+   },
+   "avoid": [
+    "Heavy cream",
+    "Strongly smoky drinks"
+   ],
+   "note": "Tasting comes from a named source; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/1335/jameson-irish-whiskey",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, ABV, cask types, component ages, grain code G11"
+   },
+   {
+    "url": "https://www.jamesonwhiskey.com/en/our-whiskey/",
+    "publisher": "Jameson (Irish Distillers)",
+    "supports": "The range, triple distillation, 1780 founding"
+   },
+   {
+    "url": "https://www.irishdistillers.ie/our-brands/",
+    "publisher": "Irish Distillers",
+    "supports": "10.4 million cases sold in 2022; Midleton as the single distillery"
+   },
+   {
+    "url": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf",
+    "publisher": "Drinks Ireland / Irish Whiskey Association, technical file for Irish Whiskey (GI)",
+    "supports": "Blended Irish whiskey definition and the three-year minimum"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "John Jameson, at the Bow Street distillery in Dublin",
+   "year": "1780",
+   "place": "Dublin; distilled at Midleton, County Cork since 1975",
+   "why": "Jameson built the brand on a light, triple-distilled style that survived the collapse of the Dublin whiskey trade, and it is now the volume leader of the whole category.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1335/jameson-irish-whiskey",
+    "https://www.jamesonwhiskey.com/en/our-whiskey/"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Copper pot stills for the MMP pot still component; a column still for the G11 grain component",
+   "distillations": "Triple distilled",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted barley kilned in closed kilns, so unpeated, with unmalted barley for the pot still; corn and barley for the grain.",
+   "mash_bill": "Pot still: malted and unmalted barley. Grain: corn and barley.",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "component ratios",
+    "water source"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1335/jameson-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "American oak ex-bourbon, first-fill and refill; some oloroso sherry casks for the pot still component",
+   "cask_size": "Not published.",
+   "char_toast": "Bourbon barrel char; level not published",
+   "years_in_cask": "Pot still 5-6 years; grain 4 years and up; no age statement",
+   "finishing_casks": null,
+   "chill_filtration": "Not stated",
+   "bottling_strength": "40%",
+   "not_published": [
+    "fermentation",
+    "yeast",
+    "char level",
+    "component ratios"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1335/jameson-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Linseed and leather",
+   "aroma_mid": "Corn-on-the-cob, popcorn, lavender",
+   "aroma_late": "Spicy oak",
+   "texture_body": "Light to medium",
+   "sweetness": "Medium",
+   "acidity": "Low",
+   "bitterness": "Low to medium",
+   "astringency": "Low",
+   "finish_length": "Medium",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1335/jameson-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "bushmills-original",
+    "shared": "Both are entry-level blends at 40% from the island of Ireland.",
+    "different": "Jameson has more pot still in the blend and a rounder, sweeter grain note; Bushmills is lighter, more apple-led and slightly metallic.",
+    "substitute": "Yes, at a price difference too small to matter.",
+    "note": ""
+   },
+   {
+    "vs": "tullamore-dew",
+    "shared": "Both are 40% blends built for mixing.",
+    "different": "Tullamore is the lighter of the two and more cereal-led; Jameson has more body and more pot still spice.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "powers-gold-label",
+    "shared": "Both come from Midleton and share the pot still house character.",
+    "different": "Powers is pot still led and spicier; Jameson is softer and more grain-forward, which makes Powers the better stirred drink.",
+    "substitute": "No: Powers is the upgrade for cocktails.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "why": "The Irish signature, and the only hot drink where the whiskey is the point rather than the warmth.",
+    "beginner_mistake": "Cream whipped stiff so it sinks instead of floating.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The everyday Irish serve in a Thai bar, and the cheapest way to show the whiskey to a guest.",
+    "beginner_mistake": "Warm soda and wet ice, which kills the carbonation in a minute.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the spirit with only sugar and bitters in the way.",
+    "beginner_mistake": "Too much syrup, which turns it into a liqueur drink.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "fried chicken",
+    "fish and chips",
+    "mild cheddar",
+    "coffee desserts"
+   ],
+   "avoid": [
+    "blue cheese",
+    "very dark chocolate"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Single pot still",
+    "meaning": "Malt and unmalted barley, pot stills, one distillery. The Irish style no other country makes.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Blended Irish whiskey",
+    "meaning": "Two or more of the Irish types combined; in practice pot still or malt softened with grain.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Triple distilled",
+    "meaning": "A third pot still run, which gives a lighter, sweeter spirit. Traditional, not required.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Grain whiskey",
+    "meaning": "Column-still whiskey from a mash with no more than 30% malted barley.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 0,
+   "spicy": 2,
+   "floral": 2,
+   "fruity": 2,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Jameson Irish Whiskey",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "Pot still plus grain, ex-bourbon and some sherry",
+    "taste_difference": "The note above",
+    "when_to_use": "Highball, Irish Coffee, shot",
+    "thai_availability": "Widely available"
+   },
+   {
+    "name": "Jameson Crested",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "More sherry-matured pot still in the blend",
+    "taste_difference": "Not published on the pages checked; the producer positions it as richer and more sherried",
+    "when_to_use": "Neat, or a whiskey for guests who want something softer than Black Barrel",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Jameson Black Barrel",
+    "abv": "40%",
+    "age": "No age statement (average around 12 years)",
+    "production_difference": "Double-charred grain plus sherry-matured pot still",
+    "taste_difference": "Darker, more vanilla and more tannin",
+    "when_to_use": "Neat, Old Fashioned, Irish Coffee",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Jameson Caskmates IPA Edition",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "Finished in IPA-seasoned casks",
+    "taste_difference": "Hop and citrus notes on top of the standard blend",
+    "when_to_use": "Highball, beer-adjacent serves",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Jameson Caskmates Stout Edition",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "Finished in stout-seasoned casks",
+    "taste_difference": "Coffee and cocoa over the standard blend",
+    "when_to_use": "Neat, or with coffee",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Jameson 18 Years",
+    "abv": "Not stated on the sources checked",
+    "age": "18 years",
+    "production_difference": "Long-matured blend, higher pot still proportion",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "glass": "Stemmed Irish coffee glass",
+    "adjustment": "45 ml, syrup at 10 ml and cream pourable rather than whipped: the pot still spice has to reach through the coffee.",
+    "source": "practice"
+   },
+   {
+    "name": "Irish Whiskey Sour",
+    "ratio": "50 ml whiskey, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake with ice",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup; the pot still spice needs less sugar than a bourbon sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda; the pot still spice still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "5 ml syrup; the pot still spice does the work, so keep the sugar low.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whiskey, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the pot still spice can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whiskey, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the pot still spice needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "35 ml whiskey, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "35 ml whiskey to 25 ml Campari and 25 ml vermouth; keep the whiskey at 35 ml or the Campari wins.",
+    "source": "practice"
+   },
+   {
+    "name": "Tipperary",
+    "ratio": "40 ml whiskey, 20 ml sweet vermouth, 20 ml green Chartreuse, 2 dashes Angostura; stir, orange peel",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml whiskey and 20 ml Chartreuse; the pot still spice and the Chartreuse herbs pull the same way.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whiskey, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink, and the pot still spice is lost.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whiskey, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the pot still spice and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whiskey, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn until the cup frosts",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup and a full cup of crushed ice; the pot still spice gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whiskey, 10 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "10 ml honey; less honey than a bourbon toddy, because the pot still spice is sweet enough.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1780",
+    "event": "John Jameson establishes the distillery at Bow Street, Dublin.",
+    "source": "https://www.jamesonwhiskey.com/en/our-whiskey/"
+   },
+   {
+    "year": "1823-1840",
+    "event": "Irish distillery numbers grow from 40 to 86, and Dublin's six distilleries dominate the trade.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "year": "1830",
+    "event": "Aeneas Coffey patents the column still; Dublin's pot still distillers largely ignore it, which later costs them the blended market.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "year": "1919",
+    "event": "US Prohibition closes the largest export market for Irish pot still whiskey.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "year": "2011",
+    "event": "Jameson Black Barrel is launched in New York in October.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/1126/jameson-black-barrel"
+   },
+   {
+    "year": "2022",
+    "event": "10.4 million cases sold worldwide, making it the category's volume leader.",
+    "source": "https://www.irishdistillers.ie/our-brands/"
+   }
+  ],
+  "guest_script": {
+   "thai": "เจมสัน ไอริช วิสกี้ ครับ กลิ่นนุ่ม มีวานิลลาและขนมปัง รสอ่อน ดื่มง่าย ผสมโซดาหรือทําไอริชคอฟฟี่ก็ได้ครับ",
+   "phonetic": "Jameson (JEM-sun)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Jameson Irish Whiskey: soft vanilla and bread, light and easy. Soda or an Irish coffee."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1335/jameson-irish-whiskey",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "Blend or single pot still? The label will say 'single pot still' if it is one.",
+    "Strength: 40% is the standard and the most diluted.",
+    "Age statement, if any, is the youngest component."
+   ],
+   "good_vs_mediocre": [
+    "Good: barley and spice under the sweetness, and a finish that does not collapse.",
+    "Mediocre: sugary grain spirit with a malt rinse and no mid-palate."
+   ],
+   "misconceptions": [
+    "'It is a single malt.' It is a blend of pot still and grain.",
+    "'Triple distilled means premium.' It is the norm in Ireland.",
+    "'Irish whiskey is all the same.' Pot still whiskey is a different drink."
+   ],
+   "bar_value": "Earns a place as the working Irish bottle: 8-12 drinks a bottle across highballs, coffee and sours."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "style_key": "irish-irish-blended",
+  "name_th": "เจมสัน ไอริชวิสกี้",
+  "family": "irish",
+  "hay": "jameson irish whiskey เจมสัน ไอริชวิสกี้ blended irish whiskey midleton, county cork irish-irish-blended",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.jameson-original.name_th": "เจมสัน ไอริชวิสกี้",
+   "b.jameson-original.style_family": "เบลนด์ไอริช",
+   "b.jameson-original.what_makes_it_different": "ไอริชวิสกี้ที่ขายดีที่สุดในโลก และเป็นขวดที่นิยามสไตล์บ้านของหมวด พอตสติลที่มีเครื่องเทศจริงตัดด้วยเกรนวิสกี้เบา ทั้งคู่กลั่นสามครั้ง",
+   "b.jameson-original.tasting.nose": "เมล็ดแฟลกซ์ หนัง ข้าวโพดต้ม และป๊อปคอร์น มีลาเวนเดอร์บาง ๆ กับโอ๊กเผ็ด",
+   "b.jameson-original.tasting.palate": "ข้าวบาร์เลย์ครีมมี่และข้าวโพดหวานเนย อบเชยและลูกจันทน์เทศเบา ๆ เชอร์รีถั่ว วานิลลา และน้ำผึ้ง",
+   "b.jameson-original.tasting.finish": "เครื่องเทศโผล่ตอนท้าย หวานเล็กน้อยและมีป๊อปคอร์นเนยค้าง",
+   "b.jameson-original.tasting.overall": "สม่ำเสมอและเข้าถึงง่ายในปริมาณมหาศาล ความหวานเกรนนุ่มบนแกนพอตสติล เผ็ดกว่าราคาที่ตั้งไว้",
+   "b.jameson-original.bartender_use.role": "ไอริชประจำบ้าน ทั้งไฮบอลล์ ไอริชคอฟฟี่ และวิสกี้สำหรับแขกที่ไม่อยากคิดมาก",
+   "b.jameson-original.bartender_use.thai_bar_note": "เป็นขวดไอริชที่ปลอดภัยที่สุดในไทย รู้จักกันตามชื่อ เบาพอสำหรับไฮบอลล์ในอากาศร้อน และถูกพอจะรินเป็นช็อต",
+   "b.jameson-original.selection_guide.bar_value": "ควรมีเป็นขวดไอริชขวดทำงาน ประมาณ 8-12 แก้ว ครอบทั้งไฮบอลล์ กาแฟ และซาวร์",
+   "b.jameson-original.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.jameson-original.history.why": "เจมสันสร้างแบรนด์บนสไตล์เบาและกลั่นสามครั้งที่รอดจากการล่มสลายของวงการวิสกี้ดับลิน และตอนนี้เป็นเจ้าใหญ่เรื่องปริมาณของทั้งหมวด",
+   "b.jameson-original.production.method": "พอตสติลวิสกี้ (บาร์เลย์มอลต์และบาร์เลย์ไม่มอลต์ ไม่รมควัน) เบลนด์กับเกรนวิสกี้กลั่นด้วยหอ ทั้งคู่จากมิดเดิลตัน กลั่นสามครั้งและบ่มในถังเอกซ์เบอร์เบินและถังเชอร์รีบางส่วน",
+   "b.jameson-original.production.defining_step": "ส่วนพอตสติลคือสิ่งที่ไอริช ดิสทิลเลอส์เรียก MMP: เบอร์เบินรุ่นแรกและรีฟิล กับสต็อกที่บ่มเชอร์รีเล็กน้อยเพื่อผลไม้ เบลนด์กับเกรนวิสกี้ข้าวโพดและบาร์เลย์ในเบอร์เบินรุ่นแรก",
+   "b.jameson-original.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.jameson-original.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
