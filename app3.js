@@ -177,7 +177,12 @@ const DRINK_NAME_TH = {
   'Whisky Sour': 'วิสกี้ซาวร์', 'Rob Roy': 'ร็อบรอย', 'Rusty Nail': 'รัสตีเนล',
   'Godfather': 'กอดฟาเธอร์', 'Manhattan': 'แมนฮัตตัน', 'Boulevardier': 'บูเลอวาร์ดิเย',
   'Mint Julep': 'มินต์จูเลป', 'Penicillin': 'เพนิซิลลิน', 'Blood and Sand': 'บลัดแอนด์แซนด์',
-  'Hot Toddy': 'ฮอตทอดดี', 'Whisky Soda': 'วิสกี้โซดา'
+  'Hot Toddy': 'ฮอตทอดดี', 'Whisky Soda': 'วิสกี้โซดา',
+  'Moscow Mule': 'มอสโกมูล', 'Vodka Martini': 'วอดก้ามาร์ตินี', 'Vodka Soda': 'วอดก้าโซดา',
+  'Bloody Mary': 'บลัดดีแมรี', 'Cosmopolitan': 'คอสโมโพลิแทน', 'Espresso Martini': 'เอสเปรสโซมาร์ตินี',
+  'Screwdriver': 'สกรูดไรเวอร์', 'White Russian': 'ไวต์รัสเซียน', 'Black Russian': 'แบล็กรัสเซียน',
+  'Sea Breeze': 'ซีบรีซ', 'Cape Cod': 'เคปคอด', 'French Martini': 'เฟรนช์มาร์ตินี',
+  'Vesper': 'เวสเปอร์', 'Gimlet': 'กิมเล็ต', 'Mule': 'มูล', 'Vodka Tonic': 'วอดก้าโทนิก'
 };
 function drinkTH(name) { return (S.th.drinks || {})[name] || DRINK_NAME_TH[name] || ''; }
 function drinkLink(name, cls) {
