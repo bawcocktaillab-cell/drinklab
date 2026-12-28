@@ -359,7 +359,7 @@ const LEX = {
   'wray': 'เรย์', 'chalong bay': 'ฉลองเบย์', 'sangsom': 'แสงโสม', 'phraya': 'พระยา',
   'malibu': 'มาลิบู', 'captain morgan': 'กัปตัน มอร์แกน',
   'floated': 'ลอยหน้า', 'rinse': 'ล้างแก้ว', 'to taste': 'ตามชอบ', 'optional': 'ไม่บังคับ',
-  'lemon juice': 'น้ำเลมอน', 'lime juice': 'น้ำมะนาว', 'juice': 'น้ำ',
+  'lemon juice': 'น้ำเลมอน', 'lime juice': 'น้ำมะนาว', 'juice': 'น้ำ', 'gin': 'จิน',
   'lemon peel': 'ผิวมะนาว', 'lemon twist': 'ผิวมะนาว', 'orange twist': 'ผิวส้ม',
   'raspberry syrup': 'น้ำเชื่อมราสป์เบอร์รี', 'raspberry': 'ราสป์เบอร์รี', 'syrup': 'น้ำเชื่อม',
   'creme de violette': 'ครีมเดอวีโอเลต', 'crème de violette': 'ครีมเดอวีโอเลต', 'cordial': 'คอร์เดียล', 'house cordial': 'คอร์เดียลทำเอง',
