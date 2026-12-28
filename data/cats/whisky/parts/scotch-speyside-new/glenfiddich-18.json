@@ -1,0 +1,103 @@
+{
+ "en": {
+  "id": "glenfiddich-18",
+  "name": "Glenfiddich 18 Year Old",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Speyside",
+  "style_family": "Speyside single malt (aged)",
+  "style_key": "scotch-speyside",
+  "family": "scotch",
+  "what_makes_it_different": "Eighteen years in oloroso sherry and bourbon casks, married in small batches: the sherried step above the 15, and a common gift bottle in Thailand.",
+  "production": {
+   "method": "Single malt matured in oloroso and bourbon casks, small-batch married",
+   "ageing": "18 years",
+   "defining_step": "Small-batch marriage of sherry and bourbon casks"
+  },
+  "tasting": {
+   "nose": "Baked apple, oak, cinnamon and dried fruit",
+   "palate": "Rich apple, sherry, oak and warm spice",
+   "finish": "Long, dry and oaky",
+   "overall": "Rich and sherried: the Glenfiddich for a guest who wants depth, not pear drops"
+  },
+  "history": "Glenfiddich has sold an 18-year-old since the 1990s; the small-batch marriage is its signature step and it is one of the world's biggest-selling aged single malts.",
+  "bartender_use": {
+   "role": "The aged Glenfiddich for guests who want more",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Neat, in a copita.",
+   "thai_bar_note": "About 4,500 baht on Thai shelves; the step up from the 15 when a guest wants to spend."
+  },
+  "thai_availability": {
+   "note": "drinksthailand about 4,500 baht."
+  },
+  "guest_script": {
+   "thai": "เกลนฟิดดิช 18 ปี ครับ เชอร์รีและโอ๊ก แอปเปิลอบ อบเชย เข้มกว่าตัว 15 เยอะ เหมาะกับแขกที่อยากได้ของลึกครับ",
+   "phonetic": "Glenfiddich 18: glen-fid-dik sip-paet",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Glenfiddich 18: sherry and oak, baked apple and cinnamon, much deeper than the 15. For a guest who wants something with depth."
+  },
+  "selection_guide": {
+   "bar_value": "One aged Speyside above the 15, 4 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 3,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.glenfiddich.com/",
+    "publisher": "Glenfiddich",
+    "supports": "18 years, oloroso and bourbon casks"
+   },
+   {
+    "url": "https://drinksthailand.com/",
+    "publisher": "Drinks Thailand",
+    "supports": "Thai listing about 4,500 baht"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "verified",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "glenfiddich 18 single malt 40% เกลนฟิดดิช",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.glenfiddich-18.name_th": "เกลนฟิดดิช 18 ปี",
+   "b.glenfiddich-18.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มนาน)",
+   "b.glenfiddich-18.what_makes_it_different": "สิบแปดปีในถังเชอร์รีโอโลโรโซและเบอร์เบิน แล้วผสมรวมแบบสมอลแบตช์ เป็นขั้นเชอร์รีเหนือรุ่น 15 และเป็นขวดของขวัญที่พบบ่อยในไทย",
+   "b.glenfiddich-18.tasting.nose": "แอปเปิลอบ โอ๊ก อบเชย และผลไม้แห้ง",
+   "b.glenfiddich-18.tasting.palate": "แอปเปิลเข้ม เชอร์รี โอ๊ก และเครื่องเทศอุ่น",
+   "b.glenfiddich-18.tasting.finish": "ยาว แห้งและเป็นโอ๊ก",
+   "b.glenfiddich-18.tasting.overall": "เข้มและเชอร์รี เป็นเกลนฟิดดิชสำหรับแขกที่อยากได้ความลึก ไม่ใช่แพร์ลูกอม",
+   "b.glenfiddich-18.bartender_use.role": "เกลนฟิดดิชบ่มนานสำหรับแขกที่อยากได้มากกว่าเดิม",
+   "b.glenfiddich-18.bartender_use.thai_bar_note": "ราว 4,500 บาทบนชั้นไทย เป็นขั้นถัดจากรุ่น 15 เมื่อแขกอยากใช้เงิน",
+   "b.glenfiddich-18.thai_availability.note": "drinksthailand ประมาณ 4,500 บาท",
+   "b.glenfiddich-18.selection_guide.bar_value": "สเปย์ไซด์บ่มนานเหนือรุ่น 15 หนึ่งขวด 4 แก้ว",
+   "b.glenfiddich-18.production.method": "ซิงเกิลมอลต์ที่บ่มในถังโอโลโรโซและเบอร์เบิน แล้วผสมเป็นแบทช์เล็ก",
+   "b.glenfiddich-18.production.defining_step": "การผสมแบทช์เล็กจากถังเชอร์รีและถังเบอร์เบิน",
+   "b.glenfiddich-18.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.glenfiddich-18.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
