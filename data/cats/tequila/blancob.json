@@ -3243,7 +3243,10 @@
    "b.sierra-silver.bartender_use.role": "mixto ราคาต่ำ ใช้เป็น well",
    "b.centenario-plata.region": "ฆาลิสโก",
    "b.centenario-plata.agave_note": "อากาเวน้ำเงิน 100%",
-   "b.centenario-plata.bartender_use.role": "บลังโกที่อากาเวแก่ ใช้ดื่มเดี่ยว"
+   "b.centenario-plata.bartender_use.role": "บลังโกที่อากาเวแก่ ใช้ดื่มเดี่ยว",
+   "b.cuervo-especial-silver.sources[0].supports": "mixto บลังโก (ไม่บ่ม)",
+   "b.sauza-blanco.sources[0].supports": "mixto บลังโก (ไม่บ่ม)",
+   "b.sierra-silver.sources[0].supports": "mixto บลังโก (ไม่บ่ม)"
   }
  }
 }
