@@ -401,6 +401,14 @@ const LEX = {
   'together': 'พร้อมกัน', 'once': 'หนึ่งครั้ง', 'hard': 'แรง', 'well': 'ให้เข้ากัน',
   'then': 'แล้ว', 'and': 'แล้ว', 'with': 'กับ', 'into': 'ใส่', 'top': 'เติม'
 };
+/* phrase-first entries so a build instruction reads as Thai, not half-English */
+Object.assign(LEX, {
+  'lemon or orange peel in the glass': 'เลมอนหรือผิวส้มในแก้ว',
+  'orange peel': 'ผิวส้ม', 'lemon peel': 'ผิวเลมอน', 'over ice': 'บนน้ำแข็ง',
+  'in the glass': 'ในแก้ว', 'whisky': 'วิสกี้', 'whiskey': 'วิสกี้', 'lemon': 'เลมอน',
+  'orange juice': 'น้ำส้ม', 'orange': 'ส้ม', 'cherry': 'เชอร์รี่', 'mint leaves': 'ใบมินต์',
+  'hot water': 'น้ำร้อน', 'egg white': 'ไข่ขาว', 'dashes': 'แดช', 'soda': 'โซดา'
+});
 const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
 const UNITS = {
   ml: 'มล.', tsp: 'ชช.', tbsp: 'ชซ.', dash: 'แดช', dashes: 'แดช', drop: 'หยด', drops: 'หยด',
@@ -948,7 +956,7 @@ function drinkBlock(b, c, i, base) {
   const gth = S.th.glasses[c.glass];
   return `<div class="drink">
     <h4>${drinkLink(c.name, "dl")}</h4>
-    ${nm && isTH() ? `<div class="dth">${esc(nm)}</div>` : ''}
+    
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
     <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.fields[base + '.method'] || mth, c.method)}</div>
     ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(gth, c.glass)}</div>` : ''}
@@ -957,10 +965,11 @@ function drinkBlock(b, c, i, base) {
   </div>`;
 }
 
+const YEAR_TH = { Today: 'วันนี้', Prohibition: 'ยุคห้ามสุรา (สหรัฐ)' };
 function brandHistory(b) {
   const h = b.history || {};
   const tl = (b.history_timeline || []).map((e, i) => `
-    <div class="kv"><div class="k">${esc(e.year)}</div><div class="v">${fld('b.' + b.id + '.history_timeline[' + i + '].event', e.event)}</div></div>`).join('');
+    <div class="kv"><div class="k">${esc(YEAR_TH[e.year] && isTH() ? YEAR_TH[e.year] : e.year)}</div><div class="v">${fld('b.' + b.id + '.history_timeline[' + i + '].event', e.event)}</div></div>`).join('');
   return sec('history', 'HISTORY', 'brand.history', `
     ${h.founded_by ? kv('labels.foundedBy', fld('b.' + b.id + '.history.founded_by', h.founded_by)) : ''}
     ${h.year ? kv('labels.year', fld('b.' + b.id + '.history.year', h.year)) : ''}
@@ -1007,7 +1016,7 @@ function brandRecipes(b) {
   const rows = (b.must_know_recipes || []).map((c, i) => {
     const nm = S.th.drinks[c.name];
     return `<div class="drink">
-      <h4>${drinkLink(c.name, "dl")}</h4>${nm && isTH() ? `<div class="dth">${esc(nm)}</div>` : ''}
+      <h4>${drinkLink(c.name, "dl")}</h4>
       <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
       <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.fields['b.' + b.id + '.must_know_recipes[' + i + '].method'] || S.th.methods[c.method], c.method)}</div>
       ${c.why ? `<div class="line"><b>${esc(u('labels.why'))}</b>${fld('b.' + b.id + '.must_know_recipes[' + i + '].why', c.why, 'span')}</div>` : ''}
