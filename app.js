@@ -358,7 +358,48 @@ const LEX = {
   'eclipse': 'อีคลิปส์', 'reserva exclusiva': 'เรเซอร์วา เอ็กซ์คลูซีวา', 'zacapa': 'ซากาปา',
   'wray': 'เรย์', 'chalong bay': 'ฉลองเบย์', 'sangsom': 'แสงโสม', 'phraya': 'พระยา',
   'malibu': 'มาลิบู', 'captain morgan': 'กัปตัน มอร์แกน',
-  'floated': 'ลอยหน้า', 'rinse': 'ล้างแก้ว', 'to taste': 'ตามชอบ', 'optional': 'ไม่บังคับ'
+  'floated': 'ลอยหน้า', 'rinse': 'ล้างแก้ว', 'to taste': 'ตามชอบ', 'optional': 'ไม่บังคับ',
+  'lemon juice': 'น้ำเลมอน', 'lime juice': 'น้ำมะนาว', 'juice': 'น้ำ',
+  'lemon peel': 'ผิวมะนาว', 'lemon twist': 'ผิวมะนาว', 'orange twist': 'ผิวส้ม',
+  'raspberry syrup': 'น้ำเชื่อมราสป์เบอร์รี', 'raspberry': 'ราสป์เบอร์รี', 'syrup': 'น้ำเชื่อม',
+  'creme de violette': 'ครีมเดอวีโอเลต', 'crème de violette': 'ครีมเดอวีโอเลต',
+  'lillet blanc': 'ลีเย บล็อง', 'suze': 'ซูซ', 'bourbon': 'เบอร์เบิน', 'genever': 'เยเนเวอร์',
+  'absinthe': 'แอ็บซินธ์', 'sloe gin': 'สโลวจิน', 'sloe': 'สโลว์', 'tomato juice': 'น้ำมะเขือเทศ',
+  'yuzu peel': 'ผิวยูสุ', 'yuzu': 'ยูสุ', 'rosemary sprig': 'ยอดโรสแมรี', 'rosemary': 'โรสแมรี',
+  'thyme sprig': 'ยอดไทม์', 'thyme': 'ไทม์', 'lavender syrup': 'น้ำเชื่อมลาเวนเดอร์',
+  'oyster': 'หอยนางรม', 'spices': 'เครื่องเทศ', 'honey syrup': 'น้ำเชื่อมน้ำผึ้ง',
+  /* method words: ratio strings carry the build instruction after a semicolon */
+  'dry shake then shake with ice': 'เขย่าแห้งแล้วเขย่ากับน้ำแข็ง',
+  'dry shake then shake': 'เขย่าแห้งแล้วเขย่าอีกครั้ง',
+  'shake the first three': 'เขย่าสามอย่างแรก',
+  'shake the gin base': 'เขย่าส่วนจิน',
+  'shake and top': 'เขย่าแล้วเติม',
+  'strain into a chilled coupe': 'กรองใส่คูเป้แช่เย็น',
+  'strain into a glass': 'กรองใส่แก้ว',
+  'rinse the glass': 'ล้างแก้ว',
+  'garnish in the glass': 'การ์นิชในแก้ว',
+  'not the tin': 'ไม่ใช่กระป๋อง',
+  'serve together': 'เสิร์ฟพร้อมกัน',
+  'stir over ice': 'คนบนน้ำแข็ง',
+  'stir once': 'คนหนึ่งครั้ง',
+  'stir well': 'คนให้เข้ากัน',
+  'top with': 'เติม',
+  'over ice': 'บนน้ำแข็ง',
+  'with ice': 'กับน้ำแข็ง',
+  'shake hard': 'เขย่าแรง',
+  'shake well': 'เขย่าให้เข้ากัน',
+  'double strain': 'กรองสองชั้น',
+  'fine strain': 'กรองละเอียด',
+  'the first three': 'สามอย่างแรก',
+  'dry shake': 'เขย่าแห้ง',
+  'sparkling wine': 'สปาร์กลิงไวน์',
+  'sparkling': 'สปาร์กลิง',
+  'champagne': 'แชมเปญ',
+  'chilled': 'แช่เย็น',
+  'shake': 'เขย่า', 'stir': 'คน', 'strain': 'กรอง', 'build': 'ประกอบในแก้ว',
+  'muddle': 'บด', 'blend': 'ปั่น', 'garnish': 'การ์นิช', 'serve': 'เสิร์ฟ',
+  'together': 'พร้อมกัน', 'once': 'หนึ่งครั้ง', 'hard': 'แรง', 'well': 'ให้เข้ากัน',
+  'then': 'แล้ว', 'and': 'แล้ว', 'with': 'กับ', 'into': 'ใส่', 'top': 'เติม'
 };
 const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
 const UNITS = {
@@ -367,7 +408,7 @@ const UNITS = {
   peel: 'ผิว', slice: 'แว่น', cup: 'ถ้วย'
 };
 function ingTH(txt) {
-  let out = txt;
+  let out = String(txt).replace(/\b(\d+)\s*-\s*(\d+)\s*s\b/g, '$1-$2 วินาที');
   for (const k of LEX_KEYS) {
     const re = new RegExp('\\b' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'gi');
     out = out.replace(re, LEX[k]);
@@ -376,7 +417,16 @@ function ingTH(txt) {
 }
 function ratioTH(ratio) {
   if (!ratio) return '';
-  return String(ratio).split(/,\s*/).map(part => {
+  /* Ratio strings read like "45 ml gin, 15 ml lemon; shake, strain". Everything after the
+     first semicolon is the build instruction, so it is translated as a phrase instead of
+     being comma-split into fake ingredients. */
+  const raw = String(ratio);
+  const cut = raw.indexOf(';');
+  const head = cut === -1 ? raw : raw.slice(0, cut);
+  const tail = cut === -1 ? '' : raw.slice(cut + 1).trim();
+  const parts = head.split(/,\s*/).map(part => {
+    /* bare numbers like "30/30/30" are a ratio shorthand, not an ingredient */
+    if (/^\s*\d+(\.\d+)?(\/\d+(\.\d+)?)+/.test(part)) return ingTH(part.trim());
     const m = part.match(/^\s*([\d.]+)\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*(.*)$/i);
     if (!m) return ingTH(part.trim());
     const qty = m[1], unit = (m[2] || '').toLowerCase(), rest = m[3].trim();
@@ -384,6 +434,7 @@ function ratioTH(ratio) {
     const name = ingTH(rest);
     return (name + ' ' + qty + ' ' + un).trim();
   }).join(' · ');
+  return tail ? parts + '; ' + ingTH(tail) : parts;
 }
 
 /* ---------------- components ---------------- */
