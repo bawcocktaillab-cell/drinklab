@@ -577,7 +577,16 @@ function brandHref(id) { const c = catOfBrand(id); return c ? '#/cat/' + c + '/b
 function summaryById(id) { return S.en.brands.find(b => b.id === id); }
 function mergeTH(th) {
   if (!th) return;
-  Object.assign(S.th.fields, th.fields || {});
+  /* a chunk's th.fields can carry a value that is still English ("100% de agave" sitting in the
+     Thai slot). Such a value is worse than a missing one: it blocks the vocabulary fallback, so
+     drop anything without a Thai character (ids, abv, years, URLs are re-rendered from the record). */
+  const tf = th.fields || {};
+  const keep = {};
+  Object.keys(tf).forEach(k => {
+    const v = tf[k];
+    if (typeof v !== 'string' || !v.trim() || /[\u0E00-\u0E7F]/.test(v)) keep[k] = v;
+  });
+  Object.assign(S.th.fields, keep);
   Object.assign(S.th.drinks, th.drinks || {});
   Object.assign(S.th.methods, th.methods || {});
   Object.assign(S.th.glasses, th.glasses || {});
