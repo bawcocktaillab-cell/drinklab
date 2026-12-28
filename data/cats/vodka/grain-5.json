@@ -943,49 +943,49 @@
    "name_en": "Stoli Gold",
    "abv": "40%",
    "abv_note": "",
-   "country": "ลัตเวีย",
-   "region": "ริกา",
-   "base_material": "ข้าวสาลีและไรย์",
-   "distillation": "กลั่นต่อเนื่องหลายรอบ",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "Latvia",
+   "region": "Riga",
+   "base_material": "Wheat and rye",
+   "distillation": "Continuously distilled, several passes",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "รุ่นพรีเมียมของสโตลิที่กรองละเอียดกว่าและเนื้อเนียนกว่า ขวดทองนี้ผลิตในลัตเวีย ไม่ได้ผลิตในรัสเซีย",
+   "what_makes_it_different": "The premium tier of Stoli, filtered finer and smoother in the body than the standard bottle; this gold bottle is made in Latvia rather than in Russia.",
    "production": {
-    "method": "หมักธัญพืช กลั่นต่อเนื่อง กรองหลายขั้นก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่อง",
-    "ageing": "ไม่มี",
-    "defining_step": "การกรองละเอียดหลายขั้นและบรรจุในขวดทอง",
-    "detail": "วัตถุดิบ: ข้าวสาลีและไรย์ ผสมน้ำบริสุทธิ์ การกลั่น: กลั่นต่อเนื่องแล้วกรองผ่านถ่านและทราย (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองถ่านและทรายหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ลัตเวีย (ไม่ใช่รัสเซีย) ดีกรี: 40% เป็นมาตรฐาน",
+    "method": "Grain fermented, continuously distilled and filtered in several stages before bottling",
+    "still": "Continuous still",
+    "ageing": "None",
+    "defining_step": "The multi-stage fine filtration and the gold bottle",
+    "detail": "Base material: wheat and rye. Distillation: continuous, the number of passes not disclosed. Filtration: through charcoal and sand in several stages. Water: not disclosed. Distillery and location: Latvia. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ขนมปังอ่อนและวานิลลาจาง",
-    "palate": "เนียน นุ่ม ปลายหวานเบา",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ขนมปังอ่อนและวานิลลาจาง รส: เนียน นุ่ม ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่า Stoli รุ่นแดง"
+    "nose": "Light bread and a faint vanilla",
+    "palate": "Smooth and soft, with a lightly sweet finish",
+    "finish": "Medium",
+    "overall": "Nose: light bread and a faint vanilla. Palate: smooth and soft, with a lightly sweet finish. Finish: medium. Body and mouthfeel: the finer filtration rounds the body against the standard bottle. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าพรีเมียมสำหรับมาร์ตินี่",
+    "role": "A premium vodka for a martini",
     "classic_drinks": [
      "Vodka Martini",
      "Vesper"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่ควรใช้เป็น well เพราะราคาสูง",
-    "thai_bar_note": "ถ้าลูกค้าถามว่ารัสเซียหรือไม่ ให้ตอบตรง ๆ ว่าขวดนี้ผลิตในลัตเวียและไม่ได้อยู่ในเครือรัสเซีย ซึ่งเป็นคำถามที่เจอบ่อยช่วงนี้"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not one to use as a well pour, because it costs more",
+    "thai_bar_note": "If a guest asks whether this is Russian, answer plainly: this bottle is made in Latvia, and the brand's own statement is that it is not under Russian ownership. That question comes up often at the moment."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/stoli/stoli-gold-vodka/",
      "publisher": "Master of Malt",
-     "supports": "40%, ไม่ได้ผลิตในรัสเซียและไม่ได้อยู่ภายใต้การถือหุ้นรัสเซีย"
+     "supports": "40%, made outside Russia and not under Russian ownership"
     }
    ],
    "confidence": {
@@ -1003,30 +1003,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "Stoli Group",
-    "year": "ไม่ระบุ",
-    "place": "ลัตเวีย",
-    "why": "เป็นรุ่นพรีเมียมของสโตลิที่ยกระดับการกรองและบรรจุภัณฑ์ ปัจจุบันผลิตที่ลัตเวียและไม่ได้เป็นแบรนด์ภายใต้การถือหุ้นรัสเซีย",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Latvia",
+    "why": "The premium tier of Stoli, sold on finer filtration; the brand states it is made in Latvia and not under Russian ownership. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/stoli/stoli-gold-vodka/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ขนมปังอ่อน",
-    "aroma_mid": "วานิลลาจาง",
-    "aroma_late": "พริกไทยขาว",
-    "texture_body": "กลางถึงเนียน",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Light bread",
+    "aroma_mid": "Faint vanilla",
+    "aroma_late": "White pepper",
+    "texture_body": "Medium to smooth",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/stoli/stoli-gold-vodka/"
     ],
@@ -1035,80 +1035,80 @@
    "category_comparison": [
     {
      "vs": "Stolichnaya Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Same family: Stolichnaya is the standard bottle, this is the premium tier. Different filtration: several stages of charcoal and sand here, stated as finer than the standard. Different packaging: the gold bottle. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Beluga Noble Russian Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Beluga Noble uses wheat with malt spirit; this bottle uses wheat and rye. Different filtration: sand and honey cloth per some sources for Beluga against charcoal and sand here. Different distillation: the number is not stated for Beluga, several passes here. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Kauffman Soft Private Collection Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Kauffman Soft Private Collection is a soft-filtered premium vodka; the sources checked do not publish its base material, so the comparison stays at the shared ground and strength (both 40%).",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "เนื้อเนียนรองรับเวอร์มุธ",
-     "beginner_mistake": "คนนานจนเจือจาง",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vesper",
-     "ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "45 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "ประเทศผู้ผลิตบนฉลาก",
-     "meaning": "ที่อยู่ผู้ผลิตบอกประเทศจริง ซึ่งอาจไม่ตรงกับชื่อแบรนด์ที่คนจำได้",
+     "term": "Country of production on the label",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/stoli/stoli-gold-vodka/"
     },
     {
-     "term": "กรอง: กรองถ่านและทรายหลายขั้น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: charcoal and sand in several stages",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/stoli/stoli-gold-vodka/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 1,
     "sour": 0,
     "bitter": 0,
@@ -1123,58 +1123,60 @@
    "guest_script": {
     "thai": "สโตลิ โกลด์ครับ 40% ข้าวสาลีกับไรย์ กลั่นต่อเนื่อง กรองละเอียด เนื้อเนียนครับ ผลิตที่ลัตเวีย",
     "phonetic": "Stoli Gold: STO-lee GOLD",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Stoli Gold is the premium tier of Stoli, filtered in several stages through charcoal and sand for a smoother body than the standard bottle. Light bread and a faint vanilla on the nose; a soft palate with a lightly sweet finish. The gold bottle is made in Latvia, and the brand's own statement is that it is not under Russian ownership, which is the answer to give a guest who asks."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "รุ่นพรีเมียมของสโตลิ กรองละเอียดกว่า",
-    "note": "อ่านฉลาก: ระบุประเทศผู้ผลิตจริง, 40% เกณฑ์แยกของดีกับของธรรมดา: เนื้อเนียนปลายสะอาด ตรงข้ามกับปลายขม ใช้ในบาร์: มาร์ตินี่ระดับพรีเมียม"
+    "bar_value": "The premium tier of Stoli, filtered finer.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: the premium tier of Stoli, filtered finer.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/y/459/23569_source_1793889028.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/stoli/stoli-gold-vodka/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "stoli gold Stoli Gold 40% สโตลิ โกลด์",
-   "base_detail": "ข้าวสาลีและไรย์ ผสมน้ำบริสุทธิ์",
-   "distillation_detail": "กลั่นต่อเนื่องแล้วกรองผ่านถ่านและทราย (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
-   "filtration": "กรองถ่านและทรายหลายขั้น",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "ลัตเวีย (ไม่ใช่รัสเซีย)",
-   "abv_variants": "40% เป็นมาตรฐาน",
+   "hay": "stoli gold 40% latvia premium",
+   "base_detail": "Wheat and rye",
+   "distillation_detail": "Continuous distillation, number of passes not disclosed",
+   "filtration": "Through charcoal and sand in several stages",
+   "water_source": "Not disclosed",
+   "made_in": "Latvia, not Russia",
+   "abv_variants": "40% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Stolichnaya Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Stolichnaya: same family, the standard bottle against this premium tier; they differ in filtration (finer here) and in packaging, both 40%. Against Beluga Noble: both are premium vodkas sold on softness; they differ in base (wheat with malt spirit against wheat and rye) and filtration (sand and honey cloth per some sources against charcoal and sand), both 40%. Against Kauffman Soft Private Collection: both sell on softness; Kauffman's base is not published on the sources checked, so the comparison stays at the shared ground and both being 40%.",
    "all_expressions": [
     {
      "name": "Stoli Gold",
      "abv": "40%",
-     "production_difference": "กรองละเอียดกว่าและบรรจุขวดทอง",
-     "taste_difference": "เนียนกว่า",
-     "when_to_use": "มาร์ตินี่",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Finer filtration and the gold bottle",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     },
     {
      "name": "Stolichnaya Vodka",
      "abv": "40%",
-     "production_difference": "รุ่นมาตรฐาน",
-     "taste_difference": "กลิ่นธัญพืชชัดกว่า",
-     "when_to_use": "ผสม",
-     "thai_availability": "มีในแอปแล้ว"
+     "production_difference": "The standard release",
+     "taste_difference": "A clearer grain note",
+     "when_to_use": "Mixed",
+     "thai_availability": "Listed in the app already."
     }
    ],
-   "all_expressions_note": "ขวดนี้คือรุ่น Gold ของไลน์สโตลิ เทียบกับ Stolichnaya รุ่นมาตรฐานที่อยู่ในแอปแล้ว",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: Gold คือชื่อรุ่น, ประเทศผู้ผลิตคือลัตเวีย, 40%",
-   "name": "Stoli Gold"
+   "all_expressions_note": "The releases found for this line: Stoli Gold (40%) and Stolichnaya (40%). This bottle is the Gold. Differences between releases come from filtration and packaging, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Stoli Gold",
+   "i18n_source": "th"
   },
   {
    "id": "beluga-transatlantic",
@@ -1650,50 +1652,50 @@
    "name_en": "Square One Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "สหรัฐอเมริกา",
+   "country": "United States",
    "region": "Idaho",
-   "base_material": "ไรย์ 100%",
-   "distillation": "กลั่นในหม้อกลั่น",
-   "style_family": "วอดก้าธัญพืช",
+   "base_material": "100% rye",
+   "distillation": "Pot distilled in small batches",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าไรย์ 100% ที่ใช้น้ำจากเทือกเขาเทตอน ปลายแห้งและมีพริกไทยชัด เหมาะกับมาร์ตินี่แบบแห้ง",
+   "what_makes_it_different": "A 100% rye vodka diluted with water from the Teton Range, with a dry finish and clear pepper, which is why it suits a dry martini.",
    "production": {
-    "method": "หมักไรย์ กลั่นในหม้อกลั่น เจือจางด้วยน้ำจากเทือกเขาเทตอน",
-    "still": "หม้อกลั่น",
-    "ageing": "ไม่มี",
-    "defining_step": "ไรย์ 100% และน้ำจากเทือกเขาเทตอน",
-    "detail": "วัตถุดิบ: ไรย์ 100% และน้ำจากเทือกเขาเทตอน การกลั่น: กลั่นแบบ small batch ในหม้อกลั่น (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: น้ำจากเทือกเขาเทตอน (Teton Range) โรงกลั่นและที่ตั้ง: Idaho สหรัฐอเมริกา ดีกรี: 40% เป็นมาตรฐาน",
+    "method": "Rye fermented, pot distilled in small batches and diluted with Teton Range water",
+    "still": "Pot still",
+    "ageing": "None",
+    "defining_step": "The 100% rye base and the Teton Range water",
+    "detail": "Base material: 100% rye. Distillation: small batches in a pot still, the number of passes not disclosed. Filtration: before bottling, the method not disclosed. Water: from the Teton Range. Distillery and location: Idaho. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ไรย์และพริกไทย",
-    "palate": "แห้ง พริกไทย ปลายขนมปัง",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ไรย์และพริกไทย รส: แห้ง พริกไทย ปลายขนมปัง ปลาย: กลาง เนื้อและปาก: เนื้อกลาง ปลายแห้งแบบไรย์"
+    "nose": "Rye and pepper",
+    "palate": "Dry, with pepper and bread on the finish",
+    "finish": "Medium",
+    "overall": "Nose: rye and pepper. Palate: dry, with pepper and bread on the finish. Finish: medium. Body and mouthfeel: the rye keeps the body lean and the finish dry, which is what makes it work in a dry martini. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าไรย์สำหรับมาร์ตินี่และไฮบอล",
+    "role": "A rye vodka for martinis and highballs",
     "classic_drinks": [
      "Vodka Martini",
      "Vodka Soda",
      "Bloody Mary"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะกับมิกเซอร์หวาน",
-    "thai_bar_note": "เป็นวอดก้าไรย์ที่ทำมาร์ตินี่ได้คม ใช้เป็นขวดทางเลือกให้ลูกค้าที่ชอบมาร์ตินี่แห้ง"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not one for a sweet mixer",
+    "thai_bar_note": "A rye vodka that makes a sharp martini, so keep it as the alternative bottle for a guest who asks for a dry one rather than a soft one."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/square-one/square-one-vodka-70cl/",
      "publisher": "Master of Malt",
-     "supports": "40%, ไรย์ 100% น้ำจากเทือกเขาเทตอน ผลิตใน Idaho"
+     "supports": "40%, 100% rye, Teton Range water, made in Idaho"
     }
    ],
    "confidence": {
@@ -1711,30 +1713,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
+    "founded_by": "Not stated",
+    "year": "Not stated",
     "place": "Idaho",
-    "why": "เป็นวอดก้าคราฟต์อเมริกันที่เลือกใช้ไรย์ 100% และน้ำจากเทือกเขาเทตอน เพื่อให้ได้ปลายแห้งที่ต่างจากวอดก้าข้าวสาลี",
+    "why": "An American craft vodka built on 100% rye and Teton Range water for a dry finish. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/square-one/square-one-vodka-70cl/"
     ],
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ไรย์",
-    "aroma_mid": "พริกไทย",
-    "aroma_late": "ขนมปัง",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Rye",
+    "aroma_mid": "Pepper",
+    "aroma_late": "Bread",
+    "texture_body": "Medium",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/square-one/square-one-vodka-70cl/"
     ],
@@ -1743,80 +1745,80 @@
    "category_comparison": [
     {
      "vs": "Tito's Handmade Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ไรย์ 100%; การกลั่น: หม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Tito's is made from corn per the brand; this bottle is 100% rye. Different distillation: Tito's is pot distilled; this bottle is pot distilled in small batches with the number of passes not disclosed. Different water: this bottle uses Teton Range water, which Tito's does not state. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Vestal Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ไรย์และธัญพืชโปแลนด์ กับ ไรย์ 100%; การกลั่น: กลั่นแบบ small batch กับ กลั่นในหม้อกลั่น; ดีกรี: 37.6% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Vestal blends rye with Polish grain; this bottle is 100% rye. Different water: this bottle uses Teton Range water, which Vestal does not state. Different strength: 37.6% against 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Karlsson's Gold Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: มันฝรั่งใหม่ (new potatoes) กับ ไรย์ 100%; การกลั่น: กลั่นครั้งเดียวในหม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Karlsson's Gold is a Swedish potato vodka, so the base is different altogether: potato against 100% rye. That is why it reads rounder and earthier where this bottle reads dry and peppery. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "ไรย์ให้ปลายแห้งที่ตัดกับเวอร์มุธ",
-     "beginner_mistake": "แช่เย็นไม่พอจนแอลกอฮอล์นำ",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vodka Soda",
-     "ratio": "วอดก้า 45 มล. โซดา 120 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
      "method": "Build",
-     "glass": "Highball",
-     "adjustment": "45 มล.",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "ไรย์ 100%",
-     "meaning": "ธัญพืชเดียวล้วน ไม่ผสมข้าวสาลีหรือข้าวโพด ให้กลิ่นพริกไทยแห้งชัด",
+     "term": "100% rye",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/square-one/square-one-vodka-70cl/"
     },
     {
-     "term": "กรอง: กรองก่อนบรรจุ",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: before bottling",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/square-one/square-one-vodka-70cl/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 0,
     "sour": 0,
     "bitter": 0,
@@ -1831,50 +1833,52 @@
    "guest_script": {
     "thai": "สแควร์ วันครับ 40% ไรย์ 100% น้ำจากเทือกเขาเทตอน กลิ่นพริกไทยแห้ง เหมาะมาร์ตินี่ครับ",
     "phonetic": "Square One: skwair WUN",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Square One is a 100% rye vodka from Idaho, diluted with water from the Teton Range, and the rye is what you taste: rye and pepper on the nose, a dry peppery palate with bread on the finish. It is the bottle for a dry martini, and for a guest who finds wheat vodka too soft. The Teton water is the detail worth telling."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ไรย์ 100% และน้ำจากเทือกเขาเทตอน",
-    "note": "อ่านฉลาก: ระบุ 100% rye และ Idaho, 40% เกณฑ์แยกของดีกับของธรรมดา: ปลายพริกไทยแห้ง ตรงข้ามกับปลายหวาน ใช้ในบาร์: มาร์ตินี่แห้ง"
+    "bar_value": "100% rye with Teton Range water.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: 100% rye with Teton Range water.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/27700_source_1758883092.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/square-one/square-one-vodka-70cl/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "square one Square One Vodka 40% สแควร์ วัน",
-   "base_detail": "ไรย์ 100% และน้ำจากเทือกเขาเทตอน",
-   "distillation_detail": "กลั่นแบบ small batch ในหม้อกลั่น (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
-   "filtration": "กรองก่อนบรรจุ",
-   "water_source": "น้ำจากเทือกเขาเทตอน (Teton Range)",
-   "made_in": "Idaho สหรัฐอเมริกา",
-   "abv_variants": "40% เป็นมาตรฐาน",
+   "hay": "square one vodka 40% idaho rye",
+   "base_detail": "100% rye",
+   "distillation_detail": "Small batches in a pot still, number of passes not disclosed",
+   "filtration": "Before bottling, method not disclosed",
+   "water_source": "Teton Range water",
+   "made_in": "Idaho, United States",
+   "abv_variants": "40% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ไรย์ 100%; การกลั่น: หม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%. เทียบกับ Vestal Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์และธัญพืชโปแลนด์ กับ ไรย์ 100%; การกลั่น: กลั่นแบบ small batch กับ กลั่นในหม้อกลั่น; ดีกรี: 37.6% กับ 40%. เทียบกับ Karlsson's Gold Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: มันฝรั่งใหม่ (new potatoes) กับ ไรย์ 100%; การกลั่น: กลั่นครั้งเดียวในหม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Tito's Handmade Vodka: both are American craft vodkas at 40%; they differ in base (corn per the brand against 100% rye) and in water (Tito's does not state it; this bottle uses Teton Range water). Against Vestal Vodka: both sell on rye; Vestal blends rye with Polish grain where this bottle is 100% rye, and they differ in strength (37.6% against 40%). Against Karlsson's Gold: the bases are different drinks (potato against 100% rye), which is why one reads round and earthy and the other dry and peppery; both 40%.",
    "all_expressions": [
     {
      "name": "Square One Vodka",
      "abv": "40%",
-     "production_difference": "ไรย์ 100% กลั่นในหม้อกลั่น",
-     "taste_difference": "แห้ง พริกไทย",
-     "when_to_use": "มาร์ตินี่",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "100% rye, pot distilled",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ Square One Vodka 40%",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: Rye Vodka ระบุ 100% rye, 40% ALC/VOL, 700ml",
-   "name": "Square One Vodka"
+   "all_expressions_note": "The only release found for this line: Square One Vodka (40%). Differences between releases come from the rye and the water, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Square One Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "prairie",
@@ -1882,50 +1886,50 @@
    "name_en": "Prairie Organic Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "สหรัฐอเมริกา",
+   "country": "United States",
    "region": "Minnesota",
-   "base_material": "ข้าวโพดออร์แกนิก",
-   "distillation": "กลั่นต่อเนื่อง",
-   "style_family": "วอดก้าธัญพืช",
+   "base_material": "Organic corn",
+   "distillation": "Continuously distilled",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าข้าวโพดออร์แกนิกที่ให้ความหวานอ่อน ๆ ตามธรรมชาติและเนื้อเนียน ต่างจากวอดก้าข้าวสาลีที่ปลายแห้งกว่า",
+   "what_makes_it_different": "An organic corn vodka with a light sweetness of its own and a smooth body, unlike wheat vodkas that finish drier.",
    "production": {
-    "method": "หมักข้าวโพดออร์แกนิก กลั่นต่อเนื่อง กรองก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่อง",
-    "ageing": "ไม่มี",
-    "defining_step": "ข้าวโพดออร์แกนิก 100% จากไร่ท้องถิ่น",
-    "detail": "วัตถุดิบ: ข้าวโพดเหลืองออร์แกนิกจากไร่ในมินนิโซตา การกลั่น: กลั่นต่อเนื่องหลายคอลัมน์ (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองถ่าน แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: มินนิโซตา สหรัฐอเมริกา ดีกรี: 40% เป็นมาตรฐาน",
+    "method": "Organic corn fermented, continuously distilled and filtered before bottling",
+    "still": "Continuous still",
+    "ageing": "None",
+    "defining_step": "100% organic corn from local farms",
+    "detail": "Base material: organic corn. Distillation: continuous, over several columns, the number of passes not disclosed. Filtration: through charcoal. Water: not disclosed. Distillery and location: Minnesota. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ข้าวโพดหวานอ่อนและวานิลลา",
-    "palate": "เนียน หวานอ่อน ปลายขนมปัง",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายขนมปัง ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่าวอดก้าธัญพืชทั่วไป มีความหวานอ่อนจากข้าวโพด"
+    "nose": "Light sweet corn and vanilla",
+    "palate": "Smooth and lightly sweet, with bread on the finish",
+    "finish": "Medium",
+    "overall": "Nose: light sweet corn and vanilla. Palate: smooth and lightly sweet, with bread on the finish. Finish: medium. Body and mouthfeel: corn gives it a rounder, sweeter body than a wheat vodka, which is what makes it easy to mix. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าออร์แกนิกสำหรับค็อกเทลที่ต้องการความนุ่ม",
+    "role": "An organic vodka for cocktails that want softness",
     "classic_drinks": [
      "Vodka Martini",
      "Moscow Mule",
      "Cosmopolitan"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
-    "thai_bar_note": "จุดขายคือออร์แกนิกและข้าวโพด ซึ่งลูกค้าบางกลุ่มถามหา ใช้เป็นขวดทางเลือกที่เล่าเรื่องแหล่งวัตถุดิบได้"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not for a menu that wants a sharp dry finish",
+    "thai_bar_note": "The selling point is organic and corn, which some guests ask for by name, so it works as the alternative bottle with a raw-material story behind it."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/prairie/prairie-organic-vodka/",
      "publisher": "Master of Malt",
-     "supports": "40%, ข้าวโพดออร์แกนิกจากไร่ในมินนิโซตา"
+     "supports": "40%, organic corn from Minnesota farms"
     }
    ],
    "confidence": {
@@ -1943,30 +1947,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "มินนิโซตา",
-    "why": "เป็นวอดก้าที่ทำจากข้าวโพดออร์แกนิกของไร่ในมินนิโซตา เพื่อตอบตลาดวอดก้าออร์แกนิกในสหรัฐฯ",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Minnesota",
+    "why": "A vodka built on organic corn from Minnesota farms for the American organic market. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/prairie/prairie-organic-vodka/"
     ],
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าวโพดหวาน",
-    "aroma_mid": "วานิลลา",
-    "aroma_late": "ขนมปัง",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำถึงกลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Sweet corn",
+    "aroma_mid": "Vanilla",
+    "aroma_late": "Bread",
+    "texture_body": "Medium",
+    "sweetness": "Low to medium",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/prairie/prairie-organic-vodka/"
     ],
@@ -1975,80 +1979,80 @@
    "category_comparison": [
     {
      "vs": "Tito's Handmade Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Tito's is made from corn per the brand; this bottle uses organic corn from Minnesota farms. Different distillation: Tito's is pot distilled, this bottle continuously over several columns. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Purity Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Purity is a Swedish vodka filtered through ceramic; the sources checked do not publish its base material here, so the comparison stays at the shared ground and strength (both 40%). This bottle's difference is the organic corn.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "New Amsterdam Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่อง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: New Amsterdam is a grain vodka, and its sources do not state an organic claim; this bottle is 100% organic corn. Different distillation: New Amsterdam states five times; this bottle is continuously distilled. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Moscow Mule",
-     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
-     "method": "Build",
-     "glass": "Mug",
-     "why": "ความหวานอ่อนของข้าวโพดเข้ากับขิง",
-     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Cosmopolitan",
-     "ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "40 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "ออร์แกนิก (organic)",
-     "meaning": "วัตถุดิบที่ผ่านการรับรองการเพาะปลูกแบบออร์แกนิก ซึ่งมีข้อกำหนดเรื่องปุ๋ยและสารเคมี",
+     "term": "Organic",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/prairie/prairie-organic-vodka/"
     },
     {
-     "term": "กรอง: กรองถ่าน",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: through charcoal",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/prairie/prairie-organic-vodka/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 2,
     "sour": 0,
     "bitter": 0,
@@ -2063,50 +2067,52 @@
    "guest_script": {
     "thai": "แพรี่ ออร์แกนิกครับ 40% ข้าวโพดออร์แกนิกจากมินนิโซตา กลิ่นข้าวโพดหวานอ่อน เนียนครับ",
     "phonetic": "Prairie: PRAIR-ee",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Prairie Organic is a corn vodka from Minnesota, made from organic corn and filtered through charcoal. Light sweet corn and vanilla on the nose; a smooth, lightly sweet palate with bread on the finish. Corn reads rounder than wheat, so it is easy to mix and easy to drink neat, and the organic claim is what most guests ask about."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ข้าวโพดออร์แกนิก 100% จากไร่ท้องถิ่นมินนิโซตา",
-    "note": "อ่านฉลาก: ระบุ Certified Organic และ 40%, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพดจริง ตรงข้ามกับหวานจากน้ำเชื่อม ใช้ในบาร์: ขวดออร์แกนิกสำหรับลูกค้าที่ถามหา"
+    "bar_value": "100% organic corn from Minnesota farms.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: 100% organic corn from Minnesota farms.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/23198_source_1758883261.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/prairie/prairie-organic-vodka/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "prairie Prairie Organic Vodka 40% แพรี่ ออร์แกนิก",
-   "base_detail": "ข้าวโพดเหลืองออร์แกนิกจากไร่ในมินนิโซตา",
-   "distillation_detail": "กลั่นต่อเนื่องหลายคอลัมน์ (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
-   "filtration": "กรองถ่าน",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "มินนิโซตา สหรัฐอเมริกา",
-   "abv_variants": "40% เป็นมาตรฐาน",
+   "hay": "prairie organic vodka 40% minnesota corn",
+   "base_detail": "Organic corn",
+   "distillation_detail": "Continuous distillation over several columns, number of passes not disclosed",
+   "filtration": "Through charcoal",
+   "water_source": "Not disclosed",
+   "made_in": "Minnesota, United States",
+   "abv_variants": "40% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%. เทียบกับ Purity Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่อง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "rivals_note": "Against Tito's Handmade Vodka: both are American corn vodkas at 40%; they differ in the corn (organic from Minnesota farms against the brand's own supply) and in distillation (continuous over several columns against a pot still). Against Purity: both are filtered premium vodkas at 40%; Purity's base is not published on the sources checked, so the comparison stays at the shared ground. Against New Amsterdam: both are grain vodkas at 40%; they differ in the organic claim and in distillation (five times against continuous).",
    "all_expressions": [
     {
      "name": "Prairie Organic Vodka",
      "abv": "40%",
-     "production_difference": "ข้าวโพดออร์แกนิก",
-     "taste_difference": "หวานอ่อน เนียน",
-     "when_to_use": "ผสม",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Organic corn",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ Prairie Organic Vodka 40%",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: Certified Organic, Handcrafted Vodka, 40% Alc/Vol, ระบุ Gluten Free",
-   "name": "Prairie Organic Vodka"
+   "all_expressions_note": "The only release found for this line: Prairie Organic Vodka (40%). Differences between releases come from the corn and the distillation, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Prairie Organic Vodka",
+   "i18n_source": "th"
   }
  ],
  "th": {
@@ -2718,7 +2724,315 @@
    "b.st-george.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
    "b.rs-platinum.guest_script.thai": "รัสเซียน สแตนดาร์ด แพลตินัมครับ 40% ข้าวสาลี กรองซิลเวอร์เพิ่มจากรุ่นธรรมดา เนียนกว่าชัดเจนครับ",
    "b.beluga-transatlantic.guest_script.thai": "เบลูกา ทรานส์แอตแลนติกครับ 40% ข้าวสาลีผสมมอลต์ไรย์ กลิ่นขนมปังกับมอลต์ เนื้อนุ่มครับ",
-   "b.st-george.guest_script.thai": "เซนต์จอร์จ ออล เพอร์โพสครับ 40% สปิริตธัญพืชผสมบรั่นดีลูกแพร์ กลิ่นลูกแพร์อ่อน ๆ นุ่มครับ"
+   "b.st-george.guest_script.thai": "เซนต์จอร์จ ออล เพอร์โพสครับ 40% สปิริตธัญพืชผสมบรั่นดีลูกแพร์ กลิ่นลูกแพร์อ่อน ๆ นุ่มครับ",
+   "b.square-one.name_en": "Square One Vodka",
+   "b.square-one.abv": "40%",
+   "b.square-one.country": "สหรัฐอเมริกา",
+   "b.square-one.region": "Idaho",
+   "b.square-one.base_material": "ไรย์ 100%",
+   "b.square-one.distillation": "กลั่นในหม้อกลั่น",
+   "b.square-one.style_family": "วอดก้าธัญพืช",
+   "b.square-one.what_makes_it_different": "วอดก้าไรย์ 100% ที่ใช้น้ำจากเทือกเขาเทตอน ปลายแห้งและมีพริกไทยชัด เหมาะกับมาร์ตินี่แบบแห้ง",
+   "b.square-one.production.method": "หมักไรย์ กลั่นในหม้อกลั่น เจือจางด้วยน้ำจากเทือกเขาเทตอน",
+   "b.square-one.production.still": "หม้อกลั่น",
+   "b.square-one.production.ageing": "ไม่มี",
+   "b.square-one.production.defining_step": "ไรย์ 100% และน้ำจากเทือกเขาเทตอน",
+   "b.square-one.production.detail": "วัตถุดิบ: ไรย์ 100% และน้ำจากเทือกเขาเทตอน การกลั่น: กลั่นแบบ small batch ในหม้อกลั่น (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: น้ำจากเทือกเขาเทตอน (Teton Range) โรงกลั่นและที่ตั้ง: Idaho สหรัฐอเมริกา ดีกรี: 40% เป็นมาตรฐาน",
+   "b.square-one.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.square-one.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.square-one.tasting.nose": "ไรย์และพริกไทย",
+   "b.square-one.tasting.palate": "แห้ง พริกไทย ปลายขนมปัง",
+   "b.square-one.tasting.finish": "กลาง",
+   "b.square-one.tasting.overall": "กลิ่น: ไรย์และพริกไทย รส: แห้ง พริกไทย ปลายขนมปัง ปลาย: กลาง เนื้อและปาก: เนื้อกลาง ปลายแห้งแบบไรย์",
+   "b.square-one.bartender_use.role": "วอดก้าไรย์สำหรับมาร์ตินี่และไฮบอล",
+   "b.square-one.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.square-one.bartender_use.avoid": "ไม่เหมาะกับมิกเซอร์หวาน",
+   "b.square-one.bartender_use.thai_bar_note": "เป็นวอดก้าไรย์ที่ทำมาร์ตินี่ได้คม ใช้เป็นขวดทางเลือกให้ลูกค้าที่ชอบมาร์ตินี่แห้ง",
+   "b.square-one.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.square-one.history.founded_by": "ไม่ระบุ",
+   "b.square-one.history.year": "ไม่ระบุ",
+   "b.square-one.history.place": "Idaho",
+   "b.square-one.history.why": "เป็นวอดก้าคราฟต์อเมริกันที่เลือกใช้ไรย์ 100% และน้ำจากเทือกเขาเทตอน เพื่อให้ได้ปลายแห้งที่ต่างจากวอดก้าข้าวสาลี",
+   "b.square-one.tasting_deep.aroma_initial": "ไรย์",
+   "b.square-one.tasting_deep.aroma_mid": "พริกไทย",
+   "b.square-one.tasting_deep.aroma_late": "ขนมปัง",
+   "b.square-one.tasting_deep.texture_body": "กลาง",
+   "b.square-one.tasting_deep.sweetness": "ต่ำ",
+   "b.square-one.tasting_deep.acidity": "ต่ำ",
+   "b.square-one.tasting_deep.bitterness": "ต่ำ",
+   "b.square-one.tasting_deep.finish_length": "กลาง",
+   "b.square-one.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.square-one.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.square-one.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.square-one.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.square-one.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.square-one.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ไรย์ 100%; การกลั่น: หม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%",
+   "b.square-one.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.square-one.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.square-one.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.square-one.category_comparison[1].different": "วัตถุดิบต่างกัน: ไรย์และธัญพืชโปแลนด์ กับ ไรย์ 100%; การกลั่น: กลั่นแบบ small batch กับ กลั่นในหม้อกลั่น; ดีกรี: 37.6% กับ 40%",
+   "b.square-one.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.square-one.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.square-one.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.square-one.category_comparison[2].different": "วัตถุดิบต่างกัน: มันฝรั่งใหม่ (new potatoes) กับ ไรย์ 100%; การกลั่น: กลั่นครั้งเดียวในหม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%",
+   "b.square-one.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.square-one.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.square-one.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.square-one.must_know_recipes[0].method": "Stir",
+   "b.square-one.must_know_recipes[0].glass": "Coupe",
+   "b.square-one.must_know_recipes[0].why": "ไรย์ให้ปลายแห้งที่ตัดกับเวอร์มุธ",
+   "b.square-one.must_know_recipes[0].beginner_mistake": "แช่เย็นไม่พอจนแอลกอฮอล์นำ",
+   "b.square-one.cocktails[0].ratio": "วอดก้า 45 มล. โซดา 120 มล.",
+   "b.square-one.cocktails[0].method": "Build",
+   "b.square-one.cocktails[0].glass": "Highball",
+   "b.square-one.cocktails[0].adjustment": "45 มล.",
+   "b.square-one.food_pairing.works_with[0]": "คาเวียร์",
+   "b.square-one.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.square-one.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.square-one.food_pairing.avoid[0]": "ของหวาน",
+   "b.square-one.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.square-one.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.square-one.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.square-one.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.square-one.label_glossary[1].meaning": "ธัญพืชเดียวล้วน ไม่ผสมข้าวสาลีหรือข้าวโพด ให้กลิ่นพริกไทยแห้งชัด",
+   "b.square-one.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.square-one.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.square-one.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.square-one.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.square-one.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.square-one.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.square-one.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.square-one.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.square-one.selection_guide.bar_value": "ไรย์ 100% และน้ำจากเทือกเขาเทตอน",
+   "b.square-one.selection_guide.note": "อ่านฉลาก: ระบุ 100% rye และ Idaho, 40% เกณฑ์แยกของดีกับของธรรมดา: ปลายพริกไทยแห้ง ตรงข้ามกับปลายหวาน ใช้ในบาร์: มาร์ตินี่แห้ง",
+   "b.square-one.hay": "square one Square One Vodka 40% สแควร์ วัน",
+   "b.square-one.base_detail": "ไรย์ 100% และน้ำจากเทือกเขาเทตอน",
+   "b.square-one.distillation_detail": "กลั่นแบบ small batch ในหม้อกลั่น (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
+   "b.square-one.filtration": "กรองก่อนบรรจุ",
+   "b.square-one.water_source": "น้ำจากเทือกเขาเทตอน (Teton Range)",
+   "b.square-one.made_in": "Idaho สหรัฐอเมริกา",
+   "b.square-one.abv_variants": "40% เป็นมาตรฐาน",
+   "b.square-one.rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ไรย์ 100%; การกลั่น: หม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%. เทียบกับ Vestal Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์และธัญพืชโปแลนด์ กับ ไรย์ 100%; การกลั่น: กลั่นแบบ small batch กับ กลั่นในหม้อกลั่น; ดีกรี: 37.6% กับ 40%. เทียบกับ Karlsson's Gold Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: มันฝรั่งใหม่ (new potatoes) กับ ไรย์ 100%; การกลั่น: กลั่นครั้งเดียวในหม้อกลั่น กับ กลั่นในหม้อกลั่น; ดีกรี: 40% กับ 40%.",
+   "b.square-one.all_expressions[0].abv": "40%",
+   "b.square-one.all_expressions[0].production_difference": "ไรย์ 100% กลั่นในหม้อกลั่น",
+   "b.square-one.all_expressions[0].taste_difference": "แห้ง พริกไทย",
+   "b.square-one.all_expressions[0].when_to_use": "มาร์ตินี่",
+   "b.square-one.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.square-one.all_expressions_note": "รุ่นที่ตรวจพบคือ Square One Vodka 40%",
+   "b.square-one.label_glossary_note": "คำบนฉลากที่ควรรู้: Rye Vodka ระบุ 100% rye, 40% ALC/VOL, 700ml",
+   "b.prairie.name_en": "Prairie Organic Vodka",
+   "b.prairie.abv": "40%",
+   "b.prairie.country": "สหรัฐอเมริกา",
+   "b.prairie.region": "Minnesota",
+   "b.prairie.base_material": "ข้าวโพดออร์แกนิก",
+   "b.prairie.distillation": "กลั่นต่อเนื่อง",
+   "b.prairie.style_family": "วอดก้าธัญพืช",
+   "b.prairie.what_makes_it_different": "วอดก้าข้าวโพดออร์แกนิกที่ให้ความหวานอ่อน ๆ ตามธรรมชาติและเนื้อเนียน ต่างจากวอดก้าข้าวสาลีที่ปลายแห้งกว่า",
+   "b.prairie.production.method": "หมักข้าวโพดออร์แกนิก กลั่นต่อเนื่อง กรองก่อนบรรจุ",
+   "b.prairie.production.still": "หอกลั่นต่อเนื่อง",
+   "b.prairie.production.ageing": "ไม่มี",
+   "b.prairie.production.defining_step": "ข้าวโพดออร์แกนิก 100% จากไร่ท้องถิ่น",
+   "b.prairie.production.detail": "วัตถุดิบ: ข้าวโพดเหลืองออร์แกนิกจากไร่ในมินนิโซตา การกลั่น: กลั่นต่อเนื่องหลายคอลัมน์ (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองถ่าน แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: มินนิโซตา สหรัฐอเมริกา ดีกรี: 40% เป็นมาตรฐาน",
+   "b.prairie.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.prairie.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.prairie.tasting.nose": "ข้าวโพดหวานอ่อนและวานิลลา",
+   "b.prairie.tasting.palate": "เนียน หวานอ่อน ปลายขนมปัง",
+   "b.prairie.tasting.finish": "กลาง",
+   "b.prairie.tasting.overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายขนมปัง ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่าวอดก้าธัญพืชทั่วไป มีความหวานอ่อนจากข้าวโพด",
+   "b.prairie.bartender_use.role": "วอดก้าออร์แกนิกสำหรับค็อกเทลที่ต้องการความนุ่ม",
+   "b.prairie.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.prairie.bartender_use.avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
+   "b.prairie.bartender_use.thai_bar_note": "จุดขายคือออร์แกนิกและข้าวโพด ซึ่งลูกค้าบางกลุ่มถามหา ใช้เป็นขวดทางเลือกที่เล่าเรื่องแหล่งวัตถุดิบได้",
+   "b.prairie.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.prairie.history.founded_by": "ไม่ระบุ",
+   "b.prairie.history.year": "ไม่ระบุ",
+   "b.prairie.history.place": "มินนิโซตา",
+   "b.prairie.history.why": "เป็นวอดก้าที่ทำจากข้าวโพดออร์แกนิกของไร่ในมินนิโซตา เพื่อตอบตลาดวอดก้าออร์แกนิกในสหรัฐฯ",
+   "b.prairie.tasting_deep.aroma_initial": "ข้าวโพดหวาน",
+   "b.prairie.tasting_deep.aroma_mid": "วานิลลา",
+   "b.prairie.tasting_deep.aroma_late": "ขนมปัง",
+   "b.prairie.tasting_deep.texture_body": "กลาง",
+   "b.prairie.tasting_deep.sweetness": "ต่ำถึงกลาง",
+   "b.prairie.tasting_deep.acidity": "ต่ำ",
+   "b.prairie.tasting_deep.bitterness": "ต่ำ",
+   "b.prairie.tasting_deep.finish_length": "กลาง",
+   "b.prairie.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.prairie.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.prairie.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.prairie.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.prairie.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.prairie.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%",
+   "b.prairie.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.prairie.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.prairie.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.prairie.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%",
+   "b.prairie.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.prairie.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.prairie.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.prairie.category_comparison[2].different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่อง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.prairie.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.prairie.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.prairie.must_know_recipes[0].ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+   "b.prairie.must_know_recipes[0].method": "Build",
+   "b.prairie.must_know_recipes[0].glass": "Mug",
+   "b.prairie.must_know_recipes[0].why": "ความหวานอ่อนของข้าวโพดเข้ากับขิง",
+   "b.prairie.must_know_recipes[0].beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+   "b.prairie.cocktails[0].ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
+   "b.prairie.cocktails[0].method": "Shake",
+   "b.prairie.cocktails[0].glass": "Coupe",
+   "b.prairie.cocktails[0].adjustment": "40 มล.",
+   "b.prairie.food_pairing.works_with[0]": "คาเวียร์",
+   "b.prairie.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.prairie.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.prairie.food_pairing.avoid[0]": "ของหวาน",
+   "b.prairie.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.prairie.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.prairie.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.prairie.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.prairie.label_glossary[1].meaning": "วัตถุดิบที่ผ่านการรับรองการเพาะปลูกแบบออร์แกนิก ซึ่งมีข้อกำหนดเรื่องปุ๋ยและสารเคมี",
+   "b.prairie.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.prairie.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.prairie.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.prairie.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.prairie.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.prairie.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.prairie.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.prairie.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.prairie.selection_guide.bar_value": "ข้าวโพดออร์แกนิก 100% จากไร่ท้องถิ่นมินนิโซตา",
+   "b.prairie.selection_guide.note": "อ่านฉลาก: ระบุ Certified Organic และ 40%, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพดจริง ตรงข้ามกับหวานจากน้ำเชื่อม ใช้ในบาร์: ขวดออร์แกนิกสำหรับลูกค้าที่ถามหา",
+   "b.prairie.hay": "prairie Prairie Organic Vodka 40% แพรี่ ออร์แกนิก",
+   "b.prairie.base_detail": "ข้าวโพดเหลืองออร์แกนิกจากไร่ในมินนิโซตา",
+   "b.prairie.distillation_detail": "กลั่นต่อเนื่องหลายคอลัมน์ (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
+   "b.prairie.filtration": "กรองถ่าน",
+   "b.prairie.water_source": "ไม่เปิดเผย",
+   "b.prairie.made_in": "มินนิโซตา สหรัฐอเมริกา",
+   "b.prairie.abv_variants": "40% เป็นมาตรฐาน",
+   "b.prairie.rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%. เทียบกับ Purity Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและบาร์เลย์จากที่ดิน กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นและหม้อกลั่น กับ กลั่นต่อเนื่อง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพดออร์แกนิก; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่อง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "b.prairie.all_expressions[0].abv": "40%",
+   "b.prairie.all_expressions[0].production_difference": "ข้าวโพดออร์แกนิก",
+   "b.prairie.all_expressions[0].taste_difference": "หวานอ่อน เนียน",
+   "b.prairie.all_expressions[0].when_to_use": "ผสม",
+   "b.prairie.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.prairie.all_expressions_note": "รุ่นที่ตรวจพบคือ Prairie Organic Vodka 40%",
+   "b.prairie.label_glossary_note": "คำบนฉลากที่ควรรู้: Certified Organic, Handcrafted Vodka, 40% Alc/Vol, ระบุ Gluten Free",
+   "b.stoli-gold.name_en": "Stoli Gold",
+   "b.stoli-gold.abv": "40%",
+   "b.stoli-gold.country": "ลัตเวีย",
+   "b.stoli-gold.region": "ริกา",
+   "b.stoli-gold.base_material": "ข้าวสาลีและไรย์",
+   "b.stoli-gold.distillation": "กลั่นต่อเนื่องหลายรอบ",
+   "b.stoli-gold.style_family": "วอดก้าธัญพืช",
+   "b.stoli-gold.what_makes_it_different": "รุ่นพรีเมียมของสโตลิที่กรองละเอียดกว่าและเนื้อเนียนกว่า ขวดทองนี้ผลิตในลัตเวีย ไม่ได้ผลิตในรัสเซีย",
+   "b.stoli-gold.production.method": "หมักธัญพืช กลั่นต่อเนื่อง กรองหลายขั้นก่อนบรรจุ",
+   "b.stoli-gold.production.still": "หอกลั่นต่อเนื่อง",
+   "b.stoli-gold.production.ageing": "ไม่มี",
+   "b.stoli-gold.production.defining_step": "การกรองละเอียดหลายขั้นและบรรจุในขวดทอง",
+   "b.stoli-gold.production.detail": "วัตถุดิบ: ข้าวสาลีและไรย์ ผสมน้ำบริสุทธิ์ การกลั่น: กลั่นต่อเนื่องแล้วกรองผ่านถ่านและทราย (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองถ่านและทรายหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ลัตเวีย (ไม่ใช่รัสเซีย) ดีกรี: 40% เป็นมาตรฐาน",
+   "b.stoli-gold.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.stoli-gold.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.stoli-gold.tasting.nose": "ขนมปังอ่อนและวานิลลาจาง",
+   "b.stoli-gold.tasting.palate": "เนียน นุ่ม ปลายหวานเบา",
+   "b.stoli-gold.tasting.finish": "กลาง",
+   "b.stoli-gold.tasting.overall": "กลิ่น: ขนมปังอ่อนและวานิลลาจาง รส: เนียน นุ่ม ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่า Stoli รุ่นแดง",
+   "b.stoli-gold.bartender_use.role": "วอดก้าพรีเมียมสำหรับมาร์ตินี่",
+   "b.stoli-gold.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.stoli-gold.bartender_use.avoid": "ไม่ควรใช้เป็น well เพราะราคาสูง",
+   "b.stoli-gold.bartender_use.thai_bar_note": "ถ้าลูกค้าถามว่ารัสเซียหรือไม่ ให้ตอบตรง ๆ ว่าขวดนี้ผลิตในลัตเวียและไม่ได้อยู่ในเครือรัสเซีย ซึ่งเป็นคำถามที่เจอบ่อยช่วงนี้",
+   "b.stoli-gold.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.stoli-gold.history.founded_by": "Stoli Group",
+   "b.stoli-gold.history.year": "ไม่ระบุ",
+   "b.stoli-gold.history.place": "ลัตเวีย",
+   "b.stoli-gold.history.why": "เป็นรุ่นพรีเมียมของสโตลิที่ยกระดับการกรองและบรรจุภัณฑ์ ปัจจุบันผลิตที่ลัตเวียและไม่ได้เป็นแบรนด์ภายใต้การถือหุ้นรัสเซีย",
+   "b.stoli-gold.tasting_deep.aroma_initial": "ขนมปังอ่อน",
+   "b.stoli-gold.tasting_deep.aroma_mid": "วานิลลาจาง",
+   "b.stoli-gold.tasting_deep.aroma_late": "พริกไทยขาว",
+   "b.stoli-gold.tasting_deep.texture_body": "กลางถึงเนียน",
+   "b.stoli-gold.tasting_deep.sweetness": "ต่ำ",
+   "b.stoli-gold.tasting_deep.acidity": "ต่ำ",
+   "b.stoli-gold.tasting_deep.bitterness": "ต่ำ",
+   "b.stoli-gold.tasting_deep.finish_length": "กลาง",
+   "b.stoli-gold.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.stoli-gold.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.stoli-gold.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.stoli-gold.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.stoli-gold.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.stoli-gold.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.stoli-gold.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.stoli-gold.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.stoli-gold.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.stoli-gold.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
+   "b.stoli-gold.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.stoli-gold.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.stoli-gold.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.stoli-gold.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
+   "b.stoli-gold.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.stoli-gold.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.stoli-gold.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.stoli-gold.must_know_recipes[0].method": "Stir",
+   "b.stoli-gold.must_know_recipes[0].glass": "Coupe",
+   "b.stoli-gold.must_know_recipes[0].why": "เนื้อเนียนรองรับเวอร์มุธ",
+   "b.stoli-gold.must_know_recipes[0].beginner_mistake": "คนนานจนเจือจาง",
+   "b.stoli-gold.cocktails[0].ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
+   "b.stoli-gold.cocktails[0].method": "Shake",
+   "b.stoli-gold.cocktails[0].glass": "Coupe",
+   "b.stoli-gold.cocktails[0].adjustment": "45 มล.",
+   "b.stoli-gold.food_pairing.works_with[0]": "คาเวียร์",
+   "b.stoli-gold.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.stoli-gold.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.stoli-gold.food_pairing.avoid[0]": "ของหวาน",
+   "b.stoli-gold.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.stoli-gold.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.stoli-gold.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.stoli-gold.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.stoli-gold.label_glossary[1].meaning": "ที่อยู่ผู้ผลิตบอกประเทศจริง ซึ่งอาจไม่ตรงกับชื่อแบรนด์ที่คนจำได้",
+   "b.stoli-gold.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.stoli-gold.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.stoli-gold.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.stoli-gold.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.stoli-gold.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.stoli-gold.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.stoli-gold.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.stoli-gold.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.stoli-gold.selection_guide.bar_value": "รุ่นพรีเมียมของสโตลิ กรองละเอียดกว่า",
+   "b.stoli-gold.selection_guide.note": "อ่านฉลาก: ระบุประเทศผู้ผลิตจริง, 40% เกณฑ์แยกของดีกับของธรรมดา: เนื้อเนียนปลายสะอาด ตรงข้ามกับปลายขม ใช้ในบาร์: มาร์ตินี่ระดับพรีเมียม",
+   "b.stoli-gold.hay": "stoli gold Stoli Gold 40% สโตลิ โกลด์",
+   "b.stoli-gold.base_detail": "ข้าวสาลีและไรย์ ผสมน้ำบริสุทธิ์",
+   "b.stoli-gold.distillation_detail": "กลั่นต่อเนื่องแล้วกรองผ่านถ่านและทราย (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
+   "b.stoli-gold.filtration": "กรองถ่านและทรายหลายขั้น",
+   "b.stoli-gold.water_source": "ไม่เปิดเผย",
+   "b.stoli-gold.made_in": "ลัตเวีย (ไม่ใช่รัสเซีย)",
+   "b.stoli-gold.abv_variants": "40% เป็นมาตรฐาน",
+   "b.stoli-gold.rivals_note": "เทียบกับ Stolichnaya Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลีและไรย์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีและไรย์; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%.",
+   "b.stoli-gold.all_expressions[0].abv": "40%",
+   "b.stoli-gold.all_expressions[0].production_difference": "กรองละเอียดกว่าและบรรจุขวดทอง",
+   "b.stoli-gold.all_expressions[0].taste_difference": "เนียนกว่า",
+   "b.stoli-gold.all_expressions[0].when_to_use": "มาร์ตินี่",
+   "b.stoli-gold.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.stoli-gold.all_expressions[1].abv": "40%",
+   "b.stoli-gold.all_expressions[1].production_difference": "รุ่นมาตรฐาน",
+   "b.stoli-gold.all_expressions[1].taste_difference": "กลิ่นธัญพืชชัดกว่า",
+   "b.stoli-gold.all_expressions[1].when_to_use": "ผสม",
+   "b.stoli-gold.all_expressions[1].thai_availability": "มีในแอปแล้ว",
+   "b.stoli-gold.all_expressions_note": "ขวดนี้คือรุ่น Gold ของไลน์สโตลิ เทียบกับ Stolichnaya รุ่นมาตรฐานที่อยู่ในแอปแล้ว",
+   "b.stoli-gold.label_glossary_note": "คำบนฉลากที่ควรรู้: Gold คือชื่อรุ่น, ประเทศผู้ผลิตคือลัตเวีย, 40%",
+   "b.stoli-gold.sources[0].supports": "40%, ไม่ได้ผลิตในรัสเซียและไม่ได้อยู่ภายใต้การถือหุ้นรัสเซีย",
+   "b.stoli-gold.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.stoli-gold.label_glossary[1].term": "ประเทศผู้ผลิตบนฉลาก",
+   "b.stoli-gold.label_glossary[2].term": "กรอง: กรองถ่านและทรายหลายขั้น",
+   "b.stoli-gold.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.square-one.sources[0].supports": "40%, ไรย์ 100% น้ำจากเทือกเขาเทตอน ผลิตใน Idaho",
+   "b.square-one.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.square-one.label_glossary[1].term": "ไรย์ 100%",
+   "b.square-one.label_glossary[2].term": "กรอง: กรองก่อนบรรจุ",
+   "b.square-one.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.prairie.sources[0].supports": "40%, ข้าวโพดออร์แกนิกจากไร่ในมินนิโซตา",
+   "b.prairie.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.prairie.label_glossary[1].term": "ออร์แกนิก (organic)",
+   "b.prairie.label_glossary[2].term": "กรอง: กรองถ่าน",
+   "b.prairie.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.stoli-gold.guest_script.thai": "สโตลิ โกลด์ครับ 40% ข้าวสาลีกับไรย์ กลั่นต่อเนื่อง กรองละเอียด เนื้อเนียนครับ ผลิตที่ลัตเวีย",
+   "b.square-one.guest_script.thai": "สแควร์ วันครับ 40% ไรย์ 100% น้ำจากเทือกเขาเทตอน กลิ่นพริกไทยแห้ง เหมาะมาร์ตินี่ครับ",
+   "b.prairie.guest_script.thai": "แพรี่ ออร์แกนิกครับ 40% ข้าวโพดออร์แกนิกจากมินนิโซตา กลิ่นข้าวโพดหวานอ่อน เนียนครับ"
   }
  }
 }
