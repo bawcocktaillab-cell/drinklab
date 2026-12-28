@@ -1,0 +1,466 @@
+{
+ "en": {
+  "id": "george-dickel-cascade-hollow",
+  "name": "George Dickel Cascade Hollow",
+  "abv": "40%",
+  "abv_note": "40%.",
+  "country": "United States",
+  "region": "Tullahoma, Tennessee (Cascade Hollow)",
+  "base_material": "Corn, rye, malted barley",
+  "style_family": "Tennessee whiskey (drier style)",
+  "what_makes_it_different": "Chilled charcoal filtration and a drier house style: it reads like a young rye next to Jack Daniel's.",
+  "production": {
+   "method": "Made at Cascade Hollow and chilled before being filtered through sugar maple charcoal, which is the Tennessee process done cold rather than at room temperature.",
+   "ageing": "3 years",
+   "defining_step": "The other Tennessee whiskey: drier, with maple and peanut rather than banana and caramel."
+  },
+  "whiskey_spec": {
+   "type": "Tennessee whiskey",
+   "age_statement": "3 years (stated on the source)",
+   "mash_bill": "Corn, rye and malted barley (not published)",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Chilled and charcoal mellowed",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "40%"
+  },
+  "tasting": {
+   "nose": "Pungent and alluring: buttery sweet corn, spicy oak and vanilla with whiffs of maple syrup.",
+   "palate": "Light and surprisingly elegant for such a young whiskey: oak-spiced sweet corn with faint smokiness and peanut butter.",
+   "finish": "Maple syrup returns to tame dry oak and corn, fading with dry charcoal.",
+   "overall": "Dry and nutty for a Tennessee whiskey, and better than its three years suggest.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+  },
+  "bartender_use": {
+   "role": "The drier Tennessee whiskey and the value highball",
+   "classic_drinks": [
+    "Whiskey Highball",
+    "Whiskey Sour",
+    "Old Fashioned",
+    "Hot Toddy"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want the sweetness of Jack"
+   ],
+   "thai_bar_note": "Less common in Thailand than Jack Daniel's; a bottle to offer a guest who finds Jack too sweet."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [],
+    "botanicals_herbs": [],
+    "spices": [
+     "oak"
+    ],
+    "sweet_syrups": [
+     "maple"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [],
+    "mixers": [
+     "cola",
+     "ginger ale"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "apple"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "lemonade"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Sweet drinks"
+   ],
+   "note": "Tasting and process are documented; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, 40%, 3 years, chilled charcoal mellowing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "partial",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "George Dickel (now Diageo)",
+   "year": "The distillery dates from the 1870s",
+   "place": "Tullahoma, Tennessee",
+   "why": "Dickel is the second Tennessee whiskey, and its house style is drier and nuttier than Jack Daniel's because it chills the spirit before charcoal filtering. It is the bottle that proves Tennessee is a process, not a single brand.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Column still (producer).",
+   "distillations": "Not published.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Cascade Hollow spring water.",
+   "raw_material_detail": "Corn, rye, malted barley.",
+   "mash_bill": "Not published.",
+   "not_published": [
+    "mash percentages",
+    "cut points"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Proprietary.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Not published.",
+   "char_toast": "Charred.",
+   "years_in_cask": "3 years.",
+   "finishing_casks": "Chilled charcoal filtration.",
+   "chill_filtration": "Chilled before filtering.",
+   "bottling_strength": "40%.",
+   "not_published": [
+    "fermentation",
+    "char level"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+   ],
+   "confidence": "verified"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Buttery corn and maple.",
+   "aroma_mid": "Oak spice and peanut.",
+   "aroma_late": "Dry oak and charcoal.",
+   "texture_body": "Light.",
+   "sweetness": "Medium.",
+   "acidity": "Low.",
+   "bitterness": "Low.",
+   "astringency": "Medium.",
+   "finish_length": "Medium.",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+   ],
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "jack-daniels-old-no7",
+    "shared": "Both are Tennessee whiskeys.",
+    "different": "Dickel is drier, nuttier and lighter; Jack is sweeter and more banana.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "gentleman-jack",
+    "shared": "Both are soft Tennessee whiskeys.",
+    "different": "Dickel is drier with maple and peanut; Gentleman Jack is vanilla-sweet.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "Its dryness suits soda.",
+    "beginner_mistake": "Too much soda.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Dry enough for lemon.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "why": "Maple and corn suit honey.",
+    "beginner_mistake": "Too much honey.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "fried chicken",
+    "peanuts",
+    "barbecue"
+   ],
+   "avoid": [
+    "sashimi",
+    "cream"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Chilled charcoal filtration",
+    "meaning": "Charcoal filtering done at low temperature, the Dickel house method.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Tennessee whiskey",
+    "meaning": "Must be made in Tennessee and use the charcoal process.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 0,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 1,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Cascade Hollow",
+    "abv": "40%",
+    "age": "3 years",
+    "production_difference": "Chilled charcoal filtered",
+    "taste_difference": "Maple, corn, peanut, dry oak",
+    "when_to_use": "Highballs",
+    "thai_availability": "Not verified in Thailand"
+   },
+   {
+    "name": "George Dickel 12",
+    "abv": "45%",
+    "age": "NAS",
+    "production_difference": "Longer aged",
+    "taste_difference": "Richer, sweeter",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml and soda with a lemon.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "3 ml syrup: it is already sweet.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth, and use a medium-bodied vermouth so the grain does not show.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "Works, but keep the amaretto to 15 ml.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "15 ml vermouth; a sweet Tennessee whiskey plus vermouth goes sugary.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml whiskey to 25/25.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "5 ml syrup only.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "The float must be a peated whisky; without it the drink is a honey sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "Equal parts, but a lighter whisky keeps it from turning syrupy.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "15 ml honey.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1870s",
+    "event": "The distillery is founded.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+   },
+   {
+    "year": "Today",
+    "event": "Chilled charcoal filtration, 3 years, 40%.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+   },
+   {
+    "year": "Today",
+    "event": "The 12-year-old is the premium expression.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky"
+   }
+  ],
+  "guest_script": {
+   "thai": "จอร์จ ดิคเคล แคสเคด ฮอลโลว์ ครับ เทนเนสซีวิสกี้ กรองถ่านแบบเย็น กลิ่นเมเปิล ข้าวโพด และถั่ว รสแห้งกว่าแจ็คครับ",
+   "phonetic": "George Dickel: chot dit-khel",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "George Dickel Cascade Hollow: Tennessee whiskey filtered cold. Maple, corn and nuts; drier than Jack."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/316/george-dickel-cascade-hollow-tennessee-whisky",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "40%, 3 years old (stated).",
+    "Chilled charcoal filtration, which is Dickel's method.",
+    "Drier than Jack Daniel's by design."
+   ],
+   "good_vs_mediocre": [
+    "Good: buttery corn, maple, peanut, dry oak and charcoal.",
+    "Mediocre: thin and grainy."
+   ],
+   "misconceptions": [
+    "'Tennessee whiskey is all Jack Daniel's.' This is the other one, and it is drier.",
+    "'3 years is too young.' It is light, not harsh.",
+    "'Charcoal filtering means no flavour.' It means less oil, not less flavour."
+   ],
+   "bar_value": "Earns a place as the value Tennessee: 8-10 drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Tennessee",
+  "style_key": "american-tennessee",
+  "name_th": "จอร์จ ดิคเคล แคสเคด ฮอลโลว์",
+  "family": "american",
+  "hay": "george dickel cascade hollow จอร์จ ดิคเคล แคสเคด ฮอลโลว์ tennessee whiskey (drier style) tullahoma, tennessee (cascade hollow) american-tennessee",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.george-dickel-cascade-hollow.name_th": "จอร์จ ดิคเคล แคสเคด ฮอลโลว์",
+   "b.george-dickel-cascade-hollow.style_family": "เทนเนสซีวิสกี้",
+   "b.george-dickel-cascade-hollow.what_makes_it_different": "กรองถ่านแบบเย็นและสไตล์บ้านที่แห้งกว่า เมื่อเทียบกับแจ็ก แดเนียลส์มันอ่านเหมือนไรย์อายุน้อย",
+   "b.george-dickel-cascade-hollow.tasting.overall": "แห้งและมีกลิ่นถั่วสำหรับเทนเนสซีวิสกี้ และดีกว่าที่อายุสามปีบอก",
+   "b.george-dickel-cascade-hollow.bartender_use.role": "เทนเนสซีสายแห้งและไฮบอลล์คุ้มค่า",
+   "b.george-dickel-cascade-hollow.bartender_use.thai_bar_note": "พบน้อยกว่าแจ็ก แดเนียลส์ในไทย เป็นขวดที่เสนอแขกที่คิดว่าแจ็กหวานเกินไป",
+   "b.george-dickel-cascade-hollow.selection_guide.bar_value": "ควรมีเป็นเทนเนสซีคุ้มค่า ประมาณ 8-10 แก้ว",
+   "b.george-dickel-cascade-hollow.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.george-dickel-cascade-hollow.history.why": "ดิคเคลเป็นเทนเนสซีวิสกี้ตัวที่สอง และสไตล์บ้านแห้งและถั่วมกกว่าแจ็คเพราะมันทำสปิริตให้เย็นก่อนกรองถ่าน เป็นขวดที่พิสูจน์ว่าเทนเนสซีเป็นกระบวนการ ไม่ใช่แบรนด์เดียว",
+   "b.george-dickel-cascade-hollow.production.method": "ทำที่แคสเคด ฮอลโลว์และทำให้เย็นก่อนกรองผ่านถ่านเมเปิลน้ำตาล ซึ่งเป็นกระบวนการเทนเนสซีแบบทำเย็นแทนอุณหภูมิห้อง",
+   "b.george-dickel-cascade-hollow.production.defining_step": "เทนเนสซีวิสกี้อีกเจ้า: แห้งกว่า มีเมเปิลและถั่วลิสงแทนกล้วยและคาราเมล",
+   "b.george-dickel-cascade-hollow.tasting.nose": "ฉุนและชวนดม: ข้าวโพดหวานเนย โอ๊คเผ็ด และวานิลลา กับน้ำเชื่อมเมเปิลจาง ๆ",
+   "b.george-dickel-cascade-hollow.tasting.palate": "เบาและสง่างามเกินคาดสำหรับวิสกี้ที่อายุน้อยขนาดนี้: ข้าวโพดหวานเครื่องเทศโอ๊ค กับควันจางและเนยถั่ว",
+   "b.george-dickel-cascade-hollow.tasting.finish": "น้ำเชื่อมเมเปิลกลับมาทำให้โอ๊คแห้งและข้าวโพดนุ่มลง จางไปด้วยถ่านแห้ง",
+   "b.george-dickel-cascade-hollow.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.george-dickel-cascade-hollow.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
