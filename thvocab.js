@@ -267,7 +267,24 @@ function thOf(en) {
   return '';
 }
 
+
+/* tequila style families and category labels (v231) */
+const TH_STYLE_X = {
+  'Añejo (14 months)': 'อาเญโฆ (14 เดือน)', 'Añejo (24 to 25 months)': 'อาเญโฆ (24-25 เดือน)',
+  'Añejo (at least 12 months)': 'อาเญโฆ (อย่างน้อย 12 เดือน)', 'Blanco (mixto)': 'บลังโก (มิกซ์โต)',
+  'Blanco (unaged)': 'บลังโก (ไม่บ่ม)', 'Cristalino (anejo filtered clear)': 'คริสตาลิโน (อาเญโฆกรองใส)',
+  'Cristalino (blanco blended with reposado and anejo, filtered clear)': 'คริสตาลิโน (บลังโกเบลนด์เรโปซาโดและอาเญโฆ กรองใส)',
+  'Blanco': 'บลังโก', 'Reposado': 'เรโปซาโด', 'Añejo': 'อาเญโฆ', 'Anejo': 'อาเญโฆ',
+  'Extra Añejo': 'เอ็กซ์ตราอาเญโฆ', 'Cristalino': 'คริสตาลิโน', 'Joven': 'โฮเบน'
+};
+if (typeof TH_STYLE === 'object') Object.assign(TH_STYLE, TH_STYLE_X);
+if (typeof TH_CATNAME === 'object') Object.assign(TH_CATNAME, TH_STYLE_X);
+
 const SPEC_TH = {
+"100% de agave": "อากาเว 100%",
+"100% blue weber agave": "อากาเวบลูเวเบอร์ 100%",
+"100% agave": "อากาเว 100%",
+"Mixto (at least 51% agave)": "มิกซ์โต (อากาเวอย่างน้อย 51%)",
 "100% malted barley": "บาร์เลย์มอลต์ 100%",
 "100% malted barley (two distilleries)": "บาร์เลย์มอลต์ 100% (สองโรงกลั่น)",
 "100% malted barley, peated": "บาร์เลย์มอลต์ 100% รมควันพีต",
