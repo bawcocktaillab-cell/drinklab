@@ -281,6 +281,12 @@ if (typeof TH_STYLE === 'object') Object.assign(TH_STYLE, TH_STYLE_X);
 if (typeof TH_CATNAME === 'object') Object.assign(TH_CATNAME, TH_STYLE_X);
 
 const SPEC_TH = {
+"100% de agave or mixto": "อากาเว 100% หรือมิกซ์โต",
+"The NOM number and the town on the bottle": "เลข NOM และเมืองบนขวด",
+"The age class: blanco, reposado, anejo or extra anejo": "ระดับการบ่ม: บลังโก เรโปซาโด อาเญโฆ หรือเอ็กซ์ตราอาเญโฆ",
+"A clear agave note and a clean finish": "กลิ่นอากาเวชัดและจบสะอาด",
+"The opposite: a sweet, flat spirit that hides its agave": "ตรงกันข้าม: สุรารสหวานแบนที่กลบกลิ่นอากาเว",
+"diffuser": "เครื่องดิฟฟิวเซอร์",
 "100% de agave": "อากาเว 100%",
 "100% blue weber agave": "อากาเวบลูเวเบอร์ 100%",
 "100% agave": "อากาเว 100%",
