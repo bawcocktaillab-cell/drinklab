@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "jack-daniels-tennessee-honey",
+  "name": "Jack Daniel's Tennessee Honey",
+  "abv": "35%",
+  "country": "United States",
+  "region": "Tennessee",
+  "style_family": "Flavoured whiskey (liqueur)",
+  "style_key": "american-flavored",
+  "family": "american",
+  "what_makes_it_different": "Jack Daniel's Old No. 7 with honey liqueur blended in, bottled at 35%. It is a liqueur, not a whiskey: the honey and sugar take it below the strength of the whiskey it is built on.",
+  "production": {
+   "method": "Tennessee whiskey blended with honey liqueur",
+   "ageing": "Based on Old No. 7, no age statement",
+   "defining_step": "Honey liqueur blended into the whiskey"
+  },
+  "tasting": {
+   "nose": "Honey, vanilla and a soft char",
+   "palate": "Sweet honey, caramel, vanilla and a light whiskey warmth",
+   "finish": "Short and sweet",
+   "overall": "Honey first, whiskey second: easy drinking, and not a substitute for a whiskey in a stirred drink"
+  },
+  "history": "Released in 2011, the first flavoured extension of Jack Daniel's, and it became one of the biggest-selling bottles in the category in Thailand.",
+  "bartender_use": {
+   "role": "The sweet entry bottle",
+   "classic_drinks": [
+    "Honey Highball",
+    "Whiskey Cola"
+   ],
+   "mixing_or_sipping": "Over ice or with soda; do not treat it as a whiskey in a cocktail.",
+   "thai_bar_note": "About 1,250-1,550 baht on Thai shelves and popular with guests who do not drink spirits neat."
+  },
+  "thai_availability": {
+   "note": "thebottlesbkk about 1,249 baht, time2drink about 1,549 baht."
+  },
+  "guest_script": {
+   "thai": "แจ็ค เดเนียลส์ ฮันนี่ ครับ 35% เป็นเหล้าผสมน้ำผึ้ง ไม่ใช่วิสกี้แท้ หวาน ๆ ดื่มกับน้ำแข็งหรือโซดาครับ",
+   "phonetic": "Jack Daniel's Honey: jak den-niel han-nii",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Jack Daniel's Tennessee Honey: 35%, honey liqueur blended in. Sweet, over ice or with soda."
+  },
+  "selection_guide": {
+   "bar_value": "One sweet bottle for guests who want honey, about 6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 5,
+   "sour": 0,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 0,
+   "floral": 0,
+   "fruity": 1,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.jackdaniels.com/",
+    "publisher": "Jack Daniel's",
+    "supports": "35% ABV, honey liqueur"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "verified",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "jack daniels tennessee honey 35% ฮันนี่",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.jack-daniels-tennessee-honey.name_th": "แจ็ค เดเนียลส์ เทนเนสซี ฮันนี่",
+   "b.jack-daniels-tennessee-honey.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jack-daniels-tennessee-honey.what_makes_it_different": "แจ็ค เดเนียลส์ โอลด์นัมเบอร์เซเวน ผสมเหล้าน้ำผึ้ง บรรจุที่ 35% เป็นเหล้าผสมไม่ใช่วิสกี้ เพราะน้ำผึ้งและน้ำตาลดึงดีกรีลงต่ำกว่าวิสกี้ต้นทาง",
+   "b.jack-daniels-tennessee-honey.tasting.nose": "น้ำผึ้ง วานิลลา และถังเผาอ่อน ๆ",
+   "b.jack-daniels-tennessee-honey.tasting.palate": "น้ำผึ้งหวาน คาราเมล วานิลลา และความอุ่นวิสกี้เบา ๆ",
+   "b.jack-daniels-tennessee-honey.tasting.finish": "สั้นและหวาน",
+   "b.jack-daniels-tennessee-honey.tasting.overall": "น้ำผึ้งมาก่อนวิสกี้ และใช้แทนวิสกี้ในดริงก์กวนไม่ได้",
+   "b.jack-daniels-tennessee-honey.bartender_use.role": "ขวดหวานตัวเริ่มต้น",
+   "b.jack-daniels-tennessee-honey.bartender_use.thai_bar_note": "ราว 1,250-1,550 บาทบนชั้นไทย นิยมในหมู่แขกที่ไม่ดื่มเหล้าเพียว",
+   "b.jack-daniels-tennessee-honey.thai_availability.note": "thebottlesbkk ประมาณ 1,249 บาท time2drink ประมาณ 1,549 บาท",
+   "b.jack-daniels-tennessee-honey.selection_guide.bar_value": "ขวดหวานสำหรับแขกที่อยากได้น้ำผึ้ง ประมาณ 6 แก้ว",
+   "b.jack-daniels-tennessee-honey.production.method": "เทนเนสซีวิสกี้เบลนด์กับเหล้าหวานน้ำผึ้ง",
+   "b.jack-daniels-tennessee-honey.production.defining_step": "เอาเหล้าหวานน้ำผึ้งเบลนด์เข้าไปในวิสกี้",
+   "b.jack-daniels-tennessee-honey.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.jack-daniels-tennessee-honey.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
