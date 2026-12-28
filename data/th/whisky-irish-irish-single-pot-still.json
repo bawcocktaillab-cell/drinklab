@@ -1,5 +1,8 @@
 {
  "fields": {
-  "b.yellow-spot.abv_note": "46% ABV ไม่กรองเย็น"
+  "b.yellow-spot.abv_note": "46% ABV ไม่กรองเย็น",
+  "b.redbreast-12.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.green-spot.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.yellow-spot.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ"
  }
 }
