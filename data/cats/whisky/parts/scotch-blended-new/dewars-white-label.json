@@ -1,0 +1,100 @@
+{
+ "en": {
+  "id": "dewars-white-label",
+  "name": "Dewar's White Label",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (standard)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "Created in 1899 by A.J. Cameron, and still built the same way: up to 40 malt and grain whiskies, with Aberfeldy malt at the centre. Lighter and more honeyed than the Walker blends, with almost no smoke.",
+  "production": {
+   "method": "Blended from up to 40 malt and grain whiskies",
+   "ageing": "No age statement",
+   "defining_step": "Aberfeldy malt as the heart of the blend"
+  },
+  "tasting": {
+   "nose": "Malty with honey, pear and citrus, a little heather",
+   "palate": "Soft honey, vanilla, apple and a light spice",
+   "finish": "Short and clean with a gentle smoky edge",
+   "overall": "Light, honeyed and easy: the whisky for a whisky-and-soda, not for studying"
+  },
+  "history": "John Dewar's son Tommy turned the family blend into a brand, and A.J. Cameron's 1899 recipe is the one still used. It became one of the biggest blended Scotches in the world largely on the back of the highball and soda trade.",
+  "bartender_use": {
+   "role": "The light blend for highballs and whisky-and-soda",
+   "classic_drinks": [
+    "Whisky Highball",
+    "Rusty Nail"
+   ],
+   "mixing_or_sipping": "Mix it. It is built to be diluted.",
+   "thai_bar_note": "Sells on price and recognisable label; a safe pour for a guest who finds Walker too smoky."
+  },
+  "thai_availability": {
+   "note": "Listed by Thai shops including whiskystorethai at about 750 baht for a litre."
+  },
+  "guest_script": {
+   "thai": "ดีวอรีส์ ไวต์ เลเบล ครับ เบลนด์สก็อตอ่อน ๆ น้ำผึ้งกับแพร์ ควันแทบไม่มี ใส่โซดากินง่ายมากครับ",
+   "phonetic": "Dewar's White Label: diu-or wai la-bel",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Dewar's White Label: a soft blend with honey and pear, almost no smoke at all. Very easy with soda."
+  },
+  "selection_guide": {
+   "bar_value": "Should be the cheap light blend on the shelf, about 6-8 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/",
+    "publisher": "Difford's Guide",
+    "supports": "40%, created 1899 by A.J. Cameron, no age statement"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "dewars white label blended scotch 40% ดีวอรีส์",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.dewars-white-label.name_th": "ดีวอรีส์ ไวต์ เลเบล",
+   "b.dewars-white-label.style_family": "เบลนด์สก็อตช์ (มาตรฐาน)",
+   "b.dewars-white-label.what_makes_it_different": "สูตรปี 1899 ของเอ.เจ. แคเมรอน ที่ยังใช้อยู่ถึงวันนี้ มอลต์และเกรนถึง 40 ตัว โดยมีมอลต์อเบอร์เฟลดีเป็นแกน เบากว่าและน้ำผึ้งมากกว่าเบลนด์ของวอล์กเกอร์ และแทบไม่มีควัน",
+   "b.dewars-white-label.tasting.nose": "มอลต์กับน้ำผึ้ง แพร์ และซิตรัส มีกลิ่นฮีเทอร์นิด ๆ",
+   "b.dewars-white-label.tasting.palate": "น้ำผึ้งนุ่ม วานิลลา แอปเปิล และเครื่องเทศอ่อน",
+   "b.dewars-white-label.tasting.finish": "สั้นและสะอาด มีขอบควันบาง ๆ",
+   "b.dewars-white-label.tasting.overall": "เบา หวานน้ำผึ้ง และดื่มง่าย เป็นวิสกี้สำหรับผสมโซดา ไม่ใช่สำหรับนั่งวิเคราะห์",
+   "b.dewars-white-label.bartender_use.role": "เบลนด์เบาสำหรับไฮบอลล์และวิสกี้โซดา",
+   "b.dewars-white-label.bartender_use.thai_bar_note": "ขายด้วยราคาและฉลากที่คนรู้จัก เป็นตัวที่ปลอดภัยสำหรับแขกที่คิดว่าวอล์กเกอร์ควันแรงเกินไป",
+   "b.dewars-white-label.thai_availability.note": "มีขายในร้านไทย เช่น whiskystorethai ประมาณ 750 บาทต่อลิตร",
+   "b.dewars-white-label.selection_guide.bar_value": "ควรมีเป็นเบลนด์เบาราคาประหยัด ประมาณ 6-8 แก้ว",
+   "b.dewars-white-label.production.method": "เบลนด์จากวิสกี้มอลต์และเกรนรวมกันได้ถึง 40 ตัว",
+   "b.dewars-white-label.production.defining_step": "ใช้มอลต์อเบอร์เฟลดีเป็นหัวใจของเบลนด์",
+   "b.dewars-white-label.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.dewars-white-label.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
