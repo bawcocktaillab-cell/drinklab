@@ -986,7 +986,28 @@
    "b.beluga.all_expressions[0].when_to_use": "ดื่มเดี่ยวหรือผสม",
    "b.beluga.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
    "b.beluga.all_expressions_note": "ไลน์นี้มี 1 รุ่นที่ตรวจพบ: Beluga Noble Russian Vodka (40%) ขวดนี้คือ Beluga Noble Russian Vodka ความต่างระหว่างรุ่นมาจากการกลั่น การกรอง และการปรุงกลิ่น ไม่ใช่จากอายุ เพราะวอดก้าไม่มีอายุ ผู้ผลิตไม่ได้เปิดเผยรุ่นอื่นในแหล่งที่ตรวจ และไม่มีข้อมูลเพียงพอจะยืนยันว่ามีรุ่นอื่นในตลาดไทย วอดก้าไม่มีชั้นอายุเหมือนวิสกี้หรือคอนยัค รุ่นต่าง ๆ จึงต่างกันที่วัตถุดิบ จำนวนครั้งการกลั่น และการกรอง",
-   "b.beluga.label_glossary_note": "วอดก้า (vodka): สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง กลั่น ไม่เปิดเผยจำนวนครั้ง: จำนวนครั้งหรือวิธีกลั่นที่ผู้ผลิตระบุ ซึ่งมีผลต่อความสะอาดของกลิ่น กรอง: กรองผ่านผ้ากรองและน้ำผึ้ง (ตามข้อมูลแบรนด์บางแหล่ง): การกรองเอาสิ่งเจือปนออก ถ่านและควอตซ์เป็นสองวิธีที่พบบ่อย"
+   "b.beluga.label_glossary_note": "วอดก้า (vodka): สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง กลั่น ไม่เปิดเผยจำนวนครั้ง: จำนวนครั้งหรือวิธีกลั่นที่ผู้ผลิตระบุ ซึ่งมีผลต่อความสะอาดของกลิ่น กรอง: กรองผ่านผ้ากรองและน้ำผึ้ง (ตามข้อมูลแบรนด์บางแหล่ง): การกรองเอาสิ่งเจือปนออก ถ่านและควอตซ์เป็นสองวิธีที่พบบ่อย",
+   "b.wyborowa.sources[0].supports": "40% ไรย์ 100% และ tasting note",
+   "b.wyborowa.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.wyborowa.label_glossary[1].term": "กลั่น กลั่นครั้งเดียวในหม้อกลั่นขนาดเล็กหลายตัว",
+   "b.wyborowa.label_glossary[1].source": "เว็บผู้ผลิต",
+   "b.wyborowa.label_glossary[2].term": "กรอง: กรอง (ไม่เปิดเผย)",
+   "b.wyborowa.label_glossary[2].source": "เว็บผู้ผลิต",
+   "b.wyborowa.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.sobieski.sources[0].supports": "40% ไรย์ Dańkowskie และ tasting note",
+   "b.sobieski.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.sobieski.label_glossary[1].term": "กลั่น กลั่นห้าครั้ง",
+   "b.sobieski.label_glossary[1].source": "เว็บผู้ผลิต",
+   "b.sobieski.label_glossary[2].term": "กรอง: กรอง (ไม่เปิดเผย)",
+   "b.sobieski.label_glossary[2].source": "เว็บผู้ผลิต",
+   "b.sobieski.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.beluga.sources[0].supports": "40% ข้าวสาลี กรองทราย และ tasting note",
+   "b.beluga.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.beluga.label_glossary[1].term": "กลั่น ไม่เปิดเผยจำนวนครั้ง",
+   "b.beluga.label_glossary[1].source": "เว็บผู้ผลิต",
+   "b.beluga.label_glossary[2].term": "กรอง: กรองผ่านผ้ากรองและน้ำผึ้ง (ตามข้อมูลแบรนด์บางแหล่ง)",
+   "b.beluga.label_glossary[2].source": "เว็บผู้ผลิต",
+   "b.beluga.images.note": "ไม่มี URL ภาพที่ยืนยันได้"
   }
  }
 }
