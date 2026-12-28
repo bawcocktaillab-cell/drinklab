@@ -1,0 +1,105 @@
+{
+ "en": {
+  "id": "evan-williams-black",
+  "name": "Evan Williams Black Label",
+  "abv": "43%",
+  "country": "United States",
+  "region": "Kentucky",
+  "style_family": "Bourbon",
+  "style_key": "american-bourbon",
+  "family": "american",
+  "what_makes_it_different": "Heaven Hill's volume bourbon, aged around five years and bottled at 43%: more depth than its price suggests and one of the cheapest real bourbons on a Thai shelf.",
+  "production": {
+   "method": "Kentucky straight bourbon",
+   "ageing": "About 5 years (no age statement)",
+   "defining_step": "43% and extra age for the price"
+  },
+  "tasting": {
+   "nose": "Caramel, corn, vanilla and a little oak",
+   "palate": "Sweet corn, toffee, vanilla and light spice",
+   "finish": "Medium, warm and oaky",
+   "overall": "Sweet and oaky with real bourbon weight: the best value pour on the bottom shelf"
+  },
+  "history": "Evan Williams is Heaven Hill's flagship, named after a Kentucky distiller of the 1780s, and is one of the biggest-selling bourbons in the United States.",
+  "bartender_use": {
+   "role": "The value bourbon with body",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Whiskey Cola",
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Mix it or drink it over ice.",
+   "thai_bar_note": "About 999 baht at TOPS; the cheap bourbon that still tastes like bourbon in a cocktail."
+  },
+  "thai_availability": {
+   "note": "TOPS lists it at about 999 baht for 750ml."
+  },
+  "guest_script": {
+   "thai": "อีแวน วิลเลียมส์ แบล็ก ครับ เบอร์เบิน 43% คุ้มมาก ข้าวโพดคาราเมล โอ๊กชัด ใช้ทําโอลด์แฟชั่นได้เต็ม ๆ ครับ",
+   "phonetic": "Evan Williams Black: ee-wan wil-lee-ams blak",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Evan Williams Black: 43% bourbon, very good value. Corn caramel and clear oak. An Old Fashioned with it is fine."
+  },
+  "selection_guide": {
+   "bar_value": "The value bourbon with body, about 10 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 0,
+   "fruity": 1,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "sources": [
+   {
+    "url": "https://www.evanwilliams.com/",
+    "publisher": "Evan Williams",
+    "supports": "43% ABV"
+   },
+   {
+    "url": "https://tops.co.th/",
+    "publisher": "TOPS",
+    "supports": "Thai listing 999 baht"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "evan williams black bourbon 43% อีแวน",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.evan-williams-black.name_th": "อีแวน วิลเลียมส์ แบล็ก เลเบล",
+   "b.evan-williams-black.style_family": "เบอร์เบิน",
+   "b.evan-williams-black.what_makes_it_different": "เบอร์เบินขวดรินปริมาณของเฮเวนฮิลล์ บ่มราวห้าปีและบรรจุที่ 43% ลึกกว่าราคา และเป็นเบอร์เบินแท้ที่ถูกที่สุดตัวหนึ่งบนชั้นไทย",
+   "b.evan-williams-black.tasting.nose": "คาราเมล ข้าวโพด วานิลลา และโอ๊กนิด ๆ",
+   "b.evan-williams-black.tasting.palate": "ข้าวโพดหวาน ทอฟฟี่ วานิลลา และเครื่องเทศอ่อน",
+   "b.evan-williams-black.tasting.finish": "กลาง ๆ อุ่นและเป็นโอ๊ก",
+   "b.evan-williams-black.tasting.overall": "หวานและโอ๊ก มีน้ำหนักเบอร์เบินจริง คุ้มที่สุดในชั้นล่าง",
+   "b.evan-williams-black.bartender_use.role": "เบอร์เบินคุ้มค่าที่มีเนื้อ",
+   "b.evan-williams-black.bartender_use.thai_bar_note": "ราว 999 บาทที่ TOPS เป็นเบอร์เบินถูกที่ยังมีรสเบอร์เบินในค็อกเทล",
+   "b.evan-williams-black.thai_availability.note": "TOPS ลงไว้ราว 999 บาทต่อ 750 มล.",
+   "b.evan-williams-black.selection_guide.bar_value": "เบอร์เบินคุ้มค่าที่มีเนื้อ ประมาณ 10 แก้ว",
+   "b.evan-williams-black.production.method": "เคนทักกีสเตรทบอร์เบิน",
+   "b.evan-williams-black.production.defining_step": "43% กับอายุที่มากกว่าสำหรับราคานี้",
+   "b.evan-williams-black.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.evan-williams-black.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
