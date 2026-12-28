@@ -1,0 +1,528 @@
+{
+ "meta": {
+  "category": "gin",
+  "category_th": "จิน",
+  "language": "th",
+  "version": "2.0",
+  "brand_count": 251,
+  "style_count": 9,
+  "standard": "โครงเดียวกับวิสกี้: ต่อขวดมีพฤกษศาสตร์ การผลิต tasting เชิงลึก ประวัติ การเทียบกับคู่แข่ง ค็อกเทล และคำพูดกับแขก",
+  "no_pricing": "ไม่มีข้อมูลราคา",
+  "honesty": "บัญชีพฤกษศาสตร์และดีกรีบันทึกจากแหล่งที่อ้างอิง; ที่ผู้ผลิตไม่เปิดเผยรายการเต็ม เขียนว่าไม่เปิดเผย ไม่เดา",
+  "coverage_note": "18 ขวด 8 สไตล์ ยังไม่ใส่: Sipsmith VJOP, Silent Pool, Tanqueray Sevilla, Bloom, Martin Miller's, จินคราฟต์ไทยรายอื่น"
+ },
+ "category_basics": {
+  "what_it_is": "จินคือสุราที่มีกลิ่นจูนิเปอร์เป็นแกน กฎหมายกำหนดว่าจินต้องมีกลิ่นจูนิเปอร์เด่นชัด สิ่งที่แยกขวดหนึ่งออกจากอีกขวดเกือบทั้งหมดจึงอยู่ที่บัญชีพฤกษศาสตร์และวิธีสกัดกลิ่น",
+  "production_overview": "ฐานเป็นแอลกอฮอล์กลาง ๆ จากธัญพืช แล้วสกัดกลิ่นจากพฤกษศาสตร์สามวิธี: แช่แล้วกลั่น (maceration) อบไอระเหยผ่านตะกร้า (vapour infusion) และเติมกลิ่นภายหลัง (compounding)",
+  "thai_market": "บาร์ไทยใช้จินสี่ห้าขวดเป็นหลัก คือ บีฟอีตเตอร์ แทนเคอเรย์ บอมเบย์ แซฟไฟร์ และเฮนดริกส์ ส่วนจินคราฟต์ไทยอย่างไอรอน บอลส์ เริ่มมีในบาร์ค็อกเทลและโรงแรมมากขึ้น",
+  "history_overview": "จินเกิดในฮอลแลนด์ราวศตวรรษที่ 17 จากเจนิเวอร์ แล้วกลายเป็นเครื่องดื่มของอังกฤษในศตวรรษที่ 18 ลอนดอนดรายถือกำเนิดราวทศวรรษ 1830 เมื่อวิธีกลั่นแบบใหม่ทำให้ได้จินแห้งและใส"
+ },
+ "legal_key": {
+  "eu_gin": "Under Regulation (EU) 2019/787, 'gin' is a juniper-flavoured spirit drink made by flavouring ethyl alcohol of agricultural origin with juniper berries; minimum 37.5% ABV.",
+  "eu_distilled_gin": "'Distilled gin' must be made by distilling ethyl alcohol with juniper berries and other botanicals; natural flavourings are permitted; minimum 37.5% ABV.",
+  "eu_london_gin": "'London gin' is a distilled gin whose flavour comes entirely from distilling botanicals, with no added sweetening above 0.1 g/l of sugar and no colouring. EU law does not require it to be made in London.",
+  "plymouth_gi": "Plymouth Gin is protected by a UK geographical indication: it can only be made at the Black Friars distillery in Plymouth.",
+  "old_tom": "Old Tom is not a legal category. Historically a sweetened gin (sugar, or sweetness from liquorice) sitting between 18th-century sweet gins and dry London gin; modern Old Toms range from lightly sweetened to unsweetened.",
+  "navy_strength": "Navy strength is not a legal category. 57% ABV is English proof, the strength at which gunpowder still ignites if gin is spilt on it; 54.5% is the strength the Royal Navy used for its rum tot. Bottles use one or the other.",
+  "new_western": "New western (contemporary) gin has no legal definition: it is a bartending and marketing term for gins where juniper is deliberately not the loudest botanical."
+ },
+ "styles": [
+  {
+   "id": "london-dry",
+   "name_th": "ลอนดอนดราย",
+   "name_en": "London Dry",
+   "what_it_is": "จินที่ได้กลิ่นจากพฤกษศาสตร์ด้วยการกลั่นเท่านั้น ไม่เติมความหวานหรือสีหลังกลั่น ดีกรีอย่างน้อย 37.5% และต้องมีกลิ่นจูนิเปอร์นำ",
+   "law": "ตามกฎหมาย EU จินชนิดนี้ห้ามเติมสารให้สี และห้ามเติมความหวานเกิน 0.1 กรัมต่อลิตร",
+   "mechanism": "กลั่นแอลกอฮอล์ร่วมกับพฤกษศาสตร์ในหม้อกลั่น กลิ่นจึงมาจากการกลั่นจริง ไม่ใช่การแช่กลิ่นภายหลัง",
+   "drink_consequence": "กลิ่นสะอาดและแห้ง ใช้ทำมาร์ตินีและเนโกรนิได้ตรงสไตล์",
+   "tell_in_the_glass": "จูนิเปอร์ชัด ตามด้วยผิวส้มหรือเลมอน ปลายแห้ง",
+   "brands_in_file": [
+    "beefeater",
+    "tanqueray",
+    "gordons",
+    "the-botanist",
+    "widges",
+    "meridor",
+    "citadelle-original",
+    "whitley-neill-connoisseurs-cut"
+   ]
+  },
+  {
+   "id": "plymouth",
+   "name_th": "พลิมัธ",
+   "name_en": "Plymouth",
+   "what_it_is": "จินสไตล์พลิมัธจากอังกฤษ ไม่ใส่ bitter botanicals เลย จึงนุ่มกว่าลอนดอนดราย และเป็นจินต้นตำรับของพิงก์จิน",
+   "law": "เป็นจินตามนิยาม EU เช่นเดียวกับลอนดอนดราย แต่แหล่งผลิตระบุเฉพาะเมืองพลิมัธ",
+   "mechanism": "พฤกษศาสตร์เจ็ดชนิด เรียงตามความเด่น ไม่มีรากขม กลิ่นจึงกลมและนุ่ม",
+   "drink_consequence": "ดื่มเดี่ยวหรือใช้ในมาร์ตินีและพิงก์จินได้สบาย",
+   "tell_in_the_glass": "จูนิเปอร์กับลาเวนเดอร์อ่อน ๆ ผิวเลมอน และปลายพริกไทยขาว",
+   "brands_in_file": [
+    "plymouth-gin"
+   ]
+  },
+  {
+   "id": "old-tom",
+   "name_th": "โอลด์ทอม",
+   "name_en": "Old Tom",
+   "what_it_is": "จินสไตล์เก่าของอังกฤษที่เติมความหวานเล็กน้อย อยู่ระหว่างจินแห้งกับจินหวานแบบฮอลแลนด์",
+   "law": "จินตามนิยาม EU ที่เติมความหวานได้ แต่ยังต้องมีกลิ่นจูนิเปอร์นำ",
+   "mechanism": "เติมน้ำตาลหรือกลีเซอรีนเล็กน้อยหลังกลั่น ทำให้เนื้อนุ่มและกลิ่นดูกลมขึ้น",
+   "drink_consequence": "เหมาะกับสูตรค็อกเทลเก่าอย่างมาร์ตีเนซและทอม คอลลินส์",
+   "tell_in_the_glass": "จูนิเปอร์กับชะเอม อบเชย และความหวานบาง ๆ",
+   "brands_in_file": [
+    "haymans-old-tom"
+   ]
+  },
+  {
+   "id": "navy",
+   "name_th": "เนวี สเตร็งธ์",
+   "name_en": "Navy strength",
+   "what_it_is": "จินดีกรีสูงตั้งแต่ 57% ขึ้นไป ตามมาตรฐานเดิมของกองทัพเรืออังกฤษที่ต้องลอยบนผงดินปืนได้",
+   "law": "ไม่ใช่ชนิดตามกฎหมาย แค่ระดับดีกรี จินยังต้องเป็นไปตามนิยามจิน",
+   "mechanism": "กลั่นในความเข้มข้นเดิมแล้วไม่เจือจางมาก กลิ่นจึงแน่นและหนักกว่า",
+   "drink_consequence": "ใช้ในค็อกเทลที่ต้องการพลัง หรือเติมน้ำแข็งก้อนใหญ่แล้วดื่มช้า ๆ",
+   "tell_in_the_glass": "กลิ่นดอกไม้และผิวส้มแน่นขึ้น แอลกอฮอล์อุ่นแต่ไม่เผา",
+   "brands_in_file": [
+    "plymouth-navy-strength"
+   ]
+  },
+  {
+   "id": "contemporary",
+   "name_th": "จินร่วมสมัย",
+   "name_en": "Contemporary",
+   "what_it_is": "จินที่ยังเป็นลอนดอนดรายตามกฎหมาย แต่กล้าปรับบัญชีพฤกษศาสตร์จนกลิ่นไม่เหมือนจินดั้งเดิม",
+   "law": "หลายขวดยังอยู่ในนิยามลอนดอนดราย บางขวดเป็น distilled gin ที่เติมกลิ่นหลังกลั่นได้",
+   "mechanism": "เปลี่ยนชนิดหรือสัดส่วนพฤกษศาสตร์ บางขวดกลั่นแยกทีละชนิดแล้วผสม",
+   "drink_consequence": "ใช้จินโทนิกเป็นหลัก และเปิดทางให้บาร์ออกเมนูใหม่ได้",
+   "tell_in_the_glass": "จูนิเปอร์อยู่เบา กลิ่นอื่นเด่นกว่า เช่น ดอกไม้ ผลไม้ หรือสมุนไพร",
+   "brands_in_file": [
+    "bombay-sapphire",
+    "hendricks",
+    "monkey-47",
+    "aviation",
+    "gin-mare",
+    "generous-gin",
+    "sakurao-original",
+    "st-george-botanivore",
+    "apostoles-mate-gin",
+    "generous-azur",
+    "generous-organic",
+    "niseko-ohoro",
+    "citadelle-jardin-dete",
+    "citadelle-juniper-decadence",
+    "st-george-dry-rye",
+    "mermaid-gin"
+   ]
+  },
+  {
+   "id": "citrus-led",
+   "name_th": "จินสายซิตรัส",
+   "name_en": "Citrus-led",
+   "what_it_is": "จินที่ยกผิวส้ม มะนาว ยูสุ หรือเกรปฟรุตขึ้นมาเป็นแกน มากกว่าจูนิเปอร์",
+   "law": "ขึ้นกับว่ากลั่นหรือเติมกลิ่นภายหลัง ส่วนใหญ่ยังเป็นลอนดอนดรายหรือ distilled gin",
+   "mechanism": "ใส่ผลไม้สดหรือผิวผลไม้จำนวนมาก แล้วกลั่นแยกหรืออบไอระเหยเพื่อไม่ให้ได้รสขมจากเปลือก",
+   "drink_consequence": "เหมาะมาร์ตินีที่ต้องการความสด และไฮบอลในบาร์อาหาร",
+   "tell_in_the_glass": "ส้มหรือมะนาวชัดตั้งแต่กลิ่นแรก ปลายมีเปลือกผลไม้ติดค้าง",
+   "brands_in_file": [
+    "tanqueray-no-ten",
+    "nikka-coffey-gin",
+    "mermaid-zest"
+   ]
+  },
+  {
+   "id": "floral-herbal",
+   "name_th": "จินสายดอกไม้และสมุนไพร",
+   "name_en": "Floral and herbal",
+   "what_it_is": "จินที่กลิ่นดอกไม้ สมุนไพร หรือชาเด่นขึ้นมา จนบางขวดจูนิเปอร์เป็นเพียงฉากหลัง",
+   "law": "ส่วนใหญ่เป็น distilled gin หรือลอนดอนดรายที่ปรับบัญชีพฤกษศาสตร์",
+   "mechanism": "ใช้ดอกไม้ ใบชา หรือสมุนไพรสด ซึ่งกลิ่นบอบบางจึงมักกลั่นแยกหรือใส่ตอนท้าย",
+   "drink_consequence": "ดื่มกับโทนิกเบา ๆ หรือใช้ในค็อกเทลดอกไม้",
+   "tell_in_the_glass": "กลิ่นดอกไม้หรือชาแตะจมูกก่อน แล้วจูนิเปอร์ค่อยตามมา",
+   "brands_in_file": [
+    "the-botanist",
+    "roku",
+    "ki-no-bi",
+    "glendalough-wild-botanical",
+    "hapusa",
+    "sakurao-white-herbs",
+    "sakurao-hamagou",
+    "st-george-terroir"
+   ]
+  },
+  {
+   "id": "thai-craft",
+   "name_th": "จินคราฟต์ไทยและเอเชีย",
+   "name_en": "Thai and regional craft",
+   "what_it_is": "จินที่กลั่นในไทยหรือในเอเชียตะวันออกเฉียงใต้ ใช้วัตถุดิบท้องถิ่นอย่างตะไคร้ สับปะรด มะพร้าว หรือใบมะกรูด",
+   "law": "เป็นจินตามนิยามสากล แต่ผู้ผลิตไทยบางรายยื่นสูตรกับสรรพสามิตเป็นสุราพิเศษ",
+   "mechanism": "กลั่นฐานแอลกอฮอล์จากกากน้ำตาลหรือข้าว แล้วสกัดกลิ่นวัตถุดิบไทยด้วยการอบไอระเหย",
+   "drink_consequence": "ใช้จินโทนิกแต่งตะไคร้หรือใบมะกรูด เข้ากับอาหารไทยได้ดี",
+   "tell_in_the_glass": "ตะไคร้ สับปะรด หรือมะพร้าวชัด จูนิเปอร์ยังอยู่แต่ไม่นำ",
+   "brands_in_file": [
+    "iron-balls",
+    "saneha",
+    "grandma-jinn",
+    "kanom-gin",
+    "kilo-gn",
+    "kosapan-botanicals"
+   ]
+  },
+  {
+   "id": "flavoured",
+   "name_th": "จินปรุงกลิ่น",
+   "name_en": "Flavoured & Pink",
+   "what_it_is": "จินที่เติมกลิ่นผลไม้หรือดอกไม้ ไม่ว่าจะกลั่นรวม แช่ หรือเติมน้ำผลไม้หลังกลั่น ดีกรีมักอยู่ที่ 35-43% และกลิ่นผลไม้จะนำจูนิเปอร์",
+   "law": "จินประเภทนี้ไม่ต้องเป็นไปตามข้อกำหนดของลอนดอนดราย และหลายขวดดีกรีต่ำกว่า 37.5% ซึ่งเป็นข้อกำหนดขั้นต่ำของสหภาพยุโรปสำหรับคำว่าจิน",
+   "mechanism": "สกัดกลิ่นจากผลไม้หรือดอกไม้จริง ทั้งแบบกลั่นรวมและแบบเติมน้ำผลไม้หรือสารสกัดหลังกลั่น",
+   "drink_consequence": "เหมาะดื่มกับโทนิกหรือทำสปริตซ์ ไม่เหมาะทำมาร์ตินีหรือเนโกรนิเพราะกลิ่นผลไม้จะกลบเครื่องอื่น",
+   "tell_in_the_glass": "กลิ่นผลไม้หรือดอกไม้นำชัด จูนิเปอร์อยู่ข้างหลัง ปลายมักหวานเล็กน้อย",
+   "brands_in_file": [
+    "whitley-neill-lemongrass-ginger",
+    "whitley-neill-quince",
+    "whitley-neill-black-cherry",
+    "awayuki-strawberry",
+    "pure-folie",
+    "generous-purple"
+   ]
+  }
+ ],
+ "brands": [],
+ "brands_file": "data/cats/gin-brands.json",
+ "chunks": {
+  "thai-craft": [
+   "iron-balls",
+   "saneha",
+   "grandma-jinn",
+   "kanom-gin",
+   "kilo-gn",
+   "kosapan-botanicals"
+  ],
+  "london-dry": [
+   "beefeater",
+   "tanqueray",
+   "sipsmith-london-dry",
+   "gordons",
+   "the-botanist"
+  ],
+  "london-dryb": [
+   "widges",
+   "meridor",
+   "citadelle-original",
+   "whitley-neill-connoisseurs-cut"
+  ],
+  "navy": [
+   "plymouth-navy-strength"
+  ],
+  "citrus-led": [
+   "tanqueray-no-ten",
+   "nikka-coffey-gin",
+   "mermaid-zest"
+  ],
+  "contemporary": [
+   "bombay-sapphire",
+   "hendricks",
+   "monkey-47",
+   "gin-mare",
+   "aviation",
+   "generous-gin"
+  ],
+  "contemporaryb": [
+   "sakurao-original",
+   "st-george-botanivore",
+   "apostoles-mate-gin",
+   "generous-azur",
+   "generous-organic",
+   "niseko-ohoro"
+  ],
+  "contemporaryc": [
+   "citadelle-jardin-dete",
+   "citadelle-juniper-decadence",
+   "st-george-dry-rye",
+   "mermaid-gin"
+  ],
+  "floral-herbal": [
+   "roku",
+   "ki-no-bi",
+   "glendalough-wild-botanical",
+   "hapusa",
+   "sakurao-white-herbs",
+   "sakurao-hamagou",
+   "st-george-terroir"
+  ],
+  "old-tom": [
+   "haymans-old-tom"
+  ],
+  "plymouth": [
+   "plymouth-gin",
+   "plymouth-export-strength"
+  ],
+  "flavoured": [
+   "whitley-neill-lemongrass-ginger",
+   "whitley-neill-quince",
+   "whitley-neill-black-cherry",
+   "awayuki-strawberry",
+   "pure-folie",
+   "generous-purple"
+  ],
+  "london-dryc": [
+   "boodles-british-gin",
+   "brokers-london-dry-gin",
+   "bombay-original-dry-gin",
+   "no3-london-dry-gin",
+   "bloom-london-dry-gin",
+   "bulldog-london-dry-gin",
+   "portobello-road-gin",
+   "warners-harrington-dry-gin",
+   "beefeater-24"
+  ],
+  "wave1-mixed": [
+   "sipsmith-vjop",
+   "perrys-tot-navy-strength",
+   "ransoms-old-tom-gin",
+   "plymouth-sloe-gin",
+   "bols-genever"
+  ],
+  "contemporaryd": [
+   "etsu-gin",
+   "four-pillars-rare-dry-gin",
+   "ink-gin",
+   "isle-of-harris-gin",
+   "rockrose-gin",
+   "caorunn-gin"
+  ],
+  "contemporarye": [
+   "edinburgh-gin",
+   "opihr-oriental-gin",
+   "malfy-originale",
+   "nordes-atlantic-gin",
+   "jinzu-gin"
+  ],
+  "london-dryd": [
+   "haymans-london-dry-gin",
+   "tarquins-cornish-dry-gin",
+   "oxley-gin",
+   "sacred-gin",
+   "pickerings-gin",
+   "dodds-gin",
+   "herno-gin"
+  ],
+  "contemporaryf": [
+   "tanqueray-flor-de-sevilla",
+   "salcombe-start-point-gin",
+   "st-ives-gin",
+   "bathtub-gin",
+   "hoxton-gin",
+   "shortcross-gin",
+   "drumshanbo-gunpowder-gin",
+   "dingle-gin"
+  ],
+  "contemporaryg": [
+   "edinburgh-seaside-gin",
+   "kyro-gin",
+   "koskue-gin",
+   "opihr-arabian-edition-black-lemon"
+  ],
+  "wave2-mixed": [
+   "sipsmith-sloe-gin",
+   "haymans-royal-dock-navy-strength",
+   "haymans-sloe-gin",
+   "four-pillars-navy-strength",
+   "caorunn-highland-strength",
+   "rockrose-navy-strength"
+  ],
+  "contemporary-w3": [
+   "hendricks-orbium",
+   "hendricks-flora-adora",
+   "tanqueray-blackcurrant-royale",
+   "kyro-napue",
+   "malfy-con-limone",
+   "malfy-rosa",
+   "malfy-arancia",
+   "warners-rhubarb-gin",
+   "warners-honeybee-gin"
+  ],
+  "contemporary-w3b": [
+   "four-pillars-spiced-negroni",
+   "four-pillars-shiraz-gin",
+   "salcombe-rose-sainte-marie",
+   "shortcross-rose-gin",
+   "dingle-cask-aged-gin",
+   "dodds-cask-aged-gin",
+   "sipsmith-lemon-drizzle"
+  ],
+  "w3-mixed": [
+   "bombay-sapphire-premier-cru",
+   "edinburgh-cannonball",
+   "pickerings-navy-strength",
+   "herno-navy-strength",
+   "bathtub-navy-strength",
+   "tarquins-seadog",
+   "sacred-old-tom-gin",
+   "herno-old-tom",
+   "bathtub-old-tom"
+  ],
+  "london-dry-w4": [
+   "fords-gin",
+   "junipero-gin",
+   "deaths-door-gin",
+   "bluecoat-gin",
+   "slingsby-gin",
+   "half-hitch-gin",
+   "aber-falls-gin",
+   "brecon-gin",
+   "never-never-gin"
+  ],
+  "contemporary-w4": [
+   "nolets-silver-gin",
+   "barr-hill-gin",
+   "greenhook-ginsmiths-american-dry",
+   "elephant-gin",
+   "gin-sul",
+   "windspiel-gin",
+   "hepple-gin",
+   "conker-gin",
+   "isle-of-raasay-gin"
+  ],
+  "contemporary-w4b": [
+   "lussa-gin",
+   "tyree-gin",
+   "inverroche-gin",
+   "cruxland-gin",
+   "stranger-and-sons-gin",
+   "jaisalmer-gin",
+   "scrimshaw-gin"
+  ],
+  "london-dry-w5b": [
+   "conniption-gin"
+  ],
+  "contemporary-w5": [
+   "pothecary-gin",
+   "tarsier-gin",
+   "sibling-gin",
+   "downpour-gin",
+   "barra-atlantic-gin",
+   "colonsay-gin",
+   "berthas-revenge-gin",
+   "method-and-madness-gin",
+   "hven-organic-gin"
+  ],
+  "contemporary-w5b": [
+   "few-spirits-breakfast-gin",
+   "letherbee-gin",
+   "corsair-gin",
+   "peddlers-gin",
+   "bobbys-gin",
+   "silent-pool-gin"
+  ],
+  "contemporary-w6": [
+   "tanglin-gin",
+   "archipelago-gin",
+   "east-indies-gin",
+   "perfume-trees-gin",
+   "colombo-gin",
+   "bass-and-flinders-gin",
+   "broken-heart-gin",
+   "dancing-sands-gin",
+   "ungava-gin"
+  ],
+  "contemporary-w6b": [
+   "amazzoni-gin",
+   "leopold-bros-gin",
+   "westward-gin",
+   "kyoya-gin",
+   "condesa-gin",
+   "cape-town-gin"
+  ],
+  "w6-mixed": [
+   "archie-rose-gin",
+   "west-winds-gin",
+   "dillons-gin",
+   "nelsons-gin",
+   "puerto-de-indias-gin"
+  ],
+  "london-dry-w7": [
+   "jawbox-gin",
+   "lind-and-lime-gin",
+   "brooklyn-gin",
+   "citadelle-gin",
+   "whitley-neill-gin"
+  ],
+  "contemporary-w7": [
+   "an-dulaman-gin",
+   "mor-irish-gin",
+   "xoriguer-mahon-gin",
+   "aviation-gin",
+   "gray-whale-gin",
+   "engine-gin",
+   "audemus-pink-pepper-gin",
+   "gin-del-professore"
+  ],
+  "contemporary-w8": [
+   "koval-gin",
+   "listoke-1777-gin",
+   "manly-spirits-gin",
+   "poor-toms-gin",
+   "prince-de-los-apostoles-gin",
+   "sheringham-gin",
+   "empress-1908-gin",
+   "ginraw",
+   "uncle-vals-gin"
+  ],
+  "contemporary-w8b": [
+   "pumori-gin",
+   "wild-island-gin",
+   "portofino-gin",
+   "an-dulaman-santa-ana"
+  ],
+  "w8-mixed": [
+   "ha-penny-gin",
+   "masons-yorkshire-gin",
+   "santamania-gin",
+   "whittakers-gin",
+   "tanqueray-lovage-gin",
+   "ki-no-bi-sei"
+  ],
+  "london-dry-w9": [
+   "dartmouth-gin",
+   "pocketful-of-stones-gin",
+   "aval-dor-gin",
+   "misty-isle-gin",
+   "seven-crofts-gin",
+   "loch-lomond-gin",
+   "marylebone-gin",
+   "east-london-liquor-gin",
+   "adnams-copper-house-gin"
+  ],
+  "london-dry-w9b": [
+   "bullards-gin",
+   "scapegrace-gin",
+   "hope-on-hopkins-gin"
+  ],
+  "contemporary-w9": [
+   "killowen-gin",
+   "echlinville-gin",
+   "muff-gin",
+   "kintyre-gin",
+   "arran-gin",
+   "watershed-gin",
+   "victoria-gin",
+   "lighthouse-gin",
+   "poltergeist-gin"
+  ],
+  "contemporary-w9b": [
+   "kangaroo-island-o-gin",
+   "forty-spotted-gin"
+  ],
+  "london-dry-w5c": [
+   "jensen-bermondsey-gin",
+   "langleys-no-1-gin",
+   "strathearn-gin",
+   "kinsale-gin",
+   "boatyard-gin",
+   "stockholms-branneri-gin",
+   "larios-52-gin",
+   "seagrams-extra-dry-gin",
+   "greater-than-gin"
+  ]
+ }
+}
