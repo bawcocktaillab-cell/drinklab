@@ -823,7 +823,7 @@ function brandHero(b) {
       <h1>${esc(b.name)}</h1>
       ${t ? `<div class="th-name">${esc(t)}</div>` : ''}
       <div class="chips">
-        <span class="chip gold">${esc(abvMain(b))}</span>
+        <span class="chip gold">${esc(isTH() ? (S.th.fields['b.' + b.id + '.abv'] || abvMain(b)) : abvMain(b))}</span>
         ${abvAlt(b) ? `<span class="chip">${esc(abvAlt(b))}</span>` : ''}
         <span class="chip">${esc(isTH() ? countryTH(b.country) : b.country)}</span>
         <span class="chip">${fld('b.' + b.id + '.style_family', b.style_family, 'span', '')}</span>
