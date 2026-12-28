@@ -1,0 +1,529 @@
+{
+ "en": {
+  "id": "powers-gold-label",
+  "name": "Powers Gold Label",
+  "abv": "40%",
+  "abv_note": "40% ABV.",
+  "country": "Ireland",
+  "region": "Midleton, County Cork",
+  "base_material": "Malted and unmalted barley (pot still); grain",
+  "style_family": "Blended Irish whiskey",
+  "what_makes_it_different": "A blend built around a high proportion of pot still whiskey, cut from the heart of the distillate so more heads and tails are discarded than in most Irish whiskey. It was Ireland's best-selling whiskey before Jameson.",
+  "production": {
+   "method": "Pot still whiskey from Midleton blended with grain whiskey; matured in American oak, mostly ex-bourbon.",
+   "ageing": "No age statement.",
+   "defining_step": "The cut: the producer says more of the heads and tails are thrown away than in any other Irish whiskey, which leaves a spicier, more concentrated pot still character in a 40% blend."
+  },
+  "whiskey_spec": {
+   "type": "Blended Irish whiskey",
+   "age_statement": "No age statement",
+   "mash_bill": "Malted and unmalted barley (pot still), plus grain",
+   "new_charred_oak": "No; American oak ex-bourbon",
+   "filtration": "Not stated",
+   "colouring": "Plain caramel permitted; not stated whether used",
+   "bottling_strength": "40%"
+  },
+  "tasting": {
+   "nose": "Cereal and freshly baked bread with drizzled honey, light malt, crushed mint leaf, tobacco and mild spice.",
+   "palate": "Medium-bodied with assertive pot still character: sweet toffee and caramel cereal, bursts of fruity malt, light spice and a rounding buttery note.",
+   "finish": "Long and delicately spicy with caramel and toffee.",
+   "overall": "The spiciest of the standard Irish blends, and the one that tastes most of pot still whiskey for the money.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey"
+  },
+  "bartender_use": {
+   "role": "The bartender's Irish blend: enough pot still character to carry a stirred drink at a blend price.",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Manhattan",
+    "Boulevardier",
+    "Irish Coffee"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a light, neutral whiskey",
+    "Dessert serves"
+   ],
+   "thai_bar_note": "The value pick for cocktails in Thailand: cheaper than Redbreast, spicier than Jameson, and it holds up in a Boulevardier."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "apple"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "black pepper",
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "honey",
+     "toffee"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth",
+     "Campari"
+    ],
+    "mixers": [
+     "soda",
+     "coffee"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange",
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "thyme"
+    ],
+    "spices": [
+     "clove"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Very smoky drinks"
+   ],
+   "note": "Tasting comes from a named source; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, ABV, John's Lane history and ownership"
+   },
+   {
+    "url": "https://www.powerswhiskey.com/en/our-whiskeys",
+    "publisher": "Powers (Irish Distillers)",
+    "supports": "The cut, the range (Gold Label, Three Swallow, John's Lane, John's Lane Cask Strength, Irish Rye)"
+   },
+   {
+    "url": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf",
+    "publisher": "Drinks Ireland / Irish Whiskey Association, technical file for Irish Whiskey (GI)",
+    "supports": "Blended Irish whiskey definition"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "James Power, a coaching innkeeper, at the John's Lane distillery",
+   "year": "1791",
+   "place": "Dublin; Midleton, County Cork today",
+   "why": "Powers was Dublin's working whiskey, sold in bulk to pubs, and it stayed the country's best seller until Jameson overtook it.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey",
+    "https://www.powerswhiskey.com/en/our-whiskeys"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Pot stills for the pot still component; a column still for the grain",
+   "distillations": "Triple distilled",
+   "heads_tails_cut": "Cut from the heart: the producer says more heads and tails are discarded than in other Irish whiskey, but no numbers are published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted and unmalted barley; grain whiskey for the blend.",
+   "mash_bill": "Malted and unmalted barley, plus grain",
+   "not_published": [
+    "cut points in numbers",
+    "fermentation time",
+    "blend ratio"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "American oak, mostly ex-bourbon",
+   "cask_size": "Not published.",
+   "char_toast": "Bourbon barrel char; level not published",
+   "years_in_cask": "No age statement",
+   "finishing_casks": null,
+   "chill_filtration": "Not stated",
+   "bottling_strength": "40%",
+   "not_published": [
+    "fermentation",
+    "yeast",
+    "char level",
+    "component ages"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Fresh bread and honey",
+   "aroma_mid": "Crushed mint, tobacco, light malt",
+   "aroma_late": "Toffee and caramel",
+   "texture_body": "Medium",
+   "sweetness": "Medium",
+   "acidity": "Low",
+   "bitterness": "Medium",
+   "astringency": "Low",
+   "finish_length": "Long",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "jameson-original",
+    "shared": "Both are Midleton blends at 40%.",
+    "different": "Powers is pot still led and spicier; Jameson is softer and more grain-forward.",
+    "substitute": "No: Powers is the upgrade for cocktails.",
+    "note": ""
+   },
+   {
+    "vs": "green-spot",
+    "shared": "Both are spicy and dry-ish.",
+    "different": "Powers is a blend with a wider cut; Green Spot is all pot still and more barley-forward.",
+    "substitute": "Yes, on style.",
+    "note": ""
+   },
+   {
+    "vs": "redbreast-12",
+    "shared": "Both are Midleton pot still whiskeys.",
+    "different": "Redbreast is all pot still, sherried and 12 years old; Powers is a blend with no age statement.",
+    "substitute": "No.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "why": "The Irish signature, and the only hot drink where the whiskey is the point rather than the warmth.",
+    "beginner_mistake": "Cream whipped stiff so it sinks instead of floating.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The everyday Irish serve in a Thai bar, and the cheapest way to show the whiskey to a guest.",
+    "beginner_mistake": "Warm soda and wet ice, which kills the carbonation in a minute.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 4 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the spirit with only sugar and bitters in the way.",
+    "beginner_mistake": "Too much syrup, which turns it into a liqueur drink.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "Irish stew",
+    "sausages",
+    "cheddar",
+    "black pudding"
+   ],
+   "avoid": [
+    "sashimi",
+    "light salads"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Gold Label",
+    "meaning": "The standard Powers blend; the older single pot still bottlings carry other names.",
+    "source": "https://www.powerswhiskey.com/en/our-whiskeys"
+   },
+   {
+    "term": "Cut",
+    "meaning": "The point in the distillation run where the distiller separates heads, heart and tails.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Blended Irish whiskey",
+    "meaning": "Two or more Irish types combined.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 0,
+   "spicy": 3,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Powers Gold Label",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "Pot still led blend, American oak",
+    "taste_difference": "The note above",
+    "when_to_use": "Old Fashioned, Irish Coffee",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Powers Three Swallow",
+    "abv": "Not stated on the sources checked",
+    "age": "No age statement",
+    "production_difference": "Single pot still, a modern version of the original John's Lane style",
+    "taste_difference": "More pot still weight and spice than Gold Label",
+    "when_to_use": "Neat, cocktails",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Powers John's Lane Release",
+    "abv": "46%",
+    "age": "12 years",
+    "production_difference": "Single pot still, first-fill bourbon with a little oloroso",
+    "taste_difference": "Fuller, spicier, higher strength",
+    "when_to_use": "Neat with water",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Powers John's Lane Cask Strength",
+    "abv": "Varies by batch",
+    "age": "At least 12 years",
+    "production_difference": "First-fill bourbon plus oloroso, undiluted",
+    "taste_difference": "Concentrated version of John's Lane",
+    "when_to_use": "Neat with water",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Powers Irish Rye",
+    "abv": "Not stated on the sources checked",
+    "age": "No age statement",
+    "production_difference": "100% Irish rye mash, seasoned American oak",
+    "taste_difference": "Peppery rye spice over sweetness",
+    "when_to_use": "Neat, cocktails",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "glass": "Stemmed Irish coffee glass",
+    "adjustment": "45 ml, syrup at 10 ml and cream pourable rather than whipped: the pot still spice has to reach through the coffee.",
+    "source": "practice"
+   },
+   {
+    "name": "Irish Whiskey Sour",
+    "ratio": "50 ml whiskey, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake with ice",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup; the pot still spice needs less sugar than a bourbon sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda; the pot still spice still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 4 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "4 ml syrup; the pot still spice does the work, so keep the sugar low.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whiskey, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the pot still spice can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whiskey, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the pot still spice needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "35 ml whiskey, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "35 ml whiskey to 25 ml Campari and 25 ml vermouth; keep the whiskey at 35 ml or the Campari wins.",
+    "source": "practice"
+   },
+   {
+    "name": "Tipperary",
+    "ratio": "40 ml whiskey, 20 ml sweet vermouth, 20 ml green Chartreuse, 2 dashes Angostura; stir, orange peel",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml whiskey and 20 ml Chartreuse; the pot still spice and the Chartreuse herbs pull the same way.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whiskey, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink, and the pot still spice is lost.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whiskey, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the pot still spice and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whiskey, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn until the cup frosts",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup and a full cup of crushed ice; the pot still spice gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whiskey, 10 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "10 ml honey; less honey than a bourbon toddy, because the pot still spice is sweet enough.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1791",
+    "event": "James Power founds the John's Lane distillery in Dublin.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey"
+   },
+   {
+    "year": "19th century",
+    "event": "Powers becomes the best-selling whiskey in Ireland, a position it holds until Jameson overtakes it.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey"
+   },
+   {
+    "year": "Today",
+    "event": "Made at Midleton; the range extends to Three Swallow, John's Lane and Irish Rye.",
+    "source": "https://www.powerswhiskey.com/en/our-whiskeys"
+   }
+  ],
+  "guest_script": {
+   "thai": "พาวเวอร์ส โกลด์ เลเบล ครับ กลิ่นขนมปังและน้ำผึ้ง รสเผ็ดแบบ pot still ใช้ทําออลด์แฟชั่นหรือแมนฮัตตันได้ดีครับ",
+   "phonetic": "Powers (POW-verz)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Powers Gold Label: bread and honey with the spice of pot still. Good in an Old Fashioned or a Manhattan."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2922/powers-gold-label-irish-whiskey",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "Gold Label is a blend; the single pot still bottlings are Three Swallow and John's Lane.",
+    "No age statement on Gold Label.",
+    "40% here; John's Lane is 46%."
+   ],
+   "good_vs_mediocre": [
+    "Good: bread, honey and a long spicy finish.",
+    "Mediocre: sweet grain with a thin, hot tail."
+   ],
+   "misconceptions": [
+    "'Powers is a cheap whiskey.' Gold Label is cheap; John's Lane is not.",
+    "'It is a single pot still.' Gold Label is a blend."
+   ],
+   "bar_value": "Earns a place as the cocktail Irish: 10-12 drinks, and the best value in the category for stirred drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "style_key": "irish-irish-blended",
+  "name_th": "พาวเวอร์ส โกลด์ เลเบล",
+  "family": "irish",
+  "hay": "powers gold label พาวเวอร์ส โกลด์ เลเบล blended irish whiskey midleton, county cork irish-irish-blended",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.powers-gold-label.name_th": "พาวเวอร์ส โกลด์ เลเบล",
+   "b.powers-gold-label.style_family": "เบลนด์ไอริช",
+   "b.powers-gold-label.what_makes_it_different": "เบลนด์ที่สร้างรอบสัดส่วนพอตสติลสูง ตัดจากใจกลาง distillate จึงทิ้งหัวและท้ายมากกว่าวิสกี้ไอริชส่วนใหญ่ เคยเป็นวิสกี้ที่ขายดีที่สุดของไอร์แลนด์ก่อนเจมสัน",
+   "b.powers-gold-label.tasting.overall": "เบลนด์ไอริชมาตรฐานที่เผ็ดที่สุด และเป็นขวดที่รสพอตสติลมากที่สุดเมื่อเทียบกับราคา",
+   "b.powers-gold-label.bartender_use.role": "เบลนด์ไอริชของบาร์เทนเดอร์ มี character พอตสติลพอจะรับดริงก์กวนในราคาเบลนด์",
+   "b.powers-gold-label.bartender_use.thai_bar_note": "เป็นตัวเลือกคุ้มค่าสำหรับค็อกเทลในไทย ถูกกว่าเรดบรีสต์ เผ็ดกว่าเจมสัน และยืนได้ในบูเลอวาร์ดิเยร์",
+   "b.powers-gold-label.selection_guide.bar_value": "ควรมีเป็นไอริชสำหรับค็อกเทล ประมาณ 10-12 แก้ว และคุ้มที่สุดในหมวดสำหรับดริงก์กวน",
+   "b.powers-gold-label.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.powers-gold-label.history.why": "พาวเวอร์สเป็นวิสกี้สำหรับคนทำงานของดับลิน ขายเป็นปี๊บให้ผับ และเป็นเจ้าใหญ่เรื่องยอดขายของประเทศจนเจมสันแซงไป",
+   "b.powers-gold-label.production.method": "พอตสติลวิสกี้จากมิดเดิลตันเบลนด์กับเกรนวิสกี้ บ่มในโอ๊คอเมริกัน ส่วนใหญ่เอกซ์เบอร์เบิน",
+   "b.powers-gold-label.production.defining_step": "การตัดหัวตัดหาง: ผู้ผลิตบอกว่าทิ้งหัวและหางมากกว่าวิสกี้ไอริชตัวอื่น จึงเหลือความเป็นพอตสติลที่เผ็ดและเข้มข้นกว่าในเบลนด์ 40%",
+   "b.powers-gold-label.tasting.nose": "ซีเรียลและขนมปังอบใหม่กับน้ำผึ้งราด มอลต์อ่อน ใบมิ้นต์บด ยาสูบ และเครื่องเทศอ่อน",
+   "b.powers-gold-label.tasting.palate": "เนื้อกลาง ๆ กับความเป็นพอตสติลชัด: ซีเรียลทอฟฟี่และคาราเมลหวาน มอลต์ผลไม้ผุดเป็นช่วง เครื่องเทศอ่อน และโน้ตเนยที่ทำให้กลม",
+   "b.powers-gold-label.tasting.finish": "ยาวและเผ็ดละเอียด กับคาราเมลและทอฟฟี่",
+   "b.powers-gold-label.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.powers-gold-label.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
