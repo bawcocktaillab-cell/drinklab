@@ -393,6 +393,54 @@
   "b.laphroaig-quarter-cask.confidence_layer3.cocktails": "จากการปฏิบัติเรื่องสัดส่วนและการปรับ",
   "b.laphroaig-quarter-cask.confidence_layer3.history_timeline": "ตรวจสอบแล้ว",
   "b.laphroaig-quarter-cask.confidence_layer3.guest_script": "ไทยที่เอเจนต์เขียน",
-  "b.laphroaig-quarter-cask.confidence_layer3.images": "URL จากหน้าที่อ้างถึง"
+  "b.laphroaig-quarter-cask.confidence_layer3.images": "URL จากหน้าที่อ้างถึง",
+  "b.ardbeg-uigeadail.whisky_spec.casks": "โอ๊กอเมริกันเบอร์เบินเก่าและถังเชอร์รีเก่า",
+  "b.ardbeg-uigeadail.whisky_spec.chill_filtration": "ไม่กรองด้วยความเย็น ตามแหล่งข้อมูลที่อ้างถึง",
+  "b.ardbeg-uigeadail.whisky_spec.bottling_strength": "ความแรงล็อต ราว 54%",
+  "b.laphroaig-quarter-cask.whisky_spec.casks": "ถังเบอร์เบินเก่า แล้วต่อด้วยถังควอเตอร์ (ราว 125 ลิตร)",
+  "b.laphroaig-quarter-cask.whisky_spec.chill_filtration": "ไม่กรองด้วยความเย็น ตามแหล่งข้อมูลที่อ้างถึง"
+ },
+ "drinks": {
+  "Blood and Sand": "บลัดแอนด์แซนด์",
+  "Boulevardier": "บูเลอวาร์ดิเย",
+  "Corn n' Oil": "คอร์นแอนด์ออยล์",
+  "Godfather": "กอดฟาเธอร์",
+  "Hot Toddy": "ฮอต ทอดดี",
+  "Irish Coffee": "ไอริช คอฟฟี",
+  "Irish Whiskey Sour": "ซาวเออร์วิสกี้ไอริช",
+  "Kentucky Mule": "เคนทักกี มูล",
+  "Manhattan": "แมนฮัตตัน",
+  "Mint Julep": "มินต์ จูเลป",
+  "Old Fashioned": "โอลด์แฟชั่น",
+  "Penicillin": "เพนิซิลลิน",
+  "Rob Roy": "ร็อบรอย",
+  "Rusty Nail": "รัสตี เนล",
+  "Sazerac": "ซาซีแรก",
+  "Sipping neat": "ดื่มเปล่า",
+  "Sipping with water": "ดื่มเปล่าพร้อมน้ำ",
+  "Tipperary": "ทิปเปอแรรี",
+  "Whiskey Highball": "ไฮบอลวิสกี้",
+  "Whiskey Sour": "ซาวเออร์วิสกี้",
+  "Whisky Highball": "ไฮบอลวิสกี้",
+  "Whisky Sour": "ซาวเออร์วิสกี้"
+ },
+ "glasses": {
+  "Copper mug or highball": "แก้วทองแดงหรือไฮบอล",
+  "Coupe": "คูเป้",
+  "Highball": "ไฮบอล",
+  "Julep cup": "ถ้วยจูเลป",
+  "Mug": "แก้วมีหู",
+  "Rocks": "แก้วร็อกส์",
+  "Rocks or coupe": "ร็อกส์หรือคูเป้",
+  "Rocks with one big cube": "ร็อกส์กับน้ำแข็งก้อนใหญ่หนึ่งก้อน",
+  "Stemmed Irish coffee glass": "แก้วไอริชคอฟฟีก้านสูง"
+ },
+ "methods": {
+  "Build": "ประกอบในแก้ว",
+  "Build over crushed ice": "ประกอบเหนือน้ำแข็งบด",
+  "Pour": "ริน",
+  "Shake": "เชค",
+  "Shake, float": "เชคและลอยหน้า",
+  "Stir": "คน"
  }
 }
