@@ -1,0 +1,103 @@
+{
+ "en": {
+  "id": "glenlivet-founders-reserve",
+  "name": "The Glenlivet Founder's Reserve",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Speyside",
+  "style_family": "Speyside single malt",
+  "style_key": "scotch-speyside",
+  "family": "scotch",
+  "what_makes_it_different": "The no-age Glenlivet built on first-fill American oak for a softer, more citrus-sweet style than the 12. It is one of the biggest single malts sold in Thailand and usually the cheapest Glenlivet on the shelf.",
+  "production": {
+   "method": "Single malt, first-fill American oak",
+   "ageing": "No age statement",
+   "defining_step": "First-fill American oak for sweetness and citrus"
+  },
+  "tasting": {
+   "nose": "Orange, pear drop and vanilla",
+   "palate": "Soft citrus, honey, vanilla and a light malt",
+   "finish": "Short and sweet",
+   "overall": "Soft, sweet and citrusy: the easy Glenlivet for a highball or a first single malt"
+  },
+  "history": "Launched in 2015 to honour George Smith, the founder; it replaced the 12 as the entry bottle in several markets including Thailand.",
+  "bartender_use": {
+   "role": "The entry single malt for highballs",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Highball, or over ice.",
+   "thai_bar_note": "About 2,400 baht and stocked widely in Thai shops; the cheapest recognisable single malt to put in front of a guest."
+  },
+  "thai_availability": {
+   "note": "whiskystorethai, thebottlesbkk and gulpbkk list it at about 2,400 baht."
+  },
+  "guest_script": {
+   "thai": "เกลนลิเวต ฟาวเดอร์ส รีเสิร์ฟ ครับ ไม่ระบุอายุ บ่มถังอเมริกันมือหนึ่ง ส้มกับวานิลลา เบา ๆ ทําไฮบอลล์ดีมากครับ",
+   "phonetic": "Glenlivet Founder's Reserve: glen-li-vet fau-der ri-sef",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "The Glenlivet Founder's Reserve: no age statement, first-fill American oak. Orange and vanilla, light. Very good in a highball."
+  },
+  "selection_guide": {
+   "bar_value": "The entry single malt, about 8 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.theglenlivet.com/",
+    "publisher": "The Glenlivet",
+    "supports": "No age statement, first-fill American oak, 40%"
+   },
+   {
+    "url": "https://whiskystorethai.com/",
+    "publisher": "Whisky Store Thai",
+    "supports": "Thai listing about 2,400 baht"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "glenlivet founders reserve 40% เกลนลิเวต",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.glenlivet-founders-reserve.name_th": "เดอะ เกลนลิเวต ฟาวเดอร์ส รีเสิร์ฟ",
+   "b.glenlivet-founders-reserve.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "b.glenlivet-founders-reserve.what_makes_it_different": "เกลนลิเวตที่ไม่ระบุอายุ สร้างบนถังอเมริกันมือหนึ่ง จึงนุ่มและหวานซิตรัสกว่ารุ่น 12 เป็นซิงเกิลมอลต์ที่ขายดีที่สุดตัวหนึ่งในไทย และมักเป็นเกลนลิเวตที่ถูกที่สุดบนชั้น",
+   "b.glenlivet-founders-reserve.tasting.nose": "ส้ม แพร์ลูกอม และวานิลลา",
+   "b.glenlivet-founders-reserve.tasting.palate": "ซิตรัสนุ่ม น้ำผึ้ง วานิลลา และมอลต์อ่อน",
+   "b.glenlivet-founders-reserve.tasting.finish": "สั้นและหวาน",
+   "b.glenlivet-founders-reserve.tasting.overall": "นุ่ม หวาน และซิตรัส เป็นเกลนลิเวตง่าย ๆ สำหรับไฮบอลล์หรือซิงเกิลมอลต์ขวดแรก",
+   "b.glenlivet-founders-reserve.bartender_use.role": "ซิงเกิลมอลต์ตัวเริ่มต้นสำหรับไฮบอลล์",
+   "b.glenlivet-founders-reserve.bartender_use.thai_bar_note": "ราว 2,400 บาทและมีเกือบทุกที่ในไทย เป็นซิงเกิลมอลต์ที่ถูกราคาที่สุดที่ยังเป็นชื่อที่คนรู้จัก",
+   "b.glenlivet-founders-reserve.thai_availability.note": "whiskystorethai thebottlesbkk และ gulpbkk ลงไว้ราว 2,400 บาท",
+   "b.glenlivet-founders-reserve.selection_guide.bar_value": "ซิงเกิลมอลต์ตัวเริ่มต้น ประมาณ 8 แก้ว",
+   "b.glenlivet-founders-reserve.production.method": "ซิงเกิลมอลต์ในถังโอ๊คอเมริกันมือหนึ่ง",
+   "b.glenlivet-founders-reserve.production.defining_step": "ถังโอ๊คอเมริกันมือหนึ่งให้ความหวานและซิตรัส",
+   "b.glenlivet-founders-reserve.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.glenlivet-founders-reserve.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
