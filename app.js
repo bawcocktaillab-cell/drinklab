@@ -1114,7 +1114,8 @@ function brandExtras(b) {
     agave: 'อากาเว', ageing: 'การบ่ม', nom: 'เลข NOM', distillery: 'โรงกลั่น',
     cooking: 'วิธีอบอากาเว', expressions: 'รุ่นที่ผลิต', water: 'น้ำ', rice: 'ข้าว',
     yeast: 'ยีสต์', polish: 'การขัดข้าว', grades: 'เกรด', region: 'แหล่งผลิต',
-    distillation: 'การกลั่น', fermentation_cask: 'การหมักและถัง'
+    distillation: 'การกลั่น', fermentation_cask: 'การหมักและถัง',
+    base: 'วัตถุดิบหลัก', filtration: 'การกรอง', source: 'ที่มา', bottling: 'การบรรจุ'
   };
   const confRows = Object.keys(conf).map(k => `<div>${esc(isTH() ? (CONF_LB[k] || k) : k)}: <span style="color:var(--gold-2)">${esc(confTH(conf[k]))}</span></div>`).join('');
   return sec('extras', 'MORE', 'brand.availability', `
