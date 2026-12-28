@@ -639,7 +639,7 @@ function bars(b) {
   const rows = DIMS.map(d => {
     const v = Math.max(0, Math.min(5, Number(s[d] || 0)));
     const dots = [1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'on' : ''}"></i>`).join('');
-    return `<div class="bar"><span class="bl">${esc(u('intensity.' + d))}${isTH() ? `<em>${d.replace('_', ' ')}</em>` : ''}</span><span class="track">${dots}</span><b>${v}</b></div>`;
+    return `<div class="bar"><span class="bl">${esc(u('intensity.' + d))}</span><span class="track">${dots}</span><b>${v}</b></div>`;
   }).join('');
   const note = s.basis ? `<div class="bar-note">${fld('b.' + b.id + '.intensity_scores.basis', s.basis, 'span')}</div>` : '';
   return `<div class="bars">${rows}</div>${note}`;
@@ -892,8 +892,9 @@ function brandTasting(b) {
   const numish = v => typeof v === 'number' || /^\d+(\.\d+)?$/.test(String(v).trim());
   const deep = DEEP_KEYS.filter(([k]) => td[k] != null)
     .map(([k, l]) => kv(l, numish(td[k]) ? `<b>${esc(String(td[k]))}</b>` : fld('b.' + b.id + '.tasting_deep.' + k, td[k]))).join('');
+  const HOW_LB = { glass: ['แก้ว', 'Glass'], temperature: ['อุณหภูมิ', 'Temperature'], water: ['น้ำ', 'Water'] };
   const how = ['glass', 'temperature', 'water'].filter(k => ht[k])
-    .map(k => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.tasting_deep.how_to_taste.' + k, ht[k], 'span')}</div></div>`).join('');
+    .map(k => `<div class="kv"><div class="k">${esc(g2(HOW_LB[k][0], HOW_LB[k][1]))}</div><div class="v">${fld('b.' + b.id + '.tasting_deep.how_to_taste.' + k, ht[k], 'span')}</div></div>`).join('');
   return sec('tasting', 'TASTING', 'brand.tasting', `
     ${fld('b.' + b.id + '.what_makes_it_different', b.what_makes_it_different, 'p', 'f lead')}
     ${['nose', 'palate', 'finish', 'overall'].filter(k => t[k]).map(k => kv('labels.' + k, fld('b.' + b.id + '.tasting.' + k, t[k]))).join('')}
