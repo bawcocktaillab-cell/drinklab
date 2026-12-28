@@ -1,0 +1,473 @@
+{
+ "en": {
+  "id": "bookers-bourbon",
+  "name": "Booker's Bourbon",
+  "abv": "64.25%",
+  "abv_note": "Barrel proof: 128.5 proof (64.25%) for the batch reviewed; every batch differs.",
+  "country": "USA",
+  "region": "Clermont, Kentucky (Jim Beam)",
+  "base_material": "Corn, rye and malted barley",
+  "style_family": "Bourbon (barrel proof, small batch)",
+  "what_makes_it_different": "Jim Beam's barrel-proof bourbon, bottled uncut from a small batch of 6-8 year barrels: sweet wood sugars and vanilla at a strength that needs water.",
+  "production": {
+   "method": "A small batch of barrels aged 6-8 years, bottled at barrel proof without chill filtration being claimed; each release is named and dated.",
+   "ageing": "6 years 2 months for the batch reviewed; each batch is age stated.",
+   "defining_step": "Uncut, unfiltered barrel proof named after Booker Noe, who started bottling it as gifts."
+  },
+  "whiskey_spec": {
+   "type": "Straight bourbon whiskey",
+   "age_statement": "6 years 2 months (batch C06-K-8); age varies by batch",
+   "mash_bill": "77% corn, 13% rye, 10% malted barley",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "64.25% (128.5 proof) for this batch"
+  },
+  "tasting": {
+   "nose": "A strong upfront alcohol burn with oak, light floral notes and a solid nutty scent behind it.",
+   "palate": "Sweet from the wood sugars, with vanilla and raisin, then instant warmth across the mouth, ageing into aged wood and light leather.",
+   "finish": "Long and light: vanilla and fresh new wood.",
+   "overall": "Sweet wood sugars and vanilla at barrel proof, with the heat front-loaded and a gentler finish than expected.",
+   "source": "https://www.breakingbourbon.com/review/bookers-bourbon"
+  },
+  "bartender_use": {
+   "role": "The barrel-proof showpiece",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Manhattan",
+    "Whiskey Sour"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Neat pours for guests who do not know the strength",
+    "Delicate drinks"
+   ],
+   "thai_bar_note": "A talking-point bottle in Thailand: pour it with water and say the proof out loud, or it will flatten a guest's palate."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "raisin"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "rye"
+    ],
+    "sweet_syrups": [
+     "vanilla",
+     "caramel"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "cherry"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Delicate wine drinks"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Limited in Thailand through Beam Suntory's distribution; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/bookers-bourbon",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 128.5 proof; 6 years 2 months; the 77/13/10 mashbill; Booker Noe history"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Jim Beam (Beam Suntory)",
+   "year": "Booker's began as Booker Noe's holiday gifts and became a brand in the late 1980s",
+   "place": "Clermont, Kentucky",
+   "why": "Frederick Booker Noe II was Jim Beam's grandson and master distiller from 1965 to 1992, and he hand-selected barrels to give as gifts. Demand turned the gift into a brand, and it helped establish barrel-proof bourbon as a category.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/bookers-bourbon"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Limestone-filtered water (producer).",
+   "raw_material_detail": "Corn, rye and malted barley.",
+   "mash_bill": "77% corn, 13% rye, 10% malted barley.",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "batch size"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/bookers-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Proprietary.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Standard 53-gallon barrels.",
+   "char_toast": "Charred.",
+   "years_in_cask": "6 years 2 months for the batch reviewed.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "64.25% (128.5 proof) for this batch.",
+   "not_published": [
+    "fermentation",
+    "char level"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/bookers-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Alcohol and oak.",
+   "aroma_mid": "Light floral notes.",
+   "aroma_late": "Nuts.",
+   "texture_body": "Full.",
+   "sweetness": "High.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "astringency": "Medium.",
+   "finish_length": "Long.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/bookers-bourbon"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "wild-turkey-rare-breed",
+    "shared": "Both are barrel proof.",
+    "different": "Booker's is a single-age batch and hotter; Rare Breed blends three ages and is sweeter.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "knob-creek-9",
+    "shared": "Same distillery.",
+    "different": "Booker's is uncut and much stronger; Knob Creek is 50% and more approachable.",
+    "substitute": "Yes, as a step up.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "At 64% it makes a powerful Old Fashioned with a lot of ice.",
+    "beginner_mistake": "Using 60 ml and no dilution.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Its strength holds a lot of vermouth.",
+    "beginner_mistake": "Under-stirring.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Wood sugars and lemon work.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "barbecue",
+    "dark chocolate",
+    "aged cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "delicate fish"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Barrel proof",
+    "meaning": "Bottled at the strength it left the barrel; no legal definition.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Batch",
+    "meaning": "A named, dated release of a fixed number of barrels.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 2,
+   "fruity": 2,
+   "woody": 4,
+   "earthy": 1,
+   "alcohol_heat": 5
+  },
+  "all_expressions": [
+   {
+    "name": "Booker's (batch)",
+    "abv": "~64%",
+    "age": "6-8 years",
+    "production_difference": "Barrel proof, single batch",
+    "taste_difference": "Wood sugars, vanilla, heat",
+    "when_to_use": "Sipping with water",
+    "thai_availability": "Limited in Thailand"
+   },
+   {
+    "name": "Knob Creek 9",
+    "abv": "50%",
+    "age": "9 years",
+    "production_difference": "Same mashbill, 100 proof",
+    "taste_difference": "Caramel, oak, less heat",
+    "when_to_use": "Mixing, sipping",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Baker's 7",
+    "abv": "53.5%",
+    "age": "7 years",
+    "production_difference": "Single barrel, higher proof",
+    "taste_difference": "Drier, spicier",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "35 ml, 140 ml soda; at 64% it needs the length.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "45 ml, 5 ml syrup, stir long; the strength survives the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "40 ml, 25 ml lemon, 10 ml syrup; the strength takes the acid.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml with 20 ml vermouth; stir long.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml with 15 ml Drambuie; honey and barrel proof work.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "35 ml with 15 ml amaretto; the strength holds the almond.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml with 20 ml vermouth; stir long.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml to 30/30; the strength takes Campari easily.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "45 ml, 5 ml syrup, crushed ice; the ice does the dilution.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "40 ml with a smoky float; the strong base carries it.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "20 ml equal parts; too strong, dilute first.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "35 ml, 10 ml honey, lemon, extra water; it needs the water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1965-1992",
+    "event": "Booker Noe is master distiller at Jim Beam.",
+    "source": "https://www.breakingbourbon.com/review/bookers-bourbon"
+   },
+   {
+    "year": "1980s",
+    "event": "His gift barrels become the Booker's brand.",
+    "source": "https://www.breakingbourbon.com/review/bookers-bourbon"
+   }
+  ],
+  "guest_script": {
+   "thai": "บุ๊กเกอร์ส ครับ บอร์เบินบาร์เรลพรูฟ ประมาณ 64 เปอร์เซ็นต์ กลิ่นโอ๊ค วานิลลา และลูกเกด รสหวานเข้ม เผ็ดร้อน ควรเติมน้ำ ครับ",
+   "phonetic": "Booker's: buk-koes",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Booker's: barrel-proof bourbon around 64%. Oak, vanilla and raisin; sweet and hot. Add water."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/bookers-bourbon",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "64.25% for this batch; every batch has its own proof and age.",
+    "Barrel proof means water, not ice alone."
+   ],
+   "good_vs_mediocre": [
+    "Good: wood sugars, vanilla, raisin, aged wood and a long finish.",
+    "Mediocre: pure alcohol heat with no sweetness."
+   ],
+   "misconceptions": [
+    "'Booker's is a single barrel.' It is a small batch.",
+    "'Barrel proof is for experts.' It is for anyone who will add water."
+   ],
+   "bar_value": "Earns a place as the barrel-proof showpiece: 6-8 drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Bourbon",
+  "style_key": "american-bourbon",
+  "name_th": "บูเกอร์ส เบอร์เบิน",
+  "family": "american",
+  "hay": "booker's bourbon บูเกอร์ส เบอร์เบิน bourbon (barrel proof, small batch) clermont, kentucky (jim beam) american-bourbon",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.bookers-bourbon.name_th": "บูเกอร์ส เบอร์เบิน",
+   "b.bookers-bourbon.style_family": "เบอร์เบิน barrel proof",
+   "b.bookers-bourbon.what_makes_it_different": "เบอร์เบินดีกรีเต็มถังของจิม บีม บรรจุไม่เจือจางจากสมอลแบตช์ถัง 6-8 ปี: น้ำตาลไม้หวานและวานิลลาในดีกรีที่ต้องเติมน้ำ",
+   "b.bookers-bourbon.tasting.overall": "น้ำตาลไม้หวานและวานิลลาที่ดีกรีเต็มถัง ความร้อนมาข้างหน้าและท้ายนุ่มกว่าที่คิด",
+   "b.bookers-bourbon.bartender_use.role": "ขวดโชว์ดีกรีเต็มถัง",
+   "b.bookers-bourbon.bartender_use.thai_bar_note": "เป็นขวดที่คุยได้ในไทย ควรรินพร้อมน้ำและบอกดีกรีออกเสียง ไม่งั้นมันจะทำให้เพดานปากแขกแบน",
+   "b.bookers-bourbon.selection_guide.bar_value": "ควรมีเป็นขวดโชว์ดีกรีเต็มถัง ประมาณ 6-8 แก้ว",
+   "b.bookers-bourbon.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.bookers-bourbon.history.why": "เฟรเดอริก บุ๊กเกอร์ โนที่ 2 เป็นหลานของจิม บีม และมาสเตอร์ดิสทิลเลอร์ปี 1965 ถึง 1992 เขาคัดถังด้วยมือไว้ให้เป็นของขวัญ ความต้องการเปลี่ยนของขวัญให้เป็นแบรนด์ และช่วยให้บอร์เบินบาร์เรลพรูฟกลายเป็นหมวด",
+   "b.bookers-bourbon.production.method": "แบทช์เล็กจากถังอายุ 6-8 ปี บรรจุที่บาร์เรลพรูฟโดยไม่ได้อ้างว่ากรองเย็น แต่ละรุ่นมีชื่อและวันที่",
+   "b.bookers-bourbon.production.defining_step": "บาร์เรลพรูฟที่ไม่เจือจางและไม่กรอง ตั้งชื่อตามบุ๊กเกอร์ โนที่เริ่มบรรจุมันเป็นของขวัญ",
+   "b.bookers-bourbon.tasting.nose": "แอลกอฮอล์ร้อนชัดตอนต้น กับโอ๊ค กลิ่นดอกไม้อ่อน และกลิ่นถั่วแน่น ๆ อยู่ข้างหลัง",
+   "b.bookers-bourbon.tasting.palate": "หวานจากน้ำตาลในไม้ กับวานิลลาและลูกเกด แล้วความร้อนแล่นทั่วปากทันที ค่อย ๆ กลายเป็นไม้เก่าและหนังอ่อน",
+   "b.bookers-bourbon.tasting.finish": "ยาวและเบา: วานิลลาและไม้ใหม่สด",
+   "b.bookers-bourbon.thai_availability.note": "มีจำกัดในไทยผ่านตัวแทนของบีม ซันโทรี แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.bookers-bourbon.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
