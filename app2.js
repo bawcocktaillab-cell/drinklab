@@ -1034,11 +1034,19 @@ function catSpec(b) {
   /* Tequila: the pair a bartender checks is the real distillery plus the NOM.
      A conflicting or unconfirmed NOM renders with its note rather than vanishing. */
   if (b.nom || b.distillery_real) {
+    /* these four rows print the record value directly, so a value with no Thai overlay showed
+       English in Thai mode; route them through the overlay first, then the vocabulary */
+    const tv = (path, en) => {
+      if (en == null || String(en).trim() === '') return en;
+      const t = S.th.fields['b.' + b.id + '.' + path];
+      if (isTH() && t) return t;
+      return isTH() ? (thOf(String(en)) || en) : en;
+    };
     const rows = [
-      [g2('โรงกลั่นที่ผลิตจริง', 'Distillery'), b.distillery_real || b.distillery],
+      [g2('โรงกลั่นที่ผลิตจริง', 'Distillery'), tv('distillery_real', b.distillery_real || b.distillery)],
       ['NOM', b.nom],
-      [g2('วิธีอบอากาเว', 'Cooking'), b.cooking_method],
-      [g2('เมือง', 'Town'), b.town],
+      [g2('วิธีอบอากาเว', 'Cooking'), tv('cooking_method', b.cooking_method)],
+      [g2('เมือง', 'Town'), tv('town', b.town)],
     ].filter(([, v]) => v != null && String(v).trim() !== '');
     const note = b.nom_note ? `<div class="bar-note" style="margin-top:6px">${esc(b.nom_note)}</div>` : '';
     /* Never let an unconfirmed NOM read as a settled fact: it carries a chip right on the row. */
