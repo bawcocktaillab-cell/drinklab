@@ -957,6 +957,10 @@ const CONF = {
 };
 const confTH = c => (CONF[c] ? CONF[c][isTH() ? 0 : 1] : c);
 
+const HAS_TH = (x) => /[\u0E00-\u0E7F]/.test(String(x == null ? '' : x));
+/* a per-bottle overlay value that is still Latin (e.g. "Build") must not beat the global
+   method/glass map: prefer the value that actually carries Thai */
+function thOr(tv, fallback) { return HAS_TH(tv) ? tv : (fallback || ''); }
 function biText(th, en, cls = '') {
   if (!th) return `<span class="bi en-fallback ${cls}"><span class="en">${esc(en)}</span></span>`;
   return `<span class="bi ${cls}"><span class="th">${esc(th)}</span><span class="en">${esc(en)}</span></span>`;
@@ -969,8 +973,8 @@ function drinkBlock(b, c, i, base) {
     <h4>${drinkLink(c.name, "dl")}</h4>
     
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
-    <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.fields[base + '.method'] || mth, c.method)}</div>
-    ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(gth, c.glass)}</div>` : ''}
+    <div class="line"><b>${esc(u('labels.method'))}</b>${biText(thOr(S.th.fields[base + '.method'], mth), c.method)}</div>
+    ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(thOr(S.th.fields[base + '.glass'], gth), c.glass)}</div>` : ''}
     ${c.adjustment ? `<div class="adj"><b style="display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px">${esc(u('labels.adjust'))}</b>${fld(base + '.adjustment', c.adjustment, 'span')}</div>` : ''}
     ${c.source && /^https?:/.test(c.source) ? `<div class="src"><a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.source.replace(/^https?:\/\//, '').slice(0, 52))}</a></div>` : ''}
   </div>`;
@@ -1029,7 +1033,7 @@ function brandRecipes(b) {
     return `<div class="drink">
       <h4>${drinkLink(c.name, "dl")}</h4>
       <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
-      <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.fields['b.' + b.id + '.must_know_recipes[' + i + '].method'] || S.th.methods[c.method], c.method)}</div>
+      <div class="line"><b>${esc(u('labels.method'))}</b>${biText(thOr(S.th.fields['b.' + b.id + '.must_know_recipes[' + i + '].method'], S.th.methods[c.method]), c.method)}</div>
       ${c.why ? `<div class="line"><b>${esc(u('labels.why'))}</b>${fld('b.' + b.id + '.must_know_recipes[' + i + '].why', c.why, 'span')}</div>` : ''}
       ${c.beginner_mistake ? `<div class="line"><b>${esc(u('labels.mistake'))}</b>${fld('b.' + b.id + '.must_know_recipes[' + i + '].beginner_mistake', c.beginner_mistake, 'span')}</div>` : ''}
     </div>`;
