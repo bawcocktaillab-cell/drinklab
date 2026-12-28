@@ -409,6 +409,17 @@ Object.assign(LEX, {
   'orange juice': 'น้ำส้ม', 'orange': 'ส้ม', 'cherry': 'เชอร์รี่', 'mint leaves': 'ใบมินต์',
   'hot water': 'น้ำร้อน', 'egg white': 'ไข่ขาว', 'dashes': 'แดช', 'soda': 'โซดา'
 });
+/* food and pairing words: without these a pairing chip printed its English word on a Thai page */
+Object.assign(LEX, {
+  'delicate seafood': 'อาหารทะเลรสอ่อน', 'delicate desserts': 'ของหวานรสอ่อน',
+  'dessert drinks': 'เครื่องดื่มของหวาน', 'smoked fish': 'ปลารมควัน', 'blue cheese': 'บลูชีส',
+  'barbecue': 'บาร์บีคิว', 'oysters': 'หอยนางรม', 'cream': 'ครีม', 'fig': 'มะเดื่อ',
+  'lime': 'มะนาว', 'pineapple': 'สับปะรด', 'seaweed': 'สาหร่าย', 'black pepper': 'พริกไทยดำ',
+  'white pepper': 'พริกไทยขาว', 'liquorice': 'ชะเอม', 'rosemary': 'โรสแมรี่', 'clove': 'กานพลู',
+  'ginger ale': 'จินเจอร์เอล', 'orange bitters': 'ออเรนจ์บิตเทอร์ส', 'sweet vermouth': 'เวอร์มุตหวาน',
+  'Angostura': 'อังกอสตูรา', 'apple': 'แอปเปิล', 'apricot': 'แอปริคอต', 'tarragon': 'ทาร์ราคอน',
+  'demerara': 'ดีเมอรารา', 'honey': 'น้ำผึ้ง', 'water': 'น้ำ'
+});
 const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
 const UNITS = {
   ml: 'มล.', tsp: 'ชช.', tbsp: 'ชซ.', dash: 'แดช', dashes: 'แดช', drop: 'หยด', drops: 'หยด',
