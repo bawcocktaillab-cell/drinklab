@@ -1450,50 +1450,50 @@
    "name_en": "Nemiroff De Luxe Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "ยูเครน",
+   "country": "Ukraine",
    "region": "Nemyriv",
-   "base_material": "ข้าวสาลี",
-   "distillation": "กลั่นหลายครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "base_material": "Wheat",
+   "distillation": "Distilled several times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้ายูเครนจากโรงกลั่นเนมีริฟที่กรองถึง 11 ขั้น ให้กลิ่นสะอาดและเนื้อกลมกว่าวอดก้ายูเครนทั่วไป",
+   "what_makes_it_different": "A Ukrainian vodka from the Nemyriv distillery, filtered in 11 stages, which gives a clean aroma and a rounder body than most Ukrainian vodkas.",
    "production": {
-    "method": "หมักข้าวสาลี กลั่นหลายรอบ กรอง 11 ขั้น แล้วเจือจางถึง 40%",
-    "still": "หอกลั่นต่อเนื่อง",
-    "ageing": "ไม่มี",
-    "defining_step": "การกรอง 11 ขั้น (11 stages of filtration)",
-    "detail": "วัตถุดิบ: ข้าวสาลีและน้ำจากบ่อท้องถิ่น การกลั่น: กลั่นหลายรอบในหอกลั่นต่อเนื่อง แล้วกรองต่ออีก 11 ขั้น การกรอง: กรอง 11 ขั้น แหล่งน้ำ: น้ำจากบ่อท้องถิ่นที่เนมีริฟ โรงกลั่นและที่ตั้ง: โรงกลั่น Nemyriv ยูเครน ดีกรี: 40% เป็นมาตรฐาน",
+    "method": "Wheat fermented, distilled several times, filtered in 11 stages and diluted to 40%",
+    "still": "Continuous still",
+    "ageing": "None",
+    "defining_step": "11 stages of filtration",
+    "detail": "Base material: wheat. Distillation: several passes in a continuous still. Filtration: 11 stages. Water: water from the local well at Nemyriv. Distillery and location: the Nemyriv distillery, Ukraine. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ขนมปังอบแห้งและพริกไทย",
-    "palate": "สะอาด กลม ปลายหวานเบา",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ขนมปังอบแห้งและพริกไทย รส: สะอาด กลม ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อกลมกว่าวอดก้ายูเครนราคาประหยัดทั่วไป"
+    "nose": "Dried bread and pepper",
+    "palate": "Clean and round, a light sweetness on the finish",
+    "finish": "Medium",
+    "overall": "Nose: dried bread and pepper. Palate: clean and round, with a light sweetness on the finish. Finish: medium. Body and mouthfeel: repeated distillation and 11 filtration stages leave a clean aroma and a round body. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "well ระดับกลางถึงพรีเมียมที่ดื่มเดี่ยวได้",
+    "role": "A mid-to-premium well that can be served neat",
     "classic_drinks": [
      "Vodka Martini",
      "Moscow Mule",
      "Bloody Mary"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่ควรใช้ในเมนูที่ต้องการกลิ่นซิตรัสชัด",
-    "thai_bar_note": "เป็นวอดก้ายูเครนที่ราคาไม่สูงและเนื้อดี ใช้เป็น well ระดับกลางได้ และเป็นทางเลือกแทนวอดก้ารัสเซียเมื่อลูกค้าถามหา"
+    "mixing_or_sipping": "Both, neat or mixed",
+    "avoid": "Not for a drink that needs a clear citrus note",
+    "thai_bar_note": "A Ukrainian vodka at a low price with a good body; it works as a mid-level well and as the alternative when a guest asks for something other than Russian."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/nemiroff/nemiroff-de-luxe-vodka/",
      "publisher": "Master of Malt",
-     "supports": "40%, ยูเครน, กรอง 11 ขั้น, รสสะอาดและกลม"
+     "supports": "40%, Ukraine, 11 stages of filtration, a clean and round taste"
     }
    ],
    "confidence": {
@@ -1511,30 +1511,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "โรงกลั่น Nemyriv",
-    "year": "1872",
-    "place": "Nemyriv ยูเครน",
-    "why": "โรงกลั่นที่เนมีริฟก่อตั้งตั้งแต่ปี 1872 และแบรนด์เนมิรอฟกลับมาทำตลาดใหม่หลังยูเครนเป็นเอกราช โดยเน้นการกรองหลายขั้นเป็นจุดขาย",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Nemyriv, Ukraine",
+    "why": "The distillery at Nemyriv was founded in 1872, and the brand was relaunched after Ukrainian independence. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/nemiroff/nemiroff-de-luxe-vodka/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ขนมปังอบแห้ง",
-    "aroma_mid": "พริกไทย",
-    "aroma_late": "ธัญพืช",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Dried bread",
+    "aroma_mid": "Pepper",
+    "aroma_late": "Grain",
+    "texture_body": "Medium",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/nemiroff/nemiroff-de-luxe-vodka/"
     ],
@@ -1543,80 +1543,80 @@
    "category_comparison": [
     {
      "vs": "Russian Standard Original",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Russian Standard Original uses Russian wheat; this bottle uses Ukrainian wheat. Different distillation: eight times according to the producer (Imperia line) against several passes. Different filtration: quartz (Imperia line) against 11 stages. Strength: not stated on the sources checked against 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Stolichnaya Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Stolichnaya Vodka uses wheat and rye; this bottle uses wheat. Different distillation: three times by the company, four by other sources, against several passes. Different filtration: quartz and birch charcoal against 11 stages. Strength: not stated on the sources checked against 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Beluga Noble Russian Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Beluga Noble uses malt spirit and wheat; this bottle uses wheat. Different distillation: Beluga does not state the number of passes; this bottle several. Different filtration: sand and honey cloth per some sources against 11 stages. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "เนื้อกลมรองรับเวอร์มุธ",
-     "beginner_mistake": "แช่เย็นไม่พอ",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Moscow Mule",
-     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
      "method": "Build",
      "glass": "Mug",
-     "adjustment": "50 มล.",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "การกรองหลายขั้น (multi-stage filtration)",
-     "meaning": "จำนวนขั้นกรองที่ผู้ผลิตระบุ ยิ่งหลายขั้นยิ่งจับอนุภาคละเอียด แต่ไม่ได้แปลว่ากลิ่นดีขึ้นเสมอ",
+     "term": "Multi-stage filtration",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/nemiroff/nemiroff-de-luxe-vodka/"
     },
     {
-     "term": "กรอง: กรอง 11 ขั้น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: 11 stages",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/nemiroff/nemiroff-de-luxe-vodka/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 1,
     "sour": 0,
     "bitter": 0,
@@ -1631,58 +1631,60 @@
    "guest_script": {
     "thai": "เนมิรอฟ ดีลักซ์ครับ 40% จากยูเครน ข้าวสาลี กรอง 11 ขั้น กลิ่นสะอาด เนื้อกลมครับ",
     "phonetic": "Nemiroff: ne-mi-ROFF",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Nemiroff comes from the Nemyriv distillery in Ukraine, founded in 1872, and it is filtered in 11 stages, which is the brand's main claim. Nose is dried bread and pepper; the palate is clean and round with a light sweetness; the finish is medium. It is a good mid-level well and a fair answer when a guest asks for something that is not Russian."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "โรงกลั่นยูเครนเก่าแก่ปี 1872 และการกรอง 11 ขั้น",
-    "note": "อ่านฉลาก: ระบุ 11 stages of filtration และประเทศยูเครน, 40% เกณฑ์แยกของดีกับของธรรมดา: กลิ่นสะอาดปลายกลม ตรงข้ามกับปลายขม ใช้ในบาร์: well ระดับกลางที่ดื่มเดี่ยวได้"
+    "bar_value": "A Ukrainian distillery from 1872 and 11 stages of filtration.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: a Ukrainian distillery from 1872 and 11 stages of filtration.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/48327_source_1783264835.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/nemiroff/nemiroff-de-luxe-vodka/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "nemiroff Nemiroff De Luxe Vodka 40% เนมิรอฟ",
-   "base_detail": "ข้าวสาลีและน้ำจากบ่อท้องถิ่น",
-   "distillation_detail": "กลั่นหลายรอบในหอกลั่นต่อเนื่อง แล้วกรองต่ออีก 11 ขั้น",
-   "filtration": "กรอง 11 ขั้น",
-   "water_source": "น้ำจากบ่อท้องถิ่นที่เนมีริฟ",
-   "made_in": "โรงกลั่น Nemyriv ยูเครน",
-   "abv_variants": "40% เป็นมาตรฐาน",
+   "hay": "nemiroff de luxe 40% ukraine",
+   "base_detail": "Wheat",
+   "distillation_detail": "Distilled several times, then filtered in 11 stages",
+   "filtration": "11 stages",
+   "water_source": "Water from the local well at Nemyriv",
+   "made_in": "Nemyriv distillery, Ukraine",
+   "abv_variants": "40% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Russian Standard Original: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Stolichnaya Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Russian Standard Original: both are unflavoured vodkas and work in the same cocktails; they differ in base (Russian wheat against Ukrainian wheat), distillation (eight times per the producer against several passes), filtration (quartz against 11 stages) and strength (not stated against 40%). Against Stolichnaya Vodka: same shared ground; they differ in base (wheat and rye against wheat), distillation (three times by the company against several passes), filtration (quartz and birch charcoal against 11 stages) and strength (not stated against 40%). Against Beluga Noble: same shared ground; they differ in base (malt spirit and wheat against wheat), distillation (number not stated against several passes), filtration (sand and honey cloth per some sources against 11 stages) and both are 40%.",
    "all_expressions": [
     {
      "name": "Nemiroff De Luxe",
      "abv": "40%",
-     "production_difference": "กรอง 11 ขั้น",
-     "taste_difference": "สะอาด กลม",
-     "when_to_use": "ผสมและดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "11 stages of filtration",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     },
     {
      "name": "Nemiroff Original",
      "abv": "40%",
-     "production_difference": "รุ่นพื้นฐาน กรองน้อยขั้นกว่า",
-     "taste_difference": "กลิ่นธัญพืชชัดกว่า",
-     "when_to_use": "ผสม",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "The basic release, filtered in fewer stages",
+     "taste_difference": "A stronger grain note",
+     "when_to_use": "Mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "ไลน์นี้มี De Luxe และ Original ขวดนี้คือ De Luxe ซึ่งกรองมากขั้นกว่า",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: 11 stages of filtration คือกรอง 11 ขั้น, De Luxe คือชื่อรุ่น, ผลิตที่ Nemyriv ประเทศยูเครน",
-   "name": "Nemiroff De Luxe Vodka"
+   "all_expressions_note": "This line has more than one release, including Nemiroff Original at 40%. This bottle is Nemiroff De Luxe. Differences between releases come from filtration and distillation, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Nemiroff De Luxe Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "vestal",
@@ -1690,50 +1692,50 @@
    "name_en": "Vestal Vodka",
    "abv": "37.6%",
    "abv_note": "",
-   "country": "โปแลนด์ (แบรนด์สหราชอาณาจักร)",
-   "region": "โปแลนด์",
-   "base_material": "ไรย์และธัญพืชโปแลนด์",
-   "distillation": "กลั่นแบบ small batch",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "Poland",
+   "region": "Poland",
+   "base_material": "Polish rye and grain",
+   "distillation": "Small-batch distillation",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าที่ผสมไรย์กับธัญพืชและใช้น้ำบาดาลอาร์ทีเซียน ดีกรี 37.6% จึงเบาและแห้ง ปลายมีพริกไทยแบบไรย์",
+   "what_makes_it_different": "A blend of rye and grain diluted with artesian well water, bottled at 37.6% rather than rounded up to 40, which leaves it light and dry with a rye pepper finish.",
    "production": {
-    "method": "หมักไรย์และธัญพืช กลั่นแบบ small batch แล้วเจือจางด้วยน้ำบาดาลอาร์ทีเซียนถึง 37.6%",
-    "still": "หม้อกลั่น small batch",
-    "ageing": "ไม่มี",
-    "defining_step": "ส่วนผสมไรย์กับธัญพืชและดีกรี 37.6% ที่ไม่ปัดขึ้นเป็น 40%",
-    "detail": "วัตถุดิบ: ไรย์และธัญพืชโปแลนด์ผสมกัน การกลั่น: กลั่นแบบ small batch ในโรงกลั่นโปแลนด์ (ไม่เปิดเผยจำนวนครั้ง) การกรอง: กรองเบา ๆ แหล่งน้ำ: น้ำบาดาลอาร์ทีเซียน โรงกลั่นและที่ตั้ง: โรงกลั่นในโปแลนด์ให้แบรนด์สหราชอาณาจักร ดีกรี: 37.6% เป็นมาตรฐาน",
+    "method": "Rye and grain fermented and distilled in small batches, then diluted with artesian well water to 37.6%",
+    "still": "Small-batch pot still",
+    "ageing": "None",
+    "defining_step": "The rye-and-grain blend, and 37.6%, a strength that is not rounded up to 40%",
+    "detail": "Base material: Polish rye and grain. Distillation: in small batches, the number of passes not disclosed. Filtration: a light filtration. Water: artesian well water. Distillery and location: a distillery in Poland, for a British brand. Strength: 37.6%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ไรย์พริกไทยและธัญพืชแห้ง",
-    "palate": "แห้ง เครื่องเทศ ปลายขนมปัง",
-    "finish": "กลางและแห้ง",
-    "overall": "กลิ่น: ไรย์พริกไทยและธัญพืชแห้ง รส: แห้ง เครื่องเทศ ปลายขนมปัง ปลาย: กลางและแห้ง เนื้อและปาก: เนื้อบางกว่า 40% แต่ปลายยาวกว่าเพราะไรย์"
+    "nose": "Rye pepper and dry grain",
+    "palate": "Dry and spicy, bread on the finish",
+    "finish": "Medium and dry",
+    "overall": "Nose: rye pepper and dry grain. Palate: dry and spicy, with bread on the finish. Finish: medium and dry. Body and mouthfeel: rye and the low strength leave a light, dry body, which is what makes it a martini vodka. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าสำหรับมาร์ตินี่และ Bloody Mary ที่ต้องการความแห้ง",
+    "role": "A vodka for martinis and Bloody Marys that need dryness",
     "classic_drinks": [
      "Vodka Martini",
      "Bloody Mary",
      "Vesper"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะผสมกับมิกเซอร์หวาน",
-    "thai_bar_note": "เป็นวอดก้าสายแห้งที่เหมาะกับมาร์ตินี่ ใช้เป็นขวดทางเลือกให้ลูกค้าที่บอกว่าวอดก้าธรรมดาหวานเกิน"
+    "mixing_or_sipping": "Both, neat or mixed",
+    "avoid": "Not one to mix with a sweet mixer",
+    "thai_bar_note": "A dry vodka that suits a martini; offer it to a guest who says ordinary vodka is too sweet."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.masterofmalt.com/vodka/vestal/vestal-vodka/",
      "publisher": "Master of Malt",
-     "supports": "37.6%, ไรย์และธัญพืชโปแลนด์ น้ำบาดาลอาร์ทีเซียน รสแห้งและเผ็ด"
+     "supports": "37.6%, Polish rye and grain, artesian well water, a dry and peppery taste"
     }
    ],
    "confidence": {
@@ -1751,30 +1753,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "โปแลนด์",
-    "why": "เป็นแบรนด์เล็กที่ตั้งใจทำวอดก้าไรย์โปแลนด์แบบไม่เจือจางจนถึง 40% เพื่อให้ปลายแห้งและมีเครื่องเทศชัด",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Poland",
+    "why": "Not stated: neither the founding year nor the place, which is Poland. This bottle is Vestal, a British brand made at a Polish distillery. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.masterofmalt.com/vodka/vestal/vestal-vodka/"
     ],
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ไรย์พริกไทย",
-    "aroma_mid": "ธัญพืชแห้ง",
-    "aroma_late": "ขนมปัง",
-    "texture_body": "บางถึงกลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Rye pepper",
+    "aroma_mid": "Dry grain",
+    "aroma_late": "Bread",
+    "texture_body": "Thin to medium",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.masterofmalt.com/vodka/vestal/vestal-vodka/"
     ],
@@ -1783,80 +1785,80 @@
    "category_comparison": [
     {
      "vs": "Wyborowa Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Wyborowa Vodka uses 100% rye; this bottle blends rye with other Polish grain. Different distillation: Wyborowa is distilled once in small pot stills; this bottle in small batches, number of passes not disclosed. Different filtration: Wyborowa does not disclose it; this bottle a light filtration. Strength: 40% against 37.6%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Sobieski Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Sobieski Vodka uses Dańkowskie rye; this bottle blends rye with other Polish grain. Different distillation: five times according to the brand against small-batch, number not disclosed. Different filtration: Sobieski does not disclose it; this bottle a light filtration. Strength: 40% against 37.6%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Belvedere Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นแบบ small batch; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 37.6%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Belvedere Vodka uses 100% Dańkowskie rye; this bottle blends rye with other Polish grain. Different distillation: four columns according to the brand against small-batch. Different filtration: Belvedere does not disclose it; this bottle a light filtration. Strength: 40% against 37.6%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "ความแห้งของไรย์เข้ากับเวอร์มุธ",
-     "beginner_mistake": "คนนานจนปลายพริกไทยหาย",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Bloody Mary",
-     "ratio": "วอดก้า 45 มล. น้ำมะเขือเทศ 90 มล. เลมอน 15 มล.",
-     "method": "Roll",
-     "glass": "Highball",
-     "adjustment": "45 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "ไรย์ (rye)",
-     "meaning": "ธัญพืชที่ให้น้ำตาลน้อยและกลิ่นพริกไทยแห้ง วอดก้าไรย์จึงมักปลายแห้งและเผ็ดกว่า",
+     "term": "Rye",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.masterofmalt.com/vodka/vestal/vestal-vodka/"
     },
     {
-     "term": "กรอง: กรองเบา ๆ",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: a light filtration",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.masterofmalt.com/vodka/vestal/vestal-vodka/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 0,
     "sour": 0,
     "bitter": 0,
@@ -1871,50 +1873,52 @@
    "guest_script": {
     "thai": "เวสทัลครับ 37.6% ไรย์กับธัญพืชโปแลนด์ น้ำบาดาล กลิ่นแห้ง ๆ พริกไทย ปลายยาว เหมาะมาร์ตินี่ครับ",
     "phonetic": "Vestal: VES-tal",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Vestal is rye blended with Polish grain, distilled in small batches and diluted with artesian well water, and it is bottled at 37.6% instead of being rounded up to 40. That is deliberate: it keeps the spirit light and dry, with rye pepper and dry grain on the nose, a spicy palate and a dry finish. Offer it for a martini or a Bloody Mary, or to a guest who finds ordinary vodka sweet."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ไรย์ผสมธัญพืชและน้ำบาดาลอาร์ทีเซียน ดีกรี 37.6%",
-    "note": "อ่านฉลาก: ระบุ 37.6% และ rye, เกณฑ์แยกของดีกับของธรรมดา: ปลายพริกไทยแห้ง ตรงข้ามกับปลายหวาน ใช้ในบาร์: ขวดทางเลือกสำหรับมาร์ตินี่แห้ง"
+    "bar_value": "Rye blended with grain and diluted with artesian well water, at 37.6% rather than 40%.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: rye blended with grain and diluted with artesian well water, at 37.6% rather than 40%.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://cdn11.bigcommerce.com/s-e8lbekfe7c/images/stencil/1024w/attribute_rule_images/99179_source_1790537471.jpg?compression=lossy",
     "source_page": "https://www.masterofmalt.com/vodka/vestal/vestal-vodka/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "vestal Vestal Vodka 37.6% เวสทัล",
-   "base_detail": "ไรย์และธัญพืชโปแลนด์ผสมกัน",
-   "distillation_detail": "กลั่นแบบ small batch ในโรงกลั่นโปแลนด์ (ไม่เปิดเผยจำนวนครั้ง)",
-   "filtration": "กรองเบา ๆ",
-   "water_source": "น้ำบาดาลอาร์ทีเซียน",
-   "made_in": "โรงกลั่นในโปแลนด์ให้แบรนด์สหราชอาณาจักร",
-   "abv_variants": "37.6% เป็นมาตรฐาน",
+   "hay": "vestal vodka 37.6% poland",
+   "base_detail": "Polish rye and grain",
+   "distillation_detail": "Small-batch distillation, number of passes not disclosed",
+   "filtration": "A light filtration",
+   "water_source": "Artesian well water",
+   "made_in": "A distillery in Poland, for a British brand",
+   "abv_variants": "37.6% as the standard",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Wyborowa Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%. เทียบกับ Sobieski Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%. เทียบกับ Belvedere Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นแบบ small batch; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 37.6%.",
+   "rivals_note": "Against Wyborowa Vodka: both are unflavoured vodkas and work in the same cocktails; they differ in base (100% rye against rye blended with grain), distillation (once in small pot stills against small-batch, number not disclosed), filtration (not disclosed against a light filtration) and strength (40% against 37.6%). Against Sobieski Vodka: same shared ground; they differ in base (Dańkowskie rye against rye blended with grain), distillation (five times against small-batch), filtration (not disclosed against a light filtration) and strength (40% against 37.6%). Against Belvedere Vodka: same shared ground; they differ in base (100% Dańkowskie rye against rye blended with grain), distillation (four columns against small-batch), filtration (not disclosed against a light filtration) and strength (40% against 37.6%).",
    "all_expressions": [
     {
      "name": "Vestal Vodka",
      "abv": "37.6%",
-     "production_difference": "ไรย์และธัญพืช กลั่น small batch",
-     "taste_difference": "แห้ง พริกไทย",
-     "when_to_use": "มาร์ตินี่และ Bloody Mary",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Rye and grain, small-batch distillation",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบในรอบนี้มีรุ่นเดียวคือ Vestal Vodka 37.6%",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: 37.6% คือดีกรีที่ไม่ได้ปัดเป็น 40%, rye และ grain คือส่วนผสม, artesian well water คือน้ำบาดาล",
-   "name": "Vestal Vodka"
+   "all_expressions_note": "This line has one release found: Vestal Vodka (37.6%). This bottle is Vestal Vodka. Differences between releases come from distillation, filtration and flavouring, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Vestal Vodka",
+   "i18n_source": "th"
   }
  ],
  "th": {
@@ -2545,7 +2549,214 @@
    "b.moskovskaya.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
    "b.kauffman.guest_script.thai": "คอฟแมน ซอฟต์ครับ 40% ข้าวสาลี กลั่น 14 ครั้ง กรองถ่านเบิร์ชแล้วกรองควอตซ์ เนื้อเนียนมากครับ",
    "b.koskenkorva.guest_script.thai": "คอสเคนคอร์วาครับ 40% ข้าวบาร์เลย์ฟินแลนด์ กลั่นต่อเนื่องที่หมู่บ้านคอสเคนคอร์วา ไม่เติมน้ำตาล ปลายแห้งสะอาดครับ",
-   "b.moskovskaya.guest_script.thai": "มอสคอฟสกายาครับ 40% ข้าวสาลี กลั่นสามครั้ง กรองสามขั้น กลิ่นเกือบเป็นกลาง นุ่มครับ"
+   "b.moskovskaya.guest_script.thai": "มอสคอฟสกายาครับ 40% ข้าวสาลี กลั่นสามครั้ง กรองสามขั้น กลิ่นเกือบเป็นกลาง นุ่มครับ",
+   "b.nemiroff.name_en": "Nemiroff De Luxe Vodka",
+   "b.nemiroff.abv": "40%",
+   "b.nemiroff.country": "ยูเครน",
+   "b.nemiroff.region": "Nemyriv",
+   "b.nemiroff.base_material": "ข้าวสาลี",
+   "b.nemiroff.distillation": "กลั่นหลายครั้ง",
+   "b.nemiroff.style_family": "วอดก้าธัญพืช",
+   "b.nemiroff.what_makes_it_different": "วอดก้ายูเครนจากโรงกลั่นเนมีริฟที่กรองถึง 11 ขั้น ให้กลิ่นสะอาดและเนื้อกลมกว่าวอดก้ายูเครนทั่วไป",
+   "b.nemiroff.production.method": "หมักข้าวสาลี กลั่นหลายรอบ กรอง 11 ขั้น แล้วเจือจางถึง 40%",
+   "b.nemiroff.production.still": "หอกลั่นต่อเนื่อง",
+   "b.nemiroff.production.ageing": "ไม่มี",
+   "b.nemiroff.production.defining_step": "การกรอง 11 ขั้น (11 stages of filtration)",
+   "b.nemiroff.production.detail": "วัตถุดิบ: ข้าวสาลีและน้ำจากบ่อท้องถิ่น การกลั่น: กลั่นหลายรอบในหอกลั่นต่อเนื่อง แล้วกรองต่ออีก 11 ขั้น การกรอง: กรอง 11 ขั้น แหล่งน้ำ: น้ำจากบ่อท้องถิ่นที่เนมีริฟ โรงกลั่นและที่ตั้ง: โรงกลั่น Nemyriv ยูเครน ดีกรี: 40% เป็นมาตรฐาน",
+   "b.nemiroff.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.nemiroff.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.nemiroff.tasting.nose": "ขนมปังอบแห้งและพริกไทย",
+   "b.nemiroff.tasting.palate": "สะอาด กลม ปลายหวานเบา",
+   "b.nemiroff.tasting.finish": "กลาง",
+   "b.nemiroff.tasting.overall": "กลิ่น: ขนมปังอบแห้งและพริกไทย รส: สะอาด กลม ปลายหวานเบา ปลาย: กลาง เนื้อและปาก: เนื้อกลมกว่าวอดก้ายูเครนราคาประหยัดทั่วไป",
+   "b.nemiroff.bartender_use.role": "well ระดับกลางถึงพรีเมียมที่ดื่มเดี่ยวได้",
+   "b.nemiroff.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.nemiroff.bartender_use.avoid": "ไม่ควรใช้ในเมนูที่ต้องการกลิ่นซิตรัสชัด",
+   "b.nemiroff.bartender_use.thai_bar_note": "เป็นวอดก้ายูเครนที่ราคาไม่สูงและเนื้อดี ใช้เป็น well ระดับกลางได้ และเป็นทางเลือกแทนวอดก้ารัสเซียเมื่อลูกค้าถามหา",
+   "b.nemiroff.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.nemiroff.history.founded_by": "โรงกลั่น Nemyriv",
+   "b.nemiroff.history.year": "1872",
+   "b.nemiroff.history.place": "Nemyriv ยูเครน",
+   "b.nemiroff.history.why": "โรงกลั่นที่เนมีริฟก่อตั้งตั้งแต่ปี 1872 และแบรนด์เนมิรอฟกลับมาทำตลาดใหม่หลังยูเครนเป็นเอกราช โดยเน้นการกรองหลายขั้นเป็นจุดขาย",
+   "b.nemiroff.tasting_deep.aroma_initial": "ขนมปังอบแห้ง",
+   "b.nemiroff.tasting_deep.aroma_mid": "พริกไทย",
+   "b.nemiroff.tasting_deep.aroma_late": "ธัญพืช",
+   "b.nemiroff.tasting_deep.texture_body": "กลาง",
+   "b.nemiroff.tasting_deep.sweetness": "ต่ำ",
+   "b.nemiroff.tasting_deep.acidity": "ต่ำ",
+   "b.nemiroff.tasting_deep.bitterness": "ต่ำ",
+   "b.nemiroff.tasting_deep.finish_length": "กลาง",
+   "b.nemiroff.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.nemiroff.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.nemiroff.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.nemiroff.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.nemiroff.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.nemiroff.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.nemiroff.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.nemiroff.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.nemiroff.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.nemiroff.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.nemiroff.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.nemiroff.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.nemiroff.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.nemiroff.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+   "b.nemiroff.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.nemiroff.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.nemiroff.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.nemiroff.must_know_recipes[0].method": "Stir",
+   "b.nemiroff.must_know_recipes[0].glass": "Coupe",
+   "b.nemiroff.must_know_recipes[0].why": "เนื้อกลมรองรับเวอร์มุธ",
+   "b.nemiroff.must_know_recipes[0].beginner_mistake": "แช่เย็นไม่พอ",
+   "b.nemiroff.cocktails[0].ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+   "b.nemiroff.cocktails[0].method": "Build",
+   "b.nemiroff.cocktails[0].glass": "Mug",
+   "b.nemiroff.cocktails[0].adjustment": "50 มล.",
+   "b.nemiroff.food_pairing.works_with[0]": "คาเวียร์",
+   "b.nemiroff.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.nemiroff.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.nemiroff.food_pairing.avoid[0]": "ของหวาน",
+   "b.nemiroff.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.nemiroff.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.nemiroff.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.nemiroff.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.nemiroff.label_glossary[1].meaning": "จำนวนขั้นกรองที่ผู้ผลิตระบุ ยิ่งหลายขั้นยิ่งจับอนุภาคละเอียด แต่ไม่ได้แปลว่ากลิ่นดีขึ้นเสมอ",
+   "b.nemiroff.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.nemiroff.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.nemiroff.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.nemiroff.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.nemiroff.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.nemiroff.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.nemiroff.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.nemiroff.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.nemiroff.selection_guide.bar_value": "โรงกลั่นยูเครนเก่าแก่ปี 1872 และการกรอง 11 ขั้น",
+   "b.nemiroff.selection_guide.note": "อ่านฉลาก: ระบุ 11 stages of filtration และประเทศยูเครน, 40% เกณฑ์แยกของดีกับของธรรมดา: กลิ่นสะอาดปลายกลม ตรงข้ามกับปลายขม ใช้ในบาร์: well ระดับกลางที่ดื่มเดี่ยวได้",
+   "b.nemiroff.hay": "nemiroff Nemiroff De Luxe Vodka 40% เนมิรอฟ",
+   "b.nemiroff.base_detail": "ข้าวสาลีและน้ำจากบ่อท้องถิ่น",
+   "b.nemiroff.distillation_detail": "กลั่นหลายรอบในหอกลั่นต่อเนื่อง แล้วกรองต่ออีก 11 ขั้น",
+   "b.nemiroff.filtration": "กรอง 11 ขั้น",
+   "b.nemiroff.water_source": "น้ำจากบ่อท้องถิ่นที่เนมีริฟ",
+   "b.nemiroff.made_in": "โรงกลั่น Nemyriv ยูเครน",
+   "b.nemiroff.abv_variants": "40% เป็นมาตรฐาน",
+   "b.nemiroff.rivals_note": "เทียบกับ Russian Standard Original: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีรัสเซีย กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Stolichnaya Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีและไรย์ กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Beluga Noble Russian Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี 100% กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%.",
+   "b.nemiroff.all_expressions[0].abv": "40%",
+   "b.nemiroff.all_expressions[0].production_difference": "กรอง 11 ขั้น",
+   "b.nemiroff.all_expressions[0].taste_difference": "สะอาด กลม",
+   "b.nemiroff.all_expressions[0].when_to_use": "ผสมและดื่มเดี่ยว",
+   "b.nemiroff.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.nemiroff.all_expressions[1].abv": "40%",
+   "b.nemiroff.all_expressions[1].production_difference": "รุ่นพื้นฐาน กรองน้อยขั้นกว่า",
+   "b.nemiroff.all_expressions[1].taste_difference": "กลิ่นธัญพืชชัดกว่า",
+   "b.nemiroff.all_expressions[1].when_to_use": "ผสม",
+   "b.nemiroff.all_expressions[1].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.nemiroff.all_expressions_note": "ไลน์นี้มี De Luxe และ Original ขวดนี้คือ De Luxe ซึ่งกรองมากขั้นกว่า",
+   "b.nemiroff.label_glossary_note": "คำบนฉลากที่ควรรู้: 11 stages of filtration คือกรอง 11 ขั้น, De Luxe คือชื่อรุ่น, ผลิตที่ Nemyriv ประเทศยูเครน",
+   "b.vestal.name_en": "Vestal Vodka",
+   "b.vestal.abv": "37.6%",
+   "b.vestal.country": "โปแลนด์ (แบรนด์สหราชอาณาจักร)",
+   "b.vestal.region": "โปแลนด์",
+   "b.vestal.base_material": "ไรย์และธัญพืชโปแลนด์",
+   "b.vestal.distillation": "กลั่นแบบ small batch",
+   "b.vestal.style_family": "วอดก้าธัญพืช",
+   "b.vestal.what_makes_it_different": "วอดก้าที่ผสมไรย์กับธัญพืชและใช้น้ำบาดาลอาร์ทีเซียน ดีกรี 37.6% จึงเบาและแห้ง ปลายมีพริกไทยแบบไรย์",
+   "b.vestal.production.method": "หมักไรย์และธัญพืช กลั่นแบบ small batch แล้วเจือจางด้วยน้ำบาดาลอาร์ทีเซียนถึง 37.6%",
+   "b.vestal.production.still": "หม้อกลั่น small batch",
+   "b.vestal.production.ageing": "ไม่มี",
+   "b.vestal.production.defining_step": "ส่วนผสมไรย์กับธัญพืชและดีกรี 37.6% ที่ไม่ปัดขึ้นเป็น 40%",
+   "b.vestal.production.detail": "วัตถุดิบ: ไรย์และธัญพืชโปแลนด์ผสมกัน การกลั่น: กลั่นแบบ small batch ในโรงกลั่นโปแลนด์ (ไม่เปิดเผยจำนวนครั้ง) การกรอง: กรองเบา ๆ แหล่งน้ำ: น้ำบาดาลอาร์ทีเซียน โรงกลั่นและที่ตั้ง: โรงกลั่นในโปแลนด์ให้แบรนด์สหราชอาณาจักร ดีกรี: 37.6% เป็นมาตรฐาน",
+   "b.vestal.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.vestal.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.vestal.tasting.nose": "ไรย์พริกไทยและธัญพืชแห้ง",
+   "b.vestal.tasting.palate": "แห้ง เครื่องเทศ ปลายขนมปัง",
+   "b.vestal.tasting.finish": "กลางและแห้ง",
+   "b.vestal.tasting.overall": "กลิ่น: ไรย์พริกไทยและธัญพืชแห้ง รส: แห้ง เครื่องเทศ ปลายขนมปัง ปลาย: กลางและแห้ง เนื้อและปาก: เนื้อบางกว่า 40% แต่ปลายยาวกว่าเพราะไรย์",
+   "b.vestal.bartender_use.role": "วอดก้าสำหรับมาร์ตินี่และ Bloody Mary ที่ต้องการความแห้ง",
+   "b.vestal.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.vestal.bartender_use.avoid": "ไม่เหมาะผสมกับมิกเซอร์หวาน",
+   "b.vestal.bartender_use.thai_bar_note": "เป็นวอดก้าสายแห้งที่เหมาะกับมาร์ตินี่ ใช้เป็นขวดทางเลือกให้ลูกค้าที่บอกว่าวอดก้าธรรมดาหวานเกิน",
+   "b.vestal.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.vestal.history.founded_by": "ไม่ระบุ",
+   "b.vestal.history.year": "ไม่ระบุ",
+   "b.vestal.history.place": "โปแลนด์",
+   "b.vestal.history.why": "เป็นแบรนด์เล็กที่ตั้งใจทำวอดก้าไรย์โปแลนด์แบบไม่เจือจางจนถึง 40% เพื่อให้ปลายแห้งและมีเครื่องเทศชัด",
+   "b.vestal.tasting_deep.aroma_initial": "ไรย์พริกไทย",
+   "b.vestal.tasting_deep.aroma_mid": "ธัญพืชแห้ง",
+   "b.vestal.tasting_deep.aroma_late": "ขนมปัง",
+   "b.vestal.tasting_deep.texture_body": "บางถึงกลาง",
+   "b.vestal.tasting_deep.sweetness": "ต่ำ",
+   "b.vestal.tasting_deep.acidity": "ต่ำ",
+   "b.vestal.tasting_deep.bitterness": "ต่ำ",
+   "b.vestal.tasting_deep.finish_length": "กลาง",
+   "b.vestal.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.vestal.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.vestal.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.vestal.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.vestal.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.vestal.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%",
+   "b.vestal.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.vestal.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.vestal.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.vestal.category_comparison[1].different": "วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%",
+   "b.vestal.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.vestal.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.vestal.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.vestal.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นแบบ small batch; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 37.6%",
+   "b.vestal.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.vestal.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.vestal.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.vestal.must_know_recipes[0].method": "Stir",
+   "b.vestal.must_know_recipes[0].glass": "Coupe",
+   "b.vestal.must_know_recipes[0].why": "ความแห้งของไรย์เข้ากับเวอร์มุธ",
+   "b.vestal.must_know_recipes[0].beginner_mistake": "คนนานจนปลายพริกไทยหาย",
+   "b.vestal.cocktails[0].ratio": "วอดก้า 45 มล. น้ำมะเขือเทศ 90 มล. เลมอน 15 มล.",
+   "b.vestal.cocktails[0].method": "Roll",
+   "b.vestal.cocktails[0].glass": "Highball",
+   "b.vestal.cocktails[0].adjustment": "45 มล.",
+   "b.vestal.food_pairing.works_with[0]": "คาเวียร์",
+   "b.vestal.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.vestal.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.vestal.food_pairing.avoid[0]": "ของหวาน",
+   "b.vestal.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.vestal.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.vestal.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.vestal.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.vestal.label_glossary[1].meaning": "ธัญพืชที่ให้น้ำตาลน้อยและกลิ่นพริกไทยแห้ง วอดก้าไรย์จึงมักปลายแห้งและเผ็ดกว่า",
+   "b.vestal.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.vestal.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.vestal.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.vestal.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.vestal.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.vestal.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.vestal.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.vestal.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.vestal.selection_guide.bar_value": "ไรย์ผสมธัญพืชและน้ำบาดาลอาร์ทีเซียน ดีกรี 37.6%",
+   "b.vestal.selection_guide.note": "อ่านฉลาก: ระบุ 37.6% และ rye, เกณฑ์แยกของดีกับของธรรมดา: ปลายพริกไทยแห้ง ตรงข้ามกับปลายหวาน ใช้ในบาร์: ขวดทางเลือกสำหรับมาร์ตินี่แห้ง",
+   "b.vestal.hay": "vestal Vestal Vodka 37.6% เวสทัล",
+   "b.vestal.base_detail": "ไรย์และธัญพืชโปแลนด์ผสมกัน",
+   "b.vestal.distillation_detail": "กลั่นแบบ small batch ในโรงกลั่นโปแลนด์ (ไม่เปิดเผยจำนวนครั้ง)",
+   "b.vestal.filtration": "กรองเบา ๆ",
+   "b.vestal.water_source": "น้ำบาดาลอาร์ทีเซียน",
+   "b.vestal.made_in": "โรงกลั่นในโปแลนด์ให้แบรนด์สหราชอาณาจักร",
+   "b.vestal.abv_variants": "37.6% เป็นมาตรฐาน",
+   "b.vestal.rivals_note": "เทียบกับ Wyborowa Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หม้อกลั่น กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%. เทียบกับ Sobieski Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไรย์ Dańkowskie กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นแบบ small batch; ดีกรี: 40% กับ 37.6%. เทียบกับ Belvedere Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ไรย์และธัญพืชโปแลนด์; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นแบบ small batch; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 37.6%.",
+   "b.vestal.all_expressions[0].abv": "37.6%",
+   "b.vestal.all_expressions[0].production_difference": "ไรย์และธัญพืช กลั่น small batch",
+   "b.vestal.all_expressions[0].taste_difference": "แห้ง พริกไทย",
+   "b.vestal.all_expressions[0].when_to_use": "มาร์ตินี่และ Bloody Mary",
+   "b.vestal.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.vestal.all_expressions_note": "รุ่นที่ตรวจพบในรอบนี้มีรุ่นเดียวคือ Vestal Vodka 37.6%",
+   "b.vestal.label_glossary_note": "คำบนฉลากที่ควรรู้: 37.6% คือดีกรีที่ไม่ได้ปัดเป็น 40%, rye และ grain คือส่วนผสม, artesian well water คือน้ำบาดาล",
+   "b.nemiroff.sources[0].supports": "40%, ยูเครน, กรอง 11 ขั้น, รสสะอาดและกลม",
+   "b.nemiroff.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.nemiroff.label_glossary[1].term": "การกรองหลายขั้น (multi-stage filtration)",
+   "b.nemiroff.label_glossary[2].term": "กรอง: กรอง 11 ขั้น",
+   "b.nemiroff.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.vestal.sources[0].supports": "37.6%, ไรย์และธัญพืชโปแลนด์ น้ำบาดาลอาร์ทีเซียน รสแห้งและเผ็ด",
+   "b.vestal.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.vestal.label_glossary[1].term": "ไรย์ (rye)",
+   "b.vestal.label_glossary[2].term": "กรอง: กรองเบา ๆ",
+   "b.vestal.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.nemiroff.guest_script.thai": "เนมิรอฟ ดีลักซ์ครับ 40% จากยูเครน ข้าวสาลี กรอง 11 ขั้น กลิ่นสะอาด เนื้อกลมครับ",
+   "b.vestal.guest_script.thai": "เวสทัลครับ 37.6% ไรย์กับธัญพืชโปแลนด์ น้ำบาดาล กลิ่นแห้ง ๆ พริกไทย ปลายยาว เหมาะมาร์ตินี่ครับ"
   }
  }
 }
