@@ -281,6 +281,10 @@ if (typeof TH_STYLE === 'object') Object.assign(TH_STYLE, TH_STYLE_X);
 if (typeof TH_CATNAME === 'object') Object.assign(TH_CATNAME, TH_STYLE_X);
 
 const SPEC_TH = {
+"Distillery database / brand site": "ฐานข้อมูลโรงกลั่น / เว็บไซต์แบรนด์",
+"the house's official site": "เว็บไซต์ทางการของบ้าน",
+"Official site / mezcal database": "เว็บไซต์ทางการ / ฐานข้อมูลเมซกัล",
+"The real distillery, town and cooking method": "โรงกลั่นจริง เมือง และวิธีอบอากาเว",
 "100% de agave or mixto": "อากาเว 100% หรือมิกซ์โต",
 "The NOM number and the town on the bottle": "เลข NOM และเมืองบนขวด",
 "The age class: blanco, reposado, anejo or extra anejo": "ระดับการบ่ม: บลังโก เรโปซาโด อาเญโฆ หรือเอ็กซ์ตราอาเญโฆ",
