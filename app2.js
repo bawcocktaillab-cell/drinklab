@@ -691,6 +691,7 @@ async function ensureCatBrand(slug, id) {
       CATS.loaded[slug + '/' + chunk] = true;
     }
     try { mergeTH(await ensureJSON('data/th/' + slug + '-' + chunk + '.json')); } catch (e) { }
+    try { mergeTH(await ensureJSON('data/th/' + slug + '-' + chunk + '-th.json')); } catch (e) { }
   } catch (e) { }
   return CATS.full[slug + '/' + id] || base;
 }
