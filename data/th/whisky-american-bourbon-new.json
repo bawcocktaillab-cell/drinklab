@@ -1,6 +1,12 @@
 {
  "fields": {
   "b.four-roses-yellow-label.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
-  "b.evan-williams-black.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ"
+  "b.evan-williams-black.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.four-roses-yellow-label.production.ageing": "ไม่ระบุอายุ (ราว 5-6 ปี)",
+  "b.evan-williams-black.production.ageing": "ราว 5 ปี (ไม่ระบุอายุ)",
+  "b.four-roses-yellow-label.bartender_use.classic_drinks[2]": "โอลด์แฟชั่น",
+  "b.four-roses-yellow-label.bartender_use.mixing_or_sipping": "ใช้ผสมหรือดื่มกับน้ำแข็ง",
+  "b.evan-williams-black.bartender_use.classic_drinks[0]": "โอลด์แฟชั่น",
+  "b.evan-williams-black.bartender_use.mixing_or_sipping": "ใช้ผสมหรือดื่มกับน้ำแข็ง"
  }
 }
