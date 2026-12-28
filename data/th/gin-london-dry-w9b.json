@@ -2,6 +2,9 @@
  "fields": {
   "b.bullards-gin.abv_note": "42.5% จากเว็บ Bullards Spirits และรายการค้าส่ง",
   "b.scapegrace-gin.abv_note": "42.2% จากเว็บ Scapegrace Distillery และรายการค้าส่ง",
-  "b.hope-on-hopkins-gin.abv_note": "43% จากรายการค้าส่งของ Hope on Hopkins London Dry Gin"
+  "b.hope-on-hopkins-gin.abv_note": "43% จากรายการค้าส่งของ Hope on Hopkins London Dry Gin",
+  "b.bullards-gin.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.scapegrace-gin.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.hope-on-hopkins-gin.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ"
  }
 }
