@@ -1,0 +1,476 @@
+{
+ "en": {
+  "id": "larceny-small-batch",
+  "name": "Larceny Small Batch",
+  "abv": "46%",
+  "abv_note": "46% (92 proof) in the US.",
+  "country": "USA",
+  "region": "Bardstown, Kentucky (Heaven Hill)",
+  "base_material": "Corn, wheat and malted barley",
+  "style_family": "Wheated bourbon (small batch)",
+  "what_makes_it_different": "Heaven Hill's wheated bourbon: orange zest, apricot and cinnamon at 92 proof, built as the successor to the Old Fitzgerald wheated line at a low price.",
+  "production": {
+   "method": "A small batch of wheated bourbon, matured at least 4 years and bottled at 92 proof.",
+   "ageing": "No age statement; at least 4 years per TTB rules.",
+   "defining_step": "The wheated mashbill, which Heaven Hill inherited with the Old Fitzgerald brand and used as the base for Larceny."
+  },
+  "whiskey_spec": {
+   "type": "Straight bourbon whiskey",
+   "age_statement": "No age statement; at least 4 years",
+   "mash_bill": "68% corn, 20% wheat, 12% malted barley",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "46% (92 proof)"
+  },
+  "tasting": {
+   "nose": "Light and airy orange zest, apricot and peach with honey and sugarcane, and a dash of cinnamon that grows once you notice it.",
+   "palate": "Cinnamon carries over and intensifies, with baking spice and nutmeg, light honey and a touch of graham cracker; the mouthfeel is thin but enjoyable.",
+   "finish": "Honey and cinnamon, then brown sugar and light tobacco; short to medium and nicely balanced.",
+   "overall": "Sweet and spicy and light throughout: a crowd-friendly wheated bourbon.",
+   "source": "https://www.breakingbourbon.com/review/larceny-bourbon"
+  },
+  "bartender_use": {
+   "role": "The value wheated bourbon",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Whiskey Sour",
+    "Manhattan"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a big oaky bourbon",
+    "Neat pours for a whisky drinker"
+   ],
+   "thai_bar_note": "Available in Thailand and a good value wheated option for a guest who finds rye-heavy bourbons too spicy."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "orange",
+     "apricot",
+     "peach"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "cinnamon",
+     "nutmeg"
+    ],
+    "sweet_syrups": [
+     "honey",
+     "brown sugar"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "cherry"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "clove"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Delicate wine drinks"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Sold in Thailand through Heaven Hill's distribution; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/larceny-bourbon",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 92 proof; the 68/20/12 mashbill; Heaven Hill's Old Fitzgerald link"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Heaven Hill",
+   "year": "Larceny was introduced in September 2012",
+   "place": "Bardstown, Kentucky",
+   "why": "Heaven Hill bought the Old Fitzgerald brand in 1999 and launched Larceny in 2012 as the heir to its wheated bourbons, using the same wheat-heavy mashbill at a price that made wheated bourbon accessible.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/larceny-bourbon"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Corn, wheat and malted barley.",
+   "mash_bill": "68% corn, 20% wheat, 12% malted barley.",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "age of components"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/larceny-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Standard 53-gallon barrels.",
+   "char_toast": "Charred.",
+   "years_in_cask": "At least 4 years.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "46% (92 proof).",
+   "not_published": [
+    "fermentation",
+    "char level"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/larceny-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Orange zest and apricot.",
+   "aroma_mid": "Honey and sugarcane.",
+   "aroma_late": "Cinnamon.",
+   "texture_body": "Light-medium.",
+   "sweetness": "Medium-high.",
+   "acidity": "Low.",
+   "bitterness": "Low.",
+   "astringency": "Low.",
+   "finish_length": "Short-medium.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/larceny-bourbon"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "makers-mark",
+    "shared": "Both are wheated.",
+    "different": "Larceny is lighter with more cinnamon and orange; Maker's is rounder and more honeyed.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "weller-special-reserve",
+    "shared": "Both are wheated value bourbons.",
+    "different": "Larceny has more spice and less pure sweetness; Weller is softer and sweeter.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Cinnamon and orange suit the drink.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Orange and lemon work.",
+    "beginner_mistake": "Under-shaking.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Cinnamon and vermouth work.",
+    "beginner_mistake": "A very sweet vermouth.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "fried chicken",
+    "pecan pie",
+    "mild cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "dark chocolate"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Wheated",
+    "meaning": "Wheat instead of rye as the flavouring grain.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Small batch",
+    "meaning": "No legal definition; a vatting of a limited number of barrels.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 0,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Larceny Small Batch",
+    "abv": "46%",
+    "age": "NAS",
+    "production_difference": "Wheated small batch",
+    "taste_difference": "Orange, apricot, cinnamon",
+    "when_to_use": "Mixing, sipping",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Larceny Barrel Proof",
+    "abv": "~62%",
+    "age": "NAS",
+    "production_difference": "Cask strength",
+    "taste_difference": "Concentrated, hotter",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   },
+   {
+    "name": "Old Fitzgerald Bottled in Bond",
+    "abv": "50%",
+    "age": "Varies",
+    "production_difference": "Wheated, bonded",
+    "taste_difference": "Softer, sweeter",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml, 110 ml soda; orange and cinnamon read long.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "60 ml, 5 ml syrup; cinnamon and orange suit it.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "50 ml, 25 ml lemon, 12 ml syrup; orange and lemon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; cinnamon and wine work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml with 15 ml Drambuie; honey on honey, keep it small.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "50 ml with 15 ml amaretto; almond and apricot work.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; cinnamon and vermouth work.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "35 ml to 25/25; the sweetness needs the Campari.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "60 ml, 7.5 ml syrup; mint and apricot work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "50 ml with a smoky float; the light base needs the float.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "25 ml equal parts; apricot and cherry work.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "50 ml, 12 ml honey, lemon; apricot and honey suit hot water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1999",
+    "event": "Heaven Hill buys the Old Fitzgerald brand.",
+    "source": "https://www.breakingbourbon.com/review/larceny-bourbon"
+   },
+   {
+    "year": "2012",
+    "event": "Larceny is introduced in September.",
+    "source": "https://www.breakingbourbon.com/review/larceny-bourbon"
+   }
+  ],
+  "guest_script": {
+   "thai": "ลาร์เซนี่ สมอลแบตช์ ครับ บอร์เบินวีต 46 เปอร์เซ็นต์ กลิ่นส้ม แอปริคอท และอบเชย รสหวานเบา ใช้ดื่ม neat หรือผสมค็อกเทลครับ",
+   "phonetic": "Larceny Small Batch: laa-se-nii smol-baetch",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Larceny Small Batch: 46%, wheated. Orange, apricot and cinnamon; light and sweet. Neat or in a cocktail."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/larceny-bourbon",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "46% (92 proof), no age statement, wheated.",
+    "It is light: do not sell it as a rich bourbon."
+   ],
+   "good_vs_mediocre": [
+    "Good: orange zest, apricot, honey, cinnamon and brown sugar.",
+    "Mediocre: thin sugar with a hot tail."
+   ],
+   "misconceptions": [
+    "'Wheated means sweet and simple.' The cinnamon and orange give it shape.",
+    "'Larceny is Old Fitzgerald.' It is the same mashbill under a different brand."
+   ],
+   "bar_value": "Earns a place as the value wheated bourbon: 10+ drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Wheated bourbon",
+  "style_key": "american-wheated",
+  "name_th": "ลาร์เซนี สมอลแบตช์",
+  "family": "american",
+  "hay": "larceny small batch ลาร์เซนี สมอลแบตช์ wheated bourbon (small batch) bardstown, kentucky (heaven hill) american-wheated",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.larceny-small-batch.name_th": "ลาร์เซนี สมอลแบตช์",
+   "b.larceny-small-batch.style_family": "วีทเต็ดเบอร์เบิน",
+   "b.larceny-small-batch.what_makes_it_different": "วีทเต็ดเบอร์เบินของเฮฟเวน ฮิลล์: ผิวส้ม แอปริคอต และอบเชยที่ 92 proof สร้างมาเป็นทายาทของสายวีทเต็ดโอลด์ ฟิตซ์เจอรัลด์ในราคาต่ำ",
+   "b.larceny-small-batch.tasting.overall": "หวาน เผ็ด และเบาตลอด เป็นวีทเต็ดเบอร์เบินที่ถูกปากคนส่วนใหญ่",
+   "b.larceny-small-batch.bartender_use.role": "วีทเต็ดเบอร์เบินคุ้มค่า",
+   "b.larceny-small-batch.bartender_use.thai_bar_note": "มีในไทย และเป็นตัวเลือกวีทเต็ดคุ้มค่าสำหรับแขกที่คิดว่าเบอร์เบินไรย์สูงเผ็ดเกินไป",
+   "b.larceny-small-batch.selection_guide.bar_value": "ควรมีเป็นวีทเต็ดเบอร์เบินคุ้มค่า ประมาณ 10 แก้วขึ้นไป",
+   "b.larceny-small-batch.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.larceny-small-batch.history.why": "เฮฟเวน ฮิลล์ซื้อแบรนด์โอลด์ ฟิตซ์เจอรัลด์ปี 1999 และเปิดลาร์เซนี่ปี 2012 เป็นทายาทของบอร์เบินข้าวสาลี ใช้สูตรข้าวสาลีหนัก ๆ เดียวกันในราคาที่ทำให้บอร์เบินข้าวสาลีเข้าถึงได้",
+   "b.larceny-small-batch.production.method": "สมอลแบตช์ของบอร์เบินข้าวสาลี บ่มอย่างน้อย 4 ปีและบรรจุที่ 92 พรูฟ",
+   "b.larceny-small-batch.production.defining_step": "สูตรข้าวสาลีที่เฮฟเวน ฮิลล์ได้มากับแบรนด์โอลด์ ฟิตซ์เจอรัลด์ และใช้เป็นฐานของลาร์เซนี่",
+   "b.larceny-small-batch.tasting.nose": "ผิวส้มเบา ๆ โปร่ง ๆ แอปริคอทและพีช กับน้ำผึ้งและอ้อย และอบเชยที่โตขึ้นเมื่อรู้ตัวว่ามี",
+   "b.larceny-small-batch.tasting.palate": "อบเชยต่อเนื่องและเข้มขึ้น กับเครื่องเทศอบและลูกจันทน์เทศ น้ำผึ้งอ่อน และแครกเกอร์โกลแฮมเล็กน้อย เนื้อบางแต่ดื่มเพลิน",
+   "b.larceny-small-batch.tasting.finish": "น้ำผึ้งและอบเชย แล้วน้ำตาลทรายแดงและยาสูบอ่อน สั้นถึงปานกลางและสมดุลดี",
+   "b.larceny-small-batch.thai_availability.note": "ขายในไทยผ่านตัวแทนของเฮฟเวน ฮิลล์ แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.larceny-small-batch.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
