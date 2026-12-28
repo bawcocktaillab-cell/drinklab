@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "johnnie-walker-gold-label-reserve",
+  "name": "Johnnie Walker Gold Label Reserve",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (deluxe)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "The honeyed Walker: built around Clynelish malt, no age statement, and the sweetest bottle in the Walker range before Blue. Sold in Thailand both on shelf and in duty free.",
+  "production": {
+   "method": "Blended Scotch with Clynelish malt at the core",
+   "ageing": "No age statement",
+   "defining_step": "Honeyed, waxy Clynelish malt rather than smoke"
+  },
+  "tasting": {
+   "nose": "Honeycomb, mead, vanilla and a light waxy fruit",
+   "palate": "Soft honey, toffee, baked apple and a gentle spice",
+   "finish": "Medium, sweet, faintly smoky",
+   "overall": "Sweet, rounded and easy: the Walker for a guest who does not want smoke"
+  },
+  "history": "Introduced in 2013 to replace the old Gold Label 18, built as a celebration blend rather than an age-stated one.",
+  "bartender_use": {
+   "role": "The deluxe blend for guests who want sweet",
+   "classic_drinks": [
+    "Whisky Highball",
+    "Rusty Nail"
+   ],
+   "mixing_or_sipping": "Neat, on ice, or in a highball.",
+   "thai_bar_note": "Sits between Black and Blue on Thai shelves and in duty free; the step-up sell when a guest wants something better than Black but not Blue money."
+  },
+  "thai_availability": {
+   "note": "On Thai shelves and duty free: thebottlesbkk about 2,195 baht, TOPS 1,999 baht."
+  },
+  "guest_script": {
+   "thai": "จอห์นนี่ วอล์กเกอร์ โกลด์ ครับ หวานกว่าน้ำผึ้ง กลิ่นขี้ผึ้ง ควันเบามาก ใครไม่ชอบควันให้ตัวนี้ครับ",
+   "phonetic": "Johnnie Walker Gold: joh-nii wok-koer gohl",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Johnnie Walker Gold Label Reserve: sweeter than honey, with beeswax and very light smoke. The one for a guest who does not like smoke."
+  },
+  "selection_guide": {
+   "bar_value": "One deluxe sweet blend, about 4-6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.johnniewalker.com/",
+    "publisher": "Johnnie Walker",
+    "supports": "40% ABV, no age statement"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "verified",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "johnnie walker gold label reserve 40% โกลด์",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.johnnie-walker-gold-label-reserve.name_th": "จอห์นนี่ วอล์กเกอร์ โกลด์ เลเบล รีเสิร์ฟ",
+   "b.johnnie-walker-gold-label-reserve.style_family": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "b.johnnie-walker-gold-label-reserve.what_makes_it_different": "วอล์กเกอร์สายน้ำผึ้ง สร้างบนมอลต์ไคลน์ลิช ไม่ระบุอายุ และเป็นขวดที่หวานที่สุดในตระกูลก่อนถึงบลู มีขายทั้งบนชั้นและในดิวตี้ฟรีไทย",
+   "b.johnnie-walker-gold-label-reserve.tasting.nose": "รังผึ้ง มี้ด วานิลลา และผลไม้ขี้ผึ้งอ่อน ๆ",
+   "b.johnnie-walker-gold-label-reserve.tasting.palate": "น้ำผึ้งนุ่ม ทอฟฟี่ แอปเปิลอบ และเครื่องเทศอ่อน",
+   "b.johnnie-walker-gold-label-reserve.tasting.finish": "กลาง ๆ หวาน และมีควันจาง",
+   "b.johnnie-walker-gold-label-reserve.tasting.overall": "หวาน กลม และดื่มง่าย เป็นวอล์กเกอร์สำหรับแขกที่ไม่เอาเบล็กเพราะควัน",
+   "b.johnnie-walker-gold-label-reserve.bartender_use.role": "เดอลักซ์สายหวาน",
+   "b.johnnie-walker-gold-label-reserve.bartender_use.thai_bar_note": "วางอยู่ระหว่างแบล็กกับบลูบนชั้นไทยและในดิวตี้ฟรี ใช้เป็นตัวอัปเมื่อแขกอยากได้อะไรที่ดีกว่าแบล็กแต่ไม่ถึงราคาบลู",
+   "b.johnnie-walker-gold-label-reserve.thai_availability.note": "มีบนชั้นไทยและดิวตี้ฟรี thebottlesbkk ประมาณ 2,195 บาท TOPS 1,999 บาท",
+   "b.johnnie-walker-gold-label-reserve.selection_guide.bar_value": "เดอลักซ์สายหวานหนึ่งขวด ประมาณ 4-6 แก้ว",
+   "b.johnnie-walker-gold-label-reserve.production.method": "เบลนด์สก็อตที่ใช้มอลต์ไคลน์ลิชเป็นแกน",
+   "b.johnnie-walker-gold-label-reserve.production.defining_step": "มอลต์ไคลน์ลิชกลิ่นน้ำผึ้งและขี้ผึ้ง ไม่ใช่ควัน",
+   "b.johnnie-walker-gold-label-reserve.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.johnnie-walker-gold-label-reserve.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
