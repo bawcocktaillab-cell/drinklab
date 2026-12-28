@@ -808,9 +808,16 @@ function npList(items, base) {
   return `<div class="subsec-label">${esc(u('common.notPublished'))}</div>
     <div class="src-list">${items.map((i, k) => fld(base + '[' + k + ']', i, 'span', '')).join(' · ')}</div>`;
 }
-function sourcesBlock(list) {
+function sourcesBlock(list, bid) {
   if (!list || !list.length) return '';
-  const rows = list.map(s => `<div>${esc(s.publisher || '')} — <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>${s.supports ? ' · ' + esc(s.supports) : ''}</div>`).join('');
+  /* the publisher line and what the source supports are text the reader sees, so they go through
+     fld(): a Thai-source bottle keeps its Thai in the overlay and the base holds the English */
+  const rows = list.map((s, i) => {
+    const base = bid ? 'b.' + bid + '.sources[' + i + ']' : '';
+    const pub = s.publisher ? (bid ? fld(base + '.publisher', s.publisher, 'span') : esc(s.publisher)) : '';
+    const sup = s.supports ? ' · ' + (bid ? fld(base + '.supports', s.supports, 'span') : esc(s.supports)) : '';
+    return `<div>${pub}${pub ? ' — ' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>${sup}</div>`;
+  }).join('');
   return `<div class="subsec-label">${esc(u('common.sources'))}</div><div class="src-list">${rows}</div>`;
 }
 
@@ -907,11 +914,11 @@ function brandProduction(b) {
     <div class="subsec-label">${esc(u('brand.distillation'))}</div>
     ${dist}
     ${npList(dd.not_published, 'b.' + b.id + '.distillation_detail.not_published')}
-    ${sourcesBlock(dd.sources)}
+    ${sourcesBlock(dd.sources, b.id)}
     <div class="subsec-label">${esc(u('brand.fermentation'))}</div>
     ${ferm}
     ${npList(fc.not_published, 'b.' + b.id + '.fermentation_and_cask.not_published')}
-    ${sourcesBlock(fc.sources)}`);
+    ${sourcesBlock(fc.sources, b.id)}`);
 }
 
 const PAIRLABEL = {
@@ -1036,7 +1043,7 @@ function brandPairing(b) {
 
 function brandGlossary(b) {
   const rows = (b.label_glossary || []).map((g, i) => `
-    <dt>${esc(g.term)}</dt>
+    <dt>${fld('b.' + b.id + '.label_glossary[' + i + '].term', g.term, 'span')}</dt>
     <dd>${fld('b.' + b.id + '.label_glossary[' + i + '].meaning', g.meaning, 'span')}</dd>`).join('');
   return sec('glossary', 'LABELS', 'brand.glossary', `<dl class="gloss">${rows}</dl>`);
 }
@@ -1062,7 +1069,7 @@ function brandExtras(b) {
     ${av.verified_listing ? `<div class="src-list"><a href="${esc(av.verified_listing)}" target="_blank" rel="noopener">${esc(av.verified_listing)}</a></div>` : ''}
     ${b.images && b.images.note ? `<div class="bar-note">${fld('b.' + b.id + '.images.note', b.images.note, 'span')}</div>` : ''}
     <details><summary>${esc(u('common.confidence'))}</summary><div class="dbody src-list">${confRows}</div></details>
-    ${sourcesBlock(b.sources)}`);
+    ${sourcesBlock(b.sources, b.id)}`);
 }
 
 function viewBrand(id) {
