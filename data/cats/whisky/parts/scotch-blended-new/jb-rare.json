@@ -1,0 +1,100 @@
+{
+ "en": {
+  "id": "jb-rare",
+  "name": "J&B Rare",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (light)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "A deliberately light, high-grain blend built for mixing: it was designed for the US bar trade and became the whisky of the whisky sour and the Godfather.",
+  "production": {
+   "method": "Blended malt and grain Scotch",
+   "ageing": "No age statement",
+   "defining_step": "High grain proportion for a light body"
+  },
+  "tasting": {
+   "nose": "Light, grassy and citrusy with a touch of vanilla",
+   "palate": "Soft and sweet: honey, lemon, a little malt and spice",
+   "finish": "Short, clean, faintly bitter",
+   "overall": "Light and unobtrusive: a mixing blend that stays out of the way of the other ingredients"
+  },
+  "history": "Justerini & Brooks sold the blend from the 1930s, and its light style made it a bar staple in the United States; it is still one of the world's biggest blended Scotches.",
+  "bartender_use": {
+   "role": "The light blend for whisky sours and stirred sweet drinks",
+   "classic_drinks": [
+    "Whisky Sour",
+    "Godfather",
+    "Highball"
+   ],
+   "mixing_or_sipping": "Mix it, especially with lemon and sugar.",
+   "thai_bar_note": "Cheap and light; works as the well whisky where a guest asks for a whisky sour."
+  },
+  "thai_availability": {
+   "note": "Listed by Thai shops including thebottlesbkk at about 749 baht."
+  },
+  "guest_script": {
+   "thai": "เจแอนด์บี แรร์ ครับ เบลนด์สก็อตเบา ๆ ซิตรัสกับน้ำผึ้ง ใช้ทำวิสกี้ซาวร์ได้คล่องมือครับ",
+   "phonetic": "J&B Rare: jay-and-bii rehr",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "J&B Rare: a light blend with citrus and honey. It moves quickly in a whisky sour."
+  },
+  "selection_guide": {
+   "bar_value": "A cheap light blend for mixed drinks, about 6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.thebottlesbkk.com/",
+    "publisher": "The Bottles Bangkok",
+    "supports": "40%, Thai retail listing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "j&b rare blended scotch 40% เจแอนด์บี",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.jb-rare.name_th": "เจแอนด์บี แรร์",
+   "b.jb-rare.style_family": "เบลนด์สก็อตช์ (เบา)",
+   "b.jb-rare.what_makes_it_different": "เบลนด์ที่ตั้งใจทำให้เบาและมีเกรนสูงเพื่อใช้ผสม สร้างมาเพื่อตลาดบาร์อเมริกัน และกลายเป็นวิสกี้ของวิสกี้ซาวร์กับกอดฟาเธอร์",
+   "b.jb-rare.tasting.nose": "เบา หญ้าสด และซิตรัส กับวานิลลานิด ๆ",
+   "b.jb-rare.tasting.palate": "นุ่มและหวาน น้ำผึ้ง มะนาว มอลต์เล็กน้อย และเครื่องเทศ",
+   "b.jb-rare.tasting.finish": "สั้น สะอาด และขมปลายลิ้นนิดเดียว",
+   "b.jb-rare.tasting.overall": "เบาและไม่แย่งซีน เป็นเบลนด์ผสมที่หลบให้ส่วนผสมอื่นเด่น",
+   "b.jb-rare.bartender_use.role": "เบลนด์เบาสำหรับวิสกี้ซาวร์และดริงก์กวนหวาน",
+   "b.jb-rare.bartender_use.thai_bar_note": "ถูกและเบา ใช้เป็นขวดเวลสำหรับแขกที่สั่งวิสกี้ซาวร์",
+   "b.jb-rare.thai_availability.note": "มีขายในร้านไทย เช่น thebottlesbkk ประมาณ 749 บาท",
+   "b.jb-rare.selection_guide.bar_value": "เบลนด์เบาราคาถูกสำหรับผสม ประมาณ 6 แก้ว",
+   "b.jb-rare.production.method": "เบลนด์สก็อตจากมอลต์และเกรน",
+   "b.jb-rare.production.defining_step": "ใช้เกรนในสัดส่วนสูง จึงได้เบลนด์ตัวเบา",
+   "b.jb-rare.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.jb-rare.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
