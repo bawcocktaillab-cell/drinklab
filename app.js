@@ -814,7 +814,9 @@ function sourcesBlock(list, bid) {
      fld(): a Thai-source bottle keeps its Thai in the overlay and the base holds the English */
   const rows = list.map((s, i) => {
     const base = bid ? 'b.' + bid + '.sources[' + i + ']' : '';
-    const pub = s.publisher ? (bid ? fld(base + '.publisher', s.publisher, 'span') : esc(s.publisher)) : '';
+    /* the publisher is a publication name, so it stays Latin in both languages: rendering it through
+       fld() without an overlay marked it en-fallback and CSS hid it in Thai mode */
+    const pub = s.publisher ? esc(s.publisher) : '';
     const sup = s.supports ? ' · ' + (bid ? fld(base + '.supports', s.supports, 'span') : esc(s.supports)) : '';
     return `<div>${pub}${pub ? ' — ' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>${sup}</div>`;
   }).join('');
