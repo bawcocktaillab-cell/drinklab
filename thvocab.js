@@ -28,7 +28,22 @@ const TH_COUNTRY = {
   'Barbados (rum); United States (brand)': 'บาร์เบโดส (รัม); สหรัฐอเมริกา (แบรนด์)',
   'Trinidad and Tobago (distilled); United States (brand)': 'ตรินิแดดและโตเบโก (กลั่น); สหรัฐอเมริกา (แบรนด์)',
   'United Kingdom (blend of Caribbean rums)': 'สหราชอาณาจักร (เบลนด์รัมคาริบเบียน)',
-  'United Kingdom (brand); Caribbean rum': 'สหราชอาณาจักร (แบรนด์); รัมคาริบเบียน'
+  'United Kingdom (brand); Caribbean rum': 'สหราชอาณาจักร (แบรนด์); รัมคาริบเบียน',
+  'Denmark': 'เดนมาร์ก',
+  'Switzerland': 'สวิตเซอร์แลนด์',
+  'Georgia': 'จอร์เจีย',
+  'Ukraine': 'ยูเครน',
+  'Poland': 'โปแลนด์',
+  'Russia': 'รัสเซีย',
+  'Latvia': 'ลัตเวีย',
+  'Iceland': 'ไอซ์แลนด์',
+  'Kazakhstan': 'คาซัคสถาน',
+  'Kazakhstan / European Union': 'คาซัคสถาน / สหภาพยุโรป',
+  'United Kingdom (Scotland)': 'สหราชอาณาจักร (สกอตแลนด์)',
+  'France (made for the European brand)': 'ฝรั่งเศส (ผลิตสำหรับแบรนด์ยุโรป)',
+  'Russia (distilled in Latvia for export)': 'รัสเซีย (กลั่นในลัตเวียเพื่อส่งออก)',
+  'Poland (United Kingdom brand)': 'โปแลนด์ (แบรนด์สหราชอาณาจักร)',
+  'Georgia (origin), distilled in France': 'จอร์เจีย (กำเนิด) กลั่นในฝรั่งเศส'
 };
 
 /* style families: the wording the dataset uses, in Thai */
