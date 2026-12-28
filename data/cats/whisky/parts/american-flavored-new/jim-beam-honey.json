@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "jim-beam-honey",
+  "name": "Jim Beam Honey",
+  "abv": "35%",
+  "country": "United States",
+  "region": "Kentucky",
+  "style_family": "Flavoured whiskey (liqueur)",
+  "style_key": "american-flavored",
+  "family": "american",
+  "what_makes_it_different": "Jim Beam bourbon with honey liqueur at 35%: sweeter and softer than the white label, and a liqueur rather than a whiskey.",
+  "production": {
+   "method": "Kentucky straight bourbon blended with honey liqueur",
+   "ageing": "Based on Jim Beam white label",
+   "defining_step": "Honey liqueur blended into the bourbon"
+  },
+  "tasting": {
+   "nose": "Honey, vanilla and light caramel",
+   "palate": "Sweet honey, vanilla, a little corn and cinnamon",
+   "finish": "Short and sweet",
+   "overall": "Honey over bourbon: easy, sweet, and not a whiskey for a stirred drink"
+  },
+  "history": "Part of the flavoured Jim Beam range introduced in the 2010s; it is one of the cheaper sweet bottles in Thailand.",
+  "bartender_use": {
+   "role": "The cheap sweet bourbon bottle",
+   "classic_drinks": [
+    "Honey Highball",
+    "Whiskey Cola"
+   ],
+   "mixing_or_sipping": "Over ice or with soda.",
+   "thai_bar_note": "About 750-800 baht, one of the cheapest sweet bottles on a Thai shelf."
+  },
+  "thai_availability": {
+   "note": "whiskystorethai about 800 baht, Villa Market 749 baht."
+  },
+  "guest_script": {
+   "thai": "จิม บีม ฮันนี่ ครับ 35% เบอร์เบินผสมน้ำผึ้ง หวานนุ่ม ราคาเบา ดื่มกับน้ำแข็งครับ",
+   "phonetic": "Jim Beam Honey: jim biim han-nii",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Jim Beam Honey: 35%, bourbon with honey liqueur. Sweet and soft, cheap. Over ice."
+  },
+  "selection_guide": {
+   "bar_value": "A cheap sweet bottle, about 8 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 5,
+   "sour": 0,
+   "bitter": 0,
+   "smoky": 0,
+   "spicy": 0,
+   "floral": 0,
+   "fruity": 1,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.jimbeam.com/",
+    "publisher": "Jim Beam",
+    "supports": "35% ABV, honey liqueur"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "jim beam honey 35% จิมบีม ฮันนี่",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.jim-beam-honey.name_th": "จิม บีม ฮันนี่",
+   "b.jim-beam-honey.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jim-beam-honey.what_makes_it_different": "จิม บีม เบอร์เบินผสมเหล้าน้ำผึ้งที่ 35% หวานและนุ่มกว่ารุ่นไวต์เลเบล และเป็นเหล้าผสมไม่ใช่วิสกี้",
+   "b.jim-beam-honey.tasting.nose": "น้ำผึ้ง วานิลลา และคาราเมลอ่อน",
+   "b.jim-beam-honey.tasting.palate": "น้ำผึ้งหวาน วานิลลา ข้าวโพดนิด ๆ และอบเชย",
+   "b.jim-beam-honey.tasting.finish": "สั้นและหวาน",
+   "b.jim-beam-honey.tasting.overall": "น้ำผึ้งทับเบอร์เบิน ง่าย หวาน และไม่ใช่วิสกี้สำหรับดริงก์กวน",
+   "b.jim-beam-honey.bartender_use.role": "ขวดหวานเบอร์เบินราคาถูก",
+   "b.jim-beam-honey.bartender_use.thai_bar_note": "ราว 750-800 บาท เป็นขวดหวานที่ถูกที่สุดตัวหนึ่งบนชั้นไทย",
+   "b.jim-beam-honey.thai_availability.note": "whiskystorethai ประมาณ 800 บาท Villa Market 749 บาท",
+   "b.jim-beam-honey.selection_guide.bar_value": "ขวดหวานราคาถูก ประมาณ 8 แก้ว",
+   "b.jim-beam-honey.production.method": "เคนทักกีสเตรทบอร์เบินเบลนด์กับเหล้าหวานน้ำผึ้ง",
+   "b.jim-beam-honey.production.defining_step": "เอาเหล้าหวานน้ำผึ้งเบลนด์เข้าไปในบอร์เบิน",
+   "b.jim-beam-honey.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.jim-beam-honey.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
