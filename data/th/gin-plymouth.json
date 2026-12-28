@@ -1,5 +1,7 @@
 {
  "fields": {
-  "b.plymouth-export-strength.abv_note": "ยังไม่ยืนยันดีกรี: แหล่งที่เผยแพร่ขัดกันระหว่าง 47% กับ 47.3% และผู้ผลิตไม่มีหน้า Export Strength"
+  "b.plymouth-export-strength.abv_note": "ยังไม่ยืนยันดีกรี: แหล่งที่เผยแพร่ขัดกันระหว่าง 47% กับ 47.3% และผู้ผลิตไม่มีหน้า Export Strength",
+  "b.plymouth-gin.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.plymouth-export-strength.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ"
  }
 }
