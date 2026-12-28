@@ -1118,7 +1118,10 @@ function brandExtras(b) {
     yeast: 'ยีสต์', polish: 'การขัดข้าว', grades: 'เกรด', region: 'แหล่งผลิต',
     distillation: 'การกลั่น', fermentation_cask: 'การหมักและถัง',
     base: 'วัตถุดิบหลัก', filtration: 'การกรอง', source: 'ที่มา', bottling: 'การบรรจุ',
-    blend: 'การเบลนด์', ageing_note: 'หมายเหตุการบ่ม'
+    blend: 'การเบลนด์', ageing_note: 'หมายเหตุการบ่ม',
+    village: 'หมู่บ้าน', mezcalero: 'เมซกัลเลโร', agave_species: 'พันธุ์อากาเว',
+    roast: 'การอบ', milling: 'การบด', still: 'หม้อกลั่น', proof: 'ดีกรี',
+    batch: 'ล็อตผลิต', water_source: 'แหล่งน้ำ'
   };
   const confRows = Object.keys(conf).map(k => `<div>${esc(isTH() ? (CONF_LB[k] || k) : k)}: <span style="color:var(--gold-2)">${esc(confTH(conf[k]))}</span></div>`).join('');
   return sec('extras', 'MORE', 'brand.availability', `
