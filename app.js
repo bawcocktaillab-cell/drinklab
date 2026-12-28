@@ -987,7 +987,7 @@ function brandExpressions(b) {
   const rows = (b.all_expressions || []).map((e, i) => `
     <div class="expr">
       <h4>${esc(e.name)}</h4>
-      <div class="meta">${esc(e.abv || '')}${e.age ? ' · ' + esc(e.age) : ''}</div>
+      <div class="meta">${esc(e.abv || '')}${e.age ? ' · ' + fld('b.' + b.id + '.all_expressions[' + i + '].age', e.age, 'span', '') : ''}</div>
       ${e.production_difference ? `<div class="f"><span class="lbl">${esc(u('labels.prodDiff'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].production_difference', e.production_difference, 'span')}</div>` : ''}
       ${e.taste_difference ? `<div class="f"><span class="lbl">${esc(u('labels.tasteDiff'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].taste_difference', e.taste_difference, 'span')}</div>` : ''}
       ${e.when_to_use ? `<div class="f"><span class="lbl">${esc(u('labels.when'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].when_to_use', e.when_to_use, 'span')}</div>` : ''}
