@@ -7,6 +7,22 @@
   "b.makers-mark.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
   "b.makers-mark-46.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
   "b.larceny-small-batch.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
-  "b.weller-special-reserve.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ"
+  "b.weller-special-reserve.intensity_scores.basis": "ประเมินจากบันทึกการชิมที่อ้างอิงและดีกรี ไม่ได้วัดในห้องแล็บ",
+  "b.makers-mark.tasting_deep.texture_body": "ปานกลางถึงเต็ม",
+  "b.makers-mark.tasting_deep.sweetness": "ปานกลางถึงสูง",
+  "b.makers-mark.tasting_deep.bitterness": "ปานกลาง",
+  "b.makers-mark.tasting_deep.astringency": "ปานกลาง",
+  "b.makers-mark.tasting_deep.finish_length": "ยาว",
+  "b.makers-mark-46.tasting_deep.texture_body": "ปานกลาง",
+  "b.makers-mark-46.tasting_deep.sweetness": "สูง",
+  "b.makers-mark-46.tasting_deep.bitterness": "ปานกลาง",
+  "b.makers-mark-46.tasting_deep.astringency": "ปานกลางถึงสูง",
+  "b.makers-mark-46.tasting_deep.finish_length": "ปานกลางถึงยาว",
+  "b.larceny-small-batch.tasting_deep.texture_body": "เบาถึงปานกลาง",
+  "b.larceny-small-batch.tasting_deep.sweetness": "ปานกลางถึงสูง",
+  "b.larceny-small-batch.tasting_deep.finish_length": "สั้นถึงปานกลาง",
+  "b.weller-special-reserve.tasting_deep.texture_body": "ปานกลาง",
+  "b.weller-special-reserve.tasting_deep.sweetness": "สูง",
+  "b.weller-special-reserve.tasting_deep.finish_length": "ปานกลาง"
  }
 }
