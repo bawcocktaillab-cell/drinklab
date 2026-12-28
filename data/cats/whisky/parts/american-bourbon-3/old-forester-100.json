@@ -1,0 +1,474 @@
+{
+ "en": {
+  "id": "old-forester-100",
+  "name": "Old Forester 100 Proof (Signature)",
+  "abv": "50%",
+  "abv_note": "50% (100 proof) in the US.",
+  "country": "USA",
+  "region": "Louisville, Kentucky (Old Forester / Brown-Forman)",
+  "base_material": "Corn, rye and malted barley",
+  "style_family": "Bourbon (standard, 100 proof)",
+  "what_makes_it_different": "Brown-Forman's 100-proof value bourbon: cherry, caramel and pecan over seasoned oak, with more body than its price suggests and a bitter oak tail.",
+  "production": {
+   "method": "Matured in new charred oak and bottled at 100 proof; the bottle does not print 'Signature', which is a trade name for the 100-proof expression.",
+   "ageing": "No age statement.",
+   "defining_step": "The 100 proof at a value price, which makes it a bartender's mixing bourbon."
+  },
+  "whiskey_spec": {
+   "type": "Straight bourbon whiskey",
+   "age_statement": "No age statement",
+   "mash_bill": "72% corn, 18% rye, 10% malted barley",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "50% (100 proof)"
+  },
+  "tasting": {
+   "nose": "Sweet caramel and a cherry brightness, followed by plenty of oak; nicely balanced and inviting.",
+   "palate": "Bold oak, punchy pecans and caramelized maple syrup, with a mouthfeel thinner than the flavours suggest; the proof does a lot of the work.",
+   "finish": "Pepper, clove and seasoned oak take the spotlight, with a mildly dank, overly oaked bitterness in the aftertaste.",
+   "overall": "Cherry, caramel and pecan over seasoned oak at 100 proof: solid value with a bitter tail.",
+   "source": "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon"
+  },
+  "bartender_use": {
+   "role": "The 100-proof mixing bourbon",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Manhattan",
+    "Whiskey Sour"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who dislike oak tannin",
+    "Delicate drinks"
+   ],
+   "thai_bar_note": "A good value 100-proof bottle in Thailand for cocktails: the strength holds up in an Old Fashioned and the price allows a generous pour."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "cherry"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "clove",
+     "black pepper"
+    ],
+    "sweet_syrups": [
+     "maple",
+     "caramel"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Delicate wine drinks"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Sold in Thailand through Brown-Forman's distribution; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 100 proof; the 72/18/10 mashbill; the Signature naming"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Brown-Forman (Old Forester)",
+   "year": "Old Forester dates from 1870",
+   "place": "Louisville, Kentucky",
+   "why": "Old Forester is the longest-running bourbon brand in the US and was the first sold only in sealed bottles; the 100-proof expression carries the founder's signature in his honour, which is where the trade name Signature comes from.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Limestone-filtered water (producer).",
+   "raw_material_detail": "Corn, rye and malted barley.",
+   "mash_bill": "72% corn, 18% rye, 10% malted barley.",
+   "not_published": [
+    "cut points",
+    "fermentation time"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Proprietary.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Standard 53-gallon barrels.",
+   "char_toast": "Charred.",
+   "years_in_cask": "No age statement.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "50% (100 proof).",
+   "not_published": [
+    "fermentation",
+    "char level",
+    "age"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Caramel and cherry.",
+   "aroma_mid": "Oak.",
+   "aroma_late": "Pecan and maple.",
+   "texture_body": "Medium.",
+   "sweetness": "Medium.",
+   "acidity": "Low.",
+   "bitterness": "Medium-high.",
+   "astringency": "Medium-high.",
+   "finish_length": "Medium.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "woodford-reserve",
+    "shared": "Same company.",
+    "different": "Old Forester is cherry-led and bitter-oaked; Woodford is softer and more vanilla.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "wild-turkey-101",
+    "shared": "Both are 100-plus proof value bourbons.",
+    "different": "Old Forester is cherry and maple; Wild Turkey is pepper and caramel.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Cherry and oak suit the drink.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Cherry and vermouth work.",
+    "beginner_mistake": "Under-stirring.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Cherry and lemon work.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "barbecue",
+    "fried chicken",
+    "aged cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "cream"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Bottled in bond",
+    "meaning": "A US standard: one distillery, one season, at least 4 years, exactly 100 proof.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Signature",
+    "meaning": "A trade name for the 100-proof expression, not printed on the bottle.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 0,
+   "bitter": 3,
+   "smoky": 1,
+   "spicy": 3,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 4,
+   "earthy": 2,
+   "alcohol_heat": 3
+  },
+  "all_expressions": [
+   {
+    "name": "Old Forester 100 Proof",
+    "abv": "50%",
+    "age": "NAS",
+    "production_difference": "Standard, 100 proof",
+    "taste_difference": "Cherry, maple, oak",
+    "when_to_use": "Mixing, Old Fashioned",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Old Forester 86 Proof",
+    "abv": "43%",
+    "age": "NAS",
+    "production_difference": "Standard, lower proof",
+    "taste_difference": "Lighter, sweeter",
+    "when_to_use": "Highball",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Old Forester 1910",
+    "abv": "46.5%",
+    "age": "NAS",
+    "production_difference": "Double oaked",
+    "taste_difference": "Richer, more vanilla",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml, 120 ml soda; the oak reads through.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "55 ml, 5 ml syrup; cherry and oak suit it.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "50 ml, 25 ml lemon, 12 ml syrup; cherry and lemon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; cherry and wine work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml with 15 ml Drambuie; honey and cherry work.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "45 ml with 15 ml amaretto; almond and cherry work.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; cherry and vermouth work.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml to 30/30; the oak takes Campari.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "55 ml, 7.5 ml syrup; mint and cherry work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "50 ml with a smoky float; the strong base carries it.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "25 ml equal parts; cherry and oak work.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "50 ml, 12 ml honey, lemon; cherry and honey suit hot water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1870",
+    "event": "Old Forester is founded.",
+    "source": "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon"
+   },
+   {
+    "year": "Today",
+    "event": "The 100-proof expression carries the founder's signature in his honour.",
+    "source": "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon"
+   }
+  ],
+  "guest_script": {
+   "thai": "โอลด์ ฟอเรสเตอร์ 100 ครับ บอร์เบิน 50 เปอร์เซ็นต์ กลิ่นคาราเมล เชอร์รี่ และโอ๊ค รสเข้ม มีถั่วพีแคน ใช้ทำโอลด์แฟชั่นครับ",
+   "phonetic": "Old Forester 100: oot fo-res-toe nueng-roi",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Old Forester 100 Proof: 50% bourbon. Caramel, cherry and oak; bold with pecan. Use it in an Old Fashioned."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/old-forester-signature-100-proof-bourbon",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "50% (100 proof), no age statement.",
+    "The bottle does not say Signature: it is the 100-proof expression."
+   ],
+   "good_vs_mediocre": [
+    "Good: cherry, caramel, pecan and seasoned oak.",
+    "Mediocre: overly oaked with a dank, bitter tail."
+   ],
+   "misconceptions": [
+    "'Old Forester 100 is bottled in bond.' It is 100 proof but not bonded.",
+    "'Signature is a different whiskey.' It is the trade name for this one."
+   ],
+   "bar_value": "Earns a place as the 100-proof mixing bourbon: 10+ drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Bourbon",
+  "style_key": "american-bourbon",
+  "name_th": "โอลด์ ฟอเรสเตอร์ 100 พรูฟ (ซิกเนเจอร์)",
+  "family": "american",
+  "hay": "old forester 100 proof (signature) โอลด์ ฟอเรสเตอร์ 100 พรูฟ (ซิกเนเจอร์) bourbon (standard, 100 proof) louisville, kentucky (old forester / brown-forman) american-bourbon",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.old-forester-100.name_th": "โอลด์ ฟอเรสเตอร์ 100 พรูฟ (ซิกเนเจอร์)",
+   "b.old-forester-100.style_family": "เบอร์เบิน 100 proof",
+   "b.old-forester-100.what_makes_it_different": "เบอร์เบินคุ้มค่า 100 proof ของบราวน์-ฟอร์แมน: เชอร์รี คาราเมล และพีแคนบนโอ๊กที่ผ่านการใช้งาน เนื้อมากกว่าราคาบอก พร้อมท้ายโอ๊กขม",
+   "b.old-forester-100.tasting.overall": "เชอร์รี คาราเมล และพีแคนบนโอ๊กที่ใช้แล้วที่ 100 proof คุ้มค่าจริงแต่มีท้ายขม",
+   "b.old-forester-100.bartender_use.role": "เบอร์เบิน 100 proof สำหรับผสม",
+   "b.old-forester-100.bartender_use.thai_bar_note": "เป็นขวด 100 proof ที่คุ้มค่าในไทยสำหรับค็อกเทล ดีกรีทนในโอลด์แฟชั่นและราคาทำให้รินได้เต็มมือ",
+   "b.old-forester-100.selection_guide.bar_value": "ควรมีเป็นเบอร์เบิน 100 proof สำหรับผสม ประมาณ 10 แก้วขึ้นไป",
+   "b.old-forester-100.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.old-forester-100.history.why": "โอลด์ ฟอเรสเตอร์เป็นแบรนด์บอร์เบินที่ยาวนานที่สุดในสหรัฐฯ และเป็นเจ้าแรกที่ขายเฉพาะในขวดปิดสนิท ตัว 100 พรูฟมีลายเซ็นผู้ก่อตั้งอยู่บนฉลากเพื่อให้เกียรติเขา ซึ่งเป็นที่มาของชื่อการค้า Signature",
+   "b.old-forester-100.production.method": "บ่มในถังโอ๊คใหม่เผาถ่านและบรรจุที่ 100 พรูฟ ขวดไม่ได้พิมพ์คำว่า Signature ซึ่งเป็นชื่อการค้าของตัว 100 พรูฟ",
+   "b.old-forester-100.production.defining_step": "100 พรูฟในราคาคุ้มค่า ซึ่งทำให้มันเป็นบอร์เบินผสมของบาร์เทนเดอร์",
+   "b.old-forester-100.tasting.nose": "คาราเมลหวานกับเชอร์รีสดใส แล้วตามด้วยโอ๊คเต็ม ๆ สมดุลดีและชวนดื่ม",
+   "b.old-forester-100.tasting.palate": "โอ๊คหนัก พีแคนชัด และน้ำเชื่อมเมเปิลคาราเมล กับเนื้อสัมผัสที่บางกว่าที่รสบอก ดีกรีทำงานหนักมาก",
+   "b.old-forester-100.tasting.finish": "พริกไทย กานพลู และโอ๊คปรุงขึ้นหน้า กับขมโอ๊คเกินไปหน่อยในตอนท้าย",
+   "b.old-forester-100.thai_availability.note": "ขายในไทยผ่านตัวแทนของบราวน์-ฟอร์แมน แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.old-forester-100.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
