@@ -1,0 +1,105 @@
+{
+ "en": {
+  "id": "four-roses-yellow-label",
+  "name": "Four Roses Yellow Label",
+  "abv": "40%",
+  "country": "United States",
+  "region": "Kentucky",
+  "style_family": "Bourbon",
+  "style_key": "american-bourbon",
+  "family": "american",
+  "what_makes_it_different": "The entry Four Roses, a blend of the distillery's two mash bills at 40%: softer and more floral than the small batch, and the Four Roses sold in volume in Thailand.",
+  "production": {
+   "method": "Kentucky straight bourbon, blend of two mash bills",
+   "ageing": "No age statement (about 5-6 years)",
+   "defining_step": "Two mash bills blended, low rye influence kept soft"
+  },
+  "tasting": {
+   "nose": "Light caramel, pear and a floral note",
+   "palate": "Soft caramel, vanilla, a little cinnamon and grain",
+   "finish": "Short and sweet",
+   "overall": "Soft and easy: the bourbon to pour for a guest who finds bourbon harsh"
+  },
+  "history": "Four Roses sells a different recipe set in the US and Japan; Yellow Label is the entry blend of the two mash bills and a common bar pour in Asia.",
+  "bartender_use": {
+   "role": "The soft well bourbon",
+   "classic_drinks": [
+    "Whiskey Cola",
+    "Whisky Highball",
+    "Old Fashioned"
+   ],
+   "mixing_or_sipping": "Mix it or drink it over ice.",
+   "thai_bar_note": "About 1,020 baht for a litre at Thai shops; a cheap soft bourbon for highballs and cola."
+  },
+  "thai_availability": {
+   "note": "korlaobkk lists it at about 1,020 baht for 1L."
+  },
+  "guest_script": {
+   "thai": "โฟร์ โรสเซส เยลโล่ ครับ เบอร์เบินนุ่ม ๆ คาราเมลกับแพร์ ไม่เผ็ด ใครบอกว่าเบอร์เบินแรงให้ตัวนี้ครับ",
+   "phonetic": "Four Roses Yellow: fo roh-ses yeh-loh",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Four Roses Yellow Label: a soft bourbon with caramel and pear, not spicy. The one for a guest who says bourbon is too strong."
+  },
+  "selection_guide": {
+   "bar_value": "A cheap soft bourbon, about 10 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/",
+    "publisher": "Difford's Guide",
+    "supports": "40%, no age statement"
+   },
+   {
+    "url": "https://korlaobkk.com/",
+    "publisher": "Kor Lao BKK",
+    "supports": "Thai listing 1,020 baht 1L"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "four roses yellow label bourbon 40% โฟร์โรส",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.four-roses-yellow-label.name_th": "โฟร์ โรสเซส เยลโล่ เลเบล",
+   "b.four-roses-yellow-label.style_family": "เบอร์เบิน",
+   "b.four-roses-yellow-label.what_makes_it_different": "โฟร์โรสตัวเริ่มต้น ผสมแมชบิลสองสูตรของโรงกลั่นที่ 40% นุ่มและดอกไม้มากกว่าสมอลแบตช์ และเป็นโฟร์โรสที่ขายเป็นปริมาณในไทย",
+   "b.four-roses-yellow-label.tasting.nose": "คาราเมลอ่อน แพร์ และกลิ่นดอกไม้",
+   "b.four-roses-yellow-label.tasting.palate": "คาราเมลนุ่ม วานิลลา อบเชยนิด และข้าวธัญพืช",
+   "b.four-roses-yellow-label.tasting.finish": "สั้นและหวาน",
+   "b.four-roses-yellow-label.tasting.overall": "นุ่มและง่าย เป็นเบอร์เบินที่รินให้แขกที่คิดว่าเบอร์เบินแรง",
+   "b.four-roses-yellow-label.bartender_use.role": "เบอร์เบินขวดรินที่นุ่ม",
+   "b.four-roses-yellow-label.bartender_use.thai_bar_note": "ราว 1,020 บาทต่อลิตรในร้านไทย เป็นเบอร์เบินนุ่มราคาถูกสำหรับไฮบอลล์และโค้ก",
+   "b.four-roses-yellow-label.thai_availability.note": "korlaobkk ลงไว้ราว 1,020 บาทต่อ 1 ลิตร",
+   "b.four-roses-yellow-label.selection_guide.bar_value": "เบอร์เบินนุ่มราคาถูก ประมาณ 10 แก้ว",
+   "b.four-roses-yellow-label.production.method": "เคนทักกีสเตรทบอร์เบิน ผสมสองสูตรข้าว",
+   "b.four-roses-yellow-label.production.defining_step": "ผสมสองสูตรข้าว ไรย์น้อยจึงนุ่ม",
+   "b.four-roses-yellow-label.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.four-roses-yellow-label.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
