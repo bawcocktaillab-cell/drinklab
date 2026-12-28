@@ -148,67 +148,67 @@
    "name_en": "Jinro Chamisul Fresh",
    "abv": "16.5%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "เกาหลีใต้",
+   "country": "South Korea",
+   "region": "South Korea",
    "distillery": "HiteJinro",
-   "base_material": "ข้าวและมันฝรั่ง/ธัญพืช (diluted soju: แอลกอฮอล์บริสุทธิ์เจือจางและปรุงกลิ่น)",
-   "koji": "ไม่ใช้ nuruk (แบบ diluted)",
-   "still": "หอกลั่นต่อเนื่องสำหรับแอลกอฮอล์ฐาน",
-   "style_family": "โซจูเจือจาง (diluted soju)",
+   "base_material": "rice and potato/grain (diluted soju: neutral spirit diluted and flavoured)",
+   "koji": "no nuruk (diluted style)",
+   "still": "continuous column still for the base spirit",
+   "style_family": "Diluted soju",
    "style_key": "diluted",
-   "what_makes_it_different": "เป็นโซจูขวดเขียวที่ขายดีที่สุด กลิ่นสะอาดและปลายแห้งกว่าคู่แข่ง เหมาะใช้แทนวอดก้าในค็อกเทล",
+   "what_makes_it_different": "The best-selling green-bottle soju: clean, drier on the finish than its rivals, and a workable stand-in for vodka in cocktails",
    "production": {
-    "method": "เจือจางแอลกอฮอล์บริสุทธิ์ด้วยน้ำแล้วปรุงกลิ่น ปรับความหวานเล็กน้อย",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "เจือจางและกรองด้วยถ่านไม้ไผ่"
+    "method": "Neutral spirit diluted with water and flavoured, with the sweetness adjusted a little",
+    "ageing": "no ageing stated",
+    "defining_step": "Dilution and bamboo-charcoal filtration"
    },
    "tasting": {
-    "nose": "สะอาดและสว่าง กลิ่นแอลกอฮอล์อ่อน",
-    "palate": "เบา สะอาด ปลายแห้ง",
-    "finish": "แห้งและสั้น",
-    "overall": "โซจูสะอาดที่ดื่มง่ายและใช้แทนวอดก้าได้"
+    "nose": "Clean and bright, a light alcohol note",
+    "palate": "Light and clean, dry on the finish",
+    "finish": "Dry and short",
+    "overall": "A clean soju that is easy to drink and stands in for vodka"
    },
    "bartender_use": {
-    "role": "โซจูขวดเขียวสำหรับช็อตและค็อกเทล",
+    "role": "Green-bottle soju for shots and cocktails",
     "classic_drinks": [
      "Soju Bomb",
      "Soju Martini",
      "Somaek"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ดื่ม neat ในแก้วใหญ่"
+     "Drinking it neat in a big glass"
     ],
-    "thai_bar_note": "16.5% ทำให้ใช้แทนวอดก้าในมาร์ตินีได้โดยลดปริมาณน้ำแข็ง"
+    "thai_bar_note": "At 16.5% it can stand in for vodka in a Martini if you cut the ice back"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "อาหารเกาหลี",
-      "หมูย่าง"
+      "Korean food",
+      "Grilled pork"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.tastingtable.com/1737546/best-jinro-soju-flavor-chamisul-fresh/",
      "publisher": "Tasting Table",
-     "supports": "16.5% และ tasting note"
+     "supports": "16.5% and the tasting note"
     }
    ],
    "confidence": {
@@ -222,30 +222,30 @@
    },
    "history": {
     "founded_by": "HiteJinro",
-    "year": "ไม่ระบุ",
-    "place": "เกาหลีใต้",
-    "why": "โซจูขวดเขียวกลายเป็นสัญลักษณ์การดื่มของเกาหลีหลังสงคราม และ Chamisul เป็นแบรนด์ที่ใหญ่ที่สุด",
+    "year": "not stated",
+    "place": "South Korea",
+    "why": "The green bottle became the symbol of Korean drinking after the war, and Chamisul is the biggest brand",
     "sources": [
      "https://www.tastingtable.com/1737546/best-jinro-soju-flavor-chamisul-fresh/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "สะอาด",
-    "aroma_mid": "แอลกอฮอล์อ่อน",
-    "aroma_late": "แห้ง",
-    "texture_body": "เบา",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "สั้น",
+    "aroma_initial": "clean",
+    "aroma_mid": "light alcohol",
+    "aroma_late": "dry",
+    "texture_body": "light",
+    "sweetness": "low",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "short",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.tastingtable.com/1737546/best-jinro-soju-flavor-chamisul-fresh/"
     ],
@@ -254,53 +254,53 @@
    "category_comparison": [
     {
      "vs": "chum-churum",
-     "shared": "โซจูเจือจาง 16-17%",
-     "different": "Chamisul ปลายแห้งกว่า Chum Churum ที่นุ่มและหวานเล็กน้อย",
-     "substitute": "แทนกันได้",
+     "shared": "Diluted soju, 16-17%",
+     "different": "Chamisul is drier on the finish than Chum Churum, which is softer and slightly sweet",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Soju Bomb",
-     "ratio": "โซจู 30 มล. เบียร์ 1 แก้วช็อต",
+     "ratio": "30 ml soju, one shot glass of beer",
      "method": "Drop",
-     "glass": "แก้วเบียร์",
-     "why": "วัฒนธรรมการดื่มเกาหลี",
-     "beginner_mistake": "เทโซจูทั้งขวด",
+     "glass": "beer glass",
+     "why": "Korean drinking culture",
+     "beginner_mistake": "Pouring in the whole bottle",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Soju Bomb",
-     "ratio": "30 มล. + เบียร์",
+     "ratio": "30 ml + beer",
      "method": "Drop",
-     "glass": "แก้วเบียร์",
-     "adjustment": "30 มล.",
+     "glass": "beer glass",
+     "adjustment": "30 ml",
      "source": "practice"
     },
     {
      "name": "Soju Martini",
-     "ratio": "โซจู 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml soju, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "adjustment": "16.5% ทำให้เบากว่าวอดก้ามาร์ตินี",
+     "adjustment": "at 16.5% it comes out lighter than a vodka Martini",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "อาหารเกาหลี",
-     "หมูย่าง"
+     "Korean food",
+     "Grilled pork"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
@@ -312,97 +312,100 @@
    "guest_script": {
     "thai": "ชามีซึล เฟรช ครับ 16.5% โซจูขวดเขียว กลิ่นสะอาด ปลายแห้ง ดื่มเป็นช็อตหรือใช้แทนวอดก้าครับ",
     "phonetic": "Chamisul Fresh: cha-mi-seul frech",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Chamisul Fresh, 16.5% diluted soju: clean and bright with a light alcohol note, and a dry, short finish that lets it stand in for vodka."
    },
    "selection_guide": {
     "label_checks": [
      "16.5%",
-     "คำ Chamisul",
-     "ขวดเขียว"
+     "the word Chamisul",
+     "the green bottle"
     ],
     "good_vs_mediocre": [
-     "ดี: สะอาดและแห้ง",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: clean and dry",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'โซจูคือเหล้าถูก' — ตัวนี้ใช้ในค็อกเทลได้"
+     "'Soju is cheap booze' - this one works in cocktails"
     ],
-    "bar_value": "ขวดโซจูที่ขายดีที่สุด"
+    "bar_value": "The soju bottle that sells best"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.tastingtable.com/1737546/best-jinro-soju-flavor-chamisul-fresh/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "chamisul fresh soju 16.5% ชามีซึล"
+   "hay": "chamisul fresh soju 16.5% ชามีซึล",
+   "name": "Jinro Chamisul Fresh",
+   "i18n_source": "th"
   },
   {
    "id": "chamisul-original",
    "name_th": "ชามีซึล ออริจินัล",
    "name_en": "Jinro Chamisul Original",
    "abv": "20.1%",
-   "abv_note": "20.1% ตามหน้าผู้ผลิตสหรัฐ; ฉลากในเกาหลีอาจต่างกัน",
-   "country": "เกาหลีใต้",
-   "region": "เกาหลีใต้",
+   "abv_note": "20.1% per the US producer page; the Korean label may differ",
+   "country": "South Korea",
+   "region": "South Korea",
    "distillery": "HiteJinro",
-   "base_material": "แอลกอฮอล์บริสุทธิ์เจือจางและปรุงกลิ่น (diluted soju)",
-   "koji": "ไม่ใช้ nuruk",
-   "still": "หอกลั่นต่อเนื่อง",
-   "style_family": "โซจูเจือจาง",
+   "base_material": "neutral spirit diluted and flavoured (diluted soju)",
+   "koji": "no nuruk",
+   "still": "continuous column still",
+   "style_family": "Diluted soju",
    "style_key": "diluted",
-   "what_makes_it_different": "ดีกรีสูงกว่า Fresh เล็กน้อยและกลิ่นข้าวชัดกว่า เป็นรุ่นคลาสสิกที่คนเกาหลีเรียก 'โซจูแท้'",
+   "what_makes_it_different": "Slightly stronger than Fresh and with more rice on the nose; the classic release Koreans call \"real soju\"",
    "production": {
-    "method": "เจือจางแอลกอฮอล์บริสุทธิ์ ปรุงกลิ่น และกรองด้วยถ่านไม้ไผ่",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "กรองถ่านไม้ไผ่และดีกรีสูงกว่า Fresh"
+    "method": "Neutral spirit diluted, flavoured, and filtered through bamboo charcoal",
+    "ageing": "no ageing stated",
+    "defining_step": "Bamboo-charcoal filtration and a higher strength than Fresh"
    },
    "tasting": {
-    "nose": "กลิ่นข้าวและธัญพืชอ่อน",
-    "palate": "กลมกว่า Fresh แอลกอฮอล์ชัดขึ้น",
-    "finish": "กลาง อุ่น",
-    "overall": "โซจูคลาสสิกที่หนักกว่า Fresh เล็กน้อย"
+    "nose": "Rice and light grain",
+    "palate": "Rounder than Fresh, with more alcohol",
+    "finish": "Medium, warming",
+    "overall": "A classic soju, a little heavier than Fresh"
    },
    "bartender_use": {
-    "role": "โซจูสำหรับช็อตและโสมแบค",
+    "role": "Soju for shots and somaek",
     "classic_drinks": [
      "Somaek",
      "Soju Bomb"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลเบา"
+     "Light cocktails"
     ],
-    "thai_bar_note": "20.1% ทำให้ช็อตแรงกว่า Fresh ต้องเตือนลูกค้า"
+    "thai_bar_note": "At 20.1% the shot hits harder than Fresh, so warn the guest"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "หมูย่าง",
-      "อาหารเกาหลี"
+      "Grilled pork",
+      "Korean food"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://en.hitejinro.com/brand/view.asp?brandcd2=B02",
      "publisher": "HiteJinro",
-     "supports": "ดีกรี 20.1% และการกรองถ่านไม้ไผ่"
+     "supports": "20.1% and the bamboo-charcoal filtration"
     }
    ],
    "confidence": {
@@ -416,30 +419,30 @@
    },
    "history": {
     "founded_by": "HiteJinro",
-    "year": "ไม่ระบุ",
-    "place": "เกาหลีใต้",
-    "why": "Chamisul Original เป็นรุ่นดั้งเดิมที่ยังขายคู่กับ Fresh",
+    "year": "not stated",
+    "place": "South Korea",
+    "why": "Chamisul Original is the original release, still sold alongside Fresh",
     "sources": [
      "https://en.hitejinro.com/brand/view.asp?brandcd2=B02"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าว",
-    "aroma_mid": "ธัญพืช",
-    "aroma_late": "แอลกอฮอล์อุ่น",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "rice",
+    "aroma_mid": "grain",
+    "aroma_late": "warm alcohol",
+    "texture_body": "medium",
+    "sweetness": "low",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://en.hitejinro.com/brand/view.asp?brandcd2=B02"
     ],
@@ -448,20 +451,20 @@
    "category_comparison": [
     {
      "vs": "chamisul-fresh",
-     "shared": "โซจูเจือจาง",
-     "different": "Original ดีกรีสูงกว่าและกลิ่นข้าวมากกว่า Fresh สะอาดกว่า",
-     "substitute": "แทนกันได้",
+     "shared": "Diluted soju",
+     "different": "Original is stronger and has more rice than Fresh, which is cleaner",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Somaek",
-     "ratio": "โซจู 30 มล. เบียร์ 120 มล.",
+     "ratio": "30 ml soju, 120 ml beer",
      "method": "Build",
-     "glass": "แก้วเบียร์",
-     "why": "อัตราที่คนเกาหลีใช้",
-     "beginner_mistake": "เทโซจูมากเกิน",
+     "glass": "beer glass",
+     "why": "The ratio Koreans use",
+     "beginner_mistake": "Pouring in too much soju",
      "source": "practice"
     }
    ],
@@ -470,23 +473,23 @@
      "name": "Somaek",
      "ratio": "30/120",
      "method": "Build",
-     "glass": "แก้วเบียร์",
+     "glass": "beer glass",
      "adjustment": "1:4",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "หมูย่าง",
-     "อาหารเกาหลี"
+     "Grilled pork",
+     "Korean food"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
@@ -498,29 +501,32 @@
    "guest_script": {
     "thai": "ชามีซึล ออริจินัล ครับ 20.1% กลิ่นข้าว กลมกว่าเฟรช ใช้ทำโซแมคครับ",
     "phonetic": "Chamisul Original: cha-mi-seul o-ri-ji-nal",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Chamisul Original, 20.1% soju: rice and light grain on the nose, rounder than Fresh with more alcohol, so warn the guest before the shot."
    },
    "selection_guide": {
     "label_checks": [
      "20.1%",
-     "คำ Original"
+     "the word Original"
     ],
     "good_vs_mediocre": [
-     "ดี: ข้าวและกลม",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: rice and round",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'โซจูทุกขวด 16%' — รุ่นนี้ 20.1%"
+     "'Every soju is 16%' - this one is 20.1%"
     ],
-    "bar_value": "ขวดที่ทำให้ช็อตมีมิติ"
+    "bar_value": "The bottle that gives a shot some depth"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://en.hitejinro.com/brand/view.asp?brandcd2=B02",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "chamisul original soju 20.1%"
+   "hay": "chamisul original soju 20.1%",
+   "name": "Jinro Chamisul Original",
+   "i18n_source": "th"
   },
   {
    "id": "jinro-is-back",
@@ -528,66 +534,66 @@
    "name_en": "Jinro is Back",
    "abv": "16.9%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "เกาหลีใต้",
+   "country": "South Korea",
+   "region": "South Korea",
    "distillery": "HiteJinro",
-   "base_material": "แอลกอฮอล์บริสุทธิ์เจือจาง (diluted soju)",
-   "koji": "ไม่ใช้ nuruk",
-   "still": "หอกลั่นต่อเนื่อง",
-   "style_family": "โซจูเจือจาง",
+   "base_material": "neutral spirit diluted (diluted soju)",
+   "koji": "no nuruk",
+   "still": "continuous column still",
+   "style_family": "Diluted soju",
    "style_key": "diluted",
-   "what_makes_it_different": "เปิดตัวเพื่อย้อนสูตรโซจูเกาหลีทศวรรษ 1970 กลิ่นข้าวและดอกไม้อ่อน นุ่มกว่า Chamisul",
+   "what_makes_it_different": "Launched to bring back the 1970s Korean soju recipe: rice and soft floral notes, softer than Chamisul",
    "production": {
-    "method": "เจือจางและปรุงกลิ่นตามสูตรย้อนยุค",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "สูตรย้อนยุค 1970"
+    "method": "Diluted and flavoured to a retro recipe",
+    "ageing": "no ageing stated",
+    "defining_step": "The retro 1970s recipe"
    },
    "tasting": {
-    "nose": "ข้าว ธัญพืช และดอกไม้อ่อน",
-    "palate": "นุ่ม เบา ข้าวและความหวานเล็กน้อย",
-    "finish": "สะอาด สั้น",
-    "overall": "โซจูที่นุ่มและกลิ่นข้าวชัดกว่า Chamisul"
+    "nose": "Rice, grain and soft flowers",
+    "palate": "Soft and light, rice with a little sweetness",
+    "finish": "Clean, short",
+    "overall": "A soju that is softer and more rice-forward than Chamisul"
    },
    "bartender_use": {
-    "role": "โซจูสำหรับช็อตและไฮบอล",
+    "role": "Soju for shots and highballs",
     "classic_drinks": [
      "Somaek",
      "Soju Highball"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลที่กลิ่นแรง"
+     "Cocktails with strong flavours"
     ],
-    "thai_bar_note": "16.9% และกลิ่นนุ่ม เหมาะกับลูกค้าที่ไม่ชอบโซจูแรง"
+    "thai_bar_note": "16.9% with a soft aroma, good for guests who find soju harsh"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "อาหารเกาหลี",
-      "ซาซิมิ"
+      "Korean food",
+      "Sashimi"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://manila-wine.com/jinro-is-back-korean-soju",
-     "publisher": "Manila Wine (ผู้จำหน่าย)",
-     "supports": "16.9% และ tasting note"
+     "publisher": "Manila Wine (a retailer)",
+     "supports": "16.9% and the tasting note"
     }
    ],
    "confidence": {
@@ -601,30 +607,30 @@
    },
    "history": {
     "founded_by": "HiteJinro",
-    "year": "ไม่ระบุปีเปิดตัวบนหน้าผู้จำหน่าย",
-    "place": "เกาหลีใต้",
-    "why": "ทำเพื่อตอบโจทย์คนที่คิดถึงรสโซจูแบบเก่า",
+    "year": "not stated",
+    "place": "South Korea",
+    "why": "Made for people who miss the old soju taste",
     "sources": [
      "https://manila-wine.com/jinro-is-back-korean-soju"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าว",
-    "aroma_mid": "ดอกไม้อ่อน",
-    "aroma_late": "ความหวานเล็ก",
-    "texture_body": "เบา",
-    "sweetness": "ต่ำ-กลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "สั้น",
+    "aroma_initial": "rice",
+    "aroma_mid": "soft flowers",
+    "aroma_late": "a little sweetness",
+    "texture_body": "light",
+    "sweetness": "low to medium",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "short",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://manila-wine.com/jinro-is-back-korean-soju"
     ],
@@ -633,20 +639,20 @@
    "category_comparison": [
     {
      "vs": "chamisul-fresh",
-     "shared": "โซจูเจือจาง",
-     "different": "Is Back นุ่มและข้าวมากกว่า Fresh ที่แห้งกว่า",
-     "substitute": "แทนกันได้",
+     "shared": "Diluted soju",
+     "different": "Is Back is softer and more rice than Fresh, which is drier",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Soju Highball",
-     "ratio": "โซจู 45 มล. โซดา 90 มล.",
+     "ratio": "45 ml soju, 90 ml soda",
      "method": "Build",
      "glass": "Highball",
-     "why": "กลิ่นข้าวรับโซดา",
-     "beginner_mistake": "น้ำแข็งน้อย",
+     "why": "The rice note carries soda",
+     "beginner_mistake": "Too little ice",
      "source": "practice"
     }
    ],
@@ -656,22 +662,22 @@
      "ratio": "45/90",
      "method": "Build",
      "glass": "Highball",
-     "adjustment": "45 มล.",
+     "adjustment": "45 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "อาหารเกาหลี",
-     "ซาซิมิ"
+     "Korean food",
+     "Sashimi"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 1,
     "bitter": 1,
@@ -683,29 +689,32 @@
    "guest_script": {
     "thai": "จินโร อิส แบ็ก ครับ 16.9% สูตรย้อนยุค กลิ่นข้าวและดอกไม้ นุ่มกว่าชามีซึลครับ",
     "phonetic": "Jinro is Back: chin-ro is bek",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Jinro is Back, 16.9% soju on a 1970s recipe: rice and soft flowers, softer than Chamisul and good for guests who find soju harsh."
    },
    "selection_guide": {
     "label_checks": [
      "16.9%",
-     "คำ Is Back"
+     "the word Is Back"
     ],
     "good_vs_mediocre": [
-     "ดี: ข้าวและนุ่ม",
-     "ธรรมดา: จืด"
+     "Good: rice and soft",
+     "Ordinary: thin"
     ],
     "misconceptions": [
-     "'โซจูย้อนยุคคือหวาน' — ตัวนี้ยังแห้ง"
+     "'Retro soju is sweet' - this one is still dry"
     ],
-    "bar_value": "ขวดที่ลูกค้าสายนุ่มชอบ"
+    "bar_value": "The bottle for guests who want something softer"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://manila-wine.com/jinro-is-back-korean-soju",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "jinro is back soju 16.9%"
+   "hay": "jinro is back soju 16.9%",
+   "name": "Jinro is Back",
+   "i18n_source": "th"
   },
   {
    "id": "chum-churum",
@@ -713,66 +722,66 @@
    "name_en": "Chum Churum",
    "abv": "16.9%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "เกาหลีใต้",
+   "country": "South Korea",
+   "region": "South Korea",
    "distillery": "Lotte Chilsung",
-   "base_material": "แอลกอฮอล์บริสุทธิ์เจือจาง (diluted soju)",
-   "koji": "ไม่ใช้ nuruk",
-   "still": "หอกลั่นต่อเนื่อง",
-   "style_family": "โซจูเจือจาง",
+   "base_material": "neutral spirit diluted (diluted soju)",
+   "koji": "no nuruk",
+   "still": "continuous column still",
+   "style_family": "Diluted soju",
    "style_key": "diluted",
-   "what_makes_it_different": "ใช้แอลกอฮอล์ที่ผ่านการกรองและน้ำจากแหล่งลึก ทำให้เนื้อนุ่มกว่าโซจูทั่วไป",
+   "what_makes_it_different": "Filtered alcohol and deep-source water give it a softer body than most soju",
    "production": {
-    "method": "เจือจางและกรองละเอียด",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "น้ำจากแหล่งลึกและความนุ่ม"
+    "method": "Diluted and finely filtered",
+    "ageing": "no ageing stated",
+    "defining_step": "Deep-source water and the softness"
    },
    "tasting": {
-    "nose": "สะอาด อ่อน",
-    "palate": "นุ่ม เบา",
-    "finish": "สั้น สะอาด",
-    "overall": "โซจูที่นุ่มและดื่มง่าย"
+    "nose": "Clean and gentle",
+    "palate": "Soft and light",
+    "finish": "Short, clean",
+    "overall": "A soft, easy soju"
    },
    "bartender_use": {
-    "role": "โซจูสำหรับช็อตและโซแมค",
+    "role": "Soju for shots and somaek",
     "classic_drinks": [
      "Somaek",
      "Soju Bomb"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลที่ต้องการเนื้อ"
+     "Cocktails that need body"
     ],
-    "thai_bar_note": "ราคาใกล้ Chamisul ใช้เป็นทางเลือกให้ลูกค้าที่ชอบนุ่ม"
+    "thai_bar_note": "Priced close to Chamisul: the choice for guests who want something softer"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "หมูย่าง",
-      "อาหารเกาหลี"
+      "Grilled pork",
+      "Korean food"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.foodandspot.com/articles/product-reviews/food-products/chum-churum-soju",
      "publisher": "Food and Spot",
-     "supports": "16.9% และคำอธิบายรส"
+     "supports": "16.9% and the description of the taste"
     }
    ],
    "confidence": {
@@ -786,30 +795,30 @@
    },
    "history": {
     "founded_by": "Lotte Chilsung",
-    "year": "ไม่ระบุ",
-    "place": "เกาหลีใต้",
-    "why": "Lotte เปิดตัว Chum Churum เพื่อแข่งกับ Chamisul โดยเน้นความนุ่ม",
+    "year": "not stated",
+    "place": "South Korea",
+    "why": "Lotte launched Chum Churum to compete with Chamisul by leaning on softness",
     "sources": [
      "https://www.foodandspot.com/articles/product-reviews/food-products/chum-churum-soju"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "สะอาด",
-    "aroma_mid": "แอลกอฮอล์อ่อน",
-    "aroma_late": "สั้น",
-    "texture_body": "เบา",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "สั้น",
+    "aroma_initial": "clean",
+    "aroma_mid": "light alcohol",
+    "aroma_late": "short",
+    "texture_body": "light",
+    "sweetness": "low",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "short",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.foodandspot.com/articles/product-reviews/food-products/chum-churum-soju"
     ],
@@ -818,20 +827,20 @@
    "category_comparison": [
     {
      "vs": "chamisul-fresh",
-     "shared": "โซจู 16-17%",
-     "different": "Chum Churum นุ่มกว่าและปลายสั้นกว่า",
-     "substitute": "แทนกันได้",
+     "shared": "Soju, 16-17%",
+     "different": "Chum Churum is softer and finishes shorter",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Somaek",
-     "ratio": "โซจู 30 มล. เบียร์ 120 มล.",
+     "ratio": "30 ml soju, 120 ml beer",
      "method": "Build",
-     "glass": "แก้วเบียร์",
-     "why": "อัตรา 1:4",
-     "beginner_mistake": "เทโซจูมากเกิน",
+     "glass": "beer glass",
+     "why": "A 1:4 ratio",
+     "beginner_mistake": "Pouring in too much soju",
      "source": "practice"
     }
    ],
@@ -840,23 +849,23 @@
      "name": "Somaek",
      "ratio": "30/120",
      "method": "Build",
-     "glass": "แก้วเบียร์",
+     "glass": "beer glass",
      "adjustment": "1:4",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "หมูย่าง",
-     "อาหารเกาหลี"
+     "Grilled pork",
+     "Korean food"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
@@ -868,29 +877,32 @@
    "guest_script": {
     "thai": "ช็อม ช็อรัม ครับ 16.9% โซจูเกาหลีเนื้อนุ่ม ดื่มเป็นช็อตหรือผสมเบียร์ครับ",
     "phonetic": "Chum Churum: chom chu-rom",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Chum Churum, 16.9% soju: clean and gentle on the nose, soft and light in the mouth, the softer option next to Chamisul."
    },
    "selection_guide": {
     "label_checks": [
      "16.9%",
-     "คำ Chum Churum"
+     "the words Chum Churum"
     ],
     "good_vs_mediocre": [
-     "ดี: นุ่ม",
-     "ธรรมดา: จืด"
+     "Good: soft",
+     "Ordinary: thin"
     ],
     "misconceptions": [
-     "'โซจูทุกตัวรสเดียวกัน' — ตัวนี้นุ่มกว่า"
+     "'Every soju tastes the same' - this one is softer"
     ],
-    "bar_value": "ทางเลือกให้ลูกค้าที่ชอบนุ่ม"
+    "bar_value": "The alternative for guests who want something soft"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.foodandspot.com/articles/product-reviews/food-products/chum-churum-soju",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "chum churum soju 16.9%"
+   "hay": "chum churum soju 16.9%",
+   "name": "Chum Churum",
+   "i18n_source": "th"
   },
   {
    "id": "soonhari",
@@ -898,65 +910,65 @@
    "name_en": "Chum Churum Soonhari",
    "abv": "12%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "เกาหลีใต้",
+   "country": "South Korea",
+   "region": "South Korea",
    "distillery": "Lotte Chilsung",
-   "base_material": "โซจูผสมกลิ่นผลไม้",
-   "koji": "ไม่ใช้ nuruk",
-   "still": "หอกลั่นต่อเนื่อง",
-   "style_family": "โซจูผลไม้",
+   "base_material": "soju with fruit flavour",
+   "koji": "no nuruk",
+   "still": "continuous column still",
+   "style_family": "Fruit soju",
    "style_key": "flavoured",
-   "what_makes_it_different": "เป็นโซจูผลไม้รุ่นแรก ๆ ดีกรี 12% ต่ำกว่าโซจูปกติ และมีหลายรส (แอปเปิ้ล ส้ม พีช สตรอว์เบอร์รี โยเกิร์ต แอปเปิ้ลมะม่วง)",
+   "what_makes_it_different": "One of the first fruit sojus, at 12%, lower than regular soju, in several flavours (apple, orange, peach, strawberry, yoghurt, mango apple)",
    "production": {
-    "method": "ผสมโซจูกับกลิ่นและน้ำผลไม้ ปรับความหวาน",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ดีกรี 12% และกลิ่นผลไม้"
+    "method": "Soju blended with flavour and fruit juice, with the sweetness adjusted",
+    "ageing": "no ageing stated",
+    "defining_step": "12% and the fruit flavour"
    },
    "tasting": {
-    "nose": "ผลไม้ตามรส (เช่นพีชหรือส้ม) และความหวาน",
-    "palate": "หวานผลไม้ เบา",
-    "finish": "หวานสั้น",
-    "overall": "โซจูผลไม้ที่ดื่มง่ายจนเกือบเป็นเครื่องดื่มผสม"
+    "nose": "Fruit to match the flavour (peach or orange, say) and sweetness",
+    "palate": "Sweet fruit, light",
+    "finish": "Sweet and short",
+    "overall": "A fruit soju so easy to drink it is almost a mixed drink"
    },
    "bartender_use": {
-    "role": "โซจูผลไม้สำหรับดื่ม chilled และค็อกเทลหวาน",
+    "role": "Fruit soju for drinking chilled and for sweet cocktails",
     "classic_drinks": [
-     "Soju Bomb (ผลไม้)"
+     "Soju Bomb (fruit)"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลที่ต้องการความแห้ง"
+     "Cocktails that need dryness"
     ],
-    "thai_bar_note": "12% ทำให้ขายให้ลูกค้าที่ไม่ดื่มเหล้าได้"
+    "thai_bar_note": "At 12% it can be sold to guests who do not drink spirits"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "อาหารเผ็ด",
-      "ผลไม้"
+      "Spicy food",
+      "Fruit"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.gallo.com/portfolio/soonhari-soju",
      "publisher": "Spirit of Gallo",
-     "supports": "12% ABV และรสผลไม้"
+     "supports": "12% ABV and the fruit flavours"
     }
    ],
    "confidence": {
@@ -970,30 +982,30 @@
    },
    "history": {
     "founded_by": "Lotte Chilsung",
-    "year": "ไม่ระบุ",
-    "place": "เกาหลีใต้",
-    "why": "โซจูผลไม้เกิดเพื่อขยายตลาดไปยังผู้ดื่มใหม่และตลาดต่างประเทศ",
+    "year": "not stated",
+    "place": "South Korea",
+    "why": "Fruit soju came about to open the market to new drinkers and to export markets",
     "sources": [
      "https://www.gallo.com/portfolio/soonhari-soju"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ผลไม้",
-    "aroma_mid": "ความหวาน",
-    "aroma_late": "สั้น",
-    "texture_body": "เบา",
-    "sweetness": "สูง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "สั้น",
+    "aroma_initial": "fruit",
+    "aroma_mid": "sweetness",
+    "aroma_late": "short",
+    "texture_body": "light",
+    "sweetness": "high",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "short",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.gallo.com/portfolio/soonhari-soju"
     ],
@@ -1002,20 +1014,20 @@
    "category_comparison": [
     {
      "vs": "chum-churum",
-     "shared": "ค่ายเดียวกัน",
-     "different": "Soonhari 12% และหวานผลไม้ ส่วน Chum Churum แห้งและ 16.9%",
-     "substitute": "แทนกันไม่ได้",
+     "shared": "Same house",
+     "different": "Soonhari is 12% and sweet with fruit, while Chum Churum is dry and 16.9%",
+     "substitute": "Not interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Soju Fruit Highball",
-     "ratio": "โซจูผลไม้ 60 มล. โซดา 90 มล.",
+     "ratio": "60 ml fruit soju, 90 ml soda",
      "method": "Build",
      "glass": "Highball",
-     "why": "ลดความหวานด้วยโซดา",
-     "beginner_mistake": "เติมน้ำเชื่อม",
+     "why": "The soda cuts the sweetness",
+     "beginner_mistake": "Adding syrup",
      "source": "practice"
     }
    ],
@@ -1025,22 +1037,22 @@
      "ratio": "60/90",
      "method": "Build",
      "glass": "Highball",
-     "adjustment": "ไม่เติมน้ำเชื่อม",
+     "adjustment": "no syrup",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "อาหารเผ็ด",
-     "ผลไม้"
+     "Spicy food",
+     "Fruit"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 4,
     "sour": 1,
     "bitter": 1,
@@ -1052,29 +1064,32 @@
    "guest_script": {
     "thai": "ซุนฮารี ครับ 12% โซจูผลไม้ หวานและเบา ดื่ม chilled หรือผสมโซดาครับ",
     "phonetic": "Soonhari: sun-ha-ri",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Soonhari, 12% fruit soju: sweet fruit, light and short, so easy to drink it is almost a mixed drink; serve it chilled and do not add syrup."
    },
    "selection_guide": {
     "label_checks": [
      "12%",
-     "ชื่อรสผลไม้บนฉลาก"
+     "the fruit name on the label"
     ],
     "good_vs_mediocre": [
-     "ดี: ผลไม้ชัด",
-     "ธรรมดา: หวานนำ"
+     "Good: clear fruit",
+     "Ordinary: sweetness leads"
     ],
     "misconceptions": [
-     "'โซจูผลไม้คือโซจู' — ดีกรีต่ำกว่าครึ่ง"
+     "'Fruit soju is soju' - it is half the strength"
     ],
-    "bar_value": "ขวดที่ขายให้ลูกค้าใหม่ได้"
+    "bar_value": "The bottle that sells to new guests"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.gallo.com/portfolio/soonhari-soju",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "soonhari soju 12% fruit"
+   "hay": "soonhari soju 12% fruit",
+   "name": "Chum Churum Soonhari",
+   "i18n_source": "th"
   },
   {
    "id": "hallasan-original",
@@ -1082,60 +1097,60 @@
    "name_en": "Hallasan Original Soju",
    "abv": "21%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "เกาะเชจู",
+   "country": "South Korea",
+   "region": "Jeju Island",
    "distillery": "Hallasan",
-   "base_material": "โซจูจากเชจู (diluted)",
-   "koji": "ไม่ใช้ nuruk",
-   "still": "หอกลั่นต่อเนื่อง",
-   "style_family": "โซจูเจือจาง",
+   "base_material": "soju from Jeju (diluted)",
+   "koji": "no nuruk",
+   "still": "continuous column still",
+   "style_family": "Diluted soju",
    "style_key": "diluted",
-   "what_makes_it_different": "ดีกรี 21% สูงกว่าโซจูขวดเขียวทั่วไป และเป็นโซจูจากเกาะเชจู",
+   "what_makes_it_different": "At 21% it is stronger than the usual green-bottle soju, and it comes from Jeju island",
    "production": {
-    "method": "เจือจางและปรุงกลิ่น",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ดีกรี 21% และถิ่นเชจู"
+    "method": "Diluted and flavoured",
+    "ageing": "no ageing stated",
+    "defining_step": "21% and Jeju"
    },
    "tasting": {
-    "nose": "สะอาด",
-    "palate": "แรงกว่าโซจู 16-17% แต่ยังสะอาด",
-    "finish": "กลาง อุ่น",
-    "overall": "โซจูดีกรีสูงจากเชจู"
+    "nose": "Clean",
+    "palate": "Stronger than a 16-17% soju but still clean",
+    "finish": "Medium, warming",
+    "overall": "A high-strength soju from Jeju"
    },
    "bartender_use": {
-    "role": "โซจูสำหรับช็อตและโซแมค",
+    "role": "Soju for shots and somaek",
     "classic_drinks": [
      "Somaek",
      "Soju Bomb"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลเบา"
+     "Light cocktails"
     ],
-    "thai_bar_note": "21% ทำให้ช็อตแรง ต้องเตือนลูกค้า"
+    "thai_bar_note": "At 21% the shot hits hard, so warn the guest"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "หมูย่าง",
-      "อาหารเกาหลี"
+      "Grilled pork",
+      "Korean food"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
@@ -1155,30 +1170,30 @@
    },
    "history": {
     "founded_by": "Hallasan",
-    "year": "ไม่ระบุ",
-    "place": "เกาะเชจู",
-    "why": "เชจูมีประวัติสุรากลั่นของตัวเอง และ Hallasan ใช้ชื่อภูเขาไฟของเกาะ",
+    "year": "not stated",
+    "place": "Jeju Island",
+    "why": "Jeju has its own history of distilling, and Hallasan takes the name of the island volcano",
     "sources": [
      "https://www.lcbo.com/en/hallasan-soju-original-42893"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "สะอาด",
-    "aroma_mid": "แอลกอฮอล์",
-    "aroma_late": "อุ่น",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "clean",
+    "aroma_mid": "alcohol",
+    "aroma_late": "warm",
+    "texture_body": "medium",
+    "sweetness": "low",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.lcbo.com/en/hallasan-soju-original-42893"
     ],
@@ -1187,20 +1202,20 @@
    "category_comparison": [
     {
      "vs": "chamisul-fresh",
-     "shared": "โซจูเจือจาง",
-     "different": "Hallasan 21% แรงกว่า Fresh 16.5%",
-     "substitute": "แทนกันได้ถ้าลดปริมาณ",
+     "shared": "Diluted soju",
+     "different": "Hallasan at 21% is stronger than Fresh at 16.5%",
+     "substitute": "Interchangeable if you cut the pour",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Somaek",
-     "ratio": "โซจู 20 มล. เบียร์ 120 มล.",
+     "ratio": "20 ml soju, 120 ml beer",
      "method": "Build",
-     "glass": "แก้วเบียร์",
-     "why": "ดีกรีสูงจึงลดโซจู",
-     "beginner_mistake": "ใช้ 30 มล. แล้วแรงเกิน",
+     "glass": "beer glass",
+     "why": "The higher strength means less soju",
+     "beginner_mistake": "Using 30 ml, which comes out too strong",
      "source": "practice"
     }
    ],
@@ -1209,23 +1224,23 @@
      "name": "Somaek",
      "ratio": "20/120",
      "method": "Build",
-     "glass": "แก้วเบียร์",
-     "adjustment": "ลดโซจูเพราะ 21%",
+     "glass": "beer glass",
+     "adjustment": "cut the soju because it is 21%",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "หมูย่าง",
-     "อาหารเกาหลี"
+     "Grilled pork",
+     "Korean food"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
@@ -1237,29 +1252,32 @@
    "guest_script": {
     "thai": "ฮัลลาซัน ออริจินัล ครับ 21% โซจูจากเกาะเชจู แรงกว่าโซจูทั่วไปครับ",
     "phonetic": "Hallasan: hal-la-san",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Hallasan Original, 21% soju from Jeju: clean on the nose, stronger than a green-bottle soju but still clean, so warn the guest and pour a little less."
    },
    "selection_guide": {
     "label_checks": [
      "21%",
-     "คำ Hallasan"
+     "the word Hallasan"
     ],
     "good_vs_mediocre": [
-     "ดี: สะอาดและแรง",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: clean and strong",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'โซจูทุกขวด 16%' — ตัวนี้ 21%"
+     "'Every soju is 16%' - this one is 21%"
     ],
-    "bar_value": "ขวดโซจูแรงสำหรับสายช็อต"
+    "bar_value": "The strong soju for shot drinkers"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.lcbo.com/en/hallasan-soju-original-42893",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "hallasan soju 21% jeju"
+   "hay": "hallasan soju 21% jeju",
+   "name": "Hallasan Original Soju",
+   "i18n_source": "th"
   },
   {
    "id": "hwayo",
@@ -1267,66 +1285,66 @@
    "name_en": "Hwayo Soju",
    "abv": "25%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "อันดง/โซล",
+   "country": "South Korea",
+   "region": "Andong/Seoul",
    "distillery": "Hwayo",
-   "base_material": "ข้าวและ nuruk หมักแล้วกลั่น (distilled soju)",
-   "koji": "nuruk (ข้าวหมัก)",
-   "still": "หม้อกลั่นเดี่ยว",
-   "style_family": "โซจูกลั่น (distilled soju)",
+   "base_material": "rice and nuruk, fermented then distilled (distilled soju)",
+   "koji": "nuruk (fermented rice)",
+   "still": "single pot still",
+   "style_family": "Distilled soju",
    "style_key": "distilled",
-   "what_makes_it_different": "เป็นโซจูกลั่นจากข้าวและ nuruk ที่กลับมาทำแบบดั้งเดิม กลิ่นผลไม้และเมลอน ต่างจากโซจูเจือจางที่เกือบไม่มีกลิ่น",
+   "what_makes_it_different": "A distilled soju of rice and nuruk brought back to the traditional method: fruit and melon on the nose, unlike diluted soju, which has almost no aroma",
    "production": {
-    "method": "หมักข้าวกับ nuruk แล้วกลั่นครั้งเดียว",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ข้าวและ nuruk กลั่นเดี่ยว"
+    "method": "Rice fermented with nuruk and distilled once",
+    "ageing": "no ageing stated",
+    "defining_step": "Rice and nuruk, single distillation"
    },
    "tasting": {
-    "nose": "เมลอนและผลไม้",
-    "palate": "เมลอนอ่อน ๆ ไหลลื่น",
-    "finish": "สะอาด กลาง",
-    "overall": "โซจูกลั่นที่กลิ่นผลไม้ชัดและดื่มง่าย"
+    "nose": "Melon and fruit",
+    "palate": "Soft melon, slippery",
+    "finish": "Clean, medium",
+    "overall": "A distilled soju with clear fruit that drinks easily"
    },
    "bartender_use": {
-    "role": "โซจูกลั่นสำหรับดื่มเดี่ยวและมาร์ตินี",
+    "role": "Distilled soju for sipping and Martinis",
     "classic_drinks": [
      "Soju Martini",
      "Soju Highball"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลที่กลิ่นแรง"
+     "Cocktails with strong flavours"
     ],
-    "thai_bar_note": "25% และกลิ่นผลไม้ ใช้แทนวอดก้าในมาร์ตินีได้"
+    "thai_bar_note": "25% with fruit: it stands in for vodka in a Martini"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "อาหารเกาหลี",
-      "ซาซิมิ"
+      "Korean food",
+      "Sashimi"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.timeout.com/seoul/bars/soju-for-grown-ups-look",
      "publisher": "Time Out Seoul",
-     "supports": "25% และ tasting note เมลอน"
+     "supports": "25% and the melon tasting note"
     }
    ],
    "confidence": {
@@ -1340,30 +1358,30 @@
    },
    "history": {
     "founded_by": "Hwayo",
-    "year": "ไม่ระบุ",
-    "place": "อันดง/โซล",
-    "why": "หลังปี 2000 มีการฟื้นการกลั่นโซจูแบบดั้งเดิมจากข้าวและ nuruk",
+    "year": "not stated",
+    "place": "Andong/Seoul",
+    "why": "After 2000, traditional distillation from rice and nuruk was revived",
     "sources": [
      "https://www.timeout.com/seoul/bars/soju-for-grown-ups-look"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "เมลอน",
-    "aroma_mid": "ผลไม้",
-    "aroma_late": "สะอาด",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ-กลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "กลาง",
-    "finish_length": "กลาง",
+    "aroma_initial": "melon",
+    "aroma_mid": "fruit",
+    "aroma_late": "clean",
+    "texture_body": "medium",
+    "sweetness": "low to medium",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "medium",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.timeout.com/seoul/bars/soju-for-grown-ups-look"
     ],
@@ -1372,20 +1390,20 @@
    "category_comparison": [
     {
      "vs": "chamisul-fresh",
-     "shared": "โซจู",
-     "different": "Hwayo กลั่นจากข้าว มีกลิ่นผลไม้; Chamisul เจือจาง เกือบไม่มีกลิ่น",
-     "substitute": "แทนกันไม่ได้",
+     "shared": "Soju",
+     "different": "Hwayo is distilled from rice and has fruit; Chamisul is diluted and has almost no aroma",
+     "substitute": "Not interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Soju Martini",
-     "ratio": "โซจูกลั่น 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml distilled soju, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "กลิ่นเมลอนรับเวอร์มุธ",
-     "beginner_mistake": "ใช้โซจูเจือจางแทน",
+     "why": "The melon note carries the vermouth",
+     "beginner_mistake": "Using diluted soju instead",
      "source": "practice"
     }
    ],
@@ -1395,22 +1413,22 @@
      "ratio": "60/10",
      "method": "Stir",
      "glass": "Coupe",
-     "adjustment": "10 มล.",
+     "adjustment": "10 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "อาหารเกาหลี",
-     "ซาซิมิ"
+     "Korean food",
+     "Sashimi"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 1,
     "bitter": 1,
@@ -1422,29 +1440,32 @@
    "guest_script": {
     "thai": "ฮวาโย ครับ 25% โซจูกลั่นจากข้าวและ nuruk กลิ่นเมลอน ดื่มเดี่ยวหรือทำมาร์ตินีครับ",
     "phonetic": "Hwayo: hwa-yo",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Hwayo, 25% distilled soju of rice and nuruk: melon and fruit on the nose, soft and clean, and it stands in for vodka in a Martini."
    },
    "selection_guide": {
     "label_checks": [
      "25%",
-     "คำ 증류식 (distilled)"
+     "the word 증류식 (distilled)"
     ],
     "good_vs_mediocre": [
-     "ดี: เมลอนและสะอาด",
-     "ธรรมดา: จืด"
+     "Good: melon and clean",
+     "Ordinary: thin"
     ],
     "misconceptions": [
-     "'โซจูคือของถูก' — โซจูกลั่นเป็นสินค้าพรีเมียม"
+     "'Soju is cheap' - distilled soju is a premium product"
     ],
-    "bar_value": "ขวดที่ยกระดับโซจูในบาร์"
+    "bar_value": "The bottle that lifts soju's standing in the bar"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.timeout.com/seoul/bars/soju-for-grown-ups-look",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "hwayo soju 25% distilled"
+   "hay": "hwayo soju 25% distilled",
+   "name": "Hwayo Soju",
+   "i18n_source": "th"
   },
   {
    "id": "andong-soju",
@@ -1452,65 +1473,65 @@
    "name_en": "Andong Soju",
    "abv": "45%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "อันดง",
+   "country": "South Korea",
+   "region": "Andong",
    "distillery": "Andong Soju",
-   "base_material": "ข้าวและ nuruk หมักแล้วกลั่น (traditional distilled soju)",
+   "base_material": "rice and nuruk, fermented then distilled (traditional distilled soju)",
    "koji": "nuruk",
-   "still": "หม้อกลั่นเดี่ยว",
-   "style_family": "โซจูกลั่นแบบดั้งเดิม",
+   "still": "single pot still",
+   "style_family": "Traditional distilled soju",
    "style_key": "distilled",
-   "what_makes_it_different": "โซจูกลั่นดั้งเดิมดีกรี 45% จากอันดง เป็นมรดกวัฒนธรรมเกาหลี ไม่ใช่โซจูขวดเขียว",
+   "what_makes_it_different": "A 45% traditional distilled soju from Andong, listed as Korean cultural heritage, not a green-bottle soju",
    "production": {
-    "method": "หมักข้าวกับ nuruk แล้วกลั่นครั้งเดียว",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ดีกรี 45% และถิ่นอันดง"
+    "method": "Rice fermented with nuruk and distilled once",
+    "ageing": "no ageing stated",
+    "defining_step": "45% and Andong"
    },
    "tasting": {
-    "nose": "กลิ่นจากการหมัก (ไม่มีการเผยแพร่ note เต็ม)",
-    "palate": "แรงและกลิ่นหมัก",
-    "finish": "ยาว อุ่น",
-    "overall": "โซจูกลั่นดั้งเดิมที่แรงและมีกลิ่นหมักชัด"
+    "nose": "Fermentation notes (no full tasting note published)",
+    "palate": "Strong, with fermentation notes",
+    "finish": "Long, warming",
+    "overall": "A traditional distilled soju: strong, with clear fermentation notes"
    },
    "bartender_use": {
-    "role": "โซจูกลั่นสำหรับจิบและค็อกเทลที่ต้องการความแรง",
+    "role": "Distilled soju for sipping and for cocktails that need strength",
     "classic_drinks": [
      "Soju Martini"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ดื่มเป็นช็อตเร็ว ๆ"
+     "Drinking it as fast shots"
     ],
-    "thai_bar_note": "45% ใช้ 30 มล. ในค็อกเทลก็เพียงพอ"
+    "thai_bar_note": "At 45%, 30 ml is enough in a cocktail"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "อาหารเกาหลีหนัก",
-      "หมูย่าง"
+      "Heavy Korean food",
+      "Grilled pork"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221412",
      "publisher": "VisitKorea",
-     "supports": "45% และอันดง"
+     "supports": "45% and Andong"
     }
    ],
    "confidence": {
@@ -1523,31 +1544,31 @@
     "food": "practice"
    },
    "history": {
-    "founded_by": "ช่างฝีมือท้องถิ่นอันดง",
-    "year": "ไม่ระบุ",
-    "place": "อันดง",
-    "why": "อันดงเป็นถิ่นที่รักษาวิธีกลั่นโซจูแบบดั้งเดิมและขึ้นทะเบียนเป็นมรดกวัฒนธรรม",
+    "founded_by": "local Andong artisans",
+    "year": "not stated",
+    "place": "Andong",
+    "why": "Andong is where traditional soju distillation has been kept, and it is registered as cultural heritage",
     "sources": [
      "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221412"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "กลิ่นหมัก",
-    "aroma_mid": "ข้าว",
-    "aroma_late": "แอลกอฮอล์อุ่น",
-    "texture_body": "หนัก",
-    "sweetness": "ต่ำ",
-    "acidity": "กลาง",
-    "bitterness": "ต่ำ",
-    "umami": "กลาง",
-    "finish_length": "ยาว",
+    "aroma_initial": "fermentation notes",
+    "aroma_mid": "rice",
+    "aroma_late": "warm alcohol",
+    "texture_body": "full",
+    "sweetness": "low",
+    "acidity": "medium",
+    "bitterness": "low",
+    "umami": "medium",
+    "finish_length": "long",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221412"
     ],
@@ -1556,20 +1577,20 @@
    "category_comparison": [
     {
      "vs": "hwayo",
-     "shared": "โซจูกลั่น",
-     "different": "Andong 45% แรงกว่า Hwayo 25% มาก",
-     "substitute": "แทนกันได้ถ้าลดปริมาณครึ่งหนึ่ง",
+     "shared": "Distilled soju",
+     "different": "Andong at 45% is far stronger than Hwayo at 25%",
+     "substitute": "Interchangeable if you halve the pour",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Soju Martini",
-     "ratio": "อันดง 30 มล. ดรายเวอร์มุธ 15 มล.",
+     "ratio": "30 ml Andong soju, 15 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "45% รับเวอร์มุธได้",
-     "beginner_mistake": "ใช้ 60 มล. แล้วแรงเกิน",
+     "why": "45% carries the vermouth",
+     "beginner_mistake": "Using 60 ml, which comes out too strong",
      "source": "practice"
     }
    ],
@@ -1579,22 +1600,22 @@
      "ratio": "30/15",
      "method": "Stir",
      "glass": "Coupe",
-     "adjustment": "ลดเหลือ 30 มล. เพราะ 45%",
+     "adjustment": "cut to 30 ml because it is 45%",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "อาหารเกาหลีหนัก",
-     "หมูย่าง"
+     "Heavy Korean food",
+     "Grilled pork"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 2,
     "bitter": 1,
@@ -1606,29 +1627,32 @@
    "guest_script": {
     "thai": "อันดง โซจู ครับ 45% โซจูกลั่นดั้งเดิมจากอันดง แรงและกลิ่นหมักชัด จิบหรือผสมครับ",
     "phonetic": "Andong Soju: an-dong so-ju",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Andong Soju, 45% traditional distilled soju: strong with clear fermentation notes and a long warm finish, so 30 ml is enough in a cocktail."
    },
    "selection_guide": {
     "label_checks": [
      "45%",
-     "คำ Andong"
+     "the word Andong"
     ],
     "good_vs_mediocre": [
-     "ดี: กลิ่นหมักและแรง",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: fermentation notes and strength",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'โซจู 45% ไม่มี' — มี แต่เป็นแบบดั้งเดิม"
+     "'There is no 45% soju' - there is, the traditional kind"
     ],
-    "bar_value": "ขวดที่เล่าเรื่องวัฒนธรรมเกาหลีได้"
+    "bar_value": "The bottle that tells a Korean culture story"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221412",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "andong soju 45% traditional"
+   "hay": "andong soju 45% traditional",
+   "name": "Andong Soju",
+   "i18n_source": "th"
   },
   {
    "id": "tokki-white-label",
@@ -1636,66 +1660,66 @@
    "name_en": "Tokki Soju White Label",
    "abv": "23%",
    "abv_note": "",
-   "country": "เกาหลีใต้",
-   "region": "บรุกคลิน นิวยอร์ก",
+   "country": "South Korea",
+   "region": "Brooklyn, New York",
    "distillery": "Tokki",
-   "base_material": "ข้าวและ nuruk หมักแล้วกลั่น (unaged rice soju)",
+   "base_material": "rice and nuruk, fermented then distilled (unaged rice soju)",
    "koji": "nuruk",
-   "still": "หม้อกลั่นเดี่ยว",
-   "style_family": "โซจูกลั่น (craft)",
+   "still": "single pot still",
+   "style_family": "Distilled soju (craft)",
    "style_key": "distilled",
-   "what_makes_it_different": "โซจูกลั่นจากข้าวและ nuruk ที่ทำในนิวยอร์กโดยเรียนรู้วิธีจากเกาหลีปี 2011 กลิ่นสะอาดและเนื้อกลม",
+   "what_makes_it_different": "A distilled soju of rice and nuruk made in New York by a founder who learned the method in Korea in 2011: clean and round",
    "production": {
-    "method": "หมักข้าวกับ nuruk แล้วกลั่นครั้งเดียว ไม่บ่ม",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ข้าวและ nuruk ทำนอกเกาหลี"
+    "method": "Rice fermented with nuruk, distilled once, unaged",
+    "ageing": "no ageing stated",
+    "defining_step": "Rice and nuruk made outside Korea"
    },
    "tasting": {
-    "nose": "ข้าวและ nuruk สะอาด",
-    "palate": "กลม ข้าวและความหวานเล็ก",
-    "finish": "สะอาด กลาง",
-    "overall": "โซจูกลั่นคราฟต์ที่สะอาดและดื่มง่าย"
+    "nose": "Clean rice and nuruk",
+    "palate": "Round, rice with a little sweetness",
+    "finish": "Clean, medium",
+    "overall": "A craft distilled soju, clean and easy to drink"
    },
    "bartender_use": {
-    "role": "โซจูคราฟต์สำหรับดื่มเดี่ยวและค็อกเทล",
+    "role": "Craft soju for sipping and cocktails",
     "classic_drinks": [
      "Soju Martini",
      "Soju Highball"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลที่กลิ่นแรง"
+     "Cocktails with strong flavours"
     ],
-    "thai_bar_note": "23% และกลิ่นข้าว เหมาะเป็นขวดเล่าเรื่องให้ลูกค้าสายคราฟต์"
+    "thai_bar_note": "23% with a rice note: a story bottle for guests who like craft spirits"
    },
    "serve": {
-    "mizuwari": "โซจู 1 : น้ำ 2",
-    "oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "โซจู 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Soju 1 : water 2",
+    "oyuwari": "Soju 1 : hot water 2 at 50-60°C",
+    "soda": "Soju 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "อาหารเกาหลี",
-      "ซูชิ"
+      "Korean food",
+      "Sushi"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://tokkisoju.com/",
      "publisher": "Tokki Soju",
-     "supports": "23% ข้าวและ nuruk เริ่มปี 2016"
+     "supports": "23%, rice and nuruk, started in 2016"
     }
    ],
    "confidence": {
@@ -1708,31 +1732,31 @@
     "food": "practice"
    },
    "history": {
-    "founded_by": "Tokki (ผู้ก่อตั้งเรียนรู้การทำโซจูที่เกาหลีปี 2011)",
-    "year": "2016",
-    "place": "บรุกคลิน นิวยอร์ก",
-    "why": "ผู้ก่อตั้งเรียนทำโซจูจากข้าวและ nuruk ที่เกาหลีแล้วมาตั้งโรงกลั่นที่นิวยอร์ก",
+    "founded_by": "Tokki (the founder learned soju making in Korea in 2011)",
+    "year": "not stated",
+    "place": "Brooklyn, New York",
+    "why": "The founder learned rice-and-nuruk soju in Korea and then set up a distillery in New York",
     "sources": [
      "https://tokkisoju.com/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าว",
+    "aroma_initial": "rice",
     "aroma_mid": "nuruk",
-    "aroma_late": "สะอาด",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ-กลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "กลาง",
-    "finish_length": "กลาง",
+    "aroma_late": "clean",
+    "texture_body": "medium",
+    "sweetness": "low to medium",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "medium",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "a shot glass or a small wine glass",
+     "temperature": "chilled, 5-10°C",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://tokkisoju.com/"
     ],
@@ -1741,20 +1765,20 @@
    "category_comparison": [
     {
      "vs": "hwayo",
-     "shared": "โซจูกลั่นจากข้าว",
-     "different": "Tokki ทำนอกเกาหลีและเนื้อกลมกว่า Hwayo ที่กลิ่นเมลอน",
-     "substitute": "แทนกันได้",
+     "shared": "Distilled rice soju",
+     "different": "Tokki is made outside Korea and rounder than Hwayo, which has melon",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Soju Highball",
-     "ratio": "โซจู 45 มล. โซดา 90 มล.",
+     "ratio": "45 ml soju, 90 ml soda",
      "method": "Build",
      "glass": "Highball",
-     "why": "กลิ่นข้าวรับโซดา",
-     "beginner_mistake": "น้ำแข็งน้อย",
+     "why": "The rice note carries soda",
+     "beginner_mistake": "Too little ice",
      "source": "practice"
     }
    ],
@@ -1764,22 +1788,22 @@
      "ratio": "45/90",
      "method": "Build",
      "glass": "Highball",
-     "adjustment": "45 มล.",
+     "adjustment": "45 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "อาหารเกาหลี",
-     "ซูชิ"
+     "Korean food",
+     "Sushi"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 1,
     "bitter": 1,
@@ -1791,29 +1815,32 @@
    "guest_script": {
     "thai": "ทกกี ไวต์ เลเบล ครับ 23% โซจูกลั่นจากข้าวและ nuruk ทำที่บรุกคลิน กลิ่นข้าวสะอาดครับ",
     "phonetic": "Tokki: thok-kii",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Tokki White Label, 23% craft soju of rice and nuruk made in Brooklyn: clean rice on the nose, round in the mouth, and easy to drink with soda."
    },
    "selection_guide": {
     "label_checks": [
      "23%",
-     "คำ White Label"
+     "the words White Label"
     ],
     "good_vs_mediocre": [
-     "ดี: ข้าวสะอาด",
-     "ธรรมดา: จืด"
+     "Good: clean rice",
+     "Ordinary: thin"
     ],
     "misconceptions": [
-     "'โซจูต้องทำในเกาหลี' — ตัวนี้ทำในนิวยอร์ก"
+     "'Soju has to be made in Korea' - this one is made in New York"
     ],
-    "bar_value": "ขวดคราฟต์ที่เล่าเรื่องได้"
+    "bar_value": "The craft bottle with a story"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://tokkisoju.com/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "tokki soju 23% brooklyn"
+   "hay": "tokki soju 23% brooklyn",
+   "name": "Tokki Soju White Label",
+   "i18n_source": "th"
   }
  ],
  "cocktails": {
@@ -2068,5 +2095,587 @@
   "styles": 4,
   "cocktails": 6,
   "sources": 9
+ },
+ "th": {
+  "fields": {
+   "b.chamisul-fresh.name_th": "ชามีซึล เฟรช",
+   "b.chamisul-fresh.country": "เกาหลีใต้",
+   "b.chamisul-fresh.region": "เกาหลีใต้",
+   "b.chamisul-fresh.base_material": "ข้าวและมันฝรั่ง/ธัญพืช (diluted soju: แอลกอฮอล์บริสุทธิ์เจือจางและปรุงกลิ่น)",
+   "b.chamisul-fresh.koji": "ไม่ใช้ nuruk (แบบ diluted)",
+   "b.chamisul-fresh.still": "หอกลั่นต่อเนื่องสำหรับแอลกอฮอล์ฐาน",
+   "b.chamisul-fresh.style_family": "โซจูเจือจาง (diluted soju)",
+   "b.chamisul-fresh.what_makes_it_different": "เป็นโซจูขวดเขียวที่ขายดีที่สุด กลิ่นสะอาดและปลายแห้งกว่าคู่แข่ง เหมาะใช้แทนวอดก้าในค็อกเทล",
+   "b.chamisul-fresh.production.method": "เจือจางแอลกอฮอล์บริสุทธิ์ด้วยน้ำแล้วปรุงกลิ่น ปรับความหวานเล็กน้อย",
+   "b.chamisul-fresh.production.ageing": "ไม่ระบุการบ่ม",
+   "b.chamisul-fresh.production.defining_step": "เจือจางและกรองด้วยถ่านไม้ไผ่",
+   "b.chamisul-fresh.tasting.nose": "สะอาดและสว่าง กลิ่นแอลกอฮอล์อ่อน",
+   "b.chamisul-fresh.tasting.palate": "เบา สะอาด ปลายแห้ง",
+   "b.chamisul-fresh.tasting.finish": "แห้งและสั้น",
+   "b.chamisul-fresh.tasting.overall": "โซจูสะอาดที่ดื่มง่ายและใช้แทนวอดก้าได้",
+   "b.chamisul-fresh.bartender_use.role": "โซจูขวดเขียวสำหรับช็อตและค็อกเทล",
+   "b.chamisul-fresh.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.chamisul-fresh.bartender_use.avoid[0]": "ดื่ม neat ในแก้วใหญ่",
+   "b.chamisul-fresh.bartender_use.thai_bar_note": "16.5% ทำให้ใช้แทนวอดก้าในมาร์ตินีได้โดยลดปริมาณน้ำแข็ง",
+   "b.chamisul-fresh.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.chamisul-fresh.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.chamisul-fresh.serve.soda": "โซจู 1 : โซดา 2",
+   "b.chamisul-fresh.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.chamisul-fresh.pairings.established.food[0]": "อาหารเกาหลี",
+   "b.chamisul-fresh.pairings.established.food[1]": "หมูย่าง",
+   "b.chamisul-fresh.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.chamisul-fresh.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.chamisul-fresh.sources[0].supports": "16.5% และ tasting note",
+   "b.chamisul-fresh.history.year": "ไม่ระบุ",
+   "b.chamisul-fresh.history.place": "เกาหลีใต้",
+   "b.chamisul-fresh.history.why": "โซจูขวดเขียวกลายเป็นสัญลักษณ์การดื่มของเกาหลีหลังสงคราม และ Chamisul เป็นแบรนด์ที่ใหญ่ที่สุด",
+   "b.chamisul-fresh.tasting_deep.aroma_initial": "สะอาด",
+   "b.chamisul-fresh.tasting_deep.aroma_mid": "แอลกอฮอล์อ่อน",
+   "b.chamisul-fresh.tasting_deep.aroma_late": "แห้ง",
+   "b.chamisul-fresh.tasting_deep.texture_body": "เบา",
+   "b.chamisul-fresh.tasting_deep.sweetness": "ต่ำ",
+   "b.chamisul-fresh.tasting_deep.acidity": "ต่ำ",
+   "b.chamisul-fresh.tasting_deep.bitterness": "ต่ำ",
+   "b.chamisul-fresh.tasting_deep.umami": "ต่ำ",
+   "b.chamisul-fresh.tasting_deep.finish_length": "สั้น",
+   "b.chamisul-fresh.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.chamisul-fresh.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.chamisul-fresh.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.chamisul-fresh.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.chamisul-fresh.category_comparison[0].shared": "โซจูเจือจาง 16-17%",
+   "b.chamisul-fresh.category_comparison[0].different": "Chamisul ปลายแห้งกว่า Chum Churum ที่นุ่มและหวานเล็กน้อย",
+   "b.chamisul-fresh.category_comparison[0].substitute": "แทนกันได้",
+   "b.chamisul-fresh.must_know_recipes[0].ratio": "โซจู 30 มล. เบียร์ 1 แก้วช็อต",
+   "b.chamisul-fresh.must_know_recipes[0].glass": "แก้วเบียร์",
+   "b.chamisul-fresh.must_know_recipes[0].why": "วัฒนธรรมการดื่มเกาหลี",
+   "b.chamisul-fresh.must_know_recipes[0].beginner_mistake": "เทโซจูทั้งขวด",
+   "b.chamisul-fresh.cocktails[0].ratio": "30 มล. + เบียร์",
+   "b.chamisul-fresh.cocktails[0].glass": "แก้วเบียร์",
+   "b.chamisul-fresh.cocktails[0].adjustment": "30 มล.",
+   "b.chamisul-fresh.cocktails[1].ratio": "โซจู 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.chamisul-fresh.cocktails[1].adjustment": "16.5% ทำให้เบากว่าวอดก้ามาร์ตินี",
+   "b.chamisul-fresh.food_pairing.works_with[0]": "อาหารเกาหลี",
+   "b.chamisul-fresh.food_pairing.works_with[1]": "หมูย่าง",
+   "b.chamisul-fresh.food_pairing.basis": "แนวปฏิบัติ",
+   "b.chamisul-fresh.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.chamisul-fresh.guest_script.thai": "ชามีซึล เฟรช ครับ 16.5% โซจูขวดเขียว กลิ่นสะอาด ปลายแห้ง ดื่มเป็นช็อตหรือใช้แทนวอดก้าครับ",
+   "b.chamisul-fresh.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.chamisul-fresh.selection_guide.label_checks[1]": "คำ Chamisul",
+   "b.chamisul-fresh.selection_guide.label_checks[2]": "ขวดเขียว",
+   "b.chamisul-fresh.selection_guide.good_vs_mediocre[0]": "ดี: สะอาดและแห้ง",
+   "b.chamisul-fresh.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.chamisul-fresh.selection_guide.misconceptions[0]": "'โซจูคือเหล้าถูก' — ตัวนี้ใช้ในค็อกเทลได้",
+   "b.chamisul-fresh.selection_guide.bar_value": "ขวดโซจูที่ขายดีที่สุด",
+   "b.chamisul-fresh.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.chamisul-fresh.hay": "chamisul fresh soju 16.5% ชามีซึล",
+   "b.chamisul-original.name_th": "ชามีซึล ออริจินัล",
+   "b.chamisul-original.abv_note": "20.1% ตามหน้าผู้ผลิตสหรัฐ; ฉลากในเกาหลีอาจต่างกัน",
+   "b.chamisul-original.country": "เกาหลีใต้",
+   "b.chamisul-original.region": "เกาหลีใต้",
+   "b.chamisul-original.base_material": "แอลกอฮอล์บริสุทธิ์เจือจางและปรุงกลิ่น (diluted soju)",
+   "b.chamisul-original.koji": "ไม่ใช้ nuruk",
+   "b.chamisul-original.still": "หอกลั่นต่อเนื่อง",
+   "b.chamisul-original.style_family": "โซจูเจือจาง",
+   "b.chamisul-original.what_makes_it_different": "ดีกรีสูงกว่า Fresh เล็กน้อยและกลิ่นข้าวชัดกว่า เป็นรุ่นคลาสสิกที่คนเกาหลีเรียก 'โซจูแท้'",
+   "b.chamisul-original.production.method": "เจือจางแอลกอฮอล์บริสุทธิ์ ปรุงกลิ่น และกรองด้วยถ่านไม้ไผ่",
+   "b.chamisul-original.production.ageing": "ไม่ระบุการบ่ม",
+   "b.chamisul-original.production.defining_step": "กรองถ่านไม้ไผ่และดีกรีสูงกว่า Fresh",
+   "b.chamisul-original.tasting.nose": "กลิ่นข้าวและธัญพืชอ่อน",
+   "b.chamisul-original.tasting.palate": "กลมกว่า Fresh แอลกอฮอล์ชัดขึ้น",
+   "b.chamisul-original.tasting.finish": "กลาง อุ่น",
+   "b.chamisul-original.tasting.overall": "โซจูคลาสสิกที่หนักกว่า Fresh เล็กน้อย",
+   "b.chamisul-original.bartender_use.role": "โซจูสำหรับช็อตและโสมแบค",
+   "b.chamisul-original.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.chamisul-original.bartender_use.avoid[0]": "ค็อกเทลเบา",
+   "b.chamisul-original.bartender_use.thai_bar_note": "20.1% ทำให้ช็อตแรงกว่า Fresh ต้องเตือนลูกค้า",
+   "b.chamisul-original.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.chamisul-original.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.chamisul-original.serve.soda": "โซจู 1 : โซดา 2",
+   "b.chamisul-original.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.chamisul-original.pairings.established.food[0]": "หมูย่าง",
+   "b.chamisul-original.pairings.established.food[1]": "อาหารเกาหลี",
+   "b.chamisul-original.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.chamisul-original.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.chamisul-original.sources[0].supports": "ดีกรี 20.1% และการกรองถ่านไม้ไผ่",
+   "b.chamisul-original.history.year": "ไม่ระบุ",
+   "b.chamisul-original.history.place": "เกาหลีใต้",
+   "b.chamisul-original.history.why": "Chamisul Original เป็นรุ่นดั้งเดิมที่ยังขายคู่กับ Fresh",
+   "b.chamisul-original.tasting_deep.aroma_initial": "ข้าว",
+   "b.chamisul-original.tasting_deep.aroma_mid": "ธัญพืช",
+   "b.chamisul-original.tasting_deep.aroma_late": "แอลกอฮอล์อุ่น",
+   "b.chamisul-original.tasting_deep.texture_body": "กลาง",
+   "b.chamisul-original.tasting_deep.sweetness": "ต่ำ",
+   "b.chamisul-original.tasting_deep.acidity": "ต่ำ",
+   "b.chamisul-original.tasting_deep.bitterness": "ต่ำ",
+   "b.chamisul-original.tasting_deep.umami": "ต่ำ",
+   "b.chamisul-original.tasting_deep.finish_length": "กลาง",
+   "b.chamisul-original.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.chamisul-original.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.chamisul-original.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.chamisul-original.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.chamisul-original.category_comparison[0].shared": "โซจูเจือจาง",
+   "b.chamisul-original.category_comparison[0].different": "Original ดีกรีสูงกว่าและกลิ่นข้าวมากกว่า Fresh สะอาดกว่า",
+   "b.chamisul-original.category_comparison[0].substitute": "แทนกันได้",
+   "b.chamisul-original.must_know_recipes[0].ratio": "โซจู 30 มล. เบียร์ 120 มล.",
+   "b.chamisul-original.must_know_recipes[0].glass": "แก้วเบียร์",
+   "b.chamisul-original.must_know_recipes[0].why": "อัตราที่คนเกาหลีใช้",
+   "b.chamisul-original.must_know_recipes[0].beginner_mistake": "เทโซจูมากเกิน",
+   "b.chamisul-original.cocktails[0].glass": "แก้วเบียร์",
+   "b.chamisul-original.food_pairing.works_with[0]": "หมูย่าง",
+   "b.chamisul-original.food_pairing.works_with[1]": "อาหารเกาหลี",
+   "b.chamisul-original.food_pairing.basis": "แนวปฏิบัติ",
+   "b.chamisul-original.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.chamisul-original.guest_script.thai": "ชามีซึล ออริจินัล ครับ 20.1% กลิ่นข้าว กลมกว่าเฟรช ใช้ทำโซแมคครับ",
+   "b.chamisul-original.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.chamisul-original.selection_guide.label_checks[1]": "คำ Original",
+   "b.chamisul-original.selection_guide.good_vs_mediocre[0]": "ดี: ข้าวและกลม",
+   "b.chamisul-original.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.chamisul-original.selection_guide.misconceptions[0]": "'โซจูทุกขวด 16%' — รุ่นนี้ 20.1%",
+   "b.chamisul-original.selection_guide.bar_value": "ขวดที่ทำให้ช็อตมีมิติ",
+   "b.chamisul-original.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.jinro-is-back.name_th": "จินโร อิส แบ็ก",
+   "b.jinro-is-back.country": "เกาหลีใต้",
+   "b.jinro-is-back.region": "เกาหลีใต้",
+   "b.jinro-is-back.base_material": "แอลกอฮอล์บริสุทธิ์เจือจาง (diluted soju)",
+   "b.jinro-is-back.koji": "ไม่ใช้ nuruk",
+   "b.jinro-is-back.still": "หอกลั่นต่อเนื่อง",
+   "b.jinro-is-back.style_family": "โซจูเจือจาง",
+   "b.jinro-is-back.what_makes_it_different": "เปิดตัวเพื่อย้อนสูตรโซจูเกาหลีทศวรรษ 1970 กลิ่นข้าวและดอกไม้อ่อน นุ่มกว่า Chamisul",
+   "b.jinro-is-back.production.method": "เจือจางและปรุงกลิ่นตามสูตรย้อนยุค",
+   "b.jinro-is-back.production.ageing": "ไม่ระบุการบ่ม",
+   "b.jinro-is-back.production.defining_step": "สูตรย้อนยุค 1970",
+   "b.jinro-is-back.tasting.nose": "ข้าว ธัญพืช และดอกไม้อ่อน",
+   "b.jinro-is-back.tasting.palate": "นุ่ม เบา ข้าวและความหวานเล็กน้อย",
+   "b.jinro-is-back.tasting.finish": "สะอาด สั้น",
+   "b.jinro-is-back.tasting.overall": "โซจูที่นุ่มและกลิ่นข้าวชัดกว่า Chamisul",
+   "b.jinro-is-back.bartender_use.role": "โซจูสำหรับช็อตและไฮบอล",
+   "b.jinro-is-back.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.jinro-is-back.bartender_use.avoid[0]": "ค็อกเทลที่กลิ่นแรง",
+   "b.jinro-is-back.bartender_use.thai_bar_note": "16.9% และกลิ่นนุ่ม เหมาะกับลูกค้าที่ไม่ชอบโซจูแรง",
+   "b.jinro-is-back.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.jinro-is-back.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.jinro-is-back.serve.soda": "โซจู 1 : โซดา 2",
+   "b.jinro-is-back.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.jinro-is-back.pairings.established.food[0]": "อาหารเกาหลี",
+   "b.jinro-is-back.pairings.established.food[1]": "ซาซิมิ",
+   "b.jinro-is-back.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.jinro-is-back.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.jinro-is-back.sources[0].publisher": "Manila Wine (ผู้จำหน่าย)",
+   "b.jinro-is-back.sources[0].supports": "16.9% และ tasting note",
+   "b.jinro-is-back.history.year": "ไม่ระบุปีเปิดตัวบนหน้าผู้จำหน่าย",
+   "b.jinro-is-back.history.place": "เกาหลีใต้",
+   "b.jinro-is-back.history.why": "ทำเพื่อตอบโจทย์คนที่คิดถึงรสโซจูแบบเก่า",
+   "b.jinro-is-back.tasting_deep.aroma_initial": "ข้าว",
+   "b.jinro-is-back.tasting_deep.aroma_mid": "ดอกไม้อ่อน",
+   "b.jinro-is-back.tasting_deep.aroma_late": "ความหวานเล็ก",
+   "b.jinro-is-back.tasting_deep.texture_body": "เบา",
+   "b.jinro-is-back.tasting_deep.sweetness": "ต่ำ-กลาง",
+   "b.jinro-is-back.tasting_deep.acidity": "ต่ำ",
+   "b.jinro-is-back.tasting_deep.bitterness": "ต่ำ",
+   "b.jinro-is-back.tasting_deep.umami": "ต่ำ",
+   "b.jinro-is-back.tasting_deep.finish_length": "สั้น",
+   "b.jinro-is-back.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.jinro-is-back.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.jinro-is-back.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.jinro-is-back.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.jinro-is-back.category_comparison[0].shared": "โซจูเจือจาง",
+   "b.jinro-is-back.category_comparison[0].different": "Is Back นุ่มและข้าวมากกว่า Fresh ที่แห้งกว่า",
+   "b.jinro-is-back.category_comparison[0].substitute": "แทนกันได้",
+   "b.jinro-is-back.must_know_recipes[0].ratio": "โซจู 45 มล. โซดา 90 มล.",
+   "b.jinro-is-back.must_know_recipes[0].why": "กลิ่นข้าวรับโซดา",
+   "b.jinro-is-back.must_know_recipes[0].beginner_mistake": "น้ำแข็งน้อย",
+   "b.jinro-is-back.cocktails[0].adjustment": "45 มล.",
+   "b.jinro-is-back.food_pairing.works_with[0]": "อาหารเกาหลี",
+   "b.jinro-is-back.food_pairing.works_with[1]": "ซาซิมิ",
+   "b.jinro-is-back.food_pairing.basis": "แนวปฏิบัติ",
+   "b.jinro-is-back.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.jinro-is-back.guest_script.thai": "จินโร อิส แบ็ก ครับ 16.9% สูตรย้อนยุค กลิ่นข้าวและดอกไม้ นุ่มกว่าชามีซึลครับ",
+   "b.jinro-is-back.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.jinro-is-back.selection_guide.label_checks[1]": "คำ Is Back",
+   "b.jinro-is-back.selection_guide.good_vs_mediocre[0]": "ดี: ข้าวและนุ่ม",
+   "b.jinro-is-back.selection_guide.good_vs_mediocre[1]": "ธรรมดา: จืด",
+   "b.jinro-is-back.selection_guide.misconceptions[0]": "'โซจูย้อนยุคคือหวาน' — ตัวนี้ยังแห้ง",
+   "b.jinro-is-back.selection_guide.bar_value": "ขวดที่ลูกค้าสายนุ่มชอบ",
+   "b.jinro-is-back.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.chum-churum.name_th": "ช็อม ช็อรัม",
+   "b.chum-churum.country": "เกาหลีใต้",
+   "b.chum-churum.region": "เกาหลีใต้",
+   "b.chum-churum.base_material": "แอลกอฮอล์บริสุทธิ์เจือจาง (diluted soju)",
+   "b.chum-churum.koji": "ไม่ใช้ nuruk",
+   "b.chum-churum.still": "หอกลั่นต่อเนื่อง",
+   "b.chum-churum.style_family": "โซจูเจือจาง",
+   "b.chum-churum.what_makes_it_different": "ใช้แอลกอฮอล์ที่ผ่านการกรองและน้ำจากแหล่งลึก ทำให้เนื้อนุ่มกว่าโซจูทั่วไป",
+   "b.chum-churum.production.method": "เจือจางและกรองละเอียด",
+   "b.chum-churum.production.ageing": "ไม่ระบุการบ่ม",
+   "b.chum-churum.production.defining_step": "น้ำจากแหล่งลึกและความนุ่ม",
+   "b.chum-churum.tasting.nose": "สะอาด อ่อน",
+   "b.chum-churum.tasting.palate": "นุ่ม เบา",
+   "b.chum-churum.tasting.finish": "สั้น สะอาด",
+   "b.chum-churum.tasting.overall": "โซจูที่นุ่มและดื่มง่าย",
+   "b.chum-churum.bartender_use.role": "โซจูสำหรับช็อตและโซแมค",
+   "b.chum-churum.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.chum-churum.bartender_use.avoid[0]": "ค็อกเทลที่ต้องการเนื้อ",
+   "b.chum-churum.bartender_use.thai_bar_note": "ราคาใกล้ Chamisul ใช้เป็นทางเลือกให้ลูกค้าที่ชอบนุ่ม",
+   "b.chum-churum.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.chum-churum.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.chum-churum.serve.soda": "โซจู 1 : โซดา 2",
+   "b.chum-churum.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.chum-churum.pairings.established.food[0]": "หมูย่าง",
+   "b.chum-churum.pairings.established.food[1]": "อาหารเกาหลี",
+   "b.chum-churum.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.chum-churum.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.chum-churum.sources[0].supports": "16.9% และคำอธิบายรส",
+   "b.chum-churum.history.year": "ไม่ระบุ",
+   "b.chum-churum.history.place": "เกาหลีใต้",
+   "b.chum-churum.history.why": "Lotte เปิดตัว Chum Churum เพื่อแข่งกับ Chamisul โดยเน้นความนุ่ม",
+   "b.chum-churum.tasting_deep.aroma_initial": "สะอาด",
+   "b.chum-churum.tasting_deep.aroma_mid": "แอลกอฮอล์อ่อน",
+   "b.chum-churum.tasting_deep.aroma_late": "สั้น",
+   "b.chum-churum.tasting_deep.texture_body": "เบา",
+   "b.chum-churum.tasting_deep.sweetness": "ต่ำ",
+   "b.chum-churum.tasting_deep.acidity": "ต่ำ",
+   "b.chum-churum.tasting_deep.bitterness": "ต่ำ",
+   "b.chum-churum.tasting_deep.umami": "ต่ำ",
+   "b.chum-churum.tasting_deep.finish_length": "สั้น",
+   "b.chum-churum.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.chum-churum.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.chum-churum.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.chum-churum.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.chum-churum.category_comparison[0].shared": "โซจู 16-17%",
+   "b.chum-churum.category_comparison[0].different": "Chum Churum นุ่มกว่าและปลายสั้นกว่า",
+   "b.chum-churum.category_comparison[0].substitute": "แทนกันได้",
+   "b.chum-churum.must_know_recipes[0].ratio": "โซจู 30 มล. เบียร์ 120 มล.",
+   "b.chum-churum.must_know_recipes[0].glass": "แก้วเบียร์",
+   "b.chum-churum.must_know_recipes[0].why": "อัตรา 1:4",
+   "b.chum-churum.must_know_recipes[0].beginner_mistake": "เทโซจูมากเกิน",
+   "b.chum-churum.cocktails[0].glass": "แก้วเบียร์",
+   "b.chum-churum.food_pairing.works_with[0]": "หมูย่าง",
+   "b.chum-churum.food_pairing.works_with[1]": "อาหารเกาหลี",
+   "b.chum-churum.food_pairing.basis": "แนวปฏิบัติ",
+   "b.chum-churum.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.chum-churum.guest_script.thai": "ช็อม ช็อรัม ครับ 16.9% โซจูเกาหลีเนื้อนุ่ม ดื่มเป็นช็อตหรือผสมเบียร์ครับ",
+   "b.chum-churum.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.chum-churum.selection_guide.label_checks[1]": "คำ Chum Churum",
+   "b.chum-churum.selection_guide.good_vs_mediocre[0]": "ดี: นุ่ม",
+   "b.chum-churum.selection_guide.good_vs_mediocre[1]": "ธรรมดา: จืด",
+   "b.chum-churum.selection_guide.misconceptions[0]": "'โซจูทุกตัวรสเดียวกัน' — ตัวนี้นุ่มกว่า",
+   "b.chum-churum.selection_guide.bar_value": "ทางเลือกให้ลูกค้าที่ชอบนุ่ม",
+   "b.chum-churum.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.soonhari.name_th": "ซุนฮารี (โซจูผลไม้)",
+   "b.soonhari.country": "เกาหลีใต้",
+   "b.soonhari.region": "เกาหลีใต้",
+   "b.soonhari.base_material": "โซจูผสมกลิ่นผลไม้",
+   "b.soonhari.koji": "ไม่ใช้ nuruk",
+   "b.soonhari.still": "หอกลั่นต่อเนื่อง",
+   "b.soonhari.style_family": "โซจูผลไม้",
+   "b.soonhari.what_makes_it_different": "เป็นโซจูผลไม้รุ่นแรก ๆ ดีกรี 12% ต่ำกว่าโซจูปกติ และมีหลายรส (แอปเปิ้ล ส้ม พีช สตรอว์เบอร์รี โยเกิร์ต แอปเปิ้ลมะม่วง)",
+   "b.soonhari.production.method": "ผสมโซจูกับกลิ่นและน้ำผลไม้ ปรับความหวาน",
+   "b.soonhari.production.ageing": "ไม่ระบุการบ่ม",
+   "b.soonhari.production.defining_step": "ดีกรี 12% และกลิ่นผลไม้",
+   "b.soonhari.tasting.nose": "ผลไม้ตามรส (เช่นพีชหรือส้ม) และความหวาน",
+   "b.soonhari.tasting.palate": "หวานผลไม้ เบา",
+   "b.soonhari.tasting.finish": "หวานสั้น",
+   "b.soonhari.tasting.overall": "โซจูผลไม้ที่ดื่มง่ายจนเกือบเป็นเครื่องดื่มผสม",
+   "b.soonhari.bartender_use.role": "โซจูผลไม้สำหรับดื่ม chilled และค็อกเทลหวาน",
+   "b.soonhari.bartender_use.classic_drinks[0]": "Soju Bomb (ผลไม้)",
+   "b.soonhari.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.soonhari.bartender_use.avoid[0]": "ค็อกเทลที่ต้องการความแห้ง",
+   "b.soonhari.bartender_use.thai_bar_note": "12% ทำให้ขายให้ลูกค้าที่ไม่ดื่มเหล้าได้",
+   "b.soonhari.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.soonhari.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.soonhari.serve.soda": "โซจู 1 : โซดา 2",
+   "b.soonhari.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.soonhari.pairings.established.food[0]": "อาหารเผ็ด",
+   "b.soonhari.pairings.established.food[1]": "ผลไม้",
+   "b.soonhari.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.soonhari.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.soonhari.sources[0].supports": "12% ABV และรสผลไม้",
+   "b.soonhari.history.year": "ไม่ระบุ",
+   "b.soonhari.history.place": "เกาหลีใต้",
+   "b.soonhari.history.why": "โซจูผลไม้เกิดเพื่อขยายตลาดไปยังผู้ดื่มใหม่และตลาดต่างประเทศ",
+   "b.soonhari.tasting_deep.aroma_initial": "ผลไม้",
+   "b.soonhari.tasting_deep.aroma_mid": "ความหวาน",
+   "b.soonhari.tasting_deep.aroma_late": "สั้น",
+   "b.soonhari.tasting_deep.texture_body": "เบา",
+   "b.soonhari.tasting_deep.sweetness": "สูง",
+   "b.soonhari.tasting_deep.acidity": "ต่ำ",
+   "b.soonhari.tasting_deep.bitterness": "ต่ำ",
+   "b.soonhari.tasting_deep.umami": "ต่ำ",
+   "b.soonhari.tasting_deep.finish_length": "สั้น",
+   "b.soonhari.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.soonhari.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.soonhari.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.soonhari.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.soonhari.category_comparison[0].shared": "ค่ายเดียวกัน",
+   "b.soonhari.category_comparison[0].different": "Soonhari 12% และหวานผลไม้ ส่วน Chum Churum แห้งและ 16.9%",
+   "b.soonhari.category_comparison[0].substitute": "แทนกันไม่ได้",
+   "b.soonhari.must_know_recipes[0].ratio": "โซจูผลไม้ 60 มล. โซดา 90 มล.",
+   "b.soonhari.must_know_recipes[0].why": "ลดความหวานด้วยโซดา",
+   "b.soonhari.must_know_recipes[0].beginner_mistake": "เติมน้ำเชื่อม",
+   "b.soonhari.cocktails[0].adjustment": "ไม่เติมน้ำเชื่อม",
+   "b.soonhari.food_pairing.works_with[0]": "อาหารเผ็ด",
+   "b.soonhari.food_pairing.works_with[1]": "ผลไม้",
+   "b.soonhari.food_pairing.basis": "แนวปฏิบัติ",
+   "b.soonhari.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.soonhari.guest_script.thai": "ซุนฮารี ครับ 12% โซจูผลไม้ หวานและเบา ดื่ม chilled หรือผสมโซดาครับ",
+   "b.soonhari.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.soonhari.selection_guide.label_checks[1]": "ชื่อรสผลไม้บนฉลาก",
+   "b.soonhari.selection_guide.good_vs_mediocre[0]": "ดี: ผลไม้ชัด",
+   "b.soonhari.selection_guide.good_vs_mediocre[1]": "ธรรมดา: หวานนำ",
+   "b.soonhari.selection_guide.misconceptions[0]": "'โซจูผลไม้คือโซจู' — ดีกรีต่ำกว่าครึ่ง",
+   "b.soonhari.selection_guide.bar_value": "ขวดที่ขายให้ลูกค้าใหม่ได้",
+   "b.soonhari.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.hallasan-original.name_th": "ฮัลลาซัน ออริจินัล",
+   "b.hallasan-original.country": "เกาหลีใต้",
+   "b.hallasan-original.region": "เกาะเชจู",
+   "b.hallasan-original.base_material": "โซจูจากเชจู (diluted)",
+   "b.hallasan-original.koji": "ไม่ใช้ nuruk",
+   "b.hallasan-original.still": "หอกลั่นต่อเนื่อง",
+   "b.hallasan-original.style_family": "โซจูเจือจาง",
+   "b.hallasan-original.what_makes_it_different": "ดีกรี 21% สูงกว่าโซจูขวดเขียวทั่วไป และเป็นโซจูจากเกาะเชจู",
+   "b.hallasan-original.production.method": "เจือจางและปรุงกลิ่น",
+   "b.hallasan-original.production.ageing": "ไม่ระบุการบ่ม",
+   "b.hallasan-original.production.defining_step": "ดีกรี 21% และถิ่นเชจู",
+   "b.hallasan-original.tasting.nose": "สะอาด",
+   "b.hallasan-original.tasting.palate": "แรงกว่าโซจู 16-17% แต่ยังสะอาด",
+   "b.hallasan-original.tasting.finish": "กลาง อุ่น",
+   "b.hallasan-original.tasting.overall": "โซจูดีกรีสูงจากเชจู",
+   "b.hallasan-original.bartender_use.role": "โซจูสำหรับช็อตและโซแมค",
+   "b.hallasan-original.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.hallasan-original.bartender_use.avoid[0]": "ค็อกเทลเบา",
+   "b.hallasan-original.bartender_use.thai_bar_note": "21% ทำให้ช็อตแรง ต้องเตือนลูกค้า",
+   "b.hallasan-original.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.hallasan-original.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.hallasan-original.serve.soda": "โซจู 1 : โซดา 2",
+   "b.hallasan-original.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.hallasan-original.pairings.established.food[0]": "หมูย่าง",
+   "b.hallasan-original.pairings.established.food[1]": "อาหารเกาหลี",
+   "b.hallasan-original.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.hallasan-original.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.hallasan-original.history.year": "ไม่ระบุ",
+   "b.hallasan-original.history.place": "เกาะเชจู",
+   "b.hallasan-original.history.why": "เชจูมีประวัติสุรากลั่นของตัวเอง และ Hallasan ใช้ชื่อภูเขาไฟของเกาะ",
+   "b.hallasan-original.tasting_deep.aroma_initial": "สะอาด",
+   "b.hallasan-original.tasting_deep.aroma_mid": "แอลกอฮอล์",
+   "b.hallasan-original.tasting_deep.aroma_late": "อุ่น",
+   "b.hallasan-original.tasting_deep.texture_body": "กลาง",
+   "b.hallasan-original.tasting_deep.sweetness": "ต่ำ",
+   "b.hallasan-original.tasting_deep.acidity": "ต่ำ",
+   "b.hallasan-original.tasting_deep.bitterness": "ต่ำ",
+   "b.hallasan-original.tasting_deep.umami": "ต่ำ",
+   "b.hallasan-original.tasting_deep.finish_length": "กลาง",
+   "b.hallasan-original.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.hallasan-original.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.hallasan-original.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.hallasan-original.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.hallasan-original.category_comparison[0].shared": "โซจูเจือจาง",
+   "b.hallasan-original.category_comparison[0].different": "Hallasan 21% แรงกว่า Fresh 16.5%",
+   "b.hallasan-original.category_comparison[0].substitute": "แทนกันได้ถ้าลดปริมาณ",
+   "b.hallasan-original.must_know_recipes[0].ratio": "โซจู 20 มล. เบียร์ 120 มล.",
+   "b.hallasan-original.must_know_recipes[0].glass": "แก้วเบียร์",
+   "b.hallasan-original.must_know_recipes[0].why": "ดีกรีสูงจึงลดโซจู",
+   "b.hallasan-original.must_know_recipes[0].beginner_mistake": "ใช้ 30 มล. แล้วแรงเกิน",
+   "b.hallasan-original.cocktails[0].glass": "แก้วเบียร์",
+   "b.hallasan-original.cocktails[0].adjustment": "ลดโซจูเพราะ 21%",
+   "b.hallasan-original.food_pairing.works_with[0]": "หมูย่าง",
+   "b.hallasan-original.food_pairing.works_with[1]": "อาหารเกาหลี",
+   "b.hallasan-original.food_pairing.basis": "แนวปฏิบัติ",
+   "b.hallasan-original.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.hallasan-original.guest_script.thai": "ฮัลลาซัน ออริจินัล ครับ 21% โซจูจากเกาะเชจู แรงกว่าโซจูทั่วไปครับ",
+   "b.hallasan-original.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.hallasan-original.selection_guide.label_checks[1]": "คำ Hallasan",
+   "b.hallasan-original.selection_guide.good_vs_mediocre[0]": "ดี: สะอาดและแรง",
+   "b.hallasan-original.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.hallasan-original.selection_guide.misconceptions[0]": "'โซจูทุกขวด 16%' — ตัวนี้ 21%",
+   "b.hallasan-original.selection_guide.bar_value": "ขวดโซจูแรงสำหรับสายช็อต",
+   "b.hallasan-original.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.hwayo.name_th": "ฮวาโย",
+   "b.hwayo.country": "เกาหลีใต้",
+   "b.hwayo.region": "อันดง/โซล",
+   "b.hwayo.base_material": "ข้าวและ nuruk หมักแล้วกลั่น (distilled soju)",
+   "b.hwayo.koji": "nuruk (ข้าวหมัก)",
+   "b.hwayo.still": "หม้อกลั่นเดี่ยว",
+   "b.hwayo.style_family": "โซจูกลั่น (distilled soju)",
+   "b.hwayo.what_makes_it_different": "เป็นโซจูกลั่นจากข้าวและ nuruk ที่กลับมาทำแบบดั้งเดิม กลิ่นผลไม้และเมลอน ต่างจากโซจูเจือจางที่เกือบไม่มีกลิ่น",
+   "b.hwayo.production.method": "หมักข้าวกับ nuruk แล้วกลั่นครั้งเดียว",
+   "b.hwayo.production.ageing": "ไม่ระบุการบ่ม",
+   "b.hwayo.production.defining_step": "ข้าวและ nuruk กลั่นเดี่ยว",
+   "b.hwayo.tasting.nose": "เมลอนและผลไม้",
+   "b.hwayo.tasting.palate": "เมลอนอ่อน ๆ ไหลลื่น",
+   "b.hwayo.tasting.finish": "สะอาด กลาง",
+   "b.hwayo.tasting.overall": "โซจูกลั่นที่กลิ่นผลไม้ชัดและดื่มง่าย",
+   "b.hwayo.bartender_use.role": "โซจูกลั่นสำหรับดื่มเดี่ยวและมาร์ตินี",
+   "b.hwayo.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.hwayo.bartender_use.avoid[0]": "ค็อกเทลที่กลิ่นแรง",
+   "b.hwayo.bartender_use.thai_bar_note": "25% และกลิ่นผลไม้ ใช้แทนวอดก้าในมาร์ตินีได้",
+   "b.hwayo.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.hwayo.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.hwayo.serve.soda": "โซจู 1 : โซดา 2",
+   "b.hwayo.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.hwayo.pairings.established.food[0]": "อาหารเกาหลี",
+   "b.hwayo.pairings.established.food[1]": "ซาซิมิ",
+   "b.hwayo.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.hwayo.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.hwayo.sources[0].supports": "25% และ tasting note เมลอน",
+   "b.hwayo.history.year": "ไม่ระบุ",
+   "b.hwayo.history.place": "อันดง/โซล",
+   "b.hwayo.history.why": "หลังปี 2000 มีการฟื้นการกลั่นโซจูแบบดั้งเดิมจากข้าวและ nuruk",
+   "b.hwayo.tasting_deep.aroma_initial": "เมลอน",
+   "b.hwayo.tasting_deep.aroma_mid": "ผลไม้",
+   "b.hwayo.tasting_deep.aroma_late": "สะอาด",
+   "b.hwayo.tasting_deep.texture_body": "กลาง",
+   "b.hwayo.tasting_deep.sweetness": "ต่ำ-กลาง",
+   "b.hwayo.tasting_deep.acidity": "ต่ำ",
+   "b.hwayo.tasting_deep.bitterness": "ต่ำ",
+   "b.hwayo.tasting_deep.umami": "กลาง",
+   "b.hwayo.tasting_deep.finish_length": "กลาง",
+   "b.hwayo.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.hwayo.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.hwayo.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.hwayo.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.hwayo.category_comparison[0].shared": "โซจู",
+   "b.hwayo.category_comparison[0].different": "Hwayo กลั่นจากข้าว มีกลิ่นผลไม้; Chamisul เจือจาง เกือบไม่มีกลิ่น",
+   "b.hwayo.category_comparison[0].substitute": "แทนกันไม่ได้",
+   "b.hwayo.must_know_recipes[0].ratio": "โซจูกลั่น 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.hwayo.must_know_recipes[0].why": "กลิ่นเมลอนรับเวอร์มุธ",
+   "b.hwayo.must_know_recipes[0].beginner_mistake": "ใช้โซจูเจือจางแทน",
+   "b.hwayo.cocktails[0].adjustment": "10 มล.",
+   "b.hwayo.food_pairing.works_with[0]": "อาหารเกาหลี",
+   "b.hwayo.food_pairing.works_with[1]": "ซาซิมิ",
+   "b.hwayo.food_pairing.basis": "แนวปฏิบัติ",
+   "b.hwayo.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.hwayo.guest_script.thai": "ฮวาโย ครับ 25% โซจูกลั่นจากข้าวและ nuruk กลิ่นเมลอน ดื่มเดี่ยวหรือทำมาร์ตินีครับ",
+   "b.hwayo.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.hwayo.selection_guide.label_checks[1]": "คำ 증류식 (distilled)",
+   "b.hwayo.selection_guide.good_vs_mediocre[0]": "ดี: เมลอนและสะอาด",
+   "b.hwayo.selection_guide.good_vs_mediocre[1]": "ธรรมดา: จืด",
+   "b.hwayo.selection_guide.misconceptions[0]": "'โซจูคือของถูก' — โซจูกลั่นเป็นสินค้าพรีเมียม",
+   "b.hwayo.selection_guide.bar_value": "ขวดที่ยกระดับโซจูในบาร์",
+   "b.hwayo.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.andong-soju.name_th": "อันดง โซจู",
+   "b.andong-soju.country": "เกาหลีใต้",
+   "b.andong-soju.region": "อันดง",
+   "b.andong-soju.base_material": "ข้าวและ nuruk หมักแล้วกลั่น (traditional distilled soju)",
+   "b.andong-soju.still": "หม้อกลั่นเดี่ยว",
+   "b.andong-soju.style_family": "โซจูกลั่นแบบดั้งเดิม",
+   "b.andong-soju.what_makes_it_different": "โซจูกลั่นดั้งเดิมดีกรี 45% จากอันดง เป็นมรดกวัฒนธรรมเกาหลี ไม่ใช่โซจูขวดเขียว",
+   "b.andong-soju.production.method": "หมักข้าวกับ nuruk แล้วกลั่นครั้งเดียว",
+   "b.andong-soju.production.ageing": "ไม่ระบุการบ่ม",
+   "b.andong-soju.production.defining_step": "ดีกรี 45% และถิ่นอันดง",
+   "b.andong-soju.tasting.nose": "กลิ่นจากการหมัก (ไม่มีการเผยแพร่ note เต็ม)",
+   "b.andong-soju.tasting.palate": "แรงและกลิ่นหมัก",
+   "b.andong-soju.tasting.finish": "ยาว อุ่น",
+   "b.andong-soju.tasting.overall": "โซจูกลั่นดั้งเดิมที่แรงและมีกลิ่นหมักชัด",
+   "b.andong-soju.bartender_use.role": "โซจูกลั่นสำหรับจิบและค็อกเทลที่ต้องการความแรง",
+   "b.andong-soju.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.andong-soju.bartender_use.avoid[0]": "ดื่มเป็นช็อตเร็ว ๆ",
+   "b.andong-soju.bartender_use.thai_bar_note": "45% ใช้ 30 มล. ในค็อกเทลก็เพียงพอ",
+   "b.andong-soju.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.andong-soju.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.andong-soju.serve.soda": "โซจู 1 : โซดา 2",
+   "b.andong-soju.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.andong-soju.pairings.established.food[0]": "อาหารเกาหลีหนัก",
+   "b.andong-soju.pairings.established.food[1]": "หมูย่าง",
+   "b.andong-soju.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.andong-soju.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.andong-soju.sources[0].supports": "45% และอันดง",
+   "b.andong-soju.history.founded_by": "ช่างฝีมือท้องถิ่นอันดง",
+   "b.andong-soju.history.year": "ไม่ระบุ",
+   "b.andong-soju.history.place": "อันดง",
+   "b.andong-soju.history.why": "อันดงเป็นถิ่นที่รักษาวิธีกลั่นโซจูแบบดั้งเดิมและขึ้นทะเบียนเป็นมรดกวัฒนธรรม",
+   "b.andong-soju.tasting_deep.aroma_initial": "กลิ่นหมัก",
+   "b.andong-soju.tasting_deep.aroma_mid": "ข้าว",
+   "b.andong-soju.tasting_deep.aroma_late": "แอลกอฮอล์อุ่น",
+   "b.andong-soju.tasting_deep.texture_body": "หนัก",
+   "b.andong-soju.tasting_deep.sweetness": "ต่ำ",
+   "b.andong-soju.tasting_deep.acidity": "กลาง",
+   "b.andong-soju.tasting_deep.bitterness": "ต่ำ",
+   "b.andong-soju.tasting_deep.umami": "กลาง",
+   "b.andong-soju.tasting_deep.finish_length": "ยาว",
+   "b.andong-soju.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.andong-soju.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.andong-soju.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.andong-soju.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.andong-soju.category_comparison[0].shared": "โซจูกลั่น",
+   "b.andong-soju.category_comparison[0].different": "Andong 45% แรงกว่า Hwayo 25% มาก",
+   "b.andong-soju.category_comparison[0].substitute": "แทนกันได้ถ้าลดปริมาณครึ่งหนึ่ง",
+   "b.andong-soju.must_know_recipes[0].ratio": "อันดง 30 มล. ดรายเวอร์มุธ 15 มล.",
+   "b.andong-soju.must_know_recipes[0].why": "45% รับเวอร์มุธได้",
+   "b.andong-soju.must_know_recipes[0].beginner_mistake": "ใช้ 60 มล. แล้วแรงเกิน",
+   "b.andong-soju.cocktails[0].adjustment": "ลดเหลือ 30 มล. เพราะ 45%",
+   "b.andong-soju.food_pairing.works_with[0]": "อาหารเกาหลีหนัก",
+   "b.andong-soju.food_pairing.works_with[1]": "หมูย่าง",
+   "b.andong-soju.food_pairing.basis": "แนวปฏิบัติ",
+   "b.andong-soju.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.andong-soju.guest_script.thai": "อันดง โซจู ครับ 45% โซจูกลั่นดั้งเดิมจากอันดง แรงและกลิ่นหมักชัด จิบหรือผสมครับ",
+   "b.andong-soju.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.andong-soju.selection_guide.label_checks[1]": "คำ Andong",
+   "b.andong-soju.selection_guide.good_vs_mediocre[0]": "ดี: กลิ่นหมักและแรง",
+   "b.andong-soju.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.andong-soju.selection_guide.misconceptions[0]": "'โซจู 45% ไม่มี' — มี แต่เป็นแบบดั้งเดิม",
+   "b.andong-soju.selection_guide.bar_value": "ขวดที่เล่าเรื่องวัฒนธรรมเกาหลีได้",
+   "b.andong-soju.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.tokki-white-label.name_th": "ทกกี ไวต์ เลเบล",
+   "b.tokki-white-label.country": "เกาหลีใต้",
+   "b.tokki-white-label.region": "บรุกคลิน นิวยอร์ก",
+   "b.tokki-white-label.base_material": "ข้าวและ nuruk หมักแล้วกลั่น (unaged rice soju)",
+   "b.tokki-white-label.still": "หม้อกลั่นเดี่ยว",
+   "b.tokki-white-label.style_family": "โซจูกลั่น (craft)",
+   "b.tokki-white-label.what_makes_it_different": "โซจูกลั่นจากข้าวและ nuruk ที่ทำในนิวยอร์กโดยเรียนรู้วิธีจากเกาหลีปี 2011 กลิ่นสะอาดและเนื้อกลม",
+   "b.tokki-white-label.production.method": "หมักข้าวกับ nuruk แล้วกลั่นครั้งเดียว ไม่บ่ม",
+   "b.tokki-white-label.production.ageing": "ไม่ระบุการบ่ม",
+   "b.tokki-white-label.production.defining_step": "ข้าวและ nuruk ทำนอกเกาหลี",
+   "b.tokki-white-label.tasting.nose": "ข้าวและ nuruk สะอาด",
+   "b.tokki-white-label.tasting.palate": "กลม ข้าวและความหวานเล็ก",
+   "b.tokki-white-label.tasting.finish": "สะอาด กลาง",
+   "b.tokki-white-label.tasting.overall": "โซจูกลั่นคราฟต์ที่สะอาดและดื่มง่าย",
+   "b.tokki-white-label.bartender_use.role": "โซจูคราฟต์สำหรับดื่มเดี่ยวและค็อกเทล",
+   "b.tokki-white-label.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.tokki-white-label.bartender_use.avoid[0]": "ค็อกเทลที่กลิ่นแรง",
+   "b.tokki-white-label.bartender_use.thai_bar_note": "23% และกลิ่นข้าว เหมาะเป็นขวดเล่าเรื่องให้ลูกค้าสายคราฟต์",
+   "b.tokki-white-label.serve.mizuwari": "โซจู 1 : น้ำ 2",
+   "b.tokki-white-label.serve.oyuwari": "โซจู 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.tokki-white-label.serve.soda": "โซจู 1 : โซดา 2",
+   "b.tokki-white-label.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.tokki-white-label.pairings.established.food[0]": "อาหารเกาหลี",
+   "b.tokki-white-label.pairings.established.food[1]": "ซูชิ",
+   "b.tokki-white-label.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.tokki-white-label.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.tokki-white-label.sources[0].supports": "23% ข้าวและ nuruk เริ่มปี 2016",
+   "b.tokki-white-label.history.founded_by": "Tokki (ผู้ก่อตั้งเรียนรู้การทำโซจูที่เกาหลีปี 2011)",
+   "b.tokki-white-label.history.place": "บรุกคลิน นิวยอร์ก",
+   "b.tokki-white-label.history.why": "ผู้ก่อตั้งเรียนทำโซจูจากข้าวและ nuruk ที่เกาหลีแล้วมาตั้งโรงกลั่นที่นิวยอร์ก",
+   "b.tokki-white-label.tasting_deep.aroma_initial": "ข้าว",
+   "b.tokki-white-label.tasting_deep.aroma_late": "สะอาด",
+   "b.tokki-white-label.tasting_deep.texture_body": "กลาง",
+   "b.tokki-white-label.tasting_deep.sweetness": "ต่ำ-กลาง",
+   "b.tokki-white-label.tasting_deep.acidity": "ต่ำ",
+   "b.tokki-white-label.tasting_deep.bitterness": "ต่ำ",
+   "b.tokki-white-label.tasting_deep.umami": "กลาง",
+   "b.tokki-white-label.tasting_deep.finish_length": "กลาง",
+   "b.tokki-white-label.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.tokki-white-label.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.tokki-white-label.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.tokki-white-label.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.tokki-white-label.category_comparison[0].shared": "โซจูกลั่นจากข้าว",
+   "b.tokki-white-label.category_comparison[0].different": "Tokki ทำนอกเกาหลีและเนื้อกลมกว่า Hwayo ที่กลิ่นเมลอน",
+   "b.tokki-white-label.category_comparison[0].substitute": "แทนกันได้",
+   "b.tokki-white-label.must_know_recipes[0].ratio": "โซจู 45 มล. โซดา 90 มล.",
+   "b.tokki-white-label.must_know_recipes[0].why": "กลิ่นข้าวรับโซดา",
+   "b.tokki-white-label.must_know_recipes[0].beginner_mistake": "น้ำแข็งน้อย",
+   "b.tokki-white-label.cocktails[0].adjustment": "45 มล.",
+   "b.tokki-white-label.food_pairing.works_with[0]": "อาหารเกาหลี",
+   "b.tokki-white-label.food_pairing.works_with[1]": "ซูชิ",
+   "b.tokki-white-label.food_pairing.basis": "แนวปฏิบัติ",
+   "b.tokki-white-label.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.tokki-white-label.guest_script.thai": "ทกกี ไวต์ เลเบล ครับ 23% โซจูกลั่นจากข้าวและ nuruk ทำที่บรุกคลิน กลิ่นข้าวสะอาดครับ",
+   "b.tokki-white-label.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.tokki-white-label.selection_guide.label_checks[1]": "คำ White Label",
+   "b.tokki-white-label.selection_guide.good_vs_mediocre[0]": "ดี: ข้าวสะอาด",
+   "b.tokki-white-label.selection_guide.good_vs_mediocre[1]": "ธรรมดา: จืด",
+   "b.tokki-white-label.selection_guide.misconceptions[0]": "'โซจูต้องทำในเกาหลี' — ตัวนี้ทำในนิวยอร์ก",
+   "b.tokki-white-label.selection_guide.bar_value": "ขวดคราฟต์ที่เล่าเรื่องได้",
+   "b.tokki-white-label.images.note": "ไม่มี URL ภาพที่ยืนยันได้"
+  }
  }
 }
