@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "jim-beam-red-stag",
+  "name": "Jim Beam Red Stag Black Cherry",
+  "abv": "32.5%",
+  "country": "United States",
+  "region": "Kentucky",
+  "style_family": "Flavoured whiskey (liqueur)",
+  "style_key": "american-flavored",
+  "family": "american",
+  "what_makes_it_different": "Jim Beam bourbon with black cherry liqueur at 32.5%, the lowest strength on this shelf: cherry dominates and the bourbon sits underneath.",
+  "production": {
+   "method": "Kentucky straight bourbon blended with black cherry liqueur",
+   "ageing": "Based on Jim Beam white label",
+   "defining_step": "Black cherry liqueur blended in at 32.5%"
+  },
+  "tasting": {
+   "nose": "Black cherry, almond and vanilla",
+   "palate": "Sweet cherry, vanilla and a soft spice",
+   "finish": "Short and fruity",
+   "overall": "Cherry first: a sweet sipper over ice, not a whiskey"
+  },
+  "history": "Red Stag launched in 2009 as one of the first mainstream flavoured bourbons and remains a big seller in Asia.",
+  "bartender_use": {
+   "role": "The cherry sweet bottle",
+   "classic_drinks": [
+    "Cherry Cola",
+    "Whiskey Cola"
+   ],
+   "mixing_or_sipping": "Over ice or with cola.",
+   "thai_bar_note": "About 850-950 baht in Thai shops; ordered by guests who want something sweet and red."
+  },
+  "thai_availability": {
+   "note": "whiskystorethai about 950 baht, letdrink 850 baht."
+  },
+  "guest_script": {
+   "thai": "จิม บีม เรด สแต็ก ครับ 32.5% เชอร์รีดำผสมเบอร์เบิน หวาน ๆ หอมเชอร์รี ดื่มกับน้ำแข็งหรือโค้กครับ",
+   "phonetic": "Jim Beam Red Stag: jim biim red stak",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Jim Beam Red Stag: 32.5%, black cherry liqueur in bourbon. Sweet and cherry-scented. Over ice or with cola."
+  },
+  "selection_guide": {
+   "bar_value": "One cherry sweet bottle, about 6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 5,
+   "sour": 1,
+   "bitter": 0,
+   "smoky": 0,
+   "spicy": 0,
+   "floral": 0,
+   "fruity": 4,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 0
+  },
+  "sources": [
+   {
+    "url": "https://www.jimbeam.com/",
+    "publisher": "Jim Beam",
+    "supports": "32.5% ABV, black cherry liqueur"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "jim beam red stag black cherry 32.5% เรดสแต็ก",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.jim-beam-red-stag.name_th": "จิม บีม เรด สแต็ก แบล็กเชอร์รี",
+   "b.jim-beam-red-stag.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jim-beam-red-stag.what_makes_it_different": "จิม บีม เบอร์เบินผสมเหล้าเชอร์รีดำที่ 32.5% ดีกรีต่ำที่สุดบนชั้นนี้ เชอร์รีนำและเบอร์เบินอยู่ข้างใต้",
+   "b.jim-beam-red-stag.tasting.nose": "เชอร์รีดำ อัลมอนด์ และวานิลลา",
+   "b.jim-beam-red-stag.tasting.palate": "เชอร์รีหวาน วานิลลา และเครื่องเทศอ่อน",
+   "b.jim-beam-red-stag.tasting.finish": "สั้นและผลไม้",
+   "b.jim-beam-red-stag.tasting.overall": "เชอร์รีมาก่อน เป็นของหวานดื่มกับน้ำแข็ง ไม่ใช่วิสกี้",
+   "b.jim-beam-red-stag.bartender_use.role": "ขวดหวานสายเชอร์รี",
+   "b.jim-beam-red-stag.bartender_use.thai_bar_note": "ราว 850-950 บาทในร้านไทย สั่งโดยแขกที่อยากได้อะไรหวาน ๆ สีแดง",
+   "b.jim-beam-red-stag.thai_availability.note": "whiskystorethai ประมาณ 950 บาท letdrink 850 บาท",
+   "b.jim-beam-red-stag.selection_guide.bar_value": "ขวดหวานเชอร์รีหนึ่งขวด ประมาณ 6 แก้ว",
+   "b.jim-beam-red-stag.production.method": "เคนทักกีสเตรทบอร์เบินเบลนด์กับเหล้าหวานเชอร์รีดำ",
+   "b.jim-beam-red-stag.production.defining_step": "เอาเหล้าหวานเชอร์รีดำเบลนด์เข้าไปที่ 32.5%",
+   "b.jim-beam-red-stag.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.jim-beam-red-stag.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
