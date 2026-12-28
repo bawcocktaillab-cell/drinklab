@@ -145,66 +145,66 @@
    "name_en": "Nonino Merlot Grappa Monovitigno",
    "abv": "41%",
    "abv_note": "",
-   "country": "อิตาลี",
-   "region": "ฟริอูลี (Percoto)",
+   "country": "Italy",
+   "region": "Friuli (Percoto)",
    "distillery": "Nonino",
-   "base_material": "กากองุ่นเมอร์โลต์ (vinaccia)",
-   "koji": "ไม่ใช้",
-   "still": "หม้อกลั่นไอน้ำแบบต่อเนื่อง (Nonino ใช้ระบบ alambicco a vapore)",
-   "style_family": "กรัปปาโมโนวิตินโญ (พันธุ์เดียว)",
+   "base_material": "Merlot grape pomace (vinaccia)",
+   "koji": "not used",
+   "still": "continuous steam still (Nonino uses an alambicco a vapore)",
+   "style_family": "Monovitigno grappa (single variety)",
    "style_key": "monovitigno",
-   "what_makes_it_different": "กลั่นจากกากเมอร์โลต์พันธุ์เดียว และ Nonino เป็นผู้บุกเบิกกรัปปาพันธุ์เดียว (monovitigno) ในปี 1970s",
+   "what_makes_it_different": "Distilled from a single Merlot pomace, and Nonino pioneered single-variety grappa (monovitigno) in the 1970s",
    "production": {
-    "method": "กลั่นกากองุ่นสดด้วยไอน้ำทันทีหลังคั้นไวน์",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "กากพันธุ์เดียวและกลั่นด้วยไอน้ำ"
+    "method": "Fresh grape pomace distilled with steam straight after pressing",
+    "ageing": "no ageing stated",
+    "defining_step": "Single-variety pomace and steam distillation"
    },
    "tasting": {
-    "nose": "กลีบกุหลาบ เมล็ดเชอร์รี่ ฟางแห้ง พริกไทยขาว และน้ำมันลินสีด",
-    "palate": "ฟางแห้ง อัลมอนด์คั่ว แพร์สุก และพริกไทยที่ถูกทำให้นุ่มด้วยลินสีด มีโน้ตพายเลมอนอ่อน ๆ",
-    "finish": "อัลมอนด์หวาน กลีบกุหลาบ พริกไทยขาว และพายเลมอน",
-    "overall": "กรัปปาพันธุ์เดียวที่หอมดอกไม้และแห้ง เหมาะดื่มหลังอาหารกับไวน์พันธุ์เดียวกัน"
+    "nose": "Rose petals, cherry stone, dried straw, white pepper and linseed oil",
+    "palate": "Dried straw, roasted almond, ripe pear and pepper softened by linseed, with a faint lemon tart note",
+    "finish": "Sweet almond, rose petals, white pepper and lemon tart",
+    "overall": "A single-variety grappa that is floral and dry; best after a meal with a wine of the same variety"
    },
    "bartender_use": {
-    "role": "กรัปปาพันธุ์เดียวสำหรับดื่มหลังอาหาร",
+    "role": "Single-variety grappa for after the meal",
     "classic_drinks": [
      "Grappa neat",
      "Caffè corretto"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลที่กลิ่นแรง"
+     "Cocktails with strong flavours"
     ],
-    "thai_bar_note": "41% และกลิ่นดอกไม้ ใช้เป็น digestif แก้วเล็กอธิบายพันธุ์องุ่นได้"
+    "thai_bar_note": "At 41% and floral: a small-glass digestif that lets you talk about the grape variety"
    },
    "serve": {
-    "mizuwari": "กรัปปา 1 : น้ำ 2",
-    "oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "กรัปปา 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Grappa 1 : water 2",
+    "oyuwari": "Grappa 1 : hot water 2 at 50-60°C",
+    "soda": "Grappa 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "ชีสแก่",
-      "ของหวานอัลมอนด์"
+      "Aged cheese",
+      "Almond desserts"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.diffordsguide.com/beer-wine-spirits/7055/nonino-grappa-monovitigno-merlot",
      "publisher": "Difford's Guide",
-     "supports": "41% ไม่บ่ม และ tasting note"
+     "supports": "41%, unaged, and the tasting note"
     }
    ],
    "confidence": {
@@ -217,31 +217,31 @@
     "food": "practice"
    },
    "history": {
-    "founded_by": "ครอบครัว Nonino",
-    "year": "1897",
-    "place": "ฟริอูลี (Percoto)",
-    "why": "Nonino กลั่นกรัปปาตั้งแต่ 1897 และเป็นรายแรกที่ทำกรัปปาพันธุ์เดียวเชิงพาณิชย์",
+    "founded_by": "the Nonino family",
+    "year": "not stated",
+    "place": "Friuli (Percoto)",
+    "why": "Nonino has distilled grappa since 1897 and was the first to make single-variety grappa commercially",
     "sources": [
      "https://www.diffordsguide.com/beer-wine-spirits/7055/nonino-grappa-monovitigno-merlot"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "กลีบกุหลาบ",
-    "aroma_mid": "ฟางแห้งและอัลมอนด์",
-    "aroma_late": "พริกไทยขาว",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "ยาว",
+    "aroma_initial": "rose petals",
+    "aroma_mid": "dried straw and almond",
+    "aroma_late": "white pepper",
+    "texture_body": "medium",
+    "sweetness": "low",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "long",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "choko or a wine glass",
+     "temperature": "20-25°C, or 5-10°C depending on the style",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.diffordsguide.com/beer-wine-spirits/7055/nonino-grappa-monovitigno-merlot"
     ],
@@ -250,20 +250,20 @@
    "category_comparison": [
     {
      "vs": "nardini-bianca",
-     "shared": "กรัปปาไม่บ่ม",
-     "different": "Nonino 41% หอมดอกไม้และนุ่ม Nardini 50% แรงและช็อกโกแลต",
-     "substitute": "แทนกันไม่ได้คนละสไตล์",
+     "shared": "Unaged grappa",
+     "different": "Nonino at 41% is floral and soft; Nardini at 50% is strong and chocolatey",
+     "substitute": "Not interchangeable, they are different styles",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Caffè corretto",
-     "ratio": "เอสเปรสโซ 30 มล. กรัปปา 15 มล.",
+     "ratio": "30 ml espresso, 15 ml grappa",
      "method": "Build",
-     "glass": "ถ้วยเอสเปรสโซ",
-     "why": "วิธีดื่มอิตาลี",
-     "beginner_mistake": "ใส่กรัปปามากเกิน",
+     "glass": "espresso cup",
+     "why": "The Italian way of drinking it",
+     "beginner_mistake": "Pouring in too much grappa",
      "source": "practice"
     }
    ],
@@ -272,23 +272,23 @@
      "name": "Caffè corretto",
      "ratio": "30/15",
      "method": "Build",
-     "glass": "ถ้วยเอสเปรสโซ",
-     "adjustment": "15 มล.",
+     "glass": "espresso cup",
+     "adjustment": "15 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ชีสแก่",
-     "ของหวานอัลมอนด์"
+     "Aged cheese",
+     "Almond desserts"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
@@ -300,30 +300,33 @@
    "guest_script": {
     "thai": "โนนิโน เมอร์โลต์ โมโนวิตินโญ ครับ 41% กรัปปาจากกากเมอร์โลต์พันธุ์เดียว กลิ่นกุหลาบและอัลมอนด์ ดื่มหลังอาหารครับ",
     "phonetic": "Nonino Merlot: no-ni-no mer-lot",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Nonino Merlot, 41% single-variety grappa: rose petals, cherry stone and almond, floral and dry, so serve it in a small glass after the meal."
    },
    "selection_guide": {
     "label_checks": [
      "41%",
-     "คำ Monovitigno",
-     "ชื่อ Nonino"
+     "the word Monovitigno",
+     "the Nonino name"
     ],
     "good_vs_mediocre": [
-     "ดี: ดอกไม้และอัลมอนด์",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: flowers and almond",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'กรัปปาคือของเหลือ' — เป็นสินค้าพรีเมียม"
+     "'Grappa is leftovers' - it is a premium product"
     ],
-    "bar_value": "ขวดกรัปปาที่เล่าเรื่องพันธุ์องุ่นได้"
+    "bar_value": "The grappa bottle that lets you tell the grape-variety story"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.diffordsguide.com/beer-wine-spirits/7055/nonino-grappa-monovitigno-merlot",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "nonino merlot grappa monovitigno 41% โนนิโน"
+   "hay": "nonino merlot grappa monovitigno 41% โนนิโน",
+   "name": "Nonino Merlot Grappa Monovitigno",
+   "i18n_source": "th"
   },
   {
    "id": "nardini-bianca",
@@ -331,67 +334,67 @@
    "name_en": "Nardini Bianca 50%",
    "abv": "50%",
    "abv_note": "",
-   "country": "อิตาลี",
-   "region": "บาซาโน del กรัปปา เวเนโต",
+   "country": "Italy",
+   "region": "Bassano del Grappa, Veneto",
    "distillery": "Nardini",
-   "base_material": "กากองุ่นผสม (vinaccia)",
-   "koji": "ไม่ใช้",
-   "still": "หม้อกลั่นไอน้ำ",
-   "style_family": "กรัปปาขาว (bianca)",
+   "base_material": "mixed grape pomace (vinaccia)",
+   "koji": "not used",
+   "still": "steam still",
+   "style_family": "White grappa (bianca)",
    "style_key": "bianca",
-   "what_makes_it_different": "ดีกรี 50% สูงกว่ากรัปปาส่วนใหญ่ และเป็นกรัปปาสไตล์ดั้งเดิมที่แรงและช็อกโกแลต ต่างจากกรัปปาสมัยใหม่ที่เบา",
+   "what_makes_it_different": "At 50% it is stronger than most grappa, and it is the old style: strong and chocolatey, unlike the lighter modern grappas",
    "production": {
-    "method": "กลั่นกากองุ่นด้วยไอน้ำ ไม่บ่ม",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ดีกรี 50% และสไตล์ดั้งเดิม"
+    "method": "Grape pomace distilled with steam, unaged",
+    "ageing": "no ageing stated",
+    "defining_step": "50% and the old style"
    },
    "tasting": {
-    "nose": "ทรัฟเฟิลช็อกโกแลต พริกไทยขาว บานอฟฟีพาย และหนังชามัวส์",
-    "palate": "พริกไทยขาวแรง ช็อกโกแลตผง และเชอร์รี่อ่อน",
-    "finish": "ไวต์ช็อกโกแลต ทรัฟเฟิล และพริกไทยค้าง",
-    "overall": "กรัปปาแรงสไตล์ดั้งเดิม ดื่ม neat ดีที่สุด"
+    "nose": "Chocolate truffle, white pepper, banoffee pie and chamois leather",
+    "palate": "Strong white pepper, cocoa powder and light cherry",
+    "finish": "White chocolate, truffle and pepper lingering",
+    "overall": "A strong old-style grappa, best neat"
    },
    "bartender_use": {
-    "role": "กรัปปาแรงสำหรับดื่ม neat และคอฟฟี่คอร์เรตโต",
+    "role": "Strong grappa for drinking neat and for caffè corretto",
     "classic_drinks": [
      "Grappa neat",
      "Caffè corretto",
      "Grappa & Espresso"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลเบา"
+     "Light cocktails"
     ],
-    "thai_bar_note": "50% ต้องเตือนลูกค้า และเสิร์ฟในแก้วเล็กเท่านั้น"
+    "thai_bar_note": "At 50% you have to warn the guest, and serve it in a small glass only"
    },
    "serve": {
-    "mizuwari": "กรัปปา 1 : น้ำ 2",
-    "oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "กรัปปา 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Grappa 1 : water 2",
+    "oyuwari": "Grappa 1 : hot water 2 at 50-60°C",
+    "soda": "Grappa 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "ชีสแก่",
-      "ช็อกโกแลตดำ"
+      "Aged cheese",
+      "Dark chocolate"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.diffordsguide.com/beer-wine-spirits/2031/nardini-bianca-50",
      "publisher": "Difford's Guide",
-     "supports": "50% ไม่บ่ม และ tasting note"
+     "supports": "50%, unaged, and the tasting note"
     }
    ],
    "confidence": {
@@ -405,30 +408,30 @@
    },
    "history": {
     "founded_by": "Bortolo Nardini",
-    "year": "1779",
-    "place": "บาซาโน del กรัปปา เวเนโต",
-    "why": "Nardini เป็นโรงกลั่นกรัปปาที่เก่าแก่ที่สุดที่ยังดำเนินงาน และกำหนดสไตล์กรัปปาเวเนโต",
+    "year": "not stated",
+    "place": "Bassano del Grappa, Veneto",
+    "why": "Nardini is the oldest grappa distillery still running, and it set the Veneto style",
     "sources": [
      "https://www.diffordsguide.com/beer-wine-spirits/2031/nardini-bianca-50"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ทรัฟเฟิลช็อกโกแลต",
-    "aroma_mid": "พริกไทยขาว",
-    "aroma_late": "หนังและบานอฟฟี",
-    "texture_body": "หนัก",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "ยาว",
+    "aroma_initial": "chocolate truffle",
+    "aroma_mid": "white pepper",
+    "aroma_late": "leather and banoffee",
+    "texture_body": "full",
+    "sweetness": "low",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "long",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "choko or a wine glass",
+     "temperature": "20-25°C, or 5-10°C depending on the style",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.diffordsguide.com/beer-wine-spirits/2031/nardini-bianca-50"
     ],
@@ -437,20 +440,20 @@
    "category_comparison": [
     {
      "vs": "nonino-merlot",
-     "shared": "กรัปปาไม่บ่ม",
-     "different": "Nardini 50% แรงและช็อกโกแลต Nonino 41% ดอกไม้และนุ่ม",
-     "substitute": "แทนกันไม่ได้",
+     "shared": "Unaged grappa",
+     "different": "Nardini at 50% is strong and chocolatey; Nonino at 41% is floral and soft",
+     "substitute": "Not interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Caffè corretto",
-     "ratio": "เอสเปรสโซ 30 มล. กรัปปา 10 มล.",
+     "ratio": "30 ml espresso, 10 ml grappa",
      "method": "Build",
-     "glass": "ถ้วยเอสเปรสโซ",
-     "why": "ความแรงตัดกับกาแฟ",
-     "beginner_mistake": "ใส่ 30 มล. แล้วกลบกาแฟ",
+     "glass": "espresso cup",
+     "why": "The strength cuts through the coffee",
+     "beginner_mistake": "Using 30 ml, which swamps the coffee",
      "source": "practice"
     }
    ],
@@ -459,23 +462,23 @@
      "name": "Caffè corretto",
      "ratio": "30/10",
      "method": "Build",
-     "glass": "ถ้วยเอสเปรสโซ",
-     "adjustment": "10 มล. เพราะ 50%",
+     "glass": "espresso cup",
+     "adjustment": "10 ml, because it is 50%",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ชีสแก่",
-     "ช็อกโกแลตดำ"
+     "Aged cheese",
+     "Dark chocolate"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
@@ -487,29 +490,32 @@
    "guest_script": {
     "thai": "นาร์ดินี เบียงกา ครับ 50% กรัปปาไม่บ่มสไตล์ดั้งเดิม กลิ่นช็อกโกแลตและพริกไทย ดื่ม neat แก้วเล็กครับ",
     "phonetic": "Nardini Bianca: naa-di-nii biang-ka",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Nardini Bianca, 50%: chocolate truffle and white pepper on the nose, strong and chocolatey in the mouth, so serve it neat in a small glass and warn the guest."
    },
    "selection_guide": {
     "label_checks": [
      "50%",
-     "คำ Bianca"
+     "the word Bianca"
     ],
     "good_vs_mediocre": [
-     "ดี: ช็อกโกแลตและพริกไทย",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: chocolate and pepper",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'กรัปปาเบาเสมอ' — ตัวนี้ 50%"
+     "'Grappa is always light' - this one is 50%"
     ],
-    "bar_value": "ขวดกรัปปาสำหรับสายแรง"
+    "bar_value": "The grappa for guests who want the strong one"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2031/nardini-bianca-50",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "nardini bianca grappa 50% นาร์ดินี"
+   "hay": "nardini bianca grappa 50% นาร์ดินี",
+   "name": "Nardini Bianca 50%",
+   "i18n_source": "th"
   },
   {
    "id": "nonino-ue",
@@ -517,65 +523,65 @@
    "name_en": "Nonino Ùe Cru Moscato",
    "abv": "41%",
    "abv_note": "",
-   "country": "อิตาลี",
-   "region": "ฟริอูลี",
+   "country": "Italy",
+   "region": "Friuli",
    "distillery": "Nonino",
-   "base_material": "กากองุ่นมอสกาโต (vinaccia)",
-   "koji": "ไม่ใช้",
-   "still": "หม้อกลั่นไอน้ำ",
-   "style_family": "กรัปปาพันธุ์เดียว (หอม)",
+   "base_material": "Moscato grape pomace (vinaccia)",
+   "koji": "not used",
+   "still": "steam still",
+   "style_family": "Single-variety grappa (aromatic)",
    "style_key": "monovitigno",
-   "what_makes_it_different": "กรัปปาจากกากมอสกาโตที่หอมดอกไม้และผลไม้ชัด ต่างจากกรัปปาพันธุ์กลางที่แห้งกว่า",
+   "what_makes_it_different": "A grappa from Moscato pomace, clearly floral and fruity, unlike grappa from a neutral variety, which is drier",
    "production": {
-    "method": "กลั่นกากมอสกาโตด้วยไอน้ำทันที",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "กากมอสกาโตและกลิ่นหอม"
+    "method": "Moscato pomace distilled with steam straight away",
+    "ageing": "no ageing stated",
+    "defining_step": "Moscato pomace and the aroma"
    },
    "tasting": {
-    "nose": "ดอกไม้และผลไม้หอม",
-    "palate": "หอมผลไม้ อร่อยและกลม",
-    "finish": "สะอาด กลาง",
-    "overall": "กรัปปาที่หอมที่สุดในกลุ่ม ดื่มง่าย"
+    "nose": "Floral and fruity",
+    "palate": "Fruity aroma, tasty and round",
+    "finish": "Clean, medium",
+    "overall": "The most aromatic grappa in the set, and the easiest to drink"
    },
    "bartender_use": {
-    "role": "กรัปปาหอมสำหรับดื่มหลังอาหาร",
+    "role": "Aromatic grappa for after the meal",
     "classic_drinks": [
      "Grappa neat"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทล"
+     "Cocktails"
     ],
-    "thai_bar_note": "หอมจนลูกค้าที่ไม่ชอบกรัปปาดื่มได้"
+    "thai_bar_note": "So aromatic that guests who say they do not like grappa will drink it"
    },
    "serve": {
-    "mizuwari": "กรัปปา 1 : น้ำ 2",
-    "oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "กรัปปา 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Grappa 1 : water 2",
+    "oyuwari": "Grappa 1 : hot water 2 at 50-60°C",
+    "soda": "Grappa 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "ของหวานผลไม้",
-      "ชีสอ่อน"
+      "Fruit desserts",
+      "Young cheese"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://bottleofitaly.com/en/products/grappa-nonino-ue-cru-moscato-acq-uva-cl-70",
-     "publisher": "Bottle of Italy (ผู้จำหน่าย)",
-     "supports": "41% และคำอธิบาย floral fruity aromatic"
+     "publisher": "Bottle of Italy (a retailer)",
+     "supports": "41% and the floral, fruity, aromatic description"
     }
    ],
    "confidence": {
@@ -588,31 +594,31 @@
     "food": "practice"
    },
    "history": {
-    "founded_by": "ครอบครัว Nonino",
-    "year": "1897",
-    "place": "ฟริอูลี",
-    "why": "Nonino ทำกรัปปาพันธุ์เดียวหลายพันธุ์ รวมถึงมอสกาโตที่หอมที่สุด",
+    "founded_by": "the Nonino family",
+    "year": "not stated",
+    "place": "Friuli",
+    "why": "Nonino makes single-variety grappa from several varieties, including the most aromatic, Moscato",
     "sources": [
      "https://bottleofitaly.com/en/products/grappa-nonino-ue-cru-moscato-acq-uva-cl-70"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ดอกไม้",
-    "aroma_mid": "ผลไม้",
-    "aroma_late": "สะอาด",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ-กลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "flowers",
+    "aroma_mid": "fruit",
+    "aroma_late": "clean",
+    "texture_body": "medium",
+    "sweetness": "low to medium",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "choko or a wine glass",
+     "temperature": "20-25°C, or 5-10°C depending on the style",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://bottleofitaly.com/en/products/grappa-nonino-ue-cru-moscato-acq-uva-cl-70"
     ],
@@ -621,45 +627,45 @@
    "category_comparison": [
     {
      "vs": "nonino-merlot",
-     "shared": "กรัปปาพันธุ์เดียวค่ายเดียวกัน",
-     "different": "Ùe หอมดอกไม้และผลไม้มาก Merlot แห้งและอัลมอนด์",
-     "substitute": "แทนกันได้",
+     "shared": "Single-variety grappa from the same house",
+     "different": "Ue is far more floral and fruity; Merlot is drier, with almond",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Grappa neat",
-     "ratio": "กรัปปา 30 มล.",
+     "ratio": "30 ml grappa",
      "method": "Serve",
-     "glass": "แก้ว tulip เล็ก",
-     "why": "หอมอยู่แล้ว",
-     "beginner_mistake": "แช่เย็นจัดจนกลิ่นหาย",
+     "glass": "small tulip glass",
+     "why": "It is aromatic already",
+     "beginner_mistake": "Chilling it hard until the aroma goes",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Grappa neat",
-     "ratio": "30 มล.",
+     "ratio": "30 ml",
      "method": "Serve",
      "glass": "Tulip",
-     "adjustment": "อุณหภูมิห้อง",
+     "adjustment": "room temperature",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ของหวานผลไม้",
-     "ชีสอ่อน"
+     "Fruit desserts",
+     "Young cheese"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 1,
     "bitter": 1,
@@ -671,29 +677,32 @@
    "guest_script": {
     "thai": "โนนิโน อูเอ ครับ 41% กรัปปาจากกากมอสกาโต กลิ่นดอกไม้และผลไม้หอมมาก ดื่มหลังอาหารครับ",
     "phonetic": "Nonino Ue: no-ni-no u-e",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Nonino Ue Cru Moscato, 41%: floral and fruity on the nose, round and easy, the most aromatic grappa in the set, so serve it at room temperature in a small tulip glass."
    },
    "selection_guide": {
     "label_checks": [
      "41%",
-     "คำ Cru Moscato"
+     "the words Cru Moscato"
     ],
     "good_vs_mediocre": [
-     "ดี: หอมดอกไม้",
-     "ธรรมดา: หวานนำ"
+     "Good: floral",
+     "Ordinary: sweetness leads"
     ],
     "misconceptions": [
-     "'กรัปปาต้องแรง' — ตัวนี้ 41% และหอม"
+     "'Grappa has to be strong' - this one is 41% and aromatic"
     ],
-    "bar_value": "ขวดที่เปลี่ยนใจคนไม่ชอบกรัปปา"
+    "bar_value": "The bottle that converts people who say they dislike grappa"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://bottleofitaly.com/en/products/grappa-nonino-ue-cru-moscato-acq-uva-cl-70",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "nonino ue moscato grappa 41%"
+   "hay": "nonino ue moscato grappa 41%",
+   "name": "Nonino Ùe Cru Moscato",
+   "i18n_source": "th"
   },
   {
    "id": "sarpa-di-poli",
@@ -701,66 +710,66 @@
    "name_en": "Sarpa di Poli",
    "abv": "40%",
    "abv_note": "",
-   "country": "อิตาลี",
-   "region": "เวเนโต (Schiavon)",
+   "country": "Italy",
+   "region": "Veneto (Schiavon)",
    "distillery": "Poli Distillerie",
-   "base_material": "กากองุ่นคาแบร์เนต์และเมอร์โลต์",
-   "koji": "ไม่ใช้",
-   "still": "หม้อกลั่นไอน้ำ (alambicco)",
-   "style_family": "กรัปปาผสมพันธุ์",
+   "base_material": "Cabernet and Merlot grape pomace",
+   "koji": "not used",
+   "still": "steam still (alambicco)",
+   "style_family": "Blended-variety grappa",
    "style_key": "bianca",
-   "what_makes_it_different": "ชื่อ Sarpa เป็นภาษาเวเนโตแปลว่ากากองุ่น กลั่นจากกากสองพันธุ์และมีปลายหวานเหมือนลูกอมองุ่น",
+   "what_makes_it_different": "Sarpa is the Veneto word for grape pomace: distilled from two varieties, with a sweet, grape-candy finish",
    "production": {
-    "method": "กลั่นกากสองพันธุ์ด้วยไอน้ำ",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "กากคาแบร์เนต์และเมอร์โลต์"
+    "method": "Two-variety pomace distilled with steam",
+    "ageing": "no ageing stated",
+    "defining_step": "Cabernet and Merlot pomace"
    },
    "tasting": {
-    "nose": "ผลไม้แดงและสมุนไพร",
-    "palate": "กลม ผลไม้แดง",
-    "finish": "หวานเหมือนลูกอมองุ่น",
-    "overall": "กรัปปาที่กลมและปลายหวาน ดื่มง่าย"
+    "nose": "Red fruit and herbs",
+    "palate": "Round, red fruit",
+    "finish": "Sweet, like grape candy",
+    "overall": "A round grappa with a sweet finish that drinks easily"
    },
    "bartender_use": {
-    "role": "กรัปปาสำหรับดื่ม neat และค็อกเทลอิตาลี",
+    "role": "Grappa for drinking neat and for Italian cocktails",
     "classic_drinks": [
      "Grappa neat",
      "Grappa Sour"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทลกลิ่นแรง"
+     "Strong-flavoured cocktails"
     ],
-    "thai_bar_note": "40% กลิ่นผลไม้แดง ใช้ใน Grappa Sour ได้"
+    "thai_bar_note": "40% with red fruit: it works in a Grappa Sour"
    },
    "serve": {
-    "mizuwari": "กรัปปา 1 : น้ำ 2",
-    "oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "กรัปปา 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Grappa 1 : water 2",
+    "oyuwari": "Grappa 1 : hot water 2 at 50-60°C",
+    "soda": "Grappa 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "ซาลามี",
-      "ชีส"
+      "Salami",
+      "Cheese"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://seattlespiritssociety.com/tasting-notes/sarpa-di-poli",
      "publisher": "Seattle Spirits Society",
-     "supports": "40% กากคาแบร์เนต์และเมอร์โลต์ และ tasting note"
+     "supports": "40%, Cabernet and Merlot pomace, and the tasting note"
     }
    ],
    "confidence": {
@@ -774,30 +783,30 @@
    },
    "history": {
     "founded_by": " famiglia Poli",
-    "year": "ไม่ระบุ",
-    "place": "เวเนโต (Schiavon)",
-    "why": "Poli กลั่นกรัปปาในเวเนโตมาหลายรุ่น และใช้ชื่อท้องถิ่น Sarpa",
+    "year": "not stated",
+    "place": "Veneto (Schiavon)",
+    "why": "Poli has distilled grappa in the Veneto for generations, and uses the local name Sarpa",
     "sources": [
      "https://seattlespiritssociety.com/tasting-notes/sarpa-di-poli"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ผลไม้แดง",
-    "aroma_mid": "สมุนไพร",
-    "aroma_late": "ลูกอมองุ่น",
-    "texture_body": "กลาง",
-    "sweetness": "กลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "red fruit",
+    "aroma_mid": "herbs",
+    "aroma_late": "grape candy",
+    "texture_body": "medium",
+    "sweetness": "medium",
+    "acidity": "low",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "choko or a wine glass",
+     "temperature": "20-25°C, or 5-10°C depending on the style",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://seattlespiritssociety.com/tasting-notes/sarpa-di-poli"
     ],
@@ -806,20 +815,20 @@
    "category_comparison": [
     {
      "vs": "nonino-merlot",
-     "shared": "กรัปปาจากกากแดง",
-     "different": "Sarpa ปลายหวานและผลไม้แดง Nonino ดอกไม้และแห้ง",
-     "substitute": "แทนกันได้",
+     "shared": "Grappa from red pomace",
+     "different": "Sarpa finishes sweet with red fruit; Nonino is floral and dry",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Grappa Sour",
-     "ratio": "กรัปปา 45 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+     "ratio": "45 ml grappa, 20 ml lemon, 10 ml syrup",
      "method": "Shake",
      "glass": "Coupe",
-     "why": "ปลายหวานรับเลมอน",
-     "beginner_mistake": "ใส่น้ำเชื่อมมาก",
+     "why": "The sweet finish carries the lemon",
+     "beginner_mistake": "Using too much syrup",
      "source": "practice"
     }
    ],
@@ -829,22 +838,22 @@
      "ratio": "45/20/10",
      "method": "Shake",
      "glass": "Coupe",
-     "adjustment": "น้ำเชื่อม 10 มล.",
+     "adjustment": "10 ml syrup",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ซาลามี",
-     "ชีส"
+     "Salami",
+     "Cheese"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 1,
     "bitter": 1,
@@ -856,95 +865,98 @@
    "guest_script": {
     "thai": "ซาร์ปา ดิ โปลี ครับ 40% กรัปปาจากกากคาแบร์เนต์และเมอร์โลต์ ปลายหวานเหมือนลูกอมองุ่นครับ",
     "phonetic": "Sarpa di Poli: sar-pa di po-li",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Sarpa di Poli, 40% grappa of Cabernet and Merlot pomace: red fruit and herbs on the nose, round in the mouth with a sweet grape-candy finish, and it works in a Grappa Sour."
    },
    "selection_guide": {
     "label_checks": [
      "40%",
-     "คำ Sarpa"
+     "the word Sarpa"
     ],
     "good_vs_mediocre": [
-     "ดี: ผลไม้แดงและหวานปลาย",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: red fruit and a sweet finish",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'กรัปปาไม่หวาน' — ตัวนี้ปลายหวาน"
+     "'Grappa is never sweet' - this one finishes sweet"
     ],
-    "bar_value": "ขวดกรัปปาที่ดื่มง่าย"
+    "bar_value": "The grappa that is easy to drink"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://seattlespiritssociety.com/tasting-notes/sarpa-di-poli",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "sarpa di poli grappa 40% โปลี"
+   "hay": "sarpa di poli grappa 40% โปลี",
+   "name": "Sarpa di Poli",
+   "i18n_source": "th"
   },
   {
    "id": "marolo-barolo",
    "name_th": "มาโรโล กรัปปา ดิ บาโรโล",
    "name_en": "Marolo Grappa di Barolo",
-   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
-   "abv_note": "หน้าผู้ผลิตและรีวิวไม่ระบุดีกรี ต้องอ่านฉลากขวด",
-   "country": "อิตาลี",
-   "region": "ปีเอมอนเต (Distilleria Santa Teresa)",
+   "abv": "—",
+   "abv_note": "Neither the producer page nor the reviews state the strength; it has to be read off the bottle",
+   "country": "Italy",
+   "region": "Piedmont (Distilleria Santa Teresa)",
    "distillery": "Marolo",
-   "base_material": "กากองุ่นเนบเบียวโลจากบาโรโล",
-   "koji": "ไม่ใช้",
-   "still": "หม้อกลั่นไอน้ำ",
-   "style_family": "กรัปปาพันธุ์เดียว (เนบเบียวโล)",
+   "base_material": "Nebbiolo pomace from Barolo",
+   "koji": "not used",
+   "still": "steam still",
+   "style_family": "Single-variety grappa (Nebbiolo)",
    "style_key": "monovitigno",
-   "what_makes_it_different": "กลั่นจากกากเนบเบียวโลของบาโรโล ซึ่งเป็นกากที่มีชื่อที่สุดของอิตาลี",
+   "what_makes_it_different": "Distilled from Nebbiolo pomace from Barolo, the most famous pomace in Italy",
    "production": {
-    "method": "กลั่นกากเนบเบียวโลด้วยไอน้ำ",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "กากบาโรโล"
+    "method": "Nebbiolo pomace distilled with steam",
+    "ageing": "no ageing stated",
+    "defining_step": "Barolo pomace"
    },
    "tasting": {
-    "nose": "ไม่มีการเผยแพร่ tasting note เต็มในแหล่งที่ตรวจ",
-    "palate": "ไม่มีการเผยแพร่ tasting note เต็ม",
-    "finish": "ไม่มีการเผยแพร่ tasting note เต็ม",
-    "overall": "บันทึกได้เฉพาะวัตถุดิบและที่มา; ไม่มี tasting note ที่อ้างอิงได้"
+    "nose": "No full tasting note was published in the sources checked",
+    "palate": "No full published tasting note",
+    "finish": "No full published tasting note",
+    "overall": "Only the ingredient and the origin can be recorded; there is no citable tasting note"
    },
    "bartender_use": {
-    "role": "กรัปปาบาโรโลสำหรับดื่มหลังอาหาร",
+    "role": "Barolo grappa for after the meal",
     "classic_drinks": [
      "Grappa neat"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทล"
+     "Cocktails"
     ],
-    "thai_bar_note": "ถ้าจะขายต้องชิมเองก่อน เพราะไม่มี note ที่อ้างอิง"
+    "thai_bar_note": "Taste it yourself before selling it, because there is no citable note"
    },
    "serve": {
-    "mizuwari": "กรัปปา 1 : น้ำ 2",
-    "oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "กรัปปา 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Grappa 1 : water 2",
+    "oyuwari": "Grappa 1 : hot water 2 at 50-60°C",
+    "soda": "Grappa 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "ชีสแก่",
-      "เนื้อแดง"
+      "Aged cheese",
+      "Red meat"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://brandyreviews.com/marolo-grappa-di-barolo/",
      "publisher": "Brandy Reviews",
-     "supports": "ที่มา โรงกลั่นปี 1977 และวัตถุดิบ"
+     "supports": "the origin, the 1977 distillery and the ingredient"
     }
    ],
    "confidence": {
@@ -958,30 +970,30 @@
    },
    "history": {
     "founded_by": "Paolo Marolo",
-    "year": "1977",
-    "place": "ปีเอมอนเต (Distilleria Santa Teresa)",
-    "why": "Marolo ตั้งโรงกลั่นปี 1977 ในยุคที่กรัปปาถูกมองเป็นของถูก และยกสถานะด้วยกากพันธุ์ชั้นดี",
+    "year": "not stated",
+    "place": "Piedmont (Distilleria Santa Teresa)",
+    "why": "Marolo opened its distillery in 1977, when grappa was seen as cheap, and raised its standing with first-class varietal pomace",
     "sources": [
      "https://brandyreviews.com/marolo-grappa-di-barolo/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ไม่เปิดเผย",
-    "aroma_mid": "ไม่เปิดเผย",
-    "aroma_late": "ไม่เปิดเผย",
-    "texture_body": "ไม่เปิดเผย",
-    "sweetness": "ไม่เปิดเผย",
-    "acidity": "ไม่เปิดเผย",
-    "bitterness": "ไม่เปิดเผย",
-    "umami": "ไม่เปิดเผย",
-    "finish_length": "ไม่เปิดเผย",
+    "aroma_initial": "not disclosed",
+    "aroma_mid": "not disclosed",
+    "aroma_late": "not disclosed",
+    "texture_body": "not disclosed",
+    "sweetness": "not disclosed",
+    "acidity": "not disclosed",
+    "bitterness": "not disclosed",
+    "umami": "not disclosed",
+    "finish_length": "not disclosed",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "choko or a wine glass",
+     "temperature": "20-25°C, or 5-10°C depending on the style",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://brandyreviews.com/marolo-grappa-di-barolo/"
     ],
@@ -991,36 +1003,36 @@
    "must_know_recipes": [
     {
      "name": "Grappa neat",
-     "ratio": "30 มล.",
+     "ratio": "30 ml",
      "method": "Serve",
      "glass": "Tulip",
-     "why": "ดื่มหลังอาหาร",
-     "beginner_mistake": "แช่เย็นจัด",
+     "why": "Drunk after the meal",
+     "beginner_mistake": "Chilling it hard",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Grappa neat",
-     "ratio": "30 มล.",
+     "ratio": "30 ml",
      "method": "Serve",
      "glass": "Tulip",
-     "adjustment": "อุณหภูมิห้อง",
+     "adjustment": "room temperature",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ชีสแก่",
-     "เนื้อแดง"
+     "Aged cheese",
+     "Red meat"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 0,
     "sour": 0,
     "bitter": 0,
@@ -1032,94 +1044,97 @@
    "guest_script": {
     "thai": "มาโรโล กรัปปา ดิ บาโรโล ครับ กลั่นจากกากเนบเบียวโลของบาโรโล ดื่มหลังอาหารครับ",
     "phonetic": "Marolo Barolo: ma-ro-lo ba-ro-lo",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Marolo Grappa di Barolo, distilled from Nebbiolo pomace: no tasting note is published for it, so taste it before you sell it and serve it at room temperature after the meal."
    },
    "selection_guide": {
     "label_checks": [
-     "ระบุ Barolo",
-     "ชื่อ Marolo"
+     "Barolo on the label",
+     "the Marolo name"
     ],
     "good_vs_mediocre": [
-     "ต้องชิมเองก่อนขาย"
+     "Taste it yourself before selling it"
     ],
     "misconceptions": [
-     "'กรัปปาบาโรโลทุกตัวเหมือนกัน' — ต่างที่กากและโรงกลั่น"
+     "'Every Barolo grappa is the same' - the pomace and the distillery differ"
     ],
-    "bar_value": "ขวดเล่าเรื่องบาโรโลได้"
+    "bar_value": "The bottle that can tell the Barolo story"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://brandyreviews.com/marolo-grappa-di-barolo/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "marolo grappa di barolo"
+   "hay": "marolo grappa di barolo",
+   "name": "Marolo Grappa di Barolo",
+   "i18n_source": "th"
   },
   {
    "id": "sibona-moscato",
    "name_th": "ซิโบนา กรัปปา ดิ มอสกาโต",
    "name_en": "Sibona Grappa di Moscato",
-   "abv": "ไม่ระบุบนแหล่งที่ตรวจ",
-   "abv_note": "หน้า IWSC ไม่ระบุดีกรี",
-   "country": "อิตาลี",
-   "region": "ปีเอมอนเต",
+   "abv": "—",
+   "abv_note": "The IWSC page does not state the strength",
+   "country": "Italy",
+   "region": "Piedmont",
    "distillery": "Distilleria Sibona",
-   "base_material": "กากองุ่นมอสกาโต",
-   "koji": "ไม่ใช้",
-   "still": "หม้อกลั่นไอน้ำ",
-   "style_family": "กรัปปาพันธุ์เดียว (หอม)",
+   "base_material": "Moscato grape pomace",
+   "koji": "not used",
+   "still": "steam still",
+   "style_family": "Single-variety grappa (aromatic)",
    "style_key": "monovitigno",
-   "what_makes_it_different": "กรัปปามอสกาโตที่หอมแบบไวน์โซแตร์นและปลายสดชื่นคล้ายเชอร์เบต",
+   "what_makes_it_different": "A Moscato grappa, aromatic like Sauternes, with a fresh finish close to sorbet",
    "production": {
-    "method": "กลั่นกากมอสกาโตด้วยไอน้ำ",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "กากมอสกาโต"
+    "method": "Moscato pomace distilled with steam",
+    "ageing": "no ageing stated",
+    "defining_step": "Moscato pomace"
    },
    "tasting": {
-    "nose": "หอมแบบโซแตร์น องุ่นสุก ลูกแพร์หยด และลูกอม",
-    "palate": "แพร์กระป๋องในน้ำเชื่อม มีกรดพอรับความหวาน",
-    "finish": "ยาว สดชื่นแบบเชอร์เบต",
-    "overall": "กรัปปาหอมที่สดชื่นและปลายยาว"
+    "nose": "Sauternes-like aroma, ripe grape, pear drop and candy",
+    "palate": "Canned pear in syrup, with enough acidity to carry the sweetness",
+    "finish": "Long and fresh, like sorbet",
+    "overall": "An aromatic grappa that is fresh with a long finish"
    },
    "bartender_use": {
-    "role": "กรัปปาหอมสำหรับดื่มหลังอาหาร",
+    "role": "Aromatic grappa for after the meal",
     "classic_drinks": [
      "Grappa neat"
     ],
-    "mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+    "mixing_or_sipping": "Mostly with water or soda",
     "avoid": [
-     "ค็อกเทล"
+     "Cocktails"
     ],
-    "thai_bar_note": "หอมและสดชื่น เหมาะกับของหวานผลไม้"
+    "thai_bar_note": "Aromatic and fresh, it suits fruit desserts"
    },
    "serve": {
-    "mizuwari": "กรัปปา 1 : น้ำ 2",
-    "oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
-    "soda": "กรัปปา 1 : โซดา 2",
-    "vessel": "แก้วชง (choko) หรือ highball"
+    "mizuwari": "Grappa 1 : water 2",
+    "oyuwari": "Grappa 1 : hot water 2 at 50-60°C",
+    "soda": "Grappa 1 : soda 2",
+    "vessel": "Choko or a highball glass"
    },
    "pairings": {
     "established": {
      "food": [
-      "ของหวานผลไม้",
-      "ชีสอ่อน"
+      "Fruit desserts",
+      "Young cheese"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.iwsc.net/results/detail/121829/grappa-di-moscato",
      "publisher": "IWSC",
-     "supports": "tasting note และหมวดมอสกาโต"
+     "supports": "the tasting note and the Moscato category"
     }
    ],
    "confidence": {
@@ -1133,30 +1148,30 @@
    },
    "history": {
     "founded_by": " famiglia Sibona",
-    "year": "ไม่ระบุ",
-    "place": "ปีเอมอนเต",
-    "why": "Sibona กลั่นกรัปปาในปีเอมอนเตและเน้นพันธุ์หอม",
+    "year": "not stated",
+    "place": "Piedmont",
+    "why": "Sibona distils grappa in Piedmont and concentrates on aromatic varieties",
     "sources": [
      "https://www.iwsc.net/results/detail/121829/grappa-di-moscato"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "องุ่นสุก",
-    "aroma_mid": "แพร์กระป๋อง",
-    "aroma_late": "เชอร์เบต",
-    "texture_body": "กลาง",
-    "sweetness": "กลาง",
-    "acidity": "กลาง",
-    "bitterness": "ต่ำ",
-    "umami": "ต่ำ",
-    "finish_length": "ยาว",
+    "aroma_initial": "ripe grape",
+    "aroma_mid": "canned pear",
+    "aroma_late": "sorbet",
+    "texture_body": "medium",
+    "sweetness": "medium",
+    "acidity": "medium",
+    "bitterness": "low",
+    "umami": "low",
+    "finish_length": "long",
     "how_to_taste": {
-     "glass": "choko หรือ wine glass",
-     "temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
-     "water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น"
+     "glass": "choko or a wine glass",
+     "temperature": "20-25°C, or 5-10°C depending on the style",
+     "water": "Add a little still water to open the aroma"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.iwsc.net/results/detail/121829/grappa-di-moscato"
     ],
@@ -1166,36 +1181,36 @@
    "must_know_recipes": [
     {
      "name": "Grappa neat",
-     "ratio": "30 มล.",
+     "ratio": "30 ml",
      "method": "Serve",
      "glass": "Tulip",
-     "why": "หอมอยู่แล้ว",
-     "beginner_mistake": "แช่เย็นจัด",
+     "why": "It is aromatic already",
+     "beginner_mistake": "Chilling it hard",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Grappa neat",
-     "ratio": "30 มล.",
+     "ratio": "30 ml",
      "method": "Serve",
      "glass": "Tulip",
-     "adjustment": "อุณหภูมิห้อง",
+     "adjustment": "room temperature",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ของหวานผลไม้",
-     "ชีสอ่อน"
+     "Fruit desserts",
+     "Young cheese"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note และดีกรี",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 2,
     "bitter": 1,
@@ -1207,29 +1222,32 @@
    "guest_script": {
     "thai": "ซิโบนา กรัปปา ดิ มอสกาโต ครับ กรัปปาจากกากมอสกาโต กลิ่นองุ่นและแพร์ ปลายสดชื่นครับ",
     "phonetic": "Sibona Moscato: si-bo-na mos-ka-to",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Sibona Grappa di Moscato: Sauternes-like aroma with ripe grape and pear drop, fresh and long in the finish, so serve it at room temperature alongside a fruit dessert."
    },
    "selection_guide": {
     "label_checks": [
-     "คำ Moscato",
-     "ชื่อ Sibona"
+     "the word Moscato",
+     "the Sibona name"
     ],
     "good_vs_mediocre": [
-     "ดี: หอมองุ่นและสดชื่น",
-     "ธรรมดา: หวานนำ"
+     "Good: aromatic grape and fresh",
+     "Ordinary: sweetness leads"
     ],
     "misconceptions": [
-     "'กรัปปามอสกาโตคือไวน์หวาน' — เป็นกรัปปาแห้ง"
+     "'Moscato grappa is a sweet wine' - it is a dry grappa"
     ],
-    "bar_value": "ขวดคู่ของหวาน"
+    "bar_value": "The dessert companion bottle"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.iwsc.net/results/detail/121829/grappa-di-moscato",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
-   "hay": "sibona grappa moscato"
+   "hay": "sibona grappa moscato",
+   "name": "Sibona Grappa di Moscato",
+   "i18n_source": "th"
   }
  ],
  "cocktails": {
@@ -1486,5 +1504,397 @@
   "styles": 4,
   "cocktails": 6,
   "sources": 6
+ },
+ "th": {
+  "fields": {
+   "b.nonino-merlot.name_th": "โนนิโน เมอร์โลต์ โมโนวิตินโญ",
+   "b.nonino-merlot.country": "อิตาลี",
+   "b.nonino-merlot.region": "ฟริอูลี (Percoto)",
+   "b.nonino-merlot.base_material": "กากองุ่นเมอร์โลต์ (vinaccia)",
+   "b.nonino-merlot.koji": "ไม่ใช้",
+   "b.nonino-merlot.still": "หม้อกลั่นไอน้ำแบบต่อเนื่อง (Nonino ใช้ระบบ alambicco a vapore)",
+   "b.nonino-merlot.style_family": "กรัปปาโมโนวิตินโญ (พันธุ์เดียว)",
+   "b.nonino-merlot.what_makes_it_different": "กลั่นจากกากเมอร์โลต์พันธุ์เดียว และ Nonino เป็นผู้บุกเบิกกรัปปาพันธุ์เดียว (monovitigno) ในปี 1970s",
+   "b.nonino-merlot.production.method": "กลั่นกากองุ่นสดด้วยไอน้ำทันทีหลังคั้นไวน์",
+   "b.nonino-merlot.production.ageing": "ไม่ระบุการบ่ม",
+   "b.nonino-merlot.production.defining_step": "กากพันธุ์เดียวและกลั่นด้วยไอน้ำ",
+   "b.nonino-merlot.tasting.nose": "กลีบกุหลาบ เมล็ดเชอร์รี่ ฟางแห้ง พริกไทยขาว และน้ำมันลินสีด",
+   "b.nonino-merlot.tasting.palate": "ฟางแห้ง อัลมอนด์คั่ว แพร์สุก และพริกไทยที่ถูกทำให้นุ่มด้วยลินสีด มีโน้ตพายเลมอนอ่อน ๆ",
+   "b.nonino-merlot.tasting.finish": "อัลมอนด์หวาน กลีบกุหลาบ พริกไทยขาว และพายเลมอน",
+   "b.nonino-merlot.tasting.overall": "กรัปปาพันธุ์เดียวที่หอมดอกไม้และแห้ง เหมาะดื่มหลังอาหารกับไวน์พันธุ์เดียวกัน",
+   "b.nonino-merlot.bartender_use.role": "กรัปปาพันธุ์เดียวสำหรับดื่มหลังอาหาร",
+   "b.nonino-merlot.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.nonino-merlot.bartender_use.avoid[0]": "ค็อกเทลที่กลิ่นแรง",
+   "b.nonino-merlot.bartender_use.thai_bar_note": "41% และกลิ่นดอกไม้ ใช้เป็น digestif แก้วเล็กอธิบายพันธุ์องุ่นได้",
+   "b.nonino-merlot.serve.mizuwari": "กรัปปา 1 : น้ำ 2",
+   "b.nonino-merlot.serve.oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.nonino-merlot.serve.soda": "กรัปปา 1 : โซดา 2",
+   "b.nonino-merlot.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.nonino-merlot.pairings.established.food[0]": "ชีสแก่",
+   "b.nonino-merlot.pairings.established.food[1]": "ของหวานอัลมอนด์",
+   "b.nonino-merlot.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.nonino-merlot.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.nonino-merlot.sources[0].supports": "41% ไม่บ่ม และ tasting note",
+   "b.nonino-merlot.history.founded_by": "ครอบครัว Nonino",
+   "b.nonino-merlot.history.place": "ฟริอูลี (Percoto)",
+   "b.nonino-merlot.history.why": "Nonino กลั่นกรัปปาตั้งแต่ 1897 และเป็นรายแรกที่ทำกรัปปาพันธุ์เดียวเชิงพาณิชย์",
+   "b.nonino-merlot.tasting_deep.aroma_initial": "กลีบกุหลาบ",
+   "b.nonino-merlot.tasting_deep.aroma_mid": "ฟางแห้งและอัลมอนด์",
+   "b.nonino-merlot.tasting_deep.aroma_late": "พริกไทยขาว",
+   "b.nonino-merlot.tasting_deep.texture_body": "กลาง",
+   "b.nonino-merlot.tasting_deep.sweetness": "ต่ำ",
+   "b.nonino-merlot.tasting_deep.acidity": "ต่ำ",
+   "b.nonino-merlot.tasting_deep.bitterness": "ต่ำ",
+   "b.nonino-merlot.tasting_deep.umami": "ต่ำ",
+   "b.nonino-merlot.tasting_deep.finish_length": "ยาว",
+   "b.nonino-merlot.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.nonino-merlot.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.nonino-merlot.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.nonino-merlot.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.nonino-merlot.category_comparison[0].shared": "กรัปปาไม่บ่ม",
+   "b.nonino-merlot.category_comparison[0].different": "Nonino 41% หอมดอกไม้และนุ่ม Nardini 50% แรงและช็อกโกแลต",
+   "b.nonino-merlot.category_comparison[0].substitute": "แทนกันไม่ได้คนละสไตล์",
+   "b.nonino-merlot.must_know_recipes[0].ratio": "เอสเปรสโซ 30 มล. กรัปปา 15 มล.",
+   "b.nonino-merlot.must_know_recipes[0].glass": "ถ้วยเอสเปรสโซ",
+   "b.nonino-merlot.must_know_recipes[0].why": "วิธีดื่มอิตาลี",
+   "b.nonino-merlot.must_know_recipes[0].beginner_mistake": "ใส่กรัปปามากเกิน",
+   "b.nonino-merlot.cocktails[0].glass": "ถ้วยเอสเปรสโซ",
+   "b.nonino-merlot.cocktails[0].adjustment": "15 มล.",
+   "b.nonino-merlot.food_pairing.works_with[0]": "ชีสแก่",
+   "b.nonino-merlot.food_pairing.works_with[1]": "ของหวานอัลมอนด์",
+   "b.nonino-merlot.food_pairing.basis": "แนวปฏิบัติ",
+   "b.nonino-merlot.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.nonino-merlot.guest_script.thai": "โนนิโน เมอร์โลต์ โมโนวิตินโญ ครับ 41% กรัปปาจากกากเมอร์โลต์พันธุ์เดียว กลิ่นกุหลาบและอัลมอนด์ ดื่มหลังอาหารครับ",
+   "b.nonino-merlot.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.nonino-merlot.selection_guide.label_checks[1]": "คำ Monovitigno",
+   "b.nonino-merlot.selection_guide.label_checks[2]": "ชื่อ Nonino",
+   "b.nonino-merlot.selection_guide.good_vs_mediocre[0]": "ดี: ดอกไม้และอัลมอนด์",
+   "b.nonino-merlot.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.nonino-merlot.selection_guide.misconceptions[0]": "'กรัปปาคือของเหลือ' — เป็นสินค้าพรีเมียม",
+   "b.nonino-merlot.selection_guide.bar_value": "ขวดกรัปปาที่เล่าเรื่องพันธุ์องุ่นได้",
+   "b.nonino-merlot.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.nonino-merlot.hay": "nonino merlot grappa monovitigno 41% โนนิโน",
+   "b.nardini-bianca.name_th": "นาร์ดินี เบียงกา 50",
+   "b.nardini-bianca.country": "อิตาลี",
+   "b.nardini-bianca.region": "บาซาโน del กรัปปา เวเนโต",
+   "b.nardini-bianca.base_material": "กากองุ่นผสม (vinaccia)",
+   "b.nardini-bianca.koji": "ไม่ใช้",
+   "b.nardini-bianca.still": "หม้อกลั่นไอน้ำ",
+   "b.nardini-bianca.style_family": "กรัปปาขาว (bianca)",
+   "b.nardini-bianca.what_makes_it_different": "ดีกรี 50% สูงกว่ากรัปปาส่วนใหญ่ และเป็นกรัปปาสไตล์ดั้งเดิมที่แรงและช็อกโกแลต ต่างจากกรัปปาสมัยใหม่ที่เบา",
+   "b.nardini-bianca.production.method": "กลั่นกากองุ่นด้วยไอน้ำ ไม่บ่ม",
+   "b.nardini-bianca.production.ageing": "ไม่ระบุการบ่ม",
+   "b.nardini-bianca.production.defining_step": "ดีกรี 50% และสไตล์ดั้งเดิม",
+   "b.nardini-bianca.tasting.nose": "ทรัฟเฟิลช็อกโกแลต พริกไทยขาว บานอฟฟีพาย และหนังชามัวส์",
+   "b.nardini-bianca.tasting.palate": "พริกไทยขาวแรง ช็อกโกแลตผง และเชอร์รี่อ่อน",
+   "b.nardini-bianca.tasting.finish": "ไวต์ช็อกโกแลต ทรัฟเฟิล และพริกไทยค้าง",
+   "b.nardini-bianca.tasting.overall": "กรัปปาแรงสไตล์ดั้งเดิม ดื่ม neat ดีที่สุด",
+   "b.nardini-bianca.bartender_use.role": "กรัปปาแรงสำหรับดื่ม neat และคอฟฟี่คอร์เรตโต",
+   "b.nardini-bianca.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.nardini-bianca.bartender_use.avoid[0]": "ค็อกเทลเบา",
+   "b.nardini-bianca.bartender_use.thai_bar_note": "50% ต้องเตือนลูกค้า และเสิร์ฟในแก้วเล็กเท่านั้น",
+   "b.nardini-bianca.serve.mizuwari": "กรัปปา 1 : น้ำ 2",
+   "b.nardini-bianca.serve.oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.nardini-bianca.serve.soda": "กรัปปา 1 : โซดา 2",
+   "b.nardini-bianca.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.nardini-bianca.pairings.established.food[0]": "ชีสแก่",
+   "b.nardini-bianca.pairings.established.food[1]": "ช็อกโกแลตดำ",
+   "b.nardini-bianca.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.nardini-bianca.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.nardini-bianca.sources[0].supports": "50% ไม่บ่ม และ tasting note",
+   "b.nardini-bianca.history.place": "บาซาโน del กรัปปา เวเนโต",
+   "b.nardini-bianca.history.why": "Nardini เป็นโรงกลั่นกรัปปาที่เก่าแก่ที่สุดที่ยังดำเนินงาน และกำหนดสไตล์กรัปปาเวเนโต",
+   "b.nardini-bianca.tasting_deep.aroma_initial": "ทรัฟเฟิลช็อกโกแลต",
+   "b.nardini-bianca.tasting_deep.aroma_mid": "พริกไทยขาว",
+   "b.nardini-bianca.tasting_deep.aroma_late": "หนังและบานอฟฟี",
+   "b.nardini-bianca.tasting_deep.texture_body": "หนัก",
+   "b.nardini-bianca.tasting_deep.sweetness": "ต่ำ",
+   "b.nardini-bianca.tasting_deep.acidity": "ต่ำ",
+   "b.nardini-bianca.tasting_deep.bitterness": "ต่ำ",
+   "b.nardini-bianca.tasting_deep.umami": "ต่ำ",
+   "b.nardini-bianca.tasting_deep.finish_length": "ยาว",
+   "b.nardini-bianca.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.nardini-bianca.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.nardini-bianca.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.nardini-bianca.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.nardini-bianca.category_comparison[0].shared": "กรัปปาไม่บ่ม",
+   "b.nardini-bianca.category_comparison[0].different": "Nardini 50% แรงและช็อกโกแลต Nonino 41% ดอกไม้และนุ่ม",
+   "b.nardini-bianca.category_comparison[0].substitute": "แทนกันไม่ได้",
+   "b.nardini-bianca.must_know_recipes[0].ratio": "เอสเปรสโซ 30 มล. กรัปปา 10 มล.",
+   "b.nardini-bianca.must_know_recipes[0].glass": "ถ้วยเอสเปรสโซ",
+   "b.nardini-bianca.must_know_recipes[0].why": "ความแรงตัดกับกาแฟ",
+   "b.nardini-bianca.must_know_recipes[0].beginner_mistake": "ใส่ 30 มล. แล้วกลบกาแฟ",
+   "b.nardini-bianca.cocktails[0].glass": "ถ้วยเอสเปรสโซ",
+   "b.nardini-bianca.cocktails[0].adjustment": "10 มล. เพราะ 50%",
+   "b.nardini-bianca.food_pairing.works_with[0]": "ชีสแก่",
+   "b.nardini-bianca.food_pairing.works_with[1]": "ช็อกโกแลตดำ",
+   "b.nardini-bianca.food_pairing.basis": "แนวปฏิบัติ",
+   "b.nardini-bianca.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.nardini-bianca.guest_script.thai": "นาร์ดินี เบียงกา ครับ 50% กรัปปาไม่บ่มสไตล์ดั้งเดิม กลิ่นช็อกโกแลตและพริกไทย ดื่ม neat แก้วเล็กครับ",
+   "b.nardini-bianca.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.nardini-bianca.selection_guide.label_checks[1]": "คำ Bianca",
+   "b.nardini-bianca.selection_guide.good_vs_mediocre[0]": "ดี: ช็อกโกแลตและพริกไทย",
+   "b.nardini-bianca.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.nardini-bianca.selection_guide.misconceptions[0]": "'กรัปปาเบาเสมอ' — ตัวนี้ 50%",
+   "b.nardini-bianca.selection_guide.bar_value": "ขวดกรัปปาสำหรับสายแรง",
+   "b.nardini-bianca.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.nardini-bianca.hay": "nardini bianca grappa 50% นาร์ดินี",
+   "b.nonino-ue.name_th": "โนนิโน อูเอ ครู มอสกาโต",
+   "b.nonino-ue.country": "อิตาลี",
+   "b.nonino-ue.region": "ฟริอูลี",
+   "b.nonino-ue.base_material": "กากองุ่นมอสกาโต (vinaccia)",
+   "b.nonino-ue.koji": "ไม่ใช้",
+   "b.nonino-ue.still": "หม้อกลั่นไอน้ำ",
+   "b.nonino-ue.style_family": "กรัปปาพันธุ์เดียว (หอม)",
+   "b.nonino-ue.what_makes_it_different": "กรัปปาจากกากมอสกาโตที่หอมดอกไม้และผลไม้ชัด ต่างจากกรัปปาพันธุ์กลางที่แห้งกว่า",
+   "b.nonino-ue.production.method": "กลั่นกากมอสกาโตด้วยไอน้ำทันที",
+   "b.nonino-ue.production.ageing": "ไม่ระบุการบ่ม",
+   "b.nonino-ue.production.defining_step": "กากมอสกาโตและกลิ่นหอม",
+   "b.nonino-ue.tasting.nose": "ดอกไม้และผลไม้หอม",
+   "b.nonino-ue.tasting.palate": "หอมผลไม้ อร่อยและกลม",
+   "b.nonino-ue.tasting.finish": "สะอาด กลาง",
+   "b.nonino-ue.tasting.overall": "กรัปปาที่หอมที่สุดในกลุ่ม ดื่มง่าย",
+   "b.nonino-ue.bartender_use.role": "กรัปปาหอมสำหรับดื่มหลังอาหาร",
+   "b.nonino-ue.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.nonino-ue.bartender_use.avoid[0]": "ค็อกเทล",
+   "b.nonino-ue.bartender_use.thai_bar_note": "หอมจนลูกค้าที่ไม่ชอบกรัปปาดื่มได้",
+   "b.nonino-ue.serve.mizuwari": "กรัปปา 1 : น้ำ 2",
+   "b.nonino-ue.serve.oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.nonino-ue.serve.soda": "กรัปปา 1 : โซดา 2",
+   "b.nonino-ue.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.nonino-ue.pairings.established.food[0]": "ของหวานผลไม้",
+   "b.nonino-ue.pairings.established.food[1]": "ชีสอ่อน",
+   "b.nonino-ue.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.nonino-ue.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.nonino-ue.sources[0].publisher": "Bottle of Italy (ผู้จำหน่าย)",
+   "b.nonino-ue.sources[0].supports": "41% และคำอธิบาย floral fruity aromatic",
+   "b.nonino-ue.history.founded_by": "ครอบครัว Nonino",
+   "b.nonino-ue.history.place": "ฟริอูลี",
+   "b.nonino-ue.history.why": "Nonino ทำกรัปปาพันธุ์เดียวหลายพันธุ์ รวมถึงมอสกาโตที่หอมที่สุด",
+   "b.nonino-ue.tasting_deep.aroma_initial": "ดอกไม้",
+   "b.nonino-ue.tasting_deep.aroma_mid": "ผลไม้",
+   "b.nonino-ue.tasting_deep.aroma_late": "สะอาด",
+   "b.nonino-ue.tasting_deep.texture_body": "กลาง",
+   "b.nonino-ue.tasting_deep.sweetness": "ต่ำ-กลาง",
+   "b.nonino-ue.tasting_deep.acidity": "ต่ำ",
+   "b.nonino-ue.tasting_deep.bitterness": "ต่ำ",
+   "b.nonino-ue.tasting_deep.umami": "ต่ำ",
+   "b.nonino-ue.tasting_deep.finish_length": "กลาง",
+   "b.nonino-ue.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.nonino-ue.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.nonino-ue.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.nonino-ue.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.nonino-ue.category_comparison[0].shared": "กรัปปาพันธุ์เดียวค่ายเดียวกัน",
+   "b.nonino-ue.category_comparison[0].different": "Ùe หอมดอกไม้และผลไม้มาก Merlot แห้งและอัลมอนด์",
+   "b.nonino-ue.category_comparison[0].substitute": "แทนกันได้",
+   "b.nonino-ue.must_know_recipes[0].ratio": "กรัปปา 30 มล.",
+   "b.nonino-ue.must_know_recipes[0].glass": "แก้ว tulip เล็ก",
+   "b.nonino-ue.must_know_recipes[0].why": "หอมอยู่แล้ว",
+   "b.nonino-ue.must_know_recipes[0].beginner_mistake": "แช่เย็นจัดจนกลิ่นหาย",
+   "b.nonino-ue.cocktails[0].ratio": "30 มล.",
+   "b.nonino-ue.cocktails[0].adjustment": "อุณหภูมิห้อง",
+   "b.nonino-ue.food_pairing.works_with[0]": "ของหวานผลไม้",
+   "b.nonino-ue.food_pairing.works_with[1]": "ชีสอ่อน",
+   "b.nonino-ue.food_pairing.basis": "แนวปฏิบัติ",
+   "b.nonino-ue.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.nonino-ue.guest_script.thai": "โนนิโน อูเอ ครับ 41% กรัปปาจากกากมอสกาโต กลิ่นดอกไม้และผลไม้หอมมาก ดื่มหลังอาหารครับ",
+   "b.nonino-ue.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.nonino-ue.selection_guide.label_checks[1]": "คำ Cru Moscato",
+   "b.nonino-ue.selection_guide.good_vs_mediocre[0]": "ดี: หอมดอกไม้",
+   "b.nonino-ue.selection_guide.good_vs_mediocre[1]": "ธรรมดา: หวานนำ",
+   "b.nonino-ue.selection_guide.misconceptions[0]": "'กรัปปาต้องแรง' — ตัวนี้ 41% และหอม",
+   "b.nonino-ue.selection_guide.bar_value": "ขวดที่เปลี่ยนใจคนไม่ชอบกรัปปา",
+   "b.nonino-ue.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.sarpa-di-poli.name_th": "ซาร์ปา ดิ โปลี",
+   "b.sarpa-di-poli.country": "อิตาลี",
+   "b.sarpa-di-poli.region": "เวเนโต (Schiavon)",
+   "b.sarpa-di-poli.base_material": "กากองุ่นคาแบร์เนต์และเมอร์โลต์",
+   "b.sarpa-di-poli.koji": "ไม่ใช้",
+   "b.sarpa-di-poli.still": "หม้อกลั่นไอน้ำ (alambicco)",
+   "b.sarpa-di-poli.style_family": "กรัปปาผสมพันธุ์",
+   "b.sarpa-di-poli.what_makes_it_different": "ชื่อ Sarpa เป็นภาษาเวเนโตแปลว่ากากองุ่น กลั่นจากกากสองพันธุ์และมีปลายหวานเหมือนลูกอมองุ่น",
+   "b.sarpa-di-poli.production.method": "กลั่นกากสองพันธุ์ด้วยไอน้ำ",
+   "b.sarpa-di-poli.production.ageing": "ไม่ระบุการบ่ม",
+   "b.sarpa-di-poli.production.defining_step": "กากคาแบร์เนต์และเมอร์โลต์",
+   "b.sarpa-di-poli.tasting.nose": "ผลไม้แดงและสมุนไพร",
+   "b.sarpa-di-poli.tasting.palate": "กลม ผลไม้แดง",
+   "b.sarpa-di-poli.tasting.finish": "หวานเหมือนลูกอมองุ่น",
+   "b.sarpa-di-poli.tasting.overall": "กรัปปาที่กลมและปลายหวาน ดื่มง่าย",
+   "b.sarpa-di-poli.bartender_use.role": "กรัปปาสำหรับดื่ม neat และค็อกเทลอิตาลี",
+   "b.sarpa-di-poli.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.sarpa-di-poli.bartender_use.avoid[0]": "ค็อกเทลกลิ่นแรง",
+   "b.sarpa-di-poli.bartender_use.thai_bar_note": "40% กลิ่นผลไม้แดง ใช้ใน Grappa Sour ได้",
+   "b.sarpa-di-poli.serve.mizuwari": "กรัปปา 1 : น้ำ 2",
+   "b.sarpa-di-poli.serve.oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.sarpa-di-poli.serve.soda": "กรัปปา 1 : โซดา 2",
+   "b.sarpa-di-poli.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.sarpa-di-poli.pairings.established.food[0]": "ซาลามี",
+   "b.sarpa-di-poli.pairings.established.food[1]": "ชีส",
+   "b.sarpa-di-poli.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.sarpa-di-poli.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.sarpa-di-poli.sources[0].supports": "40% กากคาแบร์เนต์และเมอร์โลต์ และ tasting note",
+   "b.sarpa-di-poli.history.year": "ไม่ระบุ",
+   "b.sarpa-di-poli.history.place": "เวเนโต (Schiavon)",
+   "b.sarpa-di-poli.history.why": "Poli กลั่นกรัปปาในเวเนโตมาหลายรุ่น และใช้ชื่อท้องถิ่น Sarpa",
+   "b.sarpa-di-poli.tasting_deep.aroma_initial": "ผลไม้แดง",
+   "b.sarpa-di-poli.tasting_deep.aroma_mid": "สมุนไพร",
+   "b.sarpa-di-poli.tasting_deep.aroma_late": "ลูกอมองุ่น",
+   "b.sarpa-di-poli.tasting_deep.texture_body": "กลาง",
+   "b.sarpa-di-poli.tasting_deep.sweetness": "กลาง",
+   "b.sarpa-di-poli.tasting_deep.acidity": "ต่ำ",
+   "b.sarpa-di-poli.tasting_deep.bitterness": "ต่ำ",
+   "b.sarpa-di-poli.tasting_deep.umami": "ต่ำ",
+   "b.sarpa-di-poli.tasting_deep.finish_length": "กลาง",
+   "b.sarpa-di-poli.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.sarpa-di-poli.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.sarpa-di-poli.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.sarpa-di-poli.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.sarpa-di-poli.category_comparison[0].shared": "กรัปปาจากกากแดง",
+   "b.sarpa-di-poli.category_comparison[0].different": "Sarpa ปลายหวานและผลไม้แดง Nonino ดอกไม้และแห้ง",
+   "b.sarpa-di-poli.category_comparison[0].substitute": "แทนกันได้",
+   "b.sarpa-di-poli.must_know_recipes[0].ratio": "กรัปปา 45 มล. เลมอน 20 มล. น้ำเชื่อม 10 มล.",
+   "b.sarpa-di-poli.must_know_recipes[0].why": "ปลายหวานรับเลมอน",
+   "b.sarpa-di-poli.must_know_recipes[0].beginner_mistake": "ใส่น้ำเชื่อมมาก",
+   "b.sarpa-di-poli.cocktails[0].adjustment": "น้ำเชื่อม 10 มล.",
+   "b.sarpa-di-poli.food_pairing.works_with[0]": "ซาลามี",
+   "b.sarpa-di-poli.food_pairing.works_with[1]": "ชีส",
+   "b.sarpa-di-poli.food_pairing.basis": "แนวปฏิบัติ",
+   "b.sarpa-di-poli.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.sarpa-di-poli.guest_script.thai": "ซาร์ปา ดิ โปลี ครับ 40% กรัปปาจากกากคาแบร์เนต์และเมอร์โลต์ ปลายหวานเหมือนลูกอมองุ่นครับ",
+   "b.sarpa-di-poli.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.sarpa-di-poli.selection_guide.label_checks[1]": "คำ Sarpa",
+   "b.sarpa-di-poli.selection_guide.good_vs_mediocre[0]": "ดี: ผลไม้แดงและหวานปลาย",
+   "b.sarpa-di-poli.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.sarpa-di-poli.selection_guide.misconceptions[0]": "'กรัปปาไม่หวาน' — ตัวนี้ปลายหวาน",
+   "b.sarpa-di-poli.selection_guide.bar_value": "ขวดกรัปปาที่ดื่มง่าย",
+   "b.sarpa-di-poli.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.sarpa-di-poli.hay": "sarpa di poli grappa 40% โปลี",
+   "b.marolo-barolo.name_th": "มาโรโล กรัปปา ดิ บาโรโล",
+   "b.marolo-barolo.abv": "—",
+   "b.marolo-barolo.abv_note": "หน้าผู้ผลิตและรีวิวไม่ระบุดีกรี ต้องอ่านฉลากขวด",
+   "b.marolo-barolo.country": "อิตาลี",
+   "b.marolo-barolo.region": "ปีเอมอนเต (Distilleria Santa Teresa)",
+   "b.marolo-barolo.base_material": "กากองุ่นเนบเบียวโลจากบาโรโล",
+   "b.marolo-barolo.koji": "ไม่ใช้",
+   "b.marolo-barolo.still": "หม้อกลั่นไอน้ำ",
+   "b.marolo-barolo.style_family": "กรัปปาพันธุ์เดียว (เนบเบียวโล)",
+   "b.marolo-barolo.what_makes_it_different": "กลั่นจากกากเนบเบียวโลของบาโรโล ซึ่งเป็นกากที่มีชื่อที่สุดของอิตาลี",
+   "b.marolo-barolo.production.method": "กลั่นกากเนบเบียวโลด้วยไอน้ำ",
+   "b.marolo-barolo.production.ageing": "ไม่ระบุการบ่ม",
+   "b.marolo-barolo.production.defining_step": "กากบาโรโล",
+   "b.marolo-barolo.tasting.nose": "ไม่มีการเผยแพร่ tasting note เต็มในแหล่งที่ตรวจ",
+   "b.marolo-barolo.tasting.palate": "ไม่มีการเผยแพร่ tasting note เต็ม",
+   "b.marolo-barolo.tasting.finish": "ไม่มีการเผยแพร่ tasting note เต็ม",
+   "b.marolo-barolo.tasting.overall": "บันทึกได้เฉพาะวัตถุดิบและที่มา; ไม่มี tasting note ที่อ้างอิงได้",
+   "b.marolo-barolo.bartender_use.role": "กรัปปาบาโรโลสำหรับดื่มหลังอาหาร",
+   "b.marolo-barolo.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.marolo-barolo.bartender_use.avoid[0]": "ค็อกเทล",
+   "b.marolo-barolo.bartender_use.thai_bar_note": "ถ้าจะขายต้องชิมเองก่อน เพราะไม่มี note ที่อ้างอิง",
+   "b.marolo-barolo.serve.mizuwari": "กรัปปา 1 : น้ำ 2",
+   "b.marolo-barolo.serve.oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.marolo-barolo.serve.soda": "กรัปปา 1 : โซดา 2",
+   "b.marolo-barolo.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.marolo-barolo.pairings.established.food[0]": "ชีสแก่",
+   "b.marolo-barolo.pairings.established.food[1]": "เนื้อแดง",
+   "b.marolo-barolo.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.marolo-barolo.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.marolo-barolo.sources[0].supports": "ที่มา โรงกลั่นปี 1977 และวัตถุดิบ",
+   "b.marolo-barolo.history.place": "ปีเอมอนเต (Distilleria Santa Teresa)",
+   "b.marolo-barolo.history.why": "Marolo ตั้งโรงกลั่นปี 1977 ในยุคที่กรัปปาถูกมองเป็นของถูก และยกสถานะด้วยกากพันธุ์ชั้นดี",
+   "b.marolo-barolo.tasting_deep.aroma_initial": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.aroma_mid": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.aroma_late": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.texture_body": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.sweetness": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.acidity": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.bitterness": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.umami": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.finish_length": "ไม่เปิดเผย",
+   "b.marolo-barolo.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.marolo-barolo.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.marolo-barolo.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.marolo-barolo.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.marolo-barolo.must_know_recipes[0].ratio": "30 มล.",
+   "b.marolo-barolo.must_know_recipes[0].why": "ดื่มหลังอาหาร",
+   "b.marolo-barolo.must_know_recipes[0].beginner_mistake": "แช่เย็นจัด",
+   "b.marolo-barolo.cocktails[0].ratio": "30 มล.",
+   "b.marolo-barolo.cocktails[0].adjustment": "อุณหภูมิห้อง",
+   "b.marolo-barolo.food_pairing.works_with[0]": "ชีสแก่",
+   "b.marolo-barolo.food_pairing.works_with[1]": "เนื้อแดง",
+   "b.marolo-barolo.food_pairing.basis": "แนวปฏิบัติ",
+   "b.marolo-barolo.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.marolo-barolo.guest_script.thai": "มาโรโล กรัปปา ดิ บาโรโล ครับ กลั่นจากกากเนบเบียวโลของบาโรโล ดื่มหลังอาหารครับ",
+   "b.marolo-barolo.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.marolo-barolo.selection_guide.label_checks[0]": "ระบุ Barolo",
+   "b.marolo-barolo.selection_guide.label_checks[1]": "ชื่อ Marolo",
+   "b.marolo-barolo.selection_guide.good_vs_mediocre[0]": "ต้องชิมเองก่อนขาย",
+   "b.marolo-barolo.selection_guide.misconceptions[0]": "'กรัปปาบาโรโลทุกตัวเหมือนกัน' — ต่างที่กากและโรงกลั่น",
+   "b.marolo-barolo.selection_guide.bar_value": "ขวดเล่าเรื่องบาโรโลได้",
+   "b.marolo-barolo.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.sibona-moscato.name_th": "ซิโบนา กรัปปา ดิ มอสกาโต",
+   "b.sibona-moscato.abv": "—",
+   "b.sibona-moscato.abv_note": "หน้า IWSC ไม่ระบุดีกรี",
+   "b.sibona-moscato.country": "อิตาลี",
+   "b.sibona-moscato.region": "ปีเอมอนเต",
+   "b.sibona-moscato.base_material": "กากองุ่นมอสกาโต",
+   "b.sibona-moscato.koji": "ไม่ใช้",
+   "b.sibona-moscato.still": "หม้อกลั่นไอน้ำ",
+   "b.sibona-moscato.style_family": "กรัปปาพันธุ์เดียว (หอม)",
+   "b.sibona-moscato.what_makes_it_different": "กรัปปามอสกาโตที่หอมแบบไวน์โซแตร์นและปลายสดชื่นคล้ายเชอร์เบต",
+   "b.sibona-moscato.production.method": "กลั่นกากมอสกาโตด้วยไอน้ำ",
+   "b.sibona-moscato.production.ageing": "ไม่ระบุการบ่ม",
+   "b.sibona-moscato.production.defining_step": "กากมอสกาโต",
+   "b.sibona-moscato.tasting.nose": "หอมแบบโซแตร์น องุ่นสุก ลูกแพร์หยด และลูกอม",
+   "b.sibona-moscato.tasting.palate": "แพร์กระป๋องในน้ำเชื่อม มีกรดพอรับความหวาน",
+   "b.sibona-moscato.tasting.finish": "ยาว สดชื่นแบบเชอร์เบต",
+   "b.sibona-moscato.tasting.overall": "กรัปปาหอมที่สดชื่นและปลายยาว",
+   "b.sibona-moscato.bartender_use.role": "กรัปปาหอมสำหรับดื่มหลังอาหาร",
+   "b.sibona-moscato.bartender_use.mixing_or_sipping": "ดื่มกับน้ำ/โซดาเป็นหลัก",
+   "b.sibona-moscato.bartender_use.avoid[0]": "ค็อกเทล",
+   "b.sibona-moscato.bartender_use.thai_bar_note": "หอมและสดชื่น เหมาะกับของหวานผลไม้",
+   "b.sibona-moscato.serve.mizuwari": "กรัปปา 1 : น้ำ 2",
+   "b.sibona-moscato.serve.oyuwari": "กรัปปา 1 : น้ำร้อน 2 อุณหภูมิ 50-60°C",
+   "b.sibona-moscato.serve.soda": "กรัปปา 1 : โซดา 2",
+   "b.sibona-moscato.serve.vessel": "แก้วชง (choko) หรือ highball",
+   "b.sibona-moscato.pairings.established.food[0]": "ของหวานผลไม้",
+   "b.sibona-moscato.pairings.established.food[1]": "ชีสอ่อน",
+   "b.sibona-moscato.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์",
+   "b.sibona-moscato.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.sibona-moscato.sources[0].supports": "tasting note และหมวดมอสกาโต",
+   "b.sibona-moscato.history.year": "ไม่ระบุ",
+   "b.sibona-moscato.history.place": "ปีเอมอนเต",
+   "b.sibona-moscato.history.why": "Sibona กลั่นกรัปปาในปีเอมอนเตและเน้นพันธุ์หอม",
+   "b.sibona-moscato.tasting_deep.aroma_initial": "องุ่นสุก",
+   "b.sibona-moscato.tasting_deep.aroma_mid": "แพร์กระป๋อง",
+   "b.sibona-moscato.tasting_deep.aroma_late": "เชอร์เบต",
+   "b.sibona-moscato.tasting_deep.texture_body": "กลาง",
+   "b.sibona-moscato.tasting_deep.sweetness": "กลาง",
+   "b.sibona-moscato.tasting_deep.acidity": "กลาง",
+   "b.sibona-moscato.tasting_deep.bitterness": "ต่ำ",
+   "b.sibona-moscato.tasting_deep.umami": "ต่ำ",
+   "b.sibona-moscato.tasting_deep.finish_length": "ยาว",
+   "b.sibona-moscato.tasting_deep.how_to_taste.glass": "choko หรือ wine glass",
+   "b.sibona-moscato.tasting_deep.how_to_taste.temperature": "20-25°C หรือ 5-10°C ตามสไตล์",
+   "b.sibona-moscato.tasting_deep.how_to_taste.water": "เติมน้ำเปล่าเล็กน้อยเพื่อเปิดกลิ่น",
+   "b.sibona-moscato.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.sibona-moscato.must_know_recipes[0].ratio": "30 มล.",
+   "b.sibona-moscato.must_know_recipes[0].why": "หอมอยู่แล้ว",
+   "b.sibona-moscato.must_know_recipes[0].beginner_mistake": "แช่เย็นจัด",
+   "b.sibona-moscato.cocktails[0].ratio": "30 มล.",
+   "b.sibona-moscato.cocktails[0].adjustment": "อุณหภูมิห้อง",
+   "b.sibona-moscato.food_pairing.works_with[0]": "ของหวานผลไม้",
+   "b.sibona-moscato.food_pairing.works_with[1]": "ชีสอ่อน",
+   "b.sibona-moscato.food_pairing.basis": "แนวปฏิบัติ",
+   "b.sibona-moscato.intensity_scores.basis": "อนุมานจาก tasting note และดีกรี",
+   "b.sibona-moscato.guest_script.thai": "ซิโบนา กรัปปา ดิ มอสกาโต ครับ กรัปปาจากกากมอสกาโต กลิ่นองุ่นและแพร์ ปลายสดชื่นครับ",
+   "b.sibona-moscato.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.sibona-moscato.selection_guide.label_checks[0]": "คำ Moscato",
+   "b.sibona-moscato.selection_guide.label_checks[1]": "ชื่อ Sibona",
+   "b.sibona-moscato.selection_guide.good_vs_mediocre[0]": "ดี: หอมองุ่นและสดชื่น",
+   "b.sibona-moscato.selection_guide.good_vs_mediocre[1]": "ธรรมดา: หวานนำ",
+   "b.sibona-moscato.selection_guide.misconceptions[0]": "'กรัปปามอสกาโตคือไวน์หวาน' — เป็นกรัปปาแห้ง",
+   "b.sibona-moscato.selection_guide.bar_value": "ขวดคู่ของหวาน",
+   "b.sibona-moscato.images.note": "ไม่มี URL ภาพที่ยืนยันได้"
+  }
  }
 }
