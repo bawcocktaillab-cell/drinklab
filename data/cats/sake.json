@@ -166,74 +166,74 @@
    "id": "dassai-45",
    "name_th": "ดัสไซ 45",
    "name_en": "Dassai 45 Junmai Daiginjo",
-   "abv": "ไม่ระบุบนหน้าผู้ผลิต",
-   "abv_note": "หน้าผู้ผลิตไม่ระบุดีกรี; ตัวเลขบนฉลากต้องอ่านจากขวดจริง",
-   "country": "ญี่ปุ่น",
-   "region": "ยามากุจิ",
+   "abv": "—",
+   "abv_note": "The producer page does not state the strength; the number on the label has to be read off the bottle",
+   "country": "Japan",
+   "region": "Yamaguchi",
    "brewery": "Asahi Shuzo",
-   "base_material": "ยามาดะนิชิกิ ขัดเหลือ 45%",
+   "base_material": "Yamadanishiki milled to 45%",
    "polishing_ratio": "45%",
-   "style_family": "จุนไม ไดกินโจ",
+   "style_family": "Junmai Daiginjo",
    "style_key": "daiginjo",
-   "what_makes_it_different": "เปลี่ยนจาก Dassai 50 เป็น 45 เมื่อ 1 เมษายน 2019 กลิ่นผลไม้และความหวานละเอียดขึ้นโดยไม่เพิ่มราคา",
+   "what_makes_it_different": "Moved from Dassai 50 to 45 on 1 April 2019: finer fruit and sweetness with no price rise",
    "production": {
-    "method": "ขัดข้าว 45% หมักแบบขนาน (multiple parallel fermentation) ในถังเล็ก อุณหภูมิต่ำ",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ข้าวยามาดะนิชิกิ 45% และเปลี่ยนรุ่นปี 2019"
+    "method": "Rice milled to 45%, multiple parallel fermentation in small tanks at low temperature",
+    "ageing": "no ageing stated",
+    "defining_step": "Yamadanishiki at 45% and the 2019 change"
    },
    "specs": {
     "seimaibuai": "45%",
-    "smv": null,
-    "acidity": null,
-    "rice": "ยามาดะนิชิกิ ขัดเหลือ 45%",
-    "yeast": "ไม่เปิดเผย",
-    "water": "ไม่เปิดเผย"
+    "smv": "",
+    "acidity": "",
+    "rice": "Yamadanishiki milled to 45%",
+    "yeast": "not disclosed",
+    "water": "not disclosed"
    },
    "tasting": {
-    "nose": "ผลไม้สุก กลิ่นดอกไม้ขาว และความหวานละเอียด",
-    "palate": "นุ่ม หวานอ่อน มีกรดเล็กน้อยและอุมามิกลาง",
-    "finish": "สะอาด กลิ่นผลไม้ค้าง",
-    "overall": "ไดกินโจที่ดื่มง่ายและบาลานซ์ กลิ่นผลไม้ชัด"
+    "nose": "Ripe fruit, white flowers and a fine sweetness",
+    "palate": "Soft and gently sweet, a little acidity and medium umami",
+    "finish": "Clean, with fruit lingering",
+    "overall": "A daiginjo that is easy to drink and balanced, with clear fruit"
    },
    "bartender_use": {
-    "role": "ไดกินโจสำหรับดื่มเดี่ยวและค็อกเทลที่ต้องการกลิ่นผลไม้",
+    "role": "Daiginjo for sipping and for cocktails that need fruit",
     "classic_drinks": [
      "Saketini",
      "Sake Highball"
     ],
-    "mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+    "mixing_or_sipping": "Good neat or mixed",
     "avoid": [
-     "อาหารรสจัดที่กลบกลิ่น"
+     "Heavy food that covers the aroma"
     ],
-    "thai_bar_note": "ขวดที่ลูกค้ารู้จักชื่อมากที่สุด ใช้เปิดบทสนทนาเรื่องการขัดข้าว"
+    "thai_bar_note": "The bottle guests know by name; use it to open the conversation about rice polishing"
    },
    "serve": {
     "temperature": "8-12°C",
-    "vessel": "Ochoko หรือ wine glass เล็ก",
-    "storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์"
+    "vessel": "Ochoko or a small wine glass",
+    "storage": "Keep chilled; drink within 1-2 weeks of opening"
    },
    "pairings": {
     "established": {
      "food": [
-      "ซาซิมิ",
-      "อาหารทะเล"
+      "Sashimi",
+      "Seafood"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://dassai.com/en/product/main/45.html",
-     "publisher": "Dassai (ผู้ผลิต)",
-     "supports": "ข้าวยามาดะนิชิกิขัด 45% และการเปลี่ยนรุ่นปี 2019"
+     "publisher": "Dassai (the producer)",
+     "supports": "Yamadanishiki milled to 45% and the 2019 change"
     }
    ],
    "confidence": {
@@ -248,30 +248,30 @@
    },
    "history": {
     "founded_by": "Asahi Shuzo",
-    "year": "ไม่ระบุปีตั้งบนหน้า",
-    "place": "ยามากุจิ",
-    "why": "Dassai เน้นไดกินโจราคาเข้าถึงได้ และเปลี่ยน 50 เป็น 45 เพื่อให้กลิ่นผลไม้ชัดขึ้น",
+    "year": "not stated",
+    "place": "Yamaguchi",
+    "why": "Dassai concentrates on daiginjo at a reachable price, and moved 50 to 45 to bring the fruit forward",
     "sources": [
      "https://dassai.com/en/product/main/45.html"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ผลไม้สุก",
-    "aroma_mid": "ดอกไม้ขาว",
-    "aroma_late": "ความหวานละเอียด",
-    "texture_body": "กลาง-เบา",
-    "sweetness": "กลาง",
-    "acidity": "กลาง",
-    "bitterness": "ต่ำ",
-    "umami": "กลาง",
-    "finish_length": "กลาง",
+    "aroma_initial": "ripe fruit",
+    "aroma_mid": "white flowers",
+    "aroma_late": "fine sweetness",
+    "texture_body": "medium to light",
+    "sweetness": "medium",
+    "acidity": "medium",
+    "bitterness": "low",
+    "umami": "medium",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "ochoko หรือ wine glass เล็ก",
+     "glass": "ochoko or a small wine glass",
      "temperature": "8-12°C",
-     "water": "ไม่ต้องเติมน้ำ"
+     "water": "no water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://dassai.com/en/product/main/45.html"
     ],
@@ -280,20 +280,20 @@
    "category_comparison": [
     {
      "vs": "kubota-manju",
-     "shared": "ไดกินโจ",
-     "different": "Dassai 45% กลิ่นผลไม้หวานกว่า Kubota 35% ที่แห้งและคมกว่า",
-     "substitute": "แทนกันได้ตามสไตล์ที่ต้องการ",
+     "shared": "Daiginjo",
+     "different": "Dassai at 45% is sweeter and fruitier than Kubota at 35%, which is drier and sharper",
+     "substitute": "Interchangeable depending on the style you want",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Saketini",
-     "ratio": "สาเก 60 มล. จิน 20 มล.",
+     "ratio": "60 ml sake, 20 ml gin",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "ไดกินโจกลิ่นผลไม้รับจินได้",
-     "beginner_mistake": "เชคแรงจนสาเกเสียกลิ่น",
+     "why": "The daiginjo fruit carries gin",
+     "beginner_mistake": "Shaking hard so the sake loses its aroma",
      "source": "practice"
     }
    ],
@@ -303,30 +303,30 @@
      "ratio": "60/20",
      "method": "Stir",
      "glass": "Coupe",
-     "adjustment": "60 มล. เพราะกลิ่นเบา",
+     "adjustment": "60 ml, because the aroma is light",
      "source": "practice"
     },
     {
      "name": "Sake Highball",
-     "ratio": "สาเก 60 มล. โซดา 90 มล.",
+     "ratio": "60 ml sake, 90 ml soda",
      "method": "Build",
      "glass": "Highball",
-     "adjustment": "60 มล.",
+     "adjustment": "60 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ซาซิมิ",
-     "อาหารทะเล"
+     "Sashimi",
+     "Seafood"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก SMV/acid และ tasting note",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 2,
     "bitter": 1,
@@ -338,33 +338,36 @@
    "guest_script": {
     "thai": "ดัสไซ 45 ครับ ข้าวยามาดะนิชิกิขัดเหลือ 45% กลิ่นผลไม้และดอกไม้ เนื้อนุ่ม ครับ",
     "phonetic": "Dassai 45: dat-sai sii-sip-haa",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Dassai 45, junmai daiginjo milled to 45%: ripe fruit and white flowers, soft and gently sweet, balanced enough to drink on its own and fruity enough for a sake cocktail."
    },
    "selection_guide": {
     "label_checks": [
-     "ข้าวขัด 45%",
-     "คำ Junmai Daiginjo"
+     "rice milled to 45%",
+     "the words Junmai Daiginjo"
     ],
     "good_vs_mediocre": [
-     "ดี: ผลไม้และดอกไม้ชัด",
-     "ธรรมดา: หวานแบน"
+     "Good: clear fruit and flowers",
+     "Ordinary: flat sweetness"
     ],
     "misconceptions": [
-     "'ไดกินโจต้องหวาน' — ตัวนี้บาลานซ์"
+     "'Daiginjo has to be sweet' - this one is balanced"
     ],
-    "bar_value": "ขวดที่ขายง่ายและใช้เปิดเรื่องการขัดข้าว"
+    "bar_value": "The bottle that sells easily and opens the rice-polishing story"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://dassai.com/en/product/main/45.html",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
    "hay": "dassai 45 junmai daiginjo ยามาดะนิชิกิ ดัสไซ",
    "storage": {
-    "opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+    "opened": "Keep chilled; drink within 1-2 weeks of opening",
     "note": ""
-   }
+   },
+   "name": "Dassai 45 Junmai Daiginjo",
+   "i18n_source": "th"
   },
   {
    "id": "hakkaisan-junmai-ginjo",
@@ -372,73 +375,73 @@
    "name_en": "Hakkaisan Junmai Ginjo",
    "abv": "15.5%",
    "abv_note": "",
-   "country": "ญี่ปุ่น",
-   "region": "นีงะตะ",
+   "country": "Japan",
+   "region": "Niigata",
    "brewery": "Hakkaisan Sake Brewery",
-   "base_material": "โกะฮะกุมังโกกุ มิยามะนิชิกิ ยามาดะนิชิกิ",
+   "base_material": "Gohyakumangoku, Miyamanishiki and Yamadanishiki rice",
    "polishing_ratio": "50%",
-   "style_family": "จุนไม กินโจ",
+   "style_family": "Junmai Ginjo",
    "style_key": "ginjo",
-   "what_makes_it_different": "น้ำจากภูเขาฮักไกและสไตล์นีงะตะที่แห้งสะอาด SMV +5 ทำให้แห้งกว่าไดกินโจทั่วไป",
+   "what_makes_it_different": "Water from Mount Hakkaisan and the clean Niigata style: SMV +5, drier than most daiginjo",
    "production": {
-    "method": "ขัดข้าว 50% หมักอุณหภูมิต่ำในห้องใต้ดินหิมะ",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "น้ำละลายหิมะและ SMV +5"
+    "method": "Rice milled to 50%, fermented cold in snow cellars",
+    "ageing": "no ageing stated",
+    "defining_step": "Snowmelt water and SMV +5"
    },
    "specs": {
     "seimaibuai": "50%",
-    "smv": null,
-    "acidity": null,
-    "rice": "โกะฮะกุมังโกกุ มิยามะนิชิกิ ยามาดะนิชิกิ",
-    "yeast": "ไม่เปิดเผย",
-    "water": "ไม่เปิดเผย"
+    "smv": "",
+    "acidity": "",
+    "rice": "Gohyakumangoku, Miyamanishiki and Yamadanishiki",
+    "yeast": "not disclosed",
+    "water": "not disclosed"
    },
    "tasting": {
-    "nose": "ข้าวสุก กลิ่นดอกไม้เบา และแร่ธาตุ",
-    "palate": "แห้งสะอาด SMV +5 กรด 1.2 ข้าวและอุมามิกลาง",
-    "finish": "แห้งและสั้น-กลาง",
-    "overall": "กินโจที่แห้งสะอาด ดื่มกับอาหารได้ทั้งมื้อ"
+    "nose": "Steamed rice, light flowers and mineral",
+    "palate": "Dry and clean, SMV +5 and acidity 1.2, rice and medium umami",
+    "finish": "Dry, short to medium",
+    "overall": "A clean, dry ginjo that works through a whole meal"
    },
    "bartender_use": {
-    "role": "สาเกแห้งสำหรับอาหารและไฮบอล",
+    "role": "Dry sake for food and for highballs",
     "classic_drinks": [
      "Sake Highball",
-     "Saketini (แบบแห้ง)"
+     "Saketini (dry)"
     ],
-    "mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+    "mixing_or_sipping": "Good neat or mixed",
     "avoid": [
-     "ของหวาน"
+     "Dessert"
     ],
-    "thai_bar_note": "SMV +5 ทำให้เป็นสาเกที่ลูกค้าสายไวน์แห้งชอบ"
+    "thai_bar_note": "SMV +5 makes it the sake for guests who drink dry wine"
    },
    "serve": {
-    "temperature": "10-15°C หรืออุ่น 40°C",
-    "vessel": "Ochoko หรือ wine glass เล็ก",
-    "storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์"
+    "temperature": "10-15°C, or warmed to 40°C",
+    "vessel": "Ochoko or a small wine glass",
+    "storage": "Keep chilled; drink within 1-2 weeks of opening"
    },
    "pairings": {
     "established": {
      "food": [
-      "ซูชิ",
-      "อาหารทะเล",
-      "เต้าหู้"
+      "Sushi",
+      "Seafood",
+      "Tofu"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.urbansake.com/product/hakkaisan-junmai-ginjo/",
      "publisher": "UrbanSake",
-     "supports": "ขัด 50% SMV +5 กรด 1.2 ดีกรี 15.5% และข้าวสามพันธุ์"
+     "supports": "50% milling, SMV +5, acidity 1.2, 15.5% and the three rice varieties"
     }
    ],
    "confidence": {
@@ -453,30 +456,30 @@
    },
    "history": {
     "founded_by": "Hakkaisan Sake Brewery",
-    "year": "ไม่ระบุ",
-    "place": "นีงะตะ",
-    "why": "โรงกลั่นในนีงะตะใช้น้ำละลายหิมะและหมักอุณหภูมิต่ำ ทำให้ได้สไตล์แห้งสะอาด",
+    "year": "not stated",
+    "place": "Niigata",
+    "why": "The Niigata brewery uses snowmelt water and cold fermentation, which gives the clean dry style",
     "sources": [
      "https://www.urbansake.com/product/hakkaisan-junmai-ginjo/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าวสุก",
-    "aroma_mid": "ดอกไม้เบา",
-    "aroma_late": "แร่ธาตุ",
-    "texture_body": "เบา",
-    "sweetness": "ต่ำ",
-    "acidity": "กลาง",
-    "bitterness": "ต่ำ",
-    "umami": "กลาง",
-    "finish_length": "กลาง",
+    "aroma_initial": "steamed rice",
+    "aroma_mid": "light flowers",
+    "aroma_late": "mineral",
+    "texture_body": "light",
+    "sweetness": "low",
+    "acidity": "medium",
+    "bitterness": "low",
+    "umami": "medium",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "ochoko หรือ wine glass เล็ก",
-     "temperature": "10-15°C หรืออุ่น 40°C",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "ochoko or a small wine glass",
+     "temperature": "10-15°C, or warmed to 40°C",
+     "water": "no water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.urbansake.com/product/hakkaisan-junmai-ginjo/"
     ],
@@ -485,20 +488,20 @@
    "category_comparison": [
     {
      "vs": "dassai-45",
-     "shared": "กินโจระดับสูง",
-     "different": "Hakkaisan แห้งและเบากว่า Dassai ที่ผลไม้และหวานกว่า",
-     "substitute": "แทนกันได้",
+     "shared": "High-grade ginjo",
+     "different": "Hakkaisan is drier and lighter than Dassai, which is fruitier and sweeter",
+     "substitute": "Interchangeable",
      "note": ""
     }
    ],
    "must_know_recipes": [
     {
      "name": "Sake Highball",
-     "ratio": "สาเก 60 มล. โซดา 90 มล.",
+     "ratio": "60 ml sake, 90 ml soda",
      "method": "Build",
      "glass": "Highball",
-     "why": "ความแห้งรับโซดาได้",
-     "beginner_mistake": "ใช้สาเกหวาน",
+     "why": "The dryness carries soda",
+     "beginner_mistake": "Using a sweet sake",
      "source": "practice"
     }
    ],
@@ -508,23 +511,23 @@
      "ratio": "60/90",
      "method": "Build",
      "glass": "Highball",
-     "adjustment": "60 มล.",
+     "adjustment": "60 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ซูชิ",
-     "อาหารทะเล",
-     "เต้าหู้"
+     "Sushi",
+     "Seafood",
+     "Tofu"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก SMV/acid และ tasting note",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 3,
     "bitter": 1,
@@ -536,34 +539,37 @@
    "guest_script": {
     "thai": "ฮักไกซัง จุนไม กินโจ ครับ ขัด 50% SMV +5 แห้งสะอาด ดื่มกับอาหารได้ทั้งมื้อครับ",
     "phonetic": "Hakkaisan: hak-kai-sang",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Hakkaisan Junmai Ginjo, 15.5%: steamed rice and light flowers, SMV +5 so it is dry and clean, and it holds up through a whole meal."
    },
    "selection_guide": {
     "label_checks": [
-     "ขัด 50%",
+     "milled to 50%",
      "SMV +5",
-     "คำ Junmai Ginjo"
+     "the words Junmai Ginjo"
     ],
     "good_vs_mediocre": [
-     "ดี: แห้งสะอาดและข้าวชัด",
-     "ธรรมดา: จืด"
+     "Good: dry, clean and clear rice",
+     "Ordinary: thin"
     ],
     "misconceptions": [
-     "'สาเกต้องหวาน' — SMV +5 คือแห้ง"
+     "'Sake has to be sweet' - SMV +5 means dry"
     ],
-    "bar_value": "สาเกแห้งที่จับอาหารไทยได้ง่าย"
+    "bar_value": "A dry sake that pairs easily with Thai food"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.urbansake.com/product/hakkaisan-junmai-ginjo/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
    "hay": "hakkaisan junmai ginjo 50% SMV+5 ฮักไกซัง",
    "storage": {
-    "opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+    "opened": "Keep chilled; drink within 1-2 weeks of opening",
     "note": ""
-   }
+   },
+   "name": "Hakkaisan Junmai Ginjo",
+   "i18n_source": "th"
   },
   {
    "id": "kubota-manju",
@@ -571,71 +577,71 @@
    "name_en": "Kubota Manju Junmai Daiginjo",
    "abv": "15%",
    "abv_note": "",
-   "country": "ญี่ปุ่น",
-   "region": "นีงะตะ",
+   "country": "Japan",
+   "region": "Niigata",
    "brewery": "Asahi Shuzo (Kubota)",
-   "base_material": "ข้าวญี่ปุ่น (ไม่ระบุพันธุ์บนหน้าสินค้า)",
+   "base_material": "Japanese rice (the variety is not stated on the product page)",
    "polishing_ratio": "35%",
-   "style_family": "จุนไม ไดกินโจ",
+   "style_family": "Junmai Daiginjo",
    "style_key": "daiginjo",
-   "what_makes_it_different": "ขัด 35% และ SMV +2 ให้กลิ่นดอกไม้ละเอียดกับเนื้อเนียน ต่างจากไดกินโจผลไม้หวานทั่วไป",
+   "what_makes_it_different": "35% milling and SMV +2 give fine floral notes and a silky body, unlike the sweeter, fruitier daiginjo most people know",
    "production": {
-    "method": "ขัด 35% หมักอุณหภูมิต่ำ",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "ขัด 35% และบาลานซ์ SMV +2"
+    "method": "Milled to 35%, fermented at low temperature",
+    "ageing": "no ageing stated",
+    "defining_step": "35% milling and the SMV +2 balance"
    },
    "specs": {
     "seimaibuai": "35%",
-    "smv": null,
-    "acidity": null,
-    "rice": "ข้าวญี่ปุ่น (ไม่ระบุพันธุ์บนหน้าสินค้า)",
-    "yeast": "ไม่เปิดเผย",
-    "water": "ไม่เปิดเผย"
+    "smv": "",
+    "acidity": "",
+    "rice": "Japanese rice (the variety is not stated on the product page)",
+    "yeast": "not disclosed",
+    "water": "not disclosed"
    },
    "tasting": {
-    "nose": "ดอกไม้ละเอียด",
-    "palate": "เนียน ไหลลื่น สมดุล",
-    "finish": "สะอาด กลาง",
-    "overall": "บาลานซ์สมบูรณ์แบบ กลิ่นดอกไม้กับเนื้อเนียน"
+    "nose": "Fine flowers",
+    "palate": "Silky, slippery, balanced",
+    "finish": "Clean, medium",
+    "overall": "Beautifully balanced: floral aroma with a silky body"
    },
    "bartender_use": {
-    "role": "ไดกินโจสำหรับดื่มเดี่ยว",
+    "role": "Daiginjo for sipping",
     "classic_drinks": [
      "Saketini"
     ],
-    "mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+    "mixing_or_sipping": "Good neat or mixed",
     "avoid": [
-     "ค็อกเทลที่กลิ่นแรง"
+     "Cocktails with strong flavours"
     ],
-    "thai_bar_note": "ดื่มเดี่ยวดีที่สุด เสิร์ฟ chilled หรืออุ่นเล็กน้อย"
+    "thai_bar_note": "Best on its own: serve it chilled or very lightly warmed"
    },
    "serve": {
     "temperature": "10-15°C",
-    "vessel": "Ochoko หรือ wine glass เล็ก",
-    "storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์"
+    "vessel": "Ochoko or a small wine glass",
+    "storage": "Keep chilled; drink within 1-2 weeks of opening"
    },
    "pairings": {
     "established": {
      "food": [
-      "ซาซิมิ",
-      "อาหารเบา"
+      "Sashimi",
+      "Light food"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://sake.sg/product/kubota-manju-jdg-15-1800ml/",
-     "publisher": "Sake.sg (ผู้จำหน่าย)",
-     "supports": "ดีกรี 15% ขัด 35% SMV +2 นีงะตะ"
+     "publisher": "Sake.sg (a retailer)",
+     "supports": "15%, 35% milling, SMV +2, Niigata"
     }
    ],
    "confidence": {
@@ -650,30 +656,30 @@
    },
    "history": {
     "founded_by": "Asahi Shuzo",
-    "year": "ไม่ระบุ",
-    "place": "นีงะตะ",
-    "why": "Kubota เป็นแบรนด์สาเกแห้งของนีงะตะที่ดังจากรสสะอาด",
+    "year": "not stated",
+    "place": "Niigata",
+    "why": "Kubota is Niigata's dry sake brand, known for a clean taste",
     "sources": [
      "https://sake.sg/product/kubota-manju-jdg-15-1800ml/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ดอกไม้",
-    "aroma_mid": "ข้าว",
-    "aroma_late": "แร่ธาตุ",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ-กลาง",
-    "acidity": "กลาง",
-    "bitterness": "ต่ำ",
-    "umami": "กลาง",
-    "finish_length": "กลาง",
+    "aroma_initial": "flowers",
+    "aroma_mid": "rice",
+    "aroma_late": "mineral",
+    "texture_body": "medium",
+    "sweetness": "low to medium",
+    "acidity": "medium",
+    "bitterness": "low",
+    "umami": "medium",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "ochoko หรือ wine glass เล็ก",
+     "glass": "ochoko or a small wine glass",
      "temperature": "10-15°C",
-     "water": "ไม่ต้องเติมน้ำ"
+     "water": "no water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://sake.sg/product/kubota-manju-jdg-15-1800ml/"
     ],
@@ -683,11 +689,11 @@
    "must_know_recipes": [
     {
      "name": "Saketini",
-     "ratio": "สาเก 60 มล. จิน 20 มล.",
+     "ratio": "60 ml sake, 20 ml gin",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "ความเนียนรับจิน",
-     "beginner_mistake": "เชคแรง",
+     "why": "The silkiness carries gin",
+     "beginner_mistake": "Shaking hard",
      "source": "practice"
     }
    ],
@@ -697,22 +703,22 @@
      "ratio": "60/20",
      "method": "Stir",
      "glass": "Coupe",
-     "adjustment": "60 มล.",
+     "adjustment": "60 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ซาซิมิ",
-     "อาหารเบา"
+     "Sashimi",
+     "Light food"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก SMV/acid และ tasting note",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 2,
     "bitter": 1,
@@ -724,33 +730,36 @@
    "guest_script": {
     "thai": "คูโบตะ มันจู ครับ ขัด 35% SMV +2 กลิ่นดอกไม้ละเอียด เนื้อเนียน ดื่มเดี่ยวดีที่สุดครับ",
     "phonetic": "Kubota Manju: khuu-bo-ta man-juu",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Kubota Manju, 15% junmai daiginjo milled to 35%: fine flowers on the nose, silky in the mouth and dry, so serve it chilled or very lightly warmed and drink it on its own."
    },
    "selection_guide": {
     "label_checks": [
-     "ขัด 35%",
+     "milled to 35%",
      "SMV +2"
     ],
     "good_vs_mediocre": [
-     "ดี: ดอกไม้และเนียน",
-     "ธรรมดา: จืด"
+     "Good: flowers and silk",
+     "Ordinary: thin"
     ],
     "misconceptions": [
-     "'ขัดมากคือหวาน' — ตัวนี้แห้ง"
+     "'More polishing means sweeter' - this one is dry"
     ],
-    "bar_value": "ขวดโชว์ที่ดีที่สุดในตู้"
+    "bar_value": "The best show bottle in the case"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://sake.sg/product/kubota-manju-jdg-15-1800ml/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
    "hay": "kubota manju junmai daiginjo 35% คูโบตะ",
    "storage": {
-    "opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+    "opened": "Keep chilled; drink within 1-2 weeks of opening",
     "note": ""
-   }
+   },
+   "name": "Kubota Manju Junmai Daiginjo",
+   "i18n_source": "th"
   },
   {
    "id": "kikusui-funaguchi",
@@ -758,71 +767,71 @@
    "name_en": "Kikusui Funaguchi Ichiban Shibori",
    "abv": "19%",
    "abv_note": "",
-   "country": "ญี่ปุ่น",
-   "region": "นีงะตะ",
+   "country": "Japan",
+   "region": "Niigata",
    "brewery": "Kikusui Sake Co.",
-   "base_material": "ข้าวญี่ปุ่น ขัด 70%",
+   "base_material": "Japanese rice milled to 70%",
    "polishing_ratio": "70%",
-   "style_family": "นามะ เก็นชุ (สด ไม่เจือจาง)",
+   "style_family": "Nama genshu (fresh, undiluted)",
    "style_key": "nama-genshu",
-   "what_makes_it_different": "เป็น nama sake เชิงพาณิชย์ตัวแรกของญี่ปุ่น (1972) และเป็น genshu ดีกรี 19% ไม่เจือจาง บรรจุกระป๋อง/ขวดเล็ก",
+   "what_makes_it_different": "The first commercial nama sake in Japan (1972), and a 19% genshu, undiluted and unpasteurised, sold in cans and small bottles",
    "production": {
-    "method": "หมักแล้วบรรจุโดยไม่พาสเจอไรซ์และไม่เจือจาง",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "nama genshu 19% ตั้งแต่ปี 1972"
+    "method": "Fermented, then bottled without pasteurising and without diluting",
+    "ageing": "no ageing stated",
+    "defining_step": "Nama genshu at 19% since 1972"
    },
    "specs": {
     "seimaibuai": "70%",
-    "smv": null,
-    "acidity": null,
-    "rice": "ข้าวญี่ปุ่น ขัด 70%",
-    "yeast": "ไม่เปิดเผย",
-    "water": "ไม่เปิดเผย"
+    "smv": "",
+    "acidity": "",
+    "rice": "Japanese rice milled to 70%",
+    "yeast": "not disclosed",
+    "water": "not disclosed"
    },
    "tasting": {
-    "nose": "ข้าวสด กลิ่นยีสต์ และผลไม้",
-    "palate": "เต็มปาก แอลกอฮอล์ชัด ข้าวและอุมามิ",
-    "finish": "อุ่นและยาว",
-    "overall": "สาเกสดดีกรีสูงที่ดื่มมัน ๆ และใช้ผสมได้"
+    "nose": "Fresh rice, yeast and fruit",
+    "palate": "Full in the mouth, clear alcohol, rice and umami",
+    "finish": "Warm and long",
+    "overall": "A high-strength fresh sake that drinks rich and mixes well"
    },
    "bartender_use": {
-    "role": "สาเกสดสำหรับดื่มเย็นจัดและผสมไฮบอล",
+    "role": "Fresh sake for drinking very cold and for highballs",
     "classic_drinks": [
      "Sake Highball"
     ],
-    "mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+    "mixing_or_sipping": "Good neat or mixed",
     "avoid": [
-     "ดื่มอุ่น"
+     "Drinking it warm"
     ],
-    "thai_bar_note": "19% ทำให้เป็นขวดที่ลูกค้าจำง่าย และราคาไม่สูง"
+    "thai_bar_note": "At 19% it is an easy bottle for guests to remember, and it is not expensive"
    },
    "serve": {
     "temperature": "5-10°C",
-    "vessel": "Ochoko หรือ wine glass เล็ก",
-    "storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์"
+    "vessel": "Ochoko or a small wine glass",
+    "storage": "Keep chilled; drink within 1-2 weeks of opening"
    },
    "pairings": {
     "established": {
      "food": [
-      "ยากิโทริ",
-      "อาหารรสเค็ม"
+      "Yakitori",
+      "Salty food"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "http://www.kikusui-sake.com/home/en/p/funaguchi_ichiban_shibori.html",
-     "publisher": "Kikusui (ผู้ผลิต)",
-     "supports": "nama sake ตัวแรกปี 1972 ดีกรี 19% ขัด 70%"
+     "publisher": "Kikusui (the producer)",
+     "supports": "the first nama sake in 1972, 19% and 70% milling"
     }
    ],
    "confidence": {
@@ -837,30 +846,30 @@
    },
    "history": {
     "founded_by": "Kikusui Sake Co.",
-    "year": "1972 (nama รุ่นแรก)",
-    "place": "นีงะตะ",
-    "why": "Kikusui เปิดตัว nama sake เชิงพาณิชย์ตัวแรกในปี 1972 และยังเป็น nama ที่ขายดีที่สุด",
+    "year": "not stated",
+    "place": "Niigata",
+    "why": "Kikusui launched the first commercial nama sake in 1972, and it is still the best-selling nama",
     "sources": [
      "http://www.kikusui-sake.com/home/en/p/funaguchi_ichiban_shibori.html"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าวสด",
-    "aroma_mid": "ยีสต์",
-    "aroma_late": "แอลกอฮอล์อุ่น",
-    "texture_body": "เต็ม",
-    "sweetness": "กลาง",
-    "acidity": "กลาง",
-    "bitterness": "ต่ำ",
-    "umami": "สูง",
-    "finish_length": "ยาว",
+    "aroma_initial": "fresh rice",
+    "aroma_mid": "yeast",
+    "aroma_late": "warm alcohol",
+    "texture_body": "full",
+    "sweetness": "medium",
+    "acidity": "medium",
+    "bitterness": "low",
+    "umami": "high",
+    "finish_length": "long",
     "how_to_taste": {
-     "glass": "ochoko หรือ wine glass เล็ก",
+     "glass": "ochoko or a small wine glass",
      "temperature": "5-10°C",
-     "water": "ไม่ต้องเติมน้ำ"
+     "water": "no water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "http://www.kikusui-sake.com/home/en/p/funaguchi_ichiban_shibori.html"
     ],
@@ -870,11 +879,11 @@
    "must_know_recipes": [
     {
      "name": "Sake Highball",
-     "ratio": "สาเก 45 มล. โซดา 90 มล.",
+     "ratio": "45 ml sake, 90 ml soda",
      "method": "Build",
      "glass": "Highball",
-     "why": "ดีกรีสูงจึงลดปริมาณ",
-     "beginner_mistake": "ใช้ 60 มล. แล้วแรงเกิน",
+     "why": "The strength is high, so pour less",
+     "beginner_mistake": "Using 60 ml, which comes out too strong",
      "source": "practice"
     }
    ],
@@ -884,22 +893,22 @@
      "ratio": "45/90",
      "method": "Build",
      "glass": "Highball",
-     "adjustment": "45 มล. เพราะ 19%",
+     "adjustment": "45 ml, because it is 19%",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ยากิโทริ",
-     "อาหารรสเค็ม"
+     "Yakitori",
+     "Salty food"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก SMV/acid และ tasting note",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 2,
     "bitter": 1,
@@ -911,34 +920,37 @@
    "guest_script": {
     "thai": "คิคุซุย ฟุนางุจิ ครับ 19% เป็นสาเกสดไม่เจือจางตัวแรกของญี่ปุ่นปี 1972 ดื่มเย็นจัดครับ",
     "phonetic": "Funaguchi: fu-naa-ngu-ji",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Kikusui Funaguchi, 19% nama genshu: fresh rice, yeast and fruit on the nose, full in the mouth with clear alcohol, so pour 45 ml and serve it very cold."
    },
    "selection_guide": {
     "label_checks": [
      "19%",
-     "คำ Nama / Genshu",
-     "ขัด 70%"
+     "the words Nama / Genshu",
+     "milled to 70%"
     ],
     "good_vs_mediocre": [
-     "ดี: ข้าวสดและอุมามิ",
-     "ธรรมดา: แอลกอฮอล์นำ"
+     "Good: fresh rice and umami",
+     "Ordinary: alcohol leads"
     ],
     "misconceptions": [
-     "'สาเกต้อง 15%' — genshu ไม่เจือจางจึง 19%"
+     "'Sake is always 15%' - a genshu is undiluted, so 19%"
     ],
-    "bar_value": "ขวดที่ขายง่ายและใช้ทำไฮบอลได้"
+    "bar_value": "The bottle that sells easily and makes a highball"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "http://www.kikusui-sake.com/home/en/p/funaguchi_ichiban_shibori.html",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
    "hay": "kikusui funaguchi nama genshu 19% ฟุนางุจิ",
    "storage": {
-    "opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+    "opened": "Keep chilled; drink within 1-2 weeks of opening",
     "note": ""
-   }
+   },
+   "name": "Kikusui Funaguchi Ichiban Shibori",
+   "i18n_source": "th"
   },
   {
    "id": "otokoyama-kimoto",
@@ -946,72 +958,72 @@
    "name_en": "Otokoyama Kimoto Junmai",
    "abv": "15%",
    "abv_note": "",
-   "country": "ญี่ปุ่น",
-   "region": "ฮอกไกโด",
+   "country": "Japan",
+   "region": "Hokkaido",
    "brewery": "Otokoyama Co.",
-   "base_material": "ข้าวญี่ปุ่น ขัด 60%",
+   "base_material": "Japanese rice milled to 60%",
    "polishing_ratio": "60%",
-   "style_family": "จุนไม (คิโมโตะ)",
+   "style_family": "Junmai (kimoto)",
    "style_key": "junmai",
-   "what_makes_it_different": "ใช้วิธีคิโมโตะ (motoshitate แบบโบราณ) ทำให้ได้อุมามิและกรดสูงกว่า สไตล์หนักและดื่มอุ่นได้",
+   "what_makes_it_different": "Made by the kimoto method, an old way of building the starter, which gives more umami and acidity: a fuller style that takes warming",
    "production": {
-    "method": "เตรียม shubo ด้วยวิธีคิโมโตะ หมักแล้วกลั่นกรอง",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "คิโมโตะและข้าว 60%"
+    "method": "Starter built by the kimoto method, then fermented and pressed",
+    "ageing": "no ageing stated",
+    "defining_step": "Kimoto and 60% milling"
    },
    "specs": {
     "seimaibuai": "60%",
-    "smv": null,
-    "acidity": null,
-    "rice": "ข้าวญี่ปุ่น ขัด 60%",
-    "yeast": "ไม่เปิดเผย",
-    "water": "ไม่เปิดเผย"
+    "smv": "",
+    "acidity": "",
+    "rice": "Japanese rice milled to 60%",
+    "yeast": "not disclosed",
+    "water": "not disclosed"
    },
    "tasting": {
-    "nose": "ข้าวสุกและอุมามิ",
-    "palate": "เต็มปาก กรด 1.6 SMV +4 ข้าวและอุมามิชัด",
-    "finish": "แห้ง กลาง-ยาว",
-    "overall": "จุนไมคิโมโตะที่หนักและอุมามิสูง ดื่มอุ่นได้ดี"
+    "nose": "Steamed rice and umami",
+    "palate": "Full in the mouth, acidity 1.6 and SMV +4, clear rice and umami",
+    "finish": "Dry, medium to long",
+    "overall": "A kimoto junmai that is full and high in umami, and warms well"
    },
    "bartender_use": {
-    "role": "สาเกอุมามิสำหรับอาหารและดื่มอุ่น",
+    "role": "An umami sake for food and for warming",
     "classic_drinks": [
      "Sake Highball",
-     "Okan (อุ่น)"
+     "Okan (warm)"
     ],
-    "mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+    "mixing_or_sipping": "Good neat or mixed",
     "avoid": [
-     "ของหวาน"
+     "Dessert"
     ],
-    "thai_bar_note": "อุณหภูมิอุ่น 40-45°C ทำให้ลูกค้าสายสาเกประทับใจ"
+    "thai_bar_note": "Served warm at 40-45°C it impresses guests who know sake"
    },
    "serve": {
-    "temperature": "15°C หรืออุ่น 40-45°C",
-    "vessel": "Ochoko หรือ wine glass เล็ก",
-    "storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์"
+    "temperature": "15°C, or warmed to 40-45°C",
+    "vessel": "Ochoko or a small wine glass",
+    "storage": "Keep chilled; drink within 1-2 weeks of opening"
    },
    "pairings": {
     "established": {
      "food": [
-      "อาหารทะเล",
-      "หม้อไฟ"
+      "Seafood",
+      "Hot pot"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://nihonshu-search.com/en/product/16360/",
      "publisher": "Nihonshu Search",
-     "supports": "ขัด 60% ดีกรี 15 SMV +4 กรด 1.6"
+     "supports": "60% milling, 15%, SMV +4 and acidity 1.6"
     }
    ],
    "confidence": {
@@ -1026,30 +1038,30 @@
    },
    "history": {
     "founded_by": "Otokoyama Co.",
-    "year": "ไม่ระบุ",
-    "place": "ฮอกไกโด",
-    "why": "โอโตโกะยามะเป็นแบรนด์สาเกฮอกไกโดที่ดังจากน้ำเย็นและข้าวคุณภาพ",
+    "year": "not stated",
+    "place": "Hokkaido",
+    "why": "Otokoyama is a Hokkaido sake brand known for cold water and good rice",
     "sources": [
      "https://nihonshu-search.com/en/product/16360/"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าวสุก",
-    "aroma_mid": "อุมามิ",
-    "aroma_late": "กรด",
-    "texture_body": "เต็ม",
-    "sweetness": "ต่ำ",
-    "acidity": "สูง",
-    "bitterness": "ต่ำ",
-    "umami": "สูง",
-    "finish_length": "กลาง-ยาว",
+    "aroma_initial": "steamed rice",
+    "aroma_mid": "umami",
+    "aroma_late": "acidity",
+    "texture_body": "full",
+    "sweetness": "low",
+    "acidity": "high",
+    "bitterness": "low",
+    "umami": "high",
+    "finish_length": "medium to long",
     "how_to_taste": {
-     "glass": "ochoko หรือ wine glass เล็ก",
-     "temperature": "15°C หรืออุ่น 40-45°C",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "ochoko or a small wine glass",
+     "temperature": "15°C, or warmed to 40-45°C",
+     "water": "no water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://nihonshu-search.com/en/product/16360/"
     ],
@@ -1059,11 +1071,11 @@
    "must_know_recipes": [
     {
      "name": "Sake Highball",
-     "ratio": "สาเก 60 มล. โซดา 90 มล.",
+     "ratio": "60 ml sake, 90 ml soda",
      "method": "Build",
      "glass": "Highball",
-     "why": "อุมามิรับโซดา",
-     "beginner_mistake": "ใช้สาเกหวาน",
+     "why": "The umami carries soda",
+     "beginner_mistake": "Using a sweet sake",
      "source": "practice"
     }
    ],
@@ -1073,22 +1085,22 @@
      "ratio": "60/90",
      "method": "Build",
      "glass": "Highball",
-     "adjustment": "60 มล.",
+     "adjustment": "60 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "อาหารทะเล",
-     "หม้อไฟ"
+     "Seafood",
+     "Hot pot"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก SMV/acid และ tasting note",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 1,
     "sour": 3,
     "bitter": 1,
@@ -1100,34 +1112,37 @@
    "guest_script": {
     "thai": "โอโตโกะยามะ คิโมโตะ ครับ ขัด 60% วิธีคิโมโตะโบราณ อุมามิสูง ดื่มอุ่นก็ได้ครับ",
     "phonetic": "Otokoyama: o-to-ko-ya-ma",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Otokoyama Kimoto Junmai, 15%: steamed rice and umami on the nose, full in the mouth with high acidity, and it is built to be served warm at 40-45°C."
    },
    "selection_guide": {
     "label_checks": [
-     "ขัด 60%",
-     "คำ Kimoto",
+     "milled to 60%",
+     "the word Kimoto",
      "SMV +4"
     ],
     "good_vs_mediocre": [
-     "ดี: อุมามิและกรด",
-     "ธรรมดา: หนักและจืด"
+     "Good: umami and acidity",
+     "Ordinary: full but dull"
     ],
     "misconceptions": [
-     "'สาเกอุ่นคือสาเกถูก' — คิโมโตะออกแบบมาเพื่ออุ่น"
+     "'Warm sake is cheap sake' - kimoto is built to be warmed"
     ],
-    "bar_value": "ขวดที่ทำให้บาร์มีสาเกอุ่นเสิร์ฟ"
+    "bar_value": "The bottle that lets the bar serve warm sake"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://nihonshu-search.com/en/product/16360/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
    "hay": "otokoyama kimoto junmai 60% โอโตโกะยามะ",
    "storage": {
-    "opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+    "opened": "Keep chilled; drink within 1-2 weeks of opening",
     "note": ""
-   }
+   },
+   "name": "Otokoyama Kimoto Junmai",
+   "i18n_source": "th"
   },
   {
    "id": "dewazakura-oka",
@@ -1135,72 +1150,72 @@
    "name_en": "Dewazakura Oka Ginjo",
    "abv": "15%",
    "abv_note": "",
-   "country": "ญี่ปุ่น",
-   "region": "ยามากาตะ",
+   "country": "Japan",
+   "region": "Yamagata",
    "brewery": "Dewazakura Sake Brewery",
-   "base_material": "ข้าวญี่ปุ่น ขัด 50%",
+   "base_material": "Japanese rice milled to 50%",
    "polishing_ratio": "50%",
-   "style_family": "กินโจ",
+   "style_family": "Ginjo",
    "style_key": "ginjo",
-   "what_makes_it_different": "ออกปี 1980 เพื่อทำให้กินโจเป็นที่รู้จัก กลิ่นผลไม้และดอกไม้ชัดในราคากลาง",
+   "what_makes_it_different": "Released in 1980 to make ginjo known: clear fruit and flowers at a mid price",
    "production": {
-    "method": "ขัด 50% หมักอุณหภูมิต่ำ",
-    "ageing": "ไม่ระบุการบ่ม",
-    "defining_step": "กินโจปี 1980"
+    "method": "Milled to 50%, fermented at low temperature",
+    "ageing": "no ageing stated",
+    "defining_step": "The 1980 ginjo"
    },
    "specs": {
     "seimaibuai": "50%",
-    "smv": null,
-    "acidity": null,
-    "rice": "ข้าวญี่ปุ่น ขัด 50%",
-    "yeast": "ไม่เปิดเผย",
-    "water": "ไม่เปิดเผย"
+    "smv": "",
+    "acidity": "",
+    "rice": "Japanese rice milled to 50%",
+    "yeast": "not disclosed",
+    "water": "not disclosed"
    },
    "tasting": {
-    "nose": "ผลไม้และดอกไม้",
-    "palate": "กลิ่นหอม ผลไม้สุก และกรดสด",
-    "finish": "สะอาด กลาง",
-    "overall": "กินโจรุ่นบุกเบิกที่ยังบาลานซ์และราคาดี"
+    "nose": "Fruit and flowers",
+    "palate": "Fragrant, ripe fruit and fresh acidity",
+    "finish": "Clean, medium",
+    "overall": "A pioneering ginjo that is still balanced and well priced"
    },
    "bartender_use": {
-    "role": "กินโจสำหรับดื่มเดี่ยวและค็อกเทล",
+    "role": "Ginjo for sipping and cocktails",
     "classic_drinks": [
      "Saketini",
      "Sake Spritz"
     ],
-    "mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+    "mixing_or_sipping": "Good neat or mixed",
     "avoid": [
-     "อาหารกลิ่นแรง"
+     "Strong-smelling food"
     ],
-    "thai_bar_note": "ราคากลาง เหมาะเป็นขวดกินโจขายแก้ว"
+    "thai_bar_note": "Mid price, which makes it the ginjo to sell by the glass"
    },
    "serve": {
     "temperature": "8-12°C",
-    "vessel": "Ochoko หรือ wine glass เล็ก",
-    "storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์"
+    "vessel": "Ochoko or a small wine glass",
+    "storage": "Keep chilled; drink within 1-2 weeks of opening"
    },
    "pairings": {
     "established": {
      "food": [
-      "ซูชิ",
-      "อาหารเบา"
+      "Sushi",
+      "Light food"
      ]
     },
     "practice": {
      "food": []
     },
     "avoid": [],
-    "note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV"
+    "note": "Pairings are practice drawn from the style"
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Not confirmed on sale in Thailand in this round"
    },
    "sources": [
     {
      "url": "https://www.dewazakura.co.jp/en/item/cat03/oka.html",
-     "publisher": "Dewazakura (ผู้ผลิต)",
-     "supports": "ขัด 50% ดีกรี 15% ออกปี 1980"
+     "publisher": "Dewazakura (the producer)",
+     "supports": "50% milling, 15% and the 1980 release"
     }
    ],
    "confidence": {
@@ -1215,30 +1230,30 @@
    },
    "history": {
     "founded_by": "Dewazakura",
-    "year": "1980 (รุ่น Oka)",
-    "place": "ยามากาตะ",
-    "why": "ออกแบบมาเพื่อให้คนรู้จักกินโจมากขึ้นในยุคที่กินโจยังไม่เป็นที่รู้จัก",
+    "year": "not stated",
+    "place": "Yamagata",
+    "why": "It was made to get more people to know ginjo, at a time when ginjo was still little known",
     "sources": [
      "https://www.dewazakura.co.jp/en/item/cat03/oka.html"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ผลไม้",
-    "aroma_mid": "ดอกไม้",
-    "aroma_late": "กรดสด",
-    "texture_body": "กลาง",
-    "sweetness": "กลาง",
-    "acidity": "กลาง",
-    "bitterness": "ต่ำ",
-    "umami": "กลาง",
-    "finish_length": "กลาง",
+    "aroma_initial": "fruit",
+    "aroma_mid": "flowers",
+    "aroma_late": "fresh acidity",
+    "texture_body": "medium",
+    "sweetness": "medium",
+    "acidity": "medium",
+    "bitterness": "low",
+    "umami": "medium",
+    "finish_length": "medium",
     "how_to_taste": {
-     "glass": "ochoko หรือ wine glass เล็ก",
+     "glass": "ochoko or a small wine glass",
      "temperature": "8-12°C",
-     "water": "ไม่ต้องเติมน้ำ"
+     "water": "no water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+    "basis": "The aroma layers are read from the cited tasting note",
     "sources": [
      "https://www.dewazakura.co.jp/en/item/cat03/oka.html"
     ],
@@ -1248,11 +1263,11 @@
    "must_know_recipes": [
     {
      "name": "Sake Spritz",
-     "ratio": "สาเก 60 มล. โซดา 60 มล. ส้ม 1 ชิ้น",
+     "ratio": "60 ml sake, 60 ml soda, 1 slice of orange",
      "method": "Build",
      "glass": "Wine glass",
-     "why": "กลิ่นผลไม้รับส้ม",
-     "beginner_mistake": "ใส่น้ำแข็งมาก",
+     "why": "The fruit note carries the orange",
+     "beginner_mistake": "Too much ice",
      "source": "practice"
     }
    ],
@@ -1262,22 +1277,22 @@
      "ratio": "60/60",
      "method": "Build",
      "glass": "Wine glass",
-     "adjustment": "60 มล.",
+     "adjustment": "60 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "ซูชิ",
-     "อาหารเบา"
+     "Sushi",
+     "Light food"
     ],
     "avoid": [],
-    "basis": "แนวปฏิบัติ"
+    "basis": "Practice"
    },
    "label_glossary": [],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก SMV/acid และ tasting note",
+    "basis": "Inferred from the tasting note and the ABV",
     "sweet": 2,
     "sour": 2,
     "bitter": 1,
@@ -1289,33 +1304,36 @@
    "guest_script": {
     "thai": "เดวะซากุระ โอกะ ครับ กินโจขัด 50% ออกปี 1980 กลิ่นผลไม้และดอกไม้ ครับ",
     "phonetic": "Dewazakura Oka: de-wa-sa-ku-ra o-ka",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Dewazakura Oka Ginjo, 15%: fruit and flowers on the nose, ripe fruit and fresh acidity, a pioneering ginjo that still drinks balanced at a mid price."
    },
    "selection_guide": {
     "label_checks": [
-     "ขัด 50%",
-     "คำ Ginjo"
+     "milled to 50%",
+     "the word Ginjo"
     ],
     "good_vs_mediocre": [
-     "ดี: ผลไม้และดอกไม้",
-     "ธรรมดา: หวานแบน"
+     "Good: fruit and flowers",
+     "Ordinary: flat sweetness"
     ],
     "misconceptions": [
-     "'กินโจต้องแพง' — รุ่นนี้ราคากลาง"
+     "'Ginjo has to be expensive' - this one is mid price"
     ],
-    "bar_value": "ขวดกินโจที่ขายแก้วได้"
+    "bar_value": "The ginjo bottle that sells by the glass"
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://www.dewazakura.co.jp/en/item/cat03/oka.html",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "No verifiable image URL"
    },
    "hay": "dewazakura oka ginjo 50% เดวะซากุระ",
    "storage": {
-    "opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+    "opened": "Keep chilled; drink within 1-2 weeks of opening",
     "note": ""
-   }
+   },
+   "name": "Dewazakura Oka Ginjo",
+   "i18n_source": "th"
   }
  ],
  "cocktails": {
@@ -1673,5 +1691,395 @@
   "styles": 5,
   "cocktails": 8,
   "sources": 6
+ },
+ "th": {
+  "fields": {
+   "b.dassai-45.name_th": "ดัสไซ 45",
+   "b.dassai-45.abv": "—",
+   "b.dassai-45.abv_note": "หน้าผู้ผลิตไม่ระบุดีกรี; ตัวเลขบนฉลากต้องอ่านจากขวดจริง",
+   "b.dassai-45.country": "ญี่ปุ่น",
+   "b.dassai-45.region": "ยามากุจิ",
+   "b.dassai-45.base_material": "ยามาดะนิชิกิ ขัดเหลือ 45%",
+   "b.dassai-45.style_family": "จุนไม ไดกินโจ",
+   "b.dassai-45.what_makes_it_different": "เปลี่ยนจาก Dassai 50 เป็น 45 เมื่อ 1 เมษายน 2019 กลิ่นผลไม้และความหวานละเอียดขึ้นโดยไม่เพิ่มราคา",
+   "b.dassai-45.production.method": "ขัดข้าว 45% หมักแบบขนาน (multiple parallel fermentation) ในถังเล็ก อุณหภูมิต่ำ",
+   "b.dassai-45.production.ageing": "ไม่ระบุการบ่ม",
+   "b.dassai-45.production.defining_step": "ข้าวยามาดะนิชิกิ 45% และเปลี่ยนรุ่นปี 2019",
+   "b.dassai-45.specs.rice": "ยามาดะนิชิกิ ขัดเหลือ 45%",
+   "b.dassai-45.specs.yeast": "ไม่เปิดเผย",
+   "b.dassai-45.specs.water": "ไม่เปิดเผย",
+   "b.dassai-45.tasting.nose": "ผลไม้สุก กลิ่นดอกไม้ขาว และความหวานละเอียด",
+   "b.dassai-45.tasting.palate": "นุ่ม หวานอ่อน มีกรดเล็กน้อยและอุมามิกลาง",
+   "b.dassai-45.tasting.finish": "สะอาด กลิ่นผลไม้ค้าง",
+   "b.dassai-45.tasting.overall": "ไดกินโจที่ดื่มง่ายและบาลานซ์ กลิ่นผลไม้ชัด",
+   "b.dassai-45.bartender_use.role": "ไดกินโจสำหรับดื่มเดี่ยวและค็อกเทลที่ต้องการกลิ่นผลไม้",
+   "b.dassai-45.bartender_use.mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+   "b.dassai-45.bartender_use.avoid[0]": "อาหารรสจัดที่กลบกลิ่น",
+   "b.dassai-45.bartender_use.thai_bar_note": "ขวดที่ลูกค้ารู้จักชื่อมากที่สุด ใช้เปิดบทสนทนาเรื่องการขัดข้าว",
+   "b.dassai-45.serve.vessel": "Ochoko หรือ wine glass เล็ก",
+   "b.dassai-45.serve.storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.dassai-45.pairings.established.food[0]": "ซาซิมิ",
+   "b.dassai-45.pairings.established.food[1]": "อาหารทะเล",
+   "b.dassai-45.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV",
+   "b.dassai-45.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.dassai-45.sources[0].publisher": "Dassai (ผู้ผลิต)",
+   "b.dassai-45.sources[0].supports": "ข้าวยามาดะนิชิกิขัด 45% และการเปลี่ยนรุ่นปี 2019",
+   "b.dassai-45.history.year": "ไม่ระบุปีตั้งบนหน้า",
+   "b.dassai-45.history.place": "ยามากุจิ",
+   "b.dassai-45.history.why": "Dassai เน้นไดกินโจราคาเข้าถึงได้ และเปลี่ยน 50 เป็น 45 เพื่อให้กลิ่นผลไม้ชัดขึ้น",
+   "b.dassai-45.tasting_deep.aroma_initial": "ผลไม้สุก",
+   "b.dassai-45.tasting_deep.aroma_mid": "ดอกไม้ขาว",
+   "b.dassai-45.tasting_deep.aroma_late": "ความหวานละเอียด",
+   "b.dassai-45.tasting_deep.texture_body": "กลาง-เบา",
+   "b.dassai-45.tasting_deep.sweetness": "กลาง",
+   "b.dassai-45.tasting_deep.acidity": "กลาง",
+   "b.dassai-45.tasting_deep.bitterness": "ต่ำ",
+   "b.dassai-45.tasting_deep.umami": "กลาง",
+   "b.dassai-45.tasting_deep.finish_length": "กลาง",
+   "b.dassai-45.tasting_deep.how_to_taste.glass": "ochoko หรือ wine glass เล็ก",
+   "b.dassai-45.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.dassai-45.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.dassai-45.category_comparison[0].shared": "ไดกินโจ",
+   "b.dassai-45.category_comparison[0].different": "Dassai 45% กลิ่นผลไม้หวานกว่า Kubota 35% ที่แห้งและคมกว่า",
+   "b.dassai-45.category_comparison[0].substitute": "แทนกันได้ตามสไตล์ที่ต้องการ",
+   "b.dassai-45.must_know_recipes[0].ratio": "สาเก 60 มล. จิน 20 มล.",
+   "b.dassai-45.must_know_recipes[0].why": "ไดกินโจกลิ่นผลไม้รับจินได้",
+   "b.dassai-45.must_know_recipes[0].beginner_mistake": "เชคแรงจนสาเกเสียกลิ่น",
+   "b.dassai-45.cocktails[0].adjustment": "60 มล. เพราะกลิ่นเบา",
+   "b.dassai-45.cocktails[1].ratio": "สาเก 60 มล. โซดา 90 มล.",
+   "b.dassai-45.cocktails[1].adjustment": "60 มล.",
+   "b.dassai-45.food_pairing.works_with[0]": "ซาซิมิ",
+   "b.dassai-45.food_pairing.works_with[1]": "อาหารทะเล",
+   "b.dassai-45.food_pairing.basis": "แนวปฏิบัติ",
+   "b.dassai-45.intensity_scores.basis": "อนุมานจาก SMV/acid และ tasting note",
+   "b.dassai-45.guest_script.thai": "ดัสไซ 45 ครับ ข้าวยามาดะนิชิกิขัดเหลือ 45% กลิ่นผลไม้และดอกไม้ เนื้อนุ่ม ครับ",
+   "b.dassai-45.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.dassai-45.selection_guide.label_checks[0]": "ข้าวขัด 45%",
+   "b.dassai-45.selection_guide.label_checks[1]": "คำ Junmai Daiginjo",
+   "b.dassai-45.selection_guide.good_vs_mediocre[0]": "ดี: ผลไม้และดอกไม้ชัด",
+   "b.dassai-45.selection_guide.good_vs_mediocre[1]": "ธรรมดา: หวานแบน",
+   "b.dassai-45.selection_guide.misconceptions[0]": "'ไดกินโจต้องหวาน' — ตัวนี้บาลานซ์",
+   "b.dassai-45.selection_guide.bar_value": "ขวดที่ขายง่ายและใช้เปิดเรื่องการขัดข้าว",
+   "b.dassai-45.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.dassai-45.hay": "dassai 45 junmai daiginjo ยามาดะนิชิกิ ดัสไซ",
+   "b.dassai-45.storage.opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.hakkaisan-junmai-ginjo.name_th": "ฮักไกซัง จุนไม กินโจ",
+   "b.hakkaisan-junmai-ginjo.country": "ญี่ปุ่น",
+   "b.hakkaisan-junmai-ginjo.region": "นีงะตะ",
+   "b.hakkaisan-junmai-ginjo.base_material": "โกะฮะกุมังโกกุ มิยามะนิชิกิ ยามาดะนิชิกิ",
+   "b.hakkaisan-junmai-ginjo.style_family": "จุนไม กินโจ",
+   "b.hakkaisan-junmai-ginjo.what_makes_it_different": "น้ำจากภูเขาฮักไกและสไตล์นีงะตะที่แห้งสะอาด SMV +5 ทำให้แห้งกว่าไดกินโจทั่วไป",
+   "b.hakkaisan-junmai-ginjo.production.method": "ขัดข้าว 50% หมักอุณหภูมิต่ำในห้องใต้ดินหิมะ",
+   "b.hakkaisan-junmai-ginjo.production.ageing": "ไม่ระบุการบ่ม",
+   "b.hakkaisan-junmai-ginjo.production.defining_step": "น้ำละลายหิมะและ SMV +5",
+   "b.hakkaisan-junmai-ginjo.specs.rice": "โกะฮะกุมังโกกุ มิยามะนิชิกิ ยามาดะนิชิกิ",
+   "b.hakkaisan-junmai-ginjo.specs.yeast": "ไม่เปิดเผย",
+   "b.hakkaisan-junmai-ginjo.specs.water": "ไม่เปิดเผย",
+   "b.hakkaisan-junmai-ginjo.tasting.nose": "ข้าวสุก กลิ่นดอกไม้เบา และแร่ธาตุ",
+   "b.hakkaisan-junmai-ginjo.tasting.palate": "แห้งสะอาด SMV +5 กรด 1.2 ข้าวและอุมามิกลาง",
+   "b.hakkaisan-junmai-ginjo.tasting.finish": "แห้งและสั้น-กลาง",
+   "b.hakkaisan-junmai-ginjo.tasting.overall": "กินโจที่แห้งสะอาด ดื่มกับอาหารได้ทั้งมื้อ",
+   "b.hakkaisan-junmai-ginjo.bartender_use.role": "สาเกแห้งสำหรับอาหารและไฮบอล",
+   "b.hakkaisan-junmai-ginjo.bartender_use.classic_drinks[1]": "Saketini (แบบแห้ง)",
+   "b.hakkaisan-junmai-ginjo.bartender_use.mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+   "b.hakkaisan-junmai-ginjo.bartender_use.avoid[0]": "ของหวาน",
+   "b.hakkaisan-junmai-ginjo.bartender_use.thai_bar_note": "SMV +5 ทำให้เป็นสาเกที่ลูกค้าสายไวน์แห้งชอบ",
+   "b.hakkaisan-junmai-ginjo.serve.temperature": "10-15°C หรืออุ่น 40°C",
+   "b.hakkaisan-junmai-ginjo.serve.vessel": "Ochoko หรือ wine glass เล็ก",
+   "b.hakkaisan-junmai-ginjo.serve.storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.hakkaisan-junmai-ginjo.pairings.established.food[0]": "ซูชิ",
+   "b.hakkaisan-junmai-ginjo.pairings.established.food[1]": "อาหารทะเล",
+   "b.hakkaisan-junmai-ginjo.pairings.established.food[2]": "เต้าหู้",
+   "b.hakkaisan-junmai-ginjo.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV",
+   "b.hakkaisan-junmai-ginjo.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.hakkaisan-junmai-ginjo.sources[0].supports": "ขัด 50% SMV +5 กรด 1.2 ดีกรี 15.5% และข้าวสามพันธุ์",
+   "b.hakkaisan-junmai-ginjo.history.year": "ไม่ระบุ",
+   "b.hakkaisan-junmai-ginjo.history.place": "นีงะตะ",
+   "b.hakkaisan-junmai-ginjo.history.why": "โรงกลั่นในนีงะตะใช้น้ำละลายหิมะและหมักอุณหภูมิต่ำ ทำให้ได้สไตล์แห้งสะอาด",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.aroma_initial": "ข้าวสุก",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.aroma_mid": "ดอกไม้เบา",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.aroma_late": "แร่ธาตุ",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.texture_body": "เบา",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.sweetness": "ต่ำ",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.acidity": "กลาง",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.bitterness": "ต่ำ",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.umami": "กลาง",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.finish_length": "กลาง",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.how_to_taste.glass": "ochoko หรือ wine glass เล็ก",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.how_to_taste.temperature": "10-15°C หรืออุ่น 40°C",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.hakkaisan-junmai-ginjo.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.hakkaisan-junmai-ginjo.category_comparison[0].shared": "กินโจระดับสูง",
+   "b.hakkaisan-junmai-ginjo.category_comparison[0].different": "Hakkaisan แห้งและเบากว่า Dassai ที่ผลไม้และหวานกว่า",
+   "b.hakkaisan-junmai-ginjo.category_comparison[0].substitute": "แทนกันได้",
+   "b.hakkaisan-junmai-ginjo.must_know_recipes[0].ratio": "สาเก 60 มล. โซดา 90 มล.",
+   "b.hakkaisan-junmai-ginjo.must_know_recipes[0].why": "ความแห้งรับโซดาได้",
+   "b.hakkaisan-junmai-ginjo.must_know_recipes[0].beginner_mistake": "ใช้สาเกหวาน",
+   "b.hakkaisan-junmai-ginjo.cocktails[0].adjustment": "60 มล.",
+   "b.hakkaisan-junmai-ginjo.food_pairing.works_with[0]": "ซูชิ",
+   "b.hakkaisan-junmai-ginjo.food_pairing.works_with[1]": "อาหารทะเล",
+   "b.hakkaisan-junmai-ginjo.food_pairing.works_with[2]": "เต้าหู้",
+   "b.hakkaisan-junmai-ginjo.food_pairing.basis": "แนวปฏิบัติ",
+   "b.hakkaisan-junmai-ginjo.intensity_scores.basis": "อนุมานจาก SMV/acid และ tasting note",
+   "b.hakkaisan-junmai-ginjo.guest_script.thai": "ฮักไกซัง จุนไม กินโจ ครับ ขัด 50% SMV +5 แห้งสะอาด ดื่มกับอาหารได้ทั้งมื้อครับ",
+   "b.hakkaisan-junmai-ginjo.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.hakkaisan-junmai-ginjo.selection_guide.label_checks[0]": "ขัด 50%",
+   "b.hakkaisan-junmai-ginjo.selection_guide.label_checks[2]": "คำ Junmai Ginjo",
+   "b.hakkaisan-junmai-ginjo.selection_guide.good_vs_mediocre[0]": "ดี: แห้งสะอาดและข้าวชัด",
+   "b.hakkaisan-junmai-ginjo.selection_guide.good_vs_mediocre[1]": "ธรรมดา: จืด",
+   "b.hakkaisan-junmai-ginjo.selection_guide.misconceptions[0]": "'สาเกต้องหวาน' — SMV +5 คือแห้ง",
+   "b.hakkaisan-junmai-ginjo.selection_guide.bar_value": "สาเกแห้งที่จับอาหารไทยได้ง่าย",
+   "b.hakkaisan-junmai-ginjo.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.hakkaisan-junmai-ginjo.hay": "hakkaisan junmai ginjo 50% SMV+5 ฮักไกซัง",
+   "b.hakkaisan-junmai-ginjo.storage.opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.kubota-manju.name_th": "คูโบตะ มันจู",
+   "b.kubota-manju.country": "ญี่ปุ่น",
+   "b.kubota-manju.region": "นีงะตะ",
+   "b.kubota-manju.base_material": "ข้าวญี่ปุ่น (ไม่ระบุพันธุ์บนหน้าสินค้า)",
+   "b.kubota-manju.style_family": "จุนไม ไดกินโจ",
+   "b.kubota-manju.what_makes_it_different": "ขัด 35% และ SMV +2 ให้กลิ่นดอกไม้ละเอียดกับเนื้อเนียน ต่างจากไดกินโจผลไม้หวานทั่วไป",
+   "b.kubota-manju.production.method": "ขัด 35% หมักอุณหภูมิต่ำ",
+   "b.kubota-manju.production.ageing": "ไม่ระบุการบ่ม",
+   "b.kubota-manju.production.defining_step": "ขัด 35% และบาลานซ์ SMV +2",
+   "b.kubota-manju.specs.rice": "ข้าวญี่ปุ่น (ไม่ระบุพันธุ์บนหน้าสินค้า)",
+   "b.kubota-manju.specs.yeast": "ไม่เปิดเผย",
+   "b.kubota-manju.specs.water": "ไม่เปิดเผย",
+   "b.kubota-manju.tasting.nose": "ดอกไม้ละเอียด",
+   "b.kubota-manju.tasting.palate": "เนียน ไหลลื่น สมดุล",
+   "b.kubota-manju.tasting.finish": "สะอาด กลาง",
+   "b.kubota-manju.tasting.overall": "บาลานซ์สมบูรณ์แบบ กลิ่นดอกไม้กับเนื้อเนียน",
+   "b.kubota-manju.bartender_use.role": "ไดกินโจสำหรับดื่มเดี่ยว",
+   "b.kubota-manju.bartender_use.mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+   "b.kubota-manju.bartender_use.avoid[0]": "ค็อกเทลที่กลิ่นแรง",
+   "b.kubota-manju.bartender_use.thai_bar_note": "ดื่มเดี่ยวดีที่สุด เสิร์ฟ chilled หรืออุ่นเล็กน้อย",
+   "b.kubota-manju.serve.vessel": "Ochoko หรือ wine glass เล็ก",
+   "b.kubota-manju.serve.storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.kubota-manju.pairings.established.food[0]": "ซาซิมิ",
+   "b.kubota-manju.pairings.established.food[1]": "อาหารเบา",
+   "b.kubota-manju.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV",
+   "b.kubota-manju.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.kubota-manju.sources[0].publisher": "Sake.sg (ผู้จำหน่าย)",
+   "b.kubota-manju.sources[0].supports": "ดีกรี 15% ขัด 35% SMV +2 นีงะตะ",
+   "b.kubota-manju.history.year": "ไม่ระบุ",
+   "b.kubota-manju.history.place": "นีงะตะ",
+   "b.kubota-manju.history.why": "Kubota เป็นแบรนด์สาเกแห้งของนีงะตะที่ดังจากรสสะอาด",
+   "b.kubota-manju.tasting_deep.aroma_initial": "ดอกไม้",
+   "b.kubota-manju.tasting_deep.aroma_mid": "ข้าว",
+   "b.kubota-manju.tasting_deep.aroma_late": "แร่ธาตุ",
+   "b.kubota-manju.tasting_deep.texture_body": "กลาง",
+   "b.kubota-manju.tasting_deep.sweetness": "ต่ำ-กลาง",
+   "b.kubota-manju.tasting_deep.acidity": "กลาง",
+   "b.kubota-manju.tasting_deep.bitterness": "ต่ำ",
+   "b.kubota-manju.tasting_deep.umami": "กลาง",
+   "b.kubota-manju.tasting_deep.finish_length": "กลาง",
+   "b.kubota-manju.tasting_deep.how_to_taste.glass": "ochoko หรือ wine glass เล็ก",
+   "b.kubota-manju.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.kubota-manju.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.kubota-manju.must_know_recipes[0].ratio": "สาเก 60 มล. จิน 20 มล.",
+   "b.kubota-manju.must_know_recipes[0].why": "ความเนียนรับจิน",
+   "b.kubota-manju.must_know_recipes[0].beginner_mistake": "เชคแรง",
+   "b.kubota-manju.cocktails[0].adjustment": "60 มล.",
+   "b.kubota-manju.food_pairing.works_with[0]": "ซาซิมิ",
+   "b.kubota-manju.food_pairing.works_with[1]": "อาหารเบา",
+   "b.kubota-manju.food_pairing.basis": "แนวปฏิบัติ",
+   "b.kubota-manju.intensity_scores.basis": "อนุมานจาก SMV/acid และ tasting note",
+   "b.kubota-manju.guest_script.thai": "คูโบตะ มันจู ครับ ขัด 35% SMV +2 กลิ่นดอกไม้ละเอียด เนื้อเนียน ดื่มเดี่ยวดีที่สุดครับ",
+   "b.kubota-manju.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.kubota-manju.selection_guide.label_checks[0]": "ขัด 35%",
+   "b.kubota-manju.selection_guide.good_vs_mediocre[0]": "ดี: ดอกไม้และเนียน",
+   "b.kubota-manju.selection_guide.good_vs_mediocre[1]": "ธรรมดา: จืด",
+   "b.kubota-manju.selection_guide.misconceptions[0]": "'ขัดมากคือหวาน' — ตัวนี้แห้ง",
+   "b.kubota-manju.selection_guide.bar_value": "ขวดโชว์ที่ดีที่สุดในตู้",
+   "b.kubota-manju.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.kubota-manju.hay": "kubota manju junmai daiginjo 35% คูโบตะ",
+   "b.kubota-manju.storage.opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.kikusui-funaguchi.serve.vessel": "Ochoko หรือ wine glass เล็ก",
+   "b.kikusui-funaguchi.tasting_deep.how_to_taste.glass": "ochoko หรือ wine glass เล็ก",
+   "b.kikusui-funaguchi.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.otokoyama-kimoto.serve.vessel": "Ochoko หรือ wine glass เล็ก",
+   "b.otokoyama-kimoto.tasting_deep.how_to_taste.glass": "ochoko หรือ wine glass เล็ก",
+   "b.otokoyama-kimoto.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.dewazakura-oka.serve.vessel": "Ochoko หรือ wine glass เล็ก",
+   "b.dewazakura-oka.tasting_deep.how_to_taste.glass": "ochoko หรือ wine glass เล็ก",
+   "b.dewazakura-oka.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.kikusui-funaguchi.name_th": "คิคุซุย ฟุนางุจิ อิชิบังชิโบริ",
+   "b.kikusui-funaguchi.country": "ญี่ปุ่น",
+   "b.kikusui-funaguchi.region": "นีงะตะ",
+   "b.kikusui-funaguchi.base_material": "ข้าวญี่ปุ่น ขัด 70%",
+   "b.kikusui-funaguchi.style_family": "นามะ เก็นชุ (สด ไม่เจือจาง)",
+   "b.kikusui-funaguchi.what_makes_it_different": "เป็น nama sake เชิงพาณิชย์ตัวแรกของญี่ปุ่น (1972) และเป็น genshu ดีกรี 19% ไม่เจือจาง บรรจุกระป๋อง/ขวดเล็ก",
+   "b.kikusui-funaguchi.production.method": "หมักแล้วบรรจุโดยไม่พาสเจอไรซ์และไม่เจือจาง",
+   "b.kikusui-funaguchi.production.ageing": "ไม่ระบุการบ่ม",
+   "b.kikusui-funaguchi.production.defining_step": "nama genshu 19% ตั้งแต่ปี 1972",
+   "b.kikusui-funaguchi.specs.rice": "ข้าวญี่ปุ่น ขัด 70%",
+   "b.kikusui-funaguchi.specs.yeast": "ไม่เปิดเผย",
+   "b.kikusui-funaguchi.specs.water": "ไม่เปิดเผย",
+   "b.kikusui-funaguchi.tasting.nose": "ข้าวสด กลิ่นยีสต์ และผลไม้",
+   "b.kikusui-funaguchi.tasting.palate": "เต็มปาก แอลกอฮอล์ชัด ข้าวและอุมามิ",
+   "b.kikusui-funaguchi.tasting.finish": "อุ่นและยาว",
+   "b.kikusui-funaguchi.tasting.overall": "สาเกสดดีกรีสูงที่ดื่มมัน ๆ และใช้ผสมได้",
+   "b.kikusui-funaguchi.bartender_use.role": "สาเกสดสำหรับดื่มเย็นจัดและผสมไฮบอล",
+   "b.kikusui-funaguchi.bartender_use.mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+   "b.kikusui-funaguchi.bartender_use.avoid[0]": "ดื่มอุ่น",
+   "b.kikusui-funaguchi.bartender_use.thai_bar_note": "19% ทำให้เป็นขวดที่ลูกค้าจำง่าย และราคาไม่สูง",
+   "b.kikusui-funaguchi.serve.storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.kikusui-funaguchi.pairings.established.food[0]": "ยากิโทริ",
+   "b.kikusui-funaguchi.pairings.established.food[1]": "อาหารรสเค็ม",
+   "b.kikusui-funaguchi.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV",
+   "b.kikusui-funaguchi.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.kikusui-funaguchi.sources[0].publisher": "Kikusui (ผู้ผลิต)",
+   "b.kikusui-funaguchi.sources[0].supports": "nama sake ตัวแรกปี 1972 ดีกรี 19% ขัด 70%",
+   "b.kikusui-funaguchi.history.year": "1972 (nama รุ่นแรก)",
+   "b.kikusui-funaguchi.history.place": "นีงะตะ",
+   "b.kikusui-funaguchi.history.why": "Kikusui เปิดตัว nama sake เชิงพาณิชย์ตัวแรกในปี 1972 และยังเป็น nama ที่ขายดีที่สุด",
+   "b.kikusui-funaguchi.tasting_deep.aroma_initial": "ข้าวสด",
+   "b.kikusui-funaguchi.tasting_deep.aroma_mid": "ยีสต์",
+   "b.kikusui-funaguchi.tasting_deep.aroma_late": "แอลกอฮอล์อุ่น",
+   "b.kikusui-funaguchi.tasting_deep.texture_body": "เต็ม",
+   "b.kikusui-funaguchi.tasting_deep.sweetness": "กลาง",
+   "b.kikusui-funaguchi.tasting_deep.acidity": "กลาง",
+   "b.kikusui-funaguchi.tasting_deep.bitterness": "ต่ำ",
+   "b.kikusui-funaguchi.tasting_deep.umami": "สูง",
+   "b.kikusui-funaguchi.tasting_deep.finish_length": "ยาว",
+   "b.kikusui-funaguchi.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.kikusui-funaguchi.must_know_recipes[0].ratio": "สาเก 45 มล. โซดา 90 มล.",
+   "b.kikusui-funaguchi.must_know_recipes[0].why": "ดีกรีสูงจึงลดปริมาณ",
+   "b.kikusui-funaguchi.must_know_recipes[0].beginner_mistake": "ใช้ 60 มล. แล้วแรงเกิน",
+   "b.kikusui-funaguchi.cocktails[0].adjustment": "45 มล. เพราะ 19%",
+   "b.kikusui-funaguchi.food_pairing.works_with[0]": "ยากิโทริ",
+   "b.kikusui-funaguchi.food_pairing.works_with[1]": "อาหารรสเค็ม",
+   "b.kikusui-funaguchi.food_pairing.basis": "แนวปฏิบัติ",
+   "b.kikusui-funaguchi.intensity_scores.basis": "อนุมานจาก SMV/acid และ tasting note",
+   "b.kikusui-funaguchi.guest_script.thai": "คิคุซุย ฟุนางุจิ ครับ 19% เป็นสาเกสดไม่เจือจางตัวแรกของญี่ปุ่นปี 1972 ดื่มเย็นจัดครับ",
+   "b.kikusui-funaguchi.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.kikusui-funaguchi.selection_guide.label_checks[1]": "คำ Nama / Genshu",
+   "b.kikusui-funaguchi.selection_guide.label_checks[2]": "ขัด 70%",
+   "b.kikusui-funaguchi.selection_guide.good_vs_mediocre[0]": "ดี: ข้าวสดและอุมามิ",
+   "b.kikusui-funaguchi.selection_guide.good_vs_mediocre[1]": "ธรรมดา: แอลกอฮอล์นำ",
+   "b.kikusui-funaguchi.selection_guide.misconceptions[0]": "'สาเกต้อง 15%' — genshu ไม่เจือจางจึง 19%",
+   "b.kikusui-funaguchi.selection_guide.bar_value": "ขวดที่ขายง่ายและใช้ทำไฮบอลได้",
+   "b.kikusui-funaguchi.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.kikusui-funaguchi.hay": "kikusui funaguchi nama genshu 19% ฟุนางุจิ",
+   "b.kikusui-funaguchi.storage.opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.otokoyama-kimoto.name_th": "โอโตโกะยามะ คิโมโตะ",
+   "b.otokoyama-kimoto.country": "ญี่ปุ่น",
+   "b.otokoyama-kimoto.region": "ฮอกไกโด",
+   "b.otokoyama-kimoto.base_material": "ข้าวญี่ปุ่น ขัด 60%",
+   "b.otokoyama-kimoto.style_family": "จุนไม (คิโมโตะ)",
+   "b.otokoyama-kimoto.what_makes_it_different": "ใช้วิธีคิโมโตะ (motoshitate แบบโบราณ) ทำให้ได้อุมามิและกรดสูงกว่า สไตล์หนักและดื่มอุ่นได้",
+   "b.otokoyama-kimoto.production.method": "เตรียม shubo ด้วยวิธีคิโมโตะ หมักแล้วกลั่นกรอง",
+   "b.otokoyama-kimoto.production.ageing": "ไม่ระบุการบ่ม",
+   "b.otokoyama-kimoto.production.defining_step": "คิโมโตะและข้าว 60%",
+   "b.otokoyama-kimoto.specs.rice": "ข้าวญี่ปุ่น ขัด 60%",
+   "b.otokoyama-kimoto.specs.yeast": "ไม่เปิดเผย",
+   "b.otokoyama-kimoto.specs.water": "ไม่เปิดเผย",
+   "b.otokoyama-kimoto.tasting.nose": "ข้าวสุกและอุมามิ",
+   "b.otokoyama-kimoto.tasting.palate": "เต็มปาก กรด 1.6 SMV +4 ข้าวและอุมามิชัด",
+   "b.otokoyama-kimoto.tasting.finish": "แห้ง กลาง-ยาว",
+   "b.otokoyama-kimoto.tasting.overall": "จุนไมคิโมโตะที่หนักและอุมามิสูง ดื่มอุ่นได้ดี",
+   "b.otokoyama-kimoto.bartender_use.role": "สาเกอุมามิสำหรับอาหารและดื่มอุ่น",
+   "b.otokoyama-kimoto.bartender_use.classic_drinks[1]": "Okan (อุ่น)",
+   "b.otokoyama-kimoto.bartender_use.mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+   "b.otokoyama-kimoto.bartender_use.avoid[0]": "ของหวาน",
+   "b.otokoyama-kimoto.bartender_use.thai_bar_note": "อุณหภูมิอุ่น 40-45°C ทำให้ลูกค้าสายสาเกประทับใจ",
+   "b.otokoyama-kimoto.serve.temperature": "15°C หรืออุ่น 40-45°C",
+   "b.otokoyama-kimoto.serve.storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.otokoyama-kimoto.pairings.established.food[0]": "อาหารทะเล",
+   "b.otokoyama-kimoto.pairings.established.food[1]": "หม้อไฟ",
+   "b.otokoyama-kimoto.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV",
+   "b.otokoyama-kimoto.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.otokoyama-kimoto.sources[0].supports": "ขัด 60% ดีกรี 15 SMV +4 กรด 1.6",
+   "b.otokoyama-kimoto.history.year": "ไม่ระบุ",
+   "b.otokoyama-kimoto.history.place": "ฮอกไกโด",
+   "b.otokoyama-kimoto.history.why": "โอโตโกะยามะเป็นแบรนด์สาเกฮอกไกโดที่ดังจากน้ำเย็นและข้าวคุณภาพ",
+   "b.otokoyama-kimoto.tasting_deep.aroma_initial": "ข้าวสุก",
+   "b.otokoyama-kimoto.tasting_deep.aroma_mid": "อุมามิ",
+   "b.otokoyama-kimoto.tasting_deep.aroma_late": "กรด",
+   "b.otokoyama-kimoto.tasting_deep.texture_body": "เต็ม",
+   "b.otokoyama-kimoto.tasting_deep.sweetness": "ต่ำ",
+   "b.otokoyama-kimoto.tasting_deep.acidity": "สูง",
+   "b.otokoyama-kimoto.tasting_deep.bitterness": "ต่ำ",
+   "b.otokoyama-kimoto.tasting_deep.umami": "สูง",
+   "b.otokoyama-kimoto.tasting_deep.finish_length": "กลาง-ยาว",
+   "b.otokoyama-kimoto.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.otokoyama-kimoto.must_know_recipes[0].ratio": "สาเก 60 มล. โซดา 90 มล.",
+   "b.otokoyama-kimoto.must_know_recipes[0].why": "อุมามิรับโซดา",
+   "b.otokoyama-kimoto.must_know_recipes[0].beginner_mistake": "ใช้สาเกหวาน",
+   "b.otokoyama-kimoto.cocktails[0].adjustment": "60 มล.",
+   "b.otokoyama-kimoto.food_pairing.works_with[0]": "อาหารทะเล",
+   "b.otokoyama-kimoto.food_pairing.works_with[1]": "หม้อไฟ",
+   "b.otokoyama-kimoto.food_pairing.basis": "แนวปฏิบัติ",
+   "b.otokoyama-kimoto.intensity_scores.basis": "อนุมานจาก SMV/acid และ tasting note",
+   "b.otokoyama-kimoto.guest_script.thai": "โอโตโกะยามะ คิโมโตะ ครับ ขัด 60% วิธีคิโมโตะโบราณ อุมามิสูง ดื่มอุ่นก็ได้ครับ",
+   "b.otokoyama-kimoto.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.otokoyama-kimoto.selection_guide.label_checks[0]": "ขัด 60%",
+   "b.otokoyama-kimoto.selection_guide.label_checks[1]": "คำ Kimoto",
+   "b.otokoyama-kimoto.selection_guide.good_vs_mediocre[0]": "ดี: อุมามิและกรด",
+   "b.otokoyama-kimoto.selection_guide.good_vs_mediocre[1]": "ธรรมดา: หนักและจืด",
+   "b.otokoyama-kimoto.selection_guide.misconceptions[0]": "'สาเกอุ่นคือสาเกถูก' — คิโมโตะออกแบบมาเพื่ออุ่น",
+   "b.otokoyama-kimoto.selection_guide.bar_value": "ขวดที่ทำให้บาร์มีสาเกอุ่นเสิร์ฟ",
+   "b.otokoyama-kimoto.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.otokoyama-kimoto.hay": "otokoyama kimoto junmai 60% โอโตโกะยามะ",
+   "b.otokoyama-kimoto.storage.opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.dewazakura-oka.name_th": "เดวะซากุระ โอกะ",
+   "b.dewazakura-oka.country": "ญี่ปุ่น",
+   "b.dewazakura-oka.region": "ยามากาตะ",
+   "b.dewazakura-oka.base_material": "ข้าวญี่ปุ่น ขัด 50%",
+   "b.dewazakura-oka.style_family": "กินโจ",
+   "b.dewazakura-oka.what_makes_it_different": "ออกปี 1980 เพื่อทำให้กินโจเป็นที่รู้จัก กลิ่นผลไม้และดอกไม้ชัดในราคากลาง",
+   "b.dewazakura-oka.production.method": "ขัด 50% หมักอุณหภูมิต่ำ",
+   "b.dewazakura-oka.production.ageing": "ไม่ระบุการบ่ม",
+   "b.dewazakura-oka.production.defining_step": "กินโจปี 1980",
+   "b.dewazakura-oka.specs.rice": "ข้าวญี่ปุ่น ขัด 50%",
+   "b.dewazakura-oka.specs.yeast": "ไม่เปิดเผย",
+   "b.dewazakura-oka.specs.water": "ไม่เปิดเผย",
+   "b.dewazakura-oka.tasting.nose": "ผลไม้และดอกไม้",
+   "b.dewazakura-oka.tasting.palate": "กลิ่นหอม ผลไม้สุก และกรดสด",
+   "b.dewazakura-oka.tasting.finish": "สะอาด กลาง",
+   "b.dewazakura-oka.tasting.overall": "กินโจรุ่นบุกเบิกที่ยังบาลานซ์และราคาดี",
+   "b.dewazakura-oka.bartender_use.role": "กินโจสำหรับดื่มเดี่ยวและค็อกเทล",
+   "b.dewazakura-oka.bartender_use.mixing_or_sipping": "ดื่มเดี่ยวและผสมได้",
+   "b.dewazakura-oka.bartender_use.avoid[0]": "อาหารกลิ่นแรง",
+   "b.dewazakura-oka.bartender_use.thai_bar_note": "ราคากลาง เหมาะเป็นขวดกินโจขายแก้ว",
+   "b.dewazakura-oka.serve.storage": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์",
+   "b.dewazakura-oka.pairings.established.food[0]": "ซูชิ",
+   "b.dewazakura-oka.pairings.established.food[1]": "อาหารเบา",
+   "b.dewazakura-oka.pairings.note": "คู่จับคู่เป็นแนวปฏิบัติจากสไตล์และค่า SMV",
+   "b.dewazakura-oka.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.dewazakura-oka.sources[0].publisher": "Dewazakura (ผู้ผลิต)",
+   "b.dewazakura-oka.sources[0].supports": "ขัด 50% ดีกรี 15% ออกปี 1980",
+   "b.dewazakura-oka.history.year": "1980 (รุ่น Oka)",
+   "b.dewazakura-oka.history.place": "ยามากาตะ",
+   "b.dewazakura-oka.history.why": "ออกแบบมาเพื่อให้คนรู้จักกินโจมากขึ้นในยุคที่กินโจยังไม่เป็นที่รู้จัก",
+   "b.dewazakura-oka.tasting_deep.aroma_initial": "ผลไม้",
+   "b.dewazakura-oka.tasting_deep.aroma_mid": "ดอกไม้",
+   "b.dewazakura-oka.tasting_deep.aroma_late": "กรดสด",
+   "b.dewazakura-oka.tasting_deep.texture_body": "กลาง",
+   "b.dewazakura-oka.tasting_deep.sweetness": "กลาง",
+   "b.dewazakura-oka.tasting_deep.acidity": "กลาง",
+   "b.dewazakura-oka.tasting_deep.bitterness": "ต่ำ",
+   "b.dewazakura-oka.tasting_deep.umami": "กลาง",
+   "b.dewazakura-oka.tasting_deep.finish_length": "กลาง",
+   "b.dewazakura-oka.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิง",
+   "b.dewazakura-oka.must_know_recipes[0].ratio": "สาเก 60 มล. โซดา 60 มล. ส้ม 1 ชิ้น",
+   "b.dewazakura-oka.must_know_recipes[0].why": "กลิ่นผลไม้รับส้ม",
+   "b.dewazakura-oka.must_know_recipes[0].beginner_mistake": "ใส่น้ำแข็งมาก",
+   "b.dewazakura-oka.cocktails[0].adjustment": "60 มล.",
+   "b.dewazakura-oka.food_pairing.works_with[0]": "ซูชิ",
+   "b.dewazakura-oka.food_pairing.works_with[1]": "อาหารเบา",
+   "b.dewazakura-oka.food_pairing.basis": "แนวปฏิบัติ",
+   "b.dewazakura-oka.intensity_scores.basis": "อนุมานจาก SMV/acid และ tasting note",
+   "b.dewazakura-oka.guest_script.thai": "เดวะซากุระ โอกะ ครับ กินโจขัด 50% ออกปี 1980 กลิ่นผลไม้และดอกไม้ ครับ",
+   "b.dewazakura-oka.guest_script.note": "ต้นฉบับเขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจภาษาไทยอีกครั้งก่อนใช้กับลูกค้า",
+   "b.dewazakura-oka.selection_guide.label_checks[0]": "ขัด 50%",
+   "b.dewazakura-oka.selection_guide.label_checks[1]": "คำ Ginjo",
+   "b.dewazakura-oka.selection_guide.good_vs_mediocre[0]": "ดี: ผลไม้และดอกไม้",
+   "b.dewazakura-oka.selection_guide.good_vs_mediocre[1]": "ธรรมดา: หวานแบน",
+   "b.dewazakura-oka.selection_guide.misconceptions[0]": "'กินโจต้องแพง' — รุ่นนี้ราคากลาง",
+   "b.dewazakura-oka.selection_guide.bar_value": "ขวดกินโจที่ขายแก้วได้",
+   "b.dewazakura-oka.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.dewazakura-oka.hay": "dewazakura oka ginjo 50% เดวะซากุระ",
+   "b.dewazakura-oka.storage.opened": "แช่เย็น เปิดแล้วใช้ใน 1-2 สัปดาห์"
+  }
  }
 }
