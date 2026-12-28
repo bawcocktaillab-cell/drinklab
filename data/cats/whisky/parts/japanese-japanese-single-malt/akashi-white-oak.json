@@ -1,0 +1,507 @@
+{
+ "en": {
+  "id": "akashi-white-oak",
+  "name": "Akashi White Oak Single Malt",
+  "abv": "46%",
+  "abv_note": "46% ABV, natural colour, non-chill filtered.",
+  "country": "Japan",
+  "region": "Akashi, Hyogo Prefecture",
+  "base_material": "Malted barley",
+  "style_family": "Japanese single malt whisky",
+  "what_makes_it_different": "A tiny coastal distillery that makes whisky for part of the year and sake, shochu and wine for the rest. The single malt is the harder-to-find expression of the White Oak blend, at 46% with no chill filtration.",
+  "production": {
+   "method": "Single malt from Eigashima Shuzo, distilled seasonally, matured in a mix of sherry, new oak and ex-bourbon, bottled at 46% with natural colour and no chill filtration.",
+   "ageing": "No age statement; up to about 7 years.",
+   "defining_step": "Small seasonal production: the distillery only makes whisky during part of the year, so the malt is a limited by-product of a sake and shochu house rather than a volume product."
+  },
+  "whiskey_spec": {
+   "type": "Japanese single malt whisky",
+   "age_statement": "No age statement (up to about 7 years)",
+   "mash_bill": "100% malted barley",
+   "new_charred_oak": "Partly new oak, plus sherry and ex-bourbon",
+   "filtration": "Non-chill filtered",
+   "colouring": "Natural colour",
+   "bottling_strength": "46%"
+  },
+  "tasting": {
+   "nose": "Corn flakes, overripe pears, fresh-cut wood shavings and chardonnay, with a burst of red fruit in the middle, green apple candy and a flat lemon-lime soda note.",
+   "palate": "Spicy corn nuts, white pepper and bright vanilla with more heat than expected at 46%; herbaceous and woody, then salinity, a great mouthfeel and a whiff of smoke, fading with cured pork.",
+   "finish": "Medium, with a lasting burst of heat, chilli powder, peat smoke and woody char.",
+   "overall": "Bigger and bolder than the big-house Japanese malts: closer to a Scottish single malt than to a delicate Japanese blend.",
+   "source": "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review"
+  },
+  "bartender_use": {
+   "role": "The small-distillery single malt with bite: the bottle for a guest who wants something stronger and stranger than Yamazaki.",
+   "classic_drinks": [
+    "Whiskey Highball",
+    "Old Fashioned",
+    "Whiskey Sour"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a soft, elegant Japanese whisky",
+    "Delicate drinks"
+   ],
+   "thai_bar_note": "A rarity in Thailand and a good by-the-glass story: 46%, unchillfiltered, and it tastes more Scottish than most Japanese whisky."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "pear",
+     "apple"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "white pepper",
+     "chilli"
+    ],
+    "sweet_syrups": [
+     "honey"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [],
+    "mixers": [
+     "soda"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "thyme"
+    ],
+    "spices": [
+     "black pepper"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Delicate fish",
+    "Cream desserts"
+   ],
+   "note": "Tasting comes from a named specialist review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review",
+    "publisher": "The Whisky Study (Chris Ellis)",
+    "supports": "Tasting notes, 46% ABV, natural colour, non-chill filtered, cask types, age up to 7 years, seasonal distilling"
+   },
+   {
+    "url": "https://www.jslma.jp/en/",
+    "publisher": "Japan Spirits & Liqueurs Makers Association",
+    "supports": "The 2021 labelling standard"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "partial",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Eigashima Shuzo",
+   "year": "Whisky distillation from the 1960s; the company's sake and shochu history is far older",
+   "place": "Akashi, Hyogo Prefecture",
+   "why": "The distillery has made whisky since the 1960s as one product among sake, shochu and wine, which is why its malt is scarce and its character is closer to Scotch than to the big Japanese houses.",
+   "sources": [
+    "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review",
+    "https://www.jslma.jp/en/"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Copper pot stills, run seasonally",
+   "distillations": "Not published.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted barley.",
+   "mash_bill": "100% malted barley",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "yeast",
+    "cask ratios"
+   ],
+   "sources": [
+    "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "Sherry, new oak and ex-bourbon",
+   "cask_size": "Not published.",
+   "char_toast": "Not published.",
+   "years_in_cask": "No age statement; up to about 7 years",
+   "finishing_casks": "Not published.",
+   "chill_filtration": "Non-chill filtered",
+   "bottling_strength": "46%",
+   "not_published": [
+    "fermentation",
+    "yeast",
+    "cask sizes",
+    "component ages"
+   ],
+   "sources": [
+    "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Corn flakes and overripe pear",
+   "aroma_mid": "Fresh wood shavings, chardonnay, red fruit",
+   "aroma_late": "Green apple candy and lemon-lime",
+   "texture_body": "Medium, oily",
+   "sweetness": "Medium",
+   "acidity": "Medium",
+   "bitterness": "Medium",
+   "astringency": "Medium",
+   "finish_length": "Medium",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "hakushu-distillers-reserve",
+    "shared": "Both are Japanese single malts.",
+    "different": "Akashi is bigger, hotter and more Scottish; Hakushu is greener and softer.",
+    "substitute": "No: different styles.",
+    "note": ""
+   },
+   {
+    "vs": "ichiros-malt",
+    "shared": "Both are small Japanese distilleries.",
+    "different": "Ichiro's is often cask strength and heavier; Akashi is 46% and more approachable.",
+    "substitute": "Yes, on spirit.",
+    "note": ""
+   },
+   {
+    "vs": "yoichi-single-malt",
+    "shared": "Both are peated-adjacent Japanese single malts at higher strength.",
+    "different": "Yoichi is coastal and salty; Akashi is cereal and pepper with a cured-meat note.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The standard Japanese serve, and the one the whisky was built for.",
+    "beginner_mistake": "Warm soda and wet ice, which flatten the carbonation.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 6 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the fruit and the mizunara spice with nothing else in the way.",
+    "beginner_mistake": "Too much syrup; these whiskies are sweeter than Scotch at the same age.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 20 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Japanese fruit character suits lemon better than most whisky does.",
+    "beginner_mistake": "Shaking without ice after the dry shake, so the drink never chills.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "grilled pork",
+    "yakitori",
+    "hard cheese",
+    "barbecue"
+   ],
+   "avoid": [
+    "sashimi",
+    "light desserts"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "White Oak",
+    "meaning": "The distillery's brand name, from the oak casks it uses; the single malt is the premium expression of the blend.",
+    "source": "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review"
+   },
+   {
+    "term": "Non-chill filtered",
+    "meaning": "Not chilled before bottling, so the texture stays fuller.",
+    "source": "https://www.jslma.jp/en/"
+   },
+   {
+    "term": "Single malt",
+    "meaning": "100% malted barley from one distillery.",
+    "source": "https://www.jslma.jp/en/"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 1,
+   "bitter": 2,
+   "smoky": 2,
+   "spicy": 3,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 3,
+   "earthy": 2,
+   "alcohol_heat": 3
+  },
+  "all_expressions": [
+   {
+    "name": "Akashi White Oak Single Malt",
+    "abv": "46%",
+    "age": "No age statement (up to 7 years)",
+    "production_difference": "Sherry, new oak and bourbon",
+    "taste_difference": "The note above",
+    "when_to_use": "Neat, highball",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Akashi White Oak Blend",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "The flagship blend",
+    "taste_difference": "Softer and easier than the single malt",
+    "when_to_use": "Highball",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Akashi 5 Year Old Sherry Cask",
+    "abv": "Not stated on the sources checked",
+    "age": "5 years",
+    "production_difference": "Sherry cask",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda over clear ice; the pepper still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 6 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "6 ml syrup; keep the sugar low so the pepper shows through.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 20 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "20 ml syrup; the dry body needs all 20 ml to stay in balance.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the pepper can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the pepper needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "40 ml whisky, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml whisky to 25 ml Campari and 25 ml vermouth; the pepper holds up to the Campari at this ratio.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more and the pepper becomes a background note.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the pepper and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 12 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "12 ml syrup and plenty of crushed ice; the pepper gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml peated whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "the float has to be a genuinely peated whisky, and Hakushu or a peated Islay is the choice; without it the drink is a honey sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "Equal parts, but a lighter, fruit-led whisky keeps it from turning syrupy.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "15 ml honey; the pepper is dry, so it takes the full 15 ml.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1960s",
+    "event": "Eigashima Shuzo begins distilling whisky alongside sake and shochu.",
+    "source": "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review"
+   },
+   {
+    "year": "2021",
+    "event": "The industry labelling standard takes effect.",
+    "source": "https://www.jslma.jp/en/"
+   },
+   {
+    "year": "2024",
+    "event": "The single malt is still a limited seasonal release.",
+    "source": "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review"
+   }
+  ],
+  "guest_script": {
+   "thai": "อาคาชิ ไวท์ โอ๊ค ซิงเกิลมอลต์ ครับ 46 ดีกรี ไม่กรองเย็น กลิ่นซีเรียลและลูกแพร์ รสเข้มกว่า Japanese whisky ทั่วไป มีควันนิด ๆ ครับ",
+   "phonetic": "Akashi (A-ka-shi)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Akashi White Oak: 46%, no chill filtration. Cereal and pear, heavier than most Japanese whisky, with a little smoke."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://thewhiskystudy.com/reviews-2/akashi-white-oak-single-malt-review",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "46% and non-chill filtered: unusual for Japanese single malt.",
+    "No age statement, though the stock is up to about 7 years.",
+    "Single malt, unlike the White Oak blend."
+   ],
+   "good_vs_mediocre": [
+    "Good: cereal, pepper and smoke with a big mouthfeel.",
+    "Mediocre: hot alcohol and woody char with no fruit."
+   ],
+   "misconceptions": [
+    "'Akashi is a new distillery.' It has made whisky since the 1960s.",
+    "'White Oak is a cask statement.' It is the brand name."
+   ],
+   "bar_value": "Earns a place as the odd-one-out Japanese: 6-8 pours, and a story for the guest who has tried everything."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "japanese_group": "Japanese single malt",
+  "style_key": "japanese-japanese-single-malt",
+  "name_th": "อาคาชิ ไวต์โอ๊ก ซิงเกิลมอลต์",
+  "family": "japanese",
+  "hay": "akashi white oak single malt อาคาชิ ไวต์โอ๊ก ซิงเกิลมอลต์ japanese single malt whisky akashi, hyogo prefecture japanese-japanese-single-malt",
+  "japan_compliance": {
+   "status": "compliant",
+   "label_th": "ผ่านมาตรฐาน 2021",
+   "label_en": "2021 standard met",
+   "note_en": "A tiny coastal distillery that makes whisky for part of the year and sake, shochu and wine for the rest. The single malt is the harder-to-find expression of the White Oak blend, at 46% with no chill filtration.",
+   "note_th": "โรงกลั่นชายฝั่งเล็ก ๆ ที่ทำวิสกี้เพียงบางช่วงของปี และทำสาเก โชจู และไวน์ในช่วงที่เหลือ ซิงเกิลมอลต์คือรุ่นที่หายากกว่าของเบลนด์ไวต์โอ๊ก ที่ 46% โดยไม่ผ่าน chill filtration"
+  },
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.akashi-white-oak.name_th": "อาคาชิ ไวต์โอ๊ก ซิงเกิลมอลต์",
+   "b.akashi-white-oak.style_family": "ซิงเกิลมอลต์ญี่ปุ่น",
+   "b.akashi-white-oak.what_makes_it_different": "โรงกลั่นชายฝั่งเล็ก ๆ ที่ทำวิสกี้เพียงบางช่วงของปี และทำสาเก โชจู และไวน์ในช่วงที่เหลือ ซิงเกิลมอลต์คือรุ่นที่หายากกว่าของเบลนด์ไวต์โอ๊ก ที่ 46% โดยไม่ผ่าน chill filtration",
+   "b.akashi-white-oak.tasting.overall": "ใหญ่และแน่นกว่ามอลต์ญี่ปุ่นของค่ายใหญ่ ใกล้สก็อตช์มากกว่าญี่ปุ่นที่ละเอียดอ่อน",
+   "b.akashi-white-oak.bartender_use.role": "ซิงเกิลมอลต์โรงกลั่นเล็กที่มีความคม สำหรับแขกที่อยากได้อะไรที่แรงและแปลกกว่ายามาซากิ",
+   "b.akashi-white-oak.bartender_use.thai_bar_note": "หายากในไทยและเป็นเรื่องที่ดีเมื่อรินเป็นแก้ว 46% ไม่กรองเย็น และรสเหมือนสก็อตช์มากกว่าวิสกี้ญี่ปุ่นส่วนใหญ่",
+   "b.akashi-white-oak.selection_guide.bar_value": "ควรมีเป็นขวดญี่ปุ่นที่ต่างจากพวก ประมาณ 6-8 แก้ว และมีเรื่องเล่าสำหรับแขกที่ลองมาหมดแล้ว",
+   "b.akashi-white-oak.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.akashi-white-oak.history.why": "โรงกลั่นนี้ทำวิสกี้มาตั้งแต่ทศวรรษ 1960 เป็นสินค้าตัวหนึ่งท่ามกลางสาเก โชจู และไวน์ จึงเป็นเหตุผลที่มอลต์ของมันหายากและนิสัยใกล้สก็อตช์มากกว่าบ้านใหญ่ญี่ปุ่น",
+   "b.akashi-white-oak.production.method": "ซิงเกิลมอลต์จากเออิกาชิมะ ชูโซ กลั่นตามฤดู บ่มในถังเชอร์รี ถังโอ๊คใหม่ และเอกซ์เบอร์เบินผสมกัน บรรจุที่ 46% สีธรรมชาติและไม่กรองเย็น",
+   "b.akashi-white-oak.production.defining_step": "ผลิตเล็กตามฤดู: โรงกลั่นทำวิสกี้แค่บางช่วงของปี มอลต์จึงเป็นผลพลอยได้จำกัดของบ้านสาเกและโชจู ไม่ใช่สินค้าปริมาณมาก",
+   "b.akashi-white-oak.tasting.nose": "คอร์นเฟลกส์ ลูกแพร์สุกงอม กบไสไม้สด และชาร์ดอนเนย์ กับผลไม้แดงที่ผุดกลาง กลิ่นลูกกวาดแอปเปิลเขียว และกลิ่นโซดาเลมอนไลม์แบน ๆ",
+   "b.akashi-white-oak.tasting.palate": "ถั่วข้าวโพดเผ็ด พริกไทยขาว และวานิลลาสดใส ร้อนกว่าที่คาดที่ 46% สมุนไพรและไม้ แล้วตามด้วยความเค็ม เนื้อสัมผัสดี และควันนิด ๆ จางลงด้วยเนื้อหมัก",
+   "b.akashi-white-oak.tasting.finish": "ยาวปานกลาง กับความร้อนที่ค้าง พริกป่น ควันพีต และไม้ไหม้",
+   "b.akashi-white-oak.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.akashi-white-oak.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
