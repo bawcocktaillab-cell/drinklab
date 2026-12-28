@@ -828,8 +828,10 @@ function brandIntensity(b) {
 
 function brandTasting(b) {
   const t = b.tasting || {}, td = b.tasting_deep || {}, ht = td.how_to_taste || {};
+  /* a numeric score is the same in both languages, so it is never an English fallback */
+  const numish = v => typeof v === 'number' || /^\d+(\.\d+)?$/.test(String(v).trim());
   const deep = DEEP_KEYS.filter(([k]) => td[k] != null)
-    .map(([k, l]) => kv(l, fld('b.' + b.id + '.tasting_deep.' + k, td[k]))).join('');
+    .map(([k, l]) => kv(l, numish(td[k]) ? `<b>${esc(String(td[k]))}</b>` : fld('b.' + b.id + '.tasting_deep.' + k, td[k]))).join('');
   const how = ['glass', 'temperature', 'water'].filter(k => ht[k])
     .map(k => `<div class="kv"><div class="k">${esc(k)}</div><div class="v">${fld('b.' + b.id + '.tasting_deep.how_to_taste.' + k, ht[k], 'span')}</div></div>`).join('');
   return sec('tasting', 'TASTING', 'brand.tasting', `
