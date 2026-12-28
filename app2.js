@@ -336,7 +336,7 @@ function resultCard(r, i) {
     <div class="rank"><span>#${i + 1} · ${esc(u('mixer.why'))} ${esc(u('intensity.' + r.dimUsed))}</span>
       <span class="abvtag">~${r.a.abv.toFixed(0)}% ABV</span></div>
     <h3>${drinkLink(c.name, "dl")}</h3>
-    ${nm && isTH() ? `<div class="dth">${esc(nm)}</div>` : ''}
+    
     <div class="by"><a href="#/brand/${b.id}" style="color:var(--gold-2)">${esc(b.name)}</a>${isTH() && thName(b) ? ' · ' + esc(thName(b)) : ''}</div>
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
     <div class="line"><b>${esc(u('labels.method'))}</b>${biText(S.th.methods[c.method], c.method)}</div>
