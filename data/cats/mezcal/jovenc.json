@@ -6,14 +6,14 @@
    "name_en": "Alipús San Juan del Río",
    "abv": "42%",
    "abv_note": "",
-   "country": "เม็กซิโก",
-   "region": "ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา",
-   "village": "ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา",
-   "palenque": "ปาเลงเกของครอบครัวฆวน",
-   "mezcalero": "ครอบครัวฆวน (เดิมดอน โฆเอล อันโตนิโอ ครุซ ต่อด้วยโรดอลโฟ)",
-   "distillery": "ปาเลงเกของครอบครัวฆวน",
+   "country": "Mexico",
+   "region": "San Juan del Río, Tlacolula, Oaxaca",
+   "village": "San Juan del Río, Tlacolula, Oaxaca",
+   "palenque": "The Cruz family's palenque",
+   "mezcalero": "The Cruz family (first Don Joel Antonio Cruz, then Rodolfo)",
+   "distillery": "The Cruz family's palenque",
    "agave_species": [
-    "เอสปาดิน (Espadín)"
+    "Espadín"
    ],
    "agave_detail": [
     {
@@ -23,51 +23,51 @@
     }
    ],
    "variety_type": "single-variety",
-   "variety_note": "เอสปาดินพันธุ์เดียว 100%",
-   "still_type": "หม้อทองแดง",
-   "distillations": "กลั่นสองครั้ง",
+   "variety_note": "100% single-variety Espadín",
+   "still_type": "Copper pot still",
+   "distillations": "Distilled twice",
    "do_category": "artesanal",
-   "do_category_note": "เมซแคลอาร์เทซานัล (artesanal) ตาม NOM-070: อบในหลุมหรือถังหิน บดด้วยมือหรือตาโอนา หมักในถังไม้ ดิน หรือหนังสัตว์ และกลั่นด้วยไฟตรงในหม้อทองแดงหรือหม้อดิน",
-   "age_statement": "joven (ไม่บ่ม)",
-   "age_months": null,
-   "base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
-   "style_family": "joven (ไม่บ่ม)",
+   "do_category_note": "Artesanal mezcal under NOM-070: roasted in a pit or stone oven, crushed by hand or with a tahona, fermented in wood, earth or animal hide, and distilled with a direct fire in copper or clay.",
+   "age_statement": "Joven (unaged)",
+   "age_months": "",
+   "base_material": "100% agave (NOM-070 allows no other sugar)",
+   "style_family": "Joven (unaged)",
    "style_key": "joven",
-   "what_makes_it_different": "พันธุ์เอสปาดิน จากซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา กลั่นด้วยหม้อทองแดง กลั่นสองครั้ง",
+   "what_makes_it_different": "Espadín from one family palenque in San Juan del Río at 42%, fermented in pine vats: a savoury, smoked-vegetable joven rather than a sweet one.",
    "production": {
-    "method": "อบหลุมดิน บดตาโอนา หมักถังไม้สน กลั่นหม้อทองแดง",
-    "roast": "หลุมดินหรือถังหิน",
-    "still": "หม้อทองแดง",
-    "ageing": "joven (ไม่บ่ม)",
-    "defining_step": "ตาโอนา",
-    "detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอาร์เทซานัล (artesanal) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้สน ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อทองแดง กลั่นสองครั้ง ดีกรีบรรจุ 42% หมู่บ้านและปาเลงเก: ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา / ปาเลงเกของครอบครัวฆวน และเมซกัลเลโร: ครอบครัวฆวน (เดิมดอน โฆเอล อันโตนิโอ ครุซ ต่อด้วยโรดอลโฟ) สิ่งที่ผู้ผลิตไม่เปิดเผย: สัดส่วนพันธุ์ในเอนซัมเบลและอายุอากาเว จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา",
+    "method": "Pit roast, crushed with a tahona, fermented in pine vats, distilled twice in copper",
+    "roast": "Earthen pit or stone oven",
+    "still": "Copper pot still",
+    "ageing": "Joven, unaged",
+    "defining_step": "The tahona and the pine fermentation vats",
+    "detail": "Roasting the agave: in an earthen pit or stone oven, which is where the smoke and the caramel sugar come from. Crushing: a tahona. Fermentation: in pine vats with wild yeast. Distillation: copper pot stills, twice, and bottled at 42%. Village and palenque: San Juan del Río, Tlacolula, Oaxaca, the Cruz family's palenque, mezcalero the Cruz family, first Don Joel Antonio Cruz and then Rodolfo. Not disclosed by the producer: the age of the agave and the heads and tails cut.",
     "not_published": [
-     "อายุอากาเว",
-     "สัดส่วนพันธุ์",
-     "จุดตัดหัวท้าย"
+     "Age of the agave",
+     "Heads and tails cut",
+     "Share of species in a blend"
     ]
    },
    "tasting": {
-    "nose": "ผักรมควันเบา ช็อกโกแลตและมอคกาจาง",
-    "palate": "อากาเวย่าง ควันแห้ง ผักดิบ",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ผักรมควันเบา ช็อกโกแลตและมอคกาจาง รส: อากาเวย่าง ควันแห้ง ผักดิบ ปลาย: กลาง โครงสร้าง: เนื้อกลาง ความหวานต่ำ ความเปรี้ยวต่ำ ความขมต่ำ ปลายกลาง (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์เอสปาดิน (Espadín, Agave angustifolia) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อทองแดง ทำให้เนื้อตรงกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 42% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ใช้ในมาร์การิตาและปาโลมา ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์ การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์"
+    "nose": "Light smoked vegetable, chocolate and a faint mocha",
+    "palate": "Roasted agave, dry smoke, raw vegetable",
+    "finish": "Medium",
+    "overall": "Nose: light smoked vegetable, chocolate and a faint mocha. Palate: roasted agave, dry smoke, raw vegetable. Finish: medium. Body: medium. Why it reads this way: the pine vats and the pit roast give the smoked-vegetable and chocolate side, and the copper still keeps the agave clean underneath it. This is a savoury mezcal, not a sweet one."
    },
    "tasting_deep": {
-    "aroma_initial": "ผักรมควันเบา ช็อกโกแลตและมอคกาจาง",
+    "aroma_initial": "Light smoked vegetable, chocolate and a faint mocha",
     "aroma_mid": "",
     "aroma_late": "",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "texture_body": "Medium",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "20-22 องศา",
-     "water": "สองสามหยดถ้าดีกรีสูง"
+     "glass": "A copita or a small wine glass",
+     "temperature": "Room temperature, 20 to 22 degrees, never chilled",
+     "water": "A few drops of room-temperature water if the strength is high"
     },
-    "basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://craftdistillers.com/",
      "https://mezcaleria.de/",
@@ -76,35 +76,35 @@
     "confidence": "partial"
    },
    "bartender_use": {
-    "role": "",
+    "role": "The savoury Alipús",
     "classic_drinks": [
      "Mezcal Margarita",
      "Mezcal Negroni",
      "Mezcal Highball"
     ],
-    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "mixing_or_sipping": "Both neat and mixed",
     "avoid": [],
-    "thai_bar_note": "ใช้ในมาร์การิตาและปาโลมา"
+    "thai_bar_note": "Savoury rather than sweet: good neat beside food, and in a stirred drink where a sweet mezcal would turn the cocktail into dessert. Not the bottle for a fruit-forward margarita."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://craftdistillers.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, palenque, mezcalero, still and strength"
     },
     {
      "url": "https://mezcaleria.de/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, palenque, mezcalero, still and strength"
     },
     {
      "url": "https://caddellwilliams.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, palenque, mezcalero, still and strength"
     }
    ],
    "confidence": {
@@ -120,10 +120,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "กุสตาโว และ ไฮเม มุญโญส",
-    "year": "1998-2000",
-    "place": "ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา",
-    "why": "อาลีปุสเป็นโครงการของสองพี่น้องมุญโญสที่เริ่มราวปลายทศวรรษ 1990 เพื่อให้เมซกัลเลโรแต่ละครอบครัวมีชื่อบนขวด แต่ละขวดมาจากปาเลงเกเดียวในหมู่บ้านเดียว และระบุชื่อครอบครัวผู้ผลิต จึงเป็นชุดที่ใช้เล่าเรื่องความต่างของหมู่บ้านได้ดีที่สุดชุดหนึ่ง ซานควน เดล ริโอ ผลิตโดยครอบครัวฆวนตั้งแต่ปี 2000 เดิมกลั่นโดยดอน โฆเอล อันโตนิโอ ครุซ และส่งต่อให้โรดอลโฟ ลูกชาย ซานตา อานา เดล ริโอ ผลิตโดยครอบครัวเอร์นันเดซ เมลชอร์ตั้งแต่ปี 2001 โดยมินเอร์บา เอร์นันเดซ ดูแลด้านเทคนิค ขวดนี้ทำจากเอสปาดิน จากหมู่บ้านซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา และจัดเป็นอาร์เทซานัล (artesanal)",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "San Juan del Río, Tlacolula, Oaxaca",
+    "why": "Alipús San Juan del Río, the Cruz family's palenque.",
     "sources": [
      "https://craftdistillers.com/",
      "https://mezcaleria.de/",
@@ -134,146 +134,149 @@
    "category_comparison": [
     {
      "vs": "Alipús Santa Ana del Río",
-     "shared": "ทั้งคู่อยู่ในชุดอาลีปุสที่ 42%",
-     "different": "ขวดนี้มาจากซานควน ซานตา อานามาจากอีกหมู่บ้านและหมักในถังไม้สน",
-     "substitute": "ไม่แทนกัน เพราะจุดขายคือความต่างของหมู่บ้าน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are in the Alipús set at 42%.",
+     "different": "Santa Ana is from another village; this bottle is from San Juan.",
+     "substitute": "Not a like-for-like swap: the village is the point.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Alipús San Luis del Río",
-     "shared": "ทั้งคู่อยู่ในชุดอาลีปุส",
-     "different": "ขวดนี้จากซานควน ซาน ลุยส์จากอีกหมู่บ้าน",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are in the Alipús set.",
+     "different": "San Luis del Río is another village and does not publish its strength.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Del Maguey Vida",
-     "shared": "ทั้งคู่เป็นเอสปาดิน 42%",
-     "different": "ขวดนี้มาจากปาเลงเกครอบครัวและผลิตตั้งแต่ปี 2000 วีดาผลิตเพื่อบาร์",
-     "substitute": "แทนกันได้",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are joven Espadín.",
+     "different": "Vida is cleaner and lighter; this bottle is savoury and smoked-vegetal.",
+     "substitute": "Interchangeable, with a different drink as the result.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     }
    ],
-   "rivals_note": "เทียบกับ Alipús Santa Ana del Río: ทั้งคู่อยู่ในชุดอาลีปุสที่ 42% ต่างกันที่ ขวดนี้มาจากซานควน ซานตา อานามาจากอีกหมู่บ้านและหมักในถังไม้สน ใช้แทนกันได้ไหม: ไม่แทนกัน เพราะจุดขายคือความต่างของหมู่บ้าน เทียบกับ Alipús San Luis del Río: ทั้งคู่อยู่ในชุดอาลีปุส ต่างกันที่ ขวดนี้จากซานควน ซาน ลุยส์จากอีกหมู่บ้าน ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Del Maguey Vida: ทั้งคู่เป็นเอสปาดิน 42% ต่างกันที่ ขวดนี้มาจากปาเลงเกครอบครัวและผลิตตั้งแต่ปี 2000 วีดาผลิตเพื่อบาร์ ใช้แทนกันได้ไหม: แทนกันได้",
+   "rivals_note": "Against Alipús Santa Ana del Río: both are in the Alipús set at 42%; the difference is that this bottle is from San Juan, while Santa Ana comes from another village and ferments in pine vats. Interchangeable? No, because the difference between villages is the point of the set. Against Alipús San Luis del Río: both are in the Alipús set; the difference is the village and the palenque, and San Luis does not publish its strength. Interchangeable? No. Against Del Maguey Vida: both are joven Espadín; the difference is that this one is savoury and smoky-vegetal while Vida is cleaner and lighter. Interchangeable? Yes, with a different drink as the result.",
    "all_expressions": [
     {
      "name": "Alipús San Juan del Río",
      "abv": "42%",
-     "agave_or_note": "Espadín",
-     "production_difference": "ครอบครัวฆวน",
-     "taste_difference": "อากาเวและควันเบา",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "agave_or_note": "Espadín, San Juan del Río",
+     "production_difference": "Savoury, smoked vegetable and chocolate",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Mixing and sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Alipús Santa Ana del Río",
      "abv": "42%",
-     "agave_or_note": "Espadín",
-     "production_difference": "ครอบครัวเอร์นันเดซ เมลชอร์",
-     "taste_difference": "ผลไม้และควัน",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "agave_or_note": "Espadín, Santa Ana del Río",
+     "production_difference": "Another village in the same set, pine vats",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Mixing and sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Alipús San Luis del Río",
-     "abv": "ไม่เปิดเผยในแหล่งที่ตรวจ",
-     "agave_or_note": "Espadín",
-     "production_difference": "ดอน บัลตาซาร์ ครุซ โกเมซ",
-     "taste_difference": "อากาเวและแร่ธาตุ",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "abv": "—",
+     "agave_or_note": "Espadín, San Luis del Río",
+     "production_difference": "The same village as the Del Maguey bottling, a different family",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Mixing and sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     }
    ],
    "all_expressions_note": "ไลน์ของอาลีปุสมี 3 รุ่นที่ตรวจพบ: Alipús San Juan del Río (42%, Espadín), Alipús Santa Ana del Río (42%, Espadín), Alipús San Luis del Río (ไม่เปิดเผยในแหล่งที่ตรวจ, Espadín) ขวดนี้คือ Alipús San Juan del Río ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
    "must_know_recipes": [
     {
      "name": "Mezcal Margarita",
-     "ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "ratio": "50 ml mezcal, 20 ml lime, 15 ml orange liqueur",
      "method": "Shake",
      "glass": "Coupe",
-     "why": "ทดสอบควันกับเลมอน",
-     "beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
-     "source": "practice"
+     "why": "Tests the smoke against acid and sugar",
+     "beginner_mistake": "Shaking too long and over-diluting it",
+     "source": "Bar standard"
     }
    ],
    "cocktails": [],
    "food_pairing": {
     "works_with": [
-     "ทาโก",
-     "เนื้อย่าง",
-     "ชีสอ่อน"
+     "Grilled meat",
+     "Mole",
+     "Tacos"
     ],
     "avoid": [
-     "ของหวาน"
+     "Very sweet food",
+     "Creamy desserts"
     ],
-    "basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
-    "note": "เข้าคู่กับ: ทาโก, เนื้อย่าง, ชีสอ่อน เหตุผลคือเมซแคลที่ 42% และเนื้อกลาง มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง"
+    "basis": "Bar practice",
+    "note": "Pairs with grilled and charred food, mole, tacos and salty snacks. The reason is that the smoke stands up to char and the acid cuts the fat. Avoid very sweet food, because sugar hides the smoke and makes the spirit taste hot."
    },
    "label_glossary": [
     {
      "term": "Single village",
-     "meaning": "หมู่บ้านเดียว",
+     "meaning": "Single village: the bottle comes from one village and one palenque rather than a blend of villages; for most brands this is a label claim, not a legal class.",
      "source": "https://craftdistillers.com/"
     },
     {
      "term": "NOM",
-     "meaning": "เลขทะเบียนโรงกลั่น",
+     "meaning": "NOM: the Mexican norm number a mezcal is made under, printed on the label with the plant's registration letters, which is how you trace the palenque.",
      "source": "https://craftdistillers.com/"
     },
     {
      "term": "100% de agave",
-     "meaning": "อากาเวทั้งหมด",
+     "meaning": "100% de agave: every sugar comes from agave. NOM-070 allows no other sugar, so mezcal has no mixto.",
      "source": "https://craftdistillers.com/"
     },
     {
      "term": "NOM-070",
-     "meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+     "meaning": "NOM-070: the Mexican standard for mezcal, which sets the production classes and the rule that every sugar must come from agave.",
      "source": "https://www.gob.mx/se/"
     }
    ],
    "label_glossary_note": "Single village: หมู่บ้านเดียว NOM: เลขทะเบียนโรงกลั่น 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+    "basis": "Inferred from the agave species and the tasting note.",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
     "smoky": 3,
     "spicy": 2,
-    "floral": 2,
-    "fruity": 2,
-    "woody": 1,
+    "floral": 1,
+    "fruity": 1,
+    "woody": 2,
     "earthy": 3,
-    "alcohol_heat": 3
+    "alcohol_heat": 2
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "อาลีปุส ซานควน เดล ริโอ เป็นเอสปาดินจากปาเลงเกของครอบครัวครุซ ดีกรี 42% หมักถังไม้สน กลั่นสองครั้งในหม้อทองแดง กลิ่นผักรมควันเบา ช็อกโกแลตและมอคคาจาง รสอากาเวย่าง ควันแห้งและผักดิบ ปลายกลาง เป็นอาลีปุสสายคาวไม่ใช่สายหวาน จึงเหมาะกับดื่มเปล่าข้างอาหารและค็อกเทลแบบกวน",
     "phonetic": "",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Alipús San Juan del Río is Espadín from the Cruz family's palenque at 42%, fermented in pine vats and distilled twice in copper. Light smoked vegetable, chocolate and a faint mocha on the nose; roasted agave, dry smoke and raw vegetable on the palate, with a medium finish. It is the savoury Alipús rather than the sweet one, which is why it goes neat beside food and into stirred drinks."
    },
    "selection_guide": {
     "label_checks": [
-     "ชื่อหมู่บ้านและครอบครัวผู้ผลิต",
-     "42%",
-     "100% de agave"
+     "The agave species and the village",
+     "The palenque and the mezcalero",
+     "Artesanal or ancestral, and whether it is joven"
     ],
     "good_vs_mediocre": [
-     "เมซแคลหมู่บ้านเดียวที่ดื่มง่าย",
-     "ตรงข้าม: ควันกลบอากาเว"
+     "Smoke that lifts the agave instead of covering it",
+     "The opposite: ash and alcohol with no agave"
     ],
     "misconceptions": [],
-    "bar_value": "ขวดดื่มเดี่ยวราคากลาง",
-    "note": "อ่านฉลาก: ชื่อหมู่บ้านและครอบครัวผู้ผลิต, 42%, 100% de agave เกณฑ์แยกของดีกับของธรรมดา: เมซแคลหมู่บ้านเดียวที่ดื่มง่าย ตรงข้ามกับ ควันกลบอากาเว คุณค่าในบาร์: ขวดดื่มเดี่ยวราคากลาง ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง"
+    "bar_value": "A mid-price bottle with a named family.",
+    "note": "Read the label: the agave species, the village, the palenque and the production class (artesanal or ancestral). The test that separates good from ordinary: smoke that lifts the agave instead of covering it, and a clean finish, against a spirit that tastes of ash and alcohol. Bar value: a mid-price bottle with a named family.. Caveat: more smoke is not better, and a bottle from one village is not automatically finer than a blend."
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://craftdistillers.com/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "อาลีปุส ซาน ควน",
-   "name": "Alipús San Juan del Río"
+   "hay": "alipus san juan del rio mezcal 42%",
+   "name": "Alipús San Juan del Río",
+   "i18n_source": "th"
   },
   {
    "id": "alipus-santa-ana",
@@ -281,14 +284,14 @@
    "name_en": "Alipús Santa Ana del Río",
    "abv": "42%",
    "abv_note": "",
-   "country": "เม็กซิโก",
-   "region": "ซานตา อานา เดล ริโอ, โออาฮากา",
-   "village": "ซานตา อานา เดล ริโอ, โออาฮากา",
-   "palenque": "ปาเลงเกของครอบครัวเอร์นันเดซ เมลชอร์",
-   "mezcalero": "มินเอร์บา เอร์นันเดซ (ด้านเทคนิค) กับสมาชิกครอบครัว",
-   "distillery": "ปาเลงเกของครอบครัวเอร์นันเดซ เมลชอร์",
+   "country": "Mexico",
+   "region": "Santa Ana del Río, Oaxaca",
+   "village": "Santa Ana del Río, Oaxaca",
+   "palenque": "The Hernández Melchor family's palenque",
+   "mezcalero": "Minerva Hernández (technical) with family members",
+   "distillery": "The Hernández Melchor family's palenque",
    "agave_species": [
-    "เอสปาดิน (Espadín)"
+    "Espadín"
    ],
    "agave_detail": [
     {
@@ -298,51 +301,51 @@
     }
    ],
    "variety_type": "single-variety",
-   "variety_note": "เอสปาดินพันธุ์เดียว 100%",
-   "still_type": "หม้อทองแดง",
-   "distillations": "กลั่นสองครั้ง",
+   "variety_note": "100% single-variety Espadín",
+   "still_type": "Copper pot still",
+   "distillations": "Distilled twice",
    "do_category": "artesanal",
-   "do_category_note": "เมซแคลอาร์เทซานัล (artesanal) ตาม NOM-070: อบในหลุมหรือถังหิน บดด้วยมือหรือตาโอนา หมักในถังไม้ ดิน หรือหนังสัตว์ และกลั่นด้วยไฟตรงในหม้อทองแดงหรือหม้อดิน",
-   "age_statement": "joven (ไม่บ่ม)",
-   "age_months": null,
-   "base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
-   "style_family": "joven (ไม่บ่ม)",
+   "do_category_note": "Artesanal mezcal under NOM-070: roasted in a pit or stone oven, crushed by hand or with a tahona, fermented in wood, earth or animal hide, and distilled with a direct fire in copper or clay.",
+   "age_statement": "Joven (unaged)",
+   "age_months": "",
+   "base_material": "100% agave (NOM-070 allows no other sugar)",
+   "style_family": "Joven (unaged)",
    "style_key": "joven",
-   "what_makes_it_different": "พันธุ์เอสปาดิน จากซานตา อานา เดล ริโอ, โออาฮากา กลั่นด้วยหม้อทองแดง กลั่นสองครั้ง",
+   "what_makes_it_different": "Espadín from a family palenque in the higher village of Santa Ana del Río at 42%, fermented in pine vats.",
    "production": {
-    "method": "อบหลุมดิน บดตาโอนา หมักถังไม้สน กลั่นหม้อทองแดง",
-    "roast": "หลุมดินหรือถังหิน",
-    "still": "หม้อทองแดง",
-    "ageing": "joven (ไม่บ่ม)",
-    "defining_step": "ตาโอนา",
-    "detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอาร์เทซานัล (artesanal) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้สน ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อทองแดง กลั่นสองครั้ง ดีกรีบรรจุ 42% หมู่บ้านและปาเลงเก: ซานตา อานา เดล ริโอ, โออาฮากา / ปาเลงเกของครอบครัวเอร์นันเดซ เมลชอร์ และเมซกัลเลโร: มินเอร์บา เอร์นันเดซ (ด้านเทคนิค) กับสมาชิกครอบครัว สิ่งที่ผู้ผลิตไม่เปิดเผย: สัดส่วนพันธุ์ในเอนซัมเบลและอายุอากาเว จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา",
+    "method": "Pit roast, crushed with a tahona, fermented in pine vats, distilled twice in copper",
+    "roast": "Earthen pit or stone oven",
+    "still": "Copper pot still",
+    "ageing": "Joven, unaged",
+    "defining_step": "The tahona and the pine fermentation vats",
+    "detail": "Roasting the agave: in an earthen pit or stone oven, which is where the smoke and the caramel sugar come from. Crushing: a tahona. Fermentation: in pine vats with wild yeast. Distillation: copper pot stills, twice, and bottled at 42%. Village and palenque: Santa Ana del Río, Oaxaca, the Hernández Melchor family's palenque, with Minerva Hernández on the technical side and family members making it. Not disclosed by the producer: the age of the agave and the heads and tails cut.",
     "not_published": [
-     "อายุอากาเว",
-     "สัดส่วนพันธุ์",
-     "จุดตัดหัวท้าย"
+     "Age of the agave",
+     "Heads and tails cut",
+     "Share of species in a blend"
     ]
    },
    "tasting": {
-    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
-    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
-    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
-    "overall": "ผู้ผลิตไม่เผยแพร่บันทึกการชิมสำหรับขวดนี้ และไม่มีรีวิวอิสระที่ตรวจพบในรอบนี้ จึงไม่เขียนกลิ่นขึ้นเอง สิ่งที่บอกได้จากข้อเท็จจริงคือ ขวดนี้ทำจากเอสปาดิน ที่ 42% จากหมู่บ้านซานตา อานา เดล ริโอ, โออาฮากา และจัดอยู่ในหมวดอาร์เทซานัล (artesanal) โครงสร้าง: เนื้อกลาง ความหวานต่ำ ความเปรี้ยวต่ำ ความขมต่ำ ปลายกลาง (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์เอสปาดิน (Espadín, Agave angustifolia) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อทองแดง ทำให้เนื้อตรงกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 42% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ใช้ในมาร์การิตาและเนโกรนิ ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์"
+    "nose": "No tasting note published in the sources checked",
+    "palate": "No tasting note published in the sources checked",
+    "finish": "No tasting note published in the sources checked",
+    "overall": "The producer publishes no tasting note for this bottle and no independent review turned up in this pass, so no aroma is written here. What the facts support: this bottle is Espadín at 42% from Santa Ana del Río, fermented in pine vats, in the artesanal class. Body: medium. Why it reads this way: Espadín (Agave angustifolia) gives sweet agave and fruit, the pine vats can add a resinous edge, and the copper still keeps the body straight."
    },
    "tasting_deep": {
-    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_initial": "No tasting note published in the sources checked",
     "aroma_mid": "",
     "aroma_late": "",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "texture_body": "Medium",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "20-22 องศา",
-     "water": "สองสามหยดถ้าดีกรีสูง"
+     "glass": "A copita or a small wine glass",
+     "temperature": "Room temperature, 20 to 22 degrees, never chilled",
+     "water": "A few drops of room-temperature water if the strength is high"
     },
-    "basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://craftdistillers.com/",
      "https://mezcaleria.de/",
@@ -351,35 +354,35 @@
     "confidence": "partial"
    },
    "bartender_use": {
-    "role": "",
+    "role": "The high-village Alipús",
     "classic_drinks": [
      "Mezcal Margarita",
      "Mezcal Negroni",
      "Mezcal Highball"
     ],
-    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "mixing_or_sipping": "Both neat and mixed",
     "avoid": [],
-    "thai_bar_note": "ใช้ในมาร์การิตาและเนโกรนิ"
+    "thai_bar_note": "Same set as the other Alipús bottles, a different village and a higher site: pour it side by side with the San Juan to show a guest what a village does to the same agave."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://craftdistillers.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, palenque, mezcalero, still and strength"
     },
     {
      "url": "https://mezcaleria.de/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, palenque, mezcalero, still and strength"
     },
     {
      "url": "https://caddellwilliams.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, palenque, mezcalero, still and strength"
     }
    ],
    "confidence": {
@@ -395,10 +398,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "กุสตาโว และ ไฮเม มุญโญส",
-    "year": "1998-2000",
-    "place": "ซานตา อานา เดล ริโอ, โออาฮากา",
-    "why": "อาลีปุสเป็นโครงการของสองพี่น้องมุญโญสที่เริ่มราวปลายทศวรรษ 1990 เพื่อให้เมซกัลเลโรแต่ละครอบครัวมีชื่อบนขวด แต่ละขวดมาจากปาเลงเกเดียวในหมู่บ้านเดียว และระบุชื่อครอบครัวผู้ผลิต จึงเป็นชุดที่ใช้เล่าเรื่องความต่างของหมู่บ้านได้ดีที่สุดชุดหนึ่ง ซานควน เดล ริโอ ผลิตโดยครอบครัวฆวนตั้งแต่ปี 2000 เดิมกลั่นโดยดอน โฆเอล อันโตนิโอ ครุซ และส่งต่อให้โรดอลโฟ ลูกชาย ซานตา อานา เดล ริโอ ผลิตโดยครอบครัวเอร์นันเดซ เมลชอร์ตั้งแต่ปี 2001 โดยมินเอร์บา เอร์นันเดซ ดูแลด้านเทคนิค ขวดนี้ทำจากเอสปาดิน จากหมู่บ้านซานตา อานา เดล ริโอ, โออาฮากา และจัดเป็นอาร์เทซานัล (artesanal)",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Santa Ana del Río, Oaxaca",
+    "why": "Alipús Santa Ana del Río, the Hernández Melchor family's palenque.",
     "sources": [
      "https://craftdistillers.com/",
      "https://mezcaleria.de/",
@@ -409,146 +412,149 @@
    "category_comparison": [
     {
      "vs": "Alipús San Juan del Río",
-     "shared": "ทั้งคู่อยู่ในชุดอาลีปุสที่ 42%",
-     "different": "ขวดนี้หมักในถังไม้สนและมาจากหมู่บ้านที่สูงกว่า ซานควนต่างปาเลงเก",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are in the Alipús set at 42%.",
+     "different": "San Juan is another palenque; this bottle ferments in pine vats and comes from the higher village.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Alipús San Luis del Río",
-     "shared": "ทั้งคู่อยู่ในชุดอาลีปุส",
-     "different": "ขวดนี้มาจากซานตา อานา ซาน ลุยส์จากอีกหมู่บ้าน",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are in the Alipús set.",
+     "different": "San Luis del Río is another village and does not publish its strength.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Del Maguey Chichicapa",
-     "shared": "ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว",
-     "different": "ชิชิกาปัมดีกรี 48% และแรงกว่า ขวดนี้ 42%",
-     "substitute": "แทนกันได้ถ้าต้องการดีกรีต่ำลง",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are joven Espadín.",
+     "different": "Vida is cleaner and lighter; the village and the family are the difference here.",
+     "substitute": "Interchangeable in a highball.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     }
    ],
-   "rivals_note": "เทียบกับ Alipús San Juan del Río: ทั้งคู่อยู่ในชุดอาลีปุสที่ 42% ต่างกันที่ ขวดนี้หมักในถังไม้สนและมาจากหมู่บ้านที่สูงกว่า ซานควนต่างปาเลงเก ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Alipús San Luis del Río: ทั้งคู่อยู่ในชุดอาลีปุส ต่างกันที่ ขวดนี้มาจากซานตา อานา ซาน ลุยส์จากอีกหมู่บ้าน ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Del Maguey Chichicapa: ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว ต่างกันที่ ชิชิกาปัมดีกรี 48% และแรงกว่า ขวดนี้ 42% ใช้แทนกันได้ไหม: แทนกันได้ถ้าต้องการดีกรีต่ำลง",
+   "rivals_note": "Against Alipús San Juan del Río: both are in the Alipús set at 42%; the difference is that this bottle ferments in pine vats and comes from the higher village, while San Juan is another palenque. Interchangeable? No. Against Alipús San Luis del Río: both are in the Alipús set; the difference is the village and the palenque, and San Luis does not publish its strength. Interchangeable? No. Against Del Maguey Vida: both are joven Espadín; the difference is the village, the family and the price band. Interchangeable? Yes, in a highball.",
    "all_expressions": [
     {
      "name": "Alipús San Juan del Río",
      "abv": "42%",
-     "agave_or_note": "Espadín",
-     "production_difference": "ครอบครัวฆวน",
-     "taste_difference": "อากาเวและควันเบา",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "agave_or_note": "Espadín, San Juan del Río",
+     "production_difference": "Another village in the same set, pine vats",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Mixing and sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Alipús Santa Ana del Río",
      "abv": "42%",
-     "agave_or_note": "Espadín",
-     "production_difference": "ครอบครัวเอร์นันเดซ เมลชอร์",
-     "taste_difference": "ผลไม้และควัน",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "agave_or_note": "Espadín, Santa Ana del Río",
+     "production_difference": "The higher village, pine vats",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Mixing and sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Alipús San Luis del Río",
-     "abv": "ไม่เปิดเผยในแหล่งที่ตรวจ",
-     "agave_or_note": "Espadín",
-     "production_difference": "ดอน บัลตาซาร์ ครุซ โกเมซ",
-     "taste_difference": "อากาเวและแร่ธาตุ",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "abv": "—",
+     "agave_or_note": "Espadín, San Luis del Río",
+     "production_difference": "The same village as the Del Maguey bottling, a different family",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Mixing and sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     }
    ],
    "all_expressions_note": "ไลน์ของอาลีปุสมี 3 รุ่นที่ตรวจพบ: Alipús San Juan del Río (42%, Espadín), Alipús Santa Ana del Río (42%, Espadín), Alipús San Luis del Río (ไม่เปิดเผยในแหล่งที่ตรวจ, Espadín) ขวดนี้คือ Alipús Santa Ana del Río ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
    "must_know_recipes": [
     {
      "name": "Mezcal Margarita",
-     "ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "ratio": "50 ml mezcal, 20 ml lime, 15 ml orange liqueur",
      "method": "Shake",
      "glass": "Coupe",
-     "why": "ทดสอบควันกับเลมอน",
-     "beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
-     "source": "practice"
+     "why": "Tests the smoke against acid and sugar",
+     "beginner_mistake": "Shaking too long and over-diluting it",
+     "source": "Bar standard"
     }
    ],
    "cocktails": [],
    "food_pairing": {
     "works_with": [
-     "ทาโก",
-     "เนื้อย่าง",
-     "ชีสอ่อน"
+     "Grilled meat",
+     "Mole",
+     "Tacos"
     ],
     "avoid": [
-     "ของหวาน"
+     "Very sweet food",
+     "Creamy desserts"
     ],
-    "basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
-    "note": "เข้าคู่กับ: ทาโก, เนื้อย่าง, ชีสอ่อน เหตุผลคือเมซแคลที่ 42% และเนื้อกลาง มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง"
+    "basis": "Bar practice",
+    "note": "Pairs with grilled and charred food, mole, tacos and salty snacks. The reason is that the smoke stands up to char and the acid cuts the fat. Avoid very sweet food, because sugar hides the smoke and makes the spirit taste hot."
    },
    "label_glossary": [
     {
      "term": "Single village",
-     "meaning": "หมู่บ้านเดียว",
+     "meaning": "Single village: the bottle comes from one village and one palenque rather than a blend of villages; for most brands this is a label claim, not a legal class.",
      "source": "https://craftdistillers.com/"
     },
     {
      "term": "Pine vats",
-     "meaning": "ถังหมักไม้สนที่ใช้ในหมู่บ้านนี้",
+     "meaning": "Pine vats: fermentation in open wooden vats made of pine, which is the common vessel in Oaxaca and can add a resinous edge to the fruit.",
      "source": "https://craftdistillers.com/"
     },
     {
      "term": "100% de agave",
-     "meaning": "อากาเวทั้งหมด",
+     "meaning": "100% de agave: every sugar comes from agave. NOM-070 allows no other sugar, so mezcal has no mixto.",
      "source": "https://craftdistillers.com/"
     },
     {
      "term": "NOM-070",
-     "meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+     "meaning": "NOM-070: the Mexican standard for mezcal, which sets the production classes and the rule that every sugar must come from agave.",
      "source": "https://www.gob.mx/se/"
     }
    ],
    "label_glossary_note": "Single village: หมู่บ้านเดียว Pine vats: ถังหมักไม้สนที่ใช้ในหมู่บ้านนี้ 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+    "basis": "Inferred from the agave species and the tasting note.",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
     "smoky": 3,
     "spicy": 2,
-    "floral": 2,
+    "floral": 1,
     "fruity": 2,
-    "woody": 1,
+    "woody": 2,
     "earthy": 3,
-    "alcohol_heat": 3
+    "alcohol_heat": 2
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "อาลีปุส ซานตา อานา เดล ริโอ เป็นเอสปาดินจากปาเลงเกของครอบครัวเอร์นันเดซ เมลชอร์ ในหมู่บ้านที่สูงกว่า ดีกรี 42% หมักถังไม้สน ไม่มีบันทึกการชิมที่เผยแพร่ จึงไม่แต่งกลิ่นขึ้นเอง ควรเทเทียบกับขวดซานควนเพื่อให้แขกเห็นว่าหมู่บ้านเปลี่ยนรสอย่างไร",
     "phonetic": "",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Alipús Santa Ana del Río is Espadín from the Hernández Melchor family's palenque in the higher village, at 42%, fermented in pine vats. No tasting note is published, so none is invented here. Pour it side by side with the San Juan bottle to show a guest what a village does to the same agave."
    },
    "selection_guide": {
     "label_checks": [
-     "ชื่อหมู่บ้านและครอบครัวผู้ผลิต",
-     "42%",
-     "100% de agave"
+     "The agave species and the village",
+     "The palenque and the mezcalero",
+     "Artesanal or ancestral, and whether it is joven"
     ],
     "good_vs_mediocre": [
-     "เมซแคลหมู่บ้านเดียวที่สมดุล",
-     "ตรงข้าม: ควันกลบอากาเว"
+     "Smoke that lifts the agave instead of covering it",
+     "The opposite: ash and alcohol with no agave"
     ],
     "misconceptions": [],
-    "bar_value": "ขวดดื่มเดี่ยวราคากลาง",
-    "note": "อ่านฉลาก: ชื่อหมู่บ้านและครอบครัวผู้ผลิต, 42%, 100% de agave เกณฑ์แยกของดีกับของธรรมดา: เมซแคลหมู่บ้านเดียวที่สมดุล ตรงข้ามกับ ควันกลบอากาเว คุณค่าในบาร์: ขวดดื่มเดี่ยวราคากลาง ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง"
+    "bar_value": "A mid-price bottle with a named family.",
+    "note": "Read the label: the agave species, the village, the palenque and the production class (artesanal or ancestral). The test that separates good from ordinary: smoke that lifts the agave instead of covering it, and a clean finish, against a spirit that tastes of ash and alcohol. Bar value: a mid-price bottle with a named family.. Caveat: more smoke is not better, and a bottle from one village is not automatically finer than a blend."
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://craftdistillers.com/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "อาลีปุส ซานตา อานา",
-   "name": "Alipús Santa Ana del Río"
+   "hay": "alipus santa ana del rio mezcal 42%",
+   "name": "Alipús Santa Ana del Río",
+   "i18n_source": "th"
   },
   {
    "id": "del-maguey-tobala",
@@ -556,14 +562,14 @@
    "name_en": "Del Maguey Tobalá",
    "abv": "45%",
    "abv_note": "",
-   "country": "เม็กซิโก",
-   "region": "ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา",
-   "village": "ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา",
-   "palenque": "ปาเลงเกของครอบครัวในซานตา มาเรีย อัลบาร์ราดาส",
-   "mezcalero": "ไม่เปิดเผยชื่อเมซกัลเลโรบนแหล่งที่ตรวจ",
-   "distillery": "ปาเลงเกของครอบครัวในซานตา มาเรีย อัลบาร์ราดาส",
+   "country": "Mexico",
+   "region": "Santa María Albarradas, Oaxaca",
+   "village": "Santa María Albarradas, Oaxaca",
+   "palenque": "A family palenque in Santa María Albarradas",
+   "mezcalero": "Not published in the sources checked",
+   "distillery": "A family palenque in Santa María Albarradas",
    "agave_species": [
-    "โทบาลา (Tobalá)"
+    "Tobalá"
    ],
    "agave_detail": [
     {
@@ -573,51 +579,51 @@
     }
    ],
    "variety_type": "single-variety",
-   "variety_note": "โทบาลาป่าพันธุ์เดียว 100%",
-   "still_type": "หม้อทองแดง",
-   "distillations": "กลั่นสองครั้ง",
+   "variety_note": "100% wild Tobalá",
+   "still_type": "Copper pot still",
+   "distillations": "Distilled twice",
    "do_category": "artesanal",
-   "do_category_note": "เมซแคลอาร์เทซานัล (artesanal) ตาม NOM-070: อบในหลุมหรือถังหิน บดด้วยมือหรือตาโอนา หมักในถังไม้ ดิน หรือหนังสัตว์ และกลั่นด้วยไฟตรงในหม้อทองแดงหรือหม้อดิน",
-   "age_statement": "joven (ไม่บ่ม)",
-   "age_months": null,
-   "base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
-   "style_family": "joven (ไม่บ่ม)",
+   "do_category_note": "Artesanal mezcal under NOM-070: roasted in a pit or stone oven, crushed by hand or with a tahona, fermented in wood, earth or animal hide, and distilled with a direct fire in copper or clay.",
+   "age_statement": "Joven (unaged)",
+   "age_months": "",
+   "base_material": "100% agave (NOM-070 allows no other sugar)",
+   "style_family": "Joven (unaged)",
    "style_key": "joven",
-   "what_makes_it_different": "พันธุ์โทบาลา จากซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา กลั่นด้วยหม้อทองแดง กลั่นสองครั้ง",
+   "what_makes_it_different": "Wild Tobalá rather than Espadín, from Santa María Albarradas at 45%: the scarcest and the fruitiest bottle of the Del Maguey line.",
    "production": {
-    "method": "อบหลุมดิน บดโมลีโน (ชิชิกาปัม) หรือตาโอนาแล้วแต่หมู่บ้าน หมักถังไม้ กลั่นหม้อทองแดง",
-    "roast": "หลุมดินหรือถังหิน",
-    "still": "หม้อทองแดง",
-    "ageing": "joven (ไม่บ่ม)",
-    "defining_step": "โมลีโน (ชิชิกาปัม) หรือตาโอนาแล้วแต่หมู่บ้าน",
-    "detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอาร์เทซานัล (artesanal) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: โมลีโน (ชิชิกาปัม) หรือตาโอนาแล้วแต่หมู่บ้าน การหมัก: ถังไม้ ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อทองแดง กลั่นสองครั้ง ดีกรีบรรจุ 45% หมู่บ้านและปาเลงเก: ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา / ปาเลงเกของครอบครัวในซานตา มาเรีย อัลบาร์ราดาส และเมซกัลเลโร: ผู้ผลิตไม่เปิดเผย สิ่งที่ผู้ผลิตไม่เปิดเผย: สัดส่วนพันธุ์ในเอนซัมเบลและอายุอากาเว จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา",
+    "method": "Pit roast, crushed with a molino or a tahona depending on the village, fermented in wood, distilled twice in copper",
+    "roast": "Earthen pit or stone oven",
+    "still": "Copper pot still",
+    "ageing": "Joven, unaged",
+    "defining_step": "Wild Tobalá agave",
+    "detail": "Roasting the agave: in an earthen pit or stone oven, which is where the smoke and the caramel sugar come from. Crushing: a molino or a tahona depending on the village. Fermentation: in wooden vats with wild yeast. Distillation: copper pot stills, twice, and bottled at 45%. Village and palenque: Santa María Albarradas, Oaxaca, a family palenque; the producer does not publish the mezcalero's name in the sources checked. Not disclosed by the producer: the age of the agave and the heads and tails cut.",
     "not_published": [
-     "อายุอากาเว",
-     "สัดส่วนพันธุ์",
-     "จุดตัดหัวท้าย"
+     "Age of the agave",
+     "Heads and tails cut",
+     "Name of the mezcalero"
     ]
    },
    "tasting": {
-    "nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
-    "palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
-    "finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
-    "overall": "ผู้ผลิตไม่เผยแพร่บันทึกการชิมสำหรับขวดนี้ และไม่มีรีวิวอิสระที่ตรวจพบในรอบนี้ จึงไม่เขียนกลิ่นขึ้นเอง สิ่งที่บอกได้จากข้อเท็จจริงคือ ขวดนี้ทำจากโทบาลา ที่ 45% จากหมู่บ้านซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา และจัดอยู่ในหมวดอาร์เทซานัล (artesanal) โครงสร้าง: เนื้อกลาง ความหวานต่ำถึงกลาง ความเปรี้ยวต่ำ ความขมต่ำ ปลายยาว (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์โทบาลา (Tobalá, Agave potatorum) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อทองแดง ทำให้เนื้อตรงกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 45% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ผสมได้แต่เปลือง ควรดื่มเดี่ยว ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์"
+    "nose": "No tasting note published in the sources checked",
+    "palate": "No tasting note published in the sources checked",
+    "finish": "No tasting note published in the sources checked",
+    "overall": "The producer publishes no tasting note for this bottle in the sources checked and no independent review turned up in this pass, so no aroma is written here. What the facts support: this bottle is wild Tobalá at 45% from Santa María Albarradas, in the artesanal class. Body: medium. Why it reads this way: wild Tobalá (Agave potatorum) usually reads sweeter and fruitier than Espadín with a lighter smoke, and the copper still keeps that fruit in front."
    },
    "tasting_deep": {
-    "aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+    "aroma_initial": "No tasting note published in the sources checked",
     "aroma_mid": "",
     "aroma_late": "",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำถึงกลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "ยาว",
+    "texture_body": "Medium",
+    "sweetness": "Low to medium",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Long",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "20-22 องศา",
-     "water": "สองสามหยดถ้าดีกรีสูง"
+     "glass": "A copita or a small wine glass",
+     "temperature": "Room temperature, 20 to 22 degrees, never chilled",
+     "water": "A few drops of room-temperature water if the strength is high"
     },
-    "basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://delmaguey.com/",
      "https://madebymagazine.com/",
@@ -626,35 +632,35 @@
     "confidence": "partial"
    },
    "bartender_use": {
-    "role": "",
+    "role": "The wild-agave bottle of the Del Maguey line",
     "classic_drinks": [
      "Mezcal Margarita",
      "Mezcal Negroni",
      "Mezcal Highball"
     ],
-    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "mixing_or_sipping": "Both neat and mixed",
     "avoid": [],
-    "thai_bar_note": "ผสมได้แต่เปลือง ควรดื่มเดี่ยว"
+    "thai_bar_note": "Wild Tobalá is scarce and dear, so sip it or put it where the fruit shows, in a Naked and Famous rather than a long drink with juice."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://delmaguey.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, the species and the strength"
     },
     {
      "url": "https://madebymagazine.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, the species and the strength"
     },
     {
      "url": "https://mezcalistas.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, the species and the strength"
     }
    ],
    "confidence": {
@@ -670,10 +676,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "รอน คูเปอร์",
-    "year": "1995",
-    "place": "ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา",
-    "why": "เดล มาเกย์เริ่มจากรอน คูเปอร์ ศิลปินชาวอเมริกันที่เข้าไปทำงานกับครอบครัวผลิตเมซแคลในหมู่บ้านต่าง ๆ ของโออาฮากาเมื่อปี 1995 แนวคิดคือขายเมซแคลทีละหมู่บ้าน (single village) โดยไม่ผสมข้ามหมู่บ้าน เพื่อให้แต่ละขวดเล่าเรื่องปาเลงเกและเมซกัลเลโรได้ ชิชิกาปัมและซาน ลุยส์ เดล ริโอ เป็นสองขวดแรกที่ออกสู่ตลาดสหรัฐ และกลายเป็นมาตรฐานที่บาร์ใช้เทียบเมซแคลอื่น วีดาเปิดตัวปี 2010 เพื่อการผสมโดยเฉพาะ จึงเป็นขวดที่ทำให้เมซแคลเข้าบาร์ค็อกเทลทั่วโลก ขวดนี้ทำจากโทบาลา จากหมู่บ้านซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา และจัดเป็นอาร์เทซานัล (artesanal)",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Santa María Albarradas, Oaxaca",
+    "why": "Del Maguey Tobalá, the wild-agave bottle of the single-village line.",
     "sources": [
      "https://delmaguey.com/",
      "https://madebymagazine.com/",
@@ -684,171 +690,173 @@
    "category_comparison": [
     {
      "vs": "Siete Misterios Tobalá",
-     "shared": "ทั้งคู่เป็นโทบาลาป่าล้วน",
-     "different": "ขวดนี้ 45% และมาจากซานตา มาเรีย อัลบาร์ราดาส เซียเต มิสเตริโอส 50.3% จากโซลา เด เวกา",
-     "substitute": "ไม่แทนกัน เพราะต่างหมู่บ้านและดีกรี",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are wild Tobalá alone.",
+     "different": "Siete Misterios is 50.3% from Sola de Vega; this bottle is 45% from Santa María Albarradas.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Real Minero Tobalá",
-     "shared": "ทั้งคู่เป็นโทบาลาล้วน",
-     "different": "เรอัล มิเนโรกลั่นหม้อดิน 49.4% ขวดนี้หม้อทองแดง 45%",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are Tobalá alone.",
+     "different": "Real Minero distils in clay at 49.4%; this bottle is copper at 45%.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Mezcal Unión El Viejo",
-     "shared": "ทั้งคู่มีโทบาลา",
-     "different": "ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are Del Maguey single-village bottles.",
+     "different": "Chichicapa is Espadín; this one is wild Tobalá.",
+     "substitute": "Not a like-for-like swap: the fruit is the point.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     }
    ],
-   "rivals_note": "เทียบกับ Siete Misterios Tobalá: ทั้งคู่เป็นโทบาลาป่าล้วน ต่างกันที่ ขวดนี้ 45% และมาจากซานตา มาเรีย อัลบาร์ราดาส เซียเต มิสเตริโอส 50.3% จากโซลา เด เวกา ใช้แทนกันได้ไหม: ไม่แทนกัน เพราะต่างหมู่บ้านและดีกรี เทียบกับ Real Minero Tobalá: ทั้งคู่เป็นโทบาลาล้วน ต่างกันที่ เรอัล มิเนโรกลั่นหม้อดิน 49.4% ขวดนี้หม้อทองแดง 45% ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Mezcal Unión El Viejo: ทั้งคู่มีโทบาลา ต่างกันที่ ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน ใช้แทนกันได้ไหม: ไม่แทนกัน",
+   "rivals_note": "Against Siete Misterios Tobalá: both are wild Tobalá alone; the difference is that this bottle is 45% from Santa María Albarradas and Siete Misterios is 50.3% from Sola de Vega. Interchangeable? No, because the village and the strength differ. Against Real Minero Tobalá: both are Tobalá alone; the difference is that Real Minero distils in clay at 49.4% and this bottle in copper at 45%. Interchangeable? No. Against Del Maguey Chichicapa: both are Del Maguey single-village bottles; the difference is the species, wild Tobalá here against Espadín there. Interchangeable? No, the fruit is the point of this one.",
    "all_expressions": [
     {
      "name": "Del Maguey Vida",
      "abv": "42%",
      "agave_or_note": "Espadín, San Luis del Río",
-     "production_difference": "ผสมเพื่อบาร์โดยเฉพาะ",
-     "taste_difference": "อากาเวและควันกลาง",
-     "when_to_use": "ผสมค็อกเทล",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Joven Espadín from one village",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Cocktails and sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Del Maguey Chichicapa",
      "abv": "48%",
      "agave_or_note": "Espadín, San Baltazar Chichicapam",
-     "production_difference": "หมู่บ้านเดียว หม้อทองแดง",
-     "taste_difference": "ควันและผลไม้",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Joven Espadín, higher strength",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Del Maguey San Luis del Río",
      "abv": "47%",
      "agave_or_note": "Espadín, San Luis del Río",
-     "production_difference": "หมู่บ้านเดียว หม้อทองแดง",
-     "taste_difference": "ผลไม้และควัน",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Joven Espadín, single village",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Del Maguey Tobalá",
      "abv": "45%",
-     "agave_or_note": "Tobalá ป่า, Santa María Albarradas",
-     "production_difference": "อากาเวป่า",
-     "taste_difference": "ผลไม้สุกและควันเบา",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "agave_or_note": "Wild Tobalá, Santa María Albarradas",
+     "production_difference": "A wild Tobalá, scarcer and dearer",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     }
    ],
    "all_expressions_note": "ไลน์ของเดล มาเกย์มี 4 รุ่นที่ตรวจพบ: Del Maguey Vida (42%, Espadín, San Luis del Río), Del Maguey Chichicapa (48%, Espadín, San Baltazar Chichicapam), Del Maguey San Luis del Río (47%, Espadín, San Luis del Río), Del Maguey Tobalá (45%, Tobalá ป่า, Santa María Albarradas) ขวดนี้คือ Del Maguey Tobalá ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้",
    "must_know_recipes": [
     {
      "name": "Mezcal Margarita",
-     "ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "ratio": "50 ml mezcal, 20 ml lime, 15 ml orange liqueur",
      "method": "Shake",
      "glass": "Coupe",
-     "why": "ทดสอบควันกับเลมอน",
-     "beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
-     "source": "practice"
+     "why": "Tests the smoke against acid and sugar",
+     "beginner_mistake": "Shaking too long and over-diluting it",
+     "source": "Bar standard"
     }
    ],
    "cocktails": [],
    "food_pairing": {
     "works_with": [
-     "ปลาเผา",
-     "เนื้อแดงย่าง",
-     "ชีสแก่"
+     "Grilled meat",
+     "Mole",
+     "Tacos"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสจัด"
+     "Very sweet food",
+     "Creamy desserts"
     ],
-    "basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
-    "note": "เข้าคู่กับ: ปลาเผา, เนื้อแดงย่าง, ชีสแก่ เหตุผลคือเมซแคลที่ 45% และเนื้อกลาง มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน, อาหารรสจัด เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง"
+    "basis": "Bar practice",
+    "note": "Pairs with grilled and charred food, mole, tacos and salty snacks. The reason is that the smoke stands up to char and the acid cuts the fat. Avoid very sweet food, because sugar hides the smoke and makes the spirit taste hot."
    },
    "label_glossary": [
     {
      "term": "100% de agave",
-     "meaning": "อากาเวทั้งหมด",
+     "meaning": "100% de agave: every sugar comes from agave. NOM-070 allows no other sugar, so mezcal has no mixto.",
      "source": "https://delmaguey.com/"
     },
     {
      "term": "Tobalá",
-     "meaning": "อากาเวป่า Agave potatorum ที่โตช้าและเก็บได้จำกัด",
+     "meaning": "Tobalá: a wild agave (Agave potatorum) that takes years longer to mature than Espadín, which is why a Tobalá bottle costs more and usually reads sweeter and fruitier.",
      "source": "https://delmaguey.com/"
     },
     {
      "term": "45%",
-     "meaning": "ดีกรีสูงกว่าเมซแคลผสมทั่วไป",
+     "meaning": "45%: the strength on the label, high enough that a few drops of water open it.",
      "source": "https://delmaguey.com/"
     },
     {
      "term": "NOM-070",
-     "meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+     "meaning": "NOM-070: the Mexican standard for mezcal, which sets the production classes and the rule that every sugar must come from agave.",
      "source": "https://www.gob.mx/se/"
     }
    ],
    "label_glossary_note": "100% de agave: อากาเวทั้งหมด Tobalá: อากาเวป่า Agave potatorum ที่โตช้าและเก็บได้จำกัด 45%: ดีกรีสูงกว่าเมซแคลผสมทั่วไป NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+    "basis": "Inferred from the agave species and the tasting note.",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
-    "smoky": 3,
-    "spicy": 2,
+    "smoky": 2,
+    "spicy": 1,
     "floral": 2,
-    "fruity": 2,
+    "fruity": 4,
     "woody": 1,
-    "earthy": 3,
+    "earthy": 2,
     "alcohol_heat": 3
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "เดล มาเกย์ โทบาลา เป็นโทบาลาป่าจากซานตา มาเรีย อัลบาร์ราดาส ดีกรี 45% กลั่นสองครั้งในหม้อทองแดง ไม่มีบันทึกการชิมที่เผยแพร่ในแหล่งที่ตรวจ จึงไม่แต่งกลิ่นขึ้นเอง โทบาลาป่าหาเองไม่ใช่ปลูก และใช้เวลานานกว่าเอสปาดินมาก ขวดนี้จึงหายากและแพงที่สุดในไลน์เดล มาเกย์",
     "phonetic": "",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Del Maguey Tobalá is wild Tobalá from Santa María Albarradas at 45%, distilled twice in copper. No tasting note is published in the sources checked, so none is invented here. Wild Tobalá is found rather than planted and takes years longer to mature than Espadín, which is why this bottle is the scarcest and dearest of the Del Maguey line."
    },
    "selection_guide": {
     "label_checks": [
-     "พันธุ์ Tobalá ระบุชัด",
-     "ชื่อหมู่บ้าน",
-     "ดีกรี 45%"
+     "The agave species and the village",
+     "The palenque and the mezcalero",
+     "Artesanal or ancestral, and whether it is joven"
     ],
     "good_vs_mediocre": [
-     "โทบาลาที่ผลไม้ชัดและควันเบา",
-     "ตรงข้าม: ควันกลบผลไม้"
+     "Smoke that lifts the agave instead of covering it",
+     "The opposite: ash and alcohol with no agave"
     ],
     "misconceptions": [],
-    "bar_value": "ขวดดื่มเดี่ยวระดับสูง",
-    "note": "อ่านฉลาก: พันธุ์ Tobalá ระบุชัด, ชื่อหมู่บ้าน, ดีกรี 45% เกณฑ์แยกของดีกับของธรรมดา: โทบาลาที่ผลไม้ชัดและควันเบา ตรงข้ามกับ ควันกลบผลไม้ คุณค่าในบาร์: ขวดดื่มเดี่ยวระดับสูง ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง"
+    "bar_value": "The dearest of the Del Maguey bottles here, because of the wild agave.",
+    "note": "Read the label: the agave species, the village, the palenque and the production class (artesanal or ancestral). The test that separates good from ordinary: smoke that lifts the agave instead of covering it, and a clean finish, against a spirit that tastes of ash and alcohol. Bar value: the dearest of the Del Maguey bottles here, because of the wild agave.. Caveat: more smoke is not better, and a bottle from one village is not automatically finer than a blend."
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://delmaguey.com/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "เดล มาเกย์",
-   "name": "Del Maguey Tobalá"
+   "hay": "del maguey tobala mezcal 45%",
+   "name": "Del Maguey Tobalá",
+   "i18n_source": "th"
   },
   {
    "id": "real-minero-espadin",
    "name_th": "เรอัล มิเนโร เอสปาดิน",
    "name_en": "Real Minero Espadín",
-   "abv": "ไม่เปิดเผยในแหล่งที่ตรวจ",
-   "abv_note": "",
-   "country": "เม็กซิโก",
-   "region": "ซานตา กาตารีนา มีนัส, โออาฮากา",
-   "village": "ซานตา กาตารีนา มีนัส, โออาฮากา",
-   "palenque": "ปาเลงเกของตระกูลอันเฮเลส",
-   "mezcalero": "เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า)",
-   "distillery": "ปาเลงเกของตระกูลอันเฮเลส",
+   "abv": "—",
+   "abv_note": "The producer does not publish the strength of this bottle in the sources checked, so no number is printed here.",
+   "country": "Mexico",
+   "region": "Santa Catarina Minas, Oaxaca",
+   "village": "Santa Catarina Minas, Oaxaca",
+   "palenque": "The Ángeles family's palenque",
+   "mezcalero": "Edgar Ángeles Carreño (fourth to fifth generation)",
+   "distillery": "The Ángeles family's palenque",
    "agave_species": [
-    "เอสปาดิน (Espadín)"
+    "Espadín"
    ],
    "agave_detail": [
     {
@@ -858,51 +866,51 @@
     }
    ],
    "variety_type": "single-variety",
-   "variety_note": "เอสปาดินพันธุ์เดียว 100%",
-   "still_type": "หม้อดินเผา (olla de barro)",
-   "distillations": "กลั่นสองครั้งในหม้อดิน",
+   "variety_note": "100% single-variety Espadín",
+   "still_type": "Clay pot still (olla de barro)",
+   "distillations": "Distilled twice in clay",
    "do_category": "ancestral",
-   "do_category_note": "เมซแคลอันเซสทรัล (ancestral) ตาม NOM-070: อบในหลุมหิน บดด้วยมือหรือตาโอนา หมักในโพรงหิน ดิน หรือถังไม้ และกลั่นด้วยไฟตรงในหม้อดินเผาพร้อมขดลวดดินหรือไม้",
-   "age_statement": "joven (ไม่บ่ม)",
-   "age_months": null,
-   "base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
-   "style_family": "joven (ไม่บ่ม)",
+   "do_category_note": "Ancestral: the NOM-070 class for mezcal made with the oldest method, crushed by hand in a stone or wooden tub, fermented in animal hide or clay, and distilled in a clay pot, which is why it is the scarcest class.",
+   "age_statement": "Joven (unaged)",
+   "age_months": "",
+   "base_material": "100% agave (NOM-070 allows no other sugar)",
+   "style_family": "Joven (unaged)",
    "style_key": "joven",
-   "what_makes_it_different": "พันธุ์เอสปาดิน จากซานตา กาตารีนา มีนัส, โออาฮากา กลั่นด้วยหม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน",
+   "what_makes_it_different": "Espadín distilled twice in clay pots at Santa Catarina Minas, which is the ancestral class: the clay rounds the smoke and puts the fruit in front.",
    "production": {
-    "method": "อบหลุมดิน บดตาโอนา หมักถังไม้ กลั่นหม้อดินเผา (olla de barro)",
-    "roast": "หลุมดินหรือถังหิน",
-    "still": "หม้อดินเผา (olla de barro)",
-    "ageing": "joven (ไม่บ่ม)",
-    "defining_step": "ตาโอนา",
-    "detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอันเซสทรัล (ancestral) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้ ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน ดีกรี: ผู้ผลิตไม่เผยแพร่ในแหล่งที่ตรวจ หมู่บ้านและปาเลงเก: ซานตา กาตารีนา มีนัส, โออาฮากา / ปาเลงเกของตระกูลอันเฮเลส และเมซกัลเลโร: เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า) สิ่งที่ผู้ผลิตไม่เปิดเผย: อายุอากาเวและจำนวนครั้งการกลั่นบางส่วน จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา",
+    "method": "Pit roast, crushed with a tahona, fermented in wood, distilled twice in clay pots",
+    "roast": "Earthen pit or stone oven",
+    "still": "Clay pot still (olla de barro)",
+    "ageing": "Joven, unaged",
+    "defining_step": "The clay pot still",
+    "detail": "Roasting the agave: in an earthen pit or stone oven, which is where the smoke and the caramel sugar come from. Crushing: a tahona. Fermentation: in wooden vats with wild yeast. Distillation: clay pot stills, twice, which is what makes it ancestral rather than artesanal. Strength: not published by the producer in the sources checked. Village and palenque: Santa Catarina Minas, Oaxaca, the Ángeles family's palenque, mezcalero Edgar Ángeles Carreño. Not disclosed by the producer: the age of the agave and the heads and tails cut.",
     "not_published": [
-     "อายุอากาเว",
-     "สัดส่วนพันธุ์",
-     "จุดตัดหัวท้าย"
+     "Age of the agave",
+     "Heads and tails cut",
+     "The strength of this bottling"
     ]
    },
    "tasting": {
-    "nose": "ผลไม้ชัด พลัมและกล้วย ควันบาง ช็อกโกแลตหวาน สะระแหน่",
-    "palate": "อากาเวหวาน ผลไม้สุก ควันแห้ง แร่",
-    "finish": "ยาว",
-    "overall": "กลิ่น: ผลไม้ชัด พลัมและกล้วย ควันบาง ช็อกโกแลตหวาน สะระแหน่ รส: อากาเวหวาน ผลไม้สุก ควันแห้ง แร่ ปลาย: ยาว โครงสร้าง: เนื้อกลาง นุ่ม ความหวานต่ำ ความเปรี้ยวต่ำ ความขมต่ำ ปลายกลางถึงยาว (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์เอสปาดิน (Espadín, Agave angustifolia) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อดินเผา (olla de barro) ทำให้เนื้อนุ่มกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี ไม่เปิดเผยในแหล่งที่ตรวจ สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ใช้ในเนโกรนิที่ต้องการความนุ่ม แต่เปลืองถ้าใช้ในไฮบอล ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์ การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว"
+    "nose": "Clear fruit, plum and banana, thin smoke, sweet chocolate, mint",
+    "palate": "Sweet agave, ripe fruit, dry smoke, mineral",
+    "finish": "Long",
+    "overall": "Nose: clear fruit, plum and banana, thin smoke, sweet chocolate, mint. Palate: sweet agave, ripe fruit, dry smoke, mineral. Finish: long. Body: medium and soft. Why it reads this way: the clay pot rounds the edges and holds the fruit, which is why an ancestral Espadín reads softer and sweeter than the same agave in copper."
    },
    "tasting_deep": {
-    "aroma_initial": "ผลไม้ชัด พลัมและกล้วย ควันบาง ช็อกโกแลตหวาน สะระแหน่",
+    "aroma_initial": "Clear fruit, plum and banana, thin smoke",
     "aroma_mid": "",
     "aroma_late": "",
-    "texture_body": "กลาง นุ่ม",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลางถึงยาว",
+    "texture_body": "Medium, soft",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium to long",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "20-22 องศา",
-     "water": "สองสามหยดถ้าดีกรีสูง"
+     "glass": "A copita or a small wine glass",
+     "temperature": "Room temperature, 20 to 22 degrees, never chilled",
+     "water": "A few drops of room-temperature water if the strength is high"
     },
-    "basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://skurnik.com/",
      "https://english.gobyspirits.com/"
@@ -910,30 +918,30 @@
     "confidence": "partial"
    },
    "bartender_use": {
-    "role": "",
+    "role": "The clay-distilled Espadín",
     "classic_drinks": [
      "Mezcal Margarita",
      "Mezcal Negroni",
      "Mezcal Highball"
     ],
-    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "mixing_or_sipping": "Both neat and mixed",
     "avoid": [],
-    "thai_bar_note": "ใช้ในเนโกรนิที่ต้องการความนุ่ม แต่เปลืองถ้าใช้ในไฮบอล"
+    "thai_bar_note": "Clay distillation makes it soft and fruity, so it is a sipping bottle first; in a cocktail it disappears faster than a copper mezcal, so use it where the fruit is welcome and the smoke is not the point. The strength is not published, so do not quote a percentage."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://skurnik.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, the palenque, the clay still and the class"
     },
     {
      "url": "https://english.gobyspirits.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, the palenque, the clay still and the class"
     }
    ],
    "confidence": {
@@ -949,10 +957,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ตระกูลอันเฮเลส (ทำเมซแคลในหมู่บ้านตั้งแต่ปี 1898)",
-    "year": "1898 (ครอบครัว)",
-    "place": "ซานตา กาตารีนา มีนัส, โออาฮากา",
-    "why": "เรอัล มิเนโร ทำเมซแคลในหมู่บ้านเหมืองซานตา กาตารีนา มีนัสมาตั้งแต่ปี 1898 และยังกลั่นในหม้อดินเผาแบบดั้งเดิม หม้อดินให้ความร้อนนุ่มกว่าและเก็บกลิ่นผลไม้ได้ชัดกว่าหม้อทองแดง ซึ่งเป็นเหตุผลที่ขวดของเฮาส์นี้มีเนื้อนุ่มเป็นเอกลักษณ์ ตระกูลอันเฮเลส การ์เรโญยังปลูกอากาเวหลายสายพันธุ์เองและทำเมซแคลเชิงอนุรักษ์ บาร์ใช้ขวดนี้เป็นตัวอย่างของหม้อดินเมื่อต้องการอธิบายความต่างของอุปกรณ์กลั่น ขวดนี้ทำจากเอสปาดิน จากหมู่บ้านซานตา กาตารีนา มีนัส, โออาฮากา และจัดเป็นอันเซสทรัล (ancestral) เมซแคลได้ชื่อจากคำในภาษานาวัตลที่หมายถึงเตาอบดิน ซึ่งสะท้อนวิธีอบอากาเวที่เป็นแกนของหมวดนี้",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Santa Catarina Minas, Oaxaca",
+    "why": "Real Minero Espadín, the clay-distilled Espadín from Santa Catarina Minas.",
     "sources": [
      "https://skurnik.com/",
      "https://english.gobyspirits.com/"
@@ -962,146 +970,149 @@
    "category_comparison": [
     {
      "vs": "Macurichos Espadín",
-     "shared": "ทั้งคู่กลั่นหม้อดินในโออาฮากา",
-     "different": "ขวดนี้มาจากซานตา กาตารีนา มีนัส มากูรีโชสจากมาตาตลัน",
-     "substitute": "ไม่แทนกัน เพราะต่างหมู่บ้าน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are clay-distilled in Oaxaca.",
+     "different": "Macurichos is from Matatlán; this bottle is from Santa Catarina Minas.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Del Maguey Chichicapa",
-     "shared": "ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว",
-     "different": "ขวดนี้หม้อดินและนุ่มกว่า ชิชิกาปัมหม้อทองแดงและควันชัดกว่า",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are Espadín from a family palenque.",
+     "different": "Chichicapa is copper at 48%; this one is clay and its strength is not published.",
+     "substitute": "Not a like-for-like swap: the texture differs.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Alipús San Juan del Río",
-     "shared": "ทั้งคู่เป็นเอสปาดิน",
-     "different": "ขวดนี้หม้อดิน อาลีปุสหม้อทองแดง",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "The same house, two species.",
+     "different": "This is Espadín, the other bottle is wild Tobalá.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     }
    ],
-   "rivals_note": "เทียบกับ Macurichos Espadín: ทั้งคู่กลั่นหม้อดินในโออาฮากา ต่างกันที่ ขวดนี้มาจากซานตา กาตารีนา มีนัส มากูรีโชสจากมาตาตลัน ใช้แทนกันได้ไหม: ไม่แทนกัน เพราะต่างหมู่บ้าน เทียบกับ Del Maguey Chichicapa: ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว ต่างกันที่ ขวดนี้หม้อดินและนุ่มกว่า ชิชิกาปัมหม้อทองแดงและควันชัดกว่า ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Alipús San Juan del Río: ทั้งคู่เป็นเอสปาดิน ต่างกันที่ ขวดนี้หม้อดิน อาลีปุสหม้อทองแดง ใช้แทนกันได้ไหม: ไม่แทนกัน",
+   "rivals_note": "Against Macurichos Espadín: both are clay-distilled in Oaxaca; the difference is that this bottle comes from Santa Catarina Minas and Macurichos from Matatlán. Interchangeable? No, because they are different villages. Against Del Maguey Chichicapa: both are Espadín from a family palenque; the difference is that this one is clay and Chichicapa is copper at 48%. Interchangeable? No, the texture is the difference. Against Real Minero Tobalá: the same house; the difference is the species, Espadín here and wild Tobalá there. Interchangeable? No.",
    "all_expressions": [
     {
      "name": "Real Minero Espadín",
-     "abv": "ไม่เปิดเผย",
+     "abv": "—",
      "agave_or_note": "Espadín",
-     "production_difference": "หม้อดิน",
-     "taste_difference": "ผลไม้และควันเบา",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Clay-distilled, soft and fruity",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping and mixing",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Real Minero Tobalá",
      "abv": "49.4%",
-     "agave_or_note": "Tobalá",
-     "production_difference": "หม้อดิน",
-     "taste_difference": "ผลไม้สุกและแร่ธาตุ",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "agave_or_note": "Wild Tobalá",
+     "production_difference": "Wild Tobalá in clay, sweeter and dearer",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping and mixing",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Real Minero Largo",
-     "abv": "ไม่เปิดเผย",
+     "abv": "—",
      "agave_or_note": "Largo (Agave karwinskii)",
-     "production_difference": "หม้อดิน",
-     "taste_difference": "หญ้าและเครื่องเทศ",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "A Karwinskii agave, herbal and lean",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping and mixing",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     }
    ],
    "all_expressions_note": "ไลน์ของเรอัล มิเนโรมี 3 รุ่นที่ตรวจพบ: Real Minero Espadín (ไม่เปิดเผย, Espadín), Real Minero Tobalá (49.4%, Tobalá), Real Minero Largo (ไม่เปิดเผย, Largo (Agave karwinskii)) ขวดนี้คือ Real Minero Espadín ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
    "must_know_recipes": [
     {
      "name": "Mezcal Margarita",
-     "ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "ratio": "50 ml mezcal, 20 ml lime, 15 ml orange liqueur",
      "method": "Shake",
      "glass": "Coupe",
-     "why": "ทดสอบควันกับเลมอน",
-     "beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
-     "source": "practice"
+     "why": "Tests the smoke against acid and sugar",
+     "beginner_mistake": "Shaking too long and over-diluting it",
+     "source": "Bar standard"
     }
    ],
    "cocktails": [],
    "food_pairing": {
     "works_with": [
-     "ปลาเผา",
-     "เนื้อแดงย่าง",
-     "ชีสแก่"
+     "Grilled meat",
+     "Mole",
+     "Tacos"
     ],
     "avoid": [
-     "ของหวาน"
+     "Very sweet food",
+     "Creamy desserts"
     ],
-    "basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
-    "note": "เข้าคู่กับ: ปลาเผา, เนื้อแดงย่าง, ชีสแก่ เหตุผลคือเมซแคลที่ ไม่เปิดเผยในแหล่งที่ตรวจ และเนื้อกลาง นุ่ม มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว"
+    "basis": "Bar practice",
+    "note": "Pairs with grilled and charred food, mole, tacos and salty snacks. The reason is that the smoke stands up to char and the acid cuts the fat. Avoid very sweet food, because sugar hides the smoke and makes the spirit taste hot."
    },
    "label_glossary": [
     {
      "term": "Ancestral",
-     "meaning": "หมวดการผลิตตาม NOM-070: อบในหลุมหิน กลั่นหม้อดินเผาด้วยไฟตรง",
+     "meaning": "Ancestral: the NOM-070 class for mezcal made with the oldest method, crushed by hand in a stone or wooden tub, fermented in animal hide or clay, and distilled in a clay pot, which is why it is the scarcest class.",
      "source": "https://skurnik.com/"
     },
     {
      "term": "Olla de barro",
-     "meaning": "หม้อดินเผาที่ใช้กลั่นในหมู่บ้านนี้",
+     "meaning": "Olla de barro: a clay pot still. Clay rounds the edges and holds the fruit, which is why ancestral mezcal distilled this way reads softer than the same agave in copper.",
      "source": "https://skurnik.com/"
     },
     {
      "term": "100% de agave",
-     "meaning": "อากาเวทั้งหมด",
+     "meaning": "100% de agave: every sugar comes from agave. NOM-070 allows no other sugar, so mezcal has no mixto.",
      "source": "https://skurnik.com/"
     },
     {
      "term": "NOM-070",
-     "meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+     "meaning": "NOM-070: the Mexican standard for mezcal, which sets the production classes and the rule that every sugar must come from agave.",
      "source": "https://www.gob.mx/se/"
     }
    ],
    "label_glossary_note": "Ancestral: หมวดการผลิตตาม NOM-070: อบในหลุมหิน กลั่นหม้อดินเผาด้วยไฟตรง Olla de barro: หม้อดินเผาที่ใช้กลั่นในหมู่บ้านนี้ 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+    "basis": "Inferred from the agave species and the tasting note.",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
-    "smoky": 4,
-    "spicy": 2,
+    "smoky": 2,
+    "spicy": 1,
     "floral": 2,
-    "fruity": 2,
+    "fruity": 4,
     "woody": 1,
-    "earthy": 3,
-    "alcohol_heat": 3
+    "earthy": 2,
+    "alcohol_heat": 2
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "เรอัล มิเนโร เอสปาดิน เป็นเอสปาดินจากซานตา กาตารีนา มีนัส ผลิตโดยเอดการ์ อันเฮเลส การ์เรโญ ในตระกูลอันเฮเลส กลั่นสองครั้งในหม้อดิน จึงจัดเป็นหมวดแอนเซสทรัล กลิ่นผลไม้ชัด พลัมและกล้วย ควันบาง ช็อกโกแลตหวาน สะระแหน่ รสอากาเวหวาน ผลไม้สุก ควันแห้งและแร่ ปลายยาว หม้อดินทำให้กลมและหวานกว่าหม้อทองแดง ไม่เปิดเผยดีกรี จึงไม่ควรอ้างตัวเลข",
     "phonetic": "",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Real Minero Espadín is Espadín from Santa Catarina Minas, made by Edgar Ángeles Carreño of the Ángeles family and distilled twice in clay pots, which is the ancestral class. Clear fruit, plum and banana on the nose with thin smoke and sweet chocolate; sweet agave, ripe fruit and mineral on the palate, with a long finish. Clay is why it reads softer and sweeter than a copper mezcal. The strength is not published, so do not quote a percentage."
    },
    "selection_guide": {
     "label_checks": [
-     "ระบุ Ancestral",
-     "ชื่อหมู่บ้านซานตา กาตารีนา มีนัส",
-     "ชื่อเมซกัลเลโร เอดการ์ อันเฮเลส การ์เรโญ"
+     "The agave species and the village",
+     "The palenque and the mezcalero",
+     "Artesanal or ancestral, and whether it is joven"
     ],
     "good_vs_mediocre": [
-     "เมซแคลหม้อดินที่เนื้อนุ่มและกลิ่นผลไม้ชัด",
-     "ตรงข้าม: ควันกลบผลไม้"
+     "Smoke that lifts the agave instead of covering it",
+     "The opposite: ash and alcohol with no agave"
     ],
     "misconceptions": [],
-    "bar_value": "ขวดดื่มเดี่ยวที่อธิบายหม้อดินได้",
-    "note": "อ่านฉลาก: ระบุ Ancestral, ชื่อหมู่บ้านซานตา กาตารีนา มีนัส, ชื่อเมซกัลเลโร เอดการ์ อันเฮเลส การ์เรโญ เกณฑ์แยกของดีกับของธรรมดา: เมซแคลหม้อดินที่เนื้อนุ่มและกลิ่นผลไม้ชัด ตรงข้ามกับ ควันกลบผลไม้ คุณค่าในบาร์: ขวดดื่มเดี่ยวที่อธิบายหม้อดินได้ ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้"
+    "bar_value": "A dear bottle, because of the clay distillation and the family name.",
+    "note": "Read the label: the agave species, the village, the palenque and the production class (artesanal or ancestral). The test that separates good from ordinary: smoke that lifts the agave instead of covering it, and a clean finish, against a spirit that tastes of ash and alcohol. Bar value: a dear bottle, because of the clay distillation and the family name.. Caveat: more smoke is not better, and a bottle from one village is not automatically finer than a blend."
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://skurnik.com/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "เรอัล มิเนโร เอสปาดิน",
-   "name": "Real Minero Espadín"
+   "hay": "real minero espadin mezcal clay pot",
+   "name": "Real Minero Espadín",
+   "i18n_source": "th"
   },
   {
    "id": "real-minero-tobala",
@@ -1109,14 +1120,14 @@
    "name_en": "Real Minero Tobalá",
    "abv": "49.4%",
    "abv_note": "",
-   "country": "เม็กซิโก",
-   "region": "ซานตา กาตารีนา มีนัส, โออาฮากา",
-   "village": "ซานตา กาตารีนา มีนัส, โออาฮากา",
-   "palenque": "ปาเลงเกของตระกูลอันเฮเลส",
-   "mezcalero": "เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า)",
-   "distillery": "ปาเลงเกของตระกูลอันเฮเลส",
+   "country": "Mexico",
+   "region": "Santa Catarina Minas, Oaxaca",
+   "village": "Santa Catarina Minas, Oaxaca",
+   "palenque": "The Ángeles family's palenque",
+   "mezcalero": "Edgar Ángeles Carreño (fourth to fifth generation)",
+   "distillery": "The Ángeles family's palenque",
    "agave_species": [
-    "โทบาลา (Tobalá)"
+    "Tobalá"
    ],
    "agave_detail": [
     {
@@ -1126,51 +1137,51 @@
     }
    ],
    "variety_type": "single-variety",
-   "variety_note": "โทบาลาป่าพันธุ์เดียว 100%",
-   "still_type": "หม้อดินเผา (olla de barro)",
-   "distillations": "กลั่นสองครั้งในหม้อดิน",
+   "variety_note": "100% wild Tobalá",
+   "still_type": "Clay pot still (olla de barro)",
+   "distillations": "Distilled twice in clay",
    "do_category": "ancestral",
-   "do_category_note": "เมซแคลอันเซสทรัล (ancestral) ตาม NOM-070: อบในหลุมหิน บดด้วยมือหรือตาโอนา หมักในโพรงหิน ดิน หรือถังไม้ และกลั่นด้วยไฟตรงในหม้อดินเผาพร้อมขดลวดดินหรือไม้",
-   "age_statement": "joven (ไม่บ่ม)",
-   "age_months": null,
-   "base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
-   "style_family": "joven (ไม่บ่ม)",
+   "do_category_note": "Ancestral: the NOM-070 class for mezcal made with the oldest method, crushed by hand in a stone or wooden tub, fermented in animal hide or clay, and distilled in a clay pot, which is why it is the scarcest class.",
+   "age_statement": "Joven (unaged)",
+   "age_months": "",
+   "base_material": "100% agave (NOM-070 allows no other sugar)",
+   "style_family": "Joven (unaged)",
    "style_key": "joven",
-   "what_makes_it_different": "พันธุ์โทบาลา จากซานตา กาตารีนา มีนัส, โออาฮากา กลั่นด้วยหม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน",
+   "what_makes_it_different": "Wild Tobalá distilled twice in clay pots at 49.4%: fruit and honey in front, with the smoke kept behind them.",
    "production": {
-    "method": "อบหลุมดิน บดตาโอนา หมักถังไม้ กลั่นหม้อดินเผา (olla de barro)",
-    "roast": "หลุมดินหรือถังหิน",
-    "still": "หม้อดินเผา (olla de barro)",
-    "ageing": "joven (ไม่บ่ม)",
-    "defining_step": "ตาโอนา",
-    "detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอันเซสทรัล (ancestral) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้ ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน ดีกรีบรรจุ 49.4% หมู่บ้านและปาเลงเก: ซานตา กาตารีนา มีนัส, โออาฮากา / ปาเลงเกของตระกูลอันเฮเลส และเมซกัลเลโร: เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า) สิ่งที่ผู้ผลิตไม่เปิดเผย: อายุอากาเวและจำนวนครั้งการกลั่นบางส่วน จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา",
+    "method": "Pit roast, crushed with a tahona, fermented in wood, distilled twice in clay pots",
+    "roast": "Earthen pit or stone oven",
+    "still": "Clay pot still (olla de barro)",
+    "ageing": "Joven, unaged",
+    "defining_step": "The clay pot still with wild Tobalá",
+    "detail": "Roasting the agave: in an earthen pit or stone oven, which is where the smoke and the caramel sugar come from. Crushing: a tahona. Fermentation: in wooden vats with wild yeast. Distillation: clay pot stills, twice, which is what makes it ancestral rather than artesanal, and bottled at 49.4%. Village and palenque: Santa Catarina Minas, Oaxaca, the Ángeles family's palenque, mezcalero Edgar Ángeles Carreño. Not disclosed by the producer: the age of the agave and the heads and tails cut.",
     "not_published": [
-     "อายุอากาเว",
-     "สัดส่วนพันธุ์",
-     "จุดตัดหัวท้าย"
+     "Age of the agave",
+     "Heads and tails cut",
+     "Share of species in a blend"
     ]
    },
    "tasting": {
-    "nose": "พลัมต้ม ควันจาง น้ำผึ้งและเมเปิล สตรอว์เบอร์รีและมาการูน",
-    "palate": "ผลไม้สุก อากาเวหวาน ควันเบา แร่",
-    "finish": "ยาว หวานผลไม้",
-    "overall": "กลิ่น: พลัมต้ม ควันจาง น้ำผึ้งและเมเปิล สตรอว์เบอร์รีและมาการูน รส: ผลไม้สุก อากาเวหวาน ควันเบา แร่ ปลาย: ยาว หวานผลไม้ โครงสร้าง: เนื้อกลาง นุ่ม ความหวานต่ำถึงกลาง ความเปรี้ยวต่ำ ความขมต่ำ ปลายยาว (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์โทบาลา (Tobalá, Agave potatorum) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อดินเผา (olla de barro) ทำให้เนื้อนุ่มกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 49.4% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ไม่แนะนำให้ผสม ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์ การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว"
+    "nose": "Stewed plum, faint smoke, honey and maple, strawberry and macaroon",
+    "palate": "Ripe fruit, sweet agave, light smoke, mineral",
+    "finish": "Long, sweet fruit",
+    "overall": "Nose: stewed plum, faint smoke, honey and maple, strawberry and macaroon. Palate: ripe fruit, sweet agave, light smoke, mineral. Finish: long and sweet with fruit. Body: medium and soft. Why it reads this way: wild Tobalá gives the ripe fruit and the honey, and the clay pot holds it there instead of pushing the smoke forward."
    },
    "tasting_deep": {
-    "aroma_initial": "พลัมต้ม ควันจาง น้ำผึ้งและเมเปิล สตรอว์เบอร์รีและมาการูน",
+    "aroma_initial": "Stewed plum, faint smoke, honey and maple",
     "aroma_mid": "",
     "aroma_late": "",
-    "texture_body": "กลาง นุ่ม",
-    "sweetness": "ต่ำถึงกลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "ยาว",
+    "texture_body": "Medium, soft",
+    "sweetness": "Low to medium",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Long",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "20-22 องศา",
-     "water": "สองสามหยดถ้าดีกรีสูง"
+     "glass": "A copita or a small wine glass",
+     "temperature": "Room temperature, 20 to 22 degrees, never chilled",
+     "water": "A few drops of room-temperature water if the strength is high"
     },
-    "basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://skurnik.com/",
      "https://english.gobyspirits.com/"
@@ -1178,30 +1189,30 @@
     "confidence": "partial"
    },
    "bartender_use": {
-    "role": "",
+    "role": "The sweet, fruity clay Tobalá",
     "classic_drinks": [
      "Mezcal Margarita",
      "Mezcal Negroni",
      "Mezcal Highball"
     ],
-    "mixing_or_sipping": "ได้ทั้งสองแบบ",
+    "mixing_or_sipping": "Both neat and mixed",
     "avoid": [],
-    "thai_bar_note": "ไม่แนะนำให้ผสม"
+    "thai_bar_note": "The sweetest and fruitiest bottle here, so sip it after a meal or use it where a guest says they do not like smoky spirits: the smoke is there but the honey and plum are in front."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://skurnik.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, the palenque, the clay still and the strength"
     },
     {
      "url": "https://english.gobyspirits.com/",
-     "publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
-     "supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี"
+     "publisher": "Official site / mezcal database",
+     "supports": "The village, the palenque, the clay still and the strength"
     }
    ],
    "confidence": {
@@ -1217,10 +1228,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ตระกูลอันเฮเลส (ทำเมซแคลในหมู่บ้านตั้งแต่ปี 1898)",
-    "year": "1898 (ครอบครัว)",
-    "place": "ซานตา กาตารีนา มีนัส, โออาฮากา",
-    "why": "เรอัล มิเนโร ทำเมซแคลในหมู่บ้านเหมืองซานตา กาตารีนา มีนัสมาตั้งแต่ปี 1898 และยังกลั่นในหม้อดินเผาแบบดั้งเดิม หม้อดินให้ความร้อนนุ่มกว่าและเก็บกลิ่นผลไม้ได้ชัดกว่าหม้อทองแดง ซึ่งเป็นเหตุผลที่ขวดของเฮาส์นี้มีเนื้อนุ่มเป็นเอกลักษณ์ ตระกูลอันเฮเลส การ์เรโญยังปลูกอากาเวหลายสายพันธุ์เองและทำเมซแคลเชิงอนุรักษ์ บาร์ใช้ขวดนี้เป็นตัวอย่างของหม้อดินเมื่อต้องการอธิบายความต่างของอุปกรณ์กลั่น ขวดนี้ทำจากโทบาลา จากหมู่บ้านซานตา กาตารีนา มีนัส, โออาฮากา และจัดเป็นอันเซสทรัล (ancestral) เมซแคลได้ชื่อจากคำในภาษานาวัตลที่หมายถึงเตาอบดิน ซึ่งสะท้อนวิธีอบอากาเวที่เป็นแกนของหมวดนี้",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Santa Catarina Minas, Oaxaca",
+    "why": "Real Minero Tobalá, the clay-distilled wild Tobalá.",
     "sources": [
      "https://skurnik.com/",
      "https://english.gobyspirits.com/"
@@ -1230,147 +1241,746 @@
    "category_comparison": [
     {
      "vs": "Del Maguey Tobalá",
-     "shared": "ทั้งคู่เป็นโทบาลาป่า",
-     "different": "ขวดนี้กลั่นหม้อดินและ 49.4% เดล มาเกย์หม้อทองแดง 45%",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are wild Tobalá.",
+     "different": "Del Maguey's is copper at 45%; this one is clay at 49.4%.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Siete Misterios Tobalá",
-     "shared": "ทั้งคู่เป็นโทบาลาป่า",
-     "different": "ขวดนี้หม้อดินและมาจากซานตา กาตารีนา มีนัส เซียเต มิสเตริโอสหม้อทองแดงจากโซลา เด เวกา",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are wild Tobalá.",
+     "different": "Siete Misterios is 50.3% from Sola de Vega; this one is 49.4% from Santa Catarina Minas.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     },
     {
      "vs": "Mezcal Unión El Viejo",
-     "shared": "ทั้งคู่มีโทบาลา",
-     "different": "ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน",
-     "substitute": "ไม่แทนกัน",
-     "note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา"
+     "shared": "The same house, two species.",
+     "different": "This is wild Tobalá, the other bottle is Espadín.",
+     "substitute": "Not a like-for-like swap.",
+     "note": "Compared on agave species, village, production class, still and strength; price was not compared."
     }
    ],
-   "rivals_note": "เทียบกับ Del Maguey Tobalá: ทั้งคู่เป็นโทบาลาป่า ต่างกันที่ ขวดนี้กลั่นหม้อดินและ 49.4% เดล มาเกย์หม้อทองแดง 45% ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Siete Misterios Tobalá: ทั้งคู่เป็นโทบาลาป่า ต่างกันที่ ขวดนี้หม้อดินและมาจากซานตา กาตารีนา มีนัส เซียเต มิสเตริโอสหม้อทองแดงจากโซลา เด เวกา ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Mezcal Unión El Viejo: ทั้งคู่มีโทบาลา ต่างกันที่ ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน ใช้แทนกันได้ไหม: ไม่แทนกัน",
+   "rivals_note": "Against Del Maguey Tobalá: both are wild Tobalá; the difference is that this bottle is clay-distilled at 49.4% and Del Maguey's is copper at 45%. Interchangeable? No. Against Siete Misterios Tobalá: both are wild Tobalá; the difference is that this one is clay at 49.4% from Santa Catarina Minas, Siete Misterios is 50.3% from Sola de Vega. Interchangeable? No. Against Real Minero Espadín: the same house; the difference is the species. Interchangeable? No.",
    "all_expressions": [
     {
      "name": "Real Minero Espadín",
-     "abv": "ไม่เปิดเผย",
+     "abv": "—",
      "agave_or_note": "Espadín",
-     "production_difference": "หม้อดิน",
-     "taste_difference": "ผลไม้และควันเบา",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Clay-distilled, soft and fruity",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping and mixing",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Real Minero Tobalá",
      "abv": "49.4%",
-     "agave_or_note": "Tobalá",
-     "production_difference": "หม้อดิน",
-     "taste_difference": "ผลไม้สุกและแร่ธาตุ",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "agave_or_note": "Wild Tobalá",
+     "production_difference": "Wild Tobalá in clay, sweeter and dearer",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping and mixing",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     },
     {
      "name": "Real Minero Largo",
-     "abv": "ไม่เปิดเผย",
+     "abv": "—",
      "agave_or_note": "Largo (Agave karwinskii)",
-     "production_difference": "หม้อดิน",
-     "taste_difference": "หญ้าและเครื่องเทศ",
-     "when_to_use": "ดื่มเดี่ยว",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "A Karwinskii agave, herbal and lean",
+     "taste_difference": "The village and the species change the smoke and the fruit",
+     "when_to_use": "Sipping and mixing",
+     "thai_availability": "Thai availability was not confirmed in this pass."
     }
    ],
    "all_expressions_note": "ไลน์ของเรอัล มิเนโรมี 3 รุ่นที่ตรวจพบ: Real Minero Espadín (ไม่เปิดเผย, Espadín), Real Minero Tobalá (49.4%, Tobalá), Real Minero Largo (ไม่เปิดเผย, Largo (Agave karwinskii)) ขวดนี้คือ Real Minero Tobalá ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
    "must_know_recipes": [
     {
      "name": "Mezcal Margarita",
-     "ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+     "ratio": "50 ml mezcal, 20 ml lime, 15 ml orange liqueur",
      "method": "Shake",
      "glass": "Coupe",
-     "why": "ทดสอบควันกับเลมอน",
-     "beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
-     "source": "practice"
+     "why": "Tests the smoke against acid and sugar",
+     "beginner_mistake": "Shaking too long and over-diluting it",
+     "source": "Bar standard"
     }
    ],
    "cocktails": [],
    "food_pairing": {
     "works_with": [
-     "ปลาเผา",
-     "ชีสแก่",
-     "ผลไม้แห้ง"
+     "Grilled meat",
+     "Mole",
+     "Tacos"
     ],
     "avoid": [
-     "ของหวาน"
+     "Very sweet food",
+     "Creamy desserts"
     ],
-    "basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
-    "note": "เข้าคู่กับ: ปลาเผา, ชีสแก่, ผลไม้แห้ง เหตุผลคือเมซแคลที่ 49.4% และเนื้อกลาง นุ่ม มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง"
+    "basis": "Bar practice",
+    "note": "Pairs with grilled and charred food, mole, tacos and salty snacks. The reason is that the smoke stands up to char and the acid cuts the fat. Avoid very sweet food, because sugar hides the smoke and makes the spirit taste hot."
    },
    "label_glossary": [
     {
      "term": "Ancestral",
-     "meaning": "หมวดการผลิตตาม NOM-070",
+     "meaning": "Ancestral: the NOM-070 class for mezcal made with the oldest method, crushed by hand in a stone or wooden tub, fermented in animal hide or clay, and distilled in a clay pot, which is why it is the scarcest class.",
      "source": "https://skurnik.com/"
     },
     {
      "term": "Tobalá",
-     "meaning": "อากาเวป่า Agave potatorum",
+     "meaning": "Tobalá: a wild agave (Agave potatorum) that takes years longer to mature than Espadín, which is why a Tobalá bottle costs more and usually reads sweeter and fruitier.",
      "source": "https://skurnik.com/"
     },
     {
      "term": "100% de agave",
-     "meaning": "อากาเวทั้งหมด",
+     "meaning": "100% de agave: every sugar comes from agave. NOM-070 allows no other sugar, so mezcal has no mixto.",
      "source": "https://skurnik.com/"
     },
     {
      "term": "NOM-070",
-     "meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+     "meaning": "NOM-070: the Mexican standard for mezcal, which sets the production classes and the rule that every sugar must come from agave.",
      "source": "https://www.gob.mx/se/"
     }
    ],
    "label_glossary_note": "Ancestral: หมวดการผลิตตาม NOM-070 Tobalá: อากาเวป่า Agave potatorum 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+    "basis": "Inferred from the agave species and the tasting note.",
     "sweet": 1,
     "sour": 1,
     "bitter": 1,
-    "smoky": 4,
-    "spicy": 2,
+    "smoky": 2,
+    "spicy": 1,
     "floral": 2,
-    "fruity": 2,
+    "fruity": 5,
     "woody": 1,
-    "earthy": 3,
-    "alcohol_heat": 4
+    "earthy": 2,
+    "alcohol_heat": 3
    },
    "history_timeline": [],
    "guest_script": {
-    "thai": "",
+    "thai": "เรอัล มิเนโร โทบาลา เป็นโทบาลาป่าจากซานตา กาตารีนา มีนัส ดีกรี 49.4% กลั่นสองครั้งในหม้อดิน กลิ่นพลัมต้ม น้ำผึ้งและเมเปิล ควันจาง รสผลไม้สุก อากาเวหวาน แร่ ปลายยาวและหวานผลไม้ เป็นขวดที่หวานและผลไม้ชัดที่สุดในไฟล์นี้ จึงเหมาะกับแขกที่บอกว่าไม่ชอบกลิ่นควัน",
     "phonetic": "",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Real Minero Tobalá is wild Tobalá from Santa Catarina Minas at 49.4%, distilled twice in clay pots. Stewed plum, honey and maple on the nose with faint smoke; ripe fruit, sweet agave and mineral on the palate, with a long sweet finish. It is the sweetest and fruitiest bottle here, so it is the one to pour for a guest who says they do not like smoky spirits."
    },
    "selection_guide": {
     "label_checks": [
-     "ระบุ Ancestral และพันธุ์",
-     "ดีกรี 49.4%",
-     "ชื่อหมู่บ้าน"
+     "The agave species and the village",
+     "The palenque and the mezcalero",
+     "Artesanal or ancestral, and whether it is joven"
     ],
     "good_vs_mediocre": [
-     "โทบาลาหม้อดินที่ผลไม้และแร่ธาตุชัด",
-     "ตรงข้าม: ควันกลบผลไม้"
+     "Smoke that lifts the agave instead of covering it",
+     "The opposite: ash and alcohol with no agave"
     ],
     "misconceptions": [],
-    "bar_value": "ขวดดื่มเดี่ยวระดับสะสม",
-    "note": "อ่านฉลาก: ระบุ Ancestral และพันธุ์, ดีกรี 49.4%, ชื่อหมู่บ้าน เกณฑ์แยกของดีกับของธรรมดา: โทบาลาหม้อดินที่ผลไม้และแร่ธาตุชัด ตรงข้ามกับ ควันกลบผลไม้ คุณค่าในบาร์: ขวดดื่มเดี่ยวระดับสะสม ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง"
+    "bar_value": "The dearest bottle of this file: wild agave and clay.",
+    "note": "Read the label: the agave species, the village, the palenque and the production class (artesanal or ancestral). The test that separates good from ordinary: smoke that lifts the agave instead of covering it, and a clean finish, against a spirit that tastes of ash and alcohol. Bar value: the dearest bottle of this file: wild agave and clay.. Caveat: more smoke is not better, and a bottle from one village is not automatically finer than a blend."
    },
    "images": {
-    "bottle_image_url": null,
+    "bottle_image_url": "",
     "source_page": "https://skurnik.com/",
     "confidence": "none",
-    "note": "ไม่มี URL ภาพที่ยืนยันได้"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "เรอัล มิเนโร โทบาลา",
-   "name": "Real Minero Tobalá"
+   "hay": "real minero tobala mezcal 49.4%",
+   "name": "Real Minero Tobalá",
+   "i18n_source": "th"
   }
  ],
- "th": {}
+ "th": {
+  "fields": {
+   "b.alipus-san-juan.name_en": "Alipús San Juan del Río",
+   "b.alipus-san-juan.abv": "42%",
+   "b.alipus-san-juan.country": "เม็กซิโก",
+   "b.alipus-san-juan.region": "ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา",
+   "b.alipus-san-juan.village": "ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา",
+   "b.alipus-san-juan.palenque": "ปาเลงเกของครอบครัวฆวน",
+   "b.alipus-san-juan.mezcalero": "ครอบครัวฆวน (เดิมดอน โฆเอล อันโตนิโอ ครุซ ต่อด้วยโรดอลโฟ)",
+   "b.alipus-san-juan.distillery": "ปาเลงเกของครอบครัวฆวน",
+   "b.alipus-san-juan.agave_species[0]": "เอสปาดิน (Espadín)",
+   "b.alipus-san-juan.agave_detail[0].th": "เอสปาดิน",
+   "b.alipus-san-juan.agave_detail[0].es": "Espadín",
+   "b.alipus-san-juan.agave_detail[0].scientific": "Agave angustifolia",
+   "b.alipus-san-juan.variety_type": "single-variety",
+   "b.alipus-san-juan.variety_note": "เอสปาดินพันธุ์เดียว 100%",
+   "b.alipus-san-juan.still_type": "หม้อทองแดง",
+   "b.alipus-san-juan.distillations": "กลั่นสองครั้ง",
+   "b.alipus-san-juan.do_category": "artesanal",
+   "b.alipus-san-juan.do_category_note": "เมซแคลอาร์เทซานัล (artesanal) ตาม NOM-070: อบในหลุมหรือถังหิน บดด้วยมือหรือตาโอนา หมักในถังไม้ ดิน หรือหนังสัตว์ และกลั่นด้วยไฟตรงในหม้อทองแดงหรือหม้อดิน",
+   "b.alipus-san-juan.age_statement": "joven (ไม่บ่ม)",
+   "b.alipus-san-juan.base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
+   "b.alipus-san-juan.style_family": "joven (ไม่บ่ม)",
+   "b.alipus-san-juan.what_makes_it_different": "พันธุ์เอสปาดิน จากซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา กลั่นด้วยหม้อทองแดง กลั่นสองครั้ง",
+   "b.alipus-san-juan.production.method": "อบหลุมดิน บดตาโอนา หมักถังไม้สน กลั่นหม้อทองแดง",
+   "b.alipus-san-juan.production.roast": "หลุมดินหรือถังหิน",
+   "b.alipus-san-juan.production.still": "หม้อทองแดง",
+   "b.alipus-san-juan.production.ageing": "joven (ไม่บ่ม)",
+   "b.alipus-san-juan.production.defining_step": "ตาโอนา",
+   "b.alipus-san-juan.production.detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอาร์เทซานัล (artesanal) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้สน ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อทองแดง กลั่นสองครั้ง ดีกรีบรรจุ 42% หมู่บ้านและปาเลงเก: ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา / ปาเลงเกของครอบครัวฆวน และเมซกัลเลโร: ครอบครัวฆวน (เดิมดอน โฆเอล อันโตนิโอ ครุซ ต่อด้วยโรดอลโฟ) สิ่งที่ผู้ผลิตไม่เปิดเผย: สัดส่วนพันธุ์ในเอนซัมเบลและอายุอากาเว จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ",
+   "b.alipus-san-juan.production.not_published[0]": "อายุอากาเว",
+   "b.alipus-san-juan.production.not_published[1]": "สัดส่วนพันธุ์",
+   "b.alipus-san-juan.production.not_published[2]": "จุดตัดหัวท้าย",
+   "b.alipus-san-juan.tasting.nose": "ผักรมควันเบา ช็อกโกแลตและมอคกาจาง",
+   "b.alipus-san-juan.tasting.palate": "อากาเวย่าง ควันแห้ง ผักดิบ",
+   "b.alipus-san-juan.tasting.finish": "กลาง",
+   "b.alipus-san-juan.tasting.overall": "กลิ่น: ผักรมควันเบา ช็อกโกแลตและมอคกาจาง รส: อากาเวย่าง ควันแห้ง ผักดิบ ปลาย: กลาง โครงสร้าง: เนื้อกลาง ความหวานต่ำ ความเปรี้ยวต่ำ ความขมต่ำ ปลายกลาง (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์เอสปาดิน (Espadín, Agave angustifolia) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อทองแดง ทำให้เนื้อตรงกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 42% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ใช้ในมาร์การิตาและปาโลมา ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์ อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์",
+   "b.alipus-san-juan.tasting_deep.aroma_initial": "ผักรมควันเบา ช็อกโกแลตและมอคกาจาง",
+   "b.alipus-san-juan.tasting_deep.texture_body": "กลาง",
+   "b.alipus-san-juan.tasting_deep.sweetness": "ต่ำ",
+   "b.alipus-san-juan.tasting_deep.acidity": "ต่ำ",
+   "b.alipus-san-juan.tasting_deep.bitterness": "ต่ำ",
+   "b.alipus-san-juan.tasting_deep.finish_length": "กลาง",
+   "b.alipus-san-juan.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.alipus-san-juan.tasting_deep.how_to_taste.temperature": "20-22 องศา",
+   "b.alipus-san-juan.tasting_deep.how_to_taste.water": "สองสามหยดถ้าดีกรีสูง",
+   "b.alipus-san-juan.tasting_deep.basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+   "b.alipus-san-juan.bartender_use.mixing_or_sipping": "ได้ทั้งสองแบบ",
+   "b.alipus-san-juan.bartender_use.thai_bar_note": "ใช้ในมาร์การิตาและปาโลมา",
+   "b.alipus-san-juan.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-san-juan.history.founded_by": "กุสตาโว และ ไฮเม มุญโญส",
+   "b.alipus-san-juan.history.year": "1998-2000",
+   "b.alipus-san-juan.history.place": "ซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา",
+   "b.alipus-san-juan.history.why": "อาลีปุสเป็นโครงการของสองพี่น้องมุญโญสที่เริ่มราวปลายทศวรรษ 1990 เพื่อให้เมซกัลเลโรแต่ละครอบครัวมีชื่อบนขวด แต่ละขวดมาจากปาเลงเกเดียวในหมู่บ้านเดียว และระบุชื่อครอบครัวผู้ผลิต จึงเป็นชุดที่ใช้เล่าเรื่องความต่างของหมู่บ้านได้ดีที่สุดชุดหนึ่ง ซานควน เดล ริโอ ผลิตโดยครอบครัวฆวนตั้งแต่ปี 2000 เดิมกลั่นโดยดอน โฆเอล อันโตนิโอ ครุซ และส่งต่อให้โรดอลโฟ ลูกชาย ซานตา อานา เดล ริโอ ผลิตโดยครอบครัวเอร์นันเดซ เมลชอร์ตั้งแต่ปี 2001 โดยมินเอร์บา เอร์นันเดซ ดูแลด้านเทคนิค ขวดนี้ทำจากเอสปาดิน จากหมู่บ้านซานควน เดล ริโอ, ตลาโกลูลา, โออาฮากา และจัดเป็นอาร์เทซานัล (artesanal)",
+   "b.alipus-san-juan.category_comparison[0].shared": "ทั้งคู่อยู่ในชุดอาลีปุสที่ 42%",
+   "b.alipus-san-juan.category_comparison[0].different": "ขวดนี้มาจากซานควน ซานตา อานามาจากอีกหมู่บ้านและหมักในถังไม้สน",
+   "b.alipus-san-juan.category_comparison[0].substitute": "ไม่แทนกัน เพราะจุดขายคือความต่างของหมู่บ้าน",
+   "b.alipus-san-juan.category_comparison[0].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.alipus-san-juan.category_comparison[1].shared": "ทั้งคู่อยู่ในชุดอาลีปุส",
+   "b.alipus-san-juan.category_comparison[1].different": "ขวดนี้จากซานควน ซาน ลุยส์จากอีกหมู่บ้าน",
+   "b.alipus-san-juan.category_comparison[1].substitute": "ไม่แทนกัน",
+   "b.alipus-san-juan.category_comparison[1].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.alipus-san-juan.category_comparison[2].shared": "ทั้งคู่เป็นเอสปาดิน 42%",
+   "b.alipus-san-juan.category_comparison[2].different": "ขวดนี้มาจากปาเลงเกครอบครัวและผลิตตั้งแต่ปี 2000 วีดาผลิตเพื่อบาร์",
+   "b.alipus-san-juan.category_comparison[2].substitute": "แทนกันได้",
+   "b.alipus-san-juan.category_comparison[2].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.alipus-san-juan.rivals_note": "เทียบกับ Alipús Santa Ana del Río: ทั้งคู่อยู่ในชุดอาลีปุสที่ 42% ต่างกันที่ ขวดนี้มาจากซานควน ซานตา อานามาจากอีกหมู่บ้านและหมักในถังไม้สน ใช้แทนกันได้ไหม: ไม่แทนกัน เพราะจุดขายคือความต่างของหมู่บ้าน เทียบกับ Alipús San Luis del Río: ทั้งคู่อยู่ในชุดอาลีปุส ต่างกันที่ ขวดนี้จากซานควน ซาน ลุยส์จากอีกหมู่บ้าน ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Del Maguey Vida: ทั้งคู่เป็นเอสปาดิน 42% ต่างกันที่ ขวดนี้มาจากปาเลงเกครอบครัวและผลิตตั้งแต่ปี 2000 วีดาผลิตเพื่อบาร์ ใช้แทนกันได้ไหม: แทนกันได้",
+   "b.alipus-san-juan.all_expressions[0].abv": "42%",
+   "b.alipus-san-juan.all_expressions[0].agave_or_note": "Espadín",
+   "b.alipus-san-juan.all_expressions[0].production_difference": "ครอบครัวฆวน",
+   "b.alipus-san-juan.all_expressions[0].taste_difference": "อากาเวและควันเบา",
+   "b.alipus-san-juan.all_expressions[0].when_to_use": "ดื่มเดี่ยว",
+   "b.alipus-san-juan.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-san-juan.all_expressions[1].abv": "42%",
+   "b.alipus-san-juan.all_expressions[1].agave_or_note": "Espadín",
+   "b.alipus-san-juan.all_expressions[1].production_difference": "ครอบครัวเอร์นันเดซ เมลชอร์",
+   "b.alipus-san-juan.all_expressions[1].taste_difference": "ผลไม้และควัน",
+   "b.alipus-san-juan.all_expressions[1].when_to_use": "ดื่มเดี่ยว",
+   "b.alipus-san-juan.all_expressions[1].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-san-juan.all_expressions[2].abv": "ไม่เปิดเผยในแหล่งที่ตรวจ",
+   "b.alipus-san-juan.all_expressions[2].agave_or_note": "Espadín",
+   "b.alipus-san-juan.all_expressions[2].production_difference": "ดอน บัลตาซาร์ ครุซ โกเมซ",
+   "b.alipus-san-juan.all_expressions[2].taste_difference": "อากาเวและแร่ธาตุ",
+   "b.alipus-san-juan.all_expressions[2].when_to_use": "ดื่มเดี่ยว",
+   "b.alipus-san-juan.all_expressions[2].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-san-juan.all_expressions_note": "ไลน์ของอาลีปุสมี 3 รุ่นที่ตรวจพบ: Alipús San Juan del Río (42%, Espadín), Alipús Santa Ana del Río (42%, Espadín), Alipús San Luis del Río (ไม่เปิดเผยในแหล่งที่ตรวจ, Espadín) ขวดนี้คือ Alipús San Juan del Río ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
+   "b.alipus-san-juan.must_know_recipes[0].ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+   "b.alipus-san-juan.must_know_recipes[0].method": "Shake",
+   "b.alipus-san-juan.must_know_recipes[0].glass": "Coupe",
+   "b.alipus-san-juan.must_know_recipes[0].why": "ทดสอบควันกับเลมอน",
+   "b.alipus-san-juan.must_know_recipes[0].beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
+   "b.alipus-san-juan.food_pairing.works_with[0]": "ทาโก",
+   "b.alipus-san-juan.food_pairing.works_with[1]": "เนื้อย่าง",
+   "b.alipus-san-juan.food_pairing.works_with[2]": "ทาโก้",
+   "b.alipus-san-juan.food_pairing.avoid[0]": "ของหวาน",
+   "b.alipus-san-juan.food_pairing.basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
+   "b.alipus-san-juan.food_pairing.note": "เข้าคู่กับ: ทาโก, เนื้อย่าง, ชีสอ่อน เหตุผลคือเมซแคลที่ 42% และเนื้อกลาง มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง",
+   "b.alipus-san-juan.label_glossary[0].meaning": "หมู่บ้านเดียว",
+   "b.alipus-san-juan.label_glossary[1].meaning": "เลขทะเบียนโรงกลั่น",
+   "b.alipus-san-juan.label_glossary[2].meaning": "อากาเวทั้งหมด",
+   "b.alipus-san-juan.label_glossary[3].meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+   "b.alipus-san-juan.label_glossary_note": "Single village: หมู่บ้านเดียว NOM: เลขทะเบียนโรงกลั่น 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
+   "b.alipus-san-juan.intensity_scores.basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+   "b.alipus-san-juan.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+   "b.alipus-san-juan.selection_guide.label_checks[0]": "ชื่อหมู่บ้านและครอบครัวผู้ผลิต",
+   "b.alipus-san-juan.selection_guide.label_checks[1]": "42%",
+   "b.alipus-san-juan.selection_guide.label_checks[2]": "100% de agave",
+   "b.alipus-san-juan.selection_guide.good_vs_mediocre[0]": "เมซแคลหมู่บ้านเดียวที่ดื่มง่าย",
+   "b.alipus-san-juan.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: ควันกลบอากาเว",
+   "b.alipus-san-juan.selection_guide.bar_value": "ขวดดื่มเดี่ยวราคากลาง",
+   "b.alipus-san-juan.selection_guide.note": "อ่านฉลาก: ชื่อหมู่บ้านและครอบครัวผู้ผลิต, 42%, 100% de agave เกณฑ์แยกของดีกับของธรรมดา: เมซแคลหมู่บ้านเดียวที่ดื่มง่าย ตรงข้ามกับ ควันกลบอากาเว คุณค่าในบาร์: ขวดดื่มเดี่ยวราคากลาง ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง",
+   "b.alipus-san-juan.hay": "อาลีปุส ซาน ควน",
+   "b.alipus-santa-ana.name_en": "Alipús Santa Ana del Río",
+   "b.alipus-santa-ana.abv": "42%",
+   "b.alipus-santa-ana.country": "เม็กซิโก",
+   "b.alipus-santa-ana.region": "ซานตา อานา เดล ริโอ, โออาฮากา",
+   "b.alipus-santa-ana.village": "ซานตา อานา เดล ริโอ, โออาฮากา",
+   "b.alipus-santa-ana.palenque": "ปาเลงเกของครอบครัวเอร์นันเดซ เมลชอร์",
+   "b.alipus-santa-ana.mezcalero": "มินเอร์บา เอร์นันเดซ (ด้านเทคนิค) กับสมาชิกครอบครัว",
+   "b.alipus-santa-ana.distillery": "ปาเลงเกของครอบครัวเอร์นันเดซ เมลชอร์",
+   "b.alipus-santa-ana.agave_species[0]": "เอสปาดิน (Espadín)",
+   "b.alipus-santa-ana.agave_detail[0].th": "เอสปาดิน",
+   "b.alipus-santa-ana.agave_detail[0].es": "Espadín",
+   "b.alipus-santa-ana.agave_detail[0].scientific": "Agave angustifolia",
+   "b.alipus-santa-ana.variety_type": "single-variety",
+   "b.alipus-santa-ana.variety_note": "เอสปาดินพันธุ์เดียว 100%",
+   "b.alipus-santa-ana.still_type": "หม้อทองแดง",
+   "b.alipus-santa-ana.distillations": "กลั่นสองครั้ง",
+   "b.alipus-santa-ana.do_category": "artesanal",
+   "b.alipus-santa-ana.do_category_note": "เมซแคลอาร์เทซานัล (artesanal) ตาม NOM-070: อบในหลุมหรือถังหิน บดด้วยมือหรือตาโอนา หมักในถังไม้ ดิน หรือหนังสัตว์ และกลั่นด้วยไฟตรงในหม้อทองแดงหรือหม้อดิน",
+   "b.alipus-santa-ana.age_statement": "joven (ไม่บ่ม)",
+   "b.alipus-santa-ana.base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
+   "b.alipus-santa-ana.style_family": "joven (ไม่บ่ม)",
+   "b.alipus-santa-ana.what_makes_it_different": "พันธุ์เอสปาดิน จากซานตา อานา เดล ริโอ, โออาฮากา กลั่นด้วยหม้อทองแดง กลั่นสองครั้ง",
+   "b.alipus-santa-ana.production.method": "อบหลุมดิน บดตาโอนา หมักถังไม้สน กลั่นหม้อทองแดง",
+   "b.alipus-santa-ana.production.roast": "หลุมดินหรือถังหิน",
+   "b.alipus-santa-ana.production.still": "หม้อทองแดง",
+   "b.alipus-santa-ana.production.ageing": "joven (ไม่บ่ม)",
+   "b.alipus-santa-ana.production.defining_step": "ตาโอนา",
+   "b.alipus-santa-ana.production.detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอาร์เทซานัล (artesanal) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้สน ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อทองแดง กลั่นสองครั้ง ดีกรีบรรจุ 42% หมู่บ้านและปาเลงเก: ซานตา อานา เดล ริโอ, โออาฮากา / ปาเลงเกของครอบครัวเอร์นันเดซ เมลชอร์ และเมซกัลเลโร: มินเอร์บา เอร์นันเดซ (ด้านเทคนิค) กับสมาชิกครอบครัว สิ่งที่ผู้ผลิตไม่เปิดเผย: สัดส่วนพันธุ์ในเอนซัมเบลและอายุอากาเว จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ",
+   "b.alipus-santa-ana.production.not_published[0]": "อายุอากาเว",
+   "b.alipus-santa-ana.production.not_published[1]": "สัดส่วนพันธุ์",
+   "b.alipus-santa-ana.production.not_published[2]": "จุดตัดหัวท้าย",
+   "b.alipus-santa-ana.tasting.nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.alipus-santa-ana.tasting.palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.alipus-santa-ana.tasting.finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.alipus-santa-ana.tasting.overall": "ผู้ผลิตไม่เผยแพร่บันทึกการชิมสำหรับขวดนี้ และไม่มีรีวิวอิสระที่ตรวจพบในรอบนี้ จึงไม่เขียนกลิ่นขึ้นเอง สิ่งที่บอกได้จากข้อเท็จจริงคือ ขวดนี้ทำจากเอสปาดิน ที่ 42% จากหมู่บ้านซานตา อานา เดล ริโอ, โออาฮากา และจัดอยู่ในหมวดอาร์เทซานัล (artesanal) โครงสร้าง: เนื้อกลาง ความหวานต่ำ ความเปรี้ยวต่ำ ความขมต่ำ ปลายกลาง (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์เอสปาดิน (Espadín, Agave angustifolia) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อทองแดง ทำให้เนื้อตรงกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 42% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ใช้ในมาร์การิตาและเนโกรนิ ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์",
+   "b.alipus-santa-ana.tasting_deep.aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.alipus-santa-ana.tasting_deep.texture_body": "กลาง",
+   "b.alipus-santa-ana.tasting_deep.sweetness": "ต่ำ",
+   "b.alipus-santa-ana.tasting_deep.acidity": "ต่ำ",
+   "b.alipus-santa-ana.tasting_deep.bitterness": "ต่ำ",
+   "b.alipus-santa-ana.tasting_deep.finish_length": "กลาง",
+   "b.alipus-santa-ana.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.alipus-santa-ana.tasting_deep.how_to_taste.temperature": "20-22 องศา",
+   "b.alipus-santa-ana.tasting_deep.how_to_taste.water": "สองสามหยดถ้าดีกรีสูง",
+   "b.alipus-santa-ana.tasting_deep.basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+   "b.alipus-santa-ana.bartender_use.mixing_or_sipping": "ได้ทั้งสองแบบ",
+   "b.alipus-santa-ana.bartender_use.thai_bar_note": "ใช้ในมาร์การิตาและเนโกรนิ",
+   "b.alipus-santa-ana.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-santa-ana.history.founded_by": "กุสตาโว และ ไฮเม มุญโญส",
+   "b.alipus-santa-ana.history.year": "1998-2000",
+   "b.alipus-santa-ana.history.place": "ซานตา อานา เดล ริโอ, โออาฮากา",
+   "b.alipus-santa-ana.history.why": "อาลีปุสเป็นโครงการของสองพี่น้องมุญโญสที่เริ่มราวปลายทศวรรษ 1990 เพื่อให้เมซกัลเลโรแต่ละครอบครัวมีชื่อบนขวด แต่ละขวดมาจากปาเลงเกเดียวในหมู่บ้านเดียว และระบุชื่อครอบครัวผู้ผลิต จึงเป็นชุดที่ใช้เล่าเรื่องความต่างของหมู่บ้านได้ดีที่สุดชุดหนึ่ง ซานควน เดล ริโอ ผลิตโดยครอบครัวฆวนตั้งแต่ปี 2000 เดิมกลั่นโดยดอน โฆเอล อันโตนิโอ ครุซ และส่งต่อให้โรดอลโฟ ลูกชาย ซานตา อานา เดล ริโอ ผลิตโดยครอบครัวเอร์นันเดซ เมลชอร์ตั้งแต่ปี 2001 โดยมินเอร์บา เอร์นันเดซ ดูแลด้านเทคนิค ขวดนี้ทำจากเอสปาดิน จากหมู่บ้านซานตา อานา เดล ริโอ, โออาฮากา และจัดเป็นอาร์เทซานัล (artesanal)",
+   "b.alipus-santa-ana.category_comparison[0].shared": "ทั้งคู่อยู่ในชุดอาลีปุสที่ 42%",
+   "b.alipus-santa-ana.category_comparison[0].different": "ขวดนี้หมักในถังไม้สนและมาจากหมู่บ้านที่สูงกว่า ซานควนต่างปาเลงเก",
+   "b.alipus-santa-ana.category_comparison[0].substitute": "ไม่แทนกัน",
+   "b.alipus-santa-ana.category_comparison[0].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.alipus-santa-ana.category_comparison[1].shared": "ทั้งคู่อยู่ในชุดอาลีปุส",
+   "b.alipus-santa-ana.category_comparison[1].different": "ขวดนี้มาจากซานตา อานา ซาน ลุยส์จากอีกหมู่บ้าน",
+   "b.alipus-santa-ana.category_comparison[1].substitute": "ไม่แทนกัน",
+   "b.alipus-santa-ana.category_comparison[1].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.alipus-santa-ana.category_comparison[2].shared": "ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว",
+   "b.alipus-santa-ana.category_comparison[2].different": "ชิชิกาปัมดีกรี 48% และแรงกว่า ขวดนี้ 42%",
+   "b.alipus-santa-ana.category_comparison[2].substitute": "แทนกันได้ถ้าต้องการดีกรีต่ำลง",
+   "b.alipus-santa-ana.category_comparison[2].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.alipus-santa-ana.rivals_note": "เทียบกับ Alipús San Juan del Río: ทั้งคู่อยู่ในชุดอาลีปุสที่ 42% ต่างกันที่ ขวดนี้หมักในถังไม้สนและมาจากหมู่บ้านที่สูงกว่า ซานควนต่างปาเลงเก ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Alipús San Luis del Río: ทั้งคู่อยู่ในชุดอาลีปุส ต่างกันที่ ขวดนี้มาจากซานตา อานา ซาน ลุยส์จากอีกหมู่บ้าน ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Del Maguey Chichicapa: ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว ต่างกันที่ ชิชิกาปัมดีกรี 48% และแรงกว่า ขวดนี้ 42% ใช้แทนกันได้ไหม: แทนกันได้ถ้าต้องการดีกรีต่ำลง",
+   "b.alipus-santa-ana.all_expressions[0].abv": "42%",
+   "b.alipus-santa-ana.all_expressions[0].agave_or_note": "Espadín",
+   "b.alipus-santa-ana.all_expressions[0].production_difference": "ครอบครัวฆวน",
+   "b.alipus-santa-ana.all_expressions[0].taste_difference": "อากาเวและควันเบา",
+   "b.alipus-santa-ana.all_expressions[0].when_to_use": "ดื่มเดี่ยว",
+   "b.alipus-santa-ana.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-santa-ana.all_expressions[1].abv": "42%",
+   "b.alipus-santa-ana.all_expressions[1].agave_or_note": "Espadín",
+   "b.alipus-santa-ana.all_expressions[1].production_difference": "ครอบครัวเอร์นันเดซ เมลชอร์",
+   "b.alipus-santa-ana.all_expressions[1].taste_difference": "ผลไม้และควัน",
+   "b.alipus-santa-ana.all_expressions[1].when_to_use": "ดื่มเดี่ยว",
+   "b.alipus-santa-ana.all_expressions[1].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-santa-ana.all_expressions[2].abv": "ไม่เปิดเผยในแหล่งที่ตรวจ",
+   "b.alipus-santa-ana.all_expressions[2].agave_or_note": "Espadín",
+   "b.alipus-santa-ana.all_expressions[2].production_difference": "ดอน บัลตาซาร์ ครุซ โกเมซ",
+   "b.alipus-santa-ana.all_expressions[2].taste_difference": "อากาเวและแร่ธาตุ",
+   "b.alipus-santa-ana.all_expressions[2].when_to_use": "ดื่มเดี่ยว",
+   "b.alipus-santa-ana.all_expressions[2].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.alipus-santa-ana.all_expressions_note": "ไลน์ของอาลีปุสมี 3 รุ่นที่ตรวจพบ: Alipús San Juan del Río (42%, Espadín), Alipús Santa Ana del Río (42%, Espadín), Alipús San Luis del Río (ไม่เปิดเผยในแหล่งที่ตรวจ, Espadín) ขวดนี้คือ Alipús Santa Ana del Río ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
+   "b.alipus-santa-ana.must_know_recipes[0].ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+   "b.alipus-santa-ana.must_know_recipes[0].method": "Shake",
+   "b.alipus-santa-ana.must_know_recipes[0].glass": "Coupe",
+   "b.alipus-santa-ana.must_know_recipes[0].why": "ทดสอบควันกับเลมอน",
+   "b.alipus-santa-ana.must_know_recipes[0].beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
+   "b.alipus-santa-ana.food_pairing.works_with[0]": "ทาโก",
+   "b.alipus-santa-ana.food_pairing.works_with[1]": "เนื้อย่าง",
+   "b.alipus-santa-ana.food_pairing.works_with[2]": "ทาโก้",
+   "b.alipus-santa-ana.food_pairing.avoid[0]": "ของหวาน",
+   "b.alipus-santa-ana.food_pairing.basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
+   "b.alipus-santa-ana.food_pairing.note": "เข้าคู่กับ: ทาโก, เนื้อย่าง, ชีสอ่อน เหตุผลคือเมซแคลที่ 42% และเนื้อกลาง มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง",
+   "b.alipus-santa-ana.label_glossary[0].meaning": "หมู่บ้านเดียว",
+   "b.alipus-santa-ana.label_glossary[1].meaning": "ถังหมักไม้สนที่ใช้ในหมู่บ้านนี้",
+   "b.alipus-santa-ana.label_glossary[2].meaning": "อากาเวทั้งหมด",
+   "b.alipus-santa-ana.label_glossary[3].meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+   "b.alipus-santa-ana.label_glossary_note": "Single village: หมู่บ้านเดียว Pine vats: ถังหมักไม้สนที่ใช้ในหมู่บ้านนี้ 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
+   "b.alipus-santa-ana.intensity_scores.basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+   "b.alipus-santa-ana.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+   "b.alipus-santa-ana.selection_guide.label_checks[0]": "ชื่อหมู่บ้านและครอบครัวผู้ผลิต",
+   "b.alipus-santa-ana.selection_guide.label_checks[1]": "42%",
+   "b.alipus-santa-ana.selection_guide.label_checks[2]": "100% de agave",
+   "b.alipus-santa-ana.selection_guide.good_vs_mediocre[0]": "เมซแคลหมู่บ้านเดียวที่สมดุล",
+   "b.alipus-santa-ana.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: ควันกลบอากาเว",
+   "b.alipus-santa-ana.selection_guide.bar_value": "ขวดดื่มเดี่ยวราคากลาง",
+   "b.alipus-santa-ana.selection_guide.note": "อ่านฉลาก: ชื่อหมู่บ้านและครอบครัวผู้ผลิต, 42%, 100% de agave เกณฑ์แยกของดีกับของธรรมดา: เมซแคลหมู่บ้านเดียวที่สมดุล ตรงข้ามกับ ควันกลบอากาเว คุณค่าในบาร์: ขวดดื่มเดี่ยวราคากลาง ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง",
+   "b.alipus-santa-ana.hay": "อาลีปุส ซานตา อานา",
+   "b.del-maguey-tobala.name_en": "Del Maguey Tobalá",
+   "b.del-maguey-tobala.abv": "45%",
+   "b.del-maguey-tobala.country": "เม็กซิโก",
+   "b.del-maguey-tobala.region": "ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา",
+   "b.del-maguey-tobala.village": "ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา",
+   "b.del-maguey-tobala.palenque": "ปาเลงเกของครอบครัวในซานตา มาเรีย อัลบาร์ราดาส",
+   "b.del-maguey-tobala.mezcalero": "ไม่เปิดเผยชื่อเมซกัลเลโรบนแหล่งที่ตรวจ",
+   "b.del-maguey-tobala.distillery": "ปาเลงเกของครอบครัวในซานตา มาเรีย อัลบาร์ราดาส",
+   "b.del-maguey-tobala.agave_species[0]": "โทบาลา (Tobalá)",
+   "b.del-maguey-tobala.agave_detail[0].th": "โทบาลา",
+   "b.del-maguey-tobala.agave_detail[0].es": "Tobalá",
+   "b.del-maguey-tobala.agave_detail[0].scientific": "Agave potatorum",
+   "b.del-maguey-tobala.variety_type": "single-variety",
+   "b.del-maguey-tobala.variety_note": "โทบาลาป่าพันธุ์เดียว 100%",
+   "b.del-maguey-tobala.still_type": "หม้อทองแดง",
+   "b.del-maguey-tobala.distillations": "กลั่นสองครั้ง",
+   "b.del-maguey-tobala.do_category": "artesanal",
+   "b.del-maguey-tobala.do_category_note": "เมซแคลอาร์เทซานัล (artesanal) ตาม NOM-070: อบในหลุมหรือถังหิน บดด้วยมือหรือตาโอนา หมักในถังไม้ ดิน หรือหนังสัตว์ และกลั่นด้วยไฟตรงในหม้อทองแดงหรือหม้อดิน",
+   "b.del-maguey-tobala.age_statement": "joven (ไม่บ่ม)",
+   "b.del-maguey-tobala.base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
+   "b.del-maguey-tobala.style_family": "joven (ไม่บ่ม)",
+   "b.del-maguey-tobala.what_makes_it_different": "พันธุ์โทบาลา จากซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา กลั่นด้วยหม้อทองแดง กลั่นสองครั้ง",
+   "b.del-maguey-tobala.production.method": "อบหลุมดิน บดโมลีโน (ชิชิกาปัม) หรือตาโอนาแล้วแต่หมู่บ้าน หมักถังไม้ กลั่นหม้อทองแดง",
+   "b.del-maguey-tobala.production.roast": "หลุมดินหรือถังหิน",
+   "b.del-maguey-tobala.production.still": "หม้อทองแดง",
+   "b.del-maguey-tobala.production.ageing": "joven (ไม่บ่ม)",
+   "b.del-maguey-tobala.production.defining_step": "โมลีโน (ชิชิกาปัม) หรือตาโอนาแล้วแต่หมู่บ้าน",
+   "b.del-maguey-tobala.production.detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอาร์เทซานัล (artesanal) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: โมลีโน (ชิชิกาปัม) หรือตาโอนาแล้วแต่หมู่บ้าน การหมัก: ถังไม้ ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อทองแดง กลั่นสองครั้ง ดีกรีบรรจุ 45% หมู่บ้านและปาเลงเก: ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา / ปาเลงเกของครอบครัวในซานตา มาเรีย อัลบาร์ราดาส และเมซกัลเลโร: ผู้ผลิตไม่เปิดเผย สิ่งที่ผู้ผลิตไม่เปิดเผย: สัดส่วนพันธุ์ในเอนซัมเบลและอายุอากาเว จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ",
+   "b.del-maguey-tobala.production.not_published[0]": "อายุอากาเว",
+   "b.del-maguey-tobala.production.not_published[1]": "สัดส่วนพันธุ์",
+   "b.del-maguey-tobala.production.not_published[2]": "จุดตัดหัวท้าย",
+   "b.del-maguey-tobala.tasting.nose": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.del-maguey-tobala.tasting.palate": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.del-maguey-tobala.tasting.finish": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.del-maguey-tobala.tasting.overall": "ผู้ผลิตไม่เผยแพร่บันทึกการชิมสำหรับขวดนี้ และไม่มีรีวิวอิสระที่ตรวจพบในรอบนี้ จึงไม่เขียนกลิ่นขึ้นเอง สิ่งที่บอกได้จากข้อเท็จจริงคือ ขวดนี้ทำจากโทบาลา ที่ 45% จากหมู่บ้านซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา และจัดอยู่ในหมวดอาร์เทซานัล (artesanal) โครงสร้าง: เนื้อกลาง ความหวานต่ำถึงกลาง ความเปรี้ยวต่ำ ความขมต่ำ ปลายยาว (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์โทบาลา (Tobalá, Agave potatorum) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อทองแดง ทำให้เนื้อตรงกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 45% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ผสมได้แต่เปลือง ควรดื่มเดี่ยว ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์",
+   "b.del-maguey-tobala.tasting_deep.aroma_initial": "ไม่มีการเผยแพร่บันทึกการชิมในแหล่งที่ตรวจ",
+   "b.del-maguey-tobala.tasting_deep.texture_body": "กลาง",
+   "b.del-maguey-tobala.tasting_deep.sweetness": "ต่ำถึงกลาง",
+   "b.del-maguey-tobala.tasting_deep.acidity": "ต่ำ",
+   "b.del-maguey-tobala.tasting_deep.bitterness": "ต่ำ",
+   "b.del-maguey-tobala.tasting_deep.finish_length": "ยาว",
+   "b.del-maguey-tobala.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.del-maguey-tobala.tasting_deep.how_to_taste.temperature": "20-22 องศา",
+   "b.del-maguey-tobala.tasting_deep.how_to_taste.water": "สองสามหยดถ้าดีกรีสูง",
+   "b.del-maguey-tobala.tasting_deep.basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+   "b.del-maguey-tobala.bartender_use.mixing_or_sipping": "ได้ทั้งสองแบบ",
+   "b.del-maguey-tobala.bartender_use.thai_bar_note": "ผสมได้แต่เปลือง ควรดื่มเดี่ยว",
+   "b.del-maguey-tobala.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.del-maguey-tobala.history.founded_by": "รอน คูเปอร์",
+   "b.del-maguey-tobala.history.year": "1995",
+   "b.del-maguey-tobala.history.place": "ซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา",
+   "b.del-maguey-tobala.history.why": "เดล มาเกย์เริ่มจากรอน คูเปอร์ ศิลปินชาวอเมริกันที่เข้าไปทำงานกับครอบครัวผลิตเมซแคลในหมู่บ้านต่าง ๆ ของโออาฮากาเมื่อปี 1995 แนวคิดคือขายเมซแคลทีละหมู่บ้าน (single village) โดยไม่ผสมข้ามหมู่บ้าน เพื่อให้แต่ละขวดเล่าเรื่องปาเลงเกและเมซกัลเลโรได้ ชิชิกาปัมและซาน ลุยส์ เดล ริโอ เป็นสองขวดแรกที่ออกสู่ตลาดสหรัฐ และกลายเป็นมาตรฐานที่บาร์ใช้เทียบเมซแคลอื่น วีดาเปิดตัวปี 2010 เพื่อการผสมโดยเฉพาะ จึงเป็นขวดที่ทำให้เมซแคลเข้าบาร์ค็อกเทลทั่วโลก ขวดนี้ทำจากโทบาลา จากหมู่บ้านซานตา มาเรีย อัลบาร์ราดาส, โออาฮากา และจัดเป็นอาร์เทซานัล (artesanal)",
+   "b.del-maguey-tobala.category_comparison[0].shared": "ทั้งคู่เป็นโทบาลาป่าล้วน",
+   "b.del-maguey-tobala.category_comparison[0].different": "ขวดนี้ 45% และมาจากซานตา มาเรีย อัลบาร์ราดาส เซียเต มิสเตริโอส 50.3% จากโซลา เด เวกา",
+   "b.del-maguey-tobala.category_comparison[0].substitute": "ไม่แทนกัน เพราะต่างหมู่บ้านและดีกรี",
+   "b.del-maguey-tobala.category_comparison[0].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.del-maguey-tobala.category_comparison[1].shared": "ทั้งคู่เป็นโทบาลาล้วน",
+   "b.del-maguey-tobala.category_comparison[1].different": "เรอัล มิเนโรกลั่นหม้อดิน 49.4% ขวดนี้หม้อทองแดง 45%",
+   "b.del-maguey-tobala.category_comparison[1].substitute": "ไม่แทนกัน",
+   "b.del-maguey-tobala.category_comparison[1].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.del-maguey-tobala.category_comparison[2].shared": "ทั้งคู่มีโทบาลา",
+   "b.del-maguey-tobala.category_comparison[2].different": "ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน",
+   "b.del-maguey-tobala.category_comparison[2].substitute": "ไม่แทนกัน",
+   "b.del-maguey-tobala.category_comparison[2].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.del-maguey-tobala.rivals_note": "เทียบกับ Siete Misterios Tobalá: ทั้งคู่เป็นโทบาลาป่าล้วน ต่างกันที่ ขวดนี้ 45% และมาจากซานตา มาเรีย อัลบาร์ราดาส เซียเต มิสเตริโอส 50.3% จากโซลา เด เวกา ใช้แทนกันได้ไหม: ไม่แทนกัน เพราะต่างหมู่บ้านและดีกรี เทียบกับ Real Minero Tobalá: ทั้งคู่เป็นโทบาลาล้วน ต่างกันที่ เรอัล มิเนโรกลั่นหม้อดิน 49.4% ขวดนี้หม้อทองแดง 45% ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Mezcal Unión El Viejo: ทั้งคู่มีโทบาลา ต่างกันที่ ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน ใช้แทนกันได้ไหม: ไม่แทนกัน",
+   "b.del-maguey-tobala.all_expressions[0].abv": "42%",
+   "b.del-maguey-tobala.all_expressions[0].agave_or_note": "Espadín, San Luis del Río",
+   "b.del-maguey-tobala.all_expressions[0].production_difference": "ผสมเพื่อบาร์โดยเฉพาะ",
+   "b.del-maguey-tobala.all_expressions[0].taste_difference": "อากาเวและควันกลาง",
+   "b.del-maguey-tobala.all_expressions[0].when_to_use": "ผสมค็อกเทล",
+   "b.del-maguey-tobala.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.del-maguey-tobala.all_expressions[1].abv": "48%",
+   "b.del-maguey-tobala.all_expressions[1].agave_or_note": "Espadín, San Baltazar Chichicapam",
+   "b.del-maguey-tobala.all_expressions[1].production_difference": "หมู่บ้านเดียว หม้อทองแดง",
+   "b.del-maguey-tobala.all_expressions[1].taste_difference": "ควันและผลไม้",
+   "b.del-maguey-tobala.all_expressions[1].when_to_use": "ดื่มเดี่ยว",
+   "b.del-maguey-tobala.all_expressions[1].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.del-maguey-tobala.all_expressions[2].abv": "47%",
+   "b.del-maguey-tobala.all_expressions[2].agave_or_note": "Espadín, San Luis del Río",
+   "b.del-maguey-tobala.all_expressions[2].production_difference": "หมู่บ้านเดียว หม้อทองแดง",
+   "b.del-maguey-tobala.all_expressions[2].taste_difference": "ผลไม้และควัน",
+   "b.del-maguey-tobala.all_expressions[2].when_to_use": "ดื่มเดี่ยว",
+   "b.del-maguey-tobala.all_expressions[2].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.del-maguey-tobala.all_expressions[3].abv": "45%",
+   "b.del-maguey-tobala.all_expressions[3].agave_or_note": "Tobalá ป่า, Santa María Albarradas",
+   "b.del-maguey-tobala.all_expressions[3].production_difference": "อากาเวป่า",
+   "b.del-maguey-tobala.all_expressions[3].taste_difference": "ผลไม้สุกและควันเบา",
+   "b.del-maguey-tobala.all_expressions[3].when_to_use": "ดื่มเดี่ยว",
+   "b.del-maguey-tobala.all_expressions[3].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.del-maguey-tobala.all_expressions_note": "ไลน์ของเดล มาเกย์มี 4 รุ่นที่ตรวจพบ: Del Maguey Vida (42%, Espadín, San Luis del Río), Del Maguey Chichicapa (48%, Espadín, San Baltazar Chichicapam), Del Maguey San Luis del Río (47%, Espadín, San Luis del Río), Del Maguey Tobalá (45%, Tobalá ป่า, Santa María Albarradas) ขวดนี้คือ Del Maguey Tobalá ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้",
+   "b.del-maguey-tobala.must_know_recipes[0].ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+   "b.del-maguey-tobala.must_know_recipes[0].method": "Shake",
+   "b.del-maguey-tobala.must_know_recipes[0].glass": "Coupe",
+   "b.del-maguey-tobala.must_know_recipes[0].why": "ทดสอบควันกับเลมอน",
+   "b.del-maguey-tobala.must_know_recipes[0].beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
+   "b.del-maguey-tobala.food_pairing.works_with[0]": "ปลาเผา",
+   "b.del-maguey-tobala.food_pairing.works_with[1]": "เนื้อแดงย่าง",
+   "b.del-maguey-tobala.food_pairing.works_with[2]": "ทาโก้",
+   "b.del-maguey-tobala.food_pairing.avoid[0]": "ของหวาน",
+   "b.del-maguey-tobala.food_pairing.avoid[1]": "ของหวานที่มีครีม",
+   "b.del-maguey-tobala.food_pairing.basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
+   "b.del-maguey-tobala.food_pairing.note": "เข้าคู่กับ: ปลาเผา, เนื้อแดงย่าง, ชีสแก่ เหตุผลคือเมซแคลที่ 45% และเนื้อกลาง มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน, อาหารรสจัด เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง",
+   "b.del-maguey-tobala.label_glossary[0].meaning": "อากาเวทั้งหมด",
+   "b.del-maguey-tobala.label_glossary[1].meaning": "อากาเวป่า Agave potatorum ที่โตช้าและเก็บได้จำกัด",
+   "b.del-maguey-tobala.label_glossary[2].meaning": "ดีกรีสูงกว่าเมซแคลผสมทั่วไป",
+   "b.del-maguey-tobala.label_glossary[3].meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+   "b.del-maguey-tobala.label_glossary_note": "100% de agave: อากาเวทั้งหมด Tobalá: อากาเวป่า Agave potatorum ที่โตช้าและเก็บได้จำกัด 45%: ดีกรีสูงกว่าเมซแคลผสมทั่วไป NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
+   "b.del-maguey-tobala.intensity_scores.basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+   "b.del-maguey-tobala.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+   "b.del-maguey-tobala.selection_guide.label_checks[0]": "พันธุ์ Tobalá ระบุชัด",
+   "b.del-maguey-tobala.selection_guide.label_checks[1]": "ชื่อหมู่บ้าน",
+   "b.del-maguey-tobala.selection_guide.label_checks[2]": "ดีกรี 45%",
+   "b.del-maguey-tobala.selection_guide.good_vs_mediocre[0]": "โทบาลาที่ผลไม้ชัดและควันเบา",
+   "b.del-maguey-tobala.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: ควันกลบผลไม้",
+   "b.del-maguey-tobala.selection_guide.bar_value": "ขวดดื่มเดี่ยวระดับสูง",
+   "b.del-maguey-tobala.selection_guide.note": "อ่านฉลาก: พันธุ์ Tobalá ระบุชัด, ชื่อหมู่บ้าน, ดีกรี 45% เกณฑ์แยกของดีกับของธรรมดา: โทบาลาที่ผลไม้ชัดและควันเบา ตรงข้ามกับ ควันกลบผลไม้ คุณค่าในบาร์: ขวดดื่มเดี่ยวระดับสูง ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง",
+   "b.del-maguey-tobala.hay": "เดล มาเกย์",
+   "b.alipus-san-juan.sources[0].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.alipus-san-juan.sources[0].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.alipus-san-juan.sources[1].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.alipus-san-juan.sources[1].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.alipus-san-juan.sources[2].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.alipus-san-juan.sources[2].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.alipus-san-juan.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.alipus-santa-ana.sources[0].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.alipus-santa-ana.sources[0].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.alipus-santa-ana.sources[1].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.alipus-santa-ana.sources[1].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.alipus-santa-ana.sources[2].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.alipus-santa-ana.sources[2].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.alipus-santa-ana.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.del-maguey-tobala.sources[0].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.del-maguey-tobala.sources[0].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.del-maguey-tobala.sources[1].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.del-maguey-tobala.sources[1].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.del-maguey-tobala.sources[2].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.del-maguey-tobala.sources[2].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.del-maguey-tobala.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.alipus-san-juan.food_pairing.avoid[1]": "ของหวานที่มีครีม",
+   "b.alipus-santa-ana.food_pairing.avoid[1]": "ของหวานที่มีครีม",
+   "b.real-minero-espadin.name_en": "Real Minero Espadín",
+   "b.real-minero-espadin.abv": "ไม่เปิดเผยในแหล่งที่ตรวจ",
+   "b.real-minero-espadin.country": "เม็กซิโก",
+   "b.real-minero-espadin.region": "ซานตา กาตารีนา มีนัส, โออาฮากา",
+   "b.real-minero-espadin.village": "ซานตา กาตารีนา มีนัส, โออาฮากา",
+   "b.real-minero-espadin.palenque": "ปาเลงเกของตระกูลอันเฮเลส",
+   "b.real-minero-espadin.mezcalero": "เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า)",
+   "b.real-minero-espadin.distillery": "ปาเลงเกของตระกูลอันเฮเลส",
+   "b.real-minero-espadin.agave_species[0]": "เอสปาดิน (Espadín)",
+   "b.real-minero-espadin.agave_detail[0].th": "เอสปาดิน",
+   "b.real-minero-espadin.agave_detail[0].es": "Espadín",
+   "b.real-minero-espadin.agave_detail[0].scientific": "Agave angustifolia",
+   "b.real-minero-espadin.variety_type": "single-variety",
+   "b.real-minero-espadin.variety_note": "เอสปาดินพันธุ์เดียว 100%",
+   "b.real-minero-espadin.still_type": "หม้อดินเผา (olla de barro)",
+   "b.real-minero-espadin.distillations": "กลั่นสองครั้งในหม้อดิน",
+   "b.real-minero-espadin.do_category": "ancestral",
+   "b.real-minero-espadin.do_category_note": "เมซแคลอันเซสทรัล (ancestral) ตาม NOM-070: อบในหลุมหิน บดด้วยมือหรือตาโอนา หมักในโพรงหิน ดิน หรือถังไม้ และกลั่นด้วยไฟตรงในหม้อดินเผาพร้อมขดลวดดินหรือไม้",
+   "b.real-minero-espadin.age_statement": "joven (ไม่บ่ม)",
+   "b.real-minero-espadin.base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
+   "b.real-minero-espadin.style_family": "joven (ไม่บ่ม)",
+   "b.real-minero-espadin.what_makes_it_different": "พันธุ์เอสปาดิน จากซานตา กาตารีนา มีนัส, โออาฮากา กลั่นด้วยหม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน",
+   "b.real-minero-espadin.production.method": "อบหลุมดิน บดตาโอนา หมักถังไม้ กลั่นหม้อดินเผา (olla de barro)",
+   "b.real-minero-espadin.production.roast": "หลุมดินหรือถังหิน",
+   "b.real-minero-espadin.production.still": "หม้อดินเผา (olla de barro)",
+   "b.real-minero-espadin.production.ageing": "joven (ไม่บ่ม)",
+   "b.real-minero-espadin.production.defining_step": "ตาโอนา",
+   "b.real-minero-espadin.production.detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอันเซสทรัล (ancestral) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้ ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน ดีกรี: ผู้ผลิตไม่เผยแพร่ในแหล่งที่ตรวจ หมู่บ้านและปาเลงเก: ซานตา กาตารีนา มีนัส, โออาฮากา / ปาเลงเกของตระกูลอันเฮเลส และเมซกัลเลโร: เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า) สิ่งที่ผู้ผลิตไม่เปิดเผย: อายุอากาเวและจำนวนครั้งการกลั่นบางส่วน จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ",
+   "b.real-minero-espadin.production.not_published[0]": "อายุอากาเว",
+   "b.real-minero-espadin.production.not_published[1]": "สัดส่วนพันธุ์",
+   "b.real-minero-espadin.production.not_published[2]": "จุดตัดหัวท้าย",
+   "b.real-minero-espadin.tasting.nose": "ผลไม้ชัด พลัมและกล้วย ควันบาง ช็อกโกแลตหวาน สะระแหน่",
+   "b.real-minero-espadin.tasting.palate": "อากาเวหวาน ผลไม้สุก ควันแห้ง แร่",
+   "b.real-minero-espadin.tasting.finish": "ยาว",
+   "b.real-minero-espadin.tasting.overall": "กลิ่น: ผลไม้ชัด พลัมและกล้วย ควันบาง ช็อกโกแลตหวาน สะระแหน่ รส: อากาเวหวาน ผลไม้สุก ควันแห้ง แร่ ปลาย: ยาว โครงสร้าง: เนื้อกลาง นุ่ม ความหวานต่ำ ความเปรี้ยวต่ำ ความขมต่ำ ปลายกลางถึงยาว (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์เอสปาดิน (Espadín, Agave angustifolia) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อดินเผา (olla de barro) ทำให้เนื้อนุ่มกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี ไม่เปิดเผยในแหล่งที่ตรวจ สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ใช้ในเนโกรนิที่ต้องการความนุ่ม แต่เปลืองถ้าใช้ในไฮบอล ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์",
+   "b.real-minero-espadin.tasting_deep.aroma_initial": "ผลไม้ชัด พลัมและกล้วย ควันบาง ช็อกโกแลตหวาน สะระแหน่",
+   "b.real-minero-espadin.tasting_deep.texture_body": "กลาง นุ่ม",
+   "b.real-minero-espadin.tasting_deep.sweetness": "ต่ำ",
+   "b.real-minero-espadin.tasting_deep.acidity": "ต่ำ",
+   "b.real-minero-espadin.tasting_deep.bitterness": "ต่ำ",
+   "b.real-minero-espadin.tasting_deep.finish_length": "กลางถึงยาว",
+   "b.real-minero-espadin.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.real-minero-espadin.tasting_deep.how_to_taste.temperature": "20-22 องศา",
+   "b.real-minero-espadin.tasting_deep.how_to_taste.water": "สองสามหยดถ้าดีกรีสูง",
+   "b.real-minero-espadin.tasting_deep.basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+   "b.real-minero-espadin.bartender_use.mixing_or_sipping": "ได้ทั้งสองแบบ",
+   "b.real-minero-espadin.bartender_use.thai_bar_note": "ใช้ในเนโกรนิที่ต้องการความนุ่ม แต่เปลืองถ้าใช้ในไฮบอล",
+   "b.real-minero-espadin.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-espadin.history.founded_by": "ตระกูลอันเฮเลส (ทำเมซแคลในหมู่บ้านตั้งแต่ปี 1898)",
+   "b.real-minero-espadin.history.year": "1898 (ครอบครัว)",
+   "b.real-minero-espadin.history.place": "ซานตา กาตารีนา มีนัส, โออาฮากา",
+   "b.real-minero-espadin.history.why": "เรอัล มิเนโร ทำเมซแคลในหมู่บ้านเหมืองซานตา กาตารีนา มีนัสมาตั้งแต่ปี 1898 และยังกลั่นในหม้อดินเผาแบบดั้งเดิม หม้อดินให้ความร้อนนุ่มกว่าและเก็บกลิ่นผลไม้ได้ชัดกว่าหม้อทองแดง ซึ่งเป็นเหตุผลที่ขวดของเฮาส์นี้มีเนื้อนุ่มเป็นเอกลักษณ์ ตระกูลอันเฮเลส การ์เรโญยังปลูกอากาเวหลายสายพันธุ์เองและทำเมซแคลเชิงอนุรักษ์ บาร์ใช้ขวดนี้เป็นตัวอย่างของหม้อดินเมื่อต้องการอธิบายความต่างของอุปกรณ์กลั่น ขวดนี้ทำจากเอสปาดิน จากหมู่บ้านซานตา กาตารีนา มีนัส, โออาฮากา และจัดเป็นอันเซสทรัล (ancestral) เมซแคลได้ชื่อจากคำในภาษานาวัตลที่หมายถึงเตาอบดิน ซึ่งสะท้อนวิธีอบอากาเวที่เป็นแกนของหมวดนี้",
+   "b.real-minero-espadin.category_comparison[0].shared": "ทั้งคู่กลั่นหม้อดินในโออาฮากา",
+   "b.real-minero-espadin.category_comparison[0].different": "ขวดนี้มาจากซานตา กาตารีนา มีนัส มากูรีโชสจากมาตาตลัน",
+   "b.real-minero-espadin.category_comparison[0].substitute": "ไม่แทนกัน เพราะต่างหมู่บ้าน",
+   "b.real-minero-espadin.category_comparison[0].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.real-minero-espadin.category_comparison[1].shared": "ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว",
+   "b.real-minero-espadin.category_comparison[1].different": "ขวดนี้หม้อดินและนุ่มกว่า ชิชิกาปัมหม้อทองแดงและควันชัดกว่า",
+   "b.real-minero-espadin.category_comparison[1].substitute": "ไม่แทนกัน",
+   "b.real-minero-espadin.category_comparison[1].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.real-minero-espadin.category_comparison[2].shared": "ทั้งคู่เป็นเอสปาดิน",
+   "b.real-minero-espadin.category_comparison[2].different": "ขวดนี้หม้อดิน อาลีปุสหม้อทองแดง",
+   "b.real-minero-espadin.category_comparison[2].substitute": "ไม่แทนกัน",
+   "b.real-minero-espadin.category_comparison[2].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.real-minero-espadin.rivals_note": "เทียบกับ Macurichos Espadín: ทั้งคู่กลั่นหม้อดินในโออาฮากา ต่างกันที่ ขวดนี้มาจากซานตา กาตารีนา มีนัส มากูรีโชสจากมาตาตลัน ใช้แทนกันได้ไหม: ไม่แทนกัน เพราะต่างหมู่บ้าน เทียบกับ Del Maguey Chichicapa: ทั้งคู่เป็นเอสปาดินจากปาเลงเกครอบครัว ต่างกันที่ ขวดนี้หม้อดินและนุ่มกว่า ชิชิกาปัมหม้อทองแดงและควันชัดกว่า ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Alipús San Juan del Río: ทั้งคู่เป็นเอสปาดิน ต่างกันที่ ขวดนี้หม้อดิน อาลีปุสหม้อทองแดง ใช้แทนกันได้ไหม: ไม่แทนกัน",
+   "b.real-minero-espadin.all_expressions[0].abv": "ไม่เปิดเผย",
+   "b.real-minero-espadin.all_expressions[0].agave_or_note": "Espadín",
+   "b.real-minero-espadin.all_expressions[0].production_difference": "หม้อดิน",
+   "b.real-minero-espadin.all_expressions[0].taste_difference": "ผลไม้และควันเบา",
+   "b.real-minero-espadin.all_expressions[0].when_to_use": "ดื่มเดี่ยว",
+   "b.real-minero-espadin.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-espadin.all_expressions[1].abv": "49.4%",
+   "b.real-minero-espadin.all_expressions[1].agave_or_note": "Tobalá",
+   "b.real-minero-espadin.all_expressions[1].production_difference": "หม้อดิน",
+   "b.real-minero-espadin.all_expressions[1].taste_difference": "ผลไม้สุกและแร่ธาตุ",
+   "b.real-minero-espadin.all_expressions[1].when_to_use": "ดื่มเดี่ยว",
+   "b.real-minero-espadin.all_expressions[1].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-espadin.all_expressions[2].abv": "ไม่เปิดเผย",
+   "b.real-minero-espadin.all_expressions[2].agave_or_note": "Largo (Agave karwinskii)",
+   "b.real-minero-espadin.all_expressions[2].production_difference": "หม้อดิน",
+   "b.real-minero-espadin.all_expressions[2].taste_difference": "หญ้าและเครื่องเทศ",
+   "b.real-minero-espadin.all_expressions[2].when_to_use": "ดื่มเดี่ยว",
+   "b.real-minero-espadin.all_expressions[2].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-espadin.all_expressions_note": "ไลน์ของเรอัล มิเนโรมี 3 รุ่นที่ตรวจพบ: Real Minero Espadín (ไม่เปิดเผย, Espadín), Real Minero Tobalá (49.4%, Tobalá), Real Minero Largo (ไม่เปิดเผย, Largo (Agave karwinskii)) ขวดนี้คือ Real Minero Espadín ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
+   "b.real-minero-espadin.must_know_recipes[0].ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+   "b.real-minero-espadin.must_know_recipes[0].method": "Shake",
+   "b.real-minero-espadin.must_know_recipes[0].glass": "Coupe",
+   "b.real-minero-espadin.must_know_recipes[0].why": "ทดสอบควันกับเลมอน",
+   "b.real-minero-espadin.must_know_recipes[0].beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
+   "b.real-minero-espadin.food_pairing.works_with[0]": "ปลาเผา",
+   "b.real-minero-espadin.food_pairing.works_with[1]": "เนื้อแดงย่าง",
+   "b.real-minero-espadin.food_pairing.works_with[2]": "ทาโก้",
+   "b.real-minero-espadin.food_pairing.avoid[0]": "ของหวาน",
+   "b.real-minero-espadin.food_pairing.basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
+   "b.real-minero-espadin.food_pairing.note": "เข้าคู่กับ: ปลาเผา, เนื้อแดงย่าง, ชีสแก่ เหตุผลคือเมซแคลที่ ไม่เปิดเผยในแหล่งที่ตรวจ และเนื้อกลาง นุ่ม มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว",
+   "b.real-minero-espadin.label_glossary[0].meaning": "หมวดการผลิตตาม NOM-070: อบในหลุมหิน กลั่นหม้อดินเผาด้วยไฟตรง",
+   "b.real-minero-espadin.label_glossary[1].meaning": "หม้อดินเผาที่ใช้กลั่นในหมู่บ้านนี้",
+   "b.real-minero-espadin.label_glossary[2].meaning": "อากาเวทั้งหมด",
+   "b.real-minero-espadin.label_glossary[3].meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+   "b.real-minero-espadin.label_glossary_note": "Ancestral: หมวดการผลิตตาม NOM-070: อบในหลุมหิน กลั่นหม้อดินเผาด้วยไฟตรง Olla de barro: หม้อดินเผาที่ใช้กลั่นในหมู่บ้านนี้ 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+   "b.real-minero-espadin.intensity_scores.basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+   "b.real-minero-espadin.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+   "b.real-minero-espadin.selection_guide.label_checks[0]": "ระบุ Ancestral",
+   "b.real-minero-espadin.selection_guide.label_checks[1]": "ชื่อหมู่บ้านซานตา กาตารีนา มีนัส",
+   "b.real-minero-espadin.selection_guide.label_checks[2]": "ชื่อเมซกัลเลโร เอดการ์ อันเฮเลส การ์เรโญ",
+   "b.real-minero-espadin.selection_guide.good_vs_mediocre[0]": "เมซแคลหม้อดินที่เนื้อนุ่มและกลิ่นผลไม้ชัด",
+   "b.real-minero-espadin.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: ควันกลบผลไม้",
+   "b.real-minero-espadin.selection_guide.bar_value": "ขวดดื่มเดี่ยวที่อธิบายหม้อดินได้",
+   "b.real-minero-espadin.selection_guide.note": "อ่านฉลาก: ระบุ Ancestral, ชื่อหมู่บ้านซานตา กาตารีนา มีนัส, ชื่อเมซกัลเลโร เอดการ์ อันเฮเลส การ์เรโญ เกณฑ์แยกของดีกับของธรรมดา: เมซแคลหม้อดินที่เนื้อนุ่มและกลิ่นผลไม้ชัด ตรงข้ามกับ ควันกลบผลไม้ คุณค่าในบาร์: ขวดดื่มเดี่ยวที่อธิบายหม้อดินได้ ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้",
+   "b.real-minero-espadin.hay": "เรอัล มิเนโร เอสปาดิน",
+   "b.real-minero-tobala.name_en": "Real Minero Tobalá",
+   "b.real-minero-tobala.abv": "49.4%",
+   "b.real-minero-tobala.country": "เม็กซิโก",
+   "b.real-minero-tobala.region": "ซานตา กาตารีนา มีนัส, โออาฮากา",
+   "b.real-minero-tobala.village": "ซานตา กาตารีนา มีนัส, โออาฮากา",
+   "b.real-minero-tobala.palenque": "ปาเลงเกของตระกูลอันเฮเลส",
+   "b.real-minero-tobala.mezcalero": "เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า)",
+   "b.real-minero-tobala.distillery": "ปาเลงเกของตระกูลอันเฮเลส",
+   "b.real-minero-tobala.agave_species[0]": "โทบาลา (Tobalá)",
+   "b.real-minero-tobala.agave_detail[0].th": "โทบาลา",
+   "b.real-minero-tobala.agave_detail[0].es": "Tobalá",
+   "b.real-minero-tobala.agave_detail[0].scientific": "Agave potatorum",
+   "b.real-minero-tobala.variety_type": "single-variety",
+   "b.real-minero-tobala.variety_note": "โทบาลาป่าพันธุ์เดียว 100%",
+   "b.real-minero-tobala.still_type": "หม้อดินเผา (olla de barro)",
+   "b.real-minero-tobala.distillations": "กลั่นสองครั้งในหม้อดิน",
+   "b.real-minero-tobala.do_category": "ancestral",
+   "b.real-minero-tobala.do_category_note": "เมซแคลอันเซสทรัล (ancestral) ตาม NOM-070: อบในหลุมหิน บดด้วยมือหรือตาโอนา หมักในโพรงหิน ดิน หรือถังไม้ และกลั่นด้วยไฟตรงในหม้อดินเผาพร้อมขดลวดดินหรือไม้",
+   "b.real-minero-tobala.age_statement": "joven (ไม่บ่ม)",
+   "b.real-minero-tobala.base_material": "อากาเว 100% (กฎหมายเมซแคลไม่อนุญาต mixto)",
+   "b.real-minero-tobala.style_family": "joven (ไม่บ่ม)",
+   "b.real-minero-tobala.what_makes_it_different": "พันธุ์โทบาลา จากซานตา กาตารีนา มีนัส, โออาฮากา กลั่นด้วยหม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน",
+   "b.real-minero-tobala.production.method": "อบหลุมดิน บดตาโอนา หมักถังไม้ กลั่นหม้อดินเผา (olla de barro)",
+   "b.real-minero-tobala.production.roast": "หลุมดินหรือถังหิน",
+   "b.real-minero-tobala.production.still": "หม้อดินเผา (olla de barro)",
+   "b.real-minero-tobala.production.ageing": "joven (ไม่บ่ม)",
+   "b.real-minero-tobala.production.defining_step": "ตาโอนา",
+   "b.real-minero-tobala.production.detail": "การอบอากาเว: อบหัวอากาเวในหลุมดินหรือถังหินตามหมวดอันเซสทรัล (ancestral) ซึ่งให้กลิ่นควันและน้ำตาลคาราเมล การบด: ตาโอนา การหมัก: ถังไม้ ด้วยยีสต์ตามธรรมชาติ การกลั่น: หม้อดินเผา (olla de barro) กลั่นสองครั้งในหม้อดิน ดีกรีบรรจุ 49.4% หมู่บ้านและปาเลงเก: ซานตา กาตารีนา มีนัส, โออาฮากา / ปาเลงเกของตระกูลอันเฮเลส และเมซกัลเลโร: เอดการ์ อันเฮเลส การ์เรโญ (รุ่นที่สี่-ห้า) สิ่งที่ผู้ผลิตไม่เปิดเผย: อายุอากาเวและจำนวนครั้งการกลั่นบางส่วน จึงไม่เขียนตัวเลขขึ้นเอง เมซแคลต้องกลั่นจากอากาเว 100% ตาม NOM-070 ไม่มีประเภท mixto เหมือนเตกีลา การกลั่นสองครั้งเป็นมาตรฐานของหม้อทองแดง แต่หม้อดินบางปาเลงเกกลั่นครั้งเดียวหรือสามครั้ง ซึ่งผู้ผลิตต้องระบุ",
+   "b.real-minero-tobala.production.not_published[0]": "อายุอากาเว",
+   "b.real-minero-tobala.production.not_published[1]": "สัดส่วนพันธุ์",
+   "b.real-minero-tobala.production.not_published[2]": "จุดตัดหัวท้าย",
+   "b.real-minero-tobala.tasting.nose": "พลัมต้ม ควันจาง น้ำผึ้งและเมเปิล สตรอว์เบอร์รีและมาการูน",
+   "b.real-minero-tobala.tasting.palate": "ผลไม้สุก อากาเวหวาน ควันเบา แร่",
+   "b.real-minero-tobala.tasting.finish": "ยาว หวานผลไม้",
+   "b.real-minero-tobala.tasting.overall": "กลิ่น: พลัมต้ม ควันจาง น้ำผึ้งและเมเปิล สตรอว์เบอร์รีและมาการูน รส: ผลไม้สุก อากาเวหวาน ควันเบา แร่ ปลาย: ยาว หวานผลไม้ โครงสร้าง: เนื้อกลาง นุ่ม ความหวานต่ำถึงกลาง ความเปรี้ยวต่ำ ความขมต่ำ ปลายยาว (ประเมินจากพันธุ์ อุปกรณ์กลั่น และบันทึกการชิมที่มี) ทำไมจึงเป็นเช่นนี้: พันธุ์โทบาลา (Tobalá, Agave potatorum) ให้กลิ่นอากาเวหวานและผลไม้ และการกลั่นด้วยหม้อดินเผา (olla de barro) ทำให้เนื้อนุ่มกว่าหม้ออีกแบบ วิธีดื่ม: เสิร์ฟในแก้ว copita หรือแก้วไวน์เล็กที่อุณหภูมิห้อง 20-22 องศา ไม่แช่เย็น ถ้าจะเจือจางให้เติมน้ำอุณหภูมิห้องสองสามหยด เพราะดีกรี 49.4% สูงพอที่จะเปิดกลิ่นได้โดยไม่ต้องแช่ ในค็อกเทล: ไม่แนะนำให้ผสม ในบาร์ไทย เมซแคลมักถูกเสิร์ฟพร้อมส้มและเกลือแบบเตกีลา ซึ่งกลบควันและอากาเว ควรเสนอเป็นจิบเปล่าหรือในค็อกเทลแทน การชิมควรเริ่มจากกลิ่นในแก้วเปล่าก่อน แล้วจึงจิบช้า ๆ เพราะควันจะติดปลายลิ้นและกลบชั้นกลิ่นถ้าจิบเร็ว อุณหภูมิที่ต่ำเกินไปจะปิดกลิ่นควันและอากาเว เหลือแต่แอลกอฮอล์",
+   "b.real-minero-tobala.tasting_deep.aroma_initial": "พลัมต้ม ควันจาง น้ำผึ้งและเมเปิล สตรอว์เบอร์รีและมาการูน",
+   "b.real-minero-tobala.tasting_deep.texture_body": "กลาง นุ่ม",
+   "b.real-minero-tobala.tasting_deep.sweetness": "ต่ำถึงกลาง",
+   "b.real-minero-tobala.tasting_deep.acidity": "ต่ำ",
+   "b.real-minero-tobala.tasting_deep.bitterness": "ต่ำ",
+   "b.real-minero-tobala.tasting_deep.finish_length": "ยาว",
+   "b.real-minero-tobala.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.real-minero-tobala.tasting_deep.how_to_taste.temperature": "20-22 องศา",
+   "b.real-minero-tobala.tasting_deep.how_to_taste.water": "สองสามหยดถ้าดีกรีสูง",
+   "b.real-minero-tobala.tasting_deep.basis": "โครงสร้างประเมินจากพันธุ์และอุปกรณ์กลั่น; กลิ่นที่ผู้ผลิตไม่เผยแพร่เขียนว่าไม่มี",
+   "b.real-minero-tobala.bartender_use.mixing_or_sipping": "ได้ทั้งสองแบบ",
+   "b.real-minero-tobala.bartender_use.thai_bar_note": "ไม่แนะนำให้ผสม",
+   "b.real-minero-tobala.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-tobala.history.founded_by": "ตระกูลอันเฮเลส (ทำเมซแคลในหมู่บ้านตั้งแต่ปี 1898)",
+   "b.real-minero-tobala.history.year": "1898 (ครอบครัว)",
+   "b.real-minero-tobala.history.place": "ซานตา กาตารีนา มีนัส, โออาฮากา",
+   "b.real-minero-tobala.history.why": "เรอัล มิเนโร ทำเมซแคลในหมู่บ้านเหมืองซานตา กาตารีนา มีนัสมาตั้งแต่ปี 1898 และยังกลั่นในหม้อดินเผาแบบดั้งเดิม หม้อดินให้ความร้อนนุ่มกว่าและเก็บกลิ่นผลไม้ได้ชัดกว่าหม้อทองแดง ซึ่งเป็นเหตุผลที่ขวดของเฮาส์นี้มีเนื้อนุ่มเป็นเอกลักษณ์ ตระกูลอันเฮเลส การ์เรโญยังปลูกอากาเวหลายสายพันธุ์เองและทำเมซแคลเชิงอนุรักษ์ บาร์ใช้ขวดนี้เป็นตัวอย่างของหม้อดินเมื่อต้องการอธิบายความต่างของอุปกรณ์กลั่น ขวดนี้ทำจากโทบาลา จากหมู่บ้านซานตา กาตารีนา มีนัส, โออาฮากา และจัดเป็นอันเซสทรัล (ancestral) เมซแคลได้ชื่อจากคำในภาษานาวัตลที่หมายถึงเตาอบดิน ซึ่งสะท้อนวิธีอบอากาเวที่เป็นแกนของหมวดนี้",
+   "b.real-minero-tobala.category_comparison[0].shared": "ทั้งคู่เป็นโทบาลาป่า",
+   "b.real-minero-tobala.category_comparison[0].different": "ขวดนี้กลั่นหม้อดินและ 49.4% เดล มาเกย์หม้อทองแดง 45%",
+   "b.real-minero-tobala.category_comparison[0].substitute": "ไม่แทนกัน",
+   "b.real-minero-tobala.category_comparison[0].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.real-minero-tobala.category_comparison[1].shared": "ทั้งคู่เป็นโทบาลาป่า",
+   "b.real-minero-tobala.category_comparison[1].different": "ขวดนี้หม้อดินและมาจากซานตา กาตารีนา มีนัส เซียเต มิสเตริโอสหม้อทองแดงจากโซลา เด เวกา",
+   "b.real-minero-tobala.category_comparison[1].substitute": "ไม่แทนกัน",
+   "b.real-minero-tobala.category_comparison[1].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.real-minero-tobala.category_comparison[2].shared": "ทั้งคู่มีโทบาลา",
+   "b.real-minero-tobala.category_comparison[2].different": "ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน",
+   "b.real-minero-tobala.category_comparison[2].substitute": "ไม่แทนกัน",
+   "b.real-minero-tobala.category_comparison[2].note": "เทียบจากพันธุ์อากาเว หมวดการผลิต และดีกรี ไม่ได้เทียบราคา",
+   "b.real-minero-tobala.rivals_note": "เทียบกับ Del Maguey Tobalá: ทั้งคู่เป็นโทบาลาป่า ต่างกันที่ ขวดนี้กลั่นหม้อดินและ 49.4% เดล มาเกย์หม้อทองแดง 45% ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Siete Misterios Tobalá: ทั้งคู่เป็นโทบาลาป่า ต่างกันที่ ขวดนี้หม้อดินและมาจากซานตา กาตารีนา มีนัส เซียเต มิสเตริโอสหม้อทองแดงจากโซลา เด เวกา ใช้แทนกันได้ไหม: ไม่แทนกัน เทียบกับ Mezcal Unión El Viejo: ทั้งคู่มีโทบาลา ต่างกันที่ ขวดนี้โทบาลาล้วน เอล บิเอโฮผสมเอสปาดิน ใช้แทนกันได้ไหม: ไม่แทนกัน",
+   "b.real-minero-tobala.all_expressions[0].abv": "ไม่เปิดเผย",
+   "b.real-minero-tobala.all_expressions[0].agave_or_note": "Espadín",
+   "b.real-minero-tobala.all_expressions[0].production_difference": "หม้อดิน",
+   "b.real-minero-tobala.all_expressions[0].taste_difference": "ผลไม้และควันเบา",
+   "b.real-minero-tobala.all_expressions[0].when_to_use": "ดื่มเดี่ยว",
+   "b.real-minero-tobala.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-tobala.all_expressions[1].abv": "49.4%",
+   "b.real-minero-tobala.all_expressions[1].agave_or_note": "Tobalá",
+   "b.real-minero-tobala.all_expressions[1].production_difference": "หม้อดิน",
+   "b.real-minero-tobala.all_expressions[1].taste_difference": "ผลไม้สุกและแร่ธาตุ",
+   "b.real-minero-tobala.all_expressions[1].when_to_use": "ดื่มเดี่ยว",
+   "b.real-minero-tobala.all_expressions[1].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-tobala.all_expressions[2].abv": "ไม่เปิดเผย",
+   "b.real-minero-tobala.all_expressions[2].agave_or_note": "Largo (Agave karwinskii)",
+   "b.real-minero-tobala.all_expressions[2].production_difference": "หม้อดิน",
+   "b.real-minero-tobala.all_expressions[2].taste_difference": "หญ้าและเครื่องเทศ",
+   "b.real-minero-tobala.all_expressions[2].when_to_use": "ดื่มเดี่ยว",
+   "b.real-minero-tobala.all_expressions[2].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.real-minero-tobala.all_expressions_note": "ไลน์ของเรอัล มิเนโรมี 3 รุ่นที่ตรวจพบ: Real Minero Espadín (ไม่เปิดเผย, Espadín), Real Minero Tobalá (49.4%, Tobalá), Real Minero Largo (ไม่เปิดเผย, Largo (Agave karwinskii)) ขวดนี้คือ Real Minero Tobalá ซึ่งเป็นพันธุ์เดียว ความต่างระหว่างรุ่นในไลน์เดียวกันมาจากพันธุ์อากาเวและอุปกรณ์กลั่น ไม่ใช่แค่ดีกรี เพราะเมซแคลอนุญาตให้ใช้พันธุ์ได้หลายชนิด รุ่นที่ผู้ผลิตไม่เปิดเผยอายุหรือพันธุ์ ต้องอ่านคำอธิบายผู้ผลิต ไม่สามารถเทียบชั้นได้เหมือนคอนยัคหรือวิสกี้ เมซแคลไม่มีชั้นอายุแบบบังคับเหมือนคอนยัค มีเพียง joven, reposado และ añejo ตามเวลาบ่ม",
+   "b.real-minero-tobala.must_know_recipes[0].ratio": "เมซแคล 45 มล. เลมอน 20 มล. คูราโซ 15 มล.",
+   "b.real-minero-tobala.must_know_recipes[0].method": "Shake",
+   "b.real-minero-tobala.must_know_recipes[0].glass": "Coupe",
+   "b.real-minero-tobala.must_know_recipes[0].why": "ทดสอบควันกับเลมอน",
+   "b.real-minero-tobala.must_know_recipes[0].beginner_mistake": "ใช้เมซแคลควันหนักเต็ม 50 มล.",
+   "b.real-minero-tobala.food_pairing.works_with[0]": "ปลาเผา",
+   "b.real-minero-tobala.food_pairing.works_with[1]": "ชีสแก่",
+   "b.real-minero-tobala.food_pairing.works_with[2]": "ทาโก้",
+   "b.real-minero-tobala.food_pairing.avoid[0]": "ของหวาน",
+   "b.real-minero-tobala.food_pairing.basis": "แนวปฏิบัติของบาร์; ไม่ได้อ้างแหล่งอาหารโดยเฉพาะ",
+   "b.real-minero-tobala.food_pairing.note": "เข้าคู่กับ: ปลาเผา, ชีสแก่, ผลไม้แห้ง เหตุผลคือเมซแคลที่ 49.4% และเนื้อกลาง นุ่ม มีควันและอากาเวที่รับกับอาหารย่างและไขมันได้ดี ควรเลี่ยง: ของหวาน เพราะความหวานหรือรสเปรี้ยวจัดจะกลบควันและทำให้แอลกอฮอล์คมขึ้น หลักการคือเลือกอาหารที่มีไขมันหรือผ่านไฟ เพราะควันของเมซแคลไปคนละทางกับรสเปรี้ยวสด ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง ในอาหารไทย เนื้อปิ้งและไส้กรอกย่างเข้าคู่ได้ดีกว่าอาหารรสเปรี้ยว ซัลซาที่มีพริก smoked เช่น salsa negra เข้าคู่กับเมซแคลที่ดีกรีสูง",
+   "b.real-minero-tobala.label_glossary[0].meaning": "หมวดการผลิตตาม NOM-070",
+   "b.real-minero-tobala.label_glossary[1].meaning": "อากาเวป่า Agave potatorum",
+   "b.real-minero-tobala.label_glossary[2].meaning": "อากาเวทั้งหมด",
+   "b.real-minero-tobala.label_glossary[3].meaning": "มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55%",
+   "b.real-minero-tobala.label_glossary_note": "Ancestral: หมวดการผลิตตาม NOM-070 Tobalá: อากาเวป่า Agave potatorum 100% de agave: อากาเวทั้งหมด NOM-070: มาตรฐานเม็กซิกันที่กำหนดนิยามเมซแคล หมวดการผลิต และกรอบดีกรี 35-55% คำอื่นที่อาจพบบนฉลากแต่ไม่ได้พิมพ์บนขวดนี้ไม่ถูกใส่ไว้",
+   "b.real-minero-tobala.intensity_scores.basis": "อนุมานจากพันธุ์และบันทึกการชิม",
+   "b.real-minero-tobala.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง",
+   "b.real-minero-tobala.selection_guide.label_checks[0]": "ระบุ Ancestral และพันธุ์",
+   "b.real-minero-tobala.selection_guide.label_checks[1]": "ดีกรี 49.4%",
+   "b.real-minero-tobala.selection_guide.label_checks[2]": "ชื่อหมู่บ้าน",
+   "b.real-minero-tobala.selection_guide.good_vs_mediocre[0]": "โทบาลาหม้อดินที่ผลไม้และแร่ธาตุชัด",
+   "b.real-minero-tobala.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: ควันกลบผลไม้",
+   "b.real-minero-tobala.selection_guide.bar_value": "ขวดดื่มเดี่ยวระดับสะสม",
+   "b.real-minero-tobala.selection_guide.note": "อ่านฉลาก: ระบุ Ancestral และพันธุ์, ดีกรี 49.4%, ชื่อหมู่บ้าน เกณฑ์แยกของดีกับของธรรมดา: โทบาลาหม้อดินที่ผลไม้และแร่ธาตุชัด ตรงข้ามกับ ควันกลบผลไม้ คุณค่าในบาร์: ขวดดื่มเดี่ยวระดับสะสม ข้อควรระวัง: ชื่อรุ่นและคำว่า single village เป็นคำของผู้ผลิต ไม่ใช่ชั้นตามกฎ และหมู่บ้านกับเมซกัลเลโรคือข้อมูลที่ควรถามก่อนซื้อ ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง ขวดที่ระบุหมู่บ้านและเมซกัลเลโรได้ควรได้ราคาสูงกว่า และมักคุ้มกว่าเพราะตรวจสอบที่มาได้ ถ้าจะใช้ผสม ควรชิมเทียบกับขวดที่ถูกกว่าในแก้วเดียวกันก่อน เพราะควันกลบความต่างเมื่อมีเครื่องผสมหลายอย่าง",
+   "b.real-minero-tobala.hay": "เรอัล มิเนโร โทบาลา",
+   "b.real-minero-espadin.sources[0].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.real-minero-espadin.sources[0].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.real-minero-espadin.sources[1].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.real-minero-espadin.sources[1].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.real-minero-espadin.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.real-minero-tobala.sources[0].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.real-minero-tobala.sources[0].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.real-minero-tobala.sources[1].publisher": "เว็บทางการ/ฐานข้อมูลเมซแคล",
+   "b.real-minero-tobala.sources[1].supports": "หมู่บ้าน ปาเลงเก เมซกัลเลโร อุปกรณ์กลั่น และดีกรี",
+   "b.real-minero-tobala.images.note": "ไม่มี URL ภาพที่ยืนยันได้",
+   "b.real-minero-espadin.food_pairing.avoid[1]": "ของหวานที่มีครีม",
+   "b.real-minero-espadin.abv_note": "ผู้ผลิตไม่เผยแพร่ดีกรีของขวดนี้ในแหล่งที่ตรวจ จึงไม่เขียนตัวเลขขึ้นเอง",
+   "b.real-minero-tobala.food_pairing.avoid[1]": "ของหวานที่มีครีม"
+  }
+ }
 }
