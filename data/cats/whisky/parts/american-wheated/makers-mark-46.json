@@ -1,0 +1,473 @@
+{
+ "en": {
+  "id": "makers-mark-46",
+  "name": "Maker's Mark 46",
+  "abv": "47%",
+  "abv_note": "47% (94 proof) in the US.",
+  "country": "USA",
+  "region": "Loretto, Kentucky (Maker's Mark Distillery)",
+  "base_material": "Corn, wheat and malted barley",
+  "style_family": "Wheated bourbon (French oak staves)",
+  "what_makes_it_different": "Standard Maker's Mark finished with ten seared French oak staves in the barrel, which adds cinnamon, charred oak and dried fruit to the wheated base.",
+  "production": {
+   "method": "Fully matured Maker's Mark is emptied, ten heavily seared French oak staves are inserted into the barrel, the whiskey goes back in for a few more months, then it is bottled at 94 proof.",
+   "ageing": "No age statement; approximately 6 years, plus the stave finishing period.",
+   "defining_step": "The French oak staves: they give the cinnamon and char that the standard wheated mashbill does not have."
+  },
+  "whiskey_spec": {
+   "type": "Straight bourbon whiskey",
+   "age_statement": "No age statement; approximately 6 years",
+   "mash_bill": "70% corn, 16% wheat, 14% malted barley",
+   "new_charred_oak": "New charred American oak, then ten seared French oak staves",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "47% (94 proof)"
+  },
+  "tasting": {
+   "nose": "Charred French oak and cinnamon raisin toast with vanilla, brown sugar, light caramel and a hint of creme brulee.",
+   "palate": "Sickly sweet syrup, burnt cinnamon toast and caramel, then heavily charred aged oak; the wheat keeps the spice in check.",
+   "finish": "A large pop of spice, heavily charred oak, dried leather and tobacco leaf, with lingering heat.",
+   "overall": "Wheated sweetness under French oak char and cinnamon: richer and spicier than standard Maker's.",
+   "source": "https://www.breakingbourbon.com/review/makers-mark-46-bourbon"
+  },
+  "bartender_use": {
+   "role": "The wheated bourbon with spice",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Manhattan",
+    "Whiskey Sour"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a delicate bourbon",
+    "Very dry drinks"
+   ],
+   "thai_bar_note": "Sold in Thailand and a good step up from standard Maker's for a guest who wants more oak and spice without the proof of a barrel-strength bottle."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "raisin"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "caramel",
+     "brown sugar"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "clove"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Delicate wine drinks"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Sold in Thailand through Beam Suntory's distribution; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/makers-mark-46-bourbon",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 94 proof; the 70/16/14 mashbill; ten seared French oak staves; first released 2010"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Maker's Mark (Beam Suntory)",
+   "year": "46 was first released in 2010",
+   "place": "Loretto, Kentucky",
+   "why": "Maker's Mark wanted a second expression without changing its wheated recipe, so it took fully matured whiskey, added seared French oak staves to the barrel and gave it a few more months. The 46 was the first new Maker's bottling in decades.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/makers-mark-46-bourbon"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler; the distillery ferments in small batches of under 1,000 gallons.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Spring-fed lake on site (producer).",
+   "raw_material_detail": "Corn, wheat and malted barley.",
+   "mash_bill": "70% corn, 16% wheat, 14% malted barley.",
+   "not_published": [
+    "cut points",
+    "fermentation time"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/makers-mark-46-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Small batches of under 1,000 gallons (producer).",
+   "yeast": "Proprietary.",
+   "cask_wood": "New charred American oak, then seared French oak staves.",
+   "cask_size": "Standard 53-gallon barrels.",
+   "char_toast": "Charred barrels, heavily seared French oak staves.",
+   "years_in_cask": "About 6 years, plus a few months with the staves.",
+   "finishing_casks": "Ten seared French oak staves.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "47% (94 proof).",
+   "not_published": [
+    "fermentation time",
+    "stave time",
+    "char level"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/makers-mark-46-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Charred French oak.",
+   "aroma_mid": "Cinnamon raisin toast.",
+   "aroma_late": "Vanilla and creme brulee.",
+   "texture_body": "Medium.",
+   "sweetness": "High.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "astringency": "Medium-high.",
+   "finish_length": "Medium-long.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/makers-mark-46-bourbon"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "makers-mark",
+    "shared": "Same distillery and mashbill.",
+    "different": "46 adds cinnamon, char and dried fruit from the staves; standard Maker's is softer and sweeter.",
+    "substitute": "Yes, as a step up.",
+    "note": ""
+   },
+   {
+    "vs": "larceny-small-batch",
+    "shared": "Both are wheated.",
+    "different": "46 is richer and more oaky; Larceny is lighter with baking spice.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Cinnamon and char are what the drink wants.",
+    "beginner_mistake": "Too much syrup on an already sweet bourbon.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Cinnamon and vermouth work.",
+    "beginner_mistake": "A very sweet vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Vanilla and lemon work.",
+    "beginner_mistake": "Under-shaking.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "barbecue",
+    "pecan pie",
+    "aged cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "cream"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Wheated",
+    "meaning": "Wheat is the flavouring grain instead of rye, which gives softness.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Stave finishing",
+    "meaning": "Adding oak staves to the barrel for extra wood contact.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 4,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Maker's Mark 46",
+    "abv": "47%",
+    "age": "NAS",
+    "production_difference": "Ten seared French oak staves",
+    "taste_difference": "Cinnamon, char, vanilla",
+    "when_to_use": "Sipping, Old Fashioned",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Maker's Mark",
+    "abv": "45%",
+    "age": "NAS",
+    "production_difference": "Standard wheated recipe",
+    "taste_difference": "Soft honey and vanilla",
+    "when_to_use": "Mixing, sipping",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Maker's Mark 46 Cask Strength",
+    "abv": "~55%",
+    "age": "NAS",
+    "production_difference": "Same staves, cask strength",
+    "taste_difference": "Concentrated, hotter",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml, 120 ml soda; cinnamon and vanilla read long.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "60 ml, 2.5 ml syrup; cinnamon and char are what it wants.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "50 ml, 25 ml lemon, 10 ml syrup; vanilla and lemon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; cinnamon and wine work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml with 12 ml Drambuie; honey on caramel, keep it small.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "50 ml with 15 ml amaretto; almond and cinnamon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; cinnamon and vermouth work.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml to 30/30; the sweetness needs the Campari.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "60 ml, 5 ml syrup; mint and cinnamon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "50 ml with a smoky float; the sweet base suits the drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "25 ml equal parts; the cherry and cinnamon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "50 ml, 10 ml honey, lemon; cinnamon and honey suit hot water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "2010",
+    "event": "Maker's Mark 46 is released.",
+    "source": "https://www.breakingbourbon.com/review/makers-mark-46-bourbon"
+   },
+   {
+    "year": "Today",
+    "event": "Finished with ten seared French oak staves at 94 proof.",
+    "source": "https://www.breakingbourbon.com/review/makers-mark-46-bourbon"
+   }
+  ],
+  "guest_script": {
+   "thai": "เมเกอร์ส มาร์ค 46 ครับ บอร์เบินวีต 47 เปอร์เซ็นต์ บ่มต่อด้วยไม้โอ๊คฝรั่งเศส กลิ่นอบเชย ขนมปัง และวานิลลา รสหวานเข้ม ใช้ดื่ม neat ครับ",
+   "phonetic": "Maker's Mark 46: mee-koes maak sii-sip-hok",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Maker's Mark 46: 47%, finished with French oak staves. Cinnamon, bread and vanilla; sweet and deep. Neat."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/makers-mark-46-bourbon",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "47% (94 proof), no age statement, French oak staves added.",
+    "It is still wheated: the spice comes from the staves, not rye."
+   ],
+   "good_vs_mediocre": [
+    "Good: cinnamon raisin toast, charred oak, vanilla and dried fruit.",
+    "Mediocre: flat syrup with a bitter char tail."
+   ],
+   "misconceptions": [
+    "'46 means 46 years or 46% .' It is a batch number, not an age or a strength.",
+    "'Wheated means no spice.' The staves give plenty."
+   ],
+   "bar_value": "Earns a place as the spiced wheated bourbon: 10+ drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Wheated bourbon",
+  "style_key": "american-wheated",
+  "name_th": "เมเกอร์ส มาร์ก 46",
+  "family": "american",
+  "hay": "maker's mark 46 เมเกอร์ส มาร์ก 46 wheated bourbon (french oak staves) loretto, kentucky (maker's mark distillery) american-wheated",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.makers-mark-46.name_th": "เมเกอร์ส มาร์ก 46",
+   "b.makers-mark-46.style_family": "วีทเต็ดเบอร์เบิน",
+   "b.makers-mark-46.what_makes_it_different": "เมเกอร์สมาตรฐานที่เติมไม้โอ๊กฝรั่งเศสเผาไฟสิบซี่ลงในถัง จึงได้อบเชย โอ๊กไหม้ และผลไม้แห้งเพิ่มบนฐานข้าวสาลี",
+   "b.makers-mark-46.tasting.nose": "โอ๊กฝรั่งเศสไหม้และขนมปังอบเชยลูกเกด กับวานิลลา น้ำตาลทรายแดง คาราเมลอ่อน และครีมบรูเล จาง ๆ",
+   "b.makers-mark-46.tasting.palate": "หวานจัดแบบน้ำเชื่อม ขนมปังอบเชยไหม้และคาราเมล แล้วตามด้วยโอ๊กแก่เผาหนัก ข้าวสาลีช่วยคุมเครื่องเทศไว้",
+   "b.makers-mark-46.tasting.finish": "เครื่องเทศระเบิด โอ๊กเผาหนัก หนังแห้ง และใบยาสูบ กับความร้อนที่ค้าง",
+   "b.makers-mark-46.tasting.overall": "ความหวานข้าวสาลีใต้โอ๊กฝรั่งเศสไหม้และอบเชย เข้มและเผ็ดกว่าเมเกอร์สมาตรฐาน",
+   "b.makers-mark-46.bartender_use.role": "เบอร์เบินข้าวสาลีที่มีเครื่องเทศ",
+   "b.makers-mark-46.bartender_use.thai_bar_note": "มีขายในไทย เป็นขั้นถัดจากเมเกอร์สมาตรฐานสำหรับแขกที่อยากได้โอ๊กและเครื่องเทศเพิ่มโดยไม่ต้องถึงดีกรีบาร์เรล",
+   "b.makers-mark-46.selection_guide.bar_value": "ควรมีเป็นขั้นถัดจากเมเกอร์ส ประมาณ 6 แก้ว",
+   "b.makers-mark-46.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.makers-mark-46.history.why": "เมคเกอร์ส มาร์กอยากได้ตัวที่สองโดยไม่เปลี่ยนสูตรข้าวสาลี จึงเอาวิสกี้ที่บ่มครบแล้วใส่แผ่นโอ๊คฝรั่งเศสที่เผาแล้วลงในถังและให้เวลาอีกไม่กี่เดือน ตัว 46 เป็นขวดใหม่ตัวแรกของแบรนด์ในรอบหลายสิบปี",
+   "b.makers-mark-46.production.method": "เมคเกอร์ส มาร์กที่บ่มครบถูกเทออก ใส่แผ่นโอ๊คฝรั่งเศสที่เผาหนักสิบแผ่นลงในถัง วิสกี้กลับลงไปอีกไม่กี่เดือน แล้วบรรจุที่ 94 พรูฟ",
+   "b.makers-mark-46.production.defining_step": "แผ่นโอ๊คฝรั่งเศส: มันให้อบเชยและถ่านที่สูตรข้าวสาลีมาตรฐานไม่มี",
+   "b.makers-mark-46.thai_availability.note": "ขายในไทยผ่านตัวแทนของบีม ซันโทรี แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.makers-mark-46.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
