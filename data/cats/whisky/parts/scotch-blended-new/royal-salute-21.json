@@ -1,0 +1,98 @@
+{
+ "en": {
+  "id": "royal-salute-21",
+  "name": "Royal Salute 21 Year Old",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (luxury)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "Created in 1953 for the coronation of Queen Elizabeth II and named for the 21-gun salute. A 21-year blend sold in the porcelain flagon, and one of the gift bottles Thai guests ask for by name.",
+  "production": {
+   "method": "Blended Scotch, minimum age 21 years",
+   "ageing": "21 years",
+   "defining_step": "Long-aged blend in the Wade porcelain flagon"
+  },
+  "tasting": {
+   "nose": "Rich dried fruit, orange marmalade, honey and a soft smoke",
+   "palate": "Full and round: fruitcake, toffee, walnut and gentle spice",
+   "finish": "Long, sweet and spicy",
+   "overall": "Rich, sherried and ceremonial: a blend built to be given and to be sipped"
+  },
+  "history": "Launched by Chivas Brothers in 1953 to mark the coronation; the flagons are made by Wade Ceramics and the range has stayed a gift bottle since.",
+  "bartender_use": {
+   "role": "The celebration and gift blend",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Neat, in a copita or a tumbler. Do not mix it.",
+   "thai_bar_note": "A name Thai guests know for gifts and celebrations; keep a bottle visible for the table that wants to spend."
+  },
+  "thai_availability": {
+   "note": "Sold through King Power duty free and Thai premium shops."
+  },
+  "guest_script": {
+   "thai": "รอยัล ซาลูต 21 ปี ครับ เบลนด์อายุ 21 ปีในขวดพอร์ซเลน ผลไม้แห้ง ส้ม marmalade และควันอ่อน ใช้ฉลองหรือให้เป็นของขวัญครับ",
+   "phonetic": "Royal Salute 21: roi-al sa-loot tii-wan-et",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Royal Salute 21: a 21-year blend in a porcelain bottle. Dried fruit, orange marmalade and light smoke. For a celebration or a gift."
+  },
+  "selection_guide": {
+   "bar_value": "One luxury blend for gifts and celebrations, 2-4 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 2,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.royalsalute.com/",
+    "publisher": "Royal Salute",
+    "supports": "21 years, created 1953 for the coronation"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "royal salute 21 blended scotch 40% รอยัล ซาลูต",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.royal-salute-21.name_th": "รอยัล ซาลูต 21 ปี",
+   "b.royal-salute-21.style_family": "เบลนด์สก็อตช์ (หรู)",
+   "b.royal-salute-21.what_makes_it_different": "สร้างปี 1953 เพื่อฉลองบรมราชาภิเษกควีนเอลิซาเบธที่สอง และตั้งชื่อตามการยิงสลุต 21 นัด เป็นเบลนด์อายุ 21 ปีในขวดพอร์ซเลน และเป็นขวดของขวัญที่แขกไทยเรียกชื่อ",
+   "b.royal-salute-21.tasting.nose": "ผลไม้แห้งเข้ม ส้มมาร์มาเลด น้ำผึ้ง และควันอ่อน",
+   "b.royal-salute-21.tasting.palate": "เต็มและกลม เค้กผลไม้ ทอฟฟี่ วอลนัต และเครื่องเทศอ่อน",
+   "b.royal-salute-21.tasting.finish": "ยาว หวานและเผ็ด",
+   "b.royal-salute-21.tasting.overall": "เข้ม เชอร์รี และเป็นพิธีการ เบลนด์ที่ทำมาเพื่อให้และเพื่อจิบ",
+   "b.royal-salute-21.bartender_use.role": "เบลนด์สำหรับฉลองและของขวัญ",
+   "b.royal-salute-21.bartender_use.thai_bar_note": "เป็นชื่อที่แขกไทยรู้จักเรื่องของขวัญและการฉลอง ควรมีขวดวางให้เห็นสำหรับโต๊ะที่อยากใช้เงิน",
+   "b.royal-salute-21.thai_availability.note": "มีขายผ่านคิงเพาเวอร์ดิวตี้ฟรีและร้านพรีเมียมในไทย",
+   "b.royal-salute-21.selection_guide.bar_value": "เบลนด์หรูสำหรับของขวัญและการฉลอง 2-4 แก้ว",
+   "b.royal-salute-21.production.method": "เบลนด์สก็อตอายุอย่างน้อย 21 ปี",
+   "b.royal-salute-21.production.defining_step": "เบลนด์บ่มนานในขวดพอร์ซเลนของเวด",
+   "b.royal-salute-21.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.royal-salute-21.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
