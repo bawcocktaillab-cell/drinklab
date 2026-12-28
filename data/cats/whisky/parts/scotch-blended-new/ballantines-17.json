@@ -1,0 +1,98 @@
+{
+ "en": {
+  "id": "ballantines-17",
+  "name": "Ballantine's 17 Year Old",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (deluxe)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "The 17-year-old in the Ballantine's range: honeyed, malty and much deeper than the Finest, and a well-known step-up bottle in Thailand.",
+  "production": {
+   "method": "Blended Scotch, minimum age 17 years",
+   "ageing": "17 years",
+   "defining_step": "Long-aged blend, malt-forward for the price"
+  },
+  "tasting": {
+   "nose": "Honey, vanilla, apple and a light oak",
+   "palate": "Round malt, honey, pear and soft spice",
+   "finish": "Medium, clean and gently sweet",
+   "overall": "Honeyed and rounded: a deluxe blend that behaves like a good Speyside"
+  },
+  "history": "Ballantine's dates from 1827 in Edinburgh; the 17 sits between the Finest and the 21 in the range.",
+  "bartender_use": {
+   "role": "The deluxe value blend",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Neat or on ice.",
+   "thai_bar_note": "On Thai shelves at about 2,150 baht; a quiet upsell from the Finest."
+  },
+  "thai_availability": {
+   "note": "Thai shops including dutyfreems at about 2,150 baht."
+  },
+  "guest_script": {
+   "thai": "บาลแลนไทน์ 17 ปี ครับ เบลนด์อายุ 17 ปี น้ำผึ้ง แพร์ และโอ๊กอ่อน นุ่มกว่าตัวฟิเนสต์เยอะครับ",
+   "phonetic": "Ballantine's 17: bal-lan-tain sip-chep",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Ballantine's 17: a 17-year blend with honey, pear and light oak. Much softer than Finest."
+  },
+  "selection_guide": {
+   "bar_value": "One deluxe blend above the Finest, 4 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 2,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://dutyfreems.com/",
+    "publisher": "Duty Free MS",
+    "supports": "17 years, 40%, Thai listing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "ballantines 17 blended scotch 40% บาลแลนไทน์",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.ballantines-17.name_th": "บาลแลนไทน์ 17 ปี",
+   "b.ballantines-17.style_family": "เบลนด์สก็อตช์ (เดอลักซ์)",
+   "b.ballantines-17.what_makes_it_different": "รุ่น 17 ปีในตระกูลบาลแลนไทน์ หวานน้ำผึ้ง เป็นมอลต์ และลึกกว่าฟิเนสต์มาก เป็นขวดอัปที่คนไทยรู้จัก",
+   "b.ballantines-17.tasting.nose": "น้ำผึ้ง วานิลลา แอปเปิล และโอ๊กอ่อน",
+   "b.ballantines-17.tasting.palate": "มอลต์กลม น้ำผึ้ง แพร์ และเครื่องเทศอ่อน",
+   "b.ballantines-17.tasting.finish": "กลาง ๆ สะอาดและหวานอ่อน",
+   "b.ballantines-17.tasting.overall": "หวานน้ำผึ้งและกลม เดอลักซ์ที่ทำตัวเหมือนสเปย์ไซด์ดี ๆ",
+   "b.ballantines-17.bartender_use.role": "เดอลักซ์คุ้มราคา",
+   "b.ballantines-17.bartender_use.thai_bar_note": "มีบนชั้นไทยราว 2,150 บาท เป็นการอัปจากฟิเนสต์แบบเงียบ ๆ",
+   "b.ballantines-17.thai_availability.note": "ร้านไทย เช่น dutyfreems ประมาณ 2,150 บาท",
+   "b.ballantines-17.selection_guide.bar_value": "เดอลักซ์เหนือฟิเนสต์หนึ่งขวด 4 แก้ว",
+   "b.ballantines-17.production.method": "เบลนด์สก็อตอายุอย่างน้อย 17 ปี",
+   "b.ballantines-17.production.defining_step": "เบลนด์บ่มนานที่นำด้วยมอลต์เมื่อเทียบกับราคา",
+   "b.ballantines-17.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.ballantines-17.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
