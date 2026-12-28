@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "william-lawsons",
+  "name": "William Lawson's",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (value)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "A value blend built on Macduff malt, sold cheap and in volume across Asia. Fuller and maltier than its price suggests, with a soft sweetness.",
+  "production": {
+   "method": "Blended Scotch with Macduff malt at the core",
+   "ageing": "No age statement",
+   "defining_step": "Malt-led value blend, high malt proportion for the price"
+  },
+  "tasting": {
+   "nose": "Malt, honey and a little orchard fruit",
+   "palate": "Sweet malt, vanilla, light spice and a soft cereal edge",
+   "finish": "Medium, sweet and slightly dry",
+   "overall": "Cheap, malty and drinkable: better than its price point suggests"
+  },
+  "history": "William Lawson founded the firm in Aberdeen in 1849; the blend is now owned by Bacardi and sells heavily in Asia and Latin America.",
+  "bartender_use": {
+   "role": "The cheap well blend",
+   "classic_drinks": [
+    "Whisky Highball",
+    "Whisky Cola"
+   ],
+   "mixing_or_sipping": "Mix it, or drink it over ice without ceremony.",
+   "thai_bar_note": "One of the cheapest imported blends on Thai shelves and a common well Scotch."
+  },
+  "thai_availability": {
+   "note": "Listed by Thai shops including drinksthailand at about 600 baht."
+  },
+  "guest_script": {
+   "thai": "วิลเลียม ลอว์สันส์ ครับ เบลนด์ราคาถูกแต่มอลต์นำ รสมอลต์กับน้ำผึ้ง ใส่โซดาหรือโค้กก็ได้ครับ",
+   "phonetic": "William Lawson's: wil-lee-am law-son",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "William Lawson's: a cheap blend but malt-led, tasting of malt and honey. Soda or cola both work."
+  },
+  "selection_guide": {
+   "bar_value": "Cheap well blend, about 10 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 0,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://drinksthailand.com/",
+    "publisher": "Drinks Thailand",
+    "supports": "40%, Thai retail listing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "william lawsons blended scotch 40% วิลเลียม ลอว์สันส์",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.william-lawsons.name_th": "วิลเลียม ลอว์สันส์",
+   "b.william-lawsons.style_family": "เบลนด์สก็อตช์ (คุ้มราคา)",
+   "b.william-lawsons.what_makes_it_different": "เบลนด์คุ้มราคาที่สร้างบนมอลต์แมคดัฟ ขายถูกและขายปริมาณมากทั่วเอเชีย เต็มและเป็นมอลต์มากกว่าราคา และมีความหวานนุ่ม",
+   "b.william-lawsons.tasting.nose": "มอลต์ น้ำผึ้ง และผลไม้สวนนิด ๆ",
+   "b.william-lawsons.tasting.palate": "มอลต์หวาน วานิลลา เครื่องเทศอ่อน และข้าวธัญพืช",
+   "b.william-lawsons.tasting.finish": "กลาง ๆ หวานและแห้งเล็กน้อย",
+   "b.william-lawsons.tasting.overall": "ถูก เป็นมอลต์ และดื่มได้ ดีกว่าราคาที่จ่าย",
+   "b.william-lawsons.bartender_use.role": "เบลนด์ขวดรินราคาถูก",
+   "b.william-lawsons.bartender_use.thai_bar_note": "เป็นเบลนด์นำเข้าที่ถูกที่สุดตัวหนึ่งบนชั้นไทย และเป็นสก็อตช์ขวดรินหลักที่ใช้กันบ่อย",
+   "b.william-lawsons.thai_availability.note": "มีขายในร้านไทย เช่น drinksthailand ประมาณ 600 บาท",
+   "b.william-lawsons.selection_guide.bar_value": "เบลนด์ขวดรินราคาถูก ประมาณ 10 แก้ว",
+   "b.william-lawsons.production.method": "เบลนด์สก็อตที่ใช้มอลต์แมคดัฟฟ์เป็นแกน",
+   "b.william-lawsons.production.defining_step": "เบลนด์ราคาถูกที่นำด้วยมอลต์ ใช้มอลต์ในสัดส่วนสูงสำหรับราคานี้",
+   "b.william-lawsons.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.william-lawsons.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
