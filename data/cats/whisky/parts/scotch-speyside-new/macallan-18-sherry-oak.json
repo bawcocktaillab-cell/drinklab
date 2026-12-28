@@ -1,0 +1,103 @@
+{
+ "en": {
+  "id": "macallan-18-sherry-oak",
+  "name": "The Macallan 18 Sherry Oak",
+  "abv": "43%",
+  "country": "Scotland",
+  "region": "Speyside",
+  "style_family": "Speyside single malt (sherry matured)",
+  "style_key": "scotch-speyside",
+  "family": "scotch",
+  "what_makes_it_different": "Eighteen years entirely in hand-picked oloroso sherry-seasoned oak from Jerez, at 43%: the bottle a Thai guest means when he says he wants to spend on Macallan.",
+  "production": {
+   "method": "Single malt, oloroso sherry-seasoned oak only",
+   "ageing": "18 years",
+   "defining_step": "Full sherry maturation, no bourbon casks"
+  },
+  "tasting": {
+   "nose": "Cinnamon, raisin, dried fruit and a rich citrus",
+   "palate": "Full: dried fruit, clove, orange, wood spice and a syrupy sherry weight",
+   "finish": "Long, spicy and oaky",
+   "overall": "Rich, oily and sherried with the clarity of good cigar smoke: the reference for an aged sherry malt"
+  },
+  "history": "The Sherry Oak range has been Macallan's flagship since the 1980s, matured only in sherry-seasoned oak from Jerez; the 18 is the bottle that built the brand's reputation in Asia.",
+  "bartender_use": {
+   "role": "The bottle for a guest who wants to spend",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Neat, in a copita, with water on the side.",
+   "thai_bar_note": "About 29,000 baht on Thai shelves; a status order and a gift bottle. Do not offer it as a step-up unless the guest is clearly spending."
+  },
+  "thai_availability": {
+   "note": "valhalla about 28,999 baht; also listed by lawhisky007."
+  },
+  "guest_script": {
+   "thai": "แมคคาลแลน 18 ปี เชอร์รีโอ๊ก ครับ บ่มในถังเชอร์รีทั้ง 18 ปี ลูกเกด อบเชย ส้มแห้ง เนื้อหนักและยาวมากครับ",
+   "phonetic": "Macallan 18: mak-ka-lan sip-paet",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "The Macallan 18 Sherry Oak: matured in sherry casks for all 18 years. Raisin, cinnamon and dried orange; heavy and very long."
+  },
+  "selection_guide": {
+   "bar_value": "One aged sherry malt for the table that spends, 2-4 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 4,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "sources": [
+   {
+    "url": "https://www.themacallan.com/",
+    "publisher": "The Macallan",
+    "supports": "18 years, sherry-seasoned oak"
+   },
+   {
+    "url": "https://valhalla.co.th/",
+    "publisher": "Valhalla",
+    "supports": "Thai listing 28,999 baht"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "macallan 18 sherry oak 43% แมคคาลแลน",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.macallan-18-sherry-oak.name_th": "เดอะ แมคคาลแลน 18 ปี เชอร์รีโอ๊ก",
+   "b.macallan-18-sherry-oak.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มเชอร์รี)",
+   "b.macallan-18-sherry-oak.what_makes_it_different": "สิบแปดปีในถังโอ๊กปรุงเชอร์รีโอโลโรโซจากเฮเรซทั้งลูก ที่ 43% เป็นขวดที่แขกไทยหมายถึงเมื่อบอกว่าอยากได้แมคคาลแลนแบบไม่เกรงราคา",
+   "b.macallan-18-sherry-oak.tasting.nose": "อบเชย ลูกเกด ผลไม้แห้ง และซิตรัสเข้ม",
+   "b.macallan-18-sherry-oak.tasting.palate": "เต็มตัว: ผลไม้แห้ง กานพลู ส้ม เครื่องเทศไม้ และน้ำหนักเชอร์รีแบบน้ำเชื่อม",
+   "b.macallan-18-sherry-oak.tasting.finish": "ยาว เผ็ด และโอ๊ค",
+   "b.macallan-18-sherry-oak.tasting.overall": "เข้ม มัน และเชอร์รีชัดเหมือนยาซิการ์ดี ๆ เป็นมาตรฐานของมอลต์เชอร์รีบ่มนาน",
+   "b.macallan-18-sherry-oak.bartender_use.role": "ขวดสำหรับแขกที่อยากใช้เงิน",
+   "b.macallan-18-sherry-oak.bartender_use.thai_bar_note": "ราว 29,000 บาทบนชั้นไทย เป็นการสั่งแบบแสดงสถานะและเป็นขวดของขวัญ ไม่ควรเสนอเป็นการอัปเว้นแต่แขกใช้เงินชัด",
+   "b.macallan-18-sherry-oak.thai_availability.note": "valhalla ประมาณ 28,999 บาท และมีอยู่ในรายการของ lawhisky007 ด้วย",
+   "b.macallan-18-sherry-oak.selection_guide.bar_value": "มอลต์เชอร์รีบ่มนานสำหรับโต๊ะที่ใช้เงิน 2-4 แก้ว",
+   "b.macallan-18-sherry-oak.production.method": "ซิงเกิลมอลต์ในถังโอ๊คที่หมักโอโลโรโซเชอร์รีเท่านั้น",
+   "b.macallan-18-sherry-oak.production.defining_step": "บ่มเชอร์รีเต็มช่วง ไม่มีถังเบอร์เบิน",
+   "b.macallan-18-sherry-oak.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.macallan-18-sherry-oak.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
