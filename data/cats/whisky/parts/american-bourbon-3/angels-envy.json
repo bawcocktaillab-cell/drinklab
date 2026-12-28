@@ -1,0 +1,476 @@
+{
+ "en": {
+  "id": "angels-envy",
+  "name": "Angel's Envy Kentucky Straight Bourbon (Port Finish)",
+  "abv": "43.3%",
+  "abv_note": "43.3% (86.6 proof) in the US.",
+  "country": "USA",
+  "region": "Louisville, Kentucky (Angel's Envy)",
+  "base_material": "Corn, rye and malted barley",
+  "style_family": "Bourbon (port cask finished)",
+  "what_makes_it_different": "A 72% corn bourbon finished for 3-6 months in port wine barrels: berry jam and raisins over light oak, at a proof low enough that the finish reads soft.",
+  "production": {
+   "method": "Matured in new charred oak, then finished for 3-6 months in port wine barrels before bottling at 86.6 proof.",
+   "ageing": "No age statement; finished 3-6 months in port barrels.",
+   "defining_step": "The port barrel finish, which was one of the first widely sold wine-finished bourbons."
+  },
+  "whiskey_spec": {
+   "type": "Straight bourbon whiskey finished in port wine barrels",
+   "age_statement": "No age statement",
+   "mash_bill": "72% corn, 18% rye, 10% malted barley",
+   "new_charred_oak": "New charred American oak, then port wine barrels",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "43.3% (86.6 proof)"
+  },
+  "tasting": {
+   "nose": "Light oak, vanilla and the slightest touch of berry jam, with peanut shells and a touch of sweet syrup; the 86.6 proof does it no favours and the scents are light.",
+   "palate": "Muted vanilla, light oak and leather with dashes of green peppercorn and syrup-soaked raisins; the port makes less impact than the time in barrel suggests, and the mouthfeel is on the thin side.",
+   "finish": "Oak, faint rye spice, vanilla and light berry jam, which leap up and fade quickly, leaving dry oak and a light spice.",
+   "overall": "Berry jam and raisins over light oak, soft and short: a gentle introduction to finished bourbon.",
+   "source": "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish"
+  },
+  "bartender_use": {
+   "role": "The wine-finished bourbon",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Manhattan",
+    "Whiskey Sour"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a big, oaky bourbon",
+    "Very dry drinks"
+   ],
+   "thai_bar_note": "Sold in Thailand and a good pour for a guest who wants something softer and slightly winey; do not sell it as a powerful bourbon."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "berry",
+     "raisin"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "green peppercorn",
+     "rye"
+    ],
+    "sweet_syrups": [
+     "syrup",
+     "vanilla"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "cherry"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Heavy smoke"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Sold in Thailand through Bacardi's distribution; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 86.6 proof; the 72/18/10 mashbill; 3-6 month port finish; first released 2011"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Angel's Envy (Bacardi)",
+   "year": "First released in 2011",
+   "place": "Louisville, Kentucky",
+   "why": "Angel's Envy was founded by Wes Henderson, son of the industry veteran Lincoln Henderson, and its first whiskey was a port-finished bourbon at a time when few American whiskeys used wine casks. The 2011 launch made the finish the brand.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler at the sourcing distillery; the brand's own Louisville distillery now produces part of the supply.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Corn, rye and malted barley.",
+   "mash_bill": "72% corn, 18% rye, 10% malted barley.",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "age of the bourbon"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "New charred American oak, then port wine barrels.",
+   "cask_size": "Standard 53-gallon barrels for the bourbon; port pipes for the finish.",
+   "char_toast": "Charred.",
+   "years_in_cask": "No age statement; 3-6 months in port barrels.",
+   "finishing_casks": "Port wine barrels.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "43.3% (86.6 proof).",
+   "not_published": [
+    "fermentation",
+    "char level",
+    "age"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Light oak and vanilla.",
+   "aroma_mid": "Berry jam.",
+   "aroma_late": "Peanut shell and syrup.",
+   "texture_body": "Light-medium.",
+   "sweetness": "Medium.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "astringency": "Medium.",
+   "finish_length": "Short.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "woodford-double-oaked",
+    "shared": "Both are finished bourbons.",
+    "different": "Angel's Envy is wine-finished and lighter; Double Oaked is oak-finished and sweeter.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "buffalo-trace",
+    "shared": "Both are standard-tier bourbons.",
+    "different": "Angel's Envy has berry and port; Buffalo Trace is leaner and spicier.",
+    "substitute": "Yes, by style.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Berry and oak suit the drink.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Berry and vermouth work.",
+    "beginner_mistake": "A very sweet vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Berry and lemon work.",
+    "beginner_mistake": "Under-shaking.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "duck",
+    "dark chocolate",
+    "blue cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "delicate fish"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Port finish",
+    "meaning": "Extra maturation in barrels that held port wine.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Finished whiskey",
+    "meaning": "Whiskey given a secondary maturation in a different cask.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Port Finish Bourbon",
+    "abv": "43.3%",
+    "age": "NAS",
+    "production_difference": "Port barrel finish",
+    "taste_difference": "Berry, raisin, light oak",
+    "when_to_use": "Sipping",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Angel's Envy Rye",
+    "abv": "50%",
+    "age": "NAS",
+    "production_difference": "Rum cask finish",
+    "taste_difference": "Sweet rum and rye spice",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   },
+   {
+    "name": "Angel's Envy Cask Strength",
+    "abv": "~60%",
+    "age": "NAS",
+    "production_difference": "Port finish, cask strength",
+    "taste_difference": "Concentrated",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml, 110 ml soda; the berry reads long.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "60 ml, 2.5 ml syrup; berry and oak suit it.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "50 ml, 25 ml lemon, 10 ml syrup; berry and lemon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; berry and wine work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml with 12 ml Drambuie; honey on berry, keep it small.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "50 ml with 15 ml amaretto; almond and berry work.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; berry and vermouth work.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml to 30/30; the sweetness needs the Campari.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "60 ml, 5 ml syrup; mint and berry work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "50 ml with a smoky float; the soft base needs the float.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "25 ml equal parts; berry and cherry agree.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "50 ml, 10 ml honey, lemon; berry and honey suit hot water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "2011",
+    "event": "The first port-finished bourbon is released.",
+    "source": "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish"
+   },
+   {
+    "year": "2013",
+    "event": "Lincoln Henderson dies; Wes Henderson continues the brand.",
+    "source": "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish"
+   }
+  ],
+  "guest_script": {
+   "thai": "แองเจิลส์ เอ็นวี่ ครับ บอร์เบินบ่มต่อถังพอร์ต 43.3 เปอร์เซ็นต์ กลิ่นเบอร์รี่ ลูกเกด และโอ๊ค รสนุ่ม ปลายสั้น ใช้ดื่ม neat ครับ",
+   "phonetic": "Angel's Envy: aeng-jen en-wii",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Angel's Envy: bourbon finished in port barrels, 43.3%. Berry, raisin and oak; soft with a short finish. Neat."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/angels-envy-bourbon-port-finish",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "43.3% (86.6 proof), no age statement, 3-6 months in port barrels.",
+    "It is a light, winey bourbon: not a big oaky pour."
+   ],
+   "good_vs_mediocre": [
+    "Good: berry jam, raisin, vanilla and light oak.",
+    "Mediocre: thin and short with a dry oak tail."
+   ],
+   "misconceptions": [
+    "'Port finish means sweet.' It means berry and a lighter body.",
+    "'Finished whiskey is older.' The finish is months, not years."
+   ],
+   "bar_value": "Earns a place as the wine-finished bourbon: 8-10 drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Bourbon",
+  "style_key": "american-bourbon",
+  "name_th": "แองเจิลส์ เอ็นวี เคนตักกี สเตรทเบอร์เบิน (พอร์ตฟินิช)",
+  "family": "american",
+  "hay": "angel's envy kentucky straight bourbon (port finish) แองเจิลส์ เอ็นวี เคนตักกี สเตรทเบอร์เบิน (พอร์ตฟินิช) bourbon (port cask finished) louisville, kentucky (angel's envy) american-bourbon",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.angels-envy.name_th": "แองเจิลส์ เอ็นวี เคนตักกี สเตรทเบอร์เบิน (พอร์ตฟินิช)",
+   "b.angels-envy.style_family": "เบอร์เบิน finish ไวน์",
+   "b.angels-envy.what_makes_it_different": "เบอร์เบินข้าวโพด 72% ที่ finish 3-6 เดือนในถังไวน์พอร์ต: แยมเบอร์รีและลูกเกดบนโอ๊กเบา ในดีกรีต่ำพอที่ finish จะอ่านว่านุ่ม",
+   "b.angels-envy.tasting.overall": "แยมเบอร์รีและลูกเกดบนโอ๊กเบา นุ่มและสั้น เป็นทางเข้าที่อ่อนโยนสู่เบอร์เบิน finish",
+   "b.angels-envy.bartender_use.role": "เบอร์เบิน finish ไวน์",
+   "b.angels-envy.bartender_use.thai_bar_note": "ขายในไทย และเป็นขวดที่ดีสำหรับแขกที่อยากได้อะไรนุ่มและมีกลิ่นไวน์นิด ๆ ไม่ควรขายเป็นเบอร์เบินสายแรง",
+   "b.angels-envy.selection_guide.bar_value": "ควรมีเป็นเบอร์เบิน finish ไวน์ ประมาณ 8-10 แก้ว",
+   "b.angels-envy.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.angels-envy.history.why": "แองเจิลส์ เอ็นวี่ก่อตั้งโดยเวส เฮนเดอร์สัน ลูกชายของลินคอล์น เฮนเดอร์สัน รุ่นเก๋าของวงการ และวิสกี้ตัวแรกของมันคือบอร์เบินปิดท้ายถังพอร์ตในตอนที่วิสกี้อเมริกันน้อยตัวใช้ถังไวน์ การเปิดตัวปี 2011 ทำให้การปิดท้ายกลายเป็นแบรนด์",
+   "b.angels-envy.production.method": "บ่มในถังโอ๊คใหม่เผาถ่าน แล้วปิดท้าย 3-6 เดือนในถังไวน์พอร์ตก่อนบรรจุที่ 86.6 พรูฟ",
+   "b.angels-envy.production.defining_step": "การปิดท้ายด้วยถังพอร์ต ซึ่งเป็นหนึ่งในบอร์เบินปิดท้ายด้วยไวน์ตัวแรก ๆ ที่ขายกว้าง",
+   "b.angels-envy.tasting.nose": "โอ๊คอ่อน วานิลลา และแยมเบอร์รีแตะนิดเดียว กับเปลือกถั่วลิสงและน้ำเชื่อมหวานนิด ๆ 86.6 พรูฟไม่ได้ช่วยอะไร กลิ่นจึงเบา",
+   "b.angels-envy.tasting.palate": "วานิลลาจาง โอ๊คอ่อน และหนัง กับพริกไทยเขียวนิด ๆ และลูกเกดแช่น้ำเชื่อม พอร์ตส่งผลน้อยกว่าที่เวลาอยู่ในถังบอก และเนื้อสัมผัสค่อนข้างบาง",
+   "b.angels-envy.tasting.finish": "โอ๊ค เครื่องเทศไรย์จาง วานิลลา และแยมเบอร์รีอ่อน ๆ ที่ผุดขึ้นแล้วจางเร็ว เหลือโอ๊คแห้งและเครื่องเทศเบา ๆ",
+   "b.angels-envy.thai_availability.note": "ขายในไทยผ่านตัวแทนของบาคาร์ดี แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.angels-envy.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
