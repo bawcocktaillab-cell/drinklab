@@ -851,7 +851,9 @@ function sourcesBlock(list, bid) {
     const base = bid ? 'b.' + bid + '.sources[' + i + ']' : '';
     /* the publisher is a publication name, so it stays Latin in both languages: rendering it through
        fld() without an overlay marked it en-fallback and CSS hid it in Thai mode */
-    const pub = s.publisher ? esc(s.publisher) : '';
+    /* publication names stay Latin, but a publisher that is a plain description
+       ("the house's official site") is text the reader needs in Thai */
+    const pub = s.publisher ? (isTH() ? (thOf(s.publisher) || esc(s.publisher)) : esc(s.publisher)) : '';
     const sup = s.supports ? ' · ' + (bid ? fld(base + '.supports', s.supports, 'span') : esc(s.supports)) : '';
     return `<div>${pub}${pub ? ' — ' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>${sup}</div>`;
   }).join('');
