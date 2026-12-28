@@ -1,0 +1,512 @@
+{
+ "en": {
+  "id": "yellow-spot",
+  "name": "Yellow Spot 12 Year Old",
+  "abv": "46%",
+  "abv_note": "46% ABV, non-chill filtered.",
+  "country": "Ireland",
+  "region": "Midleton, County Cork",
+  "base_material": "Malted and unmalted barley",
+  "style_family": "Single pot still Irish whiskey",
+  "what_makes_it_different": "Single pot still whiskey at 46% and no chill filtration, aged 12 years in three cask types: bourbon barrels, sherry butts and Malaga casks, the last a sweet fortified wine cask almost no one else uses.",
+  "production": {
+   "method": "Triple-distilled single pot still whiskey, aged 12 years in American oak ex-bourbon barrels, Spanish oak sherry butts seasoned for two years, and Malaga casks seasoned with Malaga wine for two years.",
+   "ageing": "12 years.",
+   "defining_step": "The Malaga cask. Sherry butts give dried fruit; Malaga, a sweet wine from Pedro Ximenez and Moscatel grapes, gives a softer, rounder sweetness that reads as custard rather than raisin."
+  },
+  "whiskey_spec": {
+   "type": "Single pot still Irish whiskey",
+   "age_statement": "12 years",
+   "mash_bill": "Malted and unmalted barley",
+   "new_charred_oak": "No; bourbon barrels, sherry butts and Malaga casks",
+   "filtration": "Non-chill filtered",
+   "colouring": "Plain caramel permitted; not stated whether used",
+   "bottling_strength": "46%"
+  },
+  "tasting": {
+   "nose": "Buttery cigar-box wood and vanilla custard with clove spice, peach skin, overripe banana and green tea.",
+   "palate": "A good whack of pot still spice, clove and dry oak tamed by vanilla custard, milk chocolate and apple fruit; slightly sweet.",
+   "finish": "Dry with lingering black pepper, oak tannin, cedarwood and another spoon of custard.",
+   "overall": "The richest of the Spot range: cask sweetness over pot still spice, and the 46% gives it the body Green Spot lacks.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+  },
+  "bartender_use": {
+   "role": "The cask-forward pot still: the bottle for a guest who wants weight without peat.",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Manhattan",
+    "Boulevardier",
+    "Tipperary"
+   ],
+   "mixing_or_sipping": "Both, and it is the best of the Spots for a stirred drink",
+   "avoid": [
+    "Long drinks where 46% and the cask sweetness are wasted",
+    "Guests who want a light whiskey"
+   ],
+   "thai_bar_note": "A serious pour for a Thai whisky bar: 46%, no chill filtration, and a cask story the bartender can tell in one sentence."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "peach",
+     "apple"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "clove",
+     "black pepper"
+    ],
+    "sweet_syrups": [
+     "vanilla",
+     "honey"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "soda"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "nutmeg"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "green Chartreuse"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Sashimi",
+    "Very smoky drinks"
+   ],
+   "note": "Tasting comes from a named source; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, ABV, 46% and non-chill filtered, three cask types, 2012 relaunch, cask-marking history"
+   },
+   {
+    "url": "https://www.redbreastwhiskey.com/en/whiskey-collections/",
+    "publisher": "Irish Distillers",
+    "supports": "The Spot range within the Midleton pot still family"
+   },
+   {
+    "url": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf",
+    "publisher": "Drinks Ireland / Irish Whiskey Association, technical file for Irish Whiskey (GI)",
+    "supports": "Single pot still definition"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Mitchell & Son, wine merchants",
+   "year": "Relaunched May 2012 after 45 years out of production",
+   "place": "Dublin originally; Midleton, County Cork today",
+   "why": "It was the 12-year grade in the Mitchells' cask-marking system, and it came back when Irish Distillers revived the Spot range for a market that had started paying for pot still whiskey again.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old",
+    "https://www.redbreastwhiskey.com/en/whiskey-collections/"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Large copper pot stills at Midleton",
+   "distillations": "Triple distilled",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted and unmalted barley.",
+   "mash_bill": "Malted and unmalted barley",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "cask ratios"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "American oak ex-bourbon, Spanish oak oloroso sherry butts, Spanish Malaga casks",
+   "cask_size": "500-litre sherry butts; bourbon barrels and Malaga casks as sourced",
+   "char_toast": "Bourbon barrel char; level not published",
+   "years_in_cask": "12 years",
+   "finishing_casks": "Malaga cask component (seasoned, not a finish)",
+   "chill_filtration": "Non-chill filtered",
+   "bottling_strength": "46%",
+   "not_published": [
+    "fermentation",
+    "yeast",
+    "char level",
+    "cask ratios"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Buttery cigar-box wood",
+   "aroma_mid": "Vanilla custard, peach, overripe banana",
+   "aroma_late": "Clove and green tea",
+   "texture_body": "Medium to full, oily",
+   "sweetness": "Medium",
+   "acidity": "Low",
+   "bitterness": "Medium",
+   "astringency": "Medium",
+   "finish_length": "Long",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "green-spot",
+    "shared": "Same family and same pot still base.",
+    "different": "Yellow Spot is older, stronger, unchillfiltered and cask-sweeter; Green Spot is drier and lighter.",
+    "substitute": "No: Yellow Spot is the upgrade.",
+    "note": ""
+   },
+   {
+    "vs": "redbreast-12",
+    "shared": "Both are 12-year-old Midleton pot still whiskeys with sherry casks.",
+    "different": "Yellow Spot adds Malaga and comes at 46% without chill filtration, so it is sweeter and oilier; Redbreast is drier and more classic.",
+    "substitute": "Yes, depending on whether the guest wants cask sweetness or barley spice.",
+    "note": ""
+   },
+   {
+    "vs": "powers-gold-label",
+    "shared": "Both are spicy pot still whiskeys.",
+    "different": "Powers is a 40% blend; Yellow Spot is all pot still at 46%.",
+    "substitute": "No.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "why": "The Irish signature, and the only hot drink where the whiskey is the point rather than the warmth.",
+    "beginner_mistake": "Cream whipped stiff so it sinks instead of floating.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The everyday Irish serve in a Thai bar, and the cheapest way to show the whiskey to a guest.",
+    "beginner_mistake": "Warm soda and wet ice, which kills the carbonation in a minute.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 2 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the spirit with only sugar and bitters in the way.",
+    "beginner_mistake": "Too much syrup, which turns it into a liqueur drink.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "roast pork",
+    "duck",
+    "fruit tart",
+    "mild blue cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "very spicy food"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Malaga cask",
+    "meaning": "A cask that held Malaga, a sweet fortified wine from Pedro Ximenez and Moscatel grapes.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   },
+   {
+    "term": "Non-chill filtered",
+    "meaning": "Not chilled before bottling, so fatty acids stay in and the texture is fuller; it can cloud when cold.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Single pot still",
+    "meaning": "Malt and unmalted barley, pot stills, one distillery.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 0,
+   "spicy": 3,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Yellow Spot 12 Year Old",
+    "abv": "46%",
+    "age": "12 years",
+    "production_difference": "Bourbon, sherry butts and Malaga casks, non-chill filtered",
+    "taste_difference": "The note above",
+    "when_to_use": "Neat, Old Fashioned, Manhattan",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Green Spot",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "Younger, less cask, chill filtered",
+    "taste_difference": "Drier and lighter",
+    "when_to_use": "Neat, highball",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Red Spot 15 Year Old",
+    "abv": "Not stated on the sources checked",
+    "age": "15 years",
+    "production_difference": "The oldest Spot",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "glass": "Stemmed Irish coffee glass",
+    "adjustment": "45 ml, syrup at 10 ml and cream pourable rather than whipped: the cask sweetness has to reach through the coffee.",
+    "source": "practice"
+   },
+   {
+    "name": "Irish Whiskey Sour",
+    "ratio": "50 ml whiskey, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake with ice",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup; the cask sweetness needs less sugar than a bourbon sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda; the cask sweetness still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 2 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "2 ml syrup; the cask sweetness does the work, so keep the sugar low.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whiskey, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the cask sweetness can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whiskey, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the cask sweetness needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "40 ml whiskey, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml whiskey to 25 ml Campari and 25 ml vermouth; the cask sweetness holds up to the Campari at this ratio.",
+    "source": "practice"
+   },
+   {
+    "name": "Tipperary",
+    "ratio": "40 ml whiskey, 20 ml sweet vermouth, 20 ml green Chartreuse, 2 dashes Angostura; stir, orange peel",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml whiskey and 20 ml Chartreuse; the cask sweetness and the Chartreuse herbs pull the same way.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whiskey, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink, and the cask sweetness is lost.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whiskey, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the cask sweetness and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whiskey, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn until the cup frosts",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup and a full cup of crushed ice; the cask sweetness gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whiskey, 10 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "10 ml honey; less honey than a bourbon toddy, because the cask sweetness is sweet enough.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1805",
+    "event": "Mitchell & Son begins trading in Dublin.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   },
+   {
+    "year": "1887",
+    "event": "The Mitchells move to Kildare Street and begin bonding whiskey.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   },
+   {
+    "year": "1960s",
+    "event": "Rising costs and the collapse of Irish whiskey end Yellow Spot production.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   },
+   {
+    "year": "2012",
+    "event": "Yellow Spot is relaunched in May after 45 years.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old"
+   }
+  ],
+  "guest_script": {
+   "thai": "เยลโล่ สปอท 12 ปี ครับ 46 ดีกรี ไม่กรองเย็น กลิ่นวานิลลาและผลพีช รสกลมกว่า greenspot เหมาะดื่ม neat หรือทําออลด์แฟชั่นครับ",
+   "phonetic": "Yellow Spot (YEL-loh spot)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Yellow Spot 12: 46%, no chill filtration. Vanilla and peach, rounder than Green Spot. Neat or an Old Fashioned."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/2626/yellow-spot-12-year-old",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "46% and non-chill filtered: the fuller of the Spots.",
+    "12 years is stated, unlike Green Spot.",
+    "Three cask types, one of them Malaga."
+   ],
+   "good_vs_mediocre": [
+    "Good: custard and spice with a dry, peppery finish.",
+    "Mediocre: sweet oak with the pot still buried."
+   ],
+   "misconceptions": [
+    "'Yellow Spot is Green Spot with an age statement.' Different strength, different casks.",
+    "'Higher strength means harsh.' Here it means more texture."
+   ],
+   "bar_value": "Earns a place as the cask-forward Irish: 6-8 drinks, and a strong Old Fashioned."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "style_key": "irish-irish-single-pot-still",
+  "name_th": "เยลโลว์ สปอต 12 ปี",
+  "family": "irish",
+  "hay": "yellow spot 12 year old เยลโลว์ สปอต 12 ปี single pot still irish whiskey midleton, county cork irish-irish-single-pot-still",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.yellow-spot.name_th": "เยลโลว์ สปอต 12 ปี",
+   "b.yellow-spot.style_family": "ซิงเกิลพอตสติลไอริช",
+   "b.yellow-spot.what_makes_it_different": "ซิงเกิลพอตสติลที่ 46% โดยไม่ผ่าน chill filtration บ่ม 12 ปีในถังสามชนิด: ถัง bourbon ถังเชอร์รี และถังมาลากา ซึ่งเป็นไวน์หวานเสริมที่แทบไม่มีใครใช้",
+   "b.yellow-spot.tasting.overall": "รุ่นที่แน่นที่สุดในตระกูลสปอต ความหวานจากถังบนเครื่องเทศพอตสติล และ 46% ให้เนื้อที่กรีน สปอตไม่มี",
+   "b.yellow-spot.bartender_use.role": "พอตสติลที่ถังนำ สำหรับแขกที่อยากได้ความหนักโดยไม่มีพีท",
+   "b.yellow-spot.bartender_use.thai_bar_note": "เป็นขวดจริงจังสำหรับบาร์วิสกี้ไทย 46% ไม่กรองเย็น และมีเรื่องถังที่บาร์เทนเดอร์เล่าได้ในประโยคเดียว",
+   "b.yellow-spot.selection_guide.bar_value": "ควรมีเป็นไอริชที่ถังนำ ประมาณ 6-8 แก้ว และทำโอลด์แฟชั่นได้แข็ง",
+   "b.yellow-spot.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.yellow-spot.history.why": "มันคือเกรด 12 ปีในระบบทำเครื่องหมายถังของมิทเชลส์ และกลับมาเมื่อไอริช ดิสทิลเลอส์ฟื้นไลน์สปอทให้ตลาดที่เริ่มยอมจ่ายเพื่อพอตสติลวิสกี้อีกครั้ง",
+   "b.yellow-spot.production.method": "ซิงเกิลพอตสติลวิสกี้กลั่นสามครั้ง บ่ม 12 ปีในถังโอ๊คอเมริกันเอกซ์เบอร์เบิน บัตต์เชอร์รีโอ๊คสเปนที่หมักสองปี และถังมาลากาที่หมักด้วยไวน์มาลากาสองปี",
+   "b.yellow-spot.production.defining_step": "ถังมาลากา บัตต์เชอร์รีให้ผลไม้แห้ง ส่วนมาลากา ไวน์หวานจากองุ่นเปโดร ฮีเมเนซและมอสกาเทล ให้ความหวานที่นุ่มและกลมกว่า อ่านเป็นคัสตาร์ดไม่ใช่ลูกเกด",
+   "b.yellow-spot.tasting.nose": "ไม้กล่องซิการ์เนยและวานิลลาคัสตาร์ด กับกานพลู ผิวพีช กล้วยสุกงอม และชาเขียว",
+   "b.yellow-spot.tasting.palate": "เครื่องเทศพอตสติลเต็ม ๆ กานพลูและโอ๊คแห้ง ที่ถูกทำให้นุ่มด้วยวานิลลาคัสตาร์ด ช็อกโกแลตนม และผลแอปเปิล หวานเล็กน้อย",
+   "b.yellow-spot.tasting.finish": "แห้งกับพริกไทยดำค้าง แทนนินโอ๊ค ไม้ซีดาร์ และคัสตาร์ดอีกช้อน",
+   "b.yellow-spot.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.yellow-spot.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
