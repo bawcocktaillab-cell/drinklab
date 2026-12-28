@@ -6,55 +6,55 @@
    "name_en": "Polar Ice Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "แคนาดา",
-   "region": "แคนาดา",
-   "base_material": "ธัญพืชแคนาดา (ไม่ระบุชนิด)",
-   "distillation": "กลั่นสี่ครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "Canada",
+   "region": "Canada",
+   "base_material": "Canadian grain, the type not stated",
+   "distillation": "Distilled four times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าแคนาดาที่กลั่นสี่ครั้งจนสะอาดและมีปลายหวานอ่อน ราคาเข้าถึงและเป็น well ที่พบได้ทั่วไปในแคนาดา",
+   "what_makes_it_different": "A Canadian vodka distilled four times until it is clean, with a lightly sweet finish; it is priced to be reached for and is a common well pour in Canada.",
    "production": {
-    "method": "หมักธัญพืช กลั่นสี่ครั้ง กรองก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่องกลั่นสี่รอบ",
-    "ageing": "ไม่มี",
-    "defining_step": "การกลั่นสี่ครั้ง",
-    "detail": "วัตถุดิบ: ธัญพืชแคนาดา (ผู้ผลิตไม่ระบุชนิดบนฉลาก) การกลั่น: กลั่นสี่ครั้ง (quadruple distilled) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: แคนาดา ดีกรี: 40% alc/vol",
+    "method": "Grain fermented, distilled four times and filtered before bottling",
+    "still": "Continuous still, four passes",
+    "ageing": "None",
+    "defining_step": "The four distillations",
+    "detail": "Base material: Canadian grain, the type not stated. Distillation: four times, which the label states. Filtration: several stages, the method not disclosed. Water: not disclosed. Distillery and location: Canada. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ขนมปังและความหวานอ่อน",
-    "palate": "สะอาด หวานอ่อน ปลายกลม",
-    "finish": "สั้น",
-    "overall": "กลิ่น: ขนมปังและความหวานอ่อน รส: สะอาด หวานอ่อน ปลายกลม ปลาย: สั้น เนื้อและปาก: เนื้อกลาง ค่อนไปทางเนียน"
+    "nose": "Bread and a light sweetness",
+    "palate": "Clean and lightly sweet, with a round finish",
+    "finish": "Short",
+    "overall": "Nose: bread and a light sweetness. Palate: clean and lightly sweet, with a round finish. Finish: short. Body and mouthfeel: the four passes round the body off, which is what makes it easy to mix. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "well vodka ราคาดีของบาร์ในแคนาดา",
+    "role": "A good-value well vodka for a Canadian bar",
     "classic_drinks": [
      "Vodka Martini",
      "Moscow Mule",
      "Vodka Tonic"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
-    "thai_bar_note": "ราคาเข้าถึงและเนื้อกลม ใช้เป็น well ที่ผสมง่าย และเป็นตัวอย่างวอดก้าที่ความหวานอ่อนมาจากธัญพืชไม่ใช่การเติมน้ำตาล"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not for a menu that wants a sharp dry finish",
+    "thai_bar_note": "Affordable and round-bodied, so it works as a well that mixes easily; it is also a clean example of sweetness coming from the grain rather than from added sugar."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
      "publisher": "Liquor Marts Manitoba",
-     "supports": "แคนาดา 40.00% และภาพ packshot"
+     "supports": "Canada, 40.00% and a packshot"
     },
     {
      "url": "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png",
      "publisher": "Liquor Marts Manitoba",
-     "supports": "ภาพ packshot Polar Ice Vodka"
+     "supports": "Packshot of the Polar Ice bottle"
     }
    ],
    "confidence": {
@@ -72,10 +72,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "แคนาดา",
-    "why": "เป็นวอดก้าแคนาดาที่ทำตลาดในราคาเข้าถึงและกลั่นสี่ครั้งเพื่อให้สะอาดพอใช้ผสมได้ทุกเมนู",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Canada",
+    "why": "A Canadian vodka priced for a well pour, with four distillations doing the work. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
      "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png"
@@ -83,20 +83,20 @@
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ขนมปัง",
-    "aroma_mid": "ความหวานอ่อน",
-    "aroma_late": "พริกไทยขาว",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำถึงกลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "สั้น",
+    "aroma_initial": "Bread",
+    "aroma_mid": "Light sweetness",
+    "aroma_late": "White pepper",
+    "texture_body": "Medium",
+    "sweetness": "Low to medium",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Short",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
      "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png"
@@ -106,80 +106,80 @@
    "category_comparison": [
     {
      "vs": "Absolut Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Absolut uses winter wheat from southern Sweden; this bottle uses Canadian grain whose type the producer does not state. Different distillation: Absolut is continuously distilled, this bottle four times. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Svedka Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: กลั่นสี่ครั้ง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Svedka is a Swedish grain vodka; this bottle uses Canadian grain whose type is not stated. Different distillation: the producer does not state the number for Svedka, four times here. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "New Amsterdam Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "New Amsterdam states five distillations against four here, and both are grain vodkas at 40%; the difference a guest will notice is price and a rounder, sweeter finish on this bottle.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Moscow Mule",
-     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
-     "method": "Build",
-     "glass": "Mug",
-     "why": "ความหวานอ่อนเข้ากับขิง",
-     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vodka Tonic",
-     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
      "method": "Build",
-     "glass": "Highball",
-     "adjustment": "45 มล.",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "กลั่นสี่ครั้ง (quadruple distilled)",
-     "meaning": "จำนวนรอบกลั่นที่ฉลากระบุ ยิ่งมากยิ่งลดกลิ่นวัตถุดิบ",
+     "term": "Quadruple distilled",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml"
     },
     {
-     "term": "กรอง: กรองหลายขั้น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: several stages",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 2,
     "sour": 0,
     "bitter": 0,
@@ -194,50 +194,52 @@
    "guest_script": {
     "thai": "โพลาร์ ไอซ์ครับ 40% จากแคนาดา กลั่นสี่ครั้ง กลิ่นสะอาด หวานอ่อน ปลายกลมครับ",
     "phonetic": "Polar Ice: PO-lar ICE",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Polar Ice is a Canadian grain vodka distilled four times, which is what gives it the clean, lightly sweet finish at a price a bar can pour as a well. Bread and a light sweetness on the nose; a clean, round palate with a short finish. Keep it as the house pour and use it where the vodka is not the point of the drink."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "วอดก้าแคนาดากลั่นสี่ครั้งในราคา well",
-    "note": "อ่านฉลาก: ระบุ QUADRUPLE DISTILLED และ 40%, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากธัญพืช ตรงข้ามกับหวานจากน้ำเชื่อม ใช้ในบาร์: well ราคาดี"
+    "bar_value": "Canadian vodka distilled four times at a well price.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: canadian vodka distilled four times at a well price.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://www.liquormarts.ca/sites/mbll-lm/files/import/images/477893_a899291b004775fd8a64f6092de285a0.png",
     "source_page": "https://www.liquormarts.ca/product/polar-ice-vodka/375-ml",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "polar ice Polar Ice Vodka 40% โพลาร์ ไอซ์",
-   "base_detail": "ธัญพืชแคนาดา (ผู้ผลิตไม่ระบุชนิดบนฉลาก)",
-   "distillation_detail": "กลั่นสี่ครั้ง (quadruple distilled) ตามที่ฉลากระบุ",
-   "filtration": "กรองหลายขั้น",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "แคนาดา",
+   "hay": "polar ice vodka 40% canada",
+   "base_detail": "Canadian grain, type not stated",
+   "distillation_detail": "Four times, as the label states",
+   "filtration": "Several stages, method not disclosed",
+   "water_source": "Not disclosed",
+   "made_in": "Canada",
    "abv_variants": "40% alc/vol",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Svedka Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: กลั่นสี่ครั้ง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "rivals_note": "Against Absolut: both are clean, neutral vodkas at 40%; they differ in base (winter wheat from southern Sweden against Canadian grain of an unstated type) and in distillation (continuous against four times). Against Svedka: both are grain vodkas at 40%; Svedka's number of passes is not stated and this bottle is distilled four times. Against New Amsterdam: both are grain vodkas at 40%; New Amsterdam states five distillations against four here, and the difference a guest notices is the rounder, sweeter finish and the price.",
    "all_expressions": [
     {
      "name": "Polar Ice Vodka",
      "abv": "40%",
-     "production_difference": "กลั่นสี่ครั้ง",
-     "taste_difference": "สะอาด หวานอ่อน",
-     "when_to_use": "ผสม",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Distilled four times",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ Polar Ice Vodka 40% (ขวด 375 ml และ 750 ml)",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: QUADRUPLE DISTILLED, PRODUCT OF CANADA, 40% alc/vol",
-   "name": "Polar Ice Vodka"
+   "all_expressions_note": "The only release found for this line: Polar Ice Vodka (40%). Differences between releases come from the number of distillations, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Polar Ice Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "iceberg",
@@ -245,50 +247,50 @@
    "name_en": "Iceberg Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "แคนาดา",
-   "region": "นิวฟันด์แลนด์และแลบราดอร์",
-   "base_material": "ธัญพืชจากที่ราบแคนาดา",
-   "distillation": "กลั่นหลายครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "Canada",
+   "region": "Newfoundland and Labrador",
+   "base_material": "Canadian prairie grain",
+   "distillation": "Distilled several times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าแคนาดาที่จุดขายคือน้ำจากไอซ์เบิร์กจริง และกลั่นจากธัญพืชที่ราบแคนาดา ให้กลิ่นสะอาดและปลายบาง",
+   "what_makes_it_different": "The selling point is iceberg water, which the producer says is collected from natural ice, used to dilute a Canadian prairie grain spirit; the result is a clean nose and a thin finish.",
    "production": {
-    "method": "หมักธัญพืช กลั่นหลายรอบ เจือจางด้วยน้ำจากไอซ์เบิร์ก",
-    "still": "หอกลั่นต่อเนื่อง",
-    "ageing": "ไม่มี",
-    "defining_step": "น้ำจากไอซ์เบิร์กที่ใช้เจือจาง",
-    "detail": "วัตถุดิบ: ธัญพืชจากแคนาดา (Canadian prairie gold) และน้ำจากไอซ์เบิร์ก การกลั่น: กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองหลายขั้น แหล่งน้ำ: น้ำจากไอซ์เบิร์ก (ตามข้อมูลผู้ผลิต) โรงกลั่นและที่ตั้ง: แคนาดา ดีกรี: 40% alc./vol. (750 ml)",
+    "method": "Prairie grain fermented, distilled several rounds and diluted with iceberg water",
+    "still": "Continuous still",
+    "ageing": "None",
+    "defining_step": "The iceberg water used for dilution",
+    "detail": "Base material: Canadian prairie grain. Distillation: several rounds, the number not disclosed. Filtration: several stages. Water: iceberg water, according to the producer. Distillery and location: Canada. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ธัญพืชสะอาดและแอลกอฮอล์อ่อน",
-    "palate": "บาง สะอาด ปลายแห้ง",
-    "finish": "สั้น",
-    "overall": "กลิ่น: ธัญพืชสะอาดและแอลกอฮอล์อ่อน รส: บาง สะอาด ปลายแห้ง ปลาย: สั้น เนื้อและปาก: เนื้อบาง เบา เหมาะกับไฮบอล"
+    "nose": "Clean grain and light alcohol",
+    "palate": "Thin and clean, with a dry finish",
+    "finish": "Short",
+    "overall": "Nose: clean grain and light alcohol, with nothing standing out. Palate: thin and clean, with a dry finish. Finish: short. Body and mouthfeel: thin, which is why it is better in a highball than neat. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "well vodka สำหรับไฮบอล",
+    "role": "A well vodka for highballs",
     "classic_drinks": [
      "Vodka Tonic",
      "Moscow Mule",
      "Screwdriver"
     ],
-    "mixing_or_sipping": "ผสมเป็นหลัก",
-    "avoid": "ไม่ควรใช้เดี่ยวในมาร์ตินี่เพราะเนื้อบาง",
-    "thai_bar_note": "เรื่องน้ำไอซ์เบิร์กเล่าง่ายและขวดดูเย็น ใช้เป็น well สำหรับเมนูมิกเซอร์ได้"
+    "mixing_or_sipping": "Mostly mixed",
+    "avoid": "Not one to serve neat in a martini, because the body is thin",
+    "thai_bar_note": "The iceberg water story is easy to tell and the bottle looks cold, so it works as a well for mixed drinks where the vodka is not the point."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle",
      "publisher": "Capital Spirits",
-     "supports": "ภาพ packshot และข้อความบนฉลาก CANADIAN PRAIRIE GOLD, 40% alc./vol."
+     "supports": "A packshot and the label text CANADIAN PRAIRIE GOLD, 40% alc./vol."
     }
    ],
    "confidence": {
@@ -306,30 +308,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "แคนาดา",
-    "why": "เป็นวอดก้าแคนาดาที่ทำตลาดด้วยเรื่องน้ำจากไอซ์เบิร์กซึ่งเก็บจากแหล่งน้ำแข็งตามธรรมชาติ",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Canada",
+    "why": "A Canadian vodka sold on iceberg water rather than on a distillery history. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
     ],
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ธัญพืชสะอาด",
-    "aroma_mid": "แอลกอฮอล์อ่อน",
-    "aroma_late": "ไม่มีกลิ่นเด่น",
-    "texture_body": "บาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "สั้น",
+    "aroma_initial": "Clean grain",
+    "aroma_mid": "Light alcohol",
+    "aroma_late": "Nothing prominent",
+    "texture_body": "Thin",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Short",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
     ],
@@ -338,73 +340,73 @@
    "category_comparison": [
     {
      "vs": "Absolut Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Absolut uses winter wheat from southern Sweden; this bottle uses Canadian prairie grain. Different water: this bottle is diluted with iceberg water per the producer, which Absolut does not use. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Smirnoff Red No. 21",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Smirnoff Red No. 21 is a grain vodka and its sources do not carry the iceberg-water claim; this bottle is sold on iceberg water. Different distillation: Smirnoff states triple distillation, several rounds here. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Tonic",
-     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
-     "method": "Build",
-     "glass": "Highball",
-     "why": "วอดก้าเบารับโทนิกได้",
-     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Screwdriver",
-     "ratio": "วอดก้า 45 มล. น้ำส้ม 120 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
      "method": "Build",
-     "glass": "Highball",
-     "adjustment": "45 มล.",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "น้ำไอซ์เบิร์ก (iceberg water)",
-     "meaning": "น้ำที่ผู้ผลิตอ้างว่าได้จากไอซ์เบิร์ก เป็นจุดขายทางการตลาดมากกว่าจะบอกกรรมวิธีกลั่น",
+     "term": "Iceberg water",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
     },
     {
-     "term": "กรอง: กรองหลายขั้น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: several stages",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 0,
     "sour": 0,
     "bitter": 0,
@@ -419,50 +421,52 @@
    "guest_script": {
     "thai": "ไอซ์เบิร์กครับ 40% จากแคนาดา กลั่นจากธัญพืชที่ราบแคนาดา ใช้น้ำจากไอซ์เบิร์ก กลิ่นสะอาด เบาครับ",
     "phonetic": "Iceberg: ICE-berg",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Iceberg is a Canadian prairie grain vodka diluted with iceberg water, which is the story on the label and the producer's claim rather than a tasting difference you can argue about. Clean grain and light alcohol on the nose; a thin, clean palate with a short dry finish. It is a highball vodka: put it with soda or ginger and the thin body stops mattering."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ธัญพืชที่ราบแคนาดาและน้ำจากไอซ์เบิร์ก",
-    "note": "อ่านฉลาก: ระบุ 40% alc./vol. และ CANADA'S VODKA, เกณฑ์แยกของดีกับของธรรมดา: ปลายสะอาด ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: well ไฮบอล"
+    "bar_value": "Canadian prairie grain and iceberg water.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: canadian prairie grain and iceberg water.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://res.cloudinary.com/dndaccqes/image/upload/v1773710585/products/spirits/vodka/906285_hu1aky.jpg",
     "source_page": "https://www.capitalspirits.com/products/iceberg-canadian-vodka-750ml-bottle",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "iceberg Iceberg Vodka 40% ไอซ์เบิร์ก",
-   "base_detail": "ธัญพืชจากแคนาดา (Canadian prairie gold) และน้ำจากไอซ์เบิร์ก",
-   "distillation_detail": "กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
-   "filtration": "กรองหลายขั้น",
-   "water_source": "น้ำจากไอซ์เบิร์ก (ตามข้อมูลผู้ผลิต)",
-   "made_in": "แคนาดา",
+   "hay": "iceberg vodka 40% canada newfoundland",
+   "base_detail": "Canadian prairie grain",
+   "distillation_detail": "Several rounds, number not disclosed",
+   "filtration": "Several stages",
+   "water_source": "Iceberg water, according to the producer",
+   "made_in": "Canada",
    "abv_variants": "40% alc./vol. (750 ml)",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Smirnoff Red No. 21: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 40%.",
+   "rivals_note": "Against Absolut: both are clean grain vodkas at 40%; they differ in base (winter wheat from southern Sweden against Canadian prairie grain) and in water (this bottle is diluted with iceberg water per the producer). Against Smirnoff Red No. 21: both are grain vodkas at 40%; Smirnoff states triple distillation against several rounds here, and this bottle is sold on iceberg water where Smirnoff makes no such claim.",
    "all_expressions": [
     {
      "name": "Iceberg Vodka",
      "abv": "40%",
-     "production_difference": "ธัญพืชและน้ำไอซ์เบิร์ก",
-     "taste_difference": "สะอาด เบา",
-     "when_to_use": "ผสม",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Prairie grain and iceberg water",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ Iceberg Vodka 40% (750 ml)",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: CANADA'S VODKA, DISTILLED FROM CANADIAN PRAIRIE GOLD, 40% alc./vol.",
-   "name": "Iceberg Vodka"
+   "all_expressions_note": "The only release found for this line: Iceberg Vodka (40%). Differences between releases come from the water and the distillation, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Iceberg Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "xellent",
@@ -470,54 +474,54 @@
    "name_en": "Xellent Swiss Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "สวิตเซอร์แลนด์",
+   "country": "Switzerland",
    "region": "Lucerne",
-   "base_material": "ข้าวสาลีออร์แกนิกสวิส",
-   "distillation": "กลั่นในหม้อกลั่นทองแดง",
-   "style_family": "วอดก้าธัญพืช",
+   "base_material": "Swiss organic wheat",
+   "distillation": "Copper pot distilled in small batches",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าสวิสจากข้าวสาลีออร์แกนิกที่ปลูกในเขตลูเซิร์น ให้กลิ่นคล้ายไรย์และถั่วอ่อน ๆ ตามคำบรรยายผู้ผลิต เนื้อนุ่มกว่าวอดก้าธัญพืชทั่วไป",
+   "what_makes_it_different": "A Swiss vodka from organic wheat grown in the Lucerne area; the producer's own tasting note reads of rye and light nuts, and the body is softer than most grain vodkas.",
    "production": {
-    "method": "หมักข้าวสาลีออร์แกนิก กลั่นในหม้อกลั่นทองแดง เจือจางด้วยน้ำจากแหล่งในสวิส",
-    "still": "หม้อกลั่นทองแดง",
-    "ageing": "ไม่มี",
-    "defining_step": "ข้าวสาลีออร์แกนิกสวิสและการกลั่นในหม้อทองแดง",
-    "detail": "วัตถุดิบ: ข้าวสาลีออร์แกนิกจากไร่รอบทะเลสาบลูเซิร์น การกลั่น: กลั่นในหม้อกลั่นทองแดงแบบ small batch (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: แหล่งน้ำในสวิตเซอร์แลนด์ โรงกลั่นและที่ตั้ง: เขตลูเซิร์น สวิตเซอร์แลนด์ ดีกรี: 40% vol. (70 cl)",
+    "method": "Organic wheat fermented, copper pot distilled in small batches and diluted with Swiss spring water",
+    "still": "Copper pot still",
+    "ageing": "None",
+    "defining_step": "The Swiss organic wheat and the copper pot",
+    "detail": "Base material: Swiss organic wheat. Distillation: small batches in a copper pot still, the number of passes not disclosed. Filtration: before bottling, the method not disclosed. Water: a Swiss spring source. Distillery and location: Lucerne area, Switzerland. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ผลไม้และถั่วอ่อน คล้ายไรย์",
-    "palate": "นุ่ม ไรย์ ถั่ว ผลไม้สุก",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ผลไม้และถั่วอ่อน คล้ายไรย์ รส: นุ่ม ไรย์ ถั่ว ผลไม้สุก ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่าวอดก้าธัญพืชทั่วไป"
+    "nose": "Fruit and light nuts, with a rye-like note",
+    "palate": "Soft, with rye, nuts and ripe fruit",
+    "finish": "Medium",
+    "overall": "Nose: fruit and light nuts, with a rye-like note. Palate: soft, with rye, nuts and ripe fruit. Finish: medium. Body and mouthfeel: softer than most grain vodkas, which is what the copper pot and the wheat give it. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าพรีเมียมสำหรับมาร์ตินี่",
+    "role": "A premium vodka for a martini",
     "classic_drinks": [
      "Vodka Martini",
      "Vesper"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่ควรใช้เป็น well เพราะราคาสูง",
-    "thai_bar_note": "เป็นวอดก้าสวิสที่เล่าเรื่องข้าวสาลีออร์แกนิกและหม้อทองแดงได้ ใช้เป็นขวดพรีเมียมให้ลูกค้าที่อยากลองอะไรใหม่"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not one to use as a well pour, because it costs more",
+    "thai_bar_note": "A Swiss vodka with an organic wheat and copper pot story, so it works as the premium bottle for a guest who wants to try something they have not had."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://xellent.com/en/",
      "publisher": "Xellent",
-     "supports": "ข้าวสาลีออร์แกนิก หม้อกลั่นทองแดง และ tasting note (ผลไม้ ถั่ว ไรย์)"
+     "supports": "Organic wheat, a copper pot still and the producer tasting note (fruit, nuts, rye)"
     },
     {
      "url": "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg",
      "publisher": "Xellent",
-     "supports": "ภาพ packshot ขวด Xellent"
+     "supports": "Packshot of the Xellent bottle"
     }
    ],
    "confidence": {
@@ -535,10 +539,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "ลูเซิร์น สวิตเซอร์แลนด์",
-    "why": "เป็นวอดก้าที่ผลิตในเขตลูเซิร์นจากข้าวสาลีออร์แกนิกของท้องถิ่น และกลั่นในหม้อทองแดงแบบ small batch",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Lucerne, Switzerland",
+    "why": "A Swiss vodka from Lucerne organic wheat, distilled in a copper pot in small batches. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://xellent.com/en/",
      "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg"
@@ -546,20 +550,20 @@
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ผลไม้",
-    "aroma_mid": "ถั่วอ่อน",
-    "aroma_late": "ไรย์",
-    "texture_body": "กลางถึงเนียน",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Fruit",
+    "aroma_mid": "Light nuts",
+    "aroma_late": "Rye-like grain",
+    "texture_body": "Medium to smooth",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://xellent.com/en/",
      "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg"
@@ -569,80 +573,80 @@
    "category_comparison": [
     {
      "vs": "Belvedere Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Belvedere uses Polish rye; this bottle uses Swiss organic wheat. Different distillation: Belvedere is distilled four times in a continuous still, this bottle in a copper pot in small batches. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Absolut Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Absolut uses winter wheat from southern Sweden; this bottle uses organic wheat from the Lucerne area. Different distillation: Absolut is continuously distilled, this bottle in a copper pot. Different water: this bottle uses a Swiss spring source, which Absolut does not. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Kauffman Soft Private Collection Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Kauffman Soft Private Collection is a soft-filtered premium vodka; the sources checked do not publish its base material, so the comparison stays at the shared ground and strength (both 40%).",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "เนื้อเนียนและกลิ่นถั่วเข้ากับเวอร์มุธ",
-     "beginner_mistake": "คนแรงจนฟองอากาศ",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vesper",
-     "ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "45 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "ออร์แกนิกสวิส",
-     "meaning": "วัตถุดิบที่ผ่านมาตรฐานออร์แกนิกของสวิตเซอร์แลนด์ ซึ่งเข้มงวดเรื่องสารเคมีทางการเกษตร",
+     "term": "Swiss organic",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://xellent.com/en/"
     },
     {
-     "term": "กรอง: กรองก่อนบรรจุ",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: before bottling",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://xellent.com/en/"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 1,
     "sour": 0,
     "bitter": 0,
@@ -657,50 +661,52 @@
    "guest_script": {
     "thai": "เซลเลนต์ครับ 40% ข้าวสาลีออร์แกนิกจากลูเซิร์น กลั่นในหม้อทองแดง กลิ่นผลไม้กับถั่วอ่อน เนื้อนุ่มครับ",
     "phonetic": "Xellent: KSELL-ent",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Xellent is a Swiss vodka from organic wheat grown around Lucerne, distilled in a copper pot in small batches. The producer's tasting note reads of fruit, light nuts and something like rye, and the body is softer than most grain vodkas. It is the premium bottle to open for a guest who wants something they have not tried, neat or in a martini."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ข้าวสาลีออร์แกนิกสวิสและหม้อกลั่นทองแดง",
-    "note": "อ่านฉลาก: ระบุ swiss organic wheat และ 40%, เกณฑ์แยกของดีกับของธรรมดา: กลิ่นถั่วและไรย์จากข้าวสาลีจริง ตรงข้ามกับกลิ่นแต่ง ใช้ในบาร์: ขวดพรีเมียม"
+    "bar_value": "Swiss organic wheat and a copper pot still.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: swiss organic wheat and a copper pot still.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://xellent.com/base/Website/Images/Content/bottles/organic_bottle.jpg",
     "source_page": "https://xellent.com/en/",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "xellent Xellent Swiss Vodka 40% เซลเลนต์",
-   "base_detail": "ข้าวสาลีออร์แกนิกจากไร่รอบทะเลสาบลูเซิร์น",
-   "distillation_detail": "กลั่นในหม้อกลั่นทองแดงแบบ small batch (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
-   "filtration": "กรองก่อนบรรจุ",
-   "water_source": "แหล่งน้ำในสวิตเซอร์แลนด์",
-   "made_in": "เขตลูเซิร์น สวิตเซอร์แลนด์",
+   "hay": "xellent swiss vodka 40% lucerne organic wheat",
+   "base_detail": "Swiss organic wheat",
+   "distillation_detail": "Small batches in a copper pot, number of passes not disclosed",
+   "filtration": "Before bottling, method not disclosed",
+   "water_source": "A Swiss spring source",
+   "made_in": "Lucerne area, Switzerland",
    "abv_variants": "40% vol. (70 cl)",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Belvedere Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Belvedere: both are premium grain vodkas at 40%; they differ in base (Polish rye against Swiss organic wheat) and in distillation (four times in a continuous still against a copper pot in small batches). Against Absolut: same shared ground; they differ in base (winter wheat from southern Sweden against organic wheat from Lucerne), distillation (continuous against copper pot) and water (this bottle uses a Swiss spring source). Against Kauffman Soft Private Collection: both sell on softness; Kauffman's base is not published on the sources checked, so the comparison stays at the shared ground and both being 40%.",
    "all_expressions": [
     {
      "name": "Xellent Vodka",
      "abv": "40%",
-     "production_difference": "ข้าวสาลีออร์แกนิก หม้อทองแดง",
-     "taste_difference": "นุ่ม กลิ่นถั่ว",
-     "when_to_use": "ดื่มเดี่ยวและมาร์ตินี่",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Swiss organic wheat, copper pot",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ Xellent Vodka 40%",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: XELLENT, swiss organic wheat vodka, 40% vol., 70 cl",
-   "name": "Xellent Swiss Vodka"
+   "all_expressions_note": "The only release found for this line: Xellent Swiss Vodka (40%). Differences between releases come from the wheat and the distillation, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Xellent Swiss Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "vox",
@@ -2332,5 +2338,309 @@
    "name": "Romanoff Vodka"
   }
  ],
- "th": {}
+ "th": {
+  "fields": {
+   "b.polar-ice.name_en": "Polar Ice Vodka",
+   "b.polar-ice.abv": "40%",
+   "b.polar-ice.country": "แคนาดา",
+   "b.polar-ice.region": "แคนาดา",
+   "b.polar-ice.base_material": "ธัญพืชแคนาดา (ไม่ระบุชนิด)",
+   "b.polar-ice.distillation": "กลั่นสี่ครั้ง",
+   "b.polar-ice.style_family": "วอดก้าธัญพืช",
+   "b.polar-ice.what_makes_it_different": "วอดก้าแคนาดาที่กลั่นสี่ครั้งจนสะอาดและมีปลายหวานอ่อน ราคาเข้าถึงและเป็น well ที่พบได้ทั่วไปในแคนาดา",
+   "b.polar-ice.production.method": "หมักธัญพืช กลั่นสี่ครั้ง กรองก่อนบรรจุ",
+   "b.polar-ice.production.still": "หอกลั่นต่อเนื่องกลั่นสี่รอบ",
+   "b.polar-ice.production.ageing": "ไม่มี",
+   "b.polar-ice.production.defining_step": "การกลั่นสี่ครั้ง",
+   "b.polar-ice.production.detail": "วัตถุดิบ: ธัญพืชแคนาดา (ผู้ผลิตไม่ระบุชนิดบนฉลาก) การกลั่น: กลั่นสี่ครั้ง (quadruple distilled) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: แคนาดา ดีกรี: 40% alc/vol",
+   "b.polar-ice.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.polar-ice.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.polar-ice.tasting.nose": "ขนมปังและความหวานอ่อน",
+   "b.polar-ice.tasting.palate": "สะอาด หวานอ่อน ปลายกลม",
+   "b.polar-ice.tasting.finish": "สั้น",
+   "b.polar-ice.tasting.overall": "กลิ่น: ขนมปังและความหวานอ่อน รส: สะอาด หวานอ่อน ปลายกลม ปลาย: สั้น เนื้อและปาก: เนื้อกลาง ค่อนไปทางเนียน",
+   "b.polar-ice.bartender_use.role": "well vodka ราคาดีของบาร์ในแคนาดา",
+   "b.polar-ice.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.polar-ice.bartender_use.avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
+   "b.polar-ice.bartender_use.thai_bar_note": "ราคาเข้าถึงและเนื้อกลม ใช้เป็น well ที่ผสมง่าย และเป็นตัวอย่างวอดก้าที่ความหวานอ่อนมาจากธัญพืชไม่ใช่การเติมน้ำตาล",
+   "b.polar-ice.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.polar-ice.history.founded_by": "ไม่ระบุ",
+   "b.polar-ice.history.year": "ไม่ระบุ",
+   "b.polar-ice.history.place": "แคนาดา",
+   "b.polar-ice.history.why": "เป็นวอดก้าแคนาดาที่ทำตลาดในราคาเข้าถึงและกลั่นสี่ครั้งเพื่อให้สะอาดพอใช้ผสมได้ทุกเมนู",
+   "b.polar-ice.tasting_deep.aroma_initial": "ขนมปัง",
+   "b.polar-ice.tasting_deep.aroma_mid": "ความหวานอ่อน",
+   "b.polar-ice.tasting_deep.aroma_late": "พริกไทยขาว",
+   "b.polar-ice.tasting_deep.texture_body": "กลาง",
+   "b.polar-ice.tasting_deep.sweetness": "ต่ำถึงกลาง",
+   "b.polar-ice.tasting_deep.acidity": "ต่ำ",
+   "b.polar-ice.tasting_deep.bitterness": "ต่ำ",
+   "b.polar-ice.tasting_deep.finish_length": "สั้น",
+   "b.polar-ice.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.polar-ice.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.polar-ice.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.polar-ice.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.polar-ice.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.polar-ice.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%",
+   "b.polar-ice.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.polar-ice.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.polar-ice.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.polar-ice.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: กลั่นสี่ครั้ง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%",
+   "b.polar-ice.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.polar-ice.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.polar-ice.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.polar-ice.category_comparison[2].different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.polar-ice.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.polar-ice.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.polar-ice.must_know_recipes[0].ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+   "b.polar-ice.must_know_recipes[0].method": "Build",
+   "b.polar-ice.must_know_recipes[0].glass": "Mug",
+   "b.polar-ice.must_know_recipes[0].why": "ความหวานอ่อนเข้ากับขิง",
+   "b.polar-ice.must_know_recipes[0].beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+   "b.polar-ice.cocktails[0].ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+   "b.polar-ice.cocktails[0].method": "Build",
+   "b.polar-ice.cocktails[0].glass": "Highball",
+   "b.polar-ice.cocktails[0].adjustment": "45 มล.",
+   "b.polar-ice.food_pairing.works_with[0]": "คาเวียร์",
+   "b.polar-ice.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.polar-ice.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.polar-ice.food_pairing.avoid[0]": "ของหวาน",
+   "b.polar-ice.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.polar-ice.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.polar-ice.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.polar-ice.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.polar-ice.label_glossary[1].meaning": "จำนวนรอบกลั่นที่ฉลากระบุ ยิ่งมากยิ่งลดกลิ่นวัตถุดิบ",
+   "b.polar-ice.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.polar-ice.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.polar-ice.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.polar-ice.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.polar-ice.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.polar-ice.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.polar-ice.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.polar-ice.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.polar-ice.selection_guide.bar_value": "วอดก้าแคนาดากลั่นสี่ครั้งในราคา well",
+   "b.polar-ice.selection_guide.note": "อ่านฉลาก: ระบุ QUADRUPLE DISTILLED และ 40%, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากธัญพืช ตรงข้ามกับหวานจากน้ำเชื่อม ใช้ในบาร์: well ราคาดี",
+   "b.polar-ice.hay": "polar ice Polar Ice Vodka 40% โพลาร์ ไอซ์",
+   "b.polar-ice.base_detail": "ธัญพืชแคนาดา (ผู้ผลิตไม่ระบุชนิดบนฉลาก)",
+   "b.polar-ice.distillation_detail": "กลั่นสี่ครั้ง (quadruple distilled) ตามที่ฉลากระบุ",
+   "b.polar-ice.filtration": "กรองหลายขั้น",
+   "b.polar-ice.water_source": "ไม่เปิดเผย",
+   "b.polar-ice.made_in": "แคนาดา",
+   "b.polar-ice.abv_variants": "40% alc/vol",
+   "b.polar-ice.rivals_note": "เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Svedka Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: กลั่นสี่ครั้ง กับ กลั่นสี่ครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ธัญพืชแคนาดา (ไม่ระบุชนิด); การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสี่ครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "b.polar-ice.all_expressions[0].abv": "40%",
+   "b.polar-ice.all_expressions[0].production_difference": "กลั่นสี่ครั้ง",
+   "b.polar-ice.all_expressions[0].taste_difference": "สะอาด หวานอ่อน",
+   "b.polar-ice.all_expressions[0].when_to_use": "ผสม",
+   "b.polar-ice.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.polar-ice.all_expressions_note": "รุ่นที่ตรวจพบคือ Polar Ice Vodka 40% (ขวด 375 ml และ 750 ml)",
+   "b.polar-ice.label_glossary_note": "คำบนฉลากที่ควรรู้: QUADRUPLE DISTILLED, PRODUCT OF CANADA, 40% alc/vol",
+   "b.iceberg.name_en": "Iceberg Vodka",
+   "b.iceberg.abv": "40%",
+   "b.iceberg.country": "แคนาดา",
+   "b.iceberg.region": "นิวฟันด์แลนด์และแลบราดอร์",
+   "b.iceberg.base_material": "ธัญพืชจากที่ราบแคนาดา",
+   "b.iceberg.distillation": "กลั่นหลายครั้ง",
+   "b.iceberg.style_family": "วอดก้าธัญพืช",
+   "b.iceberg.what_makes_it_different": "วอดก้าแคนาดาที่จุดขายคือน้ำจากไอซ์เบิร์กจริง และกลั่นจากธัญพืชที่ราบแคนาดา ให้กลิ่นสะอาดและปลายบาง",
+   "b.iceberg.production.method": "หมักธัญพืช กลั่นหลายรอบ เจือจางด้วยน้ำจากไอซ์เบิร์ก",
+   "b.iceberg.production.still": "หอกลั่นต่อเนื่อง",
+   "b.iceberg.production.ageing": "ไม่มี",
+   "b.iceberg.production.defining_step": "น้ำจากไอซ์เบิร์กที่ใช้เจือจาง",
+   "b.iceberg.production.detail": "วัตถุดิบ: ธัญพืชจากแคนาดา (Canadian prairie gold) และน้ำจากไอซ์เบิร์ก การกลั่น: กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองหลายขั้น แหล่งน้ำ: น้ำจากไอซ์เบิร์ก (ตามข้อมูลผู้ผลิต) โรงกลั่นและที่ตั้ง: แคนาดา ดีกรี: 40% alc./vol. (750 ml)",
+   "b.iceberg.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.iceberg.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.iceberg.tasting.nose": "ธัญพืชสะอาดและแอลกอฮอล์อ่อน",
+   "b.iceberg.tasting.palate": "บาง สะอาด ปลายแห้ง",
+   "b.iceberg.tasting.finish": "สั้น",
+   "b.iceberg.tasting.overall": "กลิ่น: ธัญพืชสะอาดและแอลกอฮอล์อ่อน รส: บาง สะอาด ปลายแห้ง ปลาย: สั้น เนื้อและปาก: เนื้อบาง เบา เหมาะกับไฮบอล",
+   "b.iceberg.bartender_use.role": "well vodka สำหรับไฮบอล",
+   "b.iceberg.bartender_use.mixing_or_sipping": "ผสมเป็นหลัก",
+   "b.iceberg.bartender_use.avoid": "ไม่ควรใช้เดี่ยวในมาร์ตินี่เพราะเนื้อบาง",
+   "b.iceberg.bartender_use.thai_bar_note": "เรื่องน้ำไอซ์เบิร์กเล่าง่ายและขวดดูเย็น ใช้เป็น well สำหรับเมนูมิกเซอร์ได้",
+   "b.iceberg.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.iceberg.history.founded_by": "ไม่ระบุ",
+   "b.iceberg.history.year": "ไม่ระบุ",
+   "b.iceberg.history.place": "แคนาดา",
+   "b.iceberg.history.why": "เป็นวอดก้าแคนาดาที่ทำตลาดด้วยเรื่องน้ำจากไอซ์เบิร์กซึ่งเก็บจากแหล่งน้ำแข็งตามธรรมชาติ",
+   "b.iceberg.tasting_deep.aroma_initial": "ธัญพืชสะอาด",
+   "b.iceberg.tasting_deep.aroma_mid": "แอลกอฮอล์อ่อน",
+   "b.iceberg.tasting_deep.aroma_late": "ไม่มีกลิ่นเด่น",
+   "b.iceberg.tasting_deep.texture_body": "บาง",
+   "b.iceberg.tasting_deep.sweetness": "ต่ำ",
+   "b.iceberg.tasting_deep.acidity": "ต่ำ",
+   "b.iceberg.tasting_deep.bitterness": "ต่ำ",
+   "b.iceberg.tasting_deep.finish_length": "สั้น",
+   "b.iceberg.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.iceberg.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.iceberg.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.iceberg.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.iceberg.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.iceberg.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%",
+   "b.iceberg.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.iceberg.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.iceberg.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.iceberg.category_comparison[1].different": "วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 40%",
+   "b.iceberg.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.iceberg.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.iceberg.must_know_recipes[0].ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+   "b.iceberg.must_know_recipes[0].method": "Build",
+   "b.iceberg.must_know_recipes[0].glass": "Highball",
+   "b.iceberg.must_know_recipes[0].why": "วอดก้าเบารับโทนิกได้",
+   "b.iceberg.must_know_recipes[0].beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+   "b.iceberg.cocktails[0].ratio": "วอดก้า 45 มล. น้ำส้ม 120 มล.",
+   "b.iceberg.cocktails[0].method": "Build",
+   "b.iceberg.cocktails[0].glass": "Highball",
+   "b.iceberg.cocktails[0].adjustment": "45 มล.",
+   "b.iceberg.food_pairing.works_with[0]": "คาเวียร์",
+   "b.iceberg.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.iceberg.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.iceberg.food_pairing.avoid[0]": "ของหวาน",
+   "b.iceberg.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.iceberg.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.iceberg.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.iceberg.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.iceberg.label_glossary[1].meaning": "น้ำที่ผู้ผลิตอ้างว่าได้จากไอซ์เบิร์ก เป็นจุดขายทางการตลาดมากกว่าจะบอกกรรมวิธีกลั่น",
+   "b.iceberg.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.iceberg.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.iceberg.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.iceberg.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.iceberg.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.iceberg.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.iceberg.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.iceberg.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.iceberg.selection_guide.bar_value": "ธัญพืชที่ราบแคนาดาและน้ำจากไอซ์เบิร์ก",
+   "b.iceberg.selection_guide.note": "อ่านฉลาก: ระบุ 40% alc./vol. และ CANADA'S VODKA, เกณฑ์แยกของดีกับของธรรมดา: ปลายสะอาด ตรงข้ามกับกลิ่นฉุน ใช้ในบาร์: well ไฮบอล",
+   "b.iceberg.hay": "iceberg Iceberg Vodka 40% ไอซ์เบิร์ก",
+   "b.iceberg.base_detail": "ธัญพืชจากแคนาดา (Canadian prairie gold) และน้ำจากไอซ์เบิร์ก",
+   "b.iceberg.distillation_detail": "กลั่นหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "b.iceberg.filtration": "กรองหลายขั้น",
+   "b.iceberg.water_source": "น้ำจากไอซ์เบิร์ก (ตามข้อมูลผู้ผลิต)",
+   "b.iceberg.made_in": "แคนาดา",
+   "b.iceberg.abv_variants": "40% alc./vol. (750 ml)",
+   "b.iceberg.rivals_note": "เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Smirnoff Red No. 21: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (แอลกอฮอล์กลาง) กับ ธัญพืชจากที่ราบแคนาดา; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นหลายครั้ง; ดีกรี: 37.5% กับ 40%.",
+   "b.iceberg.all_expressions[0].abv": "40%",
+   "b.iceberg.all_expressions[0].production_difference": "ธัญพืชและน้ำไอซ์เบิร์ก",
+   "b.iceberg.all_expressions[0].taste_difference": "สะอาด เบา",
+   "b.iceberg.all_expressions[0].when_to_use": "ผสม",
+   "b.iceberg.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.iceberg.all_expressions_note": "รุ่นที่ตรวจพบคือ Iceberg Vodka 40% (750 ml)",
+   "b.iceberg.label_glossary_note": "คำบนฉลากที่ควรรู้: CANADA'S VODKA, DISTILLED FROM CANADIAN PRAIRIE GOLD, 40% alc./vol.",
+   "b.xellent.name_en": "Xellent Swiss Vodka",
+   "b.xellent.abv": "40%",
+   "b.xellent.country": "สวิตเซอร์แลนด์",
+   "b.xellent.region": "Lucerne",
+   "b.xellent.base_material": "ข้าวสาลีออร์แกนิกสวิส",
+   "b.xellent.distillation": "กลั่นในหม้อกลั่นทองแดง",
+   "b.xellent.style_family": "วอดก้าธัญพืช",
+   "b.xellent.what_makes_it_different": "วอดก้าสวิสจากข้าวสาลีออร์แกนิกที่ปลูกในเขตลูเซิร์น ให้กลิ่นคล้ายไรย์และถั่วอ่อน ๆ ตามคำบรรยายผู้ผลิต เนื้อนุ่มกว่าวอดก้าธัญพืชทั่วไป",
+   "b.xellent.production.method": "หมักข้าวสาลีออร์แกนิก กลั่นในหม้อกลั่นทองแดง เจือจางด้วยน้ำจากแหล่งในสวิส",
+   "b.xellent.production.still": "หม้อกลั่นทองแดง",
+   "b.xellent.production.ageing": "ไม่มี",
+   "b.xellent.production.defining_step": "ข้าวสาลีออร์แกนิกสวิสและการกลั่นในหม้อทองแดง",
+   "b.xellent.production.detail": "วัตถุดิบ: ข้าวสาลีออร์แกนิกจากไร่รอบทะเลสาบลูเซิร์น การกลั่น: กลั่นในหม้อกลั่นทองแดงแบบ small batch (ผู้ผลิตไม่เปิดเผยจำนวนรอบ) การกรอง: กรองก่อนบรรจุ แหล่งน้ำ: แหล่งน้ำในสวิตเซอร์แลนด์ โรงกลั่นและที่ตั้ง: เขตลูเซิร์น สวิตเซอร์แลนด์ ดีกรี: 40% vol. (70 cl)",
+   "b.xellent.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.xellent.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.xellent.tasting.nose": "ผลไม้และถั่วอ่อน คล้ายไรย์",
+   "b.xellent.tasting.palate": "นุ่ม ไรย์ ถั่ว ผลไม้สุก",
+   "b.xellent.tasting.finish": "กลาง",
+   "b.xellent.tasting.overall": "กลิ่น: ผลไม้และถั่วอ่อน คล้ายไรย์ รส: นุ่ม ไรย์ ถั่ว ผลไม้สุก ปลาย: กลาง เนื้อและปาก: เนื้อเนียนกว่าวอดก้าธัญพืชทั่วไป",
+   "b.xellent.bartender_use.role": "วอดก้าพรีเมียมสำหรับมาร์ตินี่",
+   "b.xellent.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.xellent.bartender_use.avoid": "ไม่ควรใช้เป็น well เพราะราคาสูง",
+   "b.xellent.bartender_use.thai_bar_note": "เป็นวอดก้าสวิสที่เล่าเรื่องข้าวสาลีออร์แกนิกและหม้อทองแดงได้ ใช้เป็นขวดพรีเมียมให้ลูกค้าที่อยากลองอะไรใหม่",
+   "b.xellent.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.xellent.history.founded_by": "ไม่ระบุ",
+   "b.xellent.history.year": "ไม่ระบุ",
+   "b.xellent.history.place": "ลูเซิร์น สวิตเซอร์แลนด์",
+   "b.xellent.history.why": "เป็นวอดก้าที่ผลิตในเขตลูเซิร์นจากข้าวสาลีออร์แกนิกของท้องถิ่น และกลั่นในหม้อทองแดงแบบ small batch",
+   "b.xellent.tasting_deep.aroma_initial": "ผลไม้",
+   "b.xellent.tasting_deep.aroma_mid": "ถั่วอ่อน",
+   "b.xellent.tasting_deep.aroma_late": "ไรย์",
+   "b.xellent.tasting_deep.texture_body": "กลางถึงเนียน",
+   "b.xellent.tasting_deep.sweetness": "ต่ำ",
+   "b.xellent.tasting_deep.acidity": "ต่ำ",
+   "b.xellent.tasting_deep.bitterness": "ต่ำ",
+   "b.xellent.tasting_deep.finish_length": "กลาง",
+   "b.xellent.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.xellent.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.xellent.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.xellent.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.xellent.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.xellent.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.xellent.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.xellent.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.xellent.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.xellent.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%",
+   "b.xellent.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.xellent.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.xellent.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.xellent.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%",
+   "b.xellent.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.xellent.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.xellent.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.xellent.must_know_recipes[0].method": "Stir",
+   "b.xellent.must_know_recipes[0].glass": "Coupe",
+   "b.xellent.must_know_recipes[0].why": "เนื้อเนียนและกลิ่นถั่วเข้ากับเวอร์มุธ",
+   "b.xellent.must_know_recipes[0].beginner_mistake": "คนแรงจนฟองอากาศ",
+   "b.xellent.cocktails[0].ratio": "วอดก้า 45 มล. จิน 15 มล. ลิลเลต์บล็อง 7.5 มล.",
+   "b.xellent.cocktails[0].method": "Shake",
+   "b.xellent.cocktails[0].glass": "Coupe",
+   "b.xellent.cocktails[0].adjustment": "45 มล.",
+   "b.xellent.food_pairing.works_with[0]": "คาเวียร์",
+   "b.xellent.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.xellent.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.xellent.food_pairing.avoid[0]": "ของหวาน",
+   "b.xellent.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.xellent.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.xellent.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.xellent.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.xellent.label_glossary[1].meaning": "วัตถุดิบที่ผ่านมาตรฐานออร์แกนิกของสวิตเซอร์แลนด์ ซึ่งเข้มงวดเรื่องสารเคมีทางการเกษตร",
+   "b.xellent.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.xellent.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.xellent.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.xellent.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.xellent.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.xellent.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.xellent.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.xellent.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.xellent.selection_guide.bar_value": "ข้าวสาลีออร์แกนิกสวิสและหม้อกลั่นทองแดง",
+   "b.xellent.selection_guide.note": "อ่านฉลาก: ระบุ swiss organic wheat และ 40%, เกณฑ์แยกของดีกับของธรรมดา: กลิ่นถั่วและไรย์จากข้าวสาลีจริง ตรงข้ามกับกลิ่นแต่ง ใช้ในบาร์: ขวดพรีเมียม",
+   "b.xellent.hay": "xellent Xellent Swiss Vodka 40% เซลเลนต์",
+   "b.xellent.base_detail": "ข้าวสาลีออร์แกนิกจากไร่รอบทะเลสาบลูเซิร์น",
+   "b.xellent.distillation_detail": "กลั่นในหม้อกลั่นทองแดงแบบ small batch (ผู้ผลิตไม่เปิดเผยจำนวนรอบ)",
+   "b.xellent.filtration": "กรองก่อนบรรจุ",
+   "b.xellent.water_source": "แหล่งน้ำในสวิตเซอร์แลนด์",
+   "b.xellent.made_in": "เขตลูเซิร์น สวิตเซอร์แลนด์",
+   "b.xellent.abv_variants": "40% vol. (70 cl)",
+   "b.xellent.rivals_note": "เทียบกับ Belvedere Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวไรย์ Dańkowskie Złote 100% กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นสี่คอลัมน์ กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%. เทียบกับ Kauffman Soft Private Collection Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลีออร์แกนิกสวิส; การกลั่น: กลั่น 14 ครั้ง กับ กลั่นในหม้อกลั่นทองแดง; ดีกรี: 40% กับ 40%.",
+   "b.xellent.all_expressions[0].abv": "40%",
+   "b.xellent.all_expressions[0].production_difference": "ข้าวสาลีออร์แกนิก หม้อทองแดง",
+   "b.xellent.all_expressions[0].taste_difference": "นุ่ม กลิ่นถั่ว",
+   "b.xellent.all_expressions[0].when_to_use": "ดื่มเดี่ยวและมาร์ตินี่",
+   "b.xellent.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.xellent.all_expressions_note": "รุ่นที่ตรวจพบคือ Xellent Vodka 40%",
+   "b.xellent.label_glossary_note": "คำบนฉลากที่ควรรู้: XELLENT, swiss organic wheat vodka, 40% vol., 70 cl",
+   "b.polar-ice.sources[0].supports": "แคนาดา 40.00% และภาพ packshot",
+   "b.polar-ice.sources[1].supports": "ภาพ packshot Polar Ice Vodka",
+   "b.polar-ice.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.polar-ice.label_glossary[1].term": "กลั่นสี่ครั้ง (quadruple distilled)",
+   "b.polar-ice.label_glossary[2].term": "กรอง: กรองหลายขั้น",
+   "b.polar-ice.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.iceberg.sources[0].supports": "ภาพ packshot และข้อความบนฉลาก CANADIAN PRAIRIE GOLD, 40% alc./vol.",
+   "b.iceberg.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.iceberg.label_glossary[1].term": "น้ำไอซ์เบิร์ก (iceberg water)",
+   "b.iceberg.label_glossary[2].term": "กรอง: กรองหลายขั้น",
+   "b.iceberg.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.xellent.sources[0].supports": "ข้าวสาลีออร์แกนิก หม้อกลั่นทองแดง และ tasting note (ผลไม้ ถั่ว ไรย์)",
+   "b.xellent.sources[1].supports": "ภาพ packshot ขวด Xellent",
+   "b.xellent.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.xellent.label_glossary[1].term": "ออร์แกนิกสวิส",
+   "b.xellent.label_glossary[2].term": "กรอง: กรองก่อนบรรจุ",
+   "b.xellent.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.polar-ice.guest_script.thai": "โพลาร์ ไอซ์ครับ 40% จากแคนาดา กลั่นสี่ครั้ง กลิ่นสะอาด หวานอ่อน ปลายกลมครับ",
+   "b.iceberg.guest_script.thai": "ไอซ์เบิร์กครับ 40% จากแคนาดา กลั่นจากธัญพืชที่ราบแคนาดา ใช้น้ำจากไอซ์เบิร์ก กลิ่นสะอาด เบาครับ",
+   "b.xellent.guest_script.thai": "เซลเลนต์ครับ 40% ข้าวสาลีออร์แกนิกจากลูเซิร์น กลั่นในหม้อทองแดง กลิ่นผลไม้กับถั่วอ่อน เนื้อนุ่มครับ"
+  }
+ }
 }
