@@ -714,49 +714,49 @@
    "name_en": "Vox Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "เนเธอร์แลนด์",
-   "region": "เนเธอร์แลนด์",
-   "base_material": "ข้าวสาลี",
-   "distillation": "กลั่นต่อเนื่องหลายรอบ",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "Netherlands",
+   "region": "Netherlands",
+   "base_material": "Wheat",
+   "distillation": "Continuously distilled, several passes",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าดัตช์ที่ขวดมีลวดลายนูนและให้กลิ่นสะอาดปลายแห้ง เหมาะกับมาร์ตินี่แบบไม่หวาน",
+   "what_makes_it_different": "A Dutch vodka in a bottle with an embossed pattern, with a clean nose and a dry finish, which is what makes it suit a martini that is not sweet.",
    "production": {
-    "method": "หมักข้าวสาลี กลั่นต่อเนื่องหลายรอบ กรองก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่อง",
-    "ageing": "ไม่มี",
-    "defining_step": "การกลั่นต่อเนื่องหลายรอบและการกรองละเอียด",
-    "detail": "วัตถุดิบ: ข้าวสาลี (ผู้ผลิตไม่ระบุแหล่งปลูกชัด) การกลั่น: กลั่นต่อเนื่องหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองละเอียด แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: เนเธอร์แลนด์ ดีกรี: 40% vol. (70 cl)",
+    "method": "Wheat fermented, continuously distilled over several passes and finely filtered before bottling",
+    "still": "Continuous still",
+    "ageing": "None",
+    "defining_step": "The several continuous passes and the fine filtration",
+    "detail": "Base material: wheat. Distillation: continuous over several passes, the number not disclosed. Filtration: fine, the method not disclosed. Water: not disclosed. Distillery and location: Netherlands. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ธัญพืชสะอาดและพริกไทยขาว",
-    "palate": "แห้ง สะอาด ปลายพริกไทย",
-    "finish": "กลาง",
-    "overall": "กลิ่น: ธัญพืชสะอาดและพริกไทยขาว รส: แห้ง สะอาด ปลายพริกไทย ปลาย: กลาง เนื้อและปาก: เนื้อกลาง ปลายแห้ง"
+    "nose": "Clean grain and white pepper",
+    "palate": "Dry and clean, with pepper on the finish",
+    "finish": "Medium",
+    "overall": "Nose: clean grain and white pepper. Palate: dry and clean, with pepper on the finish. Finish: medium. Body and mouthfeel: lean, which is what a dry martini wants. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าสำหรับมาร์ตินี่และไฮบอล",
+    "role": "A vodka for martinis and highballs",
     "classic_drinks": [
      "Vodka Martini",
      "Vodka Tonic"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะกับมิกเซอร์หวาน",
-    "thai_bar_note": "เป็นวอดก้าดัตช์ที่ขวดสวยและปลายแห้ง ใช้เป็นขวดทางเลือกให้ลูกค้าที่ชอบมาร์ตินี่คม ๆ"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not one for a sweet mixer",
+    "thai_bar_note": "A Dutch vodka with a good-looking bottle and a dry finish, so it works as the alternative for a guest who wants a sharp martini rather than a soft one."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html",
      "publisher": "Getraenke Handel",
-     "supports": "40% vol. ประเทศเนเธอร์แลนด์ และภาพ packshot"
+     "supports": "40% vol., the Netherlands and a packshot"
     }
    ],
    "confidence": {
@@ -774,30 +774,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "เนเธอร์แลนด์",
-    "why": "เป็นวอดก้าดัตช์ที่ทำตลาดในยุโรปด้วยขวดดีไซน์เฉพาะและรสสะอาดแบบมาร์ตินี่",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Netherlands",
+    "why": "A Dutch vodka sold on its bottle design and a clean, dry martini palate. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
     ],
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ธัญพืชสะอาด",
-    "aroma_mid": "พริกไทยขาว",
-    "aroma_late": "แอลกอฮอล์อ่อน",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำ",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "กลาง",
+    "aroma_initial": "Clean grain",
+    "aroma_mid": "White pepper",
+    "aroma_late": "Light alcohol",
+    "texture_body": "Medium",
+    "sweetness": "Low",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
     ],
@@ -806,80 +806,80 @@
    "category_comparison": [
     {
      "vs": "Ketel One Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่องผสมหม้อกลั่นทองแดง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Ketel One uses European wheat; this bottle uses wheat without stating the origin. Different distillation: Ketel One is pot distilled and then continuously distilled, this bottle continuously over several passes. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Bols Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ข้าวสาลี; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 37.5% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Bols is a Dutch grain vodka and its sources checked do not state the grain; this bottle states wheat. Different filtration: this bottle states a fine filtration, Bols does not. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Absolut Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: Absolut uses winter wheat from southern Sweden; this bottle uses wheat without stating the origin. Different distillation: Absolut is continuously distilled, this bottle over several continuous passes. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Vodka Martini",
-     "ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
      "method": "Stir",
      "glass": "Coupe",
-     "why": "ปลายแห้งทำให้มาร์ตินี่คม",
-     "beginner_mistake": "แช่เย็นไม่พอ",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vodka Tonic",
-     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
      "method": "Build",
-     "glass": "Highball",
-     "adjustment": "45 มล.",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "ดีกรี 40% vol.",
-     "meaning": "ดีกรีมาตรฐานของวอดก้าส่งออก ใช้เทียบกับรุ่น 37.5% ที่เบากว่า",
+     "term": "40% vol.",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
     },
     {
-     "term": "กรอง: กรองละเอียด",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: fine filtration",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 0,
     "sour": 0,
     "bitter": 0,
@@ -894,50 +894,52 @@
    "guest_script": {
     "thai": "ว็อกซ์ครับ 40% จากเนเธอร์แลนด์ ข้าวสาลี กลิ่นสะอาด ปลายแห้ง เหมาะมาร์ตินี่ครับ",
     "phonetic": "Vox: VOKS",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Vox is a Dutch wheat vodka with a clean nose and a dry, peppery finish, which is what you want in a martini that should not taste sweet. Clean grain and white pepper on the nose; a lean, dry palate. Offer it to the guest who says the last martini was too soft, and the embossed bottle does some of the work on the shelf."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "วอดก้าดัตช์ กลิ่นสะอาด ปลายแห้ง",
-    "note": "อ่านฉลาก: ระบุ 40% vol. และเนเธอร์แลนด์, เกณฑ์แยกของดีกับของธรรมดา: ปลายแห้งสะอาด ตรงข้ามกับปลายหวาน ใช้ในบาร์: มาร์ตินี่และไฮบอล"
+    "bar_value": "A Dutch vodka with a clean nose and a dry finish.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: a Dutch vodka with a clean nose and a dry finish.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://www.getraenke-handel.com/images/product_images/original_images/Vox-Vodka-070-Liter.jpg",
     "source_page": "https://www.getraenke-handel.com/Vox-Vodka-070-Liter.html",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "vox Vox Vodka 40% ว็อกซ์",
-   "base_detail": "ข้าวสาลี (ผู้ผลิตไม่ระบุแหล่งปลูกชัด)",
-   "distillation_detail": "กลั่นต่อเนื่องหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
-   "filtration": "กรองละเอียด",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "เนเธอร์แลนด์",
+   "hay": "vox vodka 40% netherlands wheat",
+   "base_detail": "Wheat",
+   "distillation_detail": "Continuous over several passes, number not disclosed",
+   "filtration": "Fine filtration",
+   "water_source": "Not disclosed",
+   "made_in": "Netherlands",
    "abv_variants": "40% vol. (70 cl)",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Ketel One Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่องผสมหม้อกลั่นทองแดง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%. เทียบกับ Bols Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ข้าวสาลี; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 37.5% กับ 40%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Ketel One: both are wheat vodkas at 40%; they differ in distillation (pot then continuous against several continuous passes). Against Bols: both are Dutch vodkas at 40%; this bottle states wheat and a fine filtration where Bols states neither. Against Absolut: both are wheat vodkas at 40%; they differ in the origin of the wheat and in the number of continuous passes.",
    "all_expressions": [
     {
      "name": "Vox Vodka",
      "abv": "40%",
-     "production_difference": "ข้าวสาลี กลั่นต่อเนื่อง",
-     "taste_difference": "แห้ง สะอาด",
-     "when_to_use": "มาร์ตินี่",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Wheat, continuously distilled",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ Vox Vodka 40% ขวด 0.7 ลิตร",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: 40% vol., ประเทศเนเธอร์แลนด์, 70 cl",
-   "name": "Vox Vodka"
+   "all_expressions_note": "The only release found for this line: Vox Vodka (40%). Differences between releases come from the wheat and the distillation, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Vox Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "deep-eddy",
@@ -945,50 +947,50 @@
    "name_en": "Deep Eddy Straight Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "สหรัฐอเมริกา",
+   "country": "United States",
    "region": "Austin, Texas",
-   "base_material": "ข้าวโพด",
-   "distillation": "กลั่นสิบครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "base_material": "Corn",
+   "distillation": "Distilled ten times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าเท็กซัสที่กลั่นสิบครั้งจนเกือบเป็นกลาง ให้เนื้อเนียนและปลายสะอาด เหมาะกับค็อกเทลที่ต้องการฐานกลาง ๆ",
+   "what_makes_it_different": "A Texas corn vodka distilled ten times until it is close to neutral, with a smooth body and a clean finish, which is what makes it a base for cocktails that want a neutral spirit.",
    "production": {
-    "method": "หมักข้าวโพด กลั่นสิบครั้ง กรองก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่องกลั่นสิบรอบ",
-    "ageing": "ไม่มี",
-    "defining_step": "การกลั่นสิบครั้ง",
-    "detail": "วัตถุดิบ: ข้าวโพดจากที่ราบเท็กซัส (ผู้ผลิตไม่ระบุแหล่งชัด) การกลั่น: กลั่นสิบครั้ง (distilled 10 times) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ออสติน เท็กซัส ดีกรี: 40% ALC/VOL (80 proof)",
+    "method": "Corn fermented, distilled ten times and filtered before bottling",
+    "still": "Continuous still, ten passes",
+    "ageing": "None",
+    "defining_step": "The ten distillations",
+    "detail": "Base material: corn. Distillation: ten times, which the label states. Filtration: several stages. Water: not disclosed. Distillery and location: Austin, Texas. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ข้าวโพดหวานอ่อน",
-    "palate": "เนียน หวานอ่อน ปลายสะอาด",
-    "finish": "สั้น",
-    "overall": "กลิ่น: ข้าวโพดหวานอ่อน รส: เนียน หวานอ่อน ปลายสะอาด ปลาย: สั้น เนื้อและปาก: เนื้อเนียนเพราะกลั่นหลายครั้ง"
+    "nose": "Light sweet corn",
+    "palate": "Smooth and lightly sweet, with a clean finish",
+    "finish": "Short",
+    "overall": "Nose: light sweet corn. Palate: smooth and lightly sweet, with a clean finish. Finish: short. Body and mouthfeel: ten passes leave the body smooth and close to neutral, which is why it takes on whatever you mix with it. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "well vodka ของบาร์ที่ต้องการความเนียน",
+    "role": "A well vodka for a bar that wants a smooth pour",
     "classic_drinks": [
      "Moscow Mule",
      "Vodka Tonic",
      "Cosmopolitan"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
-    "thai_bar_note": "เป็นวอดก้าข้าวโพดที่เนียนและราคาไม่สูง ใช้เป็น well ได้ และมีรุ่นปรุงกลิ่นหลายรสที่ลูกค้าชอบ"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not for a menu that wants a sharp dry finish",
+    "thai_bar_note": "A corn vodka that is smooth and not expensive, so it works as a well; the brand's flavoured releases are the ones most guests already know."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka",
      "publisher": "Whisky and Whiskey",
-     "supports": "ภาพ packshot และข้อมูลสินค้า Deep Eddy Straight Vodka"
+     "supports": "A packshot and the product details for Deep Eddy Straight Vodka"
     }
    ],
    "confidence": {
@@ -1006,30 +1008,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "ออสติน เท็กซัส",
-    "why": "เป็นวอดก้าจากออสตินที่ทำตลาดด้วยการกลั่นสิบครั้งและรุ่นปรุงกลิ่นผลไม้หลายรส",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Austin, Texas",
+    "why": "An Austin corn vodka sold on ten distillations and a near-neutral body. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าวโพดหวาน",
-    "aroma_mid": "วานิลลาจาง",
-    "aroma_late": "แอลกอฮอล์อ่อน",
-    "texture_body": "กลางถึงเนียน",
-    "sweetness": "ต่ำถึงกลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "สั้น",
+    "aroma_initial": "Sweet corn",
+    "aroma_mid": "Faint vanilla",
+    "aroma_late": "Light alcohol",
+    "texture_body": "Medium to smooth",
+    "sweetness": "Low to medium",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Short",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
     ],
@@ -1038,80 +1040,80 @@
    "category_comparison": [
     {
      "vs": "Tito's Handmade Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Both are American corn vodkas at 40%. Different distillation: Tito's is pot distilled, this bottle is distilled ten times. The difference a guest notices is a smoother, more neutral body on this bottle.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Prairie Organic Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Both are corn vodkas at 40%, and Prairie's corn is organic where this bottle does not make that claim. Different distillation: Prairie is continuously distilled over several columns, this bottle ten times.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "New Amsterdam Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพด; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Different base: New Amsterdam is a grain vodka whose sources do not state corn; this bottle is corn. Different distillation: New Amsterdam states five times, ten here. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Moscow Mule",
-     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
-     "method": "Build",
-     "glass": "Mug",
-     "why": "ความหวานอ่อนเข้ากับขิง",
-     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Cosmopolitan",
-     "ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "40 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
-     "term": "กลั่นสิบครั้ง (distilled 10 times)",
-     "meaning": "จำนวนรอบกลั่นที่ฉลากระบุ มากเป็นจุดขายด้านความเนียน",
+     "term": "Distilled ten times",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
     },
     {
-     "term": "กรอง: กรองหลายขั้น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: several stages",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 2,
     "sour": 0,
     "bitter": 0,
@@ -1126,50 +1128,52 @@
    "guest_script": {
     "thai": "ดีพ เอ็ดดี้ครับ 40% ข้าวโพด กลั่นสิบครั้ง กลิ่นสะอาด หวานอ่อน เนื้อเนียนครับ",
     "phonetic": "Deep Eddy: deep ED-ee",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Deep Eddy Straight is an Austin corn vodka distilled ten times, so it comes out smooth and close to neutral. Light sweet corn on the nose; a smooth, lightly sweet palate with a clean finish. It is the well pour for a bar that wants something neutral, and the brand's flavoured bottles are what most guests recognise."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ข้าวโพดเท็กซัสกลั่นสิบครั้ง",
-    "note": "อ่านฉลาก: ระบุ Distilled 10 Times และ 80 PROOF, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: well ที่เนียน"
+    "bar_value": "Texas corn distilled ten times.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: texas corn distilled ten times.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://whiskyandwhiskey.com/cdn/shop/files/deep-eddy-texas-straight-vodka_9451af86-9962-433c-8a0f-4bd51bd2d3b0.jpg?v=1761637644&width=1000",
     "source_page": "https://whiskyandwhiskey.com/products/deep-eddy-texas-straight-vodka",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "deep eddy Deep Eddy Straight Vodka 40% ดีพ เอ็ดดี้",
-   "base_detail": "ข้าวโพดจากที่ราบเท็กซัส (ผู้ผลิตไม่ระบุแหล่งชัด)",
-   "distillation_detail": "กลั่นสิบครั้ง (distilled 10 times) ตามที่ฉลากระบุ",
-   "filtration": "กรองหลายขั้น",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "ออสติน เท็กซัส",
+   "hay": "deep eddy straight vodka 40% texas corn",
+   "base_detail": "Corn",
+   "distillation_detail": "Ten times, as the label states",
+   "filtration": "Several stages",
+   "water_source": "Not disclosed",
+   "made_in": "Austin, Texas, United States",
    "abv_variants": "40% ALC/VOL (80 proof)",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพด; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "rivals_note": "Against Tito's Handmade Vodka: both are American corn vodkas at 40%; they differ in distillation (a pot still against ten times). Against Prairie Organic: both are corn vodkas at 40%; Prairie's corn is organic where this bottle makes no such claim, and they differ in distillation (continuous over several columns against ten times). Against New Amsterdam: both are American grain vodkas at 40%; they differ in base (corn against an unstated grain) and in the number of distillations (ten against five).",
    "all_expressions": [
     {
      "name": "Deep Eddy Straight",
      "abv": "40%",
-     "production_difference": "ข้าวโพด กลั่นสิบครั้ง",
-     "taste_difference": "เนียน หวานอ่อน",
-     "when_to_use": "ผสม",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Corn, distilled ten times",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "ไลน์นี้มีรุ่น Straight และรุ่นปรุงกลิ่นหลายรส ขวดนี้คือ Straight 40%",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: DEEP EDDY VODKA, Distilled 10 Times, 40% ALC/VOL (80 PROOF), AUSTIN TEXAS",
-   "name": "Deep Eddy Straight Vodka"
+   "all_expressions_note": "The only release found for this line: Deep Eddy Straight Vodka (40%). The brand also sells flavoured vodkas; those are separate products, and differences between them come from the flavouring, not from age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Deep Eddy Straight Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "western-son",
@@ -1177,50 +1181,50 @@
    "name_en": "Western Son Texas Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "สหรัฐอเมริกา",
+   "country": "United States",
    "region": "Pilot Point, Texas",
-   "base_material": "ข้าวโพด",
-   "distillation": "กลั่นสิบครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "base_material": "Corn",
+   "distillation": "Distilled ten times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าเท็กซัสจากข้าวโพดกลั่นสิบครั้ง ให้ความหวานอ่อนและเนื้อเนียน ราคาเข้าถึงและเป็นที่นิยมในบาร์เท็กซัส",
+   "what_makes_it_different": "A Texas corn vodka distilled ten times, with a light sweetness and a smooth body, priced to be reached for and popular in Texas bars.",
    "production": {
-    "method": "หมักข้าวโพด กลั่นสิบครั้ง กรองก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่องกลั่นสิบรอบ",
-    "ageing": "ไม่มี",
-    "defining_step": "ข้าวโพดเท็กซัสและการกลั่นสิบครั้ง",
-    "detail": "วัตถุดิบ: ข้าวโพดจากเท็กซัส การกลั่น: กลั่นสิบครั้ง (10X distilled) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ไพล็อตพอยต์ เท็กซัส ดีกรี: 40% ALC/VOL (80 proof)",
+    "method": "Corn fermented, distilled ten times and filtered before bottling",
+    "still": "Continuous still, ten passes",
+    "ageing": "None",
+    "defining_step": "The Texas corn and the ten distillations",
+    "detail": "Base material: corn. Distillation: ten times, which the label states. Filtration: several stages. Water: not disclosed. Distillery and location: Pilot Point, Texas. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ข้าวโพดหวานอ่อนและวานิลลา",
-    "palate": "เนียน หวานอ่อน ปลายขนมปัง",
-    "finish": "สั้นถึงกลาง",
-    "overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายขนมปัง ปลาย: สั้นถึงกลาง เนื้อและปาก: เนื้อเนียน หวานอ่อนจากข้าวโพด"
+    "nose": "Light sweet corn and vanilla",
+    "palate": "Smooth and lightly sweet, with bread on the finish",
+    "finish": "Short to medium",
+    "overall": "Nose: light sweet corn and vanilla. Palate: smooth and lightly sweet, with bread on the finish. Finish: short to medium. Body and mouthfeel: corn and ten passes give it a smooth body at a price that suits a well. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "well vodka ราคาดีที่เนียน",
+    "role": "A well vodka at a good price that stays smooth",
     "classic_drinks": [
      "Moscow Mule",
      "Vodka Tonic",
      "Screwdriver"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้ง",
-    "thai_bar_note": "ราคาดีและเนียน ใช้เป็น well ได้ มีรุ่นปรุงกลิ่นหลายรสสำหรับเมนู fruity"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not for a menu that wants a dry finish",
+    "thai_bar_note": "Good price and smooth, so it works as a well; the brand's flavoured releases cover the fruit-led drinks on a menu."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175",
      "publisher": "Total Wine",
-     "supports": "ภาพ packshot และข้อมูลสินค้า Western Son Vodka"
+     "supports": "A packshot and the product details for Western Son Vodka"
     }
    ],
    "confidence": {
@@ -1238,30 +1242,30 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "2011",
-    "place": "ไพล็อตพอยต์ เท็กซัส",
-    "why": "ก่อตั้งปี 2011 ที่ไพล็อตพอยต์ เท็กซัส กลั่นจากข้าวโพดและทำตลาดด้วยการกลั่นสิบครั้ง",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "Pilot Point, Texas",
+    "why": "A Pilot Point distillery founded in 2011, selling Texas corn vodka at a well price. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
     ],
     "confidence": "partial"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าวโพดหวาน",
-    "aroma_mid": "วานิลลา",
-    "aroma_late": "แอลกอฮอล์อ่อน",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำถึงกลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "สั้นถึงกลาง",
+    "aroma_initial": "Sweet corn",
+    "aroma_mid": "Vanilla",
+    "aroma_late": "Light alcohol",
+    "texture_body": "Medium",
+    "sweetness": "Low to medium",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Short to medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
     ],
@@ -1270,73 +1274,73 @@
    "category_comparison": [
     {
      "vs": "Tito's Handmade Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Both are American corn vodkas at 40%. Different distillation: Tito's is pot distilled, this bottle ten times. Different price position: this one is built to be a well pour.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Prairie Organic Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Both are corn vodkas at 40%, and Prairie's corn is organic where this bottle makes no such claim. Different distillation: Prairie is continuously distilled over several columns, this bottle ten times.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Screwdriver",
-     "ratio": "วอดก้า 45 มล. น้ำส้ม 120 มล.",
-     "method": "Build",
-     "glass": "Highball",
-     "why": "ความหวานอ่อนเข้ากับน้ำส้ม",
-     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Vodka Tonic",
-     "ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
      "method": "Build",
-     "glass": "Highball",
-     "adjustment": "45 มล.",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
      "term": "EST 2011",
-     "meaning": "ปีที่โรงกลั่นเริ่มดำเนินการ ไม่ใช่ปีที่ข้าวโพดถูกปลูก",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
     },
     {
-     "term": "กรอง: กรองหลายขั้น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: several stages",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 2,
     "sour": 0,
     "bitter": 0,
@@ -1351,50 +1355,52 @@
    "guest_script": {
     "thai": "เวสเทิร์น ซันครับ 40% ข้าวโพดเท็กซัส กลั่นสิบครั้ง หวานอ่อน เนียนครับ",
     "phonetic": "Western Son: WES-tern SUN",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Western Son is a Texas corn vodka from Pilot Point, founded in 2011 and distilled ten times. Light sweet corn and vanilla on the nose; a smooth, lightly sweet palate with bread on the finish. It is priced as a well pour and stays smooth enough to drink neat, which is why Texas bars use it."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ข้าวโพดเท็กซัสกลั่นสิบครั้ง ราคาเข้าถึง",
-    "note": "อ่านฉลาก: ระบุ 40% ALC/VOL และ EST 2011, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: well ที่เนียน"
+    "bar_value": "Texas corn distilled ten times at an accessible price.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: texas corn distilled ten times at an accessible price.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://www.totalwine.com/dynamic/x1000,sq/images/127204175/127204175-1-fr.png",
     "source_page": "https://www.totalwine.com/spirits/vodka/vodka/western-son-vodka/p/127204175",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "western son Western Son Texas Vodka 40% เวสเทิร์น ซัน",
-   "base_detail": "ข้าวโพดจากเท็กซัส",
-   "distillation_detail": "กลั่นสิบครั้ง (10X distilled) ตามที่ฉลากระบุ",
-   "filtration": "กรองหลายขั้น",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "ไพล็อตพอยต์ เท็กซัส",
+   "hay": "western son texas vodka 40% corn pilot point",
+   "base_detail": "Corn",
+   "distillation_detail": "Ten times, as the label states",
+   "filtration": "Several stages",
+   "water_source": "Not disclosed",
+   "made_in": "Pilot Point, Texas, United States",
    "abv_variants": "40% ALC/VOL (80 proof)",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Tito's Handmade Vodka: both are American corn vodkas at 40%; they differ in distillation (a pot still against ten times) and in price position. Against Prairie Organic: both are corn vodkas at 40%; Prairie's corn is organic where this bottle makes no such claim, and they differ in distillation (continuous over several columns against ten times).",
    "all_expressions": [
     {
      "name": "Western Son Original",
      "abv": "40%",
-     "production_difference": "ข้าวโพด กลั่นสิบครั้ง",
-     "taste_difference": "เนียน หวานอ่อน",
-     "when_to_use": "ผสม",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Corn, distilled ten times",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "ไลน์นี้มีรุ่น Original และรุ่นปรุงกลิ่นหลายรส ขวดนี้คือ Original 40%",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: WESTERN SON TEXAS VODKA ORIGINAL, 40% ALC/VOL (80 PROOF), DISTILLERY EST 2011",
-   "name": "Western Son Texas Vodka"
+   "all_expressions_note": "The only release found for this line: Western Son Original (40%). The brand also sells flavoured vodkas; those are separate products, and differences between them come from the flavouring, not from age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Western Son Texas Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "rain-organics",
@@ -1402,55 +1408,55 @@
    "name_en": "Rain Organics Vodka",
    "abv": "40%",
    "abv_note": "",
-   "country": "สหรัฐอเมริกา",
-   "region": "สหรัฐอเมริกา",
-   "base_material": "ข้าวโพดออร์แกนิก",
-   "distillation": "กลั่นเจ็ดครั้ง",
-   "style_family": "วอดก้าธัญพืช",
+   "country": "United States",
+   "region": "United States",
+   "base_material": "Organic corn",
+   "distillation": "Distilled seven times",
+   "style_family": "Grain vodka",
    "style_key": "grain",
-   "what_makes_it_different": "วอดก้าออร์แกนิกจากข้าวโพดที่กลั่นเจ็ดครั้งและไม่ใช้กลูเตน ให้ความหวานอ่อนและเนื้อเนียน",
+   "what_makes_it_different": "An organic corn vodka distilled seven times and sold as gluten free, with a light sweetness and a smooth body.",
    "production": {
-    "method": "หมักข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง กรองก่อนบรรจุ",
-    "still": "หอกลั่นต่อเนื่องกลั่นเจ็ดรอบ",
-    "ageing": "ไม่มี",
-    "defining_step": "ข้าวโพดออร์แกนิกและการกลั่นเจ็ดครั้ง",
-    "detail": "วัตถุดิบ: ข้าวโพดออร์แกนิก (ผู้ผลิตไม่ระบุแหล่งปลูกชัด) การกลั่น: กลั่นเจ็ดครั้ง (distilled seven times) ตามข้อมูลผู้นำเข้า การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: สหรัฐอเมริกา ดีกรี: 40% (750 ml)",
+    "method": "Organic corn fermented, distilled seven times and filtered before bottling",
+    "still": "Continuous still, seven passes",
+    "ageing": "None",
+    "defining_step": "The organic corn and the seven distillations",
+    "detail": "Base material: organic corn. Distillation: seven times, which the importer states. Filtration: several stages. Water: not disclosed. Distillery and location: United States. Strength: 40%. Not disclosed by the producer: the filtration detail and the distillation temperature, so no figures are written here. Vodka has no ageing requirement, so cask time plays no part as it does for other spirits.",
     "not_published": [
-     "รายละเอียดการกรอง",
-     "อุณหภูมิการกลั่น"
+     "Filtration detail",
+     "Distillation temperature"
     ]
    },
    "tasting": {
-    "nose": "ข้าวโพดหวานอ่อนและวานิลลา",
-    "palate": "เนียน หวานอ่อน ปลายสะอาด",
-    "finish": "สั้นถึงกลาง",
-    "overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายสะอาด ปลาย: สั้นถึงกลาง เนื้อและปาก: เนื้อเนียนจากข้าวโพด"
+    "nose": "Light sweet corn and vanilla",
+    "palate": "Smooth and lightly sweet, with a clean finish",
+    "finish": "Short to medium",
+    "overall": "Nose: light sweet corn and vanilla. Palate: smooth and lightly sweet, with a clean finish. Finish: short to medium. Body and mouthfeel: corn gives it a soft body, and seven passes keep it clean enough to drink neat. How to drink it: keep the bottle in the freezer and serve it neat in a small glass, or use it in a martini that has to be very cold; the low temperature mutes the alcohol and opens the texture. In cocktails: use it as a base that lets the other ingredients speak. In Thai bars vodka is usually sold with ice and soda, which is the most direct way to judge it because no sugar hides anything. To test a vodka, taste it neat at room temperature first and chill it afterwards, because cold hides faults. A good vodka's aroma should be clean and short, with no solvent sting."
    },
    "bartender_use": {
-    "role": "วอดก้าออร์แกนิกสำหรับค็อกเทลทั่วไป",
+    "role": "An organic vodka for everyday cocktails",
     "classic_drinks": [
      "Moscow Mule",
      "Vodka Tonic",
      "Cosmopolitan"
     ],
-    "mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
-    "avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้ง",
-    "thai_bar_note": "จุดขายคือออร์แกนิก ไม่มีกลูเตน และ Non-GMO ใช้กับลูกค้าที่ถามหาวอดก้าข้าวโพดออร์แกนิกได้"
+    "mixing_or_sipping": "Both neat and mixed",
+    "avoid": "Not for a menu that wants a dry finish",
+    "thai_bar_note": "The selling points are organic, gluten free and non-GMO, so it is the bottle to reach for when a guest asks for an organic corn vodka by name."
    },
    "thai_availability": {
-    "verified_listing": null,
-    "note": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+    "verified_listing": "",
+    "note": "Thai availability was not confirmed in this pass."
    },
    "sources": [
     {
      "url": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
      "publisher": "Nationwide Liquor",
-     "supports": "ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง gluten free non-GMO"
+     "supports": "Organic corn, distilled seven times, gluten free, non-GMO"
     },
     {
      "url": "https://www.liquorstore-online.com/product_images/p_222588.webp",
      "publisher": "Liquor Store Online",
-     "supports": "ภาพ packshot Rain Vodka Organic"
+     "supports": "Packshot of the Rain Vodka Organic bottle"
     }
    ],
    "confidence": {
@@ -1468,10 +1474,10 @@
     "glossary": "partial"
    },
    "history": {
-    "founded_by": "ไม่ระบุ",
-    "year": "ไม่ระบุ",
-    "place": "สหรัฐอเมริกา",
-    "why": "เป็นวอดก้าออร์แกนิกที่ทำจากข้าวโพดและกลั่นเจ็ดครั้งเพื่อให้สะอาดพอสำหรับการดื่มเดี่ยว",
+    "founded_by": "Not stated",
+    "year": "Not stated",
+    "place": "United States",
+    "why": "An organic corn vodka built for the American organic market. Brand histories in vodka run shorter than in other spirits because there is no ageing or origin rule, and many brands moved distillery when ownership changed, which can change the production details.",
     "sources": [
      "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
      "https://www.liquorstore-online.com/product_images/p_222588.webp"
@@ -1479,20 +1485,20 @@
     "confidence": "unverified"
    },
    "tasting_deep": {
-    "aroma_initial": "ข้าวโพดหวาน",
-    "aroma_mid": "วานิลลา",
-    "aroma_late": "แอลกอฮอล์อ่อน",
-    "texture_body": "กลาง",
-    "sweetness": "ต่ำถึงกลาง",
-    "acidity": "ต่ำ",
-    "bitterness": "ต่ำ",
-    "finish_length": "สั้นถึงกลาง",
+    "aroma_initial": "Sweet corn",
+    "aroma_mid": "Vanilla",
+    "aroma_late": "Light alcohol",
+    "texture_body": "Medium",
+    "sweetness": "Low to medium",
+    "acidity": "Low",
+    "bitterness": "Low",
+    "finish_length": "Short to medium",
     "how_to_taste": {
-     "glass": "copita หรือแก้วไวน์เล็ก",
-     "temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
-     "water": "ไม่ต้องเติมน้ำ"
+     "glass": "A copita or a small wine glass",
+     "temperature": "18-20°C, or chilled hard for cocktails",
+     "water": "No water needed"
     },
-    "basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+    "basis": "The aroma layers are read from the sourced tasting note.",
     "sources": [
      "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
      "https://www.liquorstore-online.com/product_images/p_222588.webp"
@@ -1502,80 +1508,80 @@
    "category_comparison": [
     {
      "vs": "Prairie Organic Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Both are organic corn vodkas at 40%, so the shared ground is close. Different distillation: Prairie is continuously distilled over several columns, this bottle seven times. Different gluten claim: this bottle states gluten free, Prairie does not.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Crop Harvest Earth Organic Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ธัญพืชออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่องแบบอาร์ทิซาน กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Crop Harvest Earth is an organic vodka and its sources checked do not state the base material; this bottle states organic corn. Different distillation: seven times here, not stated for Crop. Strength: both 40%.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     },
     {
      "vs": "Tito's Handmade Vodka",
-     "shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
-     "different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
-     "substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
-     "note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา"
+     "shared": "Both are unflavoured vodkas and work in the same cocktails.",
+     "different": "Both are American corn vodkas at 40%; this bottle is organic and states gluten free, which Tito's does not. Different distillation: Tito's is pot distilled, this bottle seven times.",
+     "substitute": "Interchangeable, but the texture will differ clearly.",
+     "note": "Compared on base material, distillation, filtration and strength; price was not compared."
     }
    ],
    "must_know_recipes": [
     {
      "name": "Moscow Mule",
-     "ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
-     "method": "Build",
-     "glass": "Mug",
-     "why": "ความหวานอ่อนเข้ากับขิง",
-     "beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+     "ratio": "60 ml vodka, 10 ml dry vermouth",
+     "method": "Stir",
+     "glass": "Coupe",
+     "why": "Tests how clean the vodka is",
+     "beginner_mistake": "Stirring too long",
      "source": "practice"
     }
    ],
    "cocktails": [
     {
      "name": "Cosmopolitan",
-     "ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
-     "method": "Shake",
-     "glass": "Coupe",
-     "adjustment": "40 มล.",
+     "ratio": "50 ml vodka, 120 ml ginger beer, 10 ml lemon",
+     "method": "Build",
+     "glass": "Mug",
+     "adjustment": "50 ml",
      "source": "practice"
     }
    ],
    "food_pairing": {
     "works_with": [
-     "คาเวียร์",
-     "ปลาเค็ม",
-     "ของว่างรสเค็ม"
+     "Caviar",
+     "Salted fish",
+     "Smoked food"
     ],
     "avoid": [
-     "ของหวาน",
-     "อาหารรสเผ็ดจัด"
+     "Desserts",
+     "Very spicy food"
     ],
-    "basis": "แนวปฏิบัติของบาร์",
-    "note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด"
+    "basis": "Bar practice",
+    "note": "Pairs with salted fish, caviar, smoked food and salty snacks. The reason is that vodka has no aroma of its own, so it does not fight the food, and the cold cuts fat. Avoid desserts and very spicy food, because alcohol amplifies heat."
    },
    "label_glossary": [
     {
-     "term": "วอดก้า (vodka)",
-     "meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+     "term": "Vodka",
+     "meaning": "A distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution.",
      "source": "https://eur-lex.europa.eu/"
     },
     {
      "term": "Non-GMO",
-     "meaning": "วัตถุดิบที่ไม่ผ่านการดัดแปลงพันธุกรรม ระบุคู่กับ certified organic บนฉลาก",
+     "meaning": "The number or method of distillations the producer states, which affects how clean the aroma reads.",
      "source": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml"
     },
     {
-     "term": "กรอง: กรองหลายขั้น",
-     "meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+     "term": "Filtered: several stages",
+     "meaning": "Filtering out impurities; charcoal, birch charcoal and quartz are the common methods in premium vodka.",
      "source": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml"
     }
    ],
    "intensity_scores": {
     "scale": "0-5",
-    "basis": "อนุมานจาก tasting note",
+    "basis": "Inferred from the tasting note.",
     "sweet": 2,
     "sour": 0,
     "bitter": 0,
@@ -1590,50 +1596,52 @@
    "guest_script": {
     "thai": "เรน ออร์แกนิกครับ 40% ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง ไม่มีกลูเตน หวานอ่อน เนียนครับ",
     "phonetic": "Rain Organics: rayn or-GAN-iks",
-    "note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า"
+    "note": "The Thai text was written first from the sourced facts; this English is a translation of it, made by the agent. Have a native speaker read the Thai once before client use.",
+    "english": "Rain Organics is an organic corn vodka distilled seven times, sold as gluten free and non-GMO. Light sweet corn and vanilla on the nose; a smooth, lightly sweet palate with a clean finish. It is the bottle for a guest who asks for organic by name, and it is clean enough to serve neat."
    },
    "selection_guide": {
     "label_checks": [
-     "วัตถุดิบและโรงกลั่นบนฉลาก",
-     "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
-     "คำว่า distilled และ filtered ถ้าระบุ"
+     "Base material and distillery on the label",
+     "Strength (40% is the standard; 37.5% is common in Europe)",
+     "The words distilled and filtered, where they are stated"
     ],
     "good_vs_mediocre": [
-     "วัตถุดิบชัดและปลายสะอาด",
-     "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม"
+     "A clear base material and a clean finish",
+     "The opposite: solvent sting and a bitter finish"
     ],
     "misconceptions": [],
-    "bar_value": "ข้าวโพดออร์แกนิกกลั่นเจ็ดครั้ง",
-    "note": "อ่านฉลาก: ระบุ Certified Organic และ gluten free, 40% เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: ขวดออร์แกนิก"
+    "bar_value": "Organic corn distilled seven times.",
+    "note": "Read the label: base material and distillery, strength (40% is the standard, 37.5% is common in Europe), and the words distilled and filtered where they are stated. The test that separates good from ordinary: a clear base material and a clean finish, against solvent sting and a bitter finish. Bar value: organic corn distilled seven times.. Caveat: the advertised number of distillations is not always a sign of quality, because distilling too far erases the difference the base material makes. For a martini, pick a vodka with a clean, lean finish, because the vermouth will cover the difference; the cheapest vodkas usually use grain neutral spirit and filter little, which shows in a bitter finish."
    },
    "images": {
     "bottle_image_url": "https://www.liquorstore-online.com/product_images/p_222588.webp",
     "source_page": "https://www.nationwideliquor.com/222588/rain-vodka-organic-750ml",
     "confidence": "verified",
-    "note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ"
+    "note": "Checked by eye: single bottle, label facing in, box not clipped"
    },
-   "hay": "rain organics Rain Organics Vodka 40% เรน ออร์แกนิก",
-   "base_detail": "ข้าวโพดออร์แกนิก (ผู้ผลิตไม่ระบุแหล่งปลูกชัด)",
-   "distillation_detail": "กลั่นเจ็ดครั้ง (distilled seven times) ตามข้อมูลผู้นำเข้า",
-   "filtration": "กรองหลายขั้น",
-   "water_source": "ไม่เปิดเผย",
-   "made_in": "สหรัฐอเมริกา",
+   "hay": "rain organics vodka 40% organic corn gluten free",
+   "base_detail": "Organic corn",
+   "distillation_detail": "Seven times, as the importer states",
+   "filtration": "Several stages",
+   "water_source": "Not disclosed",
+   "made_in": "United States",
    "abv_variants": "40% (750 ml)",
    "flavour_note": "",
-   "rivals_note": "เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Crop Harvest Earth Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืชออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่องแบบอาร์ทิซาน กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%.",
+   "rivals_note": "Against Prairie Organic: both are organic corn vodkas at 40%; they differ in distillation (continuous over several columns against seven times) and in this bottle stating gluten free. Against Crop Harvest Earth: both are organic vodkas at 40%; Crop's base is not stated on the sources checked, so the comparison stays at the shared ground. Against Tito's Handmade Vodka: both are American corn vodkas at 40%; this bottle is organic and gluten free where Tito's makes neither claim, and they differ in distillation (a pot still against seven times).",
    "all_expressions": [
     {
      "name": "Rain Organics Vodka",
      "abv": "40%",
-     "production_difference": "ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง",
-     "taste_difference": "เนียน หวานอ่อน",
-     "when_to_use": "ผสม",
-     "thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้"
+     "production_difference": "Organic corn, distilled seven times",
+     "taste_difference": "Unflavoured",
+     "when_to_use": "Neat or mixed",
+     "thai_availability": "Thai availability not confirmed in this pass."
     }
    ],
-   "all_expressions_note": "รุ่นที่ตรวจพบคือ Rain Organics Vodka 40% (750 ml)",
-   "label_glossary_note": "คำบนฉลากที่ควรรู้: Certified Organic, distilled seven times, gluten free, non-GMO",
-   "name": "Rain Organics Vodka"
+   "all_expressions_note": "The only release found for this line: Rain Organics Vodka (40%). Differences between releases come from the corn and the distillation, not from age, because vodka has no age.",
+   "label_glossary_note": "Vodka: a distilled spirit filtered to reduce its own aroma and flavour; under EU rules it must be distilled to at least 96% before dilution. Distillation: the number or method the producer states, which affects how clean the aroma reads. Filtration: filtering out impurities; charcoal and quartz are the two common methods.",
+   "name": "Rain Organics Vodka",
+   "i18n_source": "th"
   },
   {
    "id": "biala-dama",
@@ -2640,7 +2648,406 @@
    "b.xellent.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
    "b.polar-ice.guest_script.thai": "โพลาร์ ไอซ์ครับ 40% จากแคนาดา กลั่นสี่ครั้ง กลิ่นสะอาด หวานอ่อน ปลายกลมครับ",
    "b.iceberg.guest_script.thai": "ไอซ์เบิร์กครับ 40% จากแคนาดา กลั่นจากธัญพืชที่ราบแคนาดา ใช้น้ำจากไอซ์เบิร์ก กลิ่นสะอาด เบาครับ",
-   "b.xellent.guest_script.thai": "เซลเลนต์ครับ 40% ข้าวสาลีออร์แกนิกจากลูเซิร์น กลั่นในหม้อทองแดง กลิ่นผลไม้กับถั่วอ่อน เนื้อนุ่มครับ"
+   "b.xellent.guest_script.thai": "เซลเลนต์ครับ 40% ข้าวสาลีออร์แกนิกจากลูเซิร์น กลั่นในหม้อทองแดง กลิ่นผลไม้กับถั่วอ่อน เนื้อนุ่มครับ",
+   "b.vox.name_en": "Vox Vodka",
+   "b.vox.abv": "40%",
+   "b.vox.country": "เนเธอร์แลนด์",
+   "b.vox.region": "เนเธอร์แลนด์",
+   "b.vox.base_material": "ข้าวสาลี",
+   "b.vox.distillation": "กลั่นต่อเนื่องหลายรอบ",
+   "b.vox.style_family": "วอดก้าธัญพืช",
+   "b.vox.what_makes_it_different": "วอดก้าดัตช์ที่ขวดมีลวดลายนูนและให้กลิ่นสะอาดปลายแห้ง เหมาะกับมาร์ตินี่แบบไม่หวาน",
+   "b.vox.production.method": "หมักข้าวสาลี กลั่นต่อเนื่องหลายรอบ กรองก่อนบรรจุ",
+   "b.vox.production.still": "หอกลั่นต่อเนื่อง",
+   "b.vox.production.ageing": "ไม่มี",
+   "b.vox.production.defining_step": "การกลั่นต่อเนื่องหลายรอบและการกรองละเอียด",
+   "b.vox.production.detail": "วัตถุดิบ: ข้าวสาลี (ผู้ผลิตไม่ระบุแหล่งปลูกชัด) การกลั่น: กลั่นต่อเนื่องหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน) การกรอง: กรองละเอียด แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: เนเธอร์แลนด์ ดีกรี: 40% vol. (70 cl)",
+   "b.vox.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.vox.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.vox.tasting.nose": "ธัญพืชสะอาดและพริกไทยขาว",
+   "b.vox.tasting.palate": "แห้ง สะอาด ปลายพริกไทย",
+   "b.vox.tasting.finish": "กลาง",
+   "b.vox.tasting.overall": "กลิ่น: ธัญพืชสะอาดและพริกไทยขาว รส: แห้ง สะอาด ปลายพริกไทย ปลาย: กลาง เนื้อและปาก: เนื้อกลาง ปลายแห้ง",
+   "b.vox.bartender_use.role": "วอดก้าสำหรับมาร์ตินี่และไฮบอล",
+   "b.vox.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.vox.bartender_use.avoid": "ไม่เหมาะกับมิกเซอร์หวาน",
+   "b.vox.bartender_use.thai_bar_note": "เป็นวอดก้าดัตช์ที่ขวดสวยและปลายแห้ง ใช้เป็นขวดทางเลือกให้ลูกค้าที่ชอบมาร์ตินี่คม ๆ",
+   "b.vox.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.vox.history.founded_by": "ไม่ระบุ",
+   "b.vox.history.year": "ไม่ระบุ",
+   "b.vox.history.place": "เนเธอร์แลนด์",
+   "b.vox.history.why": "เป็นวอดก้าดัตช์ที่ทำตลาดในยุโรปด้วยขวดดีไซน์เฉพาะและรสสะอาดแบบมาร์ตินี่",
+   "b.vox.tasting_deep.aroma_initial": "ธัญพืชสะอาด",
+   "b.vox.tasting_deep.aroma_mid": "พริกไทยขาว",
+   "b.vox.tasting_deep.aroma_late": "แอลกอฮอล์อ่อน",
+   "b.vox.tasting_deep.texture_body": "กลาง",
+   "b.vox.tasting_deep.sweetness": "ต่ำ",
+   "b.vox.tasting_deep.acidity": "ต่ำ",
+   "b.vox.tasting_deep.bitterness": "ต่ำ",
+   "b.vox.tasting_deep.finish_length": "กลาง",
+   "b.vox.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.vox.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.vox.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.vox.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.vox.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.vox.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่องผสมหม้อกลั่นทองแดง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
+   "b.vox.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.vox.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.vox.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.vox.category_comparison[1].different": "วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ข้าวสาลี; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 37.5% กับ 40%",
+   "b.vox.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.vox.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.vox.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.vox.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%",
+   "b.vox.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.vox.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.vox.must_know_recipes[0].ratio": "วอดก้า 60 มล. ดรายเวอร์มุธ 10 มล.",
+   "b.vox.must_know_recipes[0].method": "Stir",
+   "b.vox.must_know_recipes[0].glass": "Coupe",
+   "b.vox.must_know_recipes[0].why": "ปลายแห้งทำให้มาร์ตินี่คม",
+   "b.vox.must_know_recipes[0].beginner_mistake": "แช่เย็นไม่พอ",
+   "b.vox.cocktails[0].ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+   "b.vox.cocktails[0].method": "Build",
+   "b.vox.cocktails[0].glass": "Highball",
+   "b.vox.cocktails[0].adjustment": "45 มล.",
+   "b.vox.food_pairing.works_with[0]": "คาเวียร์",
+   "b.vox.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.vox.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.vox.food_pairing.avoid[0]": "ของหวาน",
+   "b.vox.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.vox.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.vox.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.vox.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.vox.label_glossary[1].meaning": "ดีกรีมาตรฐานของวอดก้าส่งออก ใช้เทียบกับรุ่น 37.5% ที่เบากว่า",
+   "b.vox.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.vox.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.vox.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.vox.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.vox.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.vox.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.vox.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.vox.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.vox.selection_guide.bar_value": "วอดก้าดัตช์ กลิ่นสะอาด ปลายแห้ง",
+   "b.vox.selection_guide.note": "อ่านฉลาก: ระบุ 40% vol. และเนเธอร์แลนด์, เกณฑ์แยกของดีกับของธรรมดา: ปลายแห้งสะอาด ตรงข้ามกับปลายหวาน ใช้ในบาร์: มาร์ตินี่และไฮบอล",
+   "b.vox.hay": "vox Vox Vodka 40% ว็อกซ์",
+   "b.vox.base_detail": "ข้าวสาลี (ผู้ผลิตไม่ระบุแหล่งปลูกชัด)",
+   "b.vox.distillation_detail": "กลั่นต่อเนื่องหลายรอบแล้วกรอง (ผู้ผลิตไม่เปิดเผยจำนวน)",
+   "b.vox.filtration": "กรองละเอียด",
+   "b.vox.water_source": "ไม่เปิดเผย",
+   "b.vox.made_in": "เนเธอร์แลนด์",
+   "b.vox.abv_variants": "40% vol. (70 cl)",
+   "b.vox.rivals_note": "เทียบกับ Ketel One Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลี กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่องผสมหม้อกลั่นทองแดง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%. เทียบกับ Bols Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืช (ไม่เปิดเผยชนิด) กับ ข้าวสาลี; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 37.5% กับ 40%. เทียบกับ Absolut Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวสาลีฤดูหนาว (winter wheat) กับ ข้าวสาลี; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นต่อเนื่องหลายรอบ; ดีกรี: 40% กับ 40%.",
+   "b.vox.all_expressions[0].abv": "40%",
+   "b.vox.all_expressions[0].production_difference": "ข้าวสาลี กลั่นต่อเนื่อง",
+   "b.vox.all_expressions[0].taste_difference": "แห้ง สะอาด",
+   "b.vox.all_expressions[0].when_to_use": "มาร์ตินี่",
+   "b.vox.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.vox.all_expressions_note": "รุ่นที่ตรวจพบคือ Vox Vodka 40% ขวด 0.7 ลิตร",
+   "b.vox.label_glossary_note": "คำบนฉลากที่ควรรู้: 40% vol., ประเทศเนเธอร์แลนด์, 70 cl",
+   "b.deep-eddy.name_en": "Deep Eddy Straight Vodka",
+   "b.deep-eddy.abv": "40%",
+   "b.deep-eddy.country": "สหรัฐอเมริกา",
+   "b.deep-eddy.region": "Austin, Texas",
+   "b.deep-eddy.base_material": "ข้าวโพด",
+   "b.deep-eddy.distillation": "กลั่นสิบครั้ง",
+   "b.deep-eddy.style_family": "วอดก้าธัญพืช",
+   "b.deep-eddy.what_makes_it_different": "วอดก้าเท็กซัสที่กลั่นสิบครั้งจนเกือบเป็นกลาง ให้เนื้อเนียนและปลายสะอาด เหมาะกับค็อกเทลที่ต้องการฐานกลาง ๆ",
+   "b.deep-eddy.production.method": "หมักข้าวโพด กลั่นสิบครั้ง กรองก่อนบรรจุ",
+   "b.deep-eddy.production.still": "หอกลั่นต่อเนื่องกลั่นสิบรอบ",
+   "b.deep-eddy.production.ageing": "ไม่มี",
+   "b.deep-eddy.production.defining_step": "การกลั่นสิบครั้ง",
+   "b.deep-eddy.production.detail": "วัตถุดิบ: ข้าวโพดจากที่ราบเท็กซัส (ผู้ผลิตไม่ระบุแหล่งชัด) การกลั่น: กลั่นสิบครั้ง (distilled 10 times) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ออสติน เท็กซัส ดีกรี: 40% ALC/VOL (80 proof)",
+   "b.deep-eddy.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.deep-eddy.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.deep-eddy.tasting.nose": "ข้าวโพดหวานอ่อน",
+   "b.deep-eddy.tasting.palate": "เนียน หวานอ่อน ปลายสะอาด",
+   "b.deep-eddy.tasting.finish": "สั้น",
+   "b.deep-eddy.tasting.overall": "กลิ่น: ข้าวโพดหวานอ่อน รส: เนียน หวานอ่อน ปลายสะอาด ปลาย: สั้น เนื้อและปาก: เนื้อเนียนเพราะกลั่นหลายครั้ง",
+   "b.deep-eddy.bartender_use.role": "well vodka ของบาร์ที่ต้องการความเนียน",
+   "b.deep-eddy.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.deep-eddy.bartender_use.avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้งคม",
+   "b.deep-eddy.bartender_use.thai_bar_note": "เป็นวอดก้าข้าวโพดที่เนียนและราคาไม่สูง ใช้เป็น well ได้ และมีรุ่นปรุงกลิ่นหลายรสที่ลูกค้าชอบ",
+   "b.deep-eddy.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.deep-eddy.history.founded_by": "ไม่ระบุ",
+   "b.deep-eddy.history.year": "ไม่ระบุ",
+   "b.deep-eddy.history.place": "ออสติน เท็กซัส",
+   "b.deep-eddy.history.why": "เป็นวอดก้าจากออสตินที่ทำตลาดด้วยการกลั่นสิบครั้งและรุ่นปรุงกลิ่นผลไม้หลายรส",
+   "b.deep-eddy.tasting_deep.aroma_initial": "ข้าวโพดหวาน",
+   "b.deep-eddy.tasting_deep.aroma_mid": "วานิลลาจาง",
+   "b.deep-eddy.tasting_deep.aroma_late": "แอลกอฮอล์อ่อน",
+   "b.deep-eddy.tasting_deep.texture_body": "กลางถึงเนียน",
+   "b.deep-eddy.tasting_deep.sweetness": "ต่ำถึงกลาง",
+   "b.deep-eddy.tasting_deep.acidity": "ต่ำ",
+   "b.deep-eddy.tasting_deep.bitterness": "ต่ำ",
+   "b.deep-eddy.tasting_deep.finish_length": "สั้น",
+   "b.deep-eddy.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.deep-eddy.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.deep-eddy.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.deep-eddy.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.deep-eddy.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.deep-eddy.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+   "b.deep-eddy.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.deep-eddy.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.deep-eddy.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.deep-eddy.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+   "b.deep-eddy.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.deep-eddy.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.deep-eddy.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.deep-eddy.category_comparison[2].different": "วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพด; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%",
+   "b.deep-eddy.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.deep-eddy.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.deep-eddy.must_know_recipes[0].ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+   "b.deep-eddy.must_know_recipes[0].method": "Build",
+   "b.deep-eddy.must_know_recipes[0].glass": "Mug",
+   "b.deep-eddy.must_know_recipes[0].why": "ความหวานอ่อนเข้ากับขิง",
+   "b.deep-eddy.must_know_recipes[0].beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+   "b.deep-eddy.cocktails[0].ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
+   "b.deep-eddy.cocktails[0].method": "Shake",
+   "b.deep-eddy.cocktails[0].glass": "Coupe",
+   "b.deep-eddy.cocktails[0].adjustment": "40 มล.",
+   "b.deep-eddy.food_pairing.works_with[0]": "คาเวียร์",
+   "b.deep-eddy.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.deep-eddy.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.deep-eddy.food_pairing.avoid[0]": "ของหวาน",
+   "b.deep-eddy.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.deep-eddy.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.deep-eddy.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.deep-eddy.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.deep-eddy.label_glossary[1].meaning": "จำนวนรอบกลั่นที่ฉลากระบุ มากเป็นจุดขายด้านความเนียน",
+   "b.deep-eddy.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.deep-eddy.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.deep-eddy.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.deep-eddy.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.deep-eddy.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.deep-eddy.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.deep-eddy.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.deep-eddy.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.deep-eddy.selection_guide.bar_value": "ข้าวโพดเท็กซัสกลั่นสิบครั้ง",
+   "b.deep-eddy.selection_guide.note": "อ่านฉลาก: ระบุ Distilled 10 Times และ 80 PROOF, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: well ที่เนียน",
+   "b.deep-eddy.hay": "deep eddy Deep Eddy Straight Vodka 40% ดีพ เอ็ดดี้",
+   "b.deep-eddy.base_detail": "ข้าวโพดจากที่ราบเท็กซัส (ผู้ผลิตไม่ระบุแหล่งชัด)",
+   "b.deep-eddy.distillation_detail": "กลั่นสิบครั้ง (distilled 10 times) ตามที่ฉลากระบุ",
+   "b.deep-eddy.filtration": "กรองหลายขั้น",
+   "b.deep-eddy.water_source": "ไม่เปิดเผย",
+   "b.deep-eddy.made_in": "ออสติน เท็กซัส",
+   "b.deep-eddy.abv_variants": "40% ALC/VOL (80 proof)",
+   "b.deep-eddy.rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ New Amsterdam Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ไม่ระบุบนแหล่งอ้างอิง กับ ข้าวโพด; การกลั่น: หอกลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: ไม่ระบุบนแหล่งที่ตรวจ กับ 40%.",
+   "b.deep-eddy.all_expressions[0].abv": "40%",
+   "b.deep-eddy.all_expressions[0].production_difference": "ข้าวโพด กลั่นสิบครั้ง",
+   "b.deep-eddy.all_expressions[0].taste_difference": "เนียน หวานอ่อน",
+   "b.deep-eddy.all_expressions[0].when_to_use": "ผสม",
+   "b.deep-eddy.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.deep-eddy.all_expressions_note": "ไลน์นี้มีรุ่น Straight และรุ่นปรุงกลิ่นหลายรส ขวดนี้คือ Straight 40%",
+   "b.deep-eddy.label_glossary_note": "คำบนฉลากที่ควรรู้: DEEP EDDY VODKA, Distilled 10 Times, 40% ALC/VOL (80 PROOF), AUSTIN TEXAS",
+   "b.western-son.name_en": "Western Son Texas Vodka",
+   "b.western-son.abv": "40%",
+   "b.western-son.country": "สหรัฐอเมริกา",
+   "b.western-son.region": "Pilot Point, Texas",
+   "b.western-son.base_material": "ข้าวโพด",
+   "b.western-son.distillation": "กลั่นสิบครั้ง",
+   "b.western-son.style_family": "วอดก้าธัญพืช",
+   "b.western-son.what_makes_it_different": "วอดก้าเท็กซัสจากข้าวโพดกลั่นสิบครั้ง ให้ความหวานอ่อนและเนื้อเนียน ราคาเข้าถึงและเป็นที่นิยมในบาร์เท็กซัส",
+   "b.western-son.production.method": "หมักข้าวโพด กลั่นสิบครั้ง กรองก่อนบรรจุ",
+   "b.western-son.production.still": "หอกลั่นต่อเนื่องกลั่นสิบรอบ",
+   "b.western-son.production.ageing": "ไม่มี",
+   "b.western-son.production.defining_step": "ข้าวโพดเท็กซัสและการกลั่นสิบครั้ง",
+   "b.western-son.production.detail": "วัตถุดิบ: ข้าวโพดจากเท็กซัส การกลั่น: กลั่นสิบครั้ง (10X distilled) ตามที่ฉลากระบุ การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: ไพล็อตพอยต์ เท็กซัส ดีกรี: 40% ALC/VOL (80 proof)",
+   "b.western-son.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.western-son.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.western-son.tasting.nose": "ข้าวโพดหวานอ่อนและวานิลลา",
+   "b.western-son.tasting.palate": "เนียน หวานอ่อน ปลายขนมปัง",
+   "b.western-son.tasting.finish": "สั้นถึงกลาง",
+   "b.western-son.tasting.overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายขนมปัง ปลาย: สั้นถึงกลาง เนื้อและปาก: เนื้อเนียน หวานอ่อนจากข้าวโพด",
+   "b.western-son.bartender_use.role": "well vodka ราคาดีที่เนียน",
+   "b.western-son.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.western-son.bartender_use.avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้ง",
+   "b.western-son.bartender_use.thai_bar_note": "ราคาดีและเนียน ใช้เป็น well ได้ มีรุ่นปรุงกลิ่นหลายรสสำหรับเมนู fruity",
+   "b.western-son.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.western-son.history.founded_by": "ไม่ระบุ",
+   "b.western-son.history.year": "2011",
+   "b.western-son.history.place": "ไพล็อตพอยต์ เท็กซัส",
+   "b.western-son.history.why": "ก่อตั้งปี 2011 ที่ไพล็อตพอยต์ เท็กซัส กลั่นจากข้าวโพดและทำตลาดด้วยการกลั่นสิบครั้ง",
+   "b.western-son.tasting_deep.aroma_initial": "ข้าวโพดหวาน",
+   "b.western-son.tasting_deep.aroma_mid": "วานิลลา",
+   "b.western-son.tasting_deep.aroma_late": "แอลกอฮอล์อ่อน",
+   "b.western-son.tasting_deep.texture_body": "กลาง",
+   "b.western-son.tasting_deep.sweetness": "ต่ำถึงกลาง",
+   "b.western-son.tasting_deep.acidity": "ต่ำ",
+   "b.western-son.tasting_deep.bitterness": "ต่ำ",
+   "b.western-son.tasting_deep.finish_length": "สั้นถึงกลาง",
+   "b.western-son.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.western-son.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.western-son.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.western-son.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.western-son.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.western-son.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+   "b.western-son.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.western-son.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.western-son.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.western-son.category_comparison[1].different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%",
+   "b.western-son.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.western-son.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.western-son.must_know_recipes[0].ratio": "วอดก้า 45 มล. น้ำส้ม 120 มล.",
+   "b.western-son.must_know_recipes[0].method": "Build",
+   "b.western-son.must_know_recipes[0].glass": "Highball",
+   "b.western-son.must_know_recipes[0].why": "ความหวานอ่อนเข้ากับน้ำส้ม",
+   "b.western-son.must_know_recipes[0].beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+   "b.western-son.cocktails[0].ratio": "วอดก้า 45 มล. โทนิก 120 มล.",
+   "b.western-son.cocktails[0].method": "Build",
+   "b.western-son.cocktails[0].glass": "Highball",
+   "b.western-son.cocktails[0].adjustment": "45 มล.",
+   "b.western-son.food_pairing.works_with[0]": "คาเวียร์",
+   "b.western-son.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.western-son.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.western-son.food_pairing.avoid[0]": "ของหวาน",
+   "b.western-son.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.western-son.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.western-son.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.western-son.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.western-son.label_glossary[1].meaning": "ปีที่โรงกลั่นเริ่มดำเนินการ ไม่ใช่ปีที่ข้าวโพดถูกปลูก",
+   "b.western-son.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.western-son.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.western-son.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.western-son.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.western-son.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.western-son.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.western-son.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.western-son.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.western-son.selection_guide.bar_value": "ข้าวโพดเท็กซัสกลั่นสิบครั้ง ราคาเข้าถึง",
+   "b.western-son.selection_guide.note": "อ่านฉลาก: ระบุ 40% ALC/VOL และ EST 2011, เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: well ที่เนียน",
+   "b.western-son.hay": "western son Western Son Texas Vodka 40% เวสเทิร์น ซัน",
+   "b.western-son.base_detail": "ข้าวโพดจากเท็กซัส",
+   "b.western-son.distillation_detail": "กลั่นสิบครั้ง (10X distilled) ตามที่ฉลากระบุ",
+   "b.western-son.filtration": "กรองหลายขั้น",
+   "b.western-son.water_source": "ไม่เปิดเผย",
+   "b.western-son.made_in": "ไพล็อตพอยต์ เท็กซัส",
+   "b.western-son.abv_variants": "40% ALC/VOL (80 proof)",
+   "b.western-son.rivals_note": "เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพด; การกลั่น: หม้อกลั่น กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพด; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นสิบครั้ง; ดีกรี: 40% กับ 40%.",
+   "b.western-son.all_expressions[0].abv": "40%",
+   "b.western-son.all_expressions[0].production_difference": "ข้าวโพด กลั่นสิบครั้ง",
+   "b.western-son.all_expressions[0].taste_difference": "เนียน หวานอ่อน",
+   "b.western-son.all_expressions[0].when_to_use": "ผสม",
+   "b.western-son.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.western-son.all_expressions_note": "ไลน์นี้มีรุ่น Original และรุ่นปรุงกลิ่นหลายรส ขวดนี้คือ Original 40%",
+   "b.western-son.label_glossary_note": "คำบนฉลากที่ควรรู้: WESTERN SON TEXAS VODKA ORIGINAL, 40% ALC/VOL (80 PROOF), DISTILLERY EST 2011",
+   "b.rain-organics.name_en": "Rain Organics Vodka",
+   "b.rain-organics.abv": "40%",
+   "b.rain-organics.country": "สหรัฐอเมริกา",
+   "b.rain-organics.region": "สหรัฐอเมริกา",
+   "b.rain-organics.base_material": "ข้าวโพดออร์แกนิก",
+   "b.rain-organics.distillation": "กลั่นเจ็ดครั้ง",
+   "b.rain-organics.style_family": "วอดก้าธัญพืช",
+   "b.rain-organics.what_makes_it_different": "วอดก้าออร์แกนิกจากข้าวโพดที่กลั่นเจ็ดครั้งและไม่ใช้กลูเตน ให้ความหวานอ่อนและเนื้อเนียน",
+   "b.rain-organics.production.method": "หมักข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง กรองก่อนบรรจุ",
+   "b.rain-organics.production.still": "หอกลั่นต่อเนื่องกลั่นเจ็ดรอบ",
+   "b.rain-organics.production.ageing": "ไม่มี",
+   "b.rain-organics.production.defining_step": "ข้าวโพดออร์แกนิกและการกลั่นเจ็ดครั้ง",
+   "b.rain-organics.production.detail": "วัตถุดิบ: ข้าวโพดออร์แกนิก (ผู้ผลิตไม่ระบุแหล่งปลูกชัด) การกลั่น: กลั่นเจ็ดครั้ง (distilled seven times) ตามข้อมูลผู้นำเข้า การกรอง: กรองหลายขั้น แหล่งน้ำ: ไม่เปิดเผย โรงกลั่นและที่ตั้ง: สหรัฐอเมริกา ดีกรี: 40% (750 ml)",
+   "b.rain-organics.production.not_published[0]": "รายละเอียดการกรอง",
+   "b.rain-organics.production.not_published[1]": "อุณหภูมิการกลั่น",
+   "b.rain-organics.tasting.nose": "ข้าวโพดหวานอ่อนและวานิลลา",
+   "b.rain-organics.tasting.palate": "เนียน หวานอ่อน ปลายสะอาด",
+   "b.rain-organics.tasting.finish": "สั้นถึงกลาง",
+   "b.rain-organics.tasting.overall": "กลิ่น: ข้าวโพดหวานอ่อนและวานิลลา รส: เนียน หวานอ่อน ปลายสะอาด ปลาย: สั้นถึงกลาง เนื้อและปาก: เนื้อเนียนจากข้าวโพด",
+   "b.rain-organics.bartender_use.role": "วอดก้าออร์แกนิกสำหรับค็อกเทลทั่วไป",
+   "b.rain-organics.bartender_use.mixing_or_sipping": "ได้ทั้งดื่มเดี่ยวและผสม",
+   "b.rain-organics.bartender_use.avoid": "ไม่เหมาะกับเมนูที่ต้องการปลายแห้ง",
+   "b.rain-organics.bartender_use.thai_bar_note": "จุดขายคือออร์แกนิก ไม่มีกลูเตน และ Non-GMO ใช้กับลูกค้าที่ถามหาวอดก้าข้าวโพดออร์แกนิกได้",
+   "b.rain-organics.thai_availability.note": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.rain-organics.history.founded_by": "ไม่ระบุ",
+   "b.rain-organics.history.year": "ไม่ระบุ",
+   "b.rain-organics.history.place": "สหรัฐอเมริกา",
+   "b.rain-organics.history.why": "เป็นวอดก้าออร์แกนิกที่ทำจากข้าวโพดและกลั่นเจ็ดครั้งเพื่อให้สะอาดพอสำหรับการดื่มเดี่ยว",
+   "b.rain-organics.tasting_deep.aroma_initial": "ข้าวโพดหวาน",
+   "b.rain-organics.tasting_deep.aroma_mid": "วานิลลา",
+   "b.rain-organics.tasting_deep.aroma_late": "แอลกอฮอล์อ่อน",
+   "b.rain-organics.tasting_deep.texture_body": "กลาง",
+   "b.rain-organics.tasting_deep.sweetness": "ต่ำถึงกลาง",
+   "b.rain-organics.tasting_deep.acidity": "ต่ำ",
+   "b.rain-organics.tasting_deep.bitterness": "ต่ำ",
+   "b.rain-organics.tasting_deep.finish_length": "สั้นถึงกลาง",
+   "b.rain-organics.tasting_deep.how_to_taste.glass": "copita หรือแก้วไวน์เล็ก",
+   "b.rain-organics.tasting_deep.how_to_taste.temperature": "18-20°C สำหรับการชิม หรือแช่เย็นจัดสำหรับค็อกเทล",
+   "b.rain-organics.tasting_deep.how_to_taste.water": "ไม่ต้องเติมน้ำ",
+   "b.rain-organics.tasting_deep.basis": "การแบ่งชั้นกลิ่นอ่านจาก tasting note ที่อ้างอิงและรสที่ทดสอบตามคำบรรยายผู้ผลิต",
+   "b.rain-organics.category_comparison[0].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.rain-organics.category_comparison[0].different": "วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
+   "b.rain-organics.category_comparison[0].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.rain-organics.category_comparison[0].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.rain-organics.category_comparison[1].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.rain-organics.category_comparison[1].different": "วัตถุดิบต่างกัน: ธัญพืชออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่องแบบอาร์ทิซาน กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
+   "b.rain-organics.category_comparison[1].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.rain-organics.category_comparison[1].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.rain-organics.category_comparison[2].shared": "ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้",
+   "b.rain-organics.category_comparison[2].different": "วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%",
+   "b.rain-organics.category_comparison[2].substitute": "แทนกันได้ในค็อกเทล แต่เนื้อจะต่างชัดในมาร์ตินี่",
+   "b.rain-organics.category_comparison[2].note": "เทียบจากวัตถุดิบ การกลั่น การกรอง และดีกรี ไม่ได้เทียบราคา",
+   "b.rain-organics.must_know_recipes[0].ratio": "วอดก้า 50 มล. จินเจอร์เบียร์ 120 มล. เลมอน 10 มล.",
+   "b.rain-organics.must_know_recipes[0].method": "Build",
+   "b.rain-organics.must_know_recipes[0].glass": "Mug",
+   "b.rain-organics.must_know_recipes[0].why": "ความหวานอ่อนเข้ากับขิง",
+   "b.rain-organics.must_know_recipes[0].beginner_mistake": "ใส่น้ำแข็งน้อยจนเจือจาง",
+   "b.rain-organics.cocktails[0].ratio": "วอดก้า 40 มล. ทรีเปิลเซก 15 มล. แครนเบอร์รี 30 มล. ไลม์ 15 มล.",
+   "b.rain-organics.cocktails[0].method": "Shake",
+   "b.rain-organics.cocktails[0].glass": "Coupe",
+   "b.rain-organics.cocktails[0].adjustment": "40 มล.",
+   "b.rain-organics.food_pairing.works_with[0]": "คาเวียร์",
+   "b.rain-organics.food_pairing.works_with[1]": "ปลาเค็ม",
+   "b.rain-organics.food_pairing.works_with[2]": "ของว่างรสเค็ม",
+   "b.rain-organics.food_pairing.avoid[0]": "ของหวาน",
+   "b.rain-organics.food_pairing.avoid[1]": "อาหารรสเผ็ดจัด",
+   "b.rain-organics.food_pairing.basis": "แนวปฏิบัติของบาร์",
+   "b.rain-organics.food_pairing.note": "เข้าคู่กับของว่างรสเค็ม ปลาเค็ม และคาเวียร์ เพราะวอดก้าไม่มีกลิ่นของตัวเองจึงไม่แย่งรสอาหาร และความเย็นตัดความมันได้ ควรเลี่ยงของหวานและอาหารรสเผ็ดจัด เพราะแอลกอฮอล์จะเสริมความเผ็ด",
+   "b.rain-organics.label_glossary[0].meaning": "สุรากลั่นที่ผ่านการกรองเพื่อลดกลิ่นและรสเฉพาะตัว ตามกฎ EU ต้องกลั่นจนได้แอลกอฮอล์อย่างน้อย 96% ก่อนเจือจาง",
+   "b.rain-organics.label_glossary[1].meaning": "วัตถุดิบที่ไม่ผ่านการดัดแปลงพันธุกรรม ระบุคู่กับ certified organic บนฉลาก",
+   "b.rain-organics.label_glossary[2].meaning": "การกรองเอาสิ่งเจือปนออก ถ่าน เบิร์ชโคล และควอตซ์เป็นวิธีที่พบบ่อยในวอดก้าระดับพรีเมียม",
+   "b.rain-organics.intensity_scores.basis": "อนุมานจาก tasting note",
+   "b.rain-organics.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่มีแหล่งอ้างอิง ควรให้เจ้าของภาษาช่วยอ่านก่อนใช้กับลูกค้า",
+   "b.rain-organics.selection_guide.label_checks[0]": "วัตถุดิบและโรงกลั่นบนฉลาก",
+   "b.rain-organics.selection_guide.label_checks[1]": "ดีกรี (40% คือมาตรฐาน; 37.5% พบบ่อยในยุโรป)",
+   "b.rain-organics.selection_guide.label_checks[2]": "คำว่า distilled และ filtered ถ้าระบุ",
+   "b.rain-organics.selection_guide.good_vs_mediocre[0]": "วัตถุดิบชัดและปลายสะอาด",
+   "b.rain-organics.selection_guide.good_vs_mediocre[1]": "ตรงข้าม: กลิ่นฉุนของตัวทำละลายและปลายขม",
+   "b.rain-organics.selection_guide.bar_value": "ข้าวโพดออร์แกนิกกลั่นเจ็ดครั้ง",
+   "b.rain-organics.selection_guide.note": "อ่านฉลาก: ระบุ Certified Organic และ gluten free, 40% เกณฑ์แยกของดีกับของธรรมดา: หวานอ่อนจากข้าวโพด ตรงข้ามกับหวานจากน้ำตาล ใช้ในบาร์: ขวดออร์แกนิก",
+   "b.rain-organics.hay": "rain organics Rain Organics Vodka 40% เรน ออร์แกนิก",
+   "b.rain-organics.base_detail": "ข้าวโพดออร์แกนิก (ผู้ผลิตไม่ระบุแหล่งปลูกชัด)",
+   "b.rain-organics.distillation_detail": "กลั่นเจ็ดครั้ง (distilled seven times) ตามข้อมูลผู้นำเข้า",
+   "b.rain-organics.filtration": "กรองหลายขั้น",
+   "b.rain-organics.water_source": "ไม่เปิดเผย",
+   "b.rain-organics.made_in": "สหรัฐอเมริกา",
+   "b.rain-organics.abv_variants": "40% (750 ml)",
+   "b.rain-organics.rivals_note": "เทียบกับ Prairie Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพดออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่อง กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Crop Harvest Earth Organic Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ธัญพืชออร์แกนิก กับ ข้าวโพดออร์แกนิก; การกลั่น: กลั่นต่อเนื่องแบบอาร์ทิซาน กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%. เทียบกับ Tito's Handmade Vodka: ทั้งคู่เป็นวอดก้าชนิดไม่ปรุงกลิ่นและใช้ผสมในค็อกเทลเดียวกันได้ ต่างกันที่ วัตถุดิบต่างกัน: ข้าวโพด (corn) กับ ข้าวโพดออร์แกนิก; การกลั่น: หม้อกลั่น กับ กลั่นเจ็ดครั้ง; ดีกรี: 40% กับ 40%.",
+   "b.rain-organics.all_expressions[0].abv": "40%",
+   "b.rain-organics.all_expressions[0].production_difference": "ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง",
+   "b.rain-organics.all_expressions[0].taste_difference": "เนียน หวานอ่อน",
+   "b.rain-organics.all_expressions[0].when_to_use": "ผสม",
+   "b.rain-organics.all_expressions[0].thai_availability": "ไม่ยืนยันการมีขายในไทยในรอบนี้",
+   "b.rain-organics.all_expressions_note": "รุ่นที่ตรวจพบคือ Rain Organics Vodka 40% (750 ml)",
+   "b.rain-organics.label_glossary_note": "คำบนฉลากที่ควรรู้: Certified Organic, distilled seven times, gluten free, non-GMO",
+   "b.vox.sources[0].supports": "40% vol. ประเทศเนเธอร์แลนด์ และภาพ packshot",
+   "b.vox.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.vox.label_glossary[1].term": "ดีกรี 40% vol.",
+   "b.vox.label_glossary[2].term": "กรอง: กรองละเอียด",
+   "b.vox.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.deep-eddy.sources[0].supports": "ภาพ packshot และข้อมูลสินค้า Deep Eddy Straight Vodka",
+   "b.deep-eddy.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.deep-eddy.label_glossary[1].term": "กลั่นสิบครั้ง (distilled 10 times)",
+   "b.deep-eddy.label_glossary[2].term": "กรอง: กรองหลายขั้น",
+   "b.deep-eddy.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.western-son.sources[0].supports": "ภาพ packshot และข้อมูลสินค้า Western Son Vodka",
+   "b.western-son.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.western-son.label_glossary[2].term": "กรอง: กรองหลายขั้น",
+   "b.western-son.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.rain-organics.sources[0].supports": "ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง gluten free non-GMO",
+   "b.rain-organics.sources[1].supports": "ภาพ packshot Rain Vodka Organic",
+   "b.rain-organics.label_glossary[0].term": "วอดก้า (vodka)",
+   "b.rain-organics.label_glossary[2].term": "กรอง: กรองหลายขั้น",
+   "b.rain-organics.images.note": "ตรวจด้วยตาแล้ว: ขวดเดี่ยว ฉลากหันเข้า กล่องไม่ติดกรอบ",
+   "b.vox.guest_script.thai": "ว็อกซ์ครับ 40% จากเนเธอร์แลนด์ ข้าวสาลี กลิ่นสะอาด ปลายแห้ง เหมาะมาร์ตินี่ครับ",
+   "b.deep-eddy.guest_script.thai": "ดีพ เอ็ดดี้ครับ 40% ข้าวโพด กลั่นสิบครั้ง กลิ่นสะอาด หวานอ่อน เนื้อเนียนครับ",
+   "b.western-son.guest_script.thai": "เวสเทิร์น ซันครับ 40% ข้าวโพดเท็กซัส กลั่นสิบครั้ง หวานอ่อน เนียนครับ",
+   "b.rain-organics.guest_script.thai": "เรน ออร์แกนิกครับ 40% ข้าวโพดออร์แกนิก กลั่นเจ็ดครั้ง ไม่มีกลูเตน หวานอ่อน เนียนครับ"
   }
  }
 }
