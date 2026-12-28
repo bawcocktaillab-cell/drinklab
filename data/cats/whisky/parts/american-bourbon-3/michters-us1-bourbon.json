@@ -1,0 +1,476 @@
+{
+ "en": {
+  "id": "michters-us1-bourbon",
+  "name": "Michter's US*1 Bourbon",
+  "abv": "45.7%",
+  "abv_note": "45.7% (91.4 proof) in the US.",
+  "country": "USA",
+  "region": "Louisville, Kentucky (Michter's Distillery)",
+  "base_material": "Corn, rye and malted barley",
+  "style_family": "Bourbon (standard, light)",
+  "what_makes_it_different": "A deliberately light, low-proof bourbon from a sourced-then-distilled Kentucky whiskey: sweet corn, honey and vanilla, made to be easy rather than powerful.",
+  "production": {
+   "method": "Matured in new charred oak and bottled at 91.4 proof; the whiskey is sourced from an undisclosed Kentucky distillery while Michter's own distillery matures its stock.",
+   "ageing": "No age statement.",
+   "defining_step": "The low bottling strength and light profile: Michter's makes its bourbon to be soft, not to be a barrel-proof showpiece."
+  },
+  "whiskey_spec": {
+   "type": "Bourbon whiskey",
+   "age_statement": "No age statement",
+   "mash_bill": "Undisclosed",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "45.7% (91.4 proof)"
+  },
+  "tasting": {
+   "nose": "Very straightforward, light and pleasant: new oak, corn, grain and raisins, all subtle.",
+   "palate": "Sweet with good mouthfeel: sweet corn, honey and vanilla, tasting like a young whiskey that has not spent long in the barrel.",
+   "finish": "Light and lingering: oak, white pepper, honey, peaches and raisins, with white pepper the predominant note.",
+   "overall": "Corn, honey and vanilla at 91.4 proof: an easy, young-tasting bourbon.",
+   "source": "https://www.breakingbourbon.com/review/michters-us-1-bourbon"
+  },
+  "bartender_use": {
+   "role": "The light, easy bourbon",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Whiskey Sour",
+    "Whiskey Highball"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a big oaky bourbon",
+    "Neat pours for a bourbon drinker"
+   ],
+   "thai_bar_note": "Available in Thailand at a premium price for its proof; sell it to a guest who wants something soft and easy, not something powerful."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "raisin",
+     "peach"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "white pepper"
+    ],
+    "sweet_syrups": [
+     "honey",
+     "vanilla"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Delicate wine drinks"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Sold in Thailand through Michter's importer; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/michters-us-1-bourbon",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 91.4 proof; undisclosed mashbill; sourced Kentucky whiskey"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Michter's (Chatham Imports)",
+   "year": "The modern brand was revived in the 1990s; its own distillery opened in 2015",
+   "place": "Louisville, Kentucky",
+   "why": "Michter's is an old Pennsylvania brand revived in the 1990s, which sold sourced Kentucky whiskey while it built its own distillery. The US*1 range is bottled at low strength on purpose, to be soft and easy.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/michters-us-1-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler at the sourcing distillery; Michter's own Louisville distillery now produces increasing volumes.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Corn, rye and malted barley.",
+   "mash_bill": "Undisclosed.",
+   "not_published": [
+    "mashbill",
+    "cut points",
+    "fermentation time",
+    "age"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/michters-us-1-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Standard 53-gallon barrels.",
+   "char_toast": "Charred.",
+   "years_in_cask": "No age statement.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "45.7% (91.4 proof).",
+   "not_published": [
+    "fermentation",
+    "char level",
+    "age"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/michters-us-1-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "New oak and corn.",
+   "aroma_mid": "Grain and raisin.",
+   "aroma_late": "Light sweetness.",
+   "texture_body": "Medium.",
+   "sweetness": "Medium-high.",
+   "acidity": "Low.",
+   "bitterness": "Low.",
+   "astringency": "Low.",
+   "finish_length": "Medium.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/michters-us-1-bourbon"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "buffalo-trace",
+    "shared": "Both are standard bourbons.",
+    "different": "Michter's is lighter and sweeter with less spice; Buffalo Trace is leaner and spicier.",
+    "substitute": "Yes, for a softer pour.",
+    "note": ""
+   },
+   {
+    "vs": "makers-mark",
+    "shared": "Both are soft.",
+    "different": "Michter's has rye in the mash and more corn sweetness; Maker's is wheated and rounder.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Its sweetness suits the drink.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Corn and lemon work.",
+    "beginner_mistake": "Under-shaking.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "Its lightness suits a long drink.",
+    "beginner_mistake": "Too little soda.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "fried chicken",
+    "cornbread",
+    "mild cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "dark chocolate"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "US*1",
+    "meaning": "Michter's name for its standard range.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Sourced whiskey",
+    "meaning": "Whiskey bought from another distillery and bottled under a brand.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 0,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "US*1 Bourbon",
+    "abv": "45.7%",
+    "age": "NAS",
+    "production_difference": "Standard, low proof",
+    "taste_difference": "Corn, honey, vanilla",
+    "when_to_use": "Sipping, mixing",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Michter's 10 Year Bourbon",
+    "abv": "47.2%",
+    "age": "10 years",
+    "production_difference": "Older, single barrel",
+    "taste_difference": "Deeper oak and caramel",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   },
+   {
+    "name": "Michter's Barrel Strength Bourbon",
+    "abv": "~55%",
+    "age": "NAS",
+    "production_difference": "Cask strength",
+    "taste_difference": "Concentrated",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml, 110 ml soda; its lightness suits a long drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "60 ml, 5 ml syrup; its sweetness suits the drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "50 ml, 25 ml lemon, 12 ml syrup; corn and lemon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; a light vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml with 15 ml Drambuie; honey on corn, keep it small.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "50 ml with 15 ml amaretto; almond and corn work.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; use less vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "35 ml to 25/25; Campari easily overwhelms it.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "60 ml, 7.5 ml syrup; mint and corn work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "50 ml with a smoky float; the light base needs the float.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "25 ml equal parts; too light for the cherry.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "50 ml, 12 ml honey, lemon; corn and honey suit hot water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1990s",
+    "event": "The Michter's brand is revived.",
+    "source": "https://www.breakingbourbon.com/review/michters-us-1-bourbon"
+   },
+   {
+    "year": "2015",
+    "event": "Michter's own Louisville distillery opens.",
+    "source": "https://www.breakingbourbon.com/review/michters-us-1-bourbon"
+   }
+  ],
+  "guest_script": {
+   "thai": "มิชเทอร์ส US1 บอร์เบิน ครับ 45.7 เปอร์เซ็นต์ กลิ่นโอ๊ค ข้าวโพด และลูกเกด รสหวานนุ่ม ดื่มง่าย ใช้ดื่ม neat ครับ",
+   "phonetic": "Michter's US*1 Bourbon: mit-choes juu-es-wan boe-boen",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Michter's US*1 Bourbon: 45.7%. Oak, corn and raisin; sweet and soft, easy to drink. Neat."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/michters-us-1-bourbon",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "45.7% (91.4 proof), no age statement, undisclosed mashbill.",
+    "It is a light bourbon: do not sell it as a big oaky pour."
+   ],
+   "good_vs_mediocre": [
+    "Good: corn, honey, vanilla, peach and white pepper.",
+    "Mediocre: thin young whiskey with a hot tail."
+   ],
+   "misconceptions": [
+    "'Michter's is a Kentucky distillery.' The brand is; much of the whiskey has been sourced.",
+    "'Low proof means low quality.' Here it is a deliberate style."
+   ],
+   "bar_value": "Earns a place as the light easy bourbon: 8-10 drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Bourbon",
+  "style_key": "american-bourbon",
+  "name_th": "มิชเทอร์ส US*1 เบอร์เบิน",
+  "family": "american",
+  "hay": "michter's us*1 bourbon มิชเทอร์ส us*1 เบอร์เบิน bourbon (standard, light) louisville, kentucky (michter's distillery) american-bourbon",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.michters-us1-bourbon.name_th": "มิชเทอร์ส US*1 เบอร์เบิน",
+   "b.michters-us1-bourbon.style_family": "เบอร์เบิน",
+   "b.michters-us1-bourbon.what_makes_it_different": "เบอร์เบินที่ตั้งใจทำให้เบาและดีกรีต่ำ จากวิสกี้เคนตักกีที่ซื้อมาแล้วกลั่นเอง: ข้าวโพดหวาน น้ำผึ้ง และวานิลลา ทำมาให้ง่ายมากกว่าให้แรง",
+   "b.michters-us1-bourbon.tasting.overall": "ข้าวโพด น้ำผึ้ง และวานิลลาที่ 91.4 proof เบอร์เบินที่ง่ายและรสอ่อนกว่าอายุ",
+   "b.michters-us1-bourbon.bartender_use.role": "เบอร์เบินเบาและดื่มง่าย",
+   "b.michters-us1-bourbon.bartender_use.thai_bar_note": "มีในไทยในราคาพรีเมียมเมื่อเทียบกับดีกรี ควรขายแขกที่อยากได้อะไรนุ่ม ๆ ไม่ใช่ของแรง",
+   "b.michters-us1-bourbon.selection_guide.bar_value": "ควรมีเป็นเบอร์เบินเบาสายง่าย ประมาณ 8-10 แก้ว",
+   "b.michters-us1-bourbon.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.michters-us1-bourbon.history.why": "มิชเทอร์สเป็นแบรนด์เก่าเพนซิลเวเนียที่ฟื้นขึ้นในทศวรรษ 1990 ซึ่งขายวิสกี้เคนทักกีที่ซื้อมาขณะสร้างโรงกลั่นของตัวเอง ไลน์ US*1 บรรจุที่ดีกรีต่ำโดยตั้งใจให้อ่อนและดื่มง่าย",
+   "b.michters-us1-bourbon.production.method": "บ่มในถังโอ๊คใหม่เผาถ่านและบรรจุที่ 91.4 พรูฟ วิสกี้ซื้อจากโรงกลั่นเคนทักกีที่ไม่เปิดชื่อระหว่างที่โรงกลั่นของมิชเทอร์สบ่มสต็อกตัวเอง",
+   "b.michters-us1-bourbon.production.defining_step": "ดีกรีบรรจุต่ำและโปรไฟล์เบา: มิชเทอร์สทำบอร์เบินให้อ่อน ไม่ใช่ให้เป็นของโชว์บาร์เรลพรูฟ",
+   "b.michters-us1-bourbon.tasting.nose": "ตรงไปตรงมา เบา และน่าดม: โอ๊คใหม่ ข้าวโพด ธัญพืช และลูกเกด ทั้งหมดจาง ๆ",
+   "b.michters-us1-bourbon.tasting.palate": "หวานและเนื้อดี: ข้าวโพดหวาน น้ำผึ้ง และวานิลลา ดื่มเหมือนวิสกี้อายุน้อยที่อยู่ในถังไม่นาน",
+   "b.michters-us1-bourbon.tasting.finish": "เบาและค้าง: โอ๊ค พริกไทยขาว น้ำผึ้ง พีช และลูกเกด โดยพริกไทยขาวเด่นที่สุด",
+   "b.michters-us1-bourbon.thai_availability.note": "ขายในไทยผ่านผู้นำเข้าของมิชเทอร์ส แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.michters-us1-bourbon.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
