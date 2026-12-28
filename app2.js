@@ -524,6 +524,7 @@ async function ensureGinBrand(id) {
   mergeTH(j.th);
   GIN.loaded[slug] = true;
   try { mergeTH(await ensureJSON('data/th/gin-' + slug + '.json')); } catch (e) { }
+  thRedraw();
   return GIN.full[id] || idx.brands.find(b => b.id === id);
 }
 function ginCard(b) {
@@ -707,6 +708,7 @@ async function ensureCatBrand(slug, id) {
     try { mergeTH(await ensureJSON('data/th/' + slug + '-' + chunk + '.json')); } catch (e) { }
     try { mergeTH(await ensureJSON('data/th/' + slug + '-' + chunk + '-th.json')); } catch (e) { }
     try { mergeTH(await ensureJSON('data/th/' + slug + '-' + chunk + '-ov.json')); } catch (e) { }
+    thRedraw();
   } catch (e) { }
   return CATS.full[slug + '/' + id] || base;
 }
@@ -716,6 +718,17 @@ function catName(b) {
   const en = b.name_en || b.name || b.id;
   const th = b.name_th || S.th.fields['b.' + b.id + '.name_th'] || '';
   return { en: en, th: th, show: isTH() ? (th || en) : en, sub: isTH() ? (th ? en : '') : '' };
+}
+/* Thai overlay files arrive after the first paint on a cold load, so a brand view can
+   render its notes in English while the Thai is already in memory. Redraw once when a
+   Thai overlay lands. render() bumps ROUTE_TOKEN, so the stale first pass is discarded. */
+let TH_REDRAW_BUSY = false;
+function thRedraw() {
+  if (typeof isTH !== 'function' || !isTH() || TH_REDRAW_BUSY) return;
+  TH_REDRAW_BUSY = true;
+  setTimeout(async () => {
+    try { await render(); } catch (e) { } finally { TH_REDRAW_BUSY = false; }
+  }, 0);
 }
 function catCard(b, slug) {
   const n = catName(b);
