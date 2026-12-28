@@ -1,0 +1,516 @@
+{
+ "en": {
+  "id": "mars-komagatake",
+  "name": "Mars Komagatake Single Malt",
+  "abv": "50%",
+  "abv_note": "50% ABV (2024 Edition).",
+  "country": "Japan",
+  "region": "Miyata, Nagano Prefecture (Central Alps)",
+  "base_material": "Malted barley",
+  "style_family": "Japanese single malt whisky",
+  "what_makes_it_different": "The high-altitude distillery: Mars Shinshu, at 798 metres in the Central Alps, built in 1985, mothballed in 1992, restarted in 2011 and renamed Mars Komagatake in 2024. A vatting of bourbon, sherry and wine casks, and one of the few Japanese single malts that is genuinely its own whisky.",
+  "production": {
+   "method": "Single malt from Mars Komagatake, vatted from bourbon barrels with sherry and wine casks; the 2024 Edition is bottled at 50%.",
+   "ageing": "No age statement; the components are estimated at around 3-5 years.",
+   "defining_step": "Altitude and small scale: a cold, high site and a tiny production of about 700 litres a day give a fresh, cereal-led spirit that the wine and sherry casks then dress."
+  },
+  "whiskey_spec": {
+   "type": "Japanese single malt whisky",
+   "age_statement": "No age statement",
+   "mash_bill": "100% malted barley",
+   "new_charred_oak": "No; bourbon barrels, sherry and wine casks",
+   "filtration": "Not stated",
+   "colouring": "Plain caramel permitted under the 2021 standard",
+   "bottling_strength": "50%"
+  },
+  "tasting": {
+   "nose": "Apple tea, green apple, vanilla and honey.",
+   "palate": "Ripe persimmon, sour fruit and moist baked goods.",
+   "finish": "Aromatic, savoury sweetness with a fresh, crisp aftertaste.",
+   "overall": "Fresh and cereal-led with a wine-cask softness: not a Suntory or Nikka lookalike, and better for it.",
+   "source": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+  },
+  "bartender_use": {
+   "role": "The small-distillery Japanese malt: the bottle for a guest who has had Yamazaki and wants something they have not tried.",
+   "classic_drinks": [
+    "Whiskey Highball",
+    "Old Fashioned",
+    "Whiskey Sour"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a big sherried whisky",
+    "Dessert serves"
+   ],
+   "thai_bar_note": "A by-the-glass curiosity in Thailand: 50%, fresh and appley, and a good story about a distillery that closed and came back."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "apple",
+     "persimmon"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "vanilla"
+    ],
+    "sweet_syrups": [
+     "honey"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [],
+    "mixers": [
+     "soda"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "pear",
+     "lemon"
+    ],
+    "botanicals_herbs": [
+     "shiso"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Heavy cream",
+    "Very spicy food"
+   ],
+   "note": "Tasting comes from a named specialist review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/",
+    "publisher": "Japanese Whisky Dictionary (Ryūhei Ōishi)",
+    "supports": "Tasting notes, 50% ABV, cask types, 1985 distillery, 1992 halt, 2011 restart, 2024 renaming, production capacity, Hombo Shuzo history"
+   },
+   {
+    "url": "https://www.jslma.jp/en/",
+    "publisher": "Japan Spirits & Liqueurs Makers Association",
+    "supports": "The 2021 labelling standard"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Hombo Shuzo, a Kagoshima shochu house that took a whisky licence in 1949",
+   "year": "1985 (distillery); 1992 halt; 2011 restart; 2024 renamed Mars Komagatake",
+   "place": "Miyata village, Nagano Prefecture, at 798 metres",
+   "why": "Hombo Shuzo wanted a cold, clear, humid site for whisky and found it at the foot of Mount Komagatake; the distillery was silent for 19 years before Japanese whisky's revival brought it back.",
+   "sources": [
+    "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/",
+    "https://www.jslma.jp/en/"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "One pot still for first distillation and one for second (relocated equipment); 1.1 tonnes of malt a day",
+   "distillations": "Double distilled",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted barley.",
+   "mash_bill": "100% malted barley",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "yeast"
+   ],
+   "sources": [
+    "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Stainless steel and Douglas fir washbacks (from the distillery's equipment list); times not published.",
+   "yeast": "Not published.",
+   "cask_wood": "Bourbon barrels, sherry casks, wine casks",
+   "cask_size": "Not published.",
+   "char_toast": "Not published.",
+   "years_in_cask": "No age statement; estimated 3-5 years",
+   "finishing_casks": "Wine casks as a component",
+   "chill_filtration": "Not stated",
+   "bottling_strength": "50%",
+   "not_published": [
+    "fermentation time",
+    "yeast",
+    "cask sizes",
+    "component ages"
+   ],
+   "sources": [
+    "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Apple tea and green apple",
+   "aroma_mid": "Vanilla and honey",
+   "aroma_late": "Baked goods and persimmon",
+   "texture_body": "Light to medium",
+   "sweetness": "Medium",
+   "acidity": "Medium",
+   "bitterness": "Low",
+   "astringency": "Low",
+   "finish_length": "Medium",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "hakushu-distillers-reserve",
+    "shared": "Both are light, green Japanese single malts.",
+    "different": "Komagatake is younger, more cereal-led and fruitier; Hakushu has more smoke and more citrus.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "miyagikyo-single-malt",
+    "shared": "Both are light Japanese single malts.",
+    "different": "Miyagikyo is softer and more savoury; Komagatake is fresher and more appley, with wine-cask sweetness.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "ichiros-malt",
+    "shared": "Both are small Japanese distilleries.",
+    "different": "Ichiro's is heavier and often cask strength; Komagatake is fresh and 50%.",
+    "substitute": "No.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The standard Japanese serve, and the one the whisky was built for.",
+    "beginner_mistake": "Warm soda and wet ice, which flatten the carbonation.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 4 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the fruit and the mizunara spice with nothing else in the way.",
+    "beginner_mistake": "Too much syrup; these whiskies are sweeter than Scotch at the same age.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Japanese fruit character suits lemon better than most whisky does.",
+    "beginner_mistake": "Shaking without ice after the dry shake, so the drink never chills.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "grilled fish",
+    "chicken",
+    "apple desserts",
+    "mild cheese"
+   ],
+   "avoid": [
+    "red meat",
+    "very spicy food"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Single malt",
+    "meaning": "100% malted barley from one distillery.",
+    "source": "https://www.jslma.jp/en/"
+   },
+   {
+    "term": "Vintage edition",
+    "meaning": "A yearly vatting named for the year of bottling, not an age statement.",
+    "source": "https://www.jslma.jp/en/"
+   },
+   {
+    "term": "2021 labelling standard",
+    "meaning": "The industry rule that Japanese whisky must be made and matured in Japan.",
+    "source": "https://www.jslma.jp/en/"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 2,
+   "fruity": 3,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Mars Komagatake Single Malt 2024 Edition",
+    "abv": "50%",
+    "age": "No age statement",
+    "production_difference": "Bourbon, sherry and wine casks",
+    "taste_difference": "The note above",
+    "when_to_use": "Neat, highball",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Mars Komagatake Single Malt 2023 Edition",
+    "abv": "50%",
+    "age": "No age statement",
+    "production_difference": "Bourbon, sherry and port casks",
+    "taste_difference": "Slightly different cask mix; not published in detail",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Mars Iwai Tradition",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "Blended whisky from the same company",
+    "taste_difference": "Peated and honeyed, softer",
+    "when_to_use": "Highball, neat",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda over clear ice; the fresh apple still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 4 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "4 ml syrup; keep the sugar low so the fresh apple shows through.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup; the fresh apple needs less sugar than a bourbon sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the fresh apple can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the fresh apple needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "40 ml whisky, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml whisky to 25 ml Campari and 25 ml vermouth; the fresh apple holds up to the Campari at this ratio.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more and the fresh apple becomes a background note.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the fresh apple and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup and plenty of crushed ice; the fresh apple gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml peated whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "the float has to be a genuinely peated whisky, and Hakushu or a peated Islay is the choice; without it the drink is a honey sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "Equal parts, but a lighter, fruit-led whisky keeps it from turning syrupy.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 10 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "10 ml honey; less honey than a bourbon toddy, because the fresh apple is sweet enough.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1949",
+    "event": "Hombo Shuzo obtains a whisky production licence.",
+    "source": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   },
+   {
+    "year": "1985",
+    "event": "Mars Shinshu distillery is built at 798 m at the foot of Mount Komagatake.",
+    "source": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   },
+   {
+    "year": "1992",
+    "event": "Distillation stops as Japanese whisky demand collapses.",
+    "source": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   },
+   {
+    "year": "2011",
+    "event": "Distillation restarts.",
+    "source": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   },
+   {
+    "year": "2024",
+    "event": "The distillery is renamed Mars Komagatake and the 2024 Edition is released.",
+    "source": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/"
+   }
+  ],
+  "guest_script": {
+   "thai": "มาร์ส โคมางาตาเกะ ครับ 50 ดีกรี กลิ่นแอปเปิ้ลและวานิลลา รสสดชื่น มีผลไม้สุก เหมาะดื่ม neat หรือไฮบอลล์ครับ",
+   "phonetic": "Komagatake (ko-ma-ga-TA-ke)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Mars Komagatake: 50%, apple and vanilla, fresh with ripe fruit. Neat or in a highball."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://en.jpwhisky.net/komagatake-2024-edition-2-45910/",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "The year on the label is the bottling edition, not an age.",
+    "50%: stronger than the big-house entry malts.",
+    "Single malt from one distillery, unlike the company's Iwai blends."
+   ],
+   "good_vs_mediocre": [
+    "Good: fresh apple and cereal with a savoury, crisp finish.",
+    "Mediocre: young spirit with wine-cask sweetness over the top."
+   ],
+   "misconceptions": [
+    "'Mars is a confectionery company.' Hombo Shuzo is a shochu house.",
+    "'Shinshu and Komagatake are different distilleries.' It is the same site, renamed in 2024."
+   ],
+   "bar_value": "Earns a place as the small-distillery Japanese: 6-8 pours a bottle, and a talking point."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "japanese_group": "Japanese single malt",
+  "style_key": "japanese-japanese-single-malt",
+  "name_th": "มาร์ส โคมากาตาเกะ ซิงเกิลมอลต์",
+  "family": "japanese",
+  "hay": "mars komagatake single malt มาร์ส โคมากาตาเกะ ซิงเกิลมอลต์ japanese single malt whisky miyata, nagano prefecture (central alps) japanese-japanese-single-malt",
+  "japan_compliance": {
+   "status": "compliant",
+   "label_th": "ผ่านมาตรฐาน 2021",
+   "label_en": "2021 standard met",
+   "note_en": "The high-altitude distillery: Mars Shinshu, at 798 metres in the Central Alps, built in 1985, mothballed in 1992, restarted in 2011 and renamed Mars Komagatake in 2024. A vatting of bourbon, sherry and wine casks, and one of the few Japanese single malts that is genuinely its own whisky.",
+   "note_th": "โรงกลั่นบนที่สูง: มาร์ส ชินชู ที่ความสูง 798 เมตรในเทือกเขากลาง สร้างปี 1985 ปิดปี 1992 กลับมาเปิดปี 2011 และเปลี่ยนชื่อเป็นมาร์ส โคมากาตาเกะ ปี 2024 เป็นvattingถัง bourbon เชอร์รี และไวน์ และเป็นซิงเกิลมอลต์ญี่ปุ่นไม่กี่ขวดที่เป็นวิสกี้ของตัวเองจริง"
+  },
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.mars-komagatake.name_th": "มาร์ส โคมากาตาเกะ ซิงเกิลมอลต์",
+   "b.mars-komagatake.style_family": "ซิงเกิลมอลต์ญี่ปุ่น",
+   "b.mars-komagatake.what_makes_it_different": "โรงกลั่นบนที่สูง: มาร์ส ชินชู ที่ความสูง 798 เมตรในเทือกเขากลาง สร้างปี 1985 ปิดปี 1992 กลับมาเปิดปี 2011 และเปลี่ยนชื่อเป็นมาร์ส โคมากาตาเกะ ปี 2024 เป็นvattingถัง bourbon เชอร์รี และไวน์ และเป็นซิงเกิลมอลต์ญี่ปุ่นไม่กี่ขวดที่เป็นวิสกี้ของตัวเองจริง",
+   "b.mars-komagatake.tasting.overall": "สดและนำด้วยธัญพืชพร้อมความนุ่มจากถังไวน์ ไม่ใช่ของเลียนแบบซันโทรีหรือนิกกะ และดีกว่าที่เป็นเพราะเหตุนั้น",
+   "b.mars-komagatake.bartender_use.role": "มอลต์ญี่ปุ่นจากโรงกลั่นเล็ก สำหรับแขกที่เคยดื่มยามาซากิแล้วและอยากลองอะไรใหม่",
+   "b.mars-komagatake.bartender_use.thai_bar_note": "เป็นของหายากแบบรินเป็นแก้วในไทย 50% สดและแอปเปิ้ล พร้อมเรื่องโรงกลั่นที่ปิดแล้วกลับมา",
+   "b.mars-komagatake.selection_guide.bar_value": "ควรมีเป็นขวดโรงกลั่นเล็ก ประมาณ 6-8 แก้ว และเป็นเรื่องที่คุยได้",
+   "b.mars-komagatake.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.mars-komagatake.history.why": "ฮอมโบะ ชูโซอยากได้ทำเลที่หนาว ใส และชื้นสำหรับวิสกี้ และเจอที่เชิงเขาคอมางาตาเกะ โรงกลั่นเงียบไป 19 ปีก่อนการฟื้นของวิสกี้ญี่ปุ่นจะพากลับมา",
+   "b.mars-komagatake.production.method": "ซิงเกิลมอลต์จากมาร์ส โคมางาตาเกะ ผสมจากถังเบอร์เบินกับถังเชอร์รีและถังไวน์ ฉบับปี 2024 บรรจุที่ 50%",
+   "b.mars-komagatake.production.defining_step": "ความสูงและขนาดเล็ก: ทำเลสูงหนาวกับการผลิตวันละราว 700 ลิตรให้สปิริตสดที่นำด้วยธัญพืช ซึ่งถังไวน์และเชอร์รีแต่งทับ",
+   "b.mars-komagatake.tasting.nose": "ชาแอปเปิล แอปเปิลเขียว วานิลลา และน้ำผึ้ง",
+   "b.mars-komagatake.tasting.palate": "ลูกพลับสุก ผลไม้เปรี้ยว และขนมอบชื้น",
+   "b.mars-komagatake.tasting.finish": "หวานหอมแบบคาว ๆ กับรสสดกรอบค้าง",
+   "b.mars-komagatake.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.mars-komagatake.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
