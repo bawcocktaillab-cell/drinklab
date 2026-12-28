@@ -1,0 +1,103 @@
+{
+ "en": {
+  "id": "glenlivet-18",
+  "name": "The Glenlivet 18 Year Old",
+  "abv": "43%",
+  "country": "Scotland",
+  "region": "Speyside",
+  "style_family": "Speyside single malt (aged)",
+  "style_key": "scotch-speyside",
+  "family": "scotch",
+  "what_makes_it_different": "Matured in a mix of first- and second-fill American oak and sherry casks for 18 years at 43%: fuller and more honeyed than the 12, with a nutty sherry edge.",
+  "production": {
+   "method": "Single malt, American oak and sherry casks",
+   "ageing": "18 years",
+   "defining_step": "First and second fill casks, bottled at 43%"
+  },
+  "tasting": {
+   "nose": "Honey, orange, dried apricot and a nutty sherry note",
+   "palate": "Round honey, sherry fruit, almond and spice",
+   "finish": "Long and gently spicy",
+   "overall": "Fuller and nuttier than the 12: a well-mannered aged Speyside"
+  },
+  "history": "The Glenlivet has sold an 18-year-old since the 1990s; it sits above the 15 and the Founder's Reserve in the range.",
+  "bartender_use": {
+   "role": "The aged Glenlivet",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Neat or with a drop of water.",
+   "thai_bar_note": "About 4,900-5,500 baht on Thai shelves; a recognised name for a table that wants a single malt."
+  },
+  "thai_availability": {
+   "note": "drinksthailand about 4,900 baht, valhalla 5,500 baht."
+  },
+  "guest_script": {
+   "thai": "เกลนลิเวต 18 ปี ครับ 43% น้ำผึ้ง ส้ม แอปริคอทแห้ง และเชอร์รีถั่ว ๆ เข้มกว่ารุ่น 12 ครับ",
+   "phonetic": "Glenlivet 18: glen-li-vet sip-paet",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "The Glenlivet 18: 43%, honey, orange, dried apricot and nutty sherry, deeper than the 12."
+  },
+  "selection_guide": {
+   "bar_value": "One aged Speyside, 4 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 2,
+   "earthy": 0,
+   "alcohol_heat": 2
+  },
+  "sources": [
+   {
+    "url": "https://www.theglenlivet.com/",
+    "publisher": "The Glenlivet",
+    "supports": "18 years, 43%"
+   },
+   {
+    "url": "https://drinksthailand.com/",
+    "publisher": "Drinks Thailand",
+    "supports": "Thai listing 4,900 baht"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "glenlivet 18 single malt 43% เกลนลิเวต",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.glenlivet-18.name_th": "เดอะ เกลนลิเวต 18 ปี",
+   "b.glenlivet-18.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์ (บ่มนาน)",
+   "b.glenlivet-18.what_makes_it_different": "บ่มในถังอเมริกันโอ๊กมือหนึ่งและมือสองผสมถังเชอร์รี 18 ปี ที่ 43% เต็มและน้ำผึ้งกว่ารุ่น 12 และมีเชอร์รีถั่ว ๆ",
+   "b.glenlivet-18.tasting.nose": "น้ำผึ้ง ส้ม แอปริคอทแห้ง และเชอร์รีกลิ่นถั่ว",
+   "b.glenlivet-18.tasting.palate": "น้ำผึ้งกลม ผลไม้เชอร์รี อัลมอนด์ และเครื่องเทศ",
+   "b.glenlivet-18.tasting.finish": "ยาวและเผ็ดอ่อน ๆ",
+   "b.glenlivet-18.tasting.overall": "เต็มและถั่ว ๆ กว่ารุ่น 12 เป็นสเปย์ไซด์บ่มนานที่เรียบร้อย",
+   "b.glenlivet-18.bartender_use.role": "เกลนลิเวตบ่มนาน",
+   "b.glenlivet-18.bartender_use.thai_bar_note": "ราว 4,900-5,500 บาทบนชั้นไทย เป็นชื่อที่โต๊ะที่อยากได้ซิงเกิลมอลต์รู้จัก",
+   "b.glenlivet-18.thai_availability.note": "drinksthailand ประมาณ 4,900 บาท valhalla 5,500 บาท",
+   "b.glenlivet-18.selection_guide.bar_value": "สเปย์ไซด์บ่มนานหนึ่งขวด 4 แก้ว",
+   "b.glenlivet-18.production.method": "ซิงเกิลมอลต์ในถังโอ๊คที่หมักโอโลโรโซเชอร์รีเท่านั้น",
+   "b.glenlivet-18.production.defining_step": "บ่มเชอร์รีเต็มช่วง ไม่มีถังเบอร์เบิน",
+   "b.glenlivet-18.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.glenlivet-18.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
