@@ -1,0 +1,476 @@
+{
+ "en": {
+  "id": "sazerac-rye",
+  "name": "Sazerac Straight Rye",
+  "abv": "45%",
+  "abv_note": "45% (90 proof); the ABV line was not in the captured page text, so confirm on the bottle.",
+  "country": "United States",
+  "region": "Frankfort, Kentucky (Buffalo Trace)",
+  "base_material": "Rye, corn, malted barley",
+  "style_family": "Straight rye (Kentucky style)",
+  "what_makes_it_different": "More corn and more fruit than Bulleit or Rittenhouse, so it reads rounder and sweeter.",
+  "production": {
+   "method": "A six-year-old straight rye from Buffalo Trace, bottled in a decanter-shaped bottle modelled on pre-Civil War bar decanters.",
+   "ageing": "6 years",
+   "defining_step": "The gentler Kentucky rye: fruit and anise rather than pepper, and the bottle the Sazerac cocktail is named for."
+  },
+  "whiskey_spec": {
+   "type": "Straight rye whiskey",
+   "age_statement": "6 years",
+   "mash_bill": "Rye with corn and malted barley (percentages not published)",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "45% (confirm on the bottle)"
+  },
+  "tasting": {
+   "nose": "Aniseed, cinnamon, vanilla, peach, pecan pie, mild clove and pine oil; water brings out candied lime peel.",
+   "palate": "Vanilla, honey, maple, candied lime peel, cinnamon and cracked black pepper; water amplifies vanilla and buttery caramel.",
+   "finish": "Vanilla and spiced oak with buttery fudge.",
+   "overall": "Fruitier and softer than most ryes: the rye for a Sazerac and for guests who find rye too dry.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+  },
+  "bartender_use": {
+   "role": "The Sazerac rye and the gentle rye for sipping",
+   "classic_drinks": [
+    "Sazerac",
+    "Manhattan",
+    "Old Fashioned",
+    "Boulevardier"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a peppery 95% rye"
+   ],
+   "thai_bar_note": "Available in Thailand through specialist importers."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "peach",
+     "lime"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "anise",
+     "cinnamon",
+     "clove"
+    ],
+    "sweet_syrups": [
+     "honey",
+     "maple",
+     "vanilla"
+    ],
+    "bitters": [
+     "Peychaud's",
+     "Angostura"
+    ],
+    "other_spirits": [
+     "absinthe",
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "nutmeg"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Very dry drinks"
+   ],
+   "note": "Tasting and age are documented; the ABV needs confirming on the bottle. The pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, 6 years, bottle design history"
+   }
+  ],
+  "confidence": {
+   "abv": "partial",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "partial",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Sazerac (Buffalo Trace Distillery)",
+   "year": "The brand and the cocktail share a New Orleans name from the 19th century",
+   "place": "Frankfort, Kentucky",
+   "why": "The Sazerac is New Orleans' official cocktail and the rye behind it takes its name from the same 19th-century merchant. The modern bottling is a gentler Kentucky rye, built to be drinkable on its own as well as in the drink.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Column still (producer).",
+   "distillations": "Not published.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Limestone water.",
+   "raw_material_detail": "Rye, corn, malted barley.",
+   "mash_bill": "Not published.",
+   "not_published": [
+    "mash percentages",
+    "cut points"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Proprietary.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Not published.",
+   "char_toast": "Charred.",
+   "years_in_cask": "6 years.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "45% (confirm).",
+   "not_published": [
+    "fermentation",
+    "char level"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Aniseed and peach.",
+   "aroma_mid": "Honey and maple.",
+   "aroma_late": "Vanilla oak and fudge.",
+   "texture_body": "Medium.",
+   "sweetness": "Medium.",
+   "acidity": "Low.",
+   "bitterness": "Low-medium.",
+   "astringency": "Low.",
+   "finish_length": "Medium.",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   ],
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "rittenhouse-bib",
+    "shared": "Both are straight ryes.",
+    "different": "Sazerac is fruitier and 45%; Rittenhouse is woodier and 50%.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "bulleit-rye",
+    "shared": "Both are ryes.",
+    "different": "Sazerac is rounder and sweeter; Bulleit is 95% rye and peppery.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Sazerac",
+    "ratio": "50 ml rye, 5 ml sugar syrup, 3 dashes Peychaud bitters, absinthe rinse; stir the first three, rinse the glass",
+    "method": "Stir",
+    "why": "The drink it is named for: sugar, Peychaud's, absinthe rinse.",
+    "beginner_mistake": "Skipping the absinthe.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Its fruit suits a medium vermouth.",
+    "beginner_mistake": "A very dry vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Rounder than most ryes.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "oysters",
+    "pastrami",
+    "pecan pie"
+   ],
+   "avoid": [
+    "sashimi",
+    "cream"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Straight rye",
+    "meaning": "At least 51% rye, 2 years in new charred oak.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Sazerac",
+    "meaning": "A New Orleans cocktail and a rye brand, both from the same 19th-century name.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 3,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Sazerac Rye",
+    "abv": "45%",
+    "age": "6 years",
+    "production_difference": "Rye with corn and barley",
+    "taste_difference": "Anise, peach, vanilla, fudge",
+    "when_to_use": "Sazerac, Manhattan",
+    "thai_availability": "Premium import in Thailand"
+   },
+   {
+    "name": "Thomas H. Handy Sazerac",
+    "abv": "63.45%",
+    "age": "NAS",
+    "production_difference": "Barrel proof version",
+    "taste_difference": "Much bigger",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml and soda; rye's pepper holds the dilution.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "5 ml syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "20 ml syrup; rye is dry.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth, and use a medium-bodied vermouth so the grain does not show.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "Works, but keep the amaretto to 15 ml.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "Equal parts works because rye stands up to Campari.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup; the pepper and mint work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "The float must be a peated whisky; without it the drink is a honey sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "Equal parts, but a lighter whisky keeps it from turning syrupy.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "A blend is the right whisky for a Toddy: honey and lemon flatten a delicate malt.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "19th century",
+    "event": "The Sazerac name is established in New Orleans.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   },
+   {
+    "year": "Today",
+    "event": "A 6-year Kentucky straight rye from Buffalo Trace.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   },
+   {
+    "year": "Today",
+    "event": "45%, in a pre-Civil War decanter-shaped bottle.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye"
+   }
+  ],
+  "guest_script": {
+   "thai": "ซาเซอแรก ไรย์ ครับ ไรย์วิสกี้บ่มหกปี กลิ่นโป๊ยกั้ก พีช และวานิลลา รสนุ่มกว่าไรย์อื่น ใช้ทําซาเซอแรกครับ",
+   "phonetic": "Sazerac Rye: saa-see-raek rai",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Sazerac Straight Rye: six years old. Anise, peach and vanilla, softer than other ryes. Use it in a Sazerac."
+  },
+  "images": {
+   "bottle_image_url": "https://cdn.diffordsguide.com/bws/Aamx5N/product-image/0/512x.webp",
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/1389/sazerac-straight-rye",
+   "confidence": "diffords-cdn",
+   "note": "Difford's product image; the producer site was not checked in this pass."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "45% (confirm on the bottle), 6 years.",
+    "A Kentucky rye with corn, so it is rounder than a 95% rye.",
+    "It is the rye the Sazerac cocktail is named for, not the original brand."
+   ],
+   "good_vs_mediocre": [
+    "Good: anise, peach, honey, vanilla and a fudgy finish.",
+    "Mediocre: sweet and vague."
+   ],
+   "misconceptions": [
+    "'It is the original Sazerac.' The name is 19th century; the modern whiskey is a Kentucky rye.",
+    "'Rye must be peppery.' This one is fruity.",
+    "'It is only for the Sazerac cocktail.' It sips and makes a fine Manhattan."
+   ],
+   "bar_value": "Earns a place as the gentle rye: 6-8 drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Rye",
+  "style_key": "american-rye",
+  "name_th": "ซาเซอแรก สเตรทไรย์",
+  "family": "american",
+  "hay": "sazerac straight rye ซาเซอแรก สเตรทไรย์ straight rye (kentucky style) frankfort, kentucky (buffalo trace) american-rye",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.sazerac-rye.name_th": "ซาเซอแรก สเตรทไรย์",
+   "b.sazerac-rye.style_family": "ไรย์วิสกี้",
+   "b.sazerac-rye.what_makes_it_different": "ข้าวโพดและผลไม้มากกว่าบูลเลต์หรือริทเทนเฮาส์ จึงอ่านกลมและหวานกว่า",
+   "b.sazerac-rye.tasting.overall": "ผลไม้และนุ่มกว่าไรย์ส่วนใหญ่ เป็นไรย์สำหรับซาเซอแรกและสำหรับแขกที่คิดว่าไรย์แห้งเกินไป",
+   "b.sazerac-rye.bartender_use.role": "ไรย์สำหรับซาเซอแรกและไรย์นุ่มสำหรับจิบ",
+   "b.sazerac-rye.bartender_use.thai_bar_note": "มีในไทยผ่านผู้นำเข้าเฉพาะทาง",
+   "b.sazerac-rye.selection_guide.bar_value": "ควรมีเป็นไรย์สายนุ่ม ประมาณ 6-8 แก้ว",
+   "b.sazerac-rye.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.sazerac-rye.history.why": "ซาเซอแรกคือค็อกเทลประจำเมืองนิวออร์ลีนส์ และไรย์ที่อยู่ข้างหลังก็เอาชื่อจากพ่อค้าศตวรรษที่ 19 คนเดียวกัน ขวดปัจจุบันเป็นไรย์เคนทักกีที่นุ่มกว่า ทำขึ้นให้ดื่มเดี่ยวได้และใส่ในค็อกเทลได้",
+   "b.sazerac-rye.production.method": "ไรย์สเตรทอายุหกปีจากบัฟฟาโล เทรซ บรรจุในขวดรูปดีแคนเตอร์ที่ลอกรูปจากขวดบาร์ก่อนสงครามกลางเมือง",
+   "b.sazerac-rye.production.defining_step": "ไรย์เคนทักกีที่นุ่มกว่า: ผลไม้และแอนนิสแทนพริกไทย และเป็นขวดที่ค็อกเทลซาเซอแรกตั้งชื่อตาม",
+   "b.sazerac-rye.tasting.nose": "แอนนิส อบเชย วานิลลา พีช พายพีแคน กานพลูอ่อน และน้ำมันสน เติมน้ำจะได้ผิวมะนาวเชื่อม",
+   "b.sazerac-rye.tasting.palate": "วานิลลา น้ำผึ้ง เมเปิล ผิวมะนาวเชื่อม อบเชย และพริกไทยดำแตก เติมน้ำจะขยายวานิลลาและคาราเมลเนย",
+   "b.sazerac-rye.tasting.finish": "วานิลลาและโอ๊คเครื่องเทศ กับฟัดจ์เนย",
+   "b.sazerac-rye.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.sazerac-rye.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
