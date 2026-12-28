@@ -138,7 +138,21 @@ function pairingHit(b, a) {
 }
 const STR_TARGET = { light: 9, medium: 17, strong: 27 };
 const GLASSES = ['Coupe', 'Rocks', 'Highball', 'Collins', 'Hurricane', 'Tiki mug', 'Copper mug', 'Toddy', 'Copita'];
-const GLASS_TH_EXTRA = { 'Copper mug': 'ถ้วยทองแดง' };
+const GLASS_TH_EXTRA = {
+  'Copper mug': 'ถ้วยทองแดง',
+  'Champagne flute': 'ฟลุตแชมเปญ',
+  'Flute': 'ฟลุต',
+  'Chilled coupe': 'คูเป้แช่เย็น',
+  'Chilled coupe or nick and nora': 'คูเป้แช่เย็นหรือนิกแอนด์นอรา',
+  'Coupe': 'คูเป้',
+  'Collins': 'คอลลินส์',
+  'Highball': 'ไฮบอล',
+  'Rocks': 'แก้วร็อกส์',
+  'Rocks with one big cube': 'ร็อกส์กับน้ำแข็งก้อนใหญ่หนึ่งก้อน',
+  'Copita or small tulip': 'คอปิตาหรือทิวลิปเล็ก',
+  'Copita or small tulip, or a wine glass': 'คอปิตาหรือทิวลิปเล็ก หรือแก้วไวน์',
+  'Wine glass': 'แก้วไวน์'
+};
 function glassTH(g) { return S.th.glasses[g] || GLASS_TH_EXTRA[g] || ''; }
 
 function toggleIn(arr, v) {
