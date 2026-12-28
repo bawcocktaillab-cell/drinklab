@@ -1253,7 +1253,7 @@
    "hay": "casamigos blanco tequila 40% jalisco",
    "nom": "1609",
    "distillery_real": "Diageo Mexico Operaciones",
-   "town": "Town not published (Jalisco)",
+   "town": "Jalisco",
    "region_detail": "Not stated clearly (the source says highlands)",
    "cooking_method": "Not published",
    "still_type": "Copper pot still",
@@ -2728,7 +2728,6 @@
    "b.casamigos-blanco.hay": "คาซามีโกส บลังโก",
    "b.casamigos-blanco.nom": "1609",
    "b.casamigos-blanco.distillery_real": "Diageo Mexico Operaciones",
-   "b.casamigos-blanco.town": "ไม่เปิดเผยเมืองชัดเจน (ฆาลิสโก)",
    "b.casamigos-blanco.region_detail": "ไม่ระบุชัด (แหล่งระบุว่าที่ราบสูง)",
    "b.casamigos-blanco.cooking_method": "ไม่เปิดเผย",
    "b.casamigos-blanco.still_type": "หม้อทองแดง",
@@ -2801,7 +2800,8 @@
    "b.casamigos-blanco.all_expressions[3].name": "Casamigos Mezcal (คนละหมวด)",
    "b.don-julio-blanco.bartender_use.role": "บลังโกที่ดื่มเดี่ยวได้และทำมาร์การิตาระดับบน",
    "b.casamigos-blanco.bartender_use.role": "บลังโกสำหรับดื่มเดี่ยวและทำมาร์การิตา",
-   "b.casamigos-blanco.region": "ฆาลิสโก"
+   "b.casamigos-blanco.region": "ฆาลิสโก",
+   "b.casamigos-blanco.town": "ฆาลิสโก"
   }
  }
 }
