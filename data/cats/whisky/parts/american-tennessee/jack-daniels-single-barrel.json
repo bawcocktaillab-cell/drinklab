@@ -1,0 +1,475 @@
+{
+ "en": {
+  "id": "jack-daniels-single-barrel",
+  "name": "Jack Daniel's Single Barrel Select",
+  "abv": "47%",
+  "abv_note": "47% (94 proof) in the US.",
+  "country": "USA",
+  "region": "Lynchburg, Tennessee (Jack Daniel Distillery)",
+  "base_material": "Corn, rye and malted barley",
+  "style_family": "Tennessee whiskey (single barrel)",
+  "what_makes_it_different": "Old No. 7's recipe from a single barrel at 94 proof: more oak, more pepper and more banana than the standard bottle, from barrels picked for character.",
+  "production": {
+   "method": "Charcoal filtered before barrelling (Lincoln County process), aged at least 4 years on the upper floors of the barrelhouse, then bottled from one barrel at 94 proof.",
+   "ageing": "No age statement; at least 4 years per TTB rules.",
+   "defining_step": "Single barrel selection and 94 proof, which is where the extra oak and pepper come from."
+  },
+  "whiskey_spec": {
+   "type": "Tennessee whiskey",
+   "age_statement": "No age statement; at least 4 years",
+   "mash_bill": "80% corn, 12% malted barley, 8% rye",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Charcoal filtered before barrelling (Lincoln County process)",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "47% (94 proof)"
+  },
+  "tasting": {
+   "nose": "Quintessential Jack Daniel's, amped up: caramel, vanilla and the telltale banana, with more oak than Old No. 7, white pepper and apricot.",
+   "palate": "Sweet maple syrup, brown sugar and caramel giving way to seasoned oak, with banana fleeting and hints of tobacco and graham cracker; some heat for 94 proof.",
+   "finish": "Black pepper and charred oak at the start, then caramel and vanilla custard and a subtle toasted marshmallow as it fades.",
+   "overall": "Old No. 7 with more oak, more pepper and more depth: still sweet, still banana, but a real step up.",
+   "source": "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025"
+  },
+  "bartender_use": {
+   "role": "The step-up Tennessee whiskey",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Whiskey Sour",
+    "Whiskey Highball"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who dislike banana and sweetness",
+    "Delicate drinks"
+   ],
+   "thai_bar_note": "A familiar name in Thailand with a premium step: guests who drink Old No. 7 will pay for this, and it makes a better Old Fashioned."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "apricot"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "white pepper",
+     "black pepper"
+    ],
+    "sweet_syrups": [
+     "maple",
+     "caramel"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Delicate wine drinks"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Sold in Thailand through Brown-Forman's distribution; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 94 proof; the 80/12/8 mashbill; single barrel; at least 4 years"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Jack Daniel Distillery (Brown-Forman)",
+   "year": "Jack Daniel's was established in 1886; the single barrel was added in the 1990s",
+   "place": "Lynchburg, Tennessee",
+   "why": "Jack Daniel's is the top-selling American whiskey in the world, made in a dry county where it cannot be sold. The single barrel line was created to give the brand a premium expression from barrels chosen for character rather than consistency.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler; the whiskey is charcoal filtered before barrelling.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Cave Spring Hollow (producer).",
+   "raw_material_detail": "Corn, rye and malted barley.",
+   "mash_bill": "80% corn, 12% malted barley, 8% rye.",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "barrelhouse position detail"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Proprietary.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Standard 53-gallon barrels.",
+   "char_toast": "Charred.",
+   "years_in_cask": "At least 4 years.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Charcoal filtered before barrelling.",
+   "bottling_strength": "47% (94 proof).",
+   "not_published": [
+    "fermentation",
+    "char level",
+    "age"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Caramel and vanilla.",
+   "aroma_mid": "Banana and oak.",
+   "aroma_late": "White pepper and apricot.",
+   "texture_body": "Medium.",
+   "sweetness": "High.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "astringency": "Medium.",
+   "finish_length": "Medium-long.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "jack-daniels-old-no7",
+    "shared": "Same distillery.",
+    "different": "Single Barrel is stronger, oakier and peppery; Old No. 7 is lighter and sweeter.",
+    "substitute": "Yes, as a step up.",
+    "note": ""
+   },
+   {
+    "vs": "george-dickel-12",
+    "shared": "Both are Tennessee whiskey.",
+    "different": "Jack is banana and caramel; Dickel is peanut and apple with more age.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "The extra oak and pepper suit the drink.",
+    "beginner_mistake": "Too much syrup on an already sweet whiskey.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Banana and lemon work.",
+    "beginner_mistake": "Under-shaking.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "Its sweetness suits a long drink.",
+    "beginner_mistake": "Too little soda at 47%.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "barbecue",
+    "fried chicken",
+    "banana desserts"
+   ],
+   "avoid": [
+    "sashimi",
+    "delicate fish"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Lincoln County process",
+    "meaning": "Charcoal filtration before barrelling, required for Tennessee whiskey.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Single barrel",
+    "meaning": "One barrel per bottling, so bottles vary.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Single Barrel Select",
+    "abv": "47%",
+    "age": "NAS",
+    "production_difference": "Single barrel, 94 proof",
+    "taste_difference": "Banana, caramel, oak, pepper",
+    "when_to_use": "Sipping, Old Fashioned",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Jack Daniel's Old No. 7",
+    "abv": "40%",
+    "age": "NAS",
+    "production_difference": "Standard",
+    "taste_difference": "Banana, vanilla, light oak",
+    "when_to_use": "Highball, mixing",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Jack Daniel's Single Barrel Barrel Proof",
+    "abv": "~65%",
+    "age": "NAS",
+    "production_difference": "Cask strength",
+    "taste_difference": "Concentrated, hotter",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml, 120 ml soda; its sweetness suits a long drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "55 ml, 5 ml syrup; the extra oak and pepper suit the drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "50 ml, 25 ml lemon, 12 ml syrup; banana and lemon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; a medium vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml with 15 ml Drambuie; honey on banana, keep it small.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "50 ml with 15 ml amaretto; almond and banana work.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; a medium vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml to 30/30; the sweetness needs the Campari.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "55 ml, 7.5 ml syrup; mint and banana work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "50 ml with a smoky float; the sweet base suits the drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "25 ml equal parts; banana and cherry are odd.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "50 ml, 12 ml honey, lemon; banana and honey suit hot water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1886",
+    "event": "Jack Daniel's is established.",
+    "source": "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025"
+   },
+   {
+    "year": "1990s",
+    "event": "The single barrel line is added.",
+    "source": "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025"
+   }
+  ],
+  "guest_script": {
+   "thai": "แจ็ค แดเนียลส์ ซิงเกิลแบร์เรล ครับ เทนเนสซีวิสกี้ 47 เปอร์เซ็นต์ กลิ่นคาราเมล กล้วย และโอ๊ค รสหวานมีพริกไทย ใช้ดื่ม neat ครับ",
+   "phonetic": "Jack Daniel's Single Barrel: jaek dae-niel sing-gun bae-ren",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Jack Daniel's Single Barrel Select: 47%. Caramel, banana and oak; sweet with pepper. Drink it neat."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/jack-daniels-single-barrel-select-2025",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "47% (94 proof), no age statement, single barrel.",
+    "It is still sweet and banana-led: do not sell it as a dry whiskey."
+   ],
+   "good_vs_mediocre": [
+    "Good: caramel, banana, oak, white pepper and apricot with a peppery finish.",
+    "Mediocre: thin sweetness with a raw char tail."
+   ],
+   "misconceptions": [
+    "'Single barrel is Old No. 7 in a fancy bottle.' It is stronger, oakier and from one barrel.",
+    "'Tennessee whiskey is bourbon.' It meets the bourbon rules but is charcoal filtered and made in Tennessee."
+   ],
+   "bar_value": "Earns a place as the step-up Tennessee whiskey: 10+ drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Tennessee whiskey",
+  "style_key": "american-tennessee",
+  "name_th": "แจ็ก แดเนียลส์ ซิงเกิลแบร์เรล ซีเลกต์",
+  "family": "american",
+  "hay": "jack daniel's single barrel select แจ็ก แดเนียลส์ ซิงเกิลแบร์เรล ซีเลกต์ tennessee whiskey (single barrel) lynchburg, tennessee (jack daniel distillery) american-tennessee",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.jack-daniels-single-barrel.name_th": "แจ็ก แดเนียลส์ ซิงเกิลแบร์เรล ซีเลกต์",
+   "b.jack-daniels-single-barrel.style_family": "เทนเนสซีวิสกี้ single barrel",
+   "b.jack-daniels-single-barrel.what_makes_it_different": "สูตรของโอลด์ 7 จากถังเดียวที่ 94 proof: โอ๊ก พริกไทย และกล้วยมากกว่าขวดมาตรฐาน จากถังที่คัดเพื่อ character",
+   "b.jack-daniels-single-barrel.tasting.overall": "โอลด์ 7 ที่มีโอ๊ก พริกไทย และความลึกมากกว่า ยังหวาน ยังกล้วย แต่เป็นก้าวขึ้นจริง",
+   "b.jack-daniels-single-barrel.bartender_use.role": "เทนเนสซีวิสกี้ขั้นขึ้น",
+   "b.jack-daniels-single-barrel.bartender_use.thai_bar_note": "เป็นชื่อที่คุ้นในไทยพร้อมก้าวพรีเมียม แขกที่ดื่มโอลด์ 7 จะจ่ายเพิ่มให้ขวดนี้ และมันทำโอลด์แฟชั่นได้ดีกว่า",
+   "b.jack-daniels-single-barrel.selection_guide.bar_value": "ควรมีเป็นเทนเนสซีขั้นขึ้น ประมาณ 10 แก้วขึ้นไป",
+   "b.jack-daniels-single-barrel.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.jack-daniels-single-barrel.history.why": "แจ็ค แดเนียลส์เป็นวิสกี้อเมริกันที่ขายดีที่สุดในโลก ทำในเคาน์ตีแห้งที่ขายมันไม่ได้ด้วยซ้ำ ไลน์ซิงเกิลแบร์เรลทำขึ้นเพื่อให้แบรนด์มีตัวพรีเมียมจากถังที่คัดตามลักษณะเฉพาะไม่ใช่ตามความสม่ำเสมอ",
+   "b.jack-daniels-single-barrel.production.method": "กรองถ่านก่อนลงถัง (กระบวนการลินคอล์น เคาน์ตี) บ่มอย่างน้อย 4 ปีบนชั้นบนของโรงเก็บ แล้วบรรจุจากถังเดียวที่ 94 พรูฟ",
+   "b.jack-daniels-single-barrel.production.defining_step": "การคัดถังเดี่ยวและ 94 พรูฟ ซึ่งเป็นที่มาของโอ๊คและพริกไทยที่เพิ่มขึ้น",
+   "b.jack-daniels-single-barrel.tasting.nose": "กลิ่นแจ็ค แดเนียลส์แท้ ๆ แต่แรงขึ้น: คาราเมล วานิลลา และกล้วยเอกลักษณ์ กับโอ๊คมากกว่าโอลด์ No. 7 พริกไทยขาว และแอปริคอท",
+   "b.jack-daniels-single-barrel.tasting.palate": "น้ำเชื่อมเมเปิลหวาน น้ำตาลทรายแดง และคาราเมล แล้วเปลี่ยนเป็นโอ๊คปรุง กล้วยผ่านไปเร็ว และยาสูบกับแครกเกอร์โกลแฮมจาง ๆ มีความร้อนพอสมควรสำหรับ 94 พรูฟ",
+   "b.jack-daniels-single-barrel.tasting.finish": "พริกไทยดำและโอ๊คเผาถ่านตอนต้น แล้วคาราเมลและวานิลลาคัสตาร์ด กับมาร์ชเมลโลว์ย่างจาง ๆ ตอนจางลง",
+   "b.jack-daniels-single-barrel.thai_availability.note": "ขายในไทยผ่านตัวแทนของบราวน์-ฟอร์แมน แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.jack-daniels-single-barrel.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
