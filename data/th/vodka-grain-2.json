@@ -1,5 +1,10 @@
 {
  "fields": {
-  "b.belvedere.abv_note": "หน้า Difford's ไม่ระบุดีกรี"
+  "b.belvedere.abv_note": "หน้า Difford's ไม่ระบุดีกรี",
+  "b.ketel-one.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.belvedere.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.grey-goose.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.42below.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.titos.intensity_scores.basis": "ประเมินจากบันทึกการชิม"
  }
 }
