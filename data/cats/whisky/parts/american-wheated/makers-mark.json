@@ -1,0 +1,474 @@
+{
+ "en": {
+  "id": "makers-mark",
+  "name": "Maker's Mark",
+  "abv": "45%",
+  "abv_note": "45% in the US; 40% in some export markets, so check the label.",
+  "country": "United States",
+  "region": "Loretto, Kentucky (Star Hill Farm)",
+  "base_material": "Corn, wheat, malted barley",
+  "style_family": "Wheated bourbon",
+  "what_makes_it_different": "Wheat instead of rye: less pepper, more bread and caramel, and it tastes older than its age.",
+  "production": {
+   "method": "A wheated mash bill, distilled and aged in new charred oak, then blended in batches of about 150 casks and bottled without an age statement.",
+   "ageing": "No age statement; at least 2 years as a straight bourbon",
+   "defining_step": "The wheated reference: no rye in the flavouring grain, so it is soft and bread-sweet rather than peppery."
+  },
+  "whiskey_spec": {
+   "type": "Kentucky straight bourbon whiskey",
+   "age_statement": "No age statement; at least 2 years as a straight bourbon",
+   "mash_bill": "Corn with wheat instead of rye; the exact bill is not published (the producer cites a high corn content)",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted in straight bourbon",
+   "bottling_strength": "45%"
+  },
+  "tasting": {
+   "nose": "Well-matured fruitcake with honey, vanilla, overripe banana, nuts and dried tropical fruit.",
+   "palate": "Corn on the cob on buttered, lightly burnt toast with maple syrup, vanilla, bitter chocolate, espresso and nutmeg-spiced oak.",
+   "finish": "Long, nutty and dry: vanilla oak, butterscotch, bitter chocolate and espresso.",
+   "overall": "A brilliantly structured, balanced and easy-drinking bourbon.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+  },
+  "bartender_use": {
+   "role": "The soft bourbon for sipping and for whiskey-shy guests",
+   "classic_drinks": [
+    "Sipping neat",
+    "Whiskey Sour",
+    "Old Fashioned",
+    "Manhattan"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Drinks that need rye bite, such as a Sazerac"
+   ],
+   "thai_bar_note": "Widely available in Thailand; the bourbon most Thai hotel bars stock as their premium pour."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "banana",
+     "dried fruit"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "nutmeg",
+     "vanilla"
+    ],
+    "sweet_syrups": [
+     "maple",
+     "honey"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Dry vermouth drinks"
+   ],
+   "note": "Tasting is documented; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Widely distributed in Thailand; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, 45%, high corn, wheated, batches of 150 casks"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Bill Samuels Sr",
+   "year": "1953; the first bourbon to market itself as premium",
+   "place": "Loretto, Kentucky",
+   "why": "Maker's Mark was the first bourbon to sell itself as a premium brand, and its wheated mash bill was Bill Samuels' attempt to make a bourbon he could drink. It is still one of the few widely available wheated bourbons.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still (producer).",
+   "distillations": "Not published.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Limestone spring water (producer).",
+   "raw_material_detail": "Corn, wheat, malted barley.",
+   "mash_bill": "Wheated; exact bill not published.",
+   "not_published": [
+    "mash percentages",
+    "cut points",
+    "fermentation time"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Proprietary strain (producer).",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Not published.",
+   "char_toast": "Charred.",
+   "years_in_cask": "No age statement; at least 2 years.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "45%.",
+   "not_published": [
+    "fermentation",
+    "char level",
+    "age"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Fruitcake and honey.",
+   "aroma_mid": "Corn and maple syrup.",
+   "aroma_late": "Bitter chocolate and espresso.",
+   "texture_body": "Medium-full.",
+   "sweetness": "Medium-high.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "astringency": "Medium.",
+   "finish_length": "Long.",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+   ],
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "buffalo-trace",
+    "shared": "Both are standard-proof bourbons.",
+    "different": "Maker's is wheated and soft; Buffalo Trace has rye spice and more oak.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "woodford-reserve",
+    "shared": "Both are premium bourbons.",
+    "different": "Maker's is sweeter and softer; Woodford is spicier and more oaky.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Its softness suits egg white and lemon.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "3 ml syrup; it is already sweet.",
+    "beginner_mistake": "Too much sugar.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Works, but a rye makes a drier one.",
+    "beginner_mistake": "A heavy vermouth.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "barbecue",
+    "pecan pie",
+    "aged cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "spicy food"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Wheated",
+    "meaning": "Wheat replaces rye as the flavouring grain; not a legal category.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Straight bourbon",
+    "meaning": "At least 2 years in new charred oak, no additives.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Maker's Mark",
+    "abv": "45%",
+    "age": "NAS",
+    "production_difference": "Wheated, new charred oak",
+    "taste_difference": "Vanilla, bread, caramel",
+    "when_to_use": "Sipping, Sour",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Maker's 46",
+    "abv": "47%",
+    "age": "NAS",
+    "production_difference": "French oak staves added",
+    "taste_difference": "More oak and spice",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml and soda; it is soft, so it needs less.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "3 ml syrup and an orange peel.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup; it is already sweet.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth, and use a medium-bodied vermouth so the grain does not show.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "Works, but keep the amaretto to 15 ml.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; it needs the wine.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml whiskey to 25/25, or it goes sweet.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "5 ml syrup only.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "The float must be a peated whisky; without it the drink is a honey sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "Equal parts, but a lighter whisky keeps it from turning syrupy.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "A blend is the right whisky for a Toddy: honey and lemon flatten a delicate malt.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1953",
+    "event": "Bill Samuels Sr launches Maker's Mark.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+   },
+   {
+    "year": "2010s",
+    "event": "Becomes the standard premium wheated bourbon in export markets.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+   },
+   {
+    "year": "Today",
+    "event": "45% in the US, wheated, no age statement.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon"
+   }
+  ],
+  "guest_script": {
+   "thai": "เมคเกอร์ส มาร์ก ครับ บอร์เบินข้าวสาลี ไม่ใช้ไรย์ รสนุ่ม กลิ่นวานิลลา คาราเมล และขนมปัง ใช้ดื่มเปล่าหรือทําซาวร์ครับ",
+   "phonetic": "Maker's Mark: mek-koer-s maak",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Maker's Mark: a wheated bourbon with no rye. Vanilla, caramel and bread; soft. Neat or in a sour."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/69/makers-mark-bourbon",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "45% in the US, 40% in some exports: read the label.",
+    "Wheated: no rye.",
+    "No age statement, so at least 2 years by law."
+   ],
+   "good_vs_mediocre": [
+    "Good: vanilla, bread, caramel, bitter chocolate and a long nutty finish.",
+    "Mediocre: sugary and thin."
+   ],
+   "misconceptions": [
+    "'Wheated means sweeter.' It means softer and breadier.",
+    "'It is a beginner bourbon.' It is a well-made one.",
+    "'No age statement means young.' It is at least four years in practice."
+   ],
+   "bar_value": "Earns a place as the soft bourbon: 8-10 drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Wheated bourbon",
+  "style_key": "american-wheated",
+  "name_th": "เมเกอร์ส มาร์ก",
+  "family": "american",
+  "hay": "maker's mark เมเกอร์ส มาร์ก wheated bourbon loretto, kentucky (star hill farm) american-wheated",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.makers-mark.name_th": "เมเกอร์ส มาร์ก",
+   "b.makers-mark.style_family": "วีทเต็ดเบอร์เบิน",
+   "b.makers-mark.what_makes_it_different": "ใช้ข้าวสาลีแทนไรย์ เผ็ดน้อยกว่า ขนมปังและคาราเมลมากกว่า และรสดูแก่วัยกว่าอายุจริง",
+   "b.makers-mark.tasting.nose": "เค้กผลไม้บ่มตัวดีกับน้ำผึ้ง วานิลลา กล้วยสุก ถั่ว และผลไม้เขตร้อนแห้ง",
+   "b.makers-mark.tasting.palate": "ข้าวโพดต้มบนขนมปังทาเนยย่างไฟอ่อน ๆ กับน้ำเชื่อมเมเปิ้ล วานิลลา ช็อกโกแลตขม และเอสเปรสโซ่",
+   "b.makers-mark.tasting.finish": "ยาว ถั่ว และแห้ง วานิลลาโอ๊ก บัตเตอร์สก็อตช์ ช็อกโกแลตขม และเอสเปรสโซ่",
+   "b.makers-mark.tasting.overall": "เบอร์เบินที่โครงสร้างดี สมดุล และดื่มง่ายมาก",
+   "b.makers-mark.bartender_use.role": "เบอร์เบินนุ่มสำหรับจิบและสำหรับแขกที่ยังไม่กล้าดื่มวิสกี้",
+   "b.makers-mark.bartender_use.thai_bar_note": "มีของทั่วไปในไทย และเป็นเบอร์เบินที่บาร์โรงแรมไทยมักใช้เป็นตัวพรีเมียม แขกที่บอกว่าเบอร์เบินแรงจะดื่มขวดนี้ได้",
+   "b.makers-mark.selection_guide.bar_value": "ควรมีเป็นเบอร์เบินนุ่มประจำบาร์ ประมาณ 6-8 แก้ว",
+   "b.makers-mark.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.makers-mark.history.why": "เมคเกอร์ส มาร์กเป็นบอร์เบินตัวแรกที่ขายตัวเองเป็นแบรนด์พรีเมียม และสูตรข้าวสาลีคือความพยายามของบิล ซามูเอลส์ที่จะทำบอร์เบินที่เขาดื่มเองได้ ตอนนี้ยังเป็นหนึ่งในไม่กี่บอร์เบินข้าวสาลีที่หาง่าย",
+   "b.makers-mark.production.method": "สูตรข้าวสาลี กลั่นแล้วบ่มในถังโอ๊คใหม่เผาถ่าน ผสมเป็นแบทช์ละราว 150 ถัง และบรรจุโดยไม่ระบุอายุ",
+   "b.makers-mark.production.defining_step": "ตัวอ้างอิงของสายข้าวสาลี: ไม่มีไรย์ในธัญพืชแต่งกลิ่น จึงนุ่มและหวานแบบขนมปังไม่ใช่เผ็ด",
+   "b.makers-mark.thai_availability.note": "ขายทั่วไปในไทย แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.makers-mark.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
