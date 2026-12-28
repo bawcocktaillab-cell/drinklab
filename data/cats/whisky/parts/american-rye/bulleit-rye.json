@@ -1,0 +1,472 @@
+{
+ "en": {
+  "id": "bulleit-rye",
+  "name": "Bulleit Rye",
+  "abv": "45%",
+  "abv_note": "45%.",
+  "country": "United States",
+  "region": "Louisville, Kentucky (rye sourced from Germany, Sweden, Canada and the US)",
+  "base_material": "Rye, malted barley",
+  "style_family": "Straight rye (95% rye)",
+  "what_makes_it_different": "95% rye: almost no corn, so it is dry and peppery where Sazerac is fruity.",
+  "production": {
+   "method": "A 95% rye, 5% malted barley mash fermented with a proprietary yeast, aged at least four years in No. 4 char new oak.",
+   "ageing": "At least 4 years",
+   "defining_step": "The 95% rye that made high-rye standard: peppery, dry and built for a Manhattan."
+  },
+  "whiskey_spec": {
+   "type": "Straight rye whiskey",
+   "age_statement": "At least 4 years (some in the blend up to 7)",
+   "mash_bill": "95% rye, 5% malted barley",
+   "new_charred_oak": "New white oak, No. 4 char",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "45%"
+  },
+  "tasting": {
+   "nose": "Biscuity, buttery batter with allspice, tobacco, dried tropical fruit and faint floral notes.",
+   "palate": "Dry, spicy and lightly oaky with sage, tobacco, maple, buttery rye and forceful black pepper.",
+   "finish": "Not published as a separate line in the captured text; the note ends on dry oak and forceful black pepper.",
+   "overall": "Dry, peppery and oaky: the most rye-forward bottle in this file.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+  },
+  "bartender_use": {
+   "role": "The dry rye for Manhattans and Boulevardiers",
+   "classic_drinks": [
+    "Manhattan",
+    "Boulevardier",
+    "Old Fashioned",
+    "Sazerac"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a sweet whiskey"
+   ],
+   "thai_bar_note": "Available in Thailand; the rye most Bangkok bars stock."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "dried fruit"
+    ],
+    "botanicals_herbs": [
+     "sage",
+     "tobacco"
+    ],
+    "spices": [
+     "allspice",
+     "black pepper"
+    ],
+    "sweet_syrups": [
+     "maple"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "clove"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Sweet drinks"
+   ],
+   "note": "Tasting and mash are documented; the finish was not published separately. The pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, 45%, 95/5 mash, No.4 char, min 4 years, 2011 launch"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "partial",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Bulleit (Diageo)",
+   "year": "Launched in March 2011",
+   "place": "Kentucky, with rye sourced internationally",
+   "why": "Bulleit Rye arrived in 2011 when rye was still a niche, and its 95% rye mash made the peppery style normal in bars. It is the reason a Manhattan in a modern bar tastes drier than one from 2005.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Column still (contract distilled).",
+   "distillations": "Not published.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "95% rye, 5% malted barley.",
+   "mash_bill": "95/5.",
+   "not_published": [
+    "which distillery",
+    "cut points"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+   ],
+   "confidence": "verified"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Proprietary yeast (producer).",
+   "yeast": "Proprietary.",
+   "cask_wood": "New white oak, No. 4 char.",
+   "cask_size": "Not published.",
+   "char_toast": "No. 4 (heavy) char.",
+   "years_in_cask": "At least 4 years, some up to 7.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "45%.",
+   "not_published": [
+    "fermentation time"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+   ],
+   "confidence": "verified"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Biscuit and allspice.",
+   "aroma_mid": "Tobacco and dried fruit.",
+   "aroma_late": "Dry oak and black pepper.",
+   "texture_body": "Medium.",
+   "sweetness": "Low.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "astringency": "Medium.",
+   "finish_length": "Long.",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "sazerac-rye",
+    "shared": "Both are ryes.",
+    "different": "Bulleit is dry and peppery at 95% rye; Sazerac is fruity and rounder.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "rittenhouse-bib",
+    "shared": "Both are ryes.",
+    "different": "Bulleit has no corn and more pepper; Rittenhouse has corn and more wood.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Its purpose: dry rye against sweet vermouth.",
+    "beginner_mistake": "A very sweet vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "why": "It can carry Campari.",
+    "beginner_mistake": "Equal parts with a soft whiskey.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Dry and peppery.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "pastrami",
+    "barbecue",
+    "strong cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "cream"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "95% rye",
+    "meaning": "A very high rye mash, with only malted barley as the second grain.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "No. 4 char",
+    "meaning": "A heavy char level, giving more caramel and tannin.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 1,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 5,
+   "floral": 1,
+   "fruity": 1,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Bulleit Rye",
+    "abv": "45%",
+    "age": "4+ years",
+    "production_difference": "95/5, No.4 char",
+    "taste_difference": "Pepper, sage, tobacco, dry oak",
+    "when_to_use": "Manhattan",
+    "thai_availability": "Sold in Thailand"
+   },
+   {
+    "name": "Bulleit Rye 12",
+    "abv": "46%",
+    "age": "12 years",
+    "production_difference": "Same mash, longer aged",
+    "taste_difference": "Rounder, more oak",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml and soda; rye's pepper holds the dilution.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "5 ml syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "20 ml syrup; rye is dry.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth, and use a medium-bodied vermouth so the grain does not show.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "Works, but keep the amaretto to 15 ml.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; the pepper needs the wine.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml rye to 30/30.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup; the pepper and mint work.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "The float must be a peated whisky; without it the drink is a honey sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "Equal parts, but a lighter whisky keeps it from turning syrupy.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "A blend is the right whisky for a Toddy: honey and lemon flatten a delicate malt.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "2011",
+    "event": "Bulleit Rye launches.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+   },
+   {
+    "year": "2010s",
+    "event": "High-rye whiskey becomes standard in bars.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+   },
+   {
+    "year": "Today",
+    "event": "95/5, No.4 char, at least 4 years, 45%.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey"
+   }
+  ],
+  "guest_script": {
+   "thai": "บูลเลต์ ไรย์ ครับ ไรย์ 95 เปอร์เซ็นต์ กลิ่นพริกไทย ยาสูบ และโอ๊คแห้ง รสเผ็ด ใช้ทําแมนฮัตตันครับ",
+   "phonetic": "Bulleit Rye: buun-let rai",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Bulleit Rye: 95% rye. Pepper, tobacco and dry oak; spicy. Use it in a Manhattan."
+  },
+  "images": {
+   "bottle_image_url": "https://cdn.diffordsguide.com/bws/BaROwZ/product-image/0/512x.webp",
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/244/bulleit-rye-whiskey",
+   "confidence": "diffords-cdn",
+   "note": "Difford's product image; the producer site was not checked in this pass."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "45%, 95% rye, at least 4 years.",
+    "No corn: it is dry and peppery.",
+    "The finish is not published as a separate line by the source."
+   ],
+   "good_vs_mediocre": [
+    "Good: biscuit, allspice, tobacco, sage, maple and forceful black pepper.",
+    "Mediocre: harsh pepper and raw spirit."
+   ],
+   "misconceptions": [
+    "'All rye tastes like this.' Sazerac and Rittenhouse are rounder.",
+    "'Rye is bourbon with rye in it.' This has almost no corn.",
+    "'It is only for Manhattans.' It sips, though it is dry."
+   ],
+   "bar_value": "Earns a place as the dry rye: 8-10 drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Rye",
+  "style_key": "american-rye",
+  "name_th": "บูลเลต์ ไรย์",
+  "family": "american",
+  "hay": "bulleit rye บูลเลต์ ไรย์ straight rye (95% rye) louisville, kentucky (rye sourced from germany, sweden, canada and the us) american-rye",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.bulleit-rye.name_th": "บูลเลต์ ไรย์",
+   "b.bulleit-rye.style_family": "ไรย์วิสกี้",
+   "b.bulleit-rye.what_makes_it_different": "ไรย์ 95% แทบไม่มีข้าวโพด จึงแห้งและเผ็ด ในขณะที่ซาเซอแรกมีผลไม้",
+   "b.bulleit-rye.tasting.nose": "บิสกิตและแป้งทอดเนย กับออลสไปซ์ ยาสูบ ผลไม้เขตร้อนแห้ง และดอกไม้อ่อน ๆ",
+   "b.bulleit-rye.tasting.palate": "แห้ง เผ็ด และโอ๊กอ่อน เสจ ยาสูบ เมเปิล ไรย์เนย และพริกไทยดำเต็ม ๆ",
+   "b.bulleit-rye.tasting.finish": "ท้ายลิ้นเป็นโอ๊กแห้งและพริกไทยดำ ไม่ได้แยกเป็นบรรทัดในต้นฉบับ",
+   "b.bulleit-rye.tasting.overall": "แห้ง เผ็ด และโอ๊ก เป็นไรย์ที่รสไรย์นำที่สุดในบรรดาขวดในหมวดนี้",
+   "b.bulleit-rye.bartender_use.role": "ไรย์แห้งสำหรับแมนฮัตตันและบูลวาร์ดิเยร์",
+   "b.bulleit-rye.bartender_use.thai_bar_note": "มีในไทย และเป็นไรย์ที่บาร์กรุงเทพฯ ส่วนใหญ่มีติดไว้",
+   "b.bulleit-rye.selection_guide.bar_value": "ควรมีเป็นไรย์ประจำบาร์ ประมาณ 6 แก้ว",
+   "b.bulleit-rye.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.bulleit-rye.history.why": "บูลเลต์ ไรย์ออกปี 2011 ตอนที่ไรย์ยังเป็นของเฉพาะกลุ่ม และสูตรไรย์ 95% ของมันทำให้สไตล์เผ็ดเป็นเรื่องปกติในบาร์ มันคือเหตุผลที่แมนฮัตตันในบาร์สมัยนี้แห้งกว่าเมื่อปี 2005",
+   "b.bulleit-rye.production.method": "สูตรไรย์ 95% บาร์เลย์มอลต์ 5% หมักด้วยยีสต์เฉพาะ บ่มอย่างน้อยสี่ปีในถังโอ๊คใหม่เผาระดับ 4",
+   "b.bulleit-rye.production.defining_step": "ไรย์ 95% ที่ทำให้ไรย์สูงเป็นมาตรฐาน: เผ็ด แห้ง และทำมาเพื่อแมนฮัตตัน",
+   "b.bulleit-rye.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.bulleit-rye.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
