@@ -362,7 +362,7 @@ const LEX = {
   'lemon juice': 'น้ำเลมอน', 'lime juice': 'น้ำมะนาว', 'juice': 'น้ำ',
   'lemon peel': 'ผิวมะนาว', 'lemon twist': 'ผิวมะนาว', 'orange twist': 'ผิวส้ม',
   'raspberry syrup': 'น้ำเชื่อมราสป์เบอร์รี', 'raspberry': 'ราสป์เบอร์รี', 'syrup': 'น้ำเชื่อม',
-  'creme de violette': 'ครีมเดอวีโอเลต', 'crème de violette': 'ครีมเดอวีโอเลต',
+  'creme de violette': 'ครีมเดอวีโอเลต', 'crème de violette': 'ครีมเดอวีโอเลต', 'cordial': 'คอร์เดียล', 'house cordial': 'คอร์เดียลทำเอง',
   'lillet blanc': 'ลีเย บล็อง', 'suze': 'ซูซ', 'bourbon': 'เบอร์เบิน', 'genever': 'เยเนเวอร์',
   'absinthe': 'แอ็บซินธ์', 'sloe gin': 'สโลวจิน', 'sloe': 'สโลว์', 'tomato juice': 'น้ำมะเขือเทศ',
   'yuzu peel': 'ผิวยูสุ', 'yuzu': 'ยูสุ', 'rosemary sprig': 'ยอดโรสแมรี', 'rosemary': 'โรสแมรี',
