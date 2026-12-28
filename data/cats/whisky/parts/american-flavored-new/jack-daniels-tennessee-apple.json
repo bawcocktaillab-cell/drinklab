@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "jack-daniels-tennessee-apple",
+  "name": "Jack Daniel's Tennessee Apple",
+  "abv": "35%",
+  "country": "United States",
+  "region": "Tennessee",
+  "style_family": "Flavoured whiskey (liqueur)",
+  "style_key": "american-flavored",
+  "family": "american",
+  "what_makes_it_different": "Old No. 7 blended with apple liqueur at 35%: crisp green apple over the whiskey, and a liqueur by the same rule as the honey.",
+  "production": {
+   "method": "Tennessee whiskey blended with apple liqueur",
+   "ageing": "Based on Old No. 7, no age statement",
+   "defining_step": "Apple liqueur blended into the whiskey"
+  },
+  "tasting": {
+   "nose": "Green apple, a little caramel and char",
+   "palate": "Sweet apple, vanilla and a soft whiskey base",
+   "finish": "Short, fruity and clean",
+   "overall": "Apple-forward and sweet: a refreshing bottle over ice, not a whiskey for a cocktail"
+  },
+  "history": "Launched in 2020 as the third flavoured Jack Daniel's; it became a fast seller in Thailand and sits beside the honey on most shelves.",
+  "bartender_use": {
+   "role": "The fruity sweet bottle",
+   "classic_drinks": [
+    "Apple Highball",
+    "Whiskey Cola"
+   ],
+   "mixing_or_sipping": "Over ice or with soda.",
+   "thai_bar_note": "About 1,250 baht at Thai shops; a common order from younger guests."
+  },
+  "thai_availability": {
+   "note": "dutyfreems about 1,250 baht, TOPS 1,249 baht."
+  },
+  "guest_script": {
+   "thai": "แจ็ค เดเนียลส์ แอปเปิ้ล ครับ 35% ผสมแอปเปิ้ลเขียว หวานสดชื่น ดื่มกับน้ำแข็งหรือโซดาครับ ไม่ใช่วิสกี้แท้นะครับ",
+   "phonetic": "Jack Daniel's Apple: jak den-niel ap-pon",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Jack Daniel's Tennessee Apple: 35%, green apple liqueur blended in. Sweet and fresh, over ice or with soda."
+  },
+  "selection_guide": {
+   "bar_value": "One fruity sweet bottle, about 6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 5,
+   "sour": 1,
+   "bitter": 0,
+   "smoky": 1,
+   "spicy": 0,
+   "floral": 0,
+   "fruity": 3,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.jackdaniels.com/",
+    "publisher": "Jack Daniel's",
+    "supports": "35% ABV, apple liqueur"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "jack daniels tennessee apple 35% แอปเปิ้ล",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.jack-daniels-tennessee-apple.name_th": "แจ็ค เดเนียลส์ เทนเนสซี แอปเปิ้ล",
+   "b.jack-daniels-tennessee-apple.style_family": "วิสกี้ปรุงรส (เหล้าผสม ไม่ใช่วิสกี้แท้)",
+   "b.jack-daniels-tennessee-apple.what_makes_it_different": "โอลด์นัมเบอร์เซเวนผสมเหล้าแอปเปิ้ลที่ 35% แอปเปิ้ลเขียวสดชื่นบนฐานวิสกี้ และเป็นเหล้าผสมตามกติกาเดียวกับฮันนี่",
+   "b.jack-daniels-tennessee-apple.tasting.nose": "แอปเปิ้ลเขียว คาราเมลนิด ๆ และถังเผา",
+   "b.jack-daniels-tennessee-apple.tasting.palate": "แอปเปิ้ลหวาน วานิลลา และฐานวิสกี้นุ่ม ๆ",
+   "b.jack-daniels-tennessee-apple.tasting.finish": "สั้น ผลไม้ และสะอาด",
+   "b.jack-daniels-tennessee-apple.tasting.overall": "แอปเปิ้ลนำและหวาน เป็นขวดสดชื่นดื่มกับน้ำแข็ง ไม่ใช่วิสกี้สำหรับค็อกเทล",
+   "b.jack-daniels-tennessee-apple.bartender_use.role": "ขวดหวานสายผลไม้",
+   "b.jack-daniels-tennessee-apple.bartender_use.thai_bar_note": "ราว 1,250 บาทในร้านไทย เป็นออเดอร์ที่พบบ่อยในแขกอายุน้อย",
+   "b.jack-daniels-tennessee-apple.thai_availability.note": "dutyfreems ประมาณ 1,250 บาท TOPS 1,249 บาท",
+   "b.jack-daniels-tennessee-apple.selection_guide.bar_value": "ขวดหวานสายผลไม้หนึ่งขวด ประมาณ 6 แก้ว",
+   "b.jack-daniels-tennessee-apple.production.method": "เทนเนสซีวิสกี้เบลนด์กับเหล้าหวานแอปเปิล",
+   "b.jack-daniels-tennessee-apple.production.defining_step": "เอาเหล้าหวานแอปเปิลเบลนด์เข้าไปในวิสกี้",
+   "b.jack-daniels-tennessee-apple.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.jack-daniels-tennessee-apple.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
