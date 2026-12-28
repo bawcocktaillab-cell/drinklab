@@ -420,6 +420,13 @@ Object.assign(LEX, {
   'Angostura': 'อังกอสตูรา', 'apple': 'แอปเปิล', 'apricot': 'แอปริคอต', 'tarragon': 'ทาร์ราคอน',
   'demerara': 'ดีเมอรารา', 'honey': 'น้ำผึ้ง', 'water': 'น้ำ'
 });
+/* tequila vocabulary the ingredient pass needs (v234) */
+Object.assign(LEX, {
+  '100% de agave': 'อากาเว 100%', '100% blue weber agave': 'อากาเวบลูเวเบอร์ 100%',
+  '100% agave': 'อากาเว 100%', 'agave': 'อากาเว', 'Not published': 'ไม่เปิดเผย',
+  'Not stated': 'ไม่ระบุ', 'mixto': 'มิกซ์โต', 'blanco': 'บลังโก', 'reposado': 'เรโปซาโด',
+  'anejo': 'อาเญโฆ', 'añejo': 'อาเญโฆ', 'extra anejo': 'เอ็กซ์ตราอาเญโฆ'
+});
 const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
 const UNITS = {
   ml: 'มล.', tsp: 'ชช.', tbsp: 'ชซ.', dash: 'แดช', dashes: 'แดช', drop: 'หยด', drops: 'หยด',
