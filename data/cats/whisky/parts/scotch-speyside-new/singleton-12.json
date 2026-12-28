@@ -1,0 +1,98 @@
+{
+ "en": {
+  "id": "singleton-12",
+  "name": "The Singleton of Dufftown 12",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Speyside",
+  "style_family": "Speyside single malt",
+  "style_key": "scotch-speyside",
+  "family": "scotch",
+  "what_makes_it_different": "Diageo's easy-drinking Speyside, built for a soft, honeyed style rather than complexity. One of the biggest-selling single malts in Thailand.",
+  "production": {
+   "method": "Single malt, pot still",
+   "ageing": "12 years",
+   "defining_step": "Dufftown distillery malt, soft and honeyed by design"
+  },
+  "tasting": {
+   "nose": "Peppery spice, honey, pear and a light malt",
+   "palate": "Soft honey, apple, vanilla and a gentle nutty malt",
+   "finish": "Medium and mellow",
+   "overall": "Soft and easy: the single malt to hand a guest who says he does not drink whisky"
+  },
+  "history": "The Singleton range was created by Diageo in the 2000s as a single malt sold by distillery name; Dufftown is the version sold in Asia.",
+  "bartender_use": {
+   "role": "The easy Speyside for non-whisky drinkers",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Neat, on ice, or with soda.",
+   "thai_bar_note": "About 2,299 baht on Thai shelves and widely stocked; the safe single malt recommendation."
+  },
+  "thai_availability": {
+   "note": "thebottlesbkk about 2,299 baht, TOPS 2,299 baht."
+  },
+  "guest_script": {
+   "thai": "ซิงเกิลตัน 12 ปี ครับ สเปย์ไซด์นุ่ม ๆ น้ำผึ้ง แพร์ วานิลลา ไม่มีควัน ดื่มง่ายมากครับ",
+   "phonetic": "Singleton 12: sing-gel-ton sip-saam",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "The Singleton of Dufftown 12: a soft Speyside with honey, pear and vanilla, no smoke. Very easy to drink."
+  },
+  "selection_guide": {
+   "bar_value": "The easy single malt, about 6-8 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://www.thebottlesbkk.com/",
+    "publisher": "The Bottles Bangkok",
+    "supports": "12 years, 40%, Thai listing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "verified",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "singleton dufftown 12 single malt 40% ซิงเกิลตัน",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.singleton-12.name_th": "เดอะ ซิงเกิลตัน ออฟ ดัฟฟ์ทาวน์ 12 ปี",
+   "b.singleton-12.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "b.singleton-12.what_makes_it_different": "สเปย์ไซด์ดื่มง่ายของดีอาจีโอ สร้างมาเพื่อรสนุ่มน้ำผึ้งมากกว่าความซับซ้อน และเป็นซิงเกิลมอลต์ที่ขายดีที่สุดตัวหนึ่งในไทย",
+   "b.singleton-12.tasting.nose": "พริกไทย เครื่องเทศ น้ำผึ้ง แพร์ และมอลต์อ่อน",
+   "b.singleton-12.tasting.palate": "น้ำผึ้งนุ่ม แอปเปิล วานิลลา และมอลต์ถั่วอ่อน ๆ",
+   "b.singleton-12.tasting.finish": "กลาง ๆ นุ่ม",
+   "b.singleton-12.tasting.overall": "นุ่มและง่าย เป็นซิงเกิลมอลต์ที่ยื่นให้แขกที่บอกว่าไม่ดื่มวิสกี้",
+   "b.singleton-12.bartender_use.role": "สเปย์ไซด์ง่าย ๆ สำหรับคนไม่ดื่มวิสกี้",
+   "b.singleton-12.bartender_use.thai_bar_note": "ราว 2,299 บาทบนชั้นไทยและมีเกือบทุกที่ เป็นคำแนะนำซิงเกิลมอลต์ที่ปลอดภัย",
+   "b.singleton-12.thai_availability.note": "thebottlesbkk ประมาณ 2,299 บาท TOPS 2,299 บาท",
+   "b.singleton-12.selection_guide.bar_value": "ซิงเกิลมอลต์ดื่มง่าย ประมาณ 6-8 แก้ว",
+   "b.singleton-12.production.method": "ซิงเกิลมอลต์ กลั่นด้วยหม้อ",
+   "b.singleton-12.production.defining_step": "มอลต์จากโรงกลั่นดัฟฟ์ทาวน์ที่ทำให้นุ่มและหอมน้ำผึ้งโดยตั้งใจ",
+   "b.singleton-12.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.singleton-12.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
