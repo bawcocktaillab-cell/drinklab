@@ -1,0 +1,98 @@
+{
+ "en": {
+  "id": "cardhu-12",
+  "name": "Cardhu 12 Year Old",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Speyside",
+  "style_family": "Speyside single malt",
+  "style_key": "scotch-speyside",
+  "family": "scotch",
+  "what_makes_it_different": "The Speyside malt at the heart of Johnnie Walker, sold on its own: soft, honeyed and gentle, and a Diageo bottle that Thai shops stock widely.",
+  "production": {
+   "method": "Single malt, pot still",
+   "ageing": "12 years",
+   "defining_step": "Cardhu is a Walker component; bottled alone it is softer than the blends"
+  },
+  "tasting": {
+   "nose": "Honey, pear, a little grass and malt",
+   "palate": "Soft and round: honey, apple, vanilla and a light spice",
+   "finish": "Medium and mellow with a faint smoke",
+   "overall": "Gentle and honeyed: a quiet Speyside rather than a showy one"
+  },
+  "history": "Cardhu was founded in 1824 and its malt has been a Johnnie Walker component since the 1890s; the single malt has been sold on its own since the 1980s.",
+  "bartender_use": {
+   "role": "The gentle Speyside beside the Singleton",
+   "classic_drinks": [
+    "Whisky Highball"
+   ],
+   "mixing_or_sipping": "Neat or on ice.",
+   "thai_bar_note": "About 1,950 baht on Thai shelves; a name older guests recognise."
+  },
+  "thai_availability": {
+   "note": "letdrink about 1,950 baht; also stocked by TOPS."
+  },
+  "guest_script": {
+   "thai": "คาร์ดู 12 ปี ครับ สเปย์ไซด์นุ่ม ๆ น้ำผึ้ง แพร์ เป็นส่วนผสมหลักของจอห์นนี่ วอล์กเกอร์ด้วยครับ",
+   "phonetic": "Cardhu 12: kaa-duu sip-saam",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Cardhu 12: a soft Speyside with honey and pear, and a main component of Johnnie Walker."
+  },
+  "selection_guide": {
+   "bar_value": "One gentle Speyside, about 4-6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 1,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 2,
+   "woody": 1,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://letdrink.com/",
+    "publisher": "Let Drink",
+    "supports": "12 years, 40%, Thai listing 1,950 baht"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "verified"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "cardhu 12 single malt 40% คาร์ดู",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.cardhu-12.name_th": "คาร์ดู 12 ปี",
+   "b.cardhu-12.style_family": "สเปย์ไซด์ ซิงเกิลมอลต์",
+   "b.cardhu-12.what_makes_it_different": "สเปย์ไซด์ที่เป็นแกนของจอห์นนี่ วอล์กเกอร์ แต่ขายเดี่ยว ๆ นุ่ม น้ำผึ้ง และอ่อนโยน เป็นขวดดีอาจีโอที่มีขายกว้างในร้านไทย",
+   "b.cardhu-12.tasting.nose": "น้ำผึ้ง แพร์ หญ้านิด ๆ และมอลต์",
+   "b.cardhu-12.tasting.palate": "นุ่มและกลม น้ำผึ้ง แอปเปิล วานิลลา และเครื่องเทศอ่อน",
+   "b.cardhu-12.tasting.finish": "กลาง ๆ นุ่ม มีควันจาง",
+   "b.cardhu-12.tasting.overall": "อ่อนโยนและน้ำผึ้ง เป็นสเปย์ไซด์เงียบ ๆ ไม่ใช่ตัวโชว์",
+   "b.cardhu-12.bartender_use.role": "สเปย์ไซด์นุ่มเคียงซิงเกิลตัน",
+   "b.cardhu-12.bartender_use.thai_bar_note": "ราว 1,950 บาทบนชั้นไทย เป็นชื่อที่แขกวัยสูงกว่าจำได้",
+   "b.cardhu-12.thai_availability.note": "letdrink ประมาณ 1,950 บาท และมีที่ TOPS",
+   "b.cardhu-12.selection_guide.bar_value": "สเปย์ไซด์นุ่มหนึ่งขวด ประมาณ 4-6 แก้ว",
+   "b.cardhu-12.production.method": "ซิงเกิลมอลต์ กลั่นด้วยหม้อ",
+   "b.cardhu-12.production.defining_step": "คาร์ดูเป็นส่วนผสมของวอล์กเกอร์ พอบรรจุเดี่ยวก็จะนุ่มกว่าเบลนด์",
+   "b.cardhu-12.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.cardhu-12.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
