@@ -2,6 +2,11 @@
  "fields": {
   "b.smirnoff-red.abv_note": "37.5% บนฉลากยุโรป; บางตลาดเป็น 40%",
   "b.russian-standard.abv_note": "หน้า Difford's ไม่ระบุดีกรี; ยืนยันจากฉลากขวด",
-  "b.stoli.abv_note": "หน้า Difford's ไม่ระบุดีกรี"
+  "b.stoli.abv_note": "หน้า Difford's ไม่ระบุดีกรี",
+  "b.absolut.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.absolut-elyx.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.smirnoff-red.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.russian-standard.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.stoli.intensity_scores.basis": "ประเมินจากบันทึกการชิม"
  }
 }
