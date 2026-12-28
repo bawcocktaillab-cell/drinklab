@@ -666,8 +666,8 @@ function bars(b) {
 
 function sec(id, labelEn, titleKey, body) {
   return `<section class="sec" id="s-${id}">
-  <div class="sec-head"><span class="sec-label">${esc(lb(labelEn))}</span><h2>${biU(titleKey)}</h2>
-  <button class="en-chip" type="button" data-toggle-en aria-label="English">EN</button></div>
+  <div class="sec-head">${labelEn ? `<span class="sec-label">${esc(lb(labelEn))}</span>` : ''}<h2>${biU(titleKey)}</h2>
+  <button class="en-chip" type="button" data-toggle-en aria-label="${isTH() ? 'English' : 'ไทย'}">${isTH() ? 'อังกฤษ' : 'ไทย'}</button></div>
   ${body}</section>`;
 }
 function kv(labelKey, html) {
@@ -902,7 +902,7 @@ function brandStorage(b) {
 }
 
 function brandIntensity(b) {
-  return sec('intensity', 'INTENSITY 0-5', 'brand.intensity', bars(b));
+  return sec('intensity', '', 'brand.intensity', bars(b));
 }
 
 function brandTasting(b) {
