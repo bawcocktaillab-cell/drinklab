@@ -1,6 +1,9 @@
 {
  "fields": {
   "b.new-amsterdam.abv_note": "หน้าผู้ผลิตไม่ระบุดีกรี",
-  "b.smirnoff-black.abv_note": "หน้า Difford's ไม่ระบุดีกรี"
+  "b.smirnoff-black.abv_note": "หน้า Difford's ไม่ระบุดีกรี",
+  "b.stoli-elit.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.new-amsterdam.intensity_scores.basis": "ประเมินจากบันทึกการชิม",
+  "b.smirnoff-black.intensity_scores.basis": "ประเมินจากบันทึกการชิม"
  }
 }
