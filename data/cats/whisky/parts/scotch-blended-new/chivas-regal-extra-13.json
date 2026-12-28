@@ -1,0 +1,99 @@
+{
+ "en": {
+  "id": "chivas-regal-extra-13",
+  "name": "Chivas Regal Extra 13",
+  "abv": "40%",
+  "country": "Scotland",
+  "region": "Blended Scotch",
+  "style_family": "Blended Scotch (sherried)",
+  "style_key": "scotch-blended",
+  "family": "scotch",
+  "what_makes_it_different": "The 13-year-old Chivas finished in oloroso sherry casks: sweeter and spicier than the 12, and sold widely in Thailand between the 12 and the 18.",
+  "production": {
+   "method": "Blended Scotch finished in oloroso sherry casks",
+   "ageing": "13 years",
+   "defining_step": "Sherry-cask finish on the Chivas blend"
+  },
+  "tasting": {
+   "nose": "Raisin, orange peel, cinnamon and vanilla",
+   "palate": "Dried fruit, toffee, clove and a soft malt core",
+   "finish": "Medium, warm and spicy",
+   "overall": "Sweeter and spicier than the 12: the Chivas for a guest who wants more sherry"
+  },
+  "history": "Added to the Chivas range in the 2010s as a sherried step between the 12 and the 18.",
+  "bartender_use": {
+   "role": "The sherried blend for guests who want sweet and spice",
+   "classic_drinks": [
+    "Whisky Highball",
+    "Rusty Nail"
+   ],
+   "mixing_or_sipping": "Neat or on ice.",
+   "thai_bar_note": "On Thai shelves at about 1,600-1,680 baht, a common upsell from the 12."
+  },
+  "thai_availability": {
+   "note": "On Thai shelves: drinksthailand about 1,600 baht, TOPS 1,679 baht."
+  },
+  "guest_script": {
+   "thai": "ชีวาส เอกซ์ตร้า 13 ปี ครับ ผ่านถังเชอร์รี ลูกเกดกับอบเชย หวานกว่า 12 ปีชัดเจนครับ",
+   "phonetic": "Chivas Extra: chi-wat ek-stra sip-saam",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Chivas Extra 13: finished in oloroso sherry casks. Raisin and cinnamon, clearly sweeter than the 12."
+  },
+  "selection_guide": {
+   "bar_value": "One sherried blend between the 12 and the 18, about 4-6 glasses."
+  },
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 1,
+   "bitter": 1,
+   "smoky": 0,
+   "spicy": 2,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 2,
+   "earthy": 0,
+   "alcohol_heat": 1
+  },
+  "sources": [
+   {
+    "url": "https://drinksthailand.com/",
+    "publisher": "Drinks Thailand",
+    "supports": "13 years, 40%, Thai retail listing"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "tasting": "partial",
+   "history": "partial"
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "",
+   "confidence": "none",
+   "note": "No confirmed photo yet"
+  },
+  "hay": "chivas regal extra 13 40% ชีวาส เอกซ์ตร้า",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.chivas-regal-extra-13.name_th": "ชีวาส รีกัล เอกซ์ตร้า 13 ปี",
+   "b.chivas-regal-extra-13.style_family": "เบลนด์สก็อตช์ (เชอร์รี)",
+   "b.chivas-regal-extra-13.what_makes_it_different": "ชีวาส 13 ปีที่ผ่านถังเชอร์รีโอโลโรโซ หวานและเผ็ดกว่า 12 ปี และมีขายทั่วไปในไทยระหว่างรุ่น 12 กับ 18",
+   "b.chivas-regal-extra-13.tasting.nose": "ลูกเกด เปลือกส้ม อบเชย และวานิลลา",
+   "b.chivas-regal-extra-13.tasting.palate": "ผลไม้แห้ง ทอฟฟี่ กานพลู และแกนมอลต์นุ่ม",
+   "b.chivas-regal-extra-13.tasting.finish": "กลาง ๆ อุ่นและเผ็ด",
+   "b.chivas-regal-extra-13.tasting.overall": "หวานและเผ็ดกว่า 12 ปี เป็นชีวาสสำหรับแขกที่อยากได้เชอร์รีเพิ่ม",
+   "b.chivas-regal-extra-13.bartender_use.role": "เบลนด์เชอร์รีสำหรับแขกที่ชอบหวานและเผ็ด",
+   "b.chivas-regal-extra-13.bartender_use.thai_bar_note": "มีบนชั้นไทยราว 1,600-1,680 บาท เป็นตัวอัปจากรุ่น 12 ที่ขายง่าย",
+   "b.chivas-regal-extra-13.thai_availability.note": "มีบนชั้นไทย drinksthailand ประมาณ 1,600 บาท TOPS 1,679 บาท",
+   "b.chivas-regal-extra-13.selection_guide.bar_value": "เบลนด์เชอร์รีหนึ่งขวดระหว่าง 12 กับ 18 ประมาณ 4-6 แก้ว",
+   "b.chivas-regal-extra-13.production.method": "เบลนด์สก็อตที่ผ่านการบ่มต่อในถังโอโลโรโซเชอร์รี",
+   "b.chivas-regal-extra-13.production.defining_step": "ปิดท้ายด้วยถังเชอร์รีบนเบลนด์ชีวาส",
+   "b.chivas-regal-extra-13.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า",
+   "b.chivas-regal-extra-13.images.note": "ยังไม่มีรูปที่ยืนยันได้"
+  }
+ }
+}
