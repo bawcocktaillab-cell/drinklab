@@ -1,0 +1,535 @@
+{
+ "en": {
+  "id": "teeling-small-batch",
+  "name": "Teeling Small Batch",
+  "abv": "46%",
+  "abv_note": "46% ABV, non-chill filtered, no caramel colouring.",
+  "country": "Ireland",
+  "region": "Dublin",
+  "base_material": "Malted barley (malt); corn and barley (grain)",
+  "style_family": "Blended Irish whiskey",
+  "what_makes_it_different": "A 50/50 malt and grain blend finished for six months in ex-Flor de Caña rum casks, bottled at 46% without chill filtration or caramel: the rum finish is the point, and it is unusual in Irish whiskey.",
+  "production": {
+   "method": "About two-thirds four-year-old grain whiskey and one-third seven-year-old malt whiskey, mostly first-fill ex-bourbon, blended and finished six months in ex-Flor de Caña rum casks; 80-100 casks per batch.",
+   "ageing": "No age statement; grain around 4 years, malt around 7, plus 6 months in rum casks.",
+   "defining_step": "The rum cask. Six months is enough to put dried fruit, toffee and a rum-and-raisin note on top of the malt without burying it."
+  },
+  "whiskey_spec": {
+   "type": "Blended Irish whiskey",
+   "age_statement": "No age statement",
+   "mash_bill": "Malted barley (malt); corn and barley (grain)",
+   "new_charred_oak": "No; first-fill ex-bourbon, then ex-rum casks",
+   "filtration": "Non-chill filtered",
+   "colouring": "No caramel colouring",
+   "bottling_strength": "46%"
+  },
+  "tasting": {
+   "nose": "Vanilla, fudge, peach, apricot and orange blossom with new-cut grass, cinnamon and clove; baked apple with water.",
+   "palate": "Toffee and vanilla fudge with nutty chocolate, rum-and-raisin ice cream, drying woody tannins, nutmeg and cinnamon; more herbal with water.",
+   "finish": "Rum and raisin, vanilla and toffee with lingering dry nutmeg and cinnamon-spiced oak.",
+   "overall": "Sweet, rummy and generously flavoured, with enough tannin to stop it cloying; the 46% is doing real work here.",
+   "source": "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey"
+  },
+  "bartender_use": {
+   "role": "The rum-finished Irish: the bottle for a guest who wants something sweet and different, and the one that makes a good highball at 46%.",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Whiskey Highball",
+    "Hot Toddy",
+    "Irish Coffee"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a dry, classic Irish",
+    "Delicate drinks where the rum takes over"
+   ],
+   "thai_bar_note": "The sweetness and the rum finish suit a Thai palate, and 46% holds up in a highball in the heat; a good bottle to recommend by the glass."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "peach",
+     "apricot",
+     "raisin"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "cinnamon",
+     "nutmeg",
+     "clove"
+    ],
+    "sweet_syrups": [
+     "toffee",
+     "vanilla"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "aged rum"
+    ],
+    "mixers": [
+     "soda",
+     "ginger ale",
+     "coffee"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange",
+     "banana"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "ginger"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "tonic"
+    ]
+   },
+   "avoid": [
+    "Sashimi",
+    "Very smoky drinks"
+   ],
+   "note": "Tasting comes from a named source; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey",
+    "publisher": "Difford's Guide",
+    "supports": "Tasting, ABV, 50/50 malt-grain split, component ages, rum-cask finish, no chill filtration or caramel"
+   },
+   {
+    "url": "https://www.teelingwhiskey.com/our-story/",
+    "publisher": "Teeling Whiskey",
+    "supports": "1782 Marrowbone Lane, the 2012 company, the 2015 distillery"
+   },
+   {
+    "url": "https://teelingdistillery.com/news/teeling-whiskey-distillery-officially-opens-its-doors-today/",
+    "publisher": "Teeling Distillery press release, 2015",
+    "supports": "The Newmarket distillery opening, first in Dublin in over 125 years"
+   },
+   {
+    "url": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf",
+    "publisher": "Drinks Ireland / Irish Whiskey Association, technical file for Irish Whiskey (GI)",
+    "supports": "Blended Irish whiskey definition"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "Jack and Stephen Teeling, reviving the family name",
+   "year": "2012 (company); 2015 (Dublin distillery)",
+   "place": "The Liberties, Dublin",
+   "why": "Walter Teeling had a distillery on Marrowbone Lane in 1782; two centuries later the family bought spirit, finished it in unusual casks and then built a distillery a few streets from the original site.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey",
+    "https://www.teelingwhiskey.com/our-story/"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Pot stills for the malt component; a column still for the grain (sourced while the Dublin distillery matures its own stock)",
+   "distillations": "Not published for the sourced components",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Malted barley; corn and barley for the grain whiskey.",
+   "mash_bill": "50% malt, 50% grain",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "sourcing of the mature components"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "First-fill ex-bourbon, then ex-Flor de Caña rum casks",
+   "cask_size": "Not published.",
+   "char_toast": "Bourbon barrel char; level not published",
+   "years_in_cask": "Grain around 4 years, malt around 7, plus 6 months in rum casks",
+   "finishing_casks": "Ex-Flor de Caña rum, 6 months",
+   "chill_filtration": "Non-chill filtered",
+   "bottling_strength": "46%",
+   "not_published": [
+    "fermentation",
+    "yeast",
+    "char level",
+    "cask ratios"
+   ],
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Vanilla and fudge",
+   "aroma_mid": "Peach, apricot, orange blossom, cut grass",
+   "aroma_late": "Cinnamon and clove",
+   "texture_body": "Medium, slightly oily",
+   "sweetness": "Medium to high",
+   "acidity": "Low",
+   "bitterness": "Medium",
+   "astringency": "Medium",
+   "finish_length": "Medium to long",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "jameson-original",
+    "shared": "Both are blends at the entry end of the Irish shelf.",
+    "different": "Teeling is 46%, unchillfiltered, rum-finished and sweeter; Jameson is 40%, lighter and grainier.",
+    "substitute": "Yes, on price and on mood.",
+    "note": ""
+   },
+   {
+    "vs": "bushmills-black-bush",
+    "shared": "Both are sweet, darker blends.",
+    "different": "Black Bush gets its sweetness from sherry and malt; Teeling gets it from rum casks, so the fruit is tropical rather than dried.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "redbreast-12",
+    "shared": "Both are richer than a standard blend.",
+    "different": "Redbreast is pot still and spicy; Teeling is sweet and rummy with less spice.",
+    "substitute": "No: different jobs.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 8 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "why": "The Irish signature, and the only hot drink where the whiskey is the point rather than the warmth.",
+    "beginner_mistake": "Cream whipped stiff so it sinks instead of floating.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The everyday Irish serve in a Thai bar, and the cheapest way to show the whiskey to a guest.",
+    "beginner_mistake": "Warm soda and wet ice, which kills the carbonation in a minute.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 2 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the spirit with only sugar and bitters in the way.",
+    "beginner_mistake": "Too much syrup, which turns it into a liqueur drink.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "barbecue",
+    "rum cake",
+    "mango",
+    "dark chocolate"
+   ],
+   "avoid": [
+    "sashimi",
+    "delicate white fish"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Small batch",
+    "meaning": "No legal meaning; here it refers to 80-100 casks per batch.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey"
+   },
+   {
+    "term": "Non-chill filtered",
+    "meaning": "Not chilled before bottling, so the texture stays fuller.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Rum cask finish",
+    "meaning": "Six months in casks that held Flor de Caña rum; a finish, not a maturation.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 4,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 0,
+   "spicy": 2,
+   "floral": 2,
+   "fruity": 3,
+   "woody": 3,
+   "earthy": 1,
+   "alcohol_heat": 2
+  },
+  "all_expressions": [
+   {
+    "name": "Teeling Small Batch",
+    "abv": "46%",
+    "age": "No age statement",
+    "production_difference": "50/50 malt and grain, rum-cask finish",
+    "taste_difference": "The note above",
+    "when_to_use": "Neat, highball, Old Fashioned",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Teeling Single Grain",
+    "abv": "46%",
+    "age": "No age statement",
+    "production_difference": "Column-still corn and barley, wine-cask matured",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat, highball",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Teeling Single Malt",
+    "abv": "46%",
+    "age": "No age statement",
+    "production_difference": "Malt whiskey in a range of wine casks",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Teeling Pot Still",
+    "abv": "46%",
+    "age": "No age statement",
+    "production_difference": "Single pot still from the Dublin distillery",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat, cocktails",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Teeling Blackpitts",
+    "abv": "46%",
+    "age": "No age statement",
+    "production_difference": "Peated single malt, bourbon and Sauternes casks",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 8 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "glass": "Stemmed Irish coffee glass",
+    "adjustment": "45 ml, syrup at 8 ml and cream pourable rather than whipped: the rum-cask sweetness has to reach through the coffee.",
+    "source": "practice"
+   },
+   {
+    "name": "Irish Whiskey Sour",
+    "ratio": "50 ml whiskey, 25 ml lemon, 10 ml sugar syrup, 1 egg white (optional); dry shake then shake with ice",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "10 ml syrup; the rum-cask sweetness needs less sugar than a bourbon sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda; the rum-cask sweetness still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 2 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "2 ml syrup; the rum-cask sweetness does the work, so keep the sugar low.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whiskey, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the rum-cask sweetness can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whiskey, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the rum-cask sweetness needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "40 ml whiskey, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml whiskey to 25 ml Campari and 25 ml vermouth; the rum-cask sweetness holds up to the Campari at this ratio.",
+    "source": "practice"
+   },
+   {
+    "name": "Tipperary",
+    "ratio": "40 ml whiskey, 20 ml sweet vermouth, 20 ml green Chartreuse, 2 dashes Angostura; stir, orange peel",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml whiskey and 20 ml Chartreuse; the rum-cask sweetness and the Chartreuse herbs pull the same way.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whiskey, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink, and the rum-cask sweetness is lost.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whiskey, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the rum-cask sweetness and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whiskey, 8 ml sugar syrup, 8 mint leaves; build over crushed ice, churn until the cup frosts",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "8 ml syrup and a full cup of crushed ice; the rum-cask sweetness gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whiskey, 8 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "8 ml honey; less honey than a bourbon toddy, because the rum-cask sweetness is sweet enough.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1782",
+    "event": "Walter Teeling sets up a distillery on Marrowbone Lane, Dublin.",
+    "source": "https://www.teelingwhiskey.com/our-story/"
+   },
+   {
+    "year": "2012",
+    "event": "Jack and Stephen Teeling found the Teeling Whiskey Company.",
+    "source": "https://www.teelingwhiskey.com/our-story/"
+   },
+   {
+    "year": "2015",
+    "event": "The Newmarket distillery opens in the Liberties, the first new distillery in Dublin in over 125 years.",
+    "source": "https://teelingdistillery.com/news/teeling-whiskey-distillery-officially-opens-its-doors-today/"
+   }
+  ],
+  "guest_script": {
+   "thai": "ทีลิ่ง สมอลแบตช์ ครับ 46 ดีกรี ผ่านถังรัม กลิ่นวานิลลาและผลไม้เชอร์รี่ รสหวานกลม ใช้ทําไฮบอลล์หรือดื่ม neat ก็ได้ครับ",
+   "phonetic": "Teeling (TEE-ling)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Teeling Small Batch: 46%, finished in rum casks. Vanilla and cherry fruit, sweet and round. A highball or neat."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.diffordsguide.com/beer-wine-spirits/3714/teeling-small-batch-irish-whiskey",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "46% and non-chill filtered: unusually generous for an entry blend.",
+    "'Small batch' is a producer term with no legal definition.",
+    "Rum finish, not rum cask maturation."
+   ],
+   "good_vs_mediocre": [
+    "Good: rum and toffee over a real malt core, with tannin to finish.",
+    "Mediocre: sweet rum on a thin grain base."
+   ],
+   "misconceptions": [
+    "'Rum finish means it tastes of rum.' It tastes of the cask, not of the spirit.",
+    "'Small batch means limited.' It means 80-100 casks, made repeatedly."
+   ],
+   "bar_value": "Earns a place as the different Irish: 8-10 drinks, and a bottle that sells by the glass to curious guests."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "style_key": "irish-irish-blended",
+  "name_th": "ทีลิง สมอลแบตช์",
+  "family": "irish",
+  "hay": "teeling small batch ทีลิง สมอลแบตช์ blended irish whiskey dublin irish-irish-blended",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.teeling-small-batch.name_th": "ทีลิง สมอลแบตช์",
+   "b.teeling-small-batch.style_family": "เบลนด์ไอริช",
+   "b.teeling-small-batch.what_makes_it_different": "เบลนด์มอลต์และเกรน 50/50 ที่ finish หกเดือนในถังรัม Flor de Caña บรรจุที่ 46% โดยไม่กรองเย็นและไม่เติมสี: การ finish ด้วยรัมคือจุดขาย และมันหายากในไอริชวิสกี้",
+   "b.teeling-small-batch.tasting.overall": "หวาน กลิ่นรัม และรสเต็ม พร้อมแทนนินพอไม่ให้เลี่ยน 46% ทำงานจริงในขวดนี้",
+   "b.teeling-small-batch.bartender_use.role": "ไอริช finish รัม สำหรับแขกที่อยากได้อะไรหวานและต่าง และเป็นขวดที่ทำไฮบอลล์ได้ดีที่ 46%",
+   "b.teeling-small-batch.bartender_use.thai_bar_note": "ความหวานและกลิ่นรัมเข้ากับปากคนไทย และ 46% ยืนได้ในไฮบอลล์ท่ามกลางอากาศร้อน เป็นขวดที่ดีสำหรับแนะนำเป็นแก้ว",
+   "b.teeling-small-batch.selection_guide.bar_value": "ควรมีเป็นไอริชที่ต่างจากพวก ประมาณ 8-10 แก้ว และขายเป็นแก้วให้แขกที่อยากลองได้",
+   "b.teeling-small-batch.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.teeling-small-batch.history.why": "วอลเตอร์ ทีลิ่งมีโรงกลั่นอยู่ที่ถนนแมโรว์โบนปี 1782 สองศตวรรษต่อมาครอบครัวซื้อสปิริตมาปิดท้ายในถังแปลก ๆ แล้วสร้างโรงกลั่นห่างจากที่เดิมไม่กี่ถนน",
+   "b.teeling-small-batch.production.method": "เกรนวิสกี้อายุสี่ปีราวสองในสามกับมอลต์วิสกี้อายุเจ็ดปีหนึ่งในสาม ส่วนใหญ่เอกซ์เบอร์เบินรุ่นแรก เบลนด์แล้วปิดท้ายหกเดือนในถังรัมฟลอร์ เดอ คานญา แบทช์ละ 80-100 ถัง",
+   "b.teeling-small-batch.production.defining_step": "ถังรัม หกเดือนพอที่จะใส่ผลไม้แห้ง ทอฟฟี่ และกลิ่นรัมลูกเกดทับบนมอลต์โดยไม่กลบมัน",
+   "b.teeling-small-batch.tasting.nose": "วานิลลา ฟัดจ์ พีช แอปริคอต และดอกส้ม กับหญ้าเพิ่งตัด อบเชย และกานพลู เติมน้ำจะได้แอปเปิลอบ",
+   "b.teeling-small-batch.tasting.palate": "ทอฟฟี่และวานิลลาฟัดจ์ กับช็อกโกแลตถั่ว ไอศกรีมรัมลูกเกด แทนนินไม้ที่ทำให้แห้ง ลูกจันทน์เทศ และอบเชย เติมน้ำจะได้สมุนไพรมากขึ้น",
+   "b.teeling-small-batch.tasting.finish": "รัมลูกเกด วานิลลา และทอฟฟี่ กับลูกจันทน์เทศแห้งและโอ๊คอบเชยค้าง",
+   "b.teeling-small-batch.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.teeling-small-batch.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
