@@ -1,0 +1,477 @@
+{
+ "en": {
+  "id": "high-west-double-rye",
+  "name": "High West Double Rye",
+  "abv": "46%",
+  "abv_note": "46% (92 proof) in the US.",
+  "country": "USA",
+  "region": "Park City, Utah (High West Distillery); whiskey sourced",
+  "base_material": "Rye and malted barley, with corn in the older component",
+  "style_family": "Rye whiskey (blend of two ryes)",
+  "what_makes_it_different": "A blend of a young 95% rye and a 16-year-old barely-legal rye: rye spice and mint with anise and gin-like botanicals, at a price that made it a bartender's staple.",
+  "production": {
+   "method": "A blend of two straight rye whiskeys, one 2 years old at 95% rye and 5% barley, one 16 years old at 53% rye with corn, both sourced and batched at High West.",
+   "ageing": "A blend of a 2-year and a 16-year rye.",
+   "defining_step": "Blending a very high-rye young whiskey with an old, low-rye one, which gives spice and depth at once."
+  },
+  "whiskey_spec": {
+   "type": "Blend of straight rye whiskeys",
+   "age_statement": "A blend of 2-year and 16-year rye",
+   "mash_bill": "2-year: 95% rye, 5% barley; 16-year: 53% rye, 37% corn, plus other grains",
+   "new_charred_oak": "New charred American oak",
+   "filtration": "Not stated",
+   "colouring": "No colouring permitted",
+   "bottling_strength": "46% (92 proof)"
+  },
+  "tasting": {
+   "nose": "Rye spice, apple cinnamon, brewed apple cider and mint.",
+   "palate": "Botanicals, anise and something almost gin-like, with the spice of a rye but very little burn, so the flavours come forward.",
+   "finish": "Longer and lingering with plenty of spice but still little burn.",
+   "overall": "Rye spice without the burn, with anise and gin-like botanicals: one of the most distinctive ryes at its price.",
+   "source": "https://www.breakingbourbon.com/review/high-west-double-rye"
+  },
+  "bartender_use": {
+   "role": "The bartender's rye",
+   "classic_drinks": [
+    "Manhattan",
+    "Old Fashioned",
+    "Whiskey Sour"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a sweet, corn-forward whiskey",
+    "Neat pours for someone expecting a classic rye"
+   ],
+   "thai_bar_note": "A good value rye for a Manhattan in Thailand, where rye is scarce; the mint and anise make a distinctive drink."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "apple"
+    ],
+    "botanicals_herbs": [
+     "mint",
+     "anise"
+    ],
+    "spices": [
+     "rye",
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "demerara"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "cherry"
+    ],
+    "botanicals_herbs": [
+     "rosemary"
+    ],
+    "spices": [
+     "clove"
+    ],
+    "sweet_syrups": [
+     "honey"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "cola"
+    ]
+   },
+   "avoid": [
+    "Cream",
+    "Heavy fruit juice"
+   ],
+   "note": "Tasting comes from a named review; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "Limited in Thailand through specialist importers; no single retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.breakingbourbon.com/review/high-west-double-rye",
+    "publisher": "Breaking Bourbon",
+    "supports": "Nose, palate, finish; 92 proof; the 2-year 95% rye and 16-year 53% rye blend"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "partial",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "High West Distillery",
+   "year": "Double Rye has been a core bottling since the early 2010s",
+   "place": "Park City, Utah",
+   "why": "High West built its range by blending sourced whiskeys before its own distillery came on stream, and Double Rye paired a young, very high-rye whiskey with a much older, lower-rye one to get spice and depth at a low price.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/high-west-double-rye"
+   ],
+   "confidence": "verified"
+  },
+  "distillation_detail": {
+   "stills": "Column still and doubler at the sourcing distilleries; High West now also distils in Utah.",
+   "distillations": "Distilled once through a column still, then through a doubler.",
+   "heads_tails_cut": "Not published.",
+   "water_source": "Not published.",
+   "raw_material_detail": "Rye, barley and corn in the older component.",
+   "mash_bill": "95/5 young rye and 53/37 old rye.",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "proportions of the blend"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/high-west-double-rye"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "New charred American oak.",
+   "cask_size": "Standard 53-gallon barrels.",
+   "char_toast": "Charred.",
+   "years_in_cask": "2 years and 16 years, blended.",
+   "finishing_casks": "None.",
+   "chill_filtration": "Not stated.",
+   "bottling_strength": "46% (92 proof).",
+   "not_published": [
+    "fermentation",
+    "char level",
+    "blend ratio"
+   ],
+   "sources": [
+    "https://www.breakingbourbon.com/review/high-west-double-rye"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Rye spice and mint.",
+   "aroma_mid": "Apple and cinnamon.",
+   "aroma_late": "Anise and botanicals.",
+   "texture_body": "Medium.",
+   "sweetness": "Medium.",
+   "acidity": "Low.",
+   "bitterness": "Medium.",
+   "astringency": "Medium.",
+   "finish_length": "Medium-long.",
+   "sources": [
+    "https://www.breakingbourbon.com/review/high-west-double-rye"
+   ],
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whisky and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "confidence": "verified"
+  },
+  "category_comparison": [
+   {
+    "vs": "sazerac-rye",
+    "shared": "Both are mixing ryes.",
+    "different": "Double Rye is minty, anise-like and softer; Sazerac is pepperier and drier.",
+    "substitute": "Yes.",
+    "note": ""
+   },
+   {
+    "vs": "bulleit-rye",
+    "shared": "Both are high-rye.",
+    "different": "Double Rye has more botanicals and less burn; Bulleit Rye is drier and spicier.",
+    "substitute": "Yes.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "why": "Its spice and botanicals make a distinctive Manhattan.",
+    "beginner_mistake": "A very sweet vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Rye spice and mint suit the drink.",
+    "beginner_mistake": "Too much syrup.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "why": "Mint and lemon work.",
+    "beginner_mistake": "Under-shaking.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "barbecue",
+    "pastrami",
+    "strong cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "delicate desserts"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Blend of straight ryes",
+    "meaning": "A mix of two or more straight rye whiskeys.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   },
+   {
+    "term": "Barely legal rye",
+    "meaning": "A rye just over the 51% minimum.",
+    "source": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-5"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 2,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 1,
+   "spicy": 4,
+   "floral": 2,
+   "fruity": 2,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Double Rye",
+    "abv": "46%",
+    "age": "Blend of 2 and 16 years",
+    "production_difference": "Blend of two ryes",
+    "taste_difference": "Rye spice, mint, anise",
+    "when_to_use": "Mixing, sipping",
+    "thai_availability": "Limited in Thailand"
+   },
+   {
+    "name": "High West Rendezvous Rye",
+    "abv": "46%",
+    "age": "Blend of older ryes",
+    "production_difference": "Higher rye, older",
+    "taste_difference": "Drier, spicier",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   },
+   {
+    "name": "High West Campfire",
+    "abv": "46%",
+    "age": "Blend",
+    "production_difference": "Rye, bourbon and peated malt",
+    "taste_difference": "Smoke and spice",
+    "when_to_use": "Sipping",
+    "thai_availability": "Not verified in Thailand"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whisky, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml, 120 ml soda; mint and anise read long.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whisky, 5 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "60 ml, 5 ml syrup; rye spice and mint suit it.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Sour",
+    "ratio": "50 ml whisky, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "50 ml, 25 ml lemon, 12 ml syrup; mint and lemon work.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whisky, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 25 ml vermouth; its spice takes a fuller vermouth.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whisky, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "40 ml with 15 ml Drambuie; honey and anise work.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whisky, 20 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "50 ml with 15 ml amaretto; almond and anise work.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whisky, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "50 ml with 20 ml vermouth; the best use of this bottle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "30 ml whisky, 30 ml Campari, 30 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "30 ml to 30/30; spice and Campari work.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whisky, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "60 ml, 7.5 ml syrup; mint on mint works here.",
+    "source": "practice"
+   },
+   {
+    "name": "Penicillin",
+    "ratio": "50 ml whisky, 20 ml lemon, 15 ml honey-ginger syrup, 5 ml Islay whisky float; shake the first three",
+    "method": "Shake, float",
+    "glass": "Rocks",
+    "adjustment": "50 ml with a smoky float; the spice carries the drink.",
+    "source": "practice"
+   },
+   {
+    "name": "Blood and Sand",
+    "ratio": "25 ml whisky, 25 ml sweet vermouth, 25 ml Cherry Heering, 25 ml orange juice; shake",
+    "method": "Shake",
+    "glass": "Coupe",
+    "adjustment": "25 ml equal parts; anise and cherry are odd.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whisky, 15 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "50 ml, 12 ml honey, lemon; spice and honey suit hot water.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "2010s",
+    "event": "Double Rye becomes a core High West bottling.",
+    "source": "https://www.breakingbourbon.com/review/high-west-double-rye"
+   },
+   {
+    "year": "Today",
+    "event": "A blend of 2-year 95% rye and 16-year rye at 92 proof.",
+    "source": "https://www.breakingbourbon.com/review/high-west-double-rye"
+   }
+  ],
+  "guest_script": {
+   "thai": "ไฮเวสต์ ดับเบิลไรย์ ครับ ไรวิสกี้ผสมสองอายุ 46 เปอร์เซ็นต์ กลิ่นสะระแหน่ แอนนิส และแอปเปิล รสเผ็ดแต่ไม่ร้อน ใช้ทำแมนฮัตตันครับ",
+   "phonetic": "High West Double Rye: hai west dap-bun rai",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "High West Double Rye: a blend of two ages at 46%. Mint, anise and apple; spicy without the burn. Use it in a Manhattan."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.breakingbourbon.com/review/high-west-double-rye",
+   "confidence": "none",
+   "note": "No bottle image captured for this page; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "46% (92 proof), a blend of a 2-year and a 16-year rye.",
+    "It is soft for a rye: the age statement is a blend, not a minimum."
+   ],
+   "good_vs_mediocre": [
+    "Good: rye spice, mint, apple cider, anise and little burn.",
+    "Mediocre: raw young rye with a soapy anise edge."
+   ],
+   "misconceptions": [
+    "'Rye must be 100% rye.' It must be at least 51%.",
+    "'A 16-year on the label means the bottle is 16 years.' It is a blend."
+   ],
+   "bar_value": "Earns a place as the bartender's rye: 10+ drinks."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "verified",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified",
+   "guest_script": "agent-written Thai",
+   "images": "url from the cited page",
+   "selection_guide": "practice"
+  },
+  "american_group": "Rye whiskey",
+  "style_key": "american-rye",
+  "name_th": "ไฮเวสต์ ดับเบิลไรย์",
+  "family": "american",
+  "hay": "high west double rye ไฮเวสต์ ดับเบิลไรย์ rye whiskey (blend of two ryes) park city, utah (high west distillery); whiskey sourced american-rye",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.high-west-double-rye.name_th": "ไฮเวสต์ ดับเบิลไรย์",
+   "b.high-west-double-rye.style_family": "ไรย์วิสกี้",
+   "b.high-west-double-rye.what_makes_it_different": "เบลนด์ของไรย์ 95% อายุน้อยกับไรย์ 16 ปีที่ barely legal: เครื่องเทศไรย์และมินต์กับแอนนิสและกลิ่นสมุนไพรแบบจิน ในราคาที่ทำให้มันเป็นของประจำของบาร์เทนเดอร์",
+   "b.high-west-double-rye.tasting.overall": "เครื่องเทศไรย์ที่ไม่แสบ ด้วยแอนนิสและสมุนไพรแบบจิน เป็นไรย์ที่โดดเด่นที่สุดตัวหนึ่งในราคานี้",
+   "b.high-west-double-rye.bartender_use.role": "ไรย์ของบาร์เทนเดอร์",
+   "b.high-west-double-rye.bartender_use.thai_bar_note": "เป็นไรย์คุ้มค่าสำหรับแมนฮัตตันในไทยที่ไรย์หายาก มินต์และแอนนิสทำให้ดริงก์มีเอกลักษณ์",
+   "b.high-west-double-rye.selection_guide.bar_value": "ควรมีเป็นไรย์ของบาร์เทนเดอร์ ประมาณ 10 แก้วขึ้นไป",
+   "b.high-west-double-rye.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.high-west-double-rye.history.why": "ไฮเวสต์สร้างไลน์จากวิสกี้ที่ซื้อมาเบลนด์ก่อนที่โรงกลั่นของตัวเองจะเดินเครื่อง และดับเบิลไรย์จับวิสกี้ไรย์สูงอายุน้อยคู่กับตัวที่แก่กว่ามากและไรย์ต่ำกว่า เพื่อให้ได้เครื่องเทศและความลึกในราคาต่ำ",
+   "b.high-west-double-rye.production.method": "เบลนด์ไรย์สเตรทสองตัว ตัวหนึ่งอายุ 2 ปี ไรย์ 95% บาร์เลย์ 5% อีกตัวอายุ 16 ปี ไรย์ 53% กับข้าวโพด ทั้งคู่ซื้อมาและเบลนด์ที่ไฮเวสต์",
+   "b.high-west-double-rye.production.defining_step": "การเบลนด์ไรย์อายุน้อยที่ไรย์สูงกับตัวแก่ที่ไรย์ต่ำ ซึ่งให้ทั้งเครื่องเทศและความลึกพร้อมกัน",
+   "b.high-west-double-rye.tasting.nose": "เครื่องเทศไรย์ แอปเปิลอบเชย ไซเดอร์แอปเปิลต้ม และมิ้นต์",
+   "b.high-west-double-rye.tasting.palate": "สมุนไพร แอนนิส และอะไรที่เกือบเหมือนจิน กับเครื่องเทศแบบไรย์แต่แทบไม่ร้อน รสจึงออกมาชัด",
+   "b.high-west-double-rye.tasting.finish": "ยาวและค้าง มีเครื่องเทศเต็มแต่ยังร้อนน้อย",
+   "b.high-west-double-rye.thai_availability.note": "มีจำกัดในไทยผ่านผู้นำเข้าเฉพาะทาง แต่การตรวจรอบนี้ยังไม่ยืนยันรายการขายปลีกเจ้าใดเจ้าหนึ่ง",
+   "b.high-west-double-rye.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
