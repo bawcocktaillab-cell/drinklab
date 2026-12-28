@@ -17,6 +17,7 @@ const TH_COUNTRY = {
   'Netherlands': 'เนเธอร์แลนด์', 'New Zealand': 'นิวซีแลนด์', 'Nicaragua': 'นิการากัว',
   'Panama': 'ปานามา', 'Philippines': 'ฟิลิปปินส์', 'Puerto Rico': 'เปอร์โตริโก',
   'Scotland': 'สกอตแลนด์', 'Singapore': 'สิงคโปร์', 'South Africa': 'แอฟริกาใต้', 'Spain': 'สเปน',
+  'South Korea': 'เกาหลีใต้', 'Korea': 'เกาหลี', 'Republic of Korea': 'เกาหลีใต้', 'North Korea': 'เกาหลีเหนือ',
   'Sri Lanka': 'ศรีลังกา', 'Sweden': 'สวีเดน', 'Thailand': 'ไทย',
   'Trinidad and Tobago': 'ตรินิแดดและโตเบโก', 'Trinidad (bottled in France)': 'ตรินิแดด (บรรจุขวดในฝรั่งเศส)',
   'USA': 'สหรัฐอเมริกา', 'United States': 'สหรัฐอเมริกา', 'United Kingdom': 'สหราชอาณาจักร',
