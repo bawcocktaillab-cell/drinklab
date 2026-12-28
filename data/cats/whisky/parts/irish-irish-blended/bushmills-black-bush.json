@@ -1,0 +1,505 @@
+{
+ "en": {
+  "id": "bushmills-black-bush",
+  "name": "Bushmills Black Bush",
+  "abv": "40%",
+  "abv_note": "40% ABV.",
+  "country": "Ireland",
+  "region": "Bushmills, County Antrim, Northern Ireland",
+  "base_material": "Malted barley (malt); grain whiskey",
+  "style_family": "Blended Irish whiskey",
+  "what_makes_it_different": "An unusually malt-heavy blend: about 80% malt whiskey, some of it up to 18 years old and matured in oloroso sherry casks, with a sweet small-batch grain whiskey for softness.",
+  "production": {
+   "method": "Triple-distilled, unpeated malt whiskey (about 80% of the blend, aged up to 18 years in former oloroso sherry casks) married with a sweet small-batch grain whiskey, then matured in sherry and bourbon casks.",
+   "ageing": "No age statement; the malt component runs up to 18 years.",
+   "defining_step": "The sherry-cask malt at that proportion: it is the darkest and richest of the standard Bushmills bottlings and the reason the blend tastes of dried fruit rather than apple."
+  },
+  "whiskey_spec": {
+   "type": "Blended Irish whiskey",
+   "age_statement": "No age statement",
+   "mash_bill": "About 80% malted barley, plus grain whiskey",
+   "new_charred_oak": "No; oloroso sherry and ex-bourbon casks",
+   "filtration": "Not stated",
+   "colouring": "Plain caramel permitted; not stated whether used",
+   "bottling_strength": "40%"
+  },
+  "tasting": {
+   "nose": "Rich and ripe, with dark cooked black fruit: raisin, cocoa, praline and coconut.",
+   "palate": "Sweet start, then it firms up in the centre where nuts return, melting into chocolate and raisin. Chewy and tongue-coating, with some complexity.",
+   "finish": "Long and sweet.",
+   "overall": "Beautifully balanced: the most sherried of the standard Bushmills bottlings, and the one that drinks like a step up.",
+   "source": "https://www.whiskymag.com/tastings/7-bushmills/"
+  },
+  "bartender_use": {
+   "role": "The sherried Irish blend: the bottle for a guest who wants dark fruit without paying single malt money.",
+   "classic_drinks": [
+    "Old Fashioned",
+    "Irish Coffee",
+    "Whiskey Highball",
+    "Hot Toddy"
+   ],
+   "mixing_or_sipping": "Both",
+   "avoid": [
+    "Guests who want a light, dry whiskey",
+    "Long drinks where the sherry gets lost"
+   ],
+   "thai_bar_note": "A good winter or late-night pour in Thailand, and the one to offer a guest who says Irish whiskey is too light."
+  },
+  "pairings": {
+   "established": {
+    "fruit": [
+     "raisin",
+     "blackberry"
+    ],
+    "botanicals_herbs": [],
+    "spices": [
+     "cocoa",
+     "cinnamon"
+    ],
+    "sweet_syrups": [
+     "honey",
+     "demerara"
+    ],
+    "bitters": [
+     "Angostura"
+    ],
+    "other_spirits": [
+     "sweet vermouth"
+    ],
+    "mixers": [
+     "coffee",
+     "soda"
+    ]
+   },
+   "practice": {
+    "fruit": [
+     "orange"
+    ],
+    "botanicals_herbs": [
+     "mint"
+    ],
+    "spices": [
+     "nutmeg"
+    ],
+    "sweet_syrups": [
+     "maple"
+    ],
+    "bitters": [
+     "orange bitters"
+    ],
+    "other_spirits": [
+     "amaretto"
+    ],
+    "mixers": [
+     "ginger ale"
+    ]
+   },
+   "avoid": [
+    "Sashimi",
+    "Very smoky drinks"
+   ],
+   "note": "Tasting comes from a named source; the pairings are practice."
+  },
+  "thai_availability": {
+   "verified_listing": null,
+   "note": "No Thai retail listing verified in this pass."
+  },
+  "sources": [
+   {
+    "url": "https://www.whiskymag.com/tastings/7-bushmills/",
+    "publisher": "Whisky Magazine",
+    "supports": "Tasting notes and score (8.2)"
+   },
+   {
+    "url": "https://www.bushmills.eu/whiskeys/black-bush/",
+    "publisher": "Bushmills",
+    "supports": "Oloroso and bourbon casks, high malt proportion, tasting summary"
+   },
+   {
+    "url": "https://www.diffordsguide.com/beer-wine-spirits/1364/bushmills-black-bush",
+    "publisher": "Difford's Guide",
+    "supports": "80% malt up to 18 years, triple distillation, ownership, the 1608/1784 distinction"
+   },
+   {
+    "url": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf",
+    "publisher": "Drinks Ireland / Irish Whiskey Association, technical file for Irish Whiskey (GI)",
+    "supports": "Blended Irish whiskey definition"
+   }
+  ],
+  "confidence": {
+   "abv": "verified",
+   "production": "verified",
+   "tasting": "verified",
+   "pairings": "partial",
+   "history": "verified",
+   "distillation": "partial",
+   "fermentation_cask": "partial",
+   "tasting_deep": "partial",
+   "comparison": "partial",
+   "recipes": "partial",
+   "food": "partial",
+   "glossary": "partial"
+  },
+  "history": {
+   "founded_by": "The Old Bushmills Distillery Co.",
+   "year": "Originally sold as Bushmills Liqueur Whiskey; the Black Bush name came from customers",
+   "place": "Bushmills, County Antrim",
+   "why": "It exists because the distillery had old sherry-cask malt to use, and the blend of that malt with a sweet grain whiskey became the house's richer everyday bottling.",
+   "sources": [
+    "https://www.whiskymag.com/tastings/7-bushmills/",
+    "https://www.bushmills.eu/whiskeys/black-bush/"
+   ],
+   "confidence": "partial"
+  },
+  "distillation_detail": {
+   "stills": "Copper pot stills for the malt; a column still for the grain",
+   "distillations": "Triple distilled",
+   "heads_tails_cut": "Not published.",
+   "water_source": "The River Bush",
+   "raw_material_detail": "Unpeated malted barley; grain whiskey for the balance.",
+   "mash_bill": "About 80% malted barley, plus grain whiskey",
+   "not_published": [
+    "cut points",
+    "fermentation time",
+    "exact blend ratio",
+    "component ages"
+   ],
+   "sources": [
+    "https://www.whiskymag.com/tastings/7-bushmills/"
+   ],
+   "confidence": "partial"
+  },
+  "fermentation_and_cask": {
+   "fermentation": "Not published.",
+   "yeast": "Not published.",
+   "cask_wood": "Oloroso sherry casks for the malt; ex-bourbon for the grain and the balance",
+   "cask_size": "Not published.",
+   "char_toast": "Not published.",
+   "years_in_cask": "Malt up to 18 years; no age statement",
+   "finishing_casks": "None stated",
+   "chill_filtration": "Not stated",
+   "bottling_strength": "40%",
+   "not_published": [
+    "fermentation",
+    "yeast",
+    "char level",
+    "component ages"
+   ],
+   "sources": [
+    "https://www.whiskymag.com/tastings/7-bushmills/"
+   ],
+   "confidence": "partial"
+  },
+  "tasting_deep": {
+   "aroma_initial": "Dark cooked fruit and raisin",
+   "aroma_mid": "Cocoa, praline, coconut",
+   "aroma_late": "Chocolate and nut",
+   "texture_body": "Medium, chewy",
+   "sweetness": "Medium",
+   "acidity": "Low",
+   "bitterness": "Medium",
+   "astringency": "Low",
+   "finish_length": "Long",
+   "how_to_taste": {
+    "glass": "Copita or tulip glass",
+    "temperature": "18-20 C; a few drops of water at 40% or above, more at cask strength",
+    "water": "Water opens most whiskey and tames cask strength; add it in drops"
+   },
+   "basis": "Layer wording is a re-reading of the cited note; the layer structure is interpretation and the tasting method is standard practice.",
+   "sources": [
+    "https://www.whiskymag.com/tastings/7-bushmills/"
+   ],
+   "confidence": "partial"
+  },
+  "category_comparison": [
+   {
+    "vs": "bushmills-original",
+    "shared": "Same distillery and the same malt base.",
+    "different": "Black Bush is older, sherried and about 80% malt; Original is lighter, appley and grainier.",
+    "substitute": "No: Black Bush is the upgrade.",
+    "note": ""
+   },
+   {
+    "vs": "jameson-black-barrel",
+    "shared": "Both are the darker upgrade of a standard Irish blend.",
+    "different": "Black Bush is malt and sherry, so dried fruit and chocolate; Black Barrel is grain and char, so vanilla and oak.",
+    "substitute": "Yes, on character rather than price.",
+    "note": ""
+   },
+   {
+    "vs": "redbreast-12",
+    "shared": "Both are sherry-influenced and fuller than the entry blends.",
+    "different": "Redbreast is single pot still with no grain and more spice; Black Bush is softer and sweeter.",
+    "substitute": "No: Redbreast is the step up in weight.",
+    "note": ""
+   }
+  ],
+  "must_know_recipes": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "why": "The Irish signature, and the only hot drink where the whiskey is the point rather than the warmth.",
+    "beginner_mistake": "Cream whipped stiff so it sinks instead of floating.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "why": "The everyday Irish serve in a Thai bar, and the cheapest way to show the whiskey to a guest.",
+    "beginner_mistake": "Warm soda and wet ice, which kills the carbonation in a minute.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 4 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "why": "Shows the spirit with only sugar and bitters in the way.",
+    "beginner_mistake": "Too much syrup, which turns it into a liqueur drink.",
+    "source": "practice"
+   }
+  ],
+  "food_pairing": {
+   "works_with": [
+    "roast pork",
+    "duck",
+    "dark chocolate",
+    "blue cheese"
+   ],
+   "avoid": [
+    "sashimi",
+    "light salads"
+   ],
+   "basis": "practice"
+  },
+  "label_glossary": [
+   {
+    "term": "Black Bush",
+    "meaning": "A customer nickname that became the brand name; the original label read Bushmills Liqueur Whiskey.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/1364/bushmills-black-bush"
+   },
+   {
+    "term": "Oloroso",
+    "meaning": "A dry, dark sherry; casks that held it give dried fruit and nut to whiskey.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   },
+   {
+    "term": "Blended Irish whiskey",
+    "meaning": "Two or more Irish types combined.",
+    "source": "https://www.ibec.ie/drinksireland/-/media/documents/drinks-ireland-new-website/irish-whiskey-technical/irish-whiskey-technical-file.pdf"
+   }
+  ],
+  "intensity_scores": {
+   "scale": "0-5",
+   "basis": "Inferred from the cited tasting note and the ABV; not lab-measured.",
+   "sweet": 3,
+   "sour": 0,
+   "bitter": 2,
+   "smoky": 0,
+   "spicy": 1,
+   "floral": 1,
+   "fruity": 3,
+   "woody": 2,
+   "earthy": 1,
+   "alcohol_heat": 1
+  },
+  "all_expressions": [
+   {
+    "name": "Bushmills Black Bush",
+    "abv": "40%",
+    "age": "No age statement",
+    "production_difference": "About 80% malt, up to 18 years, oloroso and bourbon",
+    "taste_difference": "The note above",
+    "when_to_use": "Neat, over ice, Old Fashioned",
+    "thai_availability": "Not verified"
+   },
+   {
+    "name": "Bushmills Black Bush (travel retail)",
+    "abv": "Not stated on the sources checked",
+    "age": "No age statement",
+    "production_difference": "Same recipe in different bottle sizes",
+    "taste_difference": "Not published on the pages checked",
+    "when_to_use": "Neat",
+    "thai_availability": "Not verified"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Irish Coffee",
+    "ratio": "45 ml whiskey, 120 ml hot coffee, 10 ml sugar syrup, 30 ml lightly whipped cream floated; build in a warmed glass",
+    "method": "Build",
+    "glass": "Stemmed Irish coffee glass",
+    "adjustment": "45 ml, syrup at 10 ml and cream pourable rather than whipped: the sherry character has to reach through the coffee.",
+    "source": "practice"
+   },
+   {
+    "name": "Irish Whiskey Sour",
+    "ratio": "50 ml whiskey, 25 ml lemon, 15 ml sugar syrup, 1 egg white (optional); dry shake then shake with ice",
+    "method": "Shake",
+    "glass": "Rocks or coupe",
+    "adjustment": "15 ml syrup; the sherry character needs less sugar than a bourbon sour.",
+    "source": "practice"
+   },
+   {
+    "name": "Whiskey Highball",
+    "ratio": "45 ml whiskey, 120 ml soda over ice, lemon or orange peel in the glass",
+    "method": "Build",
+    "glass": "Highball",
+    "adjustment": "45 ml to 120 ml soda; the sherry character still reads at this dilution, which is the point of a highball.",
+    "source": "practice"
+   },
+   {
+    "name": "Old Fashioned",
+    "ratio": "60 ml whiskey, 4 ml sugar syrup, 2 dashes Angostura; stir over ice, orange peel",
+    "method": "Stir",
+    "glass": "Rocks with one big cube",
+    "adjustment": "4 ml syrup; the sherry character does the work, so keep the sugar low.",
+    "source": "practice"
+   },
+   {
+    "name": "Manhattan",
+    "ratio": "50 ml whiskey, 20 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "20 ml vermouth; a dry vermouth, and the sherry character can take the full pour.",
+    "source": "practice"
+   },
+   {
+    "name": "Rob Roy",
+    "ratio": "50 ml whiskey, 25 ml sweet vermouth, 2 dashes Angostura; stir, cherry",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "25 ml vermouth; a medium-bodied vermouth at that level, because the sherry character needs the wine to fill its middle.",
+    "source": "practice"
+   },
+   {
+    "name": "Boulevardier",
+    "ratio": "35 ml whiskey, 25 ml Campari, 25 ml sweet vermouth; stir, orange peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "35 ml whiskey to 25 ml Campari and 25 ml vermouth; keep the whiskey at 35 ml or the Campari wins.",
+    "source": "practice"
+   },
+   {
+    "name": "Tipperary",
+    "ratio": "40 ml whiskey, 20 ml sweet vermouth, 20 ml green Chartreuse, 2 dashes Angostura; stir, orange peel",
+    "method": "Stir",
+    "glass": "Coupe",
+    "adjustment": "40 ml whiskey and 20 ml Chartreuse; the sherry character and the Chartreuse herbs pull the same way.",
+    "source": "practice"
+   },
+   {
+    "name": "Rusty Nail",
+    "ratio": "40 ml whiskey, 20 ml Drambuie; stir over ice, lemon peel",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "20 ml Drambuie; more turns it into a liqueur drink, and the sherry character is lost.",
+    "source": "practice"
+   },
+   {
+    "name": "Godfather",
+    "ratio": "50 ml whiskey, 15 ml amaretto; stir over ice",
+    "method": "Stir",
+    "glass": "Rocks",
+    "adjustment": "15 ml amaretto; the sherry character and the almond sit in the same family.",
+    "source": "practice"
+   },
+   {
+    "name": "Mint Julep",
+    "ratio": "60 ml whiskey, 10 ml sugar syrup, 8 mint leaves; build over crushed ice, churn until the cup frosts",
+    "method": "Build over crushed ice",
+    "glass": "Julep cup",
+    "adjustment": "10 ml syrup and a full cup of crushed ice; the sherry character gives it enough body to survive the ice.",
+    "source": "practice"
+   },
+   {
+    "name": "Hot Toddy",
+    "ratio": "50 ml whiskey, 10 ml honey, 20 ml lemon, 100 ml hot water, clove; build in a mug",
+    "method": "Build",
+    "glass": "Mug",
+    "adjustment": "10 ml honey; less honey than a bourbon toddy, because the sherry character is sweet enough.",
+    "source": "practice"
+   }
+  ],
+  "history_timeline": [
+   {
+    "year": "1608",
+    "event": "The Bushmills licence is granted.",
+    "source": "https://bushmills.com/pages/legacy"
+   },
+   {
+    "year": "1784",
+    "event": "The present distillery operation begins.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/1364/bushmills-black-bush"
+   },
+   {
+    "year": "2014",
+    "event": "Proximo Spirits takes over the brand.",
+    "source": "https://www.diffordsguide.com/beer-wine-spirits/73/bushmills-original"
+   }
+  ],
+  "guest_script": {
+   "thai": "บุชมิลส์ แบล็ค บุช ครับ หอมผลไม้แห้งและช็อกโกแลต เข้มกว่าตัวออริจินอล เหมาะดื่ม neat หรือใส่น้ำแข็งก้อนใหญ่ครับ",
+   "phonetic": "Black Bush (blak boosh)",
+   "note": "Written in Thai from the sourced facts and translated into English by the agent; have a native speaker read it once before client use.",
+   "english": "Bushmills Black Bush: dried fruit and chocolate, fuller than the Original. Neat or over a big ice cube."
+  },
+  "images": {
+   "bottle_image_url": null,
+   "source_page": "https://www.whiskymag.com/tastings/7-bushmills/",
+   "confidence": "none",
+   "note": "No bottle image captured; no guide image substituted."
+  },
+  "selection_guide": {
+   "label_checks": [
+    "No age statement, though the malt inside runs up to 18 years.",
+    "'High malt' is a producer description, not a legal category.",
+    "40%: the same strength as the Original."
+   ],
+   "good_vs_mediocre": [
+    "Good: dried fruit and chocolate with a long, clean finish.",
+    "Mediocre: sweet sherry over a thin grain base."
+   ],
+   "misconceptions": [
+    "'Black Bush is a liqueur.' The old name said liqueur whiskey; it is a blend, not a sweetened liqueur.",
+    "'Black means heavily peated.' It means dark sherry casks."
+   ],
+   "bar_value": "Earns a place as the sherried Irish: 8-10 drinks, and it carries an Old Fashioned."
+  },
+  "confidence_layer3": {
+   "intensity_scores": "inferred",
+   "all_expressions": "partial",
+   "cocktails": "ratio practice, adjustment practice",
+   "history_timeline": "verified where sourced",
+   "guest_script": "agent-written Thai",
+   "images": "none captured",
+   "selection_guide": "practice"
+  },
+  "style_key": "irish-irish-blended",
+  "name_th": "บุชมิลส์ แบล็ก บุช",
+  "family": "irish",
+  "hay": "bushmills black bush บุชมิลส์ แบล็ก บุช blended irish whiskey bushmills, county antrim, northern ireland irish-irish-blended",
+  "i18n_source": "en"
+ },
+ "th": {
+  "fields": {
+   "b.bushmills-black-bush.name_th": "บุชมิลส์ แบล็ก บุช",
+   "b.bushmills-black-bush.style_family": "เบลนด์ไอริช",
+   "b.bushmills-black-bush.what_makes_it_different": "เบลนด์ที่มอลต์หนักผิดปกติ: มอลต์ราว 80% บางส่วนอายุถึง 18 ปีและบ่มในถังเชอร์รีออโลโรโซ พร้อมเกรนสมอลแบตช์หวานเพื่อความนุ่ม",
+   "b.bushmills-black-bush.tasting.overall": "สมดุลสวย เป็นรุ่นที่เชอร์รีชัดที่สุดในบุชมิลส์มาตรฐาน และเป็นขวดที่ดื่มเหมือนก้าวขึ้น",
+   "b.bushmills-black-bush.bartender_use.role": "เบลนด์ไอริชสายเชอร์รี สำหรับแขกที่อยากได้ผลไม้เข้มโดยไม่ต้องจ่ายราคาซิงเกิลมอลต์",
+   "b.bushmills-black-bush.bartender_use.thai_bar_note": "เป็นขวดสำหรับฤดูหนาวหรือดื่มดึกในไทย และเป็นขวดที่เสนอแขกที่บอกว่าไอริชวิสกี้เบาเกินไป",
+   "b.bushmills-black-bush.selection_guide.bar_value": "ควรมีเป็นไอริชสายเชอร์รี ประมาณ 8-10 แก้ว และรับโอลด์แฟชั่นได้",
+   "b.bushmills-black-bush.tasting_deep.basis": "ถ้อยคำแต่ละชั้นคือการอ่านซ้ำจากโน้ตที่อ้างอิง โครงชั้นเป็นการตีความ และวิธีชิมเป็นวิธีมาตรฐาน",
+   "b.bushmills-black-bush.history.why": "มันมีอยู่เพราะโรงกลั่นมีมอลต์ถังเชอร์รีเก่า ๆ ที่ต้องใช้ และการเบลนด์มอลต์นั้นกับเกรนวิสกี้หวานก็กลายเป็นขวดประจำวันตัวเข้มของบ้าน",
+   "b.bushmills-black-bush.production.method": "มอลต์วิสกี้ไม่รมควันกลั่นสามครั้ง (ราว 80% ของเบลนด์ บ่มได้ถึง 18 ปีในถังอดีตโอโลโรโซเชอร์รี) ผสมกับเกรนวิสกี้แบทช์เล็กหวาน แล้วบ่มในถังเชอร์รีและเบอร์เบิน",
+   "b.bushmills-black-bush.production.defining_step": "มอลต์ถังเชอร์รีในสัดส่วนนั้น: มันเป็นขวดที่เข้มและเต็มที่สุดในบรรดาบุชมิลส์มาตรฐาน และเป็นเหตุผลที่เบลนด์ออกรสผลไม้แห้งไม่ใช่แอปเปิล",
+   "b.bushmills-black-bush.tasting.nose": "เข้มและสุกงอม กับผลไม้ดำสุก: ลูกเกด โกโก้ พราลีน และมะพร้าว",
+   "b.bushmills-black-bush.tasting.palate": "เริ่มหวานแล้วกระชับขึ้นตรงกลางที่มีถั่วกลับมา ละลายเป็นช็อกโกแลตและลูกเกด เคี้ยวได้และเคลือบลิ้น มีความซับซ้อน",
+   "b.bushmills-black-bush.tasting.finish": "ยาวและหวาน",
+   "b.bushmills-black-bush.thai_availability.note": "การตรวจรอบนี้ยังไม่พบรายการขายปลีกในไทยที่ยืนยันได้",
+   "b.bushmills-black-bush.guest_script.note": "เขียนเป็นภาษาไทยจากข้อเท็จจริงที่อ้างอิง แล้วแปลเป็นอังกฤษโดยเอเจนต์ ควรให้เจ้าของภาษาตรวจอีกครั้งก่อนใช้กับลูกค้า"
+  }
+ }
+}
