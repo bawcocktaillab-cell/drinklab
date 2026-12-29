@@ -165,7 +165,7 @@ function eraSection(d) {
        <div class="kv"><div class="k">${esc(g2('ปี', 'Year'))}</div><div class="v">${(e.year && e.year !== 'not established') ? `<b>${esc(e.year)}</b> · ${esc(precisionLabel(e.year_precision))}` : naVal(e.year, 'ไม่ทราบปี', 'not established')}</div></div>
        <div class="kv"><div class="k">${esc(g2('ผู้สร้าง', 'Creator'))}</div><div class="v">${naVal(e.creator, 'ไม่ทราบผู้สร้าง', 'not established')}</div></div>
        <div class="kv"><div class="k">${esc(g2('บาร์ / ที่มา', 'Bar / origin'))}</div><div class="v">${esc(placeTH(naVal(e.bar, 'ไม่ทราบที่มา', 'not established')))}</div></div>
-       ${e.era_note ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุยุค', 'Era note'))}</div><div class="v" style="font-size:13px">${esc(e.era_note)}</div></div>` : ''}`
+       ${(isTH() ? (e.era_note_th || e.era_note) : e.era_note) ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุยุค', 'Era note'))}</div><div class="v" style="font-size:13px">${esc(isTH() ? (e.era_note_th || e.era_note) : e.era_note)}</div></div>` : ''}`
     : `<p class="f">${esc(g2('ยังไม่มีข้อมูลยุคของสูตรนี้', 'No era recorded for this recipe.'))}</p>`;
   const garnish = e
     ? `<div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${esc(isTH() && e.garnish && !/[\u0e00-\u0e7f]/.test(e.garnish) ? ingTH(e.garnish) : naVal(e.garnish, 'ไม่มีข้อมูลเครื่องตกแต่ง', 'not established'))} ${garnishChip(e.garnish_basis)}</div></div>
