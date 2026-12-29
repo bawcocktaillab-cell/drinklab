@@ -7,17 +7,17 @@
    - the cache is versioned and the previous one is deleted on activate
    Bump VERSION whenever you ship a change you want every phone to pick up immediately. */
 
-const VERSION = 'drinklab-v183';
+const VERSION = 'drinklab-v317';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=316',
-  './thvocab.js?v=316',
-  './techniques.js?v=316',
-  './app.js?v=316',
-  './app2.js?v=316',
-  './app3.js?v=316',
-  './invent.js?v=316',
+  './styles.css?v=317',
+  './thvocab.js?v=317',
+  './techniques.js?v=317',
+  './app.js?v=317',
+  './app2.js?v=317',
+  './app3.js?v=317',
+  './invent.js?v=317',
   './data/pool-en.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
@@ -25,6 +25,12 @@ const SHELL = [
   './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png'
 ];
+
+/* a version bump changes every asset URL, so a failed network read must still be able to fall
+   back to the copy cached under an older ?v= for the same path */
+function matchIgnoringQuery(req) {
+  return caches.match(req, { ignoreSearch: true }).then(hit => hit || Response.error());
+}
 
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -71,7 +77,7 @@ self.addEventListener('fetch', event => {
           caches.open(VERSION).then(cache => cache.put(req, copy));
         }
         return res;
-      }).catch(() => hit);
+      }).catch(() => hit || matchIgnoringQuery(req));
       return hit || network;
     })
   );
