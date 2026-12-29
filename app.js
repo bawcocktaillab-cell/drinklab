@@ -313,8 +313,17 @@ function biU(k, cls = '') {
 }
 
 /* ---------------- translated data field ---------------- */
+function cleanProv(s) {
+  /* provenance may print; the "have a native speaker check it" instruction may not */
+  if (typeof s !== 'string') return s;
+  let out = s.split('ควรให้')[0];
+  out = out.split('Have a native speaker')[0].split('Have one read it')[0];
+  out = out.replace(/\s*Not reviewed by a native speaker\.?/g, '');
+  return out.trim();
+}
 function fld(path, en, tag = 'div', cls = 'f') {
-  const t = S.th.fields[path];
+  const t = cleanProv(S.th.fields[path]);
+  en = cleanProv(en);
   if (!t) {
     /* no Thai overlay for this string: fall back to the vocabulary, which covers the
        style families, countries and comparison cells the other spirits ship in English */
