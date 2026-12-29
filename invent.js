@@ -245,13 +245,13 @@ const INV_STYLES = {
   /* the three spirit-forward shapes below carry no juice and no syrup at all: spirit, a
      fortified wine, a liqueur or amaro, and bitters. They are stirred, never shaken. */
   sf_rocks: {
-    band: [26, 32], dil: 1.2, method: 'stir', glasses: ['Rocks'], base: [45, 60], sf: true,
+    band: [26, 31], dil: 1.2, method: 'stir', glasses: ['Rocks'], base: [50, 60], sf: true,
     wine: 15, liq: 10, liq2: 0, bitter: 2,
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'สไตล์ spirit-forward ล้วน ๆ ไม่มีน้ำผลไม้และไม่มีน้ำเชื่อม กวนกับน้ำแข็งแล้วเสิร์ฟบนน้ำแข็งก้อนใหญ่'
   },
   sf_up: {
-    band: [26, 33], dil: 1.12, method: 'stir', glasses: ['Coupe', 'Copita'], base: [50, 65], sf: true,
+    band: [25, 31], dil: 1.18, method: 'stir', glasses: ['Coupe', 'Copita'], base: [50, 60], sf: true,
     wine: 15, liq: 10, liq2: 0, bitter: 2,
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'เหล้ากับไวน์ fortified และลิเคียวเล็กน้อย กวนให้เย็นแล้วกรองลงแก้วแช่เย็น ไม่ใส่น้ำแข็ง'
@@ -861,6 +861,15 @@ function ingLabel(p) {
 }
 
 function invName(d, dirs) {
+  if (d.sf) {
+    const wine = d.parts.filter(p => p.role === 'mod')[0];
+    const baseWord = d.base
+      ? d.base.name.split(' ').filter(w => !/^[&+]/.test(w)).slice(0, 2).join(' ')
+      : String(d.baseName || '').trim();
+    const en = invTitleWord(baseWord) + (wine ? ' ' + invTitleWord(wine.en || wine.th) : '');
+    const th = (baseWord || '') + (wine ? ' ' + wine.th : '');
+    return { en: en.trim(), th: th.trim() };
+  }
   const named = d.parts.filter(p => !p.auto);
   const aroma = named.filter(p => p.role === 'aroma' || p.role === 'accent')[0];
   const fruit = named.filter(p => p.role === 'acid' || p.role === 'juice')[0];
