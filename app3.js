@@ -228,8 +228,19 @@ function viewDrink(id) {
   const d = DR.idx && DR.idx[id];
   if (!d) return `<div class="empty">—</div>`;
   const th = (S.th.drinks && S.th.drinks[d.name]) || '';
-  const parts = String(d.ratio || '').split(/,\s*/).filter(Boolean);
-  const rows = parts.map(p => `<div class="kv"><div class="k">${esc(ingTH(p.replace(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*/i, '').replace(/^fresh\s+/i, '')))}</div><div class="v"><b>${esc((p.match(/^[\d.]+\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?/i) || [''])[0])}</b></div></div>`).join('');
+  /* some ratios separate their parts with semicolons, not commas (Ramos Gin Fizz); splitting on
+     commas alone left the whole list as one row with the pour size underneath it (v278) */
+  const parts = String(d.ratio || '').split(/\s*[;,]\s*/).filter(Boolean);
+  const rows = parts.map(p => {
+    const m = p.match(/^\s*([\d.\/]+)\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*(.*)$/i);
+    let qty = m ? (m[1] + (m[2] ? ' ' + m[2].toLowerCase() : '')) : '';
+    let name = (m ? m[3] : p).trim();
+    const toTop = /^(.+?)\s+to\s+(top|fill|taste)$/i.exec(name);
+    if (toTop) { name = toTop[1].trim(); qty = /taste/i.test(toTop[2]) ? (isTH() ? 'ตามชอบ' : 'to taste') : (isTH() ? 'เติมให้เต็ม' : 'to top'); }
+    name = name.replace(/^fresh\s+/i, '').trim();
+    const nm = isTH() ? ingTH(name) : name;
+    return `<div class="kv"><div class="k ing">${esc(nm)}</div><div class="v"><b>${esc(qty)}</b></div></div>`;
+  }).join('');
   const mshort = /shake/i.test(d.method || '') ? g2('เขย่า', 'Shake') : /stir/i.test(d.method || '') ? g2('กวน', 'Stir') : /build/i.test(d.method || '') ? g2('เสิร์ฟในแก้ว', 'Build') : g2('วิธี', 'Method');
   const brands = (d.brands || []).map(b => `<a class="kv rowlink" href="${esc(brandHref(b.id))}"><div class="k">${esc(b.name)}</div><div class="v" style="font-size:13px">${esc(b.adjustment || '')}</div></a>`).join('');
   return `<div class="hero" style="padding:18px 0 4px">
