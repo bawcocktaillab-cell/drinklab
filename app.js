@@ -1061,7 +1061,7 @@ function brandRivals(b) {
 function brandExpressions(b) {
   const rows = (b.all_expressions || []).map((e, i) => `
     <div class="expr">
-      <h4>${esc(e.name)}</h4>
+      <h4>${fld('b.' + b.id + '.all_expressions[' + i + '].name', e.name, 'span')}</h4>
       <div class="meta">${esc(e.abv || '')}${e.age ? ' · ' + fld('b.' + b.id + '.all_expressions[' + i + '].age', e.age, 'span', '') : ''}</div>
       ${e.production_difference ? `<div class="f"><span class="lbl">${esc(u('labels.prodDiff'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].production_difference', e.production_difference, 'span')}</div>` : ''}
       ${e.taste_difference ? `<div class="f"><span class="lbl">${esc(u('labels.tasteDiff'))}</span>${fld('b.' + b.id + '.all_expressions[' + i + '].taste_difference', e.taste_difference, 'span')}</div>` : ''}
@@ -1158,7 +1158,7 @@ function brandExtras(b) {
   const confRows = Object.keys(conf).map(k => `<div>${esc(isTH() ? (CONF_LB[k] || k) : k)}: <span style="color:var(--gold-2)">${esc(confTH(conf[k]))}</span></div>`).join('');
   return sec('extras', 'MORE', 'brand.availability', `
     ${av.note ? fld('b.' + b.id + '.thai_availability.note', av.note, 'p', 'f') : ''}
-    ${av.verified_listing ? `<div class="src-list"><a href="${esc(av.verified_listing)}" target="_blank" rel="noopener">${esc(av.verified_listing)}</a></div>` : ''}
+    ${av.verified_listing ? `<div class="src-list">${/^https?:/i.test(av.verified_listing) ? `<a href="${esc(av.verified_listing)}" target="_blank" rel="noopener">${esc(av.verified_listing)}</a>` : fld('b.' + b.id + '.thai_availability.verified_listing', av.verified_listing, 'span')}</div>` : ''}
     ${b.images && b.images.note ? `<div class="bar-note">${fld('b.' + b.id + '.images.note', b.images.note, 'span')}</div>` : ''}
     <details><summary>${esc(u('common.confidence'))}</summary><div class="dbody src-list">${confRows}</div></details>
     ${sourcesBlock(b.sources, b.id)}`);
