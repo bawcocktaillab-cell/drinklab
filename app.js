@@ -427,6 +427,19 @@ Object.assign(LEX, {
   'Not stated': 'ไม่ระบุ', 'mixto': 'มิกซ์โต', 'blanco': 'บลังโก', 'reposado': 'เรโปซาโด',
   'anejo': 'อาเญโฆ', 'añejo': 'อาเญโฆ', 'extra anejo': 'เอ็กซ์ตราอาเญโฆ'
 });
+/* method and garnish vocabulary: without it a Thai card printed "Stir over a large cube, express
+   the peel" and "มะนาว slice" (v259) */
+Object.assign(LEX, {
+  'over a large cube': 'บนน้ำแข็งก้อนใหญ่', 'over crushed ice': 'บนน้ำแข็งบด', 'over ice': 'บนน้ำแข็ง',
+  'large cube': 'น้ำแข็งก้อนใหญ่', 'cube': 'ก้อน', 'crushed ice': 'น้ำแข็งบด', 'chilled': 'แช่เย็น',
+  'double strain': 'กรองสองชั้น', 'fine strain': 'กรองละเอียด', 'express the peel': 'บิดผิวมะนาวให้มีน้ำมัน',
+  'express': 'บิดผิว', 'garnish': 'ตกแต่ง', 'mint sprig': 'ยอดมินต์', 'sprig': 'ยอด',
+  'slice': 'แว่น', 'wheel': 'แว่น', 'wedge': 'ชิ้น', 'twist': 'ผิวมะนาวบิด', 'zest': 'ผิวส้ม',
+  'leaf': 'ใบ', 'leaves': 'ใบ', 'float': 'ลอยหน้า', 'top with': 'เติม', 'fill with': 'เติม',
+  'and': 'และ', 'or': 'หรือ', 'the': '', 'a ': '', 'fresh': 'สด', 'into': 'ลงใน', 'glass': 'แก้ว',
+  'serve': 'เสิร์ฟ', 'rest': 'พัก', 'briefly': 'พอประมาณ', 'gently': 'เบา ๆ', 'hard': 'แรง',
+  'seconds': 'วินาที', 'then': 'แล้ว', 'twice': 'สองครั้ง', 'once': 'หนึ่งครั้ง'
+});
 /* spirits and mixers a library card prints by name: without these the ratio line of a Thai
    card read "rum 50 มล." and the adjustment line stayed English (v249) */
 Object.assign(LEX, {
