@@ -400,7 +400,12 @@ function applyLang(l) {
   document.documentElement.lang = l;
   $$('[data-lang-btn]').forEach(b => b.classList.toggle('on', b.dataset.langBtn === l));
   try { localStorage.setItem('dl-lang', l); } catch (e) { }
-  if (S.en) { S.mixerResults = null; S.invResults = null; render(); }
+  /* switching language used to throw the results away: rebuild them in the new language instead (v252) */
+  if (S.en) {
+    if (S.mixer.mode === 'invent') { if (S.invResults) S.invResults = invAll(); }
+    else if (S.mixerResults) S.mixerResults = generate();
+    render();
+  }
 }
 
 /* ---------------- events ---------------- */
