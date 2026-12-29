@@ -1048,7 +1048,7 @@ const YEAR_TH = { Today: 'วันนี้', Prohibition: 'ยุคห้า�
 function brandHistory(b) {
   const h = b.history || {};
   const tl = (b.history_timeline || []).map((e, i) => `
-    <div class="kv"><div class="k">${esc(YEAR_TH[e.year] && isTH() ? YEAR_TH[e.year] : e.year)}</div><div class="v">${fld('b.' + b.id + '.history_timeline[' + i + '].event', e.event)}</div></div>`).join('');
+    <div class="kv"><div class="k">${esc(isTH() ? (S.th.fields['b.' + b.id + '.history_timeline[' + i + '].year'] || (YEAR_TH[e.year] || e.year)) : e.year)}</div><div class="v">${fld('b.' + b.id + '.history_timeline[' + i + '].event', e.event)}</div></div>`).join('');
   return sec('history', 'HISTORY', 'brand.history', `
     ${h.founded_by ? kv('labels.foundedBy', fld('b.' + b.id + '.history.founded_by', h.founded_by)) : ''}
     ${h.year ? kv('labels.year', fld('b.' + b.id + '.history.year', h.year)) : ''}
