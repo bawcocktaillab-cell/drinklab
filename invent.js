@@ -240,7 +240,7 @@ const INV_STYLES = {
   rocks: {
     band: [26, 34], dil: 1.18, method: 'stir', glasses: ['Rocks', 'Copita', 'Coupe'], base: [40, 75],
     slots: { acid: 0, sweet: 7.5, mod: 10, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
-    why: 'สไตล์ spirit-forward ที่มีของเหลวน้อย กวนกับน้ำแข็งให้เจือจางราว 18% แล้วกรองลงแก้ว'
+    why: 'สไตล์สปิริตฟอร์เวิร์ดที่มีของเหลวน้อย คนกับน้ำแข็งให้เจือจางราว 18% แล้วกรองลงแก้ว'
   },
   /* the three spirit-forward shapes below carry no juice and no syrup at all: spirit, a
      fortified wine, a liqueur or amaro, and bitters. They are stirred, never shaken. */
@@ -252,7 +252,7 @@ const INV_STYLES = {
     spirit2Def: { th: 'เมซคัล', en: 'mezcal', sugar: 0, abv: 45 },
     bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
-    why: 'สไตล์ spirit-forward ล้วน ๆ ไม่มีน้ำผลไม้และไม่มีน้ำเชื่อม กวนกับน้ำแข็งแล้วเสิร์ฟบนน้ำแข็งก้อนใหญ่'
+    why: 'สไตล์สปิริตฟอร์เวิร์ดล้วน ๆ ไม่มีน้ำผลไม้และไม่มีน้ำเชื่อม คนกับน้ำแข็งแล้วเสิร์ฟบนน้ำแข็งก้อนใหญ่'
   },
   sf_up: {
     band: [25, 31], dil: 1.18, method: 'stir', glasses: ['Coupe', 'Copita'], base: [50, 60], sf: true,
@@ -262,7 +262,7 @@ const INV_STYLES = {
     liq2Def: { th: 'ชีนาร์', en: 'Cynar', sugar: 20, abv: 17 },
     bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
-    why: 'เหล้ากับไวน์ fortified และลิเคียวเล็กน้อย กวนให้เย็นแล้วกรองลงแก้วแช่เย็น ไม่ใส่น้ำแข็ง'
+    why: 'เหล้ากับไวน์เสริมดีกรีและลิเคียวเล็กน้อย คนให้เย็นแล้วกรองลงแก้วแช่เย็น ไม่ใส่น้ำแข็ง'
   },
   sf_bitter: {
     band: [24, 30], dil: 1.15, method: 'stir', glasses: ['Rocks', 'Coupe'], base: [45, 55], sf: true,
@@ -272,7 +272,7 @@ const INV_STYLES = {
     liq2Def: { th: 'เบเนดิกทีน', en: 'Bénédictine', sugar: 40, abv: 40 },
     bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
     slots: { acid: 0, sweet: 0, mod: 20, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
-    why: 'เหล้ากับเวอร์มุตหวาน อมาโร และลิเคียวอีกตัว ปิดด้วยบิทเทอร์ กวนแล้วกรองลงแก้ว'
+    why: 'เหล้ากับเวอร์มุตหวาน อมาโร และลิเคียวอีกตัว ปิดด้วยบิทเทอร์ คนแล้วกรองลงแก้ว'
   },
   tiki: {
     band: [11, 16], dil: 1.25, method: 'shake', glasses: ['Hurricane', 'Tiki mug', 'Collins'], base: [40, 65],
@@ -291,7 +291,7 @@ const INV_STYLES = {
   }
 };
 const GLASS_CAP = { 'Coupe': 130, 'Copita': 100, 'Rocks': 200, 'Highball': 280, 'Collins': 330, 'Hurricane': 380, 'Tiki mug': 340, 'Copper mug': 280, 'Toddy': 200 };
-const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ กวน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
+const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
 const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule' };
 
 /* ---------------- read the user's ingredients ---------------- */
@@ -880,6 +880,12 @@ function ingLabel(p) {
   return enOf(t);
 }
 
+/* a Thai title that starts with a Latin word (the base he typed) must not start lower-case:
+   "gin เวอร์มุตแห้ง" reads unfinished next to "Gin Dry Vermouth" */
+function invThTitle(t) {
+  const s = String(t || '');
+  return /^[a-z]/.test(s) ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+}
 function invName(d, dirs) {
   if (d.sf) {
     const wine = d.parts.filter(p => p.role === 'mod')[0];
@@ -888,7 +894,7 @@ function invName(d, dirs) {
       : String(d.baseName || '').trim();
     const en = invTitleWord(baseWord) + (wine ? ' ' + invTitleWord(wine.en || wine.th) : '');
     const th = (baseWord || '') + (wine ? ' ' + wine.th : '');
-    return { en: en.trim(), th: th.trim() };
+    return { en: en.trim(), th: invThTitle(th.trim()) };
   }
   const named = d.parts.filter(p => !p.auto);
   const aroma = named.filter(p => p.role === 'aroma' || p.role === 'accent')[0];
@@ -909,12 +915,12 @@ function invName(d, dirs) {
   }
   const en = pickEn.slice(0, 2).join(' ') + ' ' + STYLE_EN[d.styleKey];
   const th = pickTh.slice(0, 2).join(' ') + ' ' + (STYLE_TH[d.styleKey] || '').split(' ')[0];
-  return { en, th: th.trim() };
+  return { en, th: invThTitle(th.trim()) };
 }
 function invMethodText(d) {
   const st = INV_STYLES[d.styleKey];
   const acidMl = d.parts.filter(p => p.role === 'acid' || p.role === 'juice').reduce((a, p) => a + p.ml, 0);
-  if (st.method === 'stir' && acidMl >= 8) return g2('มีน้ำมะนาวและน้ำผลไม้ในสูตรนี้ จึงเขย่าแรงกับน้ำแข็ง 12 วินาทีแทนการกวน แล้วกรองลงแก้วที่มีน้ำแข็งก้อนใหญ่',
+  if (st.method === 'stir' && acidMl >= 8) return g2('มีน้ำมะนาวและน้ำผลไม้ในสูตรนี้ จึงเขย่าแรงกับน้ำแข็ง 12 วินาทีแทนการคน แล้วกรองลงแก้วที่มีน้ำแข็งก้อนใหญ่',
     'This one carries citrus and juice, so shake it hard for 12 s instead of stirring, then strain over a big rock');
   if (st.method === 'shake') {
     const cream = d.parts.some(p => /นม|ครีม|ไข่ขาว/.test(p.th));
@@ -925,9 +931,9 @@ function invMethodText(d) {
         'Shake hard with ice for 12 s, double strain into a chilled glass');
   }
   if (st.method === 'stir') {
-    if (st.sf && d.glass === 'Rocks') return g2('กวนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่มีน้ำแข็งก้อนใหญ่',
+    if (st.sf && d.glass === 'Rocks') return g2('คนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่มีน้ำแข็งก้อนใหญ่',
       'Stir with ice for 20 s, then strain over one large cube');
-    return g2('กวนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่แช่เย็น', 'Stir with ice for 20 s, strain into a chilled glass');
+    return g2('คนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่แช่เย็น', 'Stir with ice for 20 s, strain into a chilled glass');
   }
   /* a built drink only talks about soda when soda is actually in the list */
   const hasFizz = d.parts.some(p => p.role === 'fizz' && p.ml > 0);
@@ -964,7 +970,7 @@ function invSteps(d) {
   if (st.method === 'stir') {
     const overRock = st.sf && d.glass === 'Rocks';
     return isTH()
-      ? ['แช่แก้วให้เย็น', 'ตวงทุกอย่างลงแก้วผสม (mixing glass)', 'เติมน้ำแข็ง กวน 20 วินาที', overRock ? 'กรองลงแก้วที่มีน้ำแข็งก้อนใหญ่' : 'กรองลงแก้วที่แช่เย็น', 'ตกแต่ง']
+      ? ['แช่แก้วให้เย็น', 'ตวงทุกอย่างลงแก้วผสม', 'เติมน้ำแข็ง คน 20 วินาที', overRock ? 'กรองลงแก้วที่มีน้ำแข็งก้อนใหญ่' : 'กรองลงแก้วที่แช่เย็น', 'ตกแต่ง']
       : ['Chill the glass', 'Measure everything into a mixing glass', 'Add ice and stir for 20 s', overRock ? 'Strain over one large cube' : 'Strain into the chilled glass', 'Garnish'];
   }
   const fizzOn = d.parts.some(p => p.role === 'fizz' && p.ml > 0);
@@ -1054,7 +1060,7 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   const d = invBuild(styleKey, base, comps, dirs, band, glasses, seed);
   d.glass = invGlassFor(styleKey, glasses);
   const stirInCoupe = /^(rocks)$/.test(styleKey) && /Coupe|Copita/.test(d.glass);
-  d.glassWhy = stirInCoupe ? 'เสิร์ฟไม่ใส่น้ำแข็งในแก้วที่แช่เย็น กวนให้เจือจางพอดีแล้วกรอง' : (GLASS_WHY[d.glass] || 'เข้ากับสไตล์นี้');
+  d.glassWhy = stirInCoupe ? 'เสิร์ฟไม่ใส่น้ำแข็งในแก้วที่แช่เย็น คนให้เจือจางพอดีแล้วกรอง' : (GLASS_WHY[d.glass] || 'เข้ากับสไตล์นี้');
   d.glassWhyEn = stirInCoupe ? 'it is served without ice in a chilled glass, stirred to the right dilution and strained' : (GLASS_WHY_EN[d.glass] || 'it suits this shape');
   if (d.sf) {
     /* the glass reason has to speak about this drink, not about a sour */
@@ -1101,7 +1107,7 @@ function invNoteText(d, band, comps) {
     'No syrup was given, so it uses standard 1:1 simple syrup'));
   if (d.sweetSource === 'auto') out.push(g2(`สูตรนี้ใช้${d.sweetName} เป็นส่วนหวานตามโครงของสไตล์ ไม่ใช่น้ำเชื่อม`,
     `This shape takes ${d.sweetEn || d.sweetName} as its sweet part instead of syrup`));
-  if (d.sf && (d.droppedJuice || d.droppedSweet)) out.push(g2('สไตล์ spirit-forward ไม่ใช้น้ำผลไม้และไม่ใช้น้ำเชื่อม สูตรนี้จึงตัดส่วนนั้นออก เหลือเหล้า ไวน์ fortified ลิเคียว และบิทเทอร์',
+  if (d.sf && (d.droppedJuice || d.droppedSweet)) out.push(g2('สไตล์สปิริตฟอร์เวิร์ดไม่ใช้น้ำผลไม้และไม่ใช่น้ำเชื่อม สูตรนี้จึงตัดส่วนนั้นออก เหลือเหล้า ไวน์เสริมดีกรี ลิเคียว และบิทเทอร์',
     'A spirit-forward build carries no juice and no syrup, so those were left out: spirit, fortified wine, liqueur and bitters only'));
   if (d.baseGeneric) out.push(g2(`ฐานใช้ ${d.baseName} ${d.baseAbv}% ตามที่พิมพ์ ไม่ได้เลือกขวดจากคลัง`,
     `The base is ${d.baseName} at ${d.baseAbv}%, as you typed it; no bottle was picked from the library`));
