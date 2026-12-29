@@ -512,6 +512,7 @@ function invPickStyles(band, glasses, dirs, comps) {
     else s += 1;
     if (hasAcid && k === 'rocks') s -= 2;
     if (hasAcid) s += (st.slots.acid > 0 ? 0.8 : 0);
+    if (dirs && dirs.indexOf('sour') >= 0) s += (st.slots.acid > 0 ? 2.2 : -3);
     if (hasJuice) s += (st.slots.juice > 0 || k === 'tiki' ? 0.6 : 0);
     if (hasBitter) s += (k === 'spritz' || st.slots.bitter > 0 ? 0.6 : 0);
     if (k === 'spritz' && !hasMod) s -= 2.5;
@@ -551,8 +552,11 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
 
   /* base spirit */
   const spiritWord = invSpiritWord(comps);
-  const baseName = spiritWord ? spiritWord.raw : (base ? base.name : 'รัม');
-  const baseAbv = spiritWord ? (spiritWord.abv || 40) : invAbvOf(base);
+  /* the card is named after the bottle, so the base line must be that bottle too:
+     a title reading "Bumbu The Original" over "40 ml gin" is the same drink named twice */
+  const baseName = base ? base.name : (spiritWord ? spiritWord.raw : 'รัม');
+  const baseAbv = base ? invAbvOf(base) : (spiritWord ? (spiritWord.abv || 40) : 40);
+  const baseEn = base ? base.name : (spiritWord ? (spiritWord.en || enOf(spiritWord.raw)) : 'rum');
   let baseMl = (st.base[0] + st.base[1]) / 2;
 
   /* acid: a fruit juice on its own is not acid enough for a sour, so lime or
@@ -572,9 +576,12 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
     }
   }
   let acidAuto = false;
-  if (!acidSrc.length && (st.slots.acid || 0) > 0) {
+  /* "Sour" is a promise about the glass: if the style has no acid slot but the drink was
+     asked for sour, lime still goes in, so the label never claims an acid that is not there */
+  const wantSour = !!(dirs && dirs.indexOf('sour') >= 0);
+  if (!acidSrc.length && ((st.slots.acid || 0) > 0 || wantSour)) {
     acidName = 'มะนาว';
-    acidMl = st.slots.acid;
+    acidMl = st.slots.acid || 20;
     acidMeta = { sugar: 2.5, acid: 1, abv: 0, en: 'lime juice' };
     acidAuto = true;
   }
@@ -615,7 +622,7 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   /* target: middle of the band the user picked */
   const target = band.any ? (st.band[0] + st.band[1]) / 2 : Math.min(band.hi, Math.max(band.lo, (st.band[0] + st.band[1]) / 2));
 
-  add(baseName, baseMl, 'base', { abv: baseAbv, en: baseName });
+  add(baseName, baseMl, 'base', { abv: baseAbv, en: baseEn });
   if (acidName) { add(acidName, invRound(acidMl), 'acid', acidMeta); if (acidAuto) parts[parts.length - 1].auto = true; }
   if (supportMl) add(supportName, invRound(supportMl), 'acid', { sugar: 2.5, acid: 1, abv: 0, en: supportName === 'เลมอน' ? 'lemon juice' : 'lime juice' });
   juiceExtra.forEach(j => add(j.th, 30, 'juice', { sugar: j.sugar, acid: j.acid, abv: j.abv || 0, en: j.puree ? (j.en + ' puree') : (j.en || j.th) }));
