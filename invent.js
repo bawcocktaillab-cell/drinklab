@@ -1029,9 +1029,12 @@ function invText(d) {
     : `${STYLE_EN[d.styleKey]} · ${d.glass} · ~${d.bal.abv.toFixed(0)}% ABV · ${Math.round(d.bal.total)} ml`);
   d.parts.forEach(p => L.push(isTH()
     ? `· ${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} (${ROLE_TH[p.role] || ''})`
-    : `· ${p.en || p.th} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} (${ROLE_EN[p.role] || ''})`));
+    /* the copied text must read in one language: ingLabel() resolves an English name through the
+       lexicon instead of falling back to the Thai one ("น้ำเชื่อมคาราเมล 15 ml (sweet)") */
+    : `· ${ingLabel(p)} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} (${ROLE_EN[p.role] || ''})`));
   L.push(g2('วิธี: ', 'Method: ') + invPick(d.method));
   L.push(g2('ตกแต่ง: ', 'Garnish: ') + invPick(d.garnish));
+  if (d.tasteLine) L.push(g2('รสในแก้ว: ', 'In the glass: ') + (isTH() ? d.tasteLine.th : d.tasteLine.en));
   L.push(isTH()
     ? `สมดุล: น้ำตาล ${d.bal.sugar.toFixed(0)} ก. · กรด ${d.bal.acidEq.toFixed(0)} มล. · ${(d.bal.sugar / Math.max(1, d.bal.acidEq)).toFixed(2)} ก./มล.`
     : `Balance: ${d.bal.sugar.toFixed(0)} g sugar · ${d.bal.acidEq.toFixed(0)} ml acid · ${(d.bal.sugar / Math.max(1, d.bal.acidEq)).toFixed(2)} g/ml`);
