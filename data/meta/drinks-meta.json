@@ -1267,7 +1267,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/2845/rum-old-fashioned"
    ],
    "era_note": "Era inherited from Rum Old Fashioned / Old Fashioned.",
-   "name": "Rum Old Fashioned Thai"
+   "name": "Rum Old Fashioned Thai",
+   "history_th": "เป็นสูตรที่ร้านตั้งชื่อเองหรือดัดแปลงจากรัมโอลด์แฟชันด์ ตัวสูตรเองไม่มีที่มาที่บันทึกไว้"
   },
   "phraya-thai-tea-highball": {
    "era": "not established",
@@ -1292,7 +1293,8 @@
    "garnish_basis": "not established",
    "history": "A serve, not a cocktail: the spirit poured straight with nothing added.",
    "sources": [],
-   "name": "Neat"
+   "name": "Neat",
+   "history_th": "เป็นวิธีเสิร์ฟ ไม่ใช่ค็อกเทล คือเหล้าเพียว ๆ ไม่เติมอะไรเลย"
   },
   "phraya-soda": {
    "era": "not established",
@@ -1304,7 +1306,8 @@
    "garnish_basis": "not established",
    "history": "A brand serve of Phraya rum and soda, no documented origin.",
    "sources": [],
-   "name": "Phraya Soda"
+   "name": "Phraya Soda",
+   "history_th": "วิธีเสิร์ฟของแบรนด์พระยากับโซดา ไม่มีที่มาที่บันทึกไว้"
   },
   "mekhong-soda": {
    "era": "not established",
@@ -1316,7 +1319,8 @@
    "garnish_basis": "not established",
    "history": "The standard Thai bar serve of Mekhong and soda, no documented origin.",
    "sources": [],
-   "name": "Mekhong Soda"
+   "name": "Mekhong Soda",
+   "history_th": "วิธีเสิร์ฟมาตรฐานของบาร์ไทย คือแม่โขงกับโซดา ไม่มีที่มาที่บันทึกไว้"
   },
   "mekhong-and-cola": {
    "era": "Classic",
@@ -1331,7 +1335,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/495/cuba-libre"
    ],
    "era_note": "Era inherited from Cuba Libre.",
-   "name": "Mekhong and Cola"
+   "name": "Mekhong and Cola",
+   "history_th": "เป็นสูตรที่ร้านตั้งชื่อเองหรือดัดแปลงจากคูบาไลเบร ตัวสูตรเองไม่มีที่มาที่บันทึกไว้"
   },
   "thai-herbal-highball": {
    "era": "not established",
@@ -1343,7 +1348,8 @@
    "garnish_basis": "not established",
    "history": "A Thai house highball, no documented origin.",
    "sources": [],
-   "name": "Thai Herbal Highball"
+   "name": "Thai Herbal Highball",
+   "history_th": "ไฮบอลสมุนไพรแบบไทยของร้าน ไม่มีที่มาที่บันทึกไว้"
   },
   "mekhong-mule": {
    "era": "not established",
@@ -1355,7 +1361,8 @@
    "garnish_basis": "not established",
    "history": "A house mule built on Mekhong, no documented origin.",
    "sources": [],
-   "name": "Mekhong Mule"
+   "name": "Mekhong Mule",
+   "history_th": "มูล์แบบของร้านบนแม่โขง ไม่มีที่มาที่บันทึกไว้"
   },
   "gin-tonic": {
    "era": "Classic",
@@ -1558,7 +1565,8 @@
    "history": "The bittersweet long aperitivo of Milan, grown out of vermouth with bitters added and soda lengthening it; the parent of the Negroni.",
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/61/americano"
-   ]
+   ],
+   "history_th": "อาเปอริติโวแบบยาวที่ขมหวานของมิลาน เกิดจากเวอร์มุตที่เติมบิตเทอร์สแล้วยืดด้วยโซดา เป็นต้นแบบของเนโกรนี"
   },
   "boulevardier": {
    "name": "Boulevardier",
@@ -1590,7 +1598,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/2908/aperol-spritz-aperitivo-spritz",
     "https://en.wikipedia.org/wiki/Spritz_(cocktail)"
    ],
-   "era_note": "The Aperol Spritz itself is undated: the Venetian spritz is 1920 and Aperol 1919, so the era is taken from the spritz."
+   "era_note": "The Aperol Spritz itself is undated: the Venetian spritz is 1920 and Aperol 1919, so the era is taken from the spritz.",
+   "history_th": "สปริตซ์ของเวนิส คือโปรเซกโกและโซดากับเหล้าขม อาเปรอลมีมาตั้งแต่ปาดัวปี 1919 และสปริตซ์จากเวนิสปี 1920 วันนี้เวอร์ชันอาเปรอลเป็นค็อกเทลของ IBA"
   },
   "negroni-sbagliato": {
    "name": "Negroni Sbagliato",
@@ -1605,7 +1614,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/2515/negroni-sbagliato"
    ],
-   "era_note": "Difford's dates it to the late 1980s; other accounts put it in 1972, both at Bar Basso."
+   "era_note": "Difford's dates it to the late 1980s; other accounts put it in 1972, both at Bar Basso.",
+   "history_th": "เนโกรนีแบบ 'พลาด' ของ Bar Basso ที่ใช้สปูมันเตแทนจิน ยังเสิร์ฟอยู่ที่นั่นจนถึงวันนี้ และยังใช้สปูมันเตไม่ใช่โปรเซกโก"
   },
   "garibaldi": {
    "name": "Garibaldi",
@@ -1620,7 +1630,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/825/garibaldi"
    ],
-   "era_note": "Undated Italian aperitivo; dated by its place in the Italian bar repertoire, revived at Dante in New York in 2015."
+   "era_note": "Undated Italian aperitivo; dated by its place in the Italian bar repertoire, revived at Dante in New York in 2015.",
+   "history_th": "อาเปอริติโวอิตาลีที่ใช้คัมปารีกับน้ำส้มเนื้อฟู ตั้งชื่อตามนายพลผู้รวมอิตาลี และกลับเข้าลิสต์อีกครั้งเพราะดันเตในนิวยอร์กปี 2015"
   },
   "milano-torino": {
    "name": "Milano-Torino",
@@ -1634,7 +1645,8 @@
    "history": "Campari from Milan and rosso vermouth from Turin, mixed at Caffe Campari on Piazza del Duomo; add soda for an Americano, add gin for a Negroni.",
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/3495/milano-torino-mi-to"
-   ]
+   ],
+   "history_th": "คัมปารีจากมิลานกับเวอร์มุตโรสโซจากตูริน ผสมกันที่ Caffe Campari บน Piazza del Duomo เติมโซดาเป็นอเมริกาโน เติมจินเป็นเนโกรนี"
   },
   "moscow-mule": {
    "name": "Moscow Mule",
@@ -1756,7 +1768,8 @@
    "history": "Champagne and orange juice, credited to Frank Meier at the Ritz in the 1920s and first printed in his 1936 Artistry of Mixing Drinks.",
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/1324/mimosa"
-   ]
+   ],
+   "history_th": "แชมเปญกับน้ำส้ม ให้เครดิตแก่แฟรงก์ ไมเออร์ที่โรงแรมริตซ์ยุค 1920 และตีพิมพ์ครั้งแรกในหนังสือ Artistry of Mixing Drinks ของเขา ปี 1936"
   },
   "bellini": {
    "name": "Bellini",
@@ -1770,7 +1783,8 @@
    "history": "Prosecco and white peach puree, which Cipriani created at Harry's Bar in 1945 and named for the painter and his pinks.",
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/202/bellini-diffords-recipe"
-   ]
+   ],
+   "history_th": "โปรเซกโกกับน้ำพีชขาวปั่น ชิเปรียนีสร้างขึ้นที่ Harry's Bar ปี 1945 และตั้งชื่อตามจิตรกรกับสีชมพูในภาพของเขา"
   },
   "whiskey-sour": {
    "name": "Whiskey Sour",
@@ -1925,7 +1939,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/993/hurricane"
    ],
-   "era_note": "Date and place disputed between a 1939 New York bar and Pat O'Brien's in New Orleans."
+   "era_note": "Date and place disputed between a 1939 New York bar and Pat O'Brien's in New Orleans.",
+   "history_th": "เครื่องดื่มรัม เสาวรส และส้มแบบแก้วยาวของนิวออร์ลีนส์ ตั้งชื่อตามแก้วรูปตะเกียงพายุ และกลายเป็นที่รู้จักที่ Pat O'Brien's"
   },
   "fog-cutter": {
    "name": "Fog Cutter",
@@ -1954,7 +1969,8 @@
    "history": "Don Beach's early-1950s tiki drink, built on a medicinal absinthe limeade once prescribed by Dr Bernard Funk in Samoa.",
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/657/doctor-funk"
-   ]
+   ],
+   "history_th": "ทิกิยุคต้นทศวรรษ 1950 ของดอน บีช สร้างจากน้ำมะนาวผสมแอ็บซินธ์สูตรยาที่ด็อกเตอร์เบอร์นาร์ด ฟังก์ เคยสั่งจ่ายในซามัว"
   },
   "espresso-martini": {
    "name": "Espresso Martini",
@@ -2186,7 +2202,8 @@
    "history": "Equal parts creme de menthe, creme de cacao and cream, the Tujague's signature that won a New York cocktail competition in 1919.",
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/2674/grasshopper"
-   ]
+   ],
+   "history_th": "ครีมเดอแมงต์ ครีมเดอคาเกา และครีมในอัตราเท่ากัน เป็นซิกเนเจอร์ของ Tujague's ที่ชนะการประกวดค็อกเทลที่นิวยอร์กปี 1919"
   },
   "amaretto-sour": {
    "name": "Amaretto Sour",
@@ -2200,7 +2217,8 @@
    "history": "A 1980s disco-era drink that Jeffrey Morgenthaler's bourbon-laced version turned into a bar standard in the 2000s.",
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/53/amaretto-sour"
-   ]
+   ],
+   "history_th": "เครื่องดื่มยุคดิสโก้ทศวรรษ 1980 ที่เจฟฟรีย์ มอร์เกนธาเลอร์ทำเวอร์ชันใส่เบอร์เบินและดันกลับมาเป็นมาตรฐานของบาร์ในยุค 2000"
   },
   "white-russian": {
    "name": "White Russian",
