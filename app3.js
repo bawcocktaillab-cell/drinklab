@@ -1096,16 +1096,25 @@ boot();
     document.body.classList.add('has-vbar');
   }
 
-  /* the reload has to drop the worker and its caches, or the phone re-opens the same old files */
+  /* the reload has to drop the worker and its caches before the page goes, or the phone re-opens
+     the same old files; we wait for that to settle, but never longer than a moment */
   function reload(v) {
     mark(v);
+    var wait = [];
     try {
-      if (window.caches) caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); });
+      if (window.caches) {
+        wait.push(caches.keys().then(function (ks) {
+          return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+        }));
+      }
       if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+        wait.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+          return Promise.all(rs.map(function (r) { return r.unregister(); }));
+        }));
       }
     } catch (e) { }
-    location.replace(location.pathname + '?fresh=' + v + (location.hash || ''));
+    var go = function () { location.replace(location.pathname + '?fresh=' + v + (location.hash || '')); };
+    Promise.race([Promise.all(wait), new Promise(function (r) { setTimeout(r, 800); })]).then(go, go);
   }
 
   function check() {
