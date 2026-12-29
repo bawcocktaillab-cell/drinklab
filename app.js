@@ -375,6 +375,7 @@ const LEX = {
   'shake the gin base': 'เขย่าส่วนจิน',
   'shake and top': 'เขย่าแล้วเติม',
   'strain into a chilled coupe': 'กรองใส่คูเป้แช่เย็น',
+  'dry curaçao': 'กูราโซแห้ง', 'dry curacao': 'กูราโซแห้ง', 'dry curaçao ': 'กูราโซแห้ง',
   'strain into a glass': 'กรองใส่แก้ว',
   'rinse the glass': 'ล้างแก้ว',
   'garnish in the glass': 'การ์นิชในแก้ว',
