@@ -361,7 +361,10 @@ function adjSentence(txt) {
   if (/[;:]|\b(is|are|keeps?|use|taste|reduce|swap|replace|without|must|needs?|stays?|turns?|lifts?|cuts?|lengthens?|rounds?|holds?|lets?|so|if|more|less)\b/i.test(t)) return raw;
   const m = t.match(/^([\d.\/]+)\s*(ml|dash|dashes|tsp|tbsp)?\s*(.*)$/i);
   if (!m || !m[3]) return raw;
-  const qty = m[1], unit = (m[2] || '').toLowerCase(), name = m[3].trim();
+  const qty = m[1], unit = (m[2] || '').toLowerCase();
+  /* "20 ml with ginger beer" names ginger beer; the preposition is not part of the ingredient */
+  const name = m[3].trim().replace(/^(with|of|over|plus|and)\s+/i, '').trim();
+  if (!name) return raw;
   const role = adjRoleWord(name);
   if (isTH()) {
     const nm = ingTH(name);
