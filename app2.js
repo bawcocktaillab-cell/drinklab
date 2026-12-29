@@ -53,6 +53,13 @@ function viewCompare() {
       ${cmpTable(rows, ri)}
     </section>`;
   }).join('');
+  /* a bottle whose group string matches no region group used to vanish from the page while the
+     counts still included it: it gets its own section (v262) */
+  const unmatched = t.rows.filter(r => gOf(r) === -1);
+  const extra = unmatched.length ? `<section class="sec" id="c-other">
+      <div class="sec-head"><span class="sec-label">${esc(cnt(unmatched.length, 'รัม', 'RUMS'))}</span><h2>${esc(isTH() ? 'อื่น ๆ' : 'Other')}</h2></div>
+      ${cmpTable(unmatched, ri)}
+    </section>` : '';
   const toggle = `<button type="button" class="chip gold cmptoggle" data-toggle-all>${esc(S.cmpAll ? u('compare.allHide') : u('compare.all'))} · ${t.rows.length}</button>`;
   const all = S.cmpAll ? `<section class="sec" id="cmpall">
       <div class="sec-head"><span class="sec-label">${esc(isTH() ? 'ทั้งหมด ' + t.rows.length : 'ALL ' + t.rows.length)}</span><h2>${biU('compare.all')}</h2></div>
@@ -68,6 +75,7 @@ function viewCompare() {
       <div class="heroacts" style="margin-top:14px">${toggle}</div>
     </div>
     ${sections}
+    ${extra}
     ${all}
     ${sec('howto', 'HOW TO READ', 'compare.howToRead', fld('t.how_to_read', t.how_to_read, 'p', 'f lead') + `<div class="subsec-label">${esc(u('compare.colNotes'))}</div>` + notes)}
     ${sec('catguide', 'BUYING', 'compare.selGuide', `
