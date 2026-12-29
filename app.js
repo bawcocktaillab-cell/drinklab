@@ -455,7 +455,7 @@ Object.assign(LEX, {
   'cranberry juice': 'น้ำแครนเบอร์รี', 'tomato juice': 'น้ำมะเขือเทศ',
   'simple syrup': 'น้ำเชื่อม', 'syrup': 'น้ำเชื่อม', 'sugar': 'น้ำตาล', 'salt': 'เกลือ',
   'crushed ice': 'น้ำแข็งบด', 'ice': 'น้ำแข็ง', 'mint': 'มินต์', 'basil': 'โหระพา',
-  'shrub': 'ชรับ', 'bitters': 'บิตเทอร์ส', 'sparkling water': 'น้ำโซดา', 'soda water': 'โซดา', 'vanilla extract': 'วานิลลา', 'orange flower water': 'น้ำดอกส้ม', 'rich sugar syrup': 'น้ำเชื่อมเข้มข้น', 'rich syrup': 'น้ำเชื่อมเข้มข้น'
+  'shrub': 'ชรับ', 'bitters': 'บิตเทอร์ส', 'sparkling water': 'น้ำโซดา', 'soda water': 'โซดา', 'vanilla extract': 'วานิลลา', 'fresh lime': 'มะนาวสด', 'fresh lemon': 'เลมอนสด', 'fresh lime juice': 'น้ำมะนาวสด', 'fresh lemon juice': 'น้ำเลมอนสด', 'fresh mint': 'สะระแหน่สด', 'fresh ginger': 'ขิงสด', 'fresh cream': 'ครีมสด', 'fresh orange juice': 'น้ำส้มคั้นสด', 'orange flower water': 'น้ำดอกส้ม', 'rich sugar syrup': 'น้ำเชื่อมเข้มข้น', 'rich syrup': 'น้ำเชื่อมเข้มข้น'
 });
 const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
 const UNITS = {
@@ -469,6 +469,8 @@ function ingTH(txt) {
     const re = new RegExp('\\b' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'gi');
     out = out.replace(re, LEX[k]);
   }
+  /* "fresh" left over from an unlisted phrase reads better after the noun: "สด มะนาว" -> "มะนาวสด" */
+  out = out.replace(/^\s*สด\s+(\S+)/, '$1สด').replace(/\s+สด\s+(\S+)/g, ' $1สด');
   return out;
 }
 function ratioTH(ratio) {
