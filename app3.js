@@ -1084,6 +1084,7 @@ boot();
     bar.querySelector('.vbar-go').addEventListener('click', function () { reload(Number(bar.dataset.v)); });
     bar.querySelector('.vbar-x').addEventListener('click', function () {
       mark(Number(bar.dataset.v)); bar.hidden = true;
+      document.body.classList.remove('has-vbar');
     });
   }
 
@@ -1091,6 +1092,8 @@ boot();
     bar.dataset.v = v;
     paint();
     bar.hidden = false;
+    /* make room at the end of the page so the bar never sits on top of the last card */
+    document.body.classList.add('has-vbar');
   }
 
   /* the reload has to drop the worker and its caches, or the phone re-opens the same old files */

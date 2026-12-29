@@ -684,3 +684,4 @@ body[data-lang="en"] .th-name{display:none}
   border:0;background:transparent;color:var(--muted);
   font:inherit;font-size:17px;line-height:1;padding:2px 4px;
 }
+body.has-vbar{padding-bottom:calc(132px + env(safe-area-inset-bottom))}
