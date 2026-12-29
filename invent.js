@@ -223,7 +223,7 @@ function ilxFind(txt) {
    matching role replaces the slot's default and keeps its own name. */
 const INV_STYLES = {
   sour: {
-    band: [14, 20], dil: 1.22, method: 'shake', glasses: ['Coupe', 'Rocks'], base: [35, 65],
+    band: [16, 21], dil: 1.22, method: 'shake', glasses: ['Coupe', 'Rocks'], base: [45, 65],
     slots: { acid: 22, sweet: 16, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'มีน้ำผลไม้กับน้ำเชื่อม ต้องเขย่ากับน้ำแข็งเพื่อให้เย็นเร็วและเจือจางพอดี'
   },
