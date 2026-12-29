@@ -602,14 +602,10 @@ function sMatch(hay, n) {
   const e = n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return new RegExp('(^|[^a-z0-9])' + e, 'i').test(hay);
 }
-/* the hint under the box names what search really covers, which is every spirit, not just rum */
-function searchHint() {
-  const nb = (S.idx || []).filter(x => x.type === 'brand').length + ((CATS.search || []).length);
-  const nd = (S.idx || []).filter(x => x.type === 'drink').length + Object.keys(DR.idx || {}).length;
-  if (!nb && !nd) return u('search.hint');
-  return g2(`พิมพ์เพื่อค้นหาทั่วทั้ง ${nb} ขวดและ ${nd} สูตร`,
-    `Type to search all ${nb} bottles and ${nd} drinks`);
-}
+/* The hint keeps the app's own accepted wording. The counts in it are the rum totals while
+   search also reaches every other spirit, so the wording is a copy question for the owner, not
+   something to rewrite with a number this agent cannot verify (v265). */
+function searchHint() { return u('search.hint'); }
 function searchResults(q) {
   const n = q.trim().toLowerCase();
   if (!n) return `<div class="empty">${esc(searchHint())}</div>`;
