@@ -361,6 +361,12 @@ function renderNow() {
   else if (seg[0] === 'techniques') { html = viewTechniques(); tab = 'spirits'; }
   else if (seg[0] === 'syrups') { html = viewSyrupStock(); tab = 'mixer'; }
   else if (seg[0] === 'nophoto') { html = viewNoPhoto(); tab = 'spirits'; }
+  /* a bare category address such as #/whisky or #/tequila used to fall through to the rum home
+     page, so a shared or typed link showed rum instead of the spirit asked for (v267) */
+  else if (seg[0] !== 'gin' && (catMeta(seg[0]) || ['whisky', 'tequila', 'vodka', 'cognac', 'mezcal', 'sake', 'brandy', 'cachaca', 'pisco', 'soju'].indexOf(seg[0]) >= 0)) {
+    html = viewCat(seg[0]);
+    tab = 'spirits';
+  }
   else if (seg[0] === 'cat' && seg[1]) {
     if (seg[2] === 'styles') html = viewCatStyles(seg[1]);
     else if (seg[2] === 'compare') html = viewCatCompare(seg[1]);
