@@ -49,7 +49,7 @@ function viewCompare() {
     const rows = t.rows.filter(r => gOf(r) === gi);
     if (!rows.length) return '';
     return `<section class="sec" id="c-${esc(grp.id)}">
-      <div class="sec-head"><span class="sec-label">${rows.length} ${esc(cnt(rows.length, 'รัม', 'RUMS'))}</span><h2>${groupLabel(gi, grp)}</h2></div>
+      <div class="sec-head"><span class="sec-label">${esc(cnt(rows.length, 'รัม', 'RUMS'))}</span><h2>${groupLabel(gi, grp)}</h2></div>
       ${cmpTable(rows, ri)}
     </section>`;
   }).join('');
@@ -62,7 +62,7 @@ function viewCompare() {
   const notes = Object.keys(t.column_notes).map(k => `<div class="kv"><div class="k">${esc(k.replace('_0_5', ''))}</div><div class="v" style="font-size:14px">${fld('t.column_notes.' + k, t.column_notes[k], 'span')}</div></div>`).join('');
   const gl = (arr, key, cls) => (arr || []).length ? list(arr.map((x, i) => fld('c.category_selection_guide.' + key + '[' + i + ']', x, 'span', '')), cls) : '';
   return `<div class="hero" style="padding:22px 0 6px">
-      <div class="eyebrow">${esc(lb('COMPARE'))} · ${esc(cnt(d.brands.length, 'รัม', 'RUMS'))}</div>
+      <div class="eyebrow">${esc(lb('COMPARE'))} · ${esc(cnt(t.rows.length, 'รัม', 'RUMS'))}</div>
       <h1 style="font-size:30px">${biU('compare.title')}</h1>
       <p>${esc(u('compare.lead'))}</p>
       <div class="heroacts" style="margin-top:14px">${toggle}</div>
@@ -430,7 +430,10 @@ function libTasteLine(c) {
   const a = rest.filter(p => adjRoleWord(p.name) === 'acid')[0];
   const bi = rest.filter(p => adjRoleWord(p.name) === 'bitter')[0];
   const segs = [];
-  if (b) segs.push(g2(`${nm(b)} เป็นแกนหลักของแก้ว`, `${nm(b)} is the backbone`));
+  const bLiq = b && (adjRoleWord(b.name) === 'sweet' || /liqueur|\u0e25\u0e34\u0e40\u0e04\u0e35\u0e22\u0e27|triple sec|curacao|curaçao|amaretto|schnapps|sloe|apricot brandy|maraschino/i.test(b.name));
+  if (b) segs.push(bLiq
+    ? g2(`${nm(b)} นำรสของแก้ว และมีเหล้าหลักหนุนอยู่ข้างหลัง`, `${nm(b)} leads the glass with the spirit sitting behind it`)
+    : g2(`${nm(b)} เป็นแกนหลักของแก้ว`, `${nm(b)} is the backbone`));
   if (s) segs.push(g2(`${nm(s)} เพิ่มเนื้อและความหวาน`, `${nm(s)} adds body and sweetness`));
   if (a) segs.push(g2(`${nm(a)} ตัดความหวานให้สมดุล`, `${nm(a)} cuts the sweetness`));
   if (bi) segs.push(g2(`${nm(bi)} ปิดท้ายด้วยความขม`, `${nm(bi)} closes with a bitter edge`));
@@ -447,7 +450,7 @@ function resultCard(r, i) {
     if (!isTH()) adjOut = adjSentence(c.adjustment);
     else {
       const ov = S.th.fields[adjPath];
-      if (ov) adjOut = /^[\d.]+\s*มล\./.test(ov) ? 'เติม' + ov : ov;
+      if (ov) adjOut = ov;
       else {
         const s2 = adjSentence(c.adjustment);
         adjOut = /[\u0e00-\u0e7f]/.test(s2) ? s2 : adjTH(s2);
