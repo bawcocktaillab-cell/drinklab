@@ -139,7 +139,7 @@ fizz|0|10.6|0.1|โคล่า|cola,coke,โคล่า
 fizz|0|9|0.3|เลมอนเนด|lemonade,เลมอนเนด
 fizz|0|8.5|0.2|โทนิก|tonic,tonic water,โทนิก
 bitter|45|0|0.2|บิตเทอร์ส|bitters,บิตเทอร์ส
-bitter|45|0|0.2|แองโกสตูรา|angostura,แองโกสตูรา
+bitter|45|0|0.2|แองกอสตูรา|angostura,แองกอสตูรา
 bitter|40|0|0.2|ออเรนจ์บิตเทอร์ส|orange bitters,ออเรนจ์บิตเทอร์ส
 bitter|35|0|0.2|เปย์โชด์|peychaud,เปย์โชด์
 bitter|40|0|0.1|ช็อกโกแลตบิตเทอร์ส|chocolate bitters,ช็อกโกแลตบิตเทอร์ส
@@ -609,7 +609,7 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
     : (st.liq2 ? Object.assign({}, st.liq2Def || { th: 'เบเนดิกทีน', en: 'Bénédictine', sugar: 40, abv: 40 }) : null);
   const bit = bitters[0]
     ? { th: bitters[0].th, en: bitters[0].en || 'bitters' }
-    : { th: 'แองโกสตูรา', en: 'Angostura bitters' };
+    : { th: 'แองกอสตูรา', en: 'Angostura bitters' };
 
   const bandTarget = band.any ? (st.band[0] + st.band[1]) / 2 : Math.min(band.hi, Math.max(band.lo, (st.band[0] + st.band[1]) / 2));
   const target = Math.min(st.band[1], Math.max(st.band[0], bandTarget));
@@ -747,7 +747,7 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   if (modName) add(modName, invRound(modMl), 'mod', modMeta);
   if (aromaMl > 0) aromas.slice(0, 2).forEach(a => add(a.th, invRound(aromaMl / Math.min(2, aromas.length)), a.r === 'accent' ? 'accent' : 'aroma', { sugar: a.sugar, acid: a.acid, abv: a.abv || 0, en: a.en || a.th }));
   if (fizzMl > 0) add(fizzName || 'โซดา', invRound(fizzMl), 'fizz', fizzMeta);
-  if (bitterDash > 0) parts.push({ th: bitters.length ? bitters[0].th : 'แองโกสตูรา', en: bitters.length ? (bitters[0].en || 'bitters') : 'Angostura bitters', ml: bitterDash, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
+  if (bitterDash > 0) parts.push({ th: bitters.length ? bitters[0].th : 'แองกอสตูรา', en: bitters.length ? (bitters[0].en || 'bitters') : 'Angostura bitters', ml: bitterDash, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
 
   return { styleKey, base, baseName, baseAbv, parts, target, glassWanted, seed, sweetSource, sweetName: sweetComp.th };
 }

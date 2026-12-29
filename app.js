@@ -356,7 +356,7 @@ const LEX = {
   'coffee liqueur': 'ลิเคียวคอฟฟี่', 'green chartreuse': 'ชาร์ทรูสเขียว', 'chartreuse': 'ชาร์ทรูส',
   'campari': 'คัมปารี', 'dry vermouth': 'เวอร์มุตแห้ง', 'sweet vermouth': 'เวอร์มุตหวาน',
   'bianco vermouth': 'เวอร์มุตเบียงโก', 'vermouth': 'เวอร์มุต', 'bitters': 'บิตเทอร์ส',
-  'angostura': 'แองโกสตูรา', 'allspice dram': 'ออลสไปซ์แดรม', 'falernum': 'ฟาเลอร์นัม',
+  'angostura': 'แองกอสตูรา', 'allspice dram': 'ออลสไปซ์แดรม', 'falernum': 'ฟาเลอร์นัม',
   'saline': 'น้ำเกลือ', 'soda': 'โซดา', 'sparkling water': 'น้ำอัดลม', 'tonic': 'โทนิก',
   'cola': 'โคล่า', 'ginger beer': 'จินเจอร์เบียร์', 'ginger': 'ขิง', 'mint': 'สะระแหน่',
   'basil': 'โหระพา', 'kaffir': 'มะกรูด', 'lemongrass': 'ตะไคร้', 'cinnamon': 'อบเชย',
