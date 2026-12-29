@@ -230,7 +230,7 @@ const UI = {
                    'Invent = build a new spec from your choices · From library = the closest existing drinks among the 811 in the app'],
   'inv.build': ['คิดสูตรใหม่ให้', 'Invent the drink'],
   'inv.count': ['กี่สูตร', 'How many'],
-  'inv.empty': ['ยังไม่มีสูตร เลือกแล้วกดคิดสูตรใหม่', 'Nothing yet. Pick and press invent.'],
+  'inv.empty': ['ยังไม่มีสูตร — เลือกสไตล์รสหรือพิมพ์เหล้าที่มี แล้วกด «คิดสูตรใหม่ให้» ด้านบน', 'No recipe yet - pick a taste or type a spirit you have, then press Invent the drink above.'],
   'inv.results': ['สูตรที่คิดให้', 'New drinks for you'],
   'inv.slots': ['วัตถุดิบ · ใส่ช่องไหนก็ได้ ไม่ต้องครบทุกช่อง', 'Ingredients · fill any slot, none are required'],
   'inv.slotsHint': ['ช่องที่ใส่ไว้คือข้อบังคับ สูตรที่คิดได้ต้องใช้ของนั้น · ช่องที่เว้นว่าง แอปจะเติมให้เอง',
