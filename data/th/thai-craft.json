@@ -28,7 +28,7 @@
   "b.sikaew.distillation_detail.heads_tails_cut": "ไม่เปิดเผย",
   "b.sikaew.distillation_detail.water_source": "ไม่เปิดเผย",
   "b.sikaew.distillation_detail.raw_material_detail": "น้ำตาลเคี่ยวจากน้ำหวานต้นจากที่เก็บในพื้นที่น้ำกร่อย",
-  "b.sikaew.fermentation_and_cask.cask_wood": "ไม่ใช้ถัง ไม่บ่ม",
+  "b.sikaew.fermentation_and_cask.cask_wood": "ไม่มี บ่มไม่ได้",
   "b.sikaew.fermentation_and_cask.years_in_cask": "ไม่บ่ม",
   "b.sikaew.fermentation_and_cask.bottling_strength": "40% (ฉลากแดง) และ 35% (ฉลากดำ)",
   "b.sikaew.tasting_deep.texture_body": "เบา นุ่มกว่าดีกรี",
@@ -262,7 +262,10 @@
   "b.sikaew.all_expressions[1].production_difference": "เหล้ากลั่นตัวเดียวกัน ดีกรีต่ำกว่า",
   "b.sikaew.all_expressions[1].taste_difference": "นุ่มกว่า ดื่มเปล่าง่ายกว่า",
   "b.sikaew.all_expressions[1].when_to_use": "ดื่มเปล่า ไฮบอล",
-  "b.sikaew.all_expressions[1].thai_availability": "ขายในไทย"
+  "b.sikaew.all_expressions[1].thai_availability": "ขายในไทย",
+  "b.sikaew.fermentation_and_cask.not_published[0]": "ยีสต์",
+  "b.sikaew.fermentation_and_cask.not_published[2]": "การกรอง",
+  "b.sikaew.history.year": "ได้ใบอนุญาตในรุ่นปู่ย่าตายาย สูตรเก่ากว่านั้น"
  },
  "drinks": {
   "Blood and Sand": "บลัดแอนด์แซนด์",
