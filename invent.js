@@ -760,8 +760,13 @@ function invName(d, dirs) {
   if (fruit && pickEn.length < 2) { pickEn.push(invTitleWord(fruit.en || fruit.th)); pickTh.push(fruit.th); }
   if (!pickEn.length && mod) { pickEn.push(invTitleWord(mod.en || mod.th)); pickTh.push(mod.th); }
   if (!pickEn.length) {
-    const nm = d.base ? d.base.name.split(' ').filter(w => !/^[&+]/.test(w)).slice(0, 2).join(' ') : 'Rum';
-    pickEn.push(invTitleWord(nm)); pickTh.push(nm);
+    /* the name must follow what the bartender actually typed: a gin recipe titled "Rum Sour"
+       is wrong. Fall back to the typed base, and only then to a neutral word. */
+    const typed = String(d.baseName || '').trim();
+    const nm = d.base
+      ? d.base.name.split(' ').filter(w => !/^[&+]/.test(w)).slice(0, 2).join(' ')
+      : (typed ? typed.slice(0, 28) : '');
+    if (nm) { pickEn.push(invTitleWord(nm)); pickTh.push(nm); }
   }
   const en = pickEn.slice(0, 2).join(' ') + ' ' + STYLE_EN[d.styleKey];
   const th = pickTh.slice(0, 2).join(' ') + ' ' + (STYLE_TH[d.styleKey] || '').split(' ')[0];
