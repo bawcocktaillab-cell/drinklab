@@ -304,7 +304,10 @@ function generate() {
   while (out.length < n && rest.length) out.push(rest.shift());
   const unmatched = raws.filter(raw => !pool.some(r => ingHitNames(r.a, raw).length));
   if (unmatched.length === raws.length) ingRelaxed = false;
-  S.mixerNotes = { glassRelaxed, ingRelaxed, unmatched };
+  /* the glass can match and the dedupe still come up short (two bottles, two mules), so the
+     count asked for is not met: say so instead of silently returning fewer (v250) */
+  const shortBy = out.length < n ? { got: out.length, want: n } : null;
+  S.mixerNotes = { glassRelaxed, ingRelaxed, unmatched, shortBy };
   return out;
 }
 function mixerNotes() {
@@ -313,6 +316,8 @@ function mixerNotes() {
   if (n.glassRelaxed) out.push(esc(u('mixer.glassRelaxed')));
   if (n.ingRelaxed) out.push(esc(u('mixer.ingRelaxed')));
   (n.unmatched || []).forEach(x => out.push(esc(u('mixer.noIng')) + ' "' + esc(x) + '"'));
+  if (n.shortBy) out.push(esc(g2(`มีสูตรที่เข้ากับตัวเลือกนี้ ${n.shortBy.got} สูตร จาก ${n.shortBy.want} ที่ขอ`,
+    `only ${n.shortBy.got} drinks fit this build, of the ${n.shortBy.want} you asked for`)));
   return out.length ? `<div class="mixnote">${out.join('<br>')}</div>` : '';
 }
 function whyText(r) {
