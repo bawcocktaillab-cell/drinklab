@@ -17,6 +17,8 @@ function cmpTable(rows, ri) {
         return `<th scope="row">${b ? `<a href="#/brand/${esc(b.id)}">${esc(r.brand)}</a>` : esc(r.brand)}</th>`;
       }
       if (c === 'abv') {
+        /* a row can carry its own Thai wording for the strength cell (v297) */
+        if (isTH() && r.abv_th) return `<td class="abvcell">${esc(r.abv_th)}</td>`;
         const bid = ROW_BRAND[r.brand];
         const th = bid && ABV_TH[bid];
         if (th && isTH()) {
