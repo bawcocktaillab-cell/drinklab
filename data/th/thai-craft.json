@@ -322,7 +322,19 @@
   "Mexican Mule": "เม็กซิกันมูล",
   "Sangrita": "ซังกริตา",
   "Tequila Sour": "เตกีลาซาวเออร์",
-  "Tommy's Margarita": "ทอมมีส์มาการิต้า"
+  "Tommy's Margarita": "ทอมมีส์มาการิต้า",
+  "Ti Punch": "ไทพันช์",
+  "Highball": "ไฮบอล",
+  "Red label": "ฉลากแดง",
+  "Black label": "ฉลากดำ",
+  "Rum Sour": "รัมซาวร์",
+  "Cuba Libre": "คูบาไลเบร",
+  "Mojito": "โมฮีโต",
+  "White Negroni": "ไวต์เนโกรนี",
+  "Daiquiri": "ไดกิริ",
+  "Sikaew Sour": "สีแก้วซาวร์",
+  "Rum and Honey": "รัมแอนด์ฮันนี่",
+  "Sikaew Mule": "สีแก้วมูล์"
  },
  "glasses": {
   "Copper mug or highball": "แก้วทองแดงหรือไฮบอล",
@@ -336,11 +348,15 @@
   "Stemmed Irish coffee glass": "แก้วไอริชคอฟฟีก้านสูง"
  },
  "methods": {
-  "Build": "ประกอบในแก้ว",
+  "Build": "เทลงในแก้ว",
   "Build over crushed ice": "ประกอบเหนือน้ำแข็งบด",
   "Pour": "ริน",
-  "Shake": "เชค",
+  "Shake": "เขย่า",
   "Shake, float": "เชคและลอยหน้า",
-  "Stir": "คน"
+  "Stir": "คน",
+  "Build in the glass, no ice": "เทลงในแก้ว ไม่ใส่น้ำแข็ง",
+  "Build, churn": "เทลงในแก้ว คนให้เย็น",
+  "Shake hard, double strain": "เขย่าแรง กรองสองชั้น",
+  "Build over ice": "เทลงในแก้วที่มีน้ำแข็ง"
  }
 }
