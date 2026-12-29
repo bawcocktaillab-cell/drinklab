@@ -758,7 +758,11 @@ function enOf(th) {
 function ingLabel(p) {
   if (isTH()) return p.th;
   if (p.en && p.en !== p.th) return p.en;
-  return enOf(p.th);
+  const t = String(p.th || '');
+  /* a name with no Thai characters is already Latin (a bottle, a brand): translating it
+     through the ingredient lexicon is how "Bumbu The Original" came out as "gin" */
+  if (!/[\u0E00-\u0E7F]/.test(t)) return t;
+  return enOf(t);
 }
 
 function invName(d, dirs) {
@@ -1047,7 +1051,7 @@ function invCard(d, i) {
     <div class="line"><b>${esc(g2('วิธี', 'Method'))}</b>${esc(invPick(d.method))}</div>
     <div class="line"><b>${esc(g2('แก้ว', 'Glass'))}</b>${esc(g2(glassTH(d.glass) || d.glass, d.glass))}</div>
     <div class="line"><b>${esc(g2('ตกแต่ง', 'Garnish'))}</b>${esc(invPick(d.garnish))}</div>
-    ${d.tasteLine ? `<div class="line"><b>${esc(g2('รสในแก้ว', 'In the glass'))}</b>${esc(invPick(d.tasteLine))}</div>` : ''}
+    ${d.tasteLine ? `<div class="line"><b>${esc(g2('รสในแก้ว', 'In the glass'))}</b>${esc(isTH() ? d.tasteLine.th : d.tasteLine.en)}</div>` : ''}
     <div class="balance">
       <div><span>ABV</span><b>${b.abv.toFixed(1)}%</b></div>
       <div><span>${esc(g2('น้ำตาล', 'Sugar'))}</span><b>${b.sugar.toFixed(0)} ${esc(g2('ก.', 'g'))}</b></div>
