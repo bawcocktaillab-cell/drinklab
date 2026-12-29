@@ -1030,7 +1030,7 @@ function drinkBlock(b, c, i, base) {
   </div>`;
 }
 
-const YEAR_TH = { Today: 'วันนี้', Prohibition: 'ยุคห้ามสุรา (สหรัฐ)' };
+const YEAR_TH = { Today: 'วันนี้', Prohibition: 'ยุคห้ามสุรา (สหรัฐ)', 'Earlier generations': 'รุ่นปู่ย่าตายาย', Recent: 'ช่วงหลัง' };
 function brandHistory(b) {
   const h = b.history || {};
   const tl = (b.history_timeline || []).map((e, i) => `
