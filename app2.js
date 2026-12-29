@@ -25,6 +25,8 @@ function cmpTable(rows, ri) {
         return `<td class="abvcell">${esc(r[c])}</td>`;
       }
       if (CMP_NUM.indexOf(c) >= 0) {
+        /* a field the data does not hold stays blank rather than printing a made-up zero (v295) */
+        if (r[c] === null || r[c] === undefined || r[c] === '') return `<td class="num"><span class="dots"></span><b>—</b></td>`;
         const v = Number(r[c] || 0);
         const dots = [1, 2, 3, 4, 5].map(n => `<i class="${n <= v ? 'on' + (v >= 4 ? ' hi' : '') : ''}"></i>`).join('');
         return `<td class="num"><span class="dots">${dots}</span><b>${v}</b></td>`;
