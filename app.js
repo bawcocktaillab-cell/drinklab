@@ -314,11 +314,16 @@ function biU(k, cls = '') {
 
 /* ---------------- translated data field ---------------- */
 function cleanProv(s) {
-  /* provenance may print; the "have a native speaker check it" instruction may not */
+  /* provenance may print; the "have a native speaker check it" instruction may not.
+     Only notes carrying that exact instruction are touched; every other note is returned as is. */
   if (typeof s !== 'string') return s;
-  let out = s.split('ควรให้')[0];
-  out = out.split('Have a native speaker')[0].split('Have one read it')[0];
-  out = out.replace(/\s*Not reviewed by a native speaker\.?/g, '');
+  const marks = ['ควรให้เจ้าของภาษา', 'ควรให้คนไทยอ่าน', 'Have a native speaker', 'Have one read it', 'Not reviewed by a native speaker'];
+  let hit = false;
+  for (const m of marks) { if (s.indexOf(m) > -1) hit = true; }
+  if (!hit) return s;
+  let out = s;
+  for (const m of marks) { const i = out.indexOf(m); if (i > -1) out = out.slice(0, i); }
+  out = out.replace(/ยังไม่ได้ผ่านเจ้าของภาษาตรวจ\s*/g, '');
   return out.trim();
 }
 function fld(path, en, tag = 'div', cls = 'f') {
