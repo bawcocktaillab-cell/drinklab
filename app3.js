@@ -791,8 +791,8 @@ async function boot() {
   try { saved = localStorage.getItem('dl-lang'); } catch (e) { }
   if (saved === 'en' || saved === 'th') S.lang = saved;
   try {
-    const enRes = await fetch(stamped('data/index.json'), { cache: 'no-cache' });
-    if (!enRes.ok) throw new Error('data/index.json HTTP ' + enRes.status);
+    const enRes = await fetch(stamped('data/pool-en.json'), { cache: 'no-cache' });
+    if (!enRes.ok) throw new Error('data/pool-en.json HTTP ' + enRes.status);
     S.en = await enRes.json();
     S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, S.en.th || {});
     mergeTH(S.en.th);
