@@ -427,6 +427,22 @@ Object.assign(LEX, {
   'Not stated': 'ไม่ระบุ', 'mixto': 'มิกซ์โต', 'blanco': 'บลังโก', 'reposado': 'เรโปซาโด',
   'anejo': 'อาเญโฆ', 'añejo': 'อาเญโฆ', 'extra anejo': 'เอ็กซ์ตราอาเญโฆ'
 });
+/* spirits and mixers a library card prints by name: without these the ratio line of a Thai
+   card read "rum 50 มล." and the adjustment line stayed English (v249) */
+Object.assign(LEX, {
+  'white rum': 'รัมขาว', 'dark rum': 'รัมดำ', 'aged rum': 'รัมบ่ม', 'jamaican rum': 'รัมจาเมกา',
+  'demerara rum': 'รัมดีเมอรารา', 'overproof rum': 'รัมโอเวอร์พรูฟ', 'spiced rum': 'รัมสไปซ์',
+  'rum': 'รัม', 'gin': 'จิน', 'vodka': 'วอดก้า', 'whisky': 'วิสกี้', 'whiskey': 'วิสกี้',
+  'tequila': 'เตกีลา', 'mezcal': 'เมซกัล', 'cognac': 'คอนยัค', 'brandy': 'บรั่นดี',
+  'bourbon': 'เบอร์เบิน', 'rye': 'ไรย์', 'pisco': 'พิสโก', 'sake': 'สาเก', 'soju': 'โชจู',
+  'ginger beer': 'จินเจอร์เบียร์', 'tonic water': 'โทนิก', 'tonic': 'โทนิก',
+  'cola': 'โคล่า', 'coconut water': 'น้ำมะพร้าว', 'pineapple juice': 'น้ำสับปะรด',
+  'lime juice': 'น้ำมะนาว', 'lemon juice': 'น้ำเลมอน', 'grapefruit juice': 'น้ำเกรปฟรุต',
+  'cranberry juice': 'น้ำแครนเบอร์รี', 'tomato juice': 'น้ำมะเขือเทศ',
+  'simple syrup': 'น้ำเชื่อม', 'syrup': 'น้ำเชื่อม', 'sugar': 'น้ำตาล', 'salt': 'เกลือ',
+  'crushed ice': 'น้ำแข็งบด', 'ice': 'น้ำแข็ง', 'mint': 'มินต์', 'basil': 'โหระพา',
+  'shrub': 'ชรับ', 'bitters': 'บิตเทอร์ส', 'sparkling water': 'น้ำโซดา', 'soda water': 'โซดา'
+});
 const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
 const UNITS = {
   ml: 'มล.', tsp: 'ชช.', tbsp: 'ชซ.', dash: 'แดช', dashes: 'แดช', drop: 'หยด', drops: 'หยด',
