@@ -364,6 +364,9 @@ function adjRoleWord(name) {
   const n = ' ' + String(name || '').toLowerCase() + ' ';
   if (/\b(lime|lemon|grapefruit|juice|vinegar|citrus)\b/.test(n)) return 'acid';
   if (/\b(bitters?|amaro|campari|absinthe|fernet|chinato)\b/.test(n)) return 'bitter';
+  /* a dry vermouth or a fino sherry is not a sweetener; naming it as one made the tasting
+     line say something untrue about the glass (v276) */
+  if (/\bdry\b/.test(n) && /\b(vermouth|sherry)\b/.test(n)) return 'other';
   if (/\b(syrup|sugar|honey|grenadine|liqueur|triple sec|curaçao|curacao|amaretto|vermouth|sherry|port|sloe)\b/.test(n)) return 'sweet';
   if (/\b(soda|tonic|ginger|cola|beer|champagne|prosecco|water)\b/.test(n)) return 'fizz';
   if (/\b(rum|gin|vodka|whisky|whiskey|tequila|mezcal|cognac|brandy|bourbon|rye|pisco|sake|soju|aquavit|akvavit)\b/.test(n)) return 'spirit';
