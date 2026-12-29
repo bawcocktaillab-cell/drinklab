@@ -326,7 +326,8 @@ function whyText(r) {
   const hn = (S.mixer.ings || []).filter(raw => ingHitNames(r.a, raw).length);
   if (isTH()) {
     const bits = [];
-    if (r.mixPart >= 0.35) bits.push(`ส่วนผสมในสูตรดึงรส${dimTH}อยู่แล้ว (ราว ${pct}% ของแก้ว)`);
+    /* never print "about 0% of the glass" next to a claim that the spec pulls the dimension (v260) */
+    if (r.mixPart >= 0.35) bits.push(pct >= 5 ? `ส่วนผสมในสูตรดึงรส${dimTH}อยู่แล้ว (ราว ${pct}% ของแก้ว)` : `ส่วนผสมในสูตรดึงรส${dimTH}อยู่แล้ว`);
     if (r.rumPart >= 0.4) bits.push(`รัมขวดนี้ได้คะแนน${dimTH} ${Math.round(r.rumPart * 5)}/5`);
     if (hn.length) bits.push(`มี ${hn.map(ingTH).join(', ')} ตามที่เลือก`);
     if (r.pair) bits.push(`วัตถุดิบ ${r.pair.map(ingTH).join(', ')} อยู่ในคู่จับคู่ที่บันทึกไว้ของขวดนี้`);
@@ -334,7 +335,7 @@ function whyText(r) {
     return bits.join(' · ');
   }
   const bits = [];
-  if (r.mixPart >= 0.35) bits.push(`the spec already pulls ${dimTH} (about ${pct}% of the glass)`);
+  if (r.mixPart >= 0.35) bits.push(pct >= 5 ? `the spec already pulls ${dimTH} (about ${pct}% of the glass)` : `the spec already pulls ${dimTH}`);
   if (r.rumPart >= 0.4) bits.push(`this rum scores ${Math.round(r.rumPart * 5)}/5 on ${dimTH}`);
   if (hn.length) bits.push(`it uses ${hn.join(', ')} as you asked`);
   if (r.pair) bits.push(`${r.pair.join(', ')} is a recorded pairing for this bottle`);
