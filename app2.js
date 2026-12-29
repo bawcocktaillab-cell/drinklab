@@ -605,7 +605,11 @@ function sMatch(hay, n) {
 /* The hint keeps the app's own accepted wording. The counts in it are the rum totals while
    search also reaches every other spirit, so the wording is a copy question for the owner, not
    something to rewrite with a number this agent cannot verify (v265). */
-function searchHint() { return u('search.hint'); }
+function searchHint() {
+  /* no counts: a number here goes stale the moment a bottle is added, and a wrong one is worse
+     than none (v266) */
+  return g2('ค้นหาทั่วทุกชนิดเหล้าและทุกสูตร', 'Searches every spirit and every recipe');
+}
 function searchResults(q) {
   const n = q.trim().toLowerCase();
   if (!n) return `<div class="empty">${esc(searchHint())}</div>`;
@@ -631,11 +635,20 @@ function searchResults(q) {
       <div><h4>${esc(h.name)}</h4>
       <div class="sub">${(isTH() && h.th) ? esc(h.th) : ''}${h.type === 'drink' ? ((isTH() && h.th) ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
     </a>`;
-  const catRows = cats.map(b => `<a class="res-item no-shelf" href="#/cat/${esc(b.cat)}/brand/${esc(b.id)}">
+  const catRow = b => `<a class="res-item no-shelf" href="#/cat/${esc(b.cat)}/brand/${esc(b.id)}">
       <div><h4>${esc(isTH() ? (b.name_th || b.name) : b.name)}</h4>
       <div class="sub">${isTH() ? esc(b.name) : ''}${b.abv ? (isTH() ? ' · ' : '') + esc(isTH() ? b.abv : enData(b.abv)) : ''}${b.style ? ' · ' + esc(isTH() ? (thOf(b.style) || b.style) : (THAI_RE.test(b.style) ? '' : b.style)) : ''}</div></div>
-    </a>`).join('');
-  return `${catRows ? `<div class="res-group"><div class="sec-label">${esc(g2('เหล้าอื่น', 'Other spirits'))} · ${cats.length}</div>${catRows}</div>` : ''}
+    </a>`;
+  /* each group is headed by the category of the bottles under it: a gin query was filed under
+     "Other spirits", which named the group after something other than its contents (v266) */
+  const byCat = {};
+  cats.forEach(b => { const k = b.cat || 'other'; (byCat[k] = byCat[k] || []).push(b); });
+  const catRows = Object.keys(byCat).map(cat => {
+    const m = catMeta(cat) || {};
+    const label = isTH() ? (m.name_th || m.name || cat) : (m.name_en || m.name || cat);
+    return `<div class="res-group"><div class="sec-label">${esc(label)} · ${byCat[cat].length}</div>${byCat[cat].map(catRow).join('')}</div>`;
+  }).join('');
+  return `${catRows}
     ${brands.length ? `<div class="res-group"><div class="sec-label">${esc(u('search.brands'))} · ${brands.length}</div>${brands.map(item).join('')}</div>` : ''}
     ${(drinks.length + stand.length) ? `<div class="res-group"><div class="sec-label">${esc(u('search.drinks'))} · ${drinks.length + stand.length}</div>${drinks.map(item).join('')}${stand.map(h => `<a class="res-item" href="#/drink/${esc(h.id)}"><div><h4>${esc(h.name)}</h4><div class="sub">${esc(baseLabel(baseKeyOf(h)))}${(h.type && baseLabel(baseKeyOf(h)) !== typeLabel(h.type)) ? ' · ' + esc(typeLabel(h.type)) : ''} · ${esc(eraLabel(eraOf(h)))}${h.glass ? ' · ' + esc(h.glass) : ''}</div></div></a>`).join('')}</div>` : ''}`;
 }
