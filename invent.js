@@ -1056,6 +1056,16 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   const stirInCoupe = /^(rocks)$/.test(styleKey) && /Coupe|Copita/.test(d.glass);
   d.glassWhy = stirInCoupe ? 'เสิร์ฟไม่ใส่น้ำแข็งในแก้วที่แช่เย็น กวนให้เจือจางพอดีแล้วกรอง' : (GLASS_WHY[d.glass] || 'เข้ากับสไตล์นี้');
   d.glassWhyEn = stirInCoupe ? 'it is served without ice in a chilled glass, stirred to the right dilution and strained' : (GLASS_WHY_EN[d.glass] || 'it suits this shape');
+  if (d.sf) {
+    /* the glass reason has to speak about this drink, not about a sour */
+    const overRock = d.glass === 'Rocks';
+    d.glassWhy = overRock
+      ? 'น้ำแข็งก้อนใหญ่ทำให้เย็นและเจือจางช้า ดีกรีจึงค่อย ๆ เปิด'
+      : 'เสิร์ฟไม่ใส่น้ำแข็งในแก้วแช่เย็น ดีกรีและกลิ่นจึงอยู่ครบจนถึงแก้วสุดท้าย';
+    d.glassWhyEn = overRock
+      ? 'a big rock keeps it cold and dilutes it slowly, so the strength opens as you drink'
+      : 'served with no ice in a chilled glass, so the strength and the aroma stay intact to the last sip';
+  }
   invTuneSweet(d, dirs);
   invResolve(d);
   const shrunk = invFitGlass(d);
