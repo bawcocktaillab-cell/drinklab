@@ -441,6 +441,9 @@ td.num b{font-family:var(--serif);font-weight:400;color:var(--gold-2);font-size:
   padding:10px 0;border-bottom:1px solid var(--line-soft);
 }
 .res-item .shelf{width:52px;height:72px}
+/* a result with no shelf thumbnail (other-spirit hits) has one column, not two: with two, the
+   text landed in the 52px shelf column and wrapped one word per line (v264) */
+.res-item.no-shelf{grid-template-columns:1fr}
 .res-item h4{font-family:var(--serif);font-weight:400;font-size:17px;margin:0}
 .res-item .sub{font-size:13px;color:var(--muted)}
 .res-item .sub b{color:var(--gold-2);font-weight:400}
