@@ -391,6 +391,7 @@ function whyText(r) {
    Many adjustment notes are bare fragments ("10 ml raspberry syrup."), which read as if a word
    went missing, so a bare quantity is turned into a sentence that names the ingredient and says
    what it does. Notes that are already sentences are left exactly as written. */
+function capFirst(t) { const x = String(t || ''); return x ? x.charAt(0).toUpperCase() + x.slice(1) : x; }
 function adjRoleWord(name) {
   const n = ' ' + String(name || '').toLowerCase() + ' ';
   if (/\b(lime|lemon|grapefruit|juice|vinegar|citrus)\b/.test(n)) return 'acid';
@@ -486,7 +487,9 @@ function libTasteLine(c) {
   if (a) segs.push(g2(`${nm(a)} ตัดความหวานให้สมดุล`, `${nm(a)} cuts the sweetness`));
   if (bi) segs.push(g2(`${nm(bi)} ปิดท้ายด้วยความขม`, `${nm(bi)} closes with a bitter edge`));
   if (segs.length < 2) return '';
-  return segs.join(g2(' · ', ', ')) + '.';
+  const line = segs.join(g2(' · ', ', ')) + '.';
+  /* English sentences start with a capital, even when the first word is an ingredient name (v293) */
+  return isTH() ? line : capFirst(line);
 }
 function resultCard(r, i) {
   const b = r.b, c = r.c;
@@ -495,7 +498,7 @@ function resultCard(r, i) {
   const adjPath = 'b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment';
   let adjOut = '';
   if (c.adjustment) {
-    if (!isTH()) adjOut = adjSentence(c.adjustment);
+    if (!isTH()) adjOut = capFirst(adjSentence(c.adjustment));
     else {
       const ov = S.th.fields[adjPath];
       if (ov) adjOut = ov;
