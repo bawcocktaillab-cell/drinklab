@@ -946,16 +946,18 @@ function invNoteText(d, band, comps) {
   return out;
 }
 function invTastingLine(d) {
-  /* one short line saying what each main part does in the glass, the way his reference spec reads */
+  /* one short line saying what each main part does in the glass, the way his reference spec reads.
+     It returns a STRING in the current language: bothLangs() calls it once per language. */
   const get = r => d.parts.filter(p => p.role === r)[0];
   const b = get('base'), s = get('sweet'), a = get('acid'), bi = get('bitter'), m = get('mod') || get('fizz');
-  const th = [], en = [];
-  if (b) { th.push(`${b.th} เป็นแกนหลักของแก้ว`); en.push(`${b.en || b.th} is the backbone`); }
-  if (s) { th.push(`${s.th} เพิ่มเนื้อและความหวาน`); en.push(`${s.en || s.th} adds body and sweetness`); }
-  if (a) { th.push(`${a.th} ตัดความหวานให้สมดุล`); en.push(`${a.en || a.th} cuts the sweetness`); }
-  if (bi) { th.push(`${bi.th} ปิดท้ายด้วยความขม`); en.push(`${bi.en || bi.th} closes with a bitter edge`); }
-  if (!a && m) { th.push(`${m.th} ทำให้ดื่มง่ายขึ้น`); en.push(`${m.en || m.th} keeps it easy to drink`); }
-  return { th: th.join(' · ') + '.', en: en.join(', ') + '.' };
+  const nm = p => (isTH() ? p.th : ingLabel(p));
+  const segs = [];
+  if (b) segs.push(g2(`${nm(b)} เป็นแกนหลักของแก้ว`, `${nm(b)} is the backbone`));
+  if (s) segs.push(g2(`${nm(s)} เพิ่มเนื้อและความหวาน`, `${nm(s)} adds body and sweetness`));
+  if (a) segs.push(g2(`${nm(a)} ตัดความหวานให้สมดุล`, `${nm(a)} cuts the sweetness`));
+  if (bi) segs.push(g2(`${nm(bi)} ปิดท้ายด้วยความขม`, `${nm(bi)} closes with a bitter edge`));
+  if (!a && m) segs.push(g2(`${nm(m)} ทำให้ดื่มง่ายขึ้น`, `${nm(m)} keeps it easy to drink`));
+  return segs.join(g2(' · ', ', ')) + '.';
 }
 function invAll() {
   const dirs = (S.mixer.dirs || []).slice();
