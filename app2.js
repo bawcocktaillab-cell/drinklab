@@ -635,7 +635,7 @@ function searchResults(q) {
       <div><h4>${esc(h.name)}</h4>
       <div class="sub">${(isTH() && h.th) ? esc(h.th) : ''}${h.type === 'drink' ? ((isTH() && h.th) ? ' · ' : '') + '<b>' + esc(h.brand.name) + '</b>' : ''}</div></div>
     </a>`;
-  const catRows = cats.map(b => `<a class="res-item" href="#/cat/${esc(b.cat)}/brand/${esc(b.id)}">
+  const catRows = cats.map(b => `<a class="res-item no-shelf" href="#/cat/${esc(b.cat)}/brand/${esc(b.id)}">
       <div><h4>${esc(isTH() ? (b.name_th || b.name) : b.name)}</h4>
       <div class="sub">${isTH() ? esc(b.name) : ''}${b.abv ? (isTH() ? ' · ' : '') + esc(isTH() ? b.abv : enData(b.abv)) : ''}${b.style ? ' · ' + esc(isTH() ? (thOf(b.style) || b.style) : (THAI_RE.test(b.style) ? '' : b.style)) : ''}</div></div>
     </a>`).join('');
