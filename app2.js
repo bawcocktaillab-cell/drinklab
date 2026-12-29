@@ -263,6 +263,15 @@ function scoreDrink(b, c, dirs, band, raws) {
     mixShare: best ? best.mixShare : 0
   };
 }
+/* how many specs the library mode can actually pick from: the same pool generate() walks */
+function libPoolCount() {
+  let n = 0;
+  (S.mix || []).forEach(b => (b.cocktails || []).forEach(c => {
+    if (/not recommended|^neat/i.test(c.name)) return;
+    n++;
+  }));
+  return n;
+}
 function generate() {
   const dirs = (S.mixer.dirs || []).slice();
   const band = strBand(S.mixer.strs);
@@ -339,8 +348,8 @@ function resultCard(r, i) {
     
     <div class="by"><a href="#/brand/${b.id}" style="color:var(--gold-2)">${esc(b.name)}</a>${isTH() && thName(b) ? ' · ' + esc(thName(b)) : ''}</div>
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
-    <div class="line"><b>${esc(u('labels.method'))}</b>${biText(thOr(S.th.fields[base + '.method'], S.th.methods[c.method]), c.method)}</div>
-    ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(thOr(S.th.fields[base + '.glass'], S.th.glasses[c.glass]), c.glass)}</div>` : ''}
+    <div class="line"><b>${esc(u('labels.method'))}</b>${biText(thOr(S.th.fields['b.' + b.id + '.method'], S.th.methods[c.method]), c.method)}</div>
+    ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(thOr(S.th.fields['b.' + b.id + '.glass'], S.th.glasses[c.glass]), c.glass)}</div>` : ''}
     ${c.adjustment ? `<div class="adj">${fld('b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment', c.adjustment, 'span')}</div>` : ''}
     ${mine}
     <div class="why"><b>${esc(u('mixer.why'))}:</b> ${esc(whyText(r))}</div>
@@ -373,6 +382,11 @@ function viewMixer() {
     `<button type="button" class="opt on ingchip" data-rming="${i}" aria-label="remove ${esc(x)}">${esc(x)}<span class="x">×</span></button>`).join('');
   const lex = ingLexicon().map(n => `<option value="${esc(n)}"></option>`).join('');
   const invent = S.mixer.mode === 'invent';
+  const nLib = libPoolCount();
+  const modeHint = g2(`คิดสูตรใหม่ = สร้างสูตรใหม่จากที่เลือก · เลือกจากคลัง = หาสูตรเดิมในคลัง ${nLib} สูตรที่ใกล้ที่สุด`,
+    `Invent = build a new spec from your choices · From library = the closest existing drinks among the ${nLib} in the app`);
+  const libHonest = g2(`เครื่องมือนี้เลือกจากค็อกเทล ${nLib} สูตรที่อยู่ในคลังของแอป ไม่ได้คิดสูตรใหม่ขึ้นมา และเลือกจากคะแนนรสของรัมแต่ละขวดกับวัตถุดิบในสูตร ไม่ได้สุ่ม`,
+    `This picks from the ${nLib} cocktails already in the library. It does not invent new drinks, and it chooses from each rum's taste scores and the ingredients in the spec, not at random.`);
   const results = invent
     ? (S.invResults ? invResultsHTML() : `<div class="empty">${esc(u('inv.empty'))}</div>`)
     : (S.mixerResults
@@ -394,7 +408,7 @@ function viewMixer() {
     <div class="mixer-panel">
       <div class="pick-label">${esc(u('inv.mode'))}</div>
       <div class="opts modesel">${modeOpts}</div>
-      <div class="hint">${esc(u('inv.modeHint'))}</div>
+      <div class="hint">${esc(modeHint)}</div>
       <div class="pick-label">${esc(u('mixer.taste'))}</div>
       <div class="opts">${dirs}</div>
       <div class="pick-label">${esc(u('mixer.strength'))}</div>
@@ -422,7 +436,7 @@ function viewMixer() {
       </div>
       <button type="button" class="go" id="build">${esc(u(invent ? 'inv.build' : 'mixer.build'))}</button>
       ${invent ? `<button type="button" class="shufflebtn" data-shuffle="1">${esc(u('inv.shuffle'))}</button>` : ''}
-      <div class="honest">${esc(u(invent ? 'inv.honest' : 'mixer.honest'))}</div>
+      <div class="honest">${esc(invent ? u('inv.honest') : libHonest)}</div>
     </div>
     <div class="sec-head" style="margin-top:26px"><span class="sec-label">${esc(lb('RESULTS'))}</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
     ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
