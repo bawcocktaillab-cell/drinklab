@@ -246,25 +246,31 @@ const INV_STYLES = {
      fortified wine, a liqueur or amaro, and bitters. They are stirred, never shaken. */
   sf_rocks: {
     band: [26, 31], dil: 1.2, method: 'stir', glasses: ['Rocks'], base: [50, 60], sf: true,
-    wine: 15, liq: 10, liq2: 0, bitter: 2,
+    wine: 15, liq: 10, liq2: 0, bitter: 2, spirit2: 5, bitter2: 1,
     wineDef: { th: 'เวอร์มุตแห้ง', en: 'dry vermouth', sugar: 3, abv: 15 },
     liqDef: { th: 'ชาร์ทรูส', en: 'yellow Chartreuse', sugar: 25, abv: 55 },
+    spirit2Def: { th: 'เมซคัล', en: 'mezcal', sugar: 0, abv: 45 },
+    bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'สไตล์ spirit-forward ล้วน ๆ ไม่มีน้ำผลไม้และไม่มีน้ำเชื่อม กวนกับน้ำแข็งแล้วเสิร์ฟบนน้ำแข็งก้อนใหญ่'
   },
   sf_up: {
     band: [25, 31], dil: 1.18, method: 'stir', glasses: ['Coupe', 'Copita'], base: [50, 60], sf: true,
-    wine: 15, liq: 8, liq2: 0, bitter: 2,
+    wine: 15, liq: 8, liq2: 5, bitter: 2, bitter2: 1,
     wineDef: { th: 'เชอร์รีไฟโน', en: 'fino sherry', sugar: 1, abv: 15 },
     liqDef: { th: 'มาราสกีโน', en: 'maraschino', sugar: 30, abv: 32 },
+    liq2Def: { th: 'ชีนาร์', en: 'Cynar', sugar: 20, abv: 17 },
+    bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'เหล้ากับไวน์ fortified และลิเคียวเล็กน้อย กวนให้เย็นแล้วกรองลงแก้วแช่เย็น ไม่ใส่น้ำแข็ง'
   },
   sf_bitter: {
     band: [24, 30], dil: 1.15, method: 'stir', glasses: ['Rocks', 'Coupe'], base: [45, 55], sf: true,
-    wine: 20, liq: 10, liq2: 5, bitter: 2,
+    wine: 20, liq: 10, liq2: 5, bitter: 2, bitter2: 1,
     wineDef: { th: 'เวอร์มุตหวาน', en: 'sweet vermouth', sugar: 16, abv: 16 },
     liqDef: { th: 'อามาโร', en: 'amaro', sugar: 25, abv: 15 },
+    liq2Def: { th: 'เบเนดิกทีน', en: 'Bénédictine', sugar: 40, abv: 40 },
+    bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
     slots: { acid: 0, sweet: 0, mod: 20, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'เหล้ากับเวอร์มุตหวาน อมาโร และลิเคียวอีกตัว ปิดด้วยบิทเทอร์ กวนแล้วกรองลงแก้ว'
   },
@@ -600,7 +606,7 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
     : Object.assign({}, liqDefault);
   const liq2 = liqComps[1]
     ? { th: liqComps[1].th, en: liqComps[1].en || liqComps[1].th, sugar: liqComps[1].sugar, abv: liqComps[1].abv || 20 }
-    : (st.liq2 ? { th: 'เบเนดิกทีน', en: 'Bénédictine', sugar: 40, abv: 40 } : null);
+    : (st.liq2 ? Object.assign({}, st.liq2Def || { th: 'เบเนดิกทีน', en: 'Bénédictine', sugar: 40, abv: 40 }) : null);
   const bit = bitters[0]
     ? { th: bitters[0].th, en: bitters[0].en || 'bitters' }
     : { th: 'แองโกสตูรา', en: 'Angostura bitters' };
@@ -613,7 +619,19 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
   parts.push({ th: wine.th, en: wine.en, ml: st.wine, role: 'mod', abv: wine.abv, sugar: wine.sugar, acid: 0.1 });
   parts.push({ th: liq.th, en: liq.en, ml: st.liq, role: 'mod', abv: liq.abv, sugar: liq.sugar, acid: 0 });
   if (liq2 && st.liq2) parts.push({ th: liq2.th, en: liq2.en, ml: st.liq2, role: 'mod', abv: liq2.abv, sugar: liq2.sugar, acid: 0 });
+  /* a five millilitre accent of a second spirit is what makes his first reference read the way
+     it does: the base carries the drink, the accent sits behind it */
+  if (st.spirit2) {
+    const sp2 = st.spirit2Def || { th: 'เมซคัล', en: 'mezcal', sugar: 0, abv: 45 };
+    const userSp2 = comps.filter(c => c.r === 'base')[1];
+    const acc = userSp2 ? { th: userSp2.th, en: userSp2.en || userSp2.th, abv: userSp2.abv || 40 } : sp2;
+    parts.push({ th: acc.th, en: acc.en, ml: st.spirit2, role: 'accent2', abv: acc.abv, sugar: 0, acid: 0 });
+  }
   parts.push({ th: bit.th, en: bit.en, ml: st.bitter || 2, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
+  if (st.bitter2) {
+    const b2 = st.bitter2Def || { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' };
+    parts.push({ th: b2.th, en: b2.en, ml: st.bitter2, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
+  }
 
   return { styleKey, base, baseName, baseAbv, parts, target, glassWanted, seed,
     sweetSource: 'none', sweetName: '', sf: true,
@@ -920,7 +938,14 @@ function invMethodText(d) {
 }
 function invGarnish(d) {
   const has = re => d.parts.some(p => re.test(p.th));
-  if (d.sf) return g2('ผิวมะนาวหรือส้มบีบน้ำมันลงหน้าแก้วแล้ววางบนปากแก้ว', 'a citrus peel expressed over the top and laid on the rim');
+  if (d.sf) {
+    if (d.styleKey === 'sf_up') return g2('ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้งเปลือก เพื่อให้กลิ่นเชอร์รีและมาราสกีโนชัด',
+      'a lemon peel expressed over the top and discarded, so the sherry and maraschino stay clean');
+    if (d.styleKey === 'sf_bitter') return g2('ผิวส้มบีบน้ำมันลงหน้าแก้วแล้วหย่อนลงไป พร้อมเชอร์รีเชื่อมหนึ่งลูก',
+      'an orange peel expressed and dropped in, with one brandied cherry');
+    return g2('ผิวส้มหรือเกรปฟรุตบีบน้ำมันลงหน้าแก้วแล้ววางพาดปากแก้ว ไม่ใส่ผลไม้',
+      'an orange or grapefruit peel expressed and laid across the rim, no fruit');
+  }
   if (has(/กาแฟ|coffee/)) return g2('เมล็ดกาแฟ 3 เมล็ดลอยหน้า', 'three coffee beans floated on top');
   if (has(/สะระแหน่|mint/)) return g2('ยอดสะระแหน่หนึ่งยอด ตบฝ่ามือก่อนปัก', 'one mint sprig, slapped and tucked in');
   if (has(/เสาวรส|passion/)) return g2('เสาวรสผ่าครึ่งวางบนปากแก้ว', 'half a passion fruit on the rim');
@@ -980,8 +1005,8 @@ function invWhyList(d, bal, dirs, comps) {
 }
 
 /* ---------------- one drink, end to end ---------------- */
-const ROLE_TH = { base: 'ฐาน', acid: 'กรด', sweet: 'หวาน', mod: 'ลิเคียว', aroma: 'กลิ่น', accent: 'กลิ่น', fizz: 'โซดา', bitter: 'ขม', juice: 'น้ำผลไม้', dairy: 'เนื้อ', egg: 'เนื้อ' };
-const ROLE_EN = { base: 'base', acid: 'acid', sweet: 'sweet', mod: 'liqueur', aroma: 'aroma', accent: 'accent', fizz: 'soda', bitter: 'bitter', juice: 'juice', dairy: 'cream', egg: 'egg' };
+const ROLE_TH = { base: 'ฐาน', acid: 'กรด', sweet: 'หวาน', mod: 'ลิเคียว', aroma: 'กลิ่น', accent: 'กลิ่น', accent2: 'กลิ่นเสริม', fizz: 'โซดา', bitter: 'ขม', juice: 'น้ำผลไม้', dairy: 'เนื้อ', egg: 'เนื้อ' };
+const ROLE_EN = { base: 'base', acid: 'acid', sweet: 'sweet', mod: 'liqueur', aroma: 'aroma', accent: 'accent', accent2: 'accent', fizz: 'soda', bitter: 'bitter', juice: 'juice', dairy: 'cream', egg: 'egg' };
 const GLASS_WHY = {
   'Coupe': 'เป็นซาวร์ที่ไม่มีน้ำแข็งในแก้ว ดื่มเร็วและไม่เจือจางเพิ่ม',
   'Rocks': 'มีน้ำแข็งก้อนใหญ่ในแก้ว เย็นต่อเนื่องและเจือจางช้า',
@@ -1075,6 +1100,25 @@ function invNoteText(d, band, comps) {
   return out;
 }
 function invTastingLine(d) {
+  if (d.sf) {
+    /* three different shapes need three different sentences: the same template with the
+       ingredient names swapped reads as one drink printed three times */
+    const g = r => d.parts.filter(p => p.role === r)[0];
+    const mods = d.parts.filter(p => p.role === 'mod');
+    const acc = d.parts.filter(p => p.role === 'accent2')[0];
+    const nm = p => (p ? (isTH() ? p.th : ingLabel(p)) : '');
+    const base = g('base'), wine = mods[0], liq = mods[1], liq2 = mods[2];
+    if (d.styleKey === 'sf_up') {
+      return g2(`${nm(base)} นำหน้า ${nm(wine)} ทำให้แห้งและเค็มกว่าмарตินี${liq ? ' ' + nm(liq) : ''}${liq2 ? ' กับ ' + nm(liq2) : ''}ปิดขอบให้กลม เสิร์ฟเย็นและไม่เจือจางจากน้ำแข็ง`,
+        `${nm(base)} leads, ${nm(wine)} makes it drier and saltier than a martini, ${nm(liq) || 'the liqueur'}${liq2 ? ' and ' + nm(liq2) : ''} round the edges, and it is served cold with no ice to keep it tight`);
+    }
+    if (d.styleKey === 'sf_bitter') {
+      return g2(`${nm(base)} เป็นแกน ${nm(wine)} ให้เนื้อ ${nm(liq)}${liq2 ? ' กับ ' + nm(liq2) : ''} ซ้อนความขมบนความหวาน บนน้ำแข็งก้อนใหญ่จะเปิดขึ้นเมื่อเจือจาง`,
+        `${nm(base)} is the spine, ${nm(wine)} gives the body, ${nm(liq)}${liq2 ? ' and ' + nm(liq2) : ''} layer bitter over sweet, and on a big rock it opens as it dilutes`);
+    }
+    return g2(`${nm(base)} เป็นแกนหลัก ${acc ? nm(acc) + ' แทรกกลิ่นควันบาง ๆ อยู่ข้างหลัง ' : ''}${nm(wine)} ขยายกลางแก้ว ${nm(liq)} ให้ความหวานสมุนไพรตอนจบ และบิทเทอร์สองตัวทำให้ปลายแห้ง`,
+      `${nm(base)} carries it${acc ? ', ' + nm(acc) + ' sits behind it as a smoky accent' : ''}, ${nm(wine)} widens the middle, ${nm(liq)} brings the herbal sweetness at the back, and the two bitters keep the finish dry`);
+  }
   /* one short line saying what each main part does in the glass, the way his reference spec reads.
      It returns a STRING in the current language: bothLangs() calls it once per language. */
   const get = r => d.parts.filter(p => p.role === r)[0];
