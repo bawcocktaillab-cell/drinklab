@@ -114,7 +114,7 @@ function parseParts(ratio) {
    only part that needs Thai (v270) */
 function abvChip(v) {
   const s = String(v == null ? '' : v);
-  return isTH() ? s.replace(/\(([^)]*)\blabel\b([^)]*)\)/gi, '(ฉลาก$1$2)') : s;
+  return isTH() ? s.replace(/\(([^)]*)\blabel\b([^)]*)\)/gi, (m, a, b) => '(ฉลาก ' + (a + b).replace(/\s+/g, ' ').trim() + ')') : s;
 }
 function brandAbv(b) { const n = parseFloat(String(b.abv).replace(',', '.')); return isFinite(n) ? n : 40; }
 
