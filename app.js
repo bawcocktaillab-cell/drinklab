@@ -455,7 +455,7 @@ Object.assign(LEX, {
   'cranberry juice': 'น้ำแครนเบอร์รี', 'tomato juice': 'น้ำมะเขือเทศ',
   'simple syrup': 'น้ำเชื่อม', 'syrup': 'น้ำเชื่อม', 'sugar': 'น้ำตาล', 'salt': 'เกลือ',
   'crushed ice': 'น้ำแข็งบด', 'ice': 'น้ำแข็ง', 'mint': 'มินต์', 'basil': 'โหระพา',
-  'shrub': 'ชรับ', 'bitters': 'บิตเทอร์ส', 'sparkling water': 'น้ำโซดา', 'soda water': 'โซดา', 'orange flower water': 'น้ำดอกส้ม', 'rich sugar syrup': 'น้ำเชื่อมเข้มข้น', 'rich syrup': 'น้ำเชื่อมเข้มข้น'
+  'shrub': 'ชรับ', 'bitters': 'บิตเทอร์ส', 'sparkling water': 'น้ำโซดา', 'soda water': 'โซดา', 'vanilla extract': 'วานิลลา', 'orange flower water': 'น้ำดอกส้ม', 'rich sugar syrup': 'น้ำเชื่อมเข้มข้น', 'rich syrup': 'น้ำเชื่อมเข้มข้น'
 });
 const LEX_KEYS = Object.keys(LEX).sort((a, b) => b.length - a.length);
 const UNITS = {
