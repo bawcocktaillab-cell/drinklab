@@ -554,9 +554,13 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const spiritWord = invSpiritWord(comps);
   /* the card is named after the bottle, so the base line must be that bottle too:
      a title reading "Bumbu The Original" over "40 ml gin" is the same drink named twice */
-  const baseName = base ? base.name : (spiritWord ? spiritWord.raw : 'รัม');
+  const GENERIC_SPIRIT = /^(gin|rum|whisky|whiskey|vodka|tequila|mezcal|cognac|brandy|soju|sake|grappa|arak|จิน|รัม|วิสกี้|วอดก้า|เตกีลา|เมซกัล|คอนยัค|บรั่นดี|โซจู|สาเก|กรัปปา|อารัก)$/i;
+  const typedRaw = spiritWord ? String(spiritWord.raw || '').trim() : '';
+  const baseName = base ? base.name : (typedRaw || 'รัม');
   const baseAbv = base ? invAbvOf(base) : (spiritWord ? (spiritWord.abv || 40) : 40);
-  const baseEn = base ? base.name : (spiritWord ? (spiritWord.en || enOf(spiritWord.raw)) : 'rum');
+  /* a typed bottle name is a proper name: it reads the same in both languages. Only a generic
+     spirit word gets translated, and only then does the ingredient lexicon get a say. */
+  const baseEn = base ? base.name : (typedRaw && !GENERIC_SPIRIT.test(typedRaw) ? typedRaw : (spiritWord ? (spiritWord.en || enOf(typedRaw)) : 'rum'));
   let baseMl = (st.base[0] + st.base[1]) / 2;
 
   /* acid: a fruit juice on its own is not acid enough for a sour, so lime or
@@ -913,6 +917,7 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   d.sweetEn = sweetPart0 ? (sweetPart0.en || sweetPart0.th) : d.sweetName;
   d.garnish = bothLangs(() => invGarnish(d));
   d.steps = bothLangs(() => invSteps(d));
+  d.tasteLine = bothLangs(() => invTastingLine(d));
   d.why = bothLangs(() => invWhyList(d, bal, dirs, comps));
   d.index = i;
   return d;
@@ -935,6 +940,18 @@ function invNoteText(d, band, comps) {
   if (d.parts.some(p => /กาแฟ/.test(p.th))) out.push(g2('กาแฟในสูตรนี้ถือว่าเป็นเอสเปรสโซหรือโคลด์บรู ไม่ใช่ลิเคียว ถ้าใช้ลิเคียวคอฟฟี่ให้ลดน้ำเชื่อมลงครึ่งหนึ่ง',
     'The coffee here is taken as espresso or cold brew, not coffee liqueur; if you use the liqueur, halve the syrup'));
   return out;
+}
+function invTastingLine(d) {
+  /* one short line saying what each main part does in the glass, the way his reference spec reads */
+  const get = r => d.parts.filter(p => p.role === r)[0];
+  const b = get('base'), s = get('sweet'), a = get('acid'), bi = get('bitter'), m = get('mod') || get('fizz');
+  const th = [], en = [];
+  if (b) { th.push(`${b.th} เป็นแกนหลักของแก้ว`); en.push(`${b.en || b.th} is the backbone`); }
+  if (s) { th.push(`${s.th} เพิ่มเนื้อและความหวาน`); en.push(`${s.en || s.th} adds body and sweetness`); }
+  if (a) { th.push(`${a.th} ตัดความหวานให้สมดุล`); en.push(`${a.en || a.th} cuts the sweetness`); }
+  if (bi) { th.push(`${bi.th} ปิดท้ายด้วยความขม`); en.push(`${bi.en || bi.th} closes with a bitter edge`); }
+  if (!a && m) { th.push(`${m.th} ทำให้ดื่มง่ายขึ้น`); en.push(`${m.en || m.th} keeps it easy to drink`); }
+  return { th: th.join(' · ') + '.', en: en.join(', ') + '.' };
 }
 function invAll() {
   const dirs = (S.mixer.dirs || []).slice();
@@ -1030,6 +1047,7 @@ function invCard(d, i) {
     <div class="line"><b>${esc(g2('วิธี', 'Method'))}</b>${esc(invPick(d.method))}</div>
     <div class="line"><b>${esc(g2('แก้ว', 'Glass'))}</b>${esc(g2(glassTH(d.glass) || d.glass, d.glass))}</div>
     <div class="line"><b>${esc(g2('ตกแต่ง', 'Garnish'))}</b>${esc(invPick(d.garnish))}</div>
+    ${d.tasteLine ? `<div class="line"><b>${esc(g2('รสในแก้ว', 'In the glass'))}</b>${esc(invPick(d.tasteLine))}</div>` : ''}
     <div class="balance">
       <div><span>ABV</span><b>${b.abv.toFixed(1)}%</b></div>
       <div><span>${esc(g2('น้ำตาล', 'Sugar'))}</span><b>${b.sugar.toFixed(0)} ${esc(g2('ก.', 'g'))}</b></div>
