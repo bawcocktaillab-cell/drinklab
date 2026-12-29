@@ -167,7 +167,12 @@ function eraSection(d) {
     ? `<div class="kv"><div class="k">${esc(g2('เกล็ด/เครื่องตกแต่ง', 'Garnish'))}</div><div class="v">${esc(isTH() && e.garnish && !/[\u0e00-\u0e7f]/.test(e.garnish) ? ingTH(e.garnish) : naVal(e.garnish, 'ไม่มีข้อมูลเครื่องตกแต่ง', 'not established'))} ${garnishChip(e.garnish_basis)}</div></div>
        ${e.garnish_note ? `<div class="kv"><div class="k">${esc(g2('หมายเหตุเครื่องตกแต่ง', 'Garnish note'))}</div><div class="v" style="font-size:13px">${esc(e.garnish_note)}</div></div>` : ''}`
     : '';
-  const history = e && e.history ? `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v" style="font-size:14px">${esc(e.history)}</div></div>` : `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${naVal('', 'ยังไม่มีข้อมูลที่ตรวจแล้ว', 'not established')}</div></div>`;
+  /* drink histories are written in Thai first and the English kept as the translation, so Thai
+     mode shows the Thai text and English mode discloses that it is translated (v280) */
+  const hTh = e && e.history_th;
+  const hTxt = hTh ? (isTH() ? hTh : (e.history || '')) : (e && e.history ? e.history : '');
+  const hNote = hTh ? `<p class="f" style="font-size:12px;opacity:.8">${esc(g2('ประวัตินี้เขียนขึ้นเป็นภาษาไทย ฉบับภาษาอังกฤษเป็นการแปลจากต้นฉบับไทย', 'This history was written in Thai; the English here is the translation.'))}</p>` : '';
+  const history = hTxt ? `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v" style="font-size:14px">${esc(hTxt)}</div></div>${hNote}` : `<div class="kv"><div class="k">${esc(g2('ประวัติ', 'History'))}</div><div class="v">${naVal('', 'ยังไม่มีข้อมูลที่ตรวจแล้ว', 'not established')}</div></div>`;
   const sourceRow = (srcs.length || (e && e.source)) ? `<div class="kv"><div class="k">${esc(g2('ที่มา', 'Sources'))}</div><div class="v src-list">${(srcs.length ? srcs : [e.source]).map(u2 => `<div><a href="${esc(u2)}" target="_blank" rel="noopener">${esc(u2)}</a></div>`).join('')}</div></div>` : '';
   return sec('drera', 'ERA AND GARNISH', 'drink.era', body + garnish + history + sourceRow + `<div class="subsec-label">${esc(g2('เกณฑ์ที่ใช้', 'The rule used'))}</div>${legend}${DR.generalSource ? `<div class="kv"><div class="k">${esc(g2('แหล่งอ้างอิงหลัก', 'General source'))}</div><div class="v src-list"><a href="${esc(DR.generalSource)}" target="_blank" rel="noopener">${esc(DR.generalSource)}</a></div></div>` : ''}`);
 }
