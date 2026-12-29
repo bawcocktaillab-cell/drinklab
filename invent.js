@@ -242,6 +242,16 @@ const INV_STYLES = {
     slots: { acid: 0, sweet: 7.5, mod: 10, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'สไตล์ spirit-forward ที่มีของเหลวน้อย กวนกับน้ำแข็งให้เจือจางราว 18% แล้วกรองลงแก้ว'
   },
+  martini: {
+    band: [26, 36], dil: 1.16, method: 'stir', glasses: ['Coupe', 'Copita', 'Rocks'], base: [50, 70],
+    slots: { acid: 0, sweet: 0, mod: 20, juice: 0, fizz: 0, aroma: 0, bitter: 1 },
+    why: 'เหล้าหนึ่งส่วนต่อลิเคียวหนัก ๆ หนึ่งในสาม กวนให้เย็นและเจือจาง แล้วกรองลงแก้วแช่เย็น'
+  },
+  negroni: {
+    band: [18, 26], dil: 1.12, method: 'stir', glasses: ['Rocks', 'Coupe', 'Copita'], base: [30, 40],
+    slots: { acid: 0, sweet: 0, mod: 30, juice: 0, fizz: 0, aroma: 0, bitter: 0 },
+    why: 'สามส่วนเท่ากันระหว่างเหล้า ลิเคียวขม และลิเคียวหวาน กวนกับน้ำแข็งแล้วกรองลงแก้วที่มีน้ำแข็งก้อนใหญ่'
+  },
   tiki: {
     band: [11, 16], dil: 1.25, method: 'shake', glasses: ['Hurricane', 'Tiki mug', 'Collins'], base: [40, 65],
     slots: { acid: 20, sweet: 15, mod: 15, juice: 45, fizz: 0, aroma: 0, bitter: 0 },
@@ -259,8 +269,8 @@ const INV_STYLES = {
   }
 };
 const GLASS_CAP = { 'Coupe': 130, 'Copita': 100, 'Rocks': 200, 'Highball': 280, 'Collins': 330, 'Hurricane': 380, 'Tiki mug': 340, 'Copper mug': 280, 'Toddy': 200 };
-const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ กวน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
-const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule' };
+const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ กวน', martini: 'มาร์ตินี กวน', negroni: 'เนโกรนี กวน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
+const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', martini: 'Martini', negroni: 'Negroni', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule' };
 
 /* ---------------- read the user's ingredients ---------------- */
 function invParse(raws) {
@@ -508,15 +518,18 @@ function invPickStyles(band, glasses, dirs, comps) {
     const st = INV_STYLES[k];
     let s = 0;
     if (glasses && glasses.length) s += st.glasses.some(g => glasses.indexOf(g) >= 0) ? 3 : -1.5;
-    if (!band.any) s += (band.lo <= st.band[0] && band.hi >= st.band[1]) ? 4 : (band.lo <= st.band[1] && band.hi >= st.band[0]) ? 1.5 : -2.5;
-    else s += 1;
+    const overlap = !band.any || (band.lo <= st.band[1] && band.hi >= st.band[0]);
+    if (!band.any) s += 1;
+    else if (band.lo <= st.band[0] && band.hi >= st.band[1]) s += 4;
+    else if (overlap) s += 1.5;
+    else s -= 6;                       /* a shape that cannot reach the strength is not an answer */
     if (hasAcid && k === 'rocks') s -= 2;
     if (hasAcid) s += (st.slots.acid > 0 ? 0.8 : 0);
     if (dirs && dirs.indexOf('sour') >= 0) s += (st.slots.acid > 0 ? 2.2 : -3);
     if (hasJuice) s += (st.slots.juice > 0 || k === 'tiki' ? 0.6 : 0);
     if (hasBitter) s += (k === 'spritz' || st.slots.bitter > 0 ? 0.6 : 0);
     if (k === 'spritz' && !hasMod) s -= 2.5;
-    if (dirs && dirs.indexOf('spirit') >= 0) s += (k === 'rocks' ? 1.4 : 0);
+    if (dirs && dirs.indexOf('spirit') >= 0) s += (k === 'rocks' ? 1.4 : (k === 'martini' || k === 'negroni') ? 1.6 : (k === 'collins' || k === 'sour' || k === 'tiki') ? -1.2 : 0);
     if (dirs && dirs.indexOf('fruity') >= 0) s += (k === 'tiki' || k === 'collins' ? 0.7 : 0);
     return { k, s };
   }).sort((a, b) => b.s - a.s).map(x => x.k);
@@ -606,6 +619,20 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   else if (dirs && dirs.indexOf('bitter') >= 0 && !byRole('bitter').length) {
     modName = 'คัมปารี'; modMl = Math.max(st.slots.mod || 0, 20); modMeta = { sugar: 20, acid: 0.15, abv: 25, auto: true, en: 'Campari' };
   }
+  /* a stirred spirit-forward shape needs its second bottle: gin alone in a martini glass is
+     not a drink, and a negroni without the bitter is just a sweet vermouth */
+  if (!modName && styleKey === 'martini') {
+    modName = 'เวอร์มุตแห้ง'; modMl = st.slots.mod || 20;
+    modMeta = { sugar: 4, acid: 0.1, abv: 15, auto: true, en: 'dry vermouth' };
+  }
+  if (!modName && styleKey === 'negroni') {
+    modName = 'คัมปารี'; modMl = st.slots.mod || 30;
+    modMeta = { sugar: 20, acid: 0.15, abv: 25, auto: true, en: 'Campari' };
+    if (sweetSource === 'default') {
+      sweetComp = { th: 'เวอร์มุตหวาน', en: 'sweet vermouth', r: 'sweet', sugar: 15, acid: 0.1, abv: 16 };
+      sweetSource = 'auto';
+    }
+  }
 
   /* aroma / accent */
   const aromas = byRole('aroma').concat(byRole('accent')).concat(byRole('egg'));
@@ -624,7 +651,10 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const fizzMeta = fizzes.length ? { sugar: fizzes[0].sugar, acid: fizzes[0].acid, en: fizzes[0].en || fizzes[0].th } : { sugar: 0, acid: 0, en: 'soda water' };
 
   /* target: middle of the band the user picked */
-  const target = band.any ? (st.band[0] + st.band[1]) / 2 : Math.min(band.hi, Math.max(band.lo, (st.band[0] + st.band[1]) / 2));
+  /* the style has the last word on strength: a Collins cannot be 27% without losing its soda,
+     so the band the user picked only steers the choice of style, it does not bend the shape */
+  const bandTarget = band.any ? (st.band[0] + st.band[1]) / 2 : Math.min(band.hi, Math.max(band.lo, (st.band[0] + st.band[1]) / 2));
+  const target = Math.min(st.band[1], Math.max(st.band[0], bandTarget));
 
   add(baseName, baseMl, 'base', { abv: baseAbv, en: baseEn });
   if (acidName) { add(acidName, invRound(acidMl), 'acid', acidMeta); if (acidAuto) parts[parts.length - 1].auto = true; }
@@ -698,7 +728,9 @@ function invResolve(d) {
   };
   const curF = fizzPart ? fizzPart.ml : 0;
   const cands = fizzPart ? [] : [0];
-  if (fizzPart) for (let f = 0; f <= 150; f += 5) cands.push(f);
+  /* a long drink keeps its soda: the solver may tune it, not delete it */
+  const fizzFloor = fizzPart ? Math.max(30, Math.round((st.slots.fizz || 0) * 0.75)) : 0;
+  if (fizzPart) for (let f = fizzFloor; f <= 150; f += 5) cands.push(f);
   let best = null;
   cands.forEach(F => {
     const raw = solveVs(F);
@@ -801,6 +833,10 @@ function invMethodText(d) {
         'Shake hard with ice for 12 s, double strain into a chilled glass');
   }
   if (st.method === 'stir') return g2('กวนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่แช่เย็น', 'Stir with ice for 20 s, strain into a chilled glass');
+  /* a built drink only talks about soda when soda is actually in the list */
+  const hasFizz = d.parts.some(p => p.role === 'fizz' && p.ml > 0);
+  if (!hasFizz) return g2('เติมน้ำแข็งเต็มแก้ว ตวงของเหลวเทลงไป คนเบา ๆ 1 ครั้ง',
+    'Fill the glass with ice, pour in the measured liquids and stir once');
   return g2('เติมน้ำแข็งเต็มแก้ว ตวงของเหลวเทลงไป เติมโซดาช้า ๆ คนเบา ๆ 1 ครั้ง',
     'Fill the glass with ice, pour the liquids in, top with soda slowly and stir once');
 }
@@ -824,6 +860,10 @@ function invSteps(d) {
   if (st.method === 'stir') return isTH()
     ? ['แช่แก้วและคนให้เย็น', 'ตวงทุกอย่างลงแก้วผสม (mixing glass)', 'เติมน้ำแข็ง กวน 20 วินาที', 'กรองลงแก้วที่แช่เย็น', 'ตกแต่ง']
     : ['Chill the glass', 'Measure everything into a mixing glass', 'Add ice and stir for 20 s', 'Strain into the chilled glass', 'Garnish'];
+  const fizzOn = d.parts.some(p => p.role === 'fizz' && p.ml > 0);
+  if (!fizzOn) return isTH()
+    ? ['เติมน้ำแข็งเต็มแก้ว', 'ตวงของเหลวเทลงไป', 'คนเบา ๆ 1 ครั้งให้เข้ากัน', 'ตกแต่งแล้วเสิร์ฟ']
+    : ['Fill the glass with ice', 'Pour in the measured liquids', 'Stir once to bring it together', 'Garnish and serve'];
   return isTH()
     ? ['เติมน้ำแข็งเต็มแก้ว', 'ตวงของเหลวเทลงไป', 'เติมโซดาช้า ๆ จนเกือบเต็ม', 'คนเบา ๆ 1 ครั้งให้เข้ากัน', 'ตกแต่งแล้วเสิร์ฟ']
     : ['Fill the glass with ice', 'Pour in the measured liquids', 'Top with soda slowly, almost to the rim', 'Stir once to bring it together', 'Garnish and serve'];
@@ -876,6 +916,8 @@ const STYLE_WHY_EN = {
   collins: 'A long drink: soda fills the glass and it cools slowly, no shaking needed',
   highball: 'One part spirit to two of soda, ice right up the glass, one gentle stir',
   rocks: 'Spirit-forward with little else in the glass: stir for about 18% dilution, then strain',
+  martini: 'One part spirit to a third of a heavy liqueur, stirred cold and strained into a chilled glass',
+  negroni: 'Equal parts spirit, bitter liqueur and sweet liqueur, stirred and poured over a big rock',
   tiki: 'Tiki means plenty of juice and crushed ice: shake it together and pour it all in',
   spritz: 'A spritz leans on the bitterness of the liqueur and the soda bubbles, so no syrup',
   mule: 'Ginger beer brings the sugar and the heat itself, so no syrup goes in'
@@ -939,6 +981,8 @@ function invNoteText(d, band, comps) {
     `No syrup was given, so it uses ${d.sweetEn || d.sweetName}, a recorded pairing for this bottle`));
   if (d.sweetSource === 'default') out.push(g2(`ไม่ได้ใส่น้ำเชื่อมมา จึงใช้${d.sweetName} 1:1 มาตรฐาน`,
     'No syrup was given, so it uses standard 1:1 simple syrup'));
+  if (d.sweetSource === 'auto') out.push(g2(`สูตรนี้ใช้${d.sweetName} เป็นส่วนหวานตามโครงของสไตล์ ไม่ใช่น้ำเชื่อม`,
+    `This shape takes ${d.sweetEn || d.sweetName} as its sweet part instead of syrup`));
   if (d.baseGeneric) out.push(g2(`ฐานใช้ ${d.baseName} ${d.baseAbv}% ตามที่พิมพ์ ไม่ได้เลือกขวดจากคลัง`,
     `The base is ${d.baseName} at ${d.baseAbv}%, as you typed it; no bottle was picked from the library`));
   if (d.parts.some(p => /กาแฟ/.test(p.th))) out.push(g2('กาแฟในสูตรนี้ถือว่าเป็นเอสเปรสโซหรือโคลด์บรู ไม่ใช่ลิเคียว ถ้าใช้ลิเคียวคอฟฟี่ให้ลดน้ำเชื่อมลงครึ่งหนึ่ง',
@@ -977,8 +1021,17 @@ function invAll() {
     const brand = normIng(named.name).split(' ').filter(w => w.length >= 4)[0];
     for (let i = comps.length - 1; i >= 0; i--) if (normIng(comps[i].raw).indexOf(brand) >= 0) comps.splice(i, 1);
   }
+  /* pick n shapes that differ in structure, not just in glass: a sour, a collins and a rocks
+     built from the same three bottles read as one drink printed three times */
+  const sig = k => {
+    const st = INV_STYLES[k];
+    return [st.slots.acid > 0, st.slots.fizz > 0, st.slots.mod > 0, st.slots.juice > 0, k === 'rocks' || k === 'martini' || k === 'negroni'].join('');
+  };
+  const chosen = [];
+  styles.forEach(k => { if (chosen.length < n && chosen.map(sig).indexOf(sig(k)) < 0) chosen.push(k); });
+  styles.forEach(k => { if (chosen.length < n && chosen.indexOf(k) < 0) chosen.push(k); });
   for (let i = 0; i < n; i++) {
-    const styleKey = styles[i % Math.min(styles.length, Math.max(n, 3))];
+    const styleKey = chosen[i] || styles[i % Math.min(styles.length, Math.max(n, 3))];
     let base = null, generic = false;
     if (named) base = named;
     else if (spiritWord) generic = true;
