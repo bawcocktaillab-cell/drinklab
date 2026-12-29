@@ -385,6 +385,18 @@ function adjSentence(txt) {
     : 'rounds out the build';
   return `${qty}${unit ? ' ' + unit : ' ml'} ${name} ${clause}`;
 }
+/* an adjustment note that is already a sentence can still be English on a Thai page: translate
+   its opening verb and run the rest through the vocabulary (v255) */
+const ADJ_VERB_TH = {
+  skip: 'ไม่ใส่', use: 'ใช้', reduce: 'ลด', keep: 'คง', add: 'เติม', no: 'ไม่ใส่', avoid: 'เลี่ยง',
+  swap: 'เปลี่ยน', replace: 'แทนที่ด้วย', top: 'เติม', stir: 'คน', shake: 'เขย่า', double: 'เพิ่มเป็นสองเท่า',
+  omit: 'ไม่ใส่', serve: 'เสิร์ฟ', taste: 'ชิม', build: 'ประกอบ', strain: 'กรอง', muddle: 'บด',
+  rinse: 'ล้างแก้ว', float: 'ลอยหน้า', split: 'แบ่ง', cut: 'ลด', pour: 'เท', fill: 'เติม', cap: 'ปิดหน้า'
+};
+function adjTH(raw) {
+  const t = String(raw || '').replace(/^([A-Za-z]+)/, w => ADJ_VERB_TH[w.toLowerCase()] || w);
+  return ingTH(t);
+}
 /* the tasting line for a library card, built from that card's own ratio string */
 function libTasteLine(c) {
   const head = String(c.ratio || '').split(';')[0];
@@ -409,7 +421,18 @@ function resultCard(r, i) {
   const nm = S.th.drinks[c.name];
   const raws = S.mixer.ings || [];
   const adjPath = 'b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment';
-  const adjOut = c.adjustment ? (isTH() ? (S.th.fields[adjPath] || adjSentence(c.adjustment)) : adjSentence(c.adjustment)) : '';
+  let adjOut = '';
+  if (c.adjustment) {
+    if (!isTH()) adjOut = adjSentence(c.adjustment);
+    else {
+      const ov = S.th.fields[adjPath];
+      if (ov) adjOut = /^[\d.]+\s*มล\./.test(ov) ? 'เติม' + ov : ov;
+      else {
+        const s2 = adjSentence(c.adjustment);
+        adjOut = /[\u0e00-\u0e7f]/.test(s2) ? s2 : adjTH(s2);
+      }
+    }
+  }
   const taste = libTasteLine(c);
   const mine = raws.length ? `<div class="hits">${esc(u('mixer.matchSome'))} <b>${r.hit}/${raws.length}</b>${r.hit ? ' · ' + raws.filter(raw => ingHitNames(r.a, raw).length).map(esc).join(', ') : ''}</div>` : '';
   return `<div class="result">
