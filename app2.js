@@ -110,6 +110,12 @@ function parseParts(ratio) {
     return { ml: q * (UNITML[unit] === undefined ? 1 : UNITML[unit]), name: (m[3] || '').trim().toLowerCase(), raw };
   });
 }
+/* a chip such as "37.5% (UK/EU label)" is English inside a Thai page: the word label is the
+   only part that needs Thai (v270) */
+function abvChip(v) {
+  const s = String(v == null ? '' : v);
+  return isTH() ? s.replace(/\(([^)]*)\blabel\b([^)]*)\)/gi, '(ฉลาก$1$2)') : s;
+}
 function brandAbv(b) { const n = parseFloat(String(b.abv).replace(',', '.')); return isFinite(n) ? n : 40; }
 
 function analyse(b, c) {
@@ -1179,7 +1185,7 @@ function catBrandHero(slug, c, b) {
       <h1>${esc(n.show)}</h1>
       ${n.sub ? `<div class="th-name">${esc(n.sub)}</div>` : ''}
       <div class="chips">
-        <span class="chip gold">${esc(b.abv || '')}</span>
+        <span class="chip gold">${esc(abvChip(b.abv))}</span>
         ${b.country ? `<span class="chip">${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</span>` : ''}
         ${fam ? `<span class="chip">${esc(isTH() ? (fam.name_th || fam.name) : fam.name)}</span>` : ''}
         <span class="chip">${fld('b.' + b.id + '.style_family', b.style_family || '', 'span', '')}</span>
@@ -1314,7 +1320,7 @@ function viewCatBrand(slug, id) {
     <div>
       <div class="eyebrow">${esc(isTH() ? (thOf(b.style_family || b.style_group || '') || b.style_family || b.style_group || catTH(c.name || '')) : (b.style_family || b.style_group || c.name || ''))}</div>
       <h1>${esc(catName(b).show)}</h1>
-      <div class="tags"><span class="chip gold">${esc(b.abv || '')}</span>${b.country ? `<span class="chip">${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</span>` : ''}</div>
+      <div class="tags"><span class="chip gold">${esc(abvChip(b.abv))}</span>${b.country ? `<span class="chip">${esc(isTH() ? countryTH(shortCountry(b.country)) : shortCountry(b.country))}</span>` : ''}</div>
     </div></div>
   ${secBlock(g2('การผลิต', 'PRODUCTION'), kvrow(g2('วัตถุดิบ', 'Raw material'), pr.raw_material || b.raw_material) + kvrow(g2('วิธี', 'Method'), pr.method) + kvrow(g2('จุดที่ทำให้ต่าง', 'What sets it apart'), pr.defining_step))}
   ${secBlock(g2('การชิม', 'TASTING'), kvrow(g2('กลิ่น', 'Nose'), t.nose) + kvrow(g2('รส', 'Palate'), t.palate) + kvrow(g2('ท้าย', 'Finish'), t.finish))}
