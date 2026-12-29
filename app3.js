@@ -15,6 +15,7 @@ async function ensureDrinks() {
       DR.era = mt.drinks;
       DR.eraLabelsTh = mt.era_labels_th || {};
       DR.eraRuleText = mt.era_rule || '';
+      DR.eraRuleTextTh = mt.era_rule_th || '';
       DR.generalSource = mt.general_source || '';
       DR.garnishBasis = mt.garnish_basis_values || {};
       DR.baseLabelsTh = mt.base_labels_th || {};
@@ -156,7 +157,7 @@ const PLACE_TH = {"United States": "สหรัฐอเมริกา", "Don 
 function placeTH(p){ const k=String(p||'').trim(); return (isTH() && PLACE_TH[k]) ? PLACE_TH[k] : p; }
 function eraSection(d) {
   const e = eraOf(d);
-  const rule = String((DR.eraRuleText || '') || '');
+  const rule = String((isTH() ? (DR.eraRuleTextTh || DR.eraRuleText) : DR.eraRuleText) || '');
   const legend = rule ? `<p class="f" style="font-size:13px">${esc(rule)}</p>` : '';
   const srcs = (e && e.sources && e.sources.length) ? e.sources : [];
   const body = e
