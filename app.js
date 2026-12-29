@@ -345,6 +345,9 @@ function np(path, en) {                       // not-published aware text
 
 /* ---------------- ingredient lexicon for Thai ratios ---------------- */
 const LEX = {
+  'palm sugar syrup': 'น้ำเชื่อมน้ำตาลจาก', 'palm sugar': 'น้ำตาลจาก', 'cane syrup': 'น้ำเชื่อม',
+  'cane juice': 'น้ำอ้อย', 'lime coin': 'มะนาวแว่น', 'lime wedge': 'มะนาวฝาน',
+  'rice spirit': 'สุราข้าว', 'barspoon': 'บาร์สปูน', 'coin': 'แว่น', 'blanc': 'บล็อง',
   'sugar syrup': 'น้ำเชื่อม', 'rich syrup': 'น้ำเชื่อมเข้มข้น', 'simple syrup': 'น้ำเชื่อม',
   'demerara syrup': 'น้ำเชื่อมดีเมอรารา', 'cane sugar': 'น้ำตาลอ้อย', 'palm sugar': 'น้ำตาลปี๊บ',
   'sugar': 'น้ำตาล', 'honey': 'น้ำผึ้ง', 'maple': 'น้ำเชื่อมเมเปิล', 'grenadine': 'เกรนาดีน',
@@ -468,6 +471,7 @@ Object.assign(LEX, {
   'lime juice': 'น้ำมะนาว', 'lemon juice': 'น้ำเลมอน', 'grapefruit juice': 'น้ำเกรปฟรุต',
   'cranberry juice': 'น้ำแครนเบอร์รี', 'tomato juice': 'น้ำมะเขือเทศ',
   'simple syrup': 'น้ำเชื่อม', 'syrup': 'น้ำเชื่อม', 'sugar': 'น้ำตาล', 'salt': 'เกลือ',
+  'cane': 'อ้อย', 'palm': 'ตาล', 'flavour': 'รส',
   'crushed ice': 'น้ำแข็งบด', 'ice': 'น้ำแข็ง', 'mint': 'มินต์', 'basil': 'โหระพา',
   'shrub': 'ชรับ', 'bitters': 'บิตเทอร์ส', 'sparkling water': 'น้ำโซดา', 'soda water': 'โซดา', 'vanilla extract': 'วานิลลา', 'fresh lime': 'มะนาวสด', 'fresh lemon': 'เลมอนสด', 'fresh lime juice': 'น้ำมะนาวสด', 'fresh lemon juice': 'น้ำเลมอนสด', 'fresh mint': 'สะระแหน่สด', 'fresh ginger': 'ขิงสด', 'fresh cream': 'ครีมสด', 'fresh orange juice': 'น้ำส้มคั้นสด', 'orange flower water': 'น้ำดอกส้ม', 'rich sugar syrup': 'น้ำเชื่อมเข้มข้น', 'rich syrup': 'น้ำเชื่อมเข้มข้น'
 });
