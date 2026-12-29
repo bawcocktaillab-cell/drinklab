@@ -355,7 +355,7 @@ function resultCard(r, i) {
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
     <div class="line"><b>${esc(u('labels.method'))}</b>${biText(thOr(S.th.fields['b.' + b.id + '.method'], S.th.methods[c.method]) || ingTH(c.method), c.method)}</div>
     ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(thOr(S.th.fields['b.' + b.id + '.glass'], S.th.glasses[c.glass]) || glassTH(c.glass) || ingTH(c.glass), c.glass)}</div>` : ''}
-    ${c.adjustment ? `<div class="adj">${fld('b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment', c.adjustment, 'span')}</div>` : ''}
+    ${c.adjustment ? `<div class="adj">${biText(thOr(S.th.fields['b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment'], ingTH(c.adjustment)), c.adjustment)}</div>` : ''}
     ${mine}
     <div class="why"><b>${esc(u('mixer.why'))}:</b> ${esc(whyText(r))}</div>
   </div>`;
