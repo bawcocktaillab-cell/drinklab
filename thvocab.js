@@ -209,6 +209,13 @@ const TH_CATNAME = {
   'THAI SPIRITS': 'เหล้าไทย', 'SPIRITS': 'เหล้า'
 };
 
+Object.assign(TH_DESC, {
+  'charcoal filtered': 'กรองถ่าน', 'charcoal': 'ถ่าน', 'filtered': 'กรอง', 'unfiltered': 'ไม่กรอง',
+  'tropical ageing': 'บ่มในเขตร้อน', 'ex-bourbon': 'ถังเบอร์เบินเก่า', 'american oak': 'โอ๊กอเมริกัน',
+  'white oak': 'โอ๊กขาว', 'pot still': 'หม้อกลั่น', 'column still': 'คอลัมน์กลั่น', 'solera': 'โซเลรา',
+  'column': 'คอลัมน์', 'blend': 'เบลนด์', 'single cask': 'ถังเดียว', 'cask strength': 'ความแรงถัง',
+  'double aged': 'บ่มสองครั้ง', 'lightly peated': 'พีตเบา', 'heavily peated': 'พีตหนัก'
+});
 const THAI_RE = /[\u0e00-\u0e7f]/;
 
 /* bottle names that carry a Thai gloss in brackets: drop the gloss in English mode */
@@ -244,6 +251,13 @@ function thOf(en) {
   if (typeof SPEC_TH !== 'undefined' && SPEC_TH[s]) return SPEC_TH[s];
 
   let m;
+  /* age lines on the expression list: "Minimum 8 years", "12-24 months, charcoal filtered" (v269) */
+  if ((m = s.match(/^Minimum (\d+) years?$/i))) return 'ขั้นต่ำ ' + m[1] + ' ปี';
+  if ((m = s.match(/^([\d]+)\s*-\s*([\d]+)\s*months?,\s*(.+)$/i))) {
+    const rest = thOf(m[3]) || TH_DESC[m[3].trim().toLowerCase()] || '';
+    return rest ? m[1] + '-' + m[2] + ' เดือน, ' + rest : '';
+  }
+  if ((m = s.match(/^([\d]+)\s*-\s*([\d]+)\s*months?$/i))) return m[1] + '-' + m[2] + ' เดือน';
   if ((m = s.match(/^Min (\d+) years?$/))) return 'ขั้นต่ำ ' + m[1] + ' ปี';
   if ((m = s.match(/^Up to (\d+) years?$/))) return 'ไม่เกิน ' + m[1] + ' ปี';
   if ((m = s.match(/^(\d+)\s*-\s*(\d+) years?$/))) return m[1] + '-' + m[2] + ' ปี';
