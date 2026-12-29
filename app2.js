@@ -589,14 +589,31 @@ function catSearchHits(n) {
   const out = [];
   (CATS.search || []).forEach(b => {
     const hay = (b.name + ' ' + (b.name_th || '') + ' ' + (b.style || '') + ' ' + (b.bot || '')).toLowerCase();
-    if (hay.indexOf(n) >= 0) out.push(b);
+    if (sMatch(hay, n)) out.push(b);
   });
   return out.slice(0, 20);
 }
+/* A query matches the start of a word, not any substring: "gin" was returning every bottle
+   whose name contains "Original" (v263). Thai has no word spaces, so a Thai query still matches
+   anywhere in the string. */
+function sMatch(hay, n) {
+  if (!n) return false;
+  if (/[\u0e00-\u0e7f]/.test(n)) return hay.indexOf(n) >= 0;
+  const e = n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp('(^|[^a-z0-9])' + e, 'i').test(hay);
+}
+/* the hint under the box names what search really covers, which is every spirit, not just rum */
+function searchHint() {
+  const nb = (S.idx || []).filter(x => x.type === 'brand').length + ((CATS.search || []).length);
+  const nd = (S.idx || []).filter(x => x.type === 'drink').length + Object.keys(DR.idx || {}).length;
+  if (!nb && !nd) return u('search.hint');
+  return g2(`พิมพ์เพื่อค้นหาทั่วทั้ง ${nb} ขวดและ ${nd} สูตร`,
+    `Type to search all ${nb} bottles and ${nd} drinks`);
+}
 function searchResults(q) {
   const n = q.trim().toLowerCase();
-  if (!n) return `<div class="empty">${esc(u('search.hint'))}</div>`;
-  const hits = S.idx.filter(x => x.hay.includes(n)).map(x => {
+  if (!n) return `<div class="empty">${esc(searchHint())}</div>`;
+  const hits = S.idx.filter(x => sMatch(x.hay, n)).map(x => {
     let rank = 2;
     if (x.name.toLowerCase().startsWith(n) || (x.th && x.th.startsWith(n))) rank = 0;
     else if (x.name.toLowerCase().includes(n)) rank = 1;
@@ -605,7 +622,7 @@ function searchResults(q) {
   /* library drinks that are not already in the rum index: either a recipe with no
      bottle of its own, or one whose bottles live in another category (whisky, eau de vie) */
   const stand = Object.keys(DR.idx || {}).map(k => DR.idx[k]).filter(d => {
-    if ((d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase().indexOf(n) < 0) return false;
+    if (!sMatch((d.name + ' ' + ((S.th.drinks || {})[d.name] || '')).toLowerCase(), n)) return false;
     if (!(d.brands || []).length) return true;
     return (d.brands || []).some(b => catOfBrand(b.id));
   }).slice(0, 24);
@@ -634,7 +651,7 @@ function viewSearch(q) {
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--muted)"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
       <input id="q" type="search" inputmode="search" autocomplete="off" value="${esc(q)}" placeholder="${esc(u('search.placeholder'))}">
     </div>
-    <div id="results">${q ? searchResults(q) : `<div class="empty">${esc(u('search.hint'))}</div>`}</div>`;
+    <div id="results">${q ? searchResults(q) : `<div class="empty">${esc(searchHint())}</div>`}</div>`;
 }
 
 
