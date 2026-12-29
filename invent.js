@@ -247,18 +247,24 @@ const INV_STYLES = {
   sf_rocks: {
     band: [26, 31], dil: 1.2, method: 'stir', glasses: ['Rocks'], base: [50, 60], sf: true,
     wine: 15, liq: 10, liq2: 0, bitter: 2,
+    wineDef: { th: 'เวอร์มุตแห้ง', en: 'dry vermouth', sugar: 3, abv: 15 },
+    liqDef: { th: 'ชาร์ทรูส', en: 'yellow Chartreuse', sugar: 25, abv: 55 },
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'สไตล์ spirit-forward ล้วน ๆ ไม่มีน้ำผลไม้และไม่มีน้ำเชื่อม กวนกับน้ำแข็งแล้วเสิร์ฟบนน้ำแข็งก้อนใหญ่'
   },
   sf_up: {
     band: [25, 31], dil: 1.18, method: 'stir', glasses: ['Coupe', 'Copita'], base: [50, 60], sf: true,
-    wine: 15, liq: 10, liq2: 0, bitter: 2,
+    wine: 15, liq: 8, liq2: 0, bitter: 2,
+    wineDef: { th: 'เชอร์รีไฟโน', en: 'fino sherry', sugar: 1, abv: 15 },
+    liqDef: { th: 'มาราสกีโน', en: 'maraschino', sugar: 30, abv: 32 },
     slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'เหล้ากับไวน์ fortified และลิเคียวเล็กน้อย กวนให้เย็นแล้วกรองลงแก้วแช่เย็น ไม่ใส่น้ำแข็ง'
   },
   sf_bitter: {
     band: [24, 30], dil: 1.15, method: 'stir', glasses: ['Rocks', 'Coupe'], base: [45, 55], sf: true,
     wine: 20, liq: 10, liq2: 5, bitter: 2,
+    wineDef: { th: 'เวอร์มุตหวาน', en: 'sweet vermouth', sugar: 16, abv: 16 },
+    liqDef: { th: 'อามาโร', en: 'amaro', sugar: 25, abv: 15 },
     slots: { acid: 0, sweet: 0, mod: 20, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'เหล้ากับเวอร์มุตหวาน อมาโร และลิเคียวอีกตัว ปิดด้วยบิทเทอร์ กวนแล้วกรองลงแก้ว'
   },
@@ -584,15 +590,11 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const liqComps = mods.filter(m => m !== wineComp);
   const bitters = comps.filter(c => c.r === 'bitter');
 
-  const wineDefault = styleKey === 'sf_bitter'
-    ? { th: 'เวอร์มุตหวาน', en: 'sweet vermouth', sugar: 16, abv: 16 }
-    : { th: 'เวอร์มุตแห้ง', en: 'dry vermouth', sugar: 3, abv: 15 };
+  const wineDefault = st.wineDef || { th: 'เวอร์มุตแห้ง', en: 'dry vermouth', sugar: 3, abv: 15 };
   const wine = wineComp
     ? { th: wineComp.th, en: wineComp.en || wineComp.th, sugar: wineComp.sugar, abv: wineComp.abv || 15 }
     : Object.assign({}, wineDefault);
-  const liqDefault = styleKey === 'sf_bitter'
-    ? { th: 'อามาโร', en: 'amaro', sugar: 25, abv: 15 }
-    : { th: 'ชาร์ทรูส', en: 'yellow Chartreuse', sugar: 25, abv: 55 };
+  const liqDefault = st.liqDef || { th: 'ชาร์ทรูส', en: 'yellow Chartreuse', sugar: 25, abv: 55 };
   const liq = liqComps[0]
     ? { th: liqComps[0].th, en: liqComps[0].en || liqComps[0].th, sugar: liqComps[0].sugar, abv: liqComps[0].abv || 20 }
     : Object.assign({}, liqDefault);
