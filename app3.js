@@ -233,7 +233,7 @@ function viewDrink(id) {
   const parts = String(d.ratio || '').split(/\s*[;,]\s*/).filter(Boolean);
   const rows = parts.map(p => {
     const m = p.match(/^\s*([\d.\/]+)\s*(ml|tsp|tbsp|dashes|dash|drops?|parts?|oz|sprigs?|wedge|slice|peel|cup)?\s*(.*)$/i);
-    let qty = m ? (m[1] + (m[2] ? ' ' + m[2].toLowerCase() : '')) : '';
+    let qty = m ? (m[1] + (m[2] ? ' ' + (isTH() ? (UNITS[m[2].toLowerCase()] || m[2].toLowerCase()) : m[2].toLowerCase()) : '')) : '';
     let name = (m ? m[3] : p).trim();
     const toTop = /^(.+?)\s+to\s+(top|fill|taste)$/i.exec(name);
     if (toTop) { name = toTop[1].trim(); qty = /taste/i.test(toTop[2]) ? (isTH() ? 'ตามชอบ' : 'to taste') : (isTH() ? 'เติมให้เต็ม' : 'to top'); }
