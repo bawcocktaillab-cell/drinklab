@@ -394,20 +394,28 @@ const ADJ_VERB_TH = {
   rinse: 'ล้างแก้ว', float: 'ลอยหน้า', split: 'แบ่ง', cut: 'ลด', pour: 'เท', fill: 'เติม', cap: 'ปิดหน้า'
 };
 function adjTH(raw) {
-  const t = String(raw || '').replace(/^([A-Za-z]+)/, w => ADJ_VERB_TH[w.toLowerCase()] || w);
-  return ingTH(t);
+  const t = String(raw || '')
+    .replace(/\b(the|a|an)\b\s*/gi, '')
+    .replace(/^([A-Za-z]+)/, w => ADJ_VERB_TH[w.toLowerCase()] || w);
+  return ingTH(t).replace(/\s{2,}/g, ' ').trim();
 }
 /* the tasting line for a library card, built from that card's own ratio string */
 function libTasteLine(c) {
   const head = String(c.ratio || '').split(';')[0];
   const parts = head.split(/,\s*/).map(p => {
     const m = p.match(/^\s*([\d.\/]+)\s*(ml|dash|dashes|tsp|tbsp)?\s*(.*)$/i);
-    return m ? { name: (m[3] || '').trim() } : { name: p.trim() };
+    return m ? { name: (m[3] || '').trim(), ml: parseFloat(m[1]) || 0 } : { name: p.trim(), ml: 0 };
   }).filter(x => x.name);
   if (parts.length < 2) return '';
   const by = r => parts.filter(p => adjRoleWord(p.name) === r)[0];
   const nm = p => isTH() ? ingTH(p.name) : p.name;
-  const b = by('spirit') || parts[0], s = by('sweet'), a = by('acid'), bi = by('bitter');
+  /* the backbone is the biggest spirit in the glass; a garnish such as mint must never be named
+     as the backbone just because it was listed first (v256) */
+  const isGarnish = p => /\b(mint|slice|twist|wheel|peel|wedge|sprig|zest|cherry|olive|leaf|leaves)\b/i.test(p.name);
+  const poured = parts.filter(p => !isGarnish(p));
+  const spirits = poured.filter(p => adjRoleWord(p.name) === 'spirit').sort((x, y) => y.ml - x.ml);
+  const biggest = poured.slice().sort((x, y) => y.ml - x.ml)[0];
+  const b = spirits[0] || biggest, s = by('sweet'), a = by('acid'), bi = by('bitter');
   const segs = [];
   if (b) segs.push(g2(`${nm(b)} เป็นแกนหลักของแก้ว`, `${nm(b)} is the backbone`));
   if (s) segs.push(g2(`${nm(s)} เพิ่มเนื้อและความหวาน`, `${nm(s)} adds body and sweetness`));
