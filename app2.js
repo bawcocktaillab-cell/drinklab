@@ -364,7 +364,14 @@ function adjSentence(txt) {
   const qty = m[1], unit = (m[2] || '').toLowerCase();
   /* "20 ml with ginger beer" names ginger beer; the preposition is not part of the ingredient */
   const name = m[3].trim().replace(/^(with|of|over|plus|and)\s+/i, '').trim();
-  if (!name) return raw;
+  /* a bare quantity is a pour size, not an ingredient list */
+  if (!name) {
+    if (!/^ml$/i.test(unit || 'ml')) return raw;
+    return isTH() ? `เท ${qty} มล. เป็นขนาดที่พอดี` : `${qty} ml is the whole pour`;
+  }
+  /* anything carrying prose ("and a small float of the same whisky", "if the malt is sherried")
+     is already a sentence, so it is left alone */
+  if (/\b(as|if|so|and|the|a|of|with|same|float)\b/i.test(name)) return raw;
   const role = adjRoleWord(name);
   if (isTH()) {
     const nm = ingTH(name);
