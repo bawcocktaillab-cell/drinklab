@@ -512,7 +512,7 @@ function resultCard(r, i) {
   const mine = raws.length ? `<div class="hits">${esc(u('mixer.matchSome'))} <b>${r.hit}/${raws.length}</b>${r.hit ? ' · ' + raws.filter(raw => ingHitNames(r.a, raw).length).map(esc).join(', ') : ''}</div>` : '';
   return `<div class="result">
     <div class="rank"><span>#${i + 1} · ${esc(u('mixer.why'))} ${esc(u('intensity.' + r.dimUsed))}</span>
-      <span class="abvtag">~${r.a.abv.toFixed(0)}% ABV</span></div>
+      <span class="abvtag">${esc(g2('ประมาณ ' + r.a.abv.toFixed(0) + '% ดีกรี', '~' + r.a.abv.toFixed(0) + '% ABV'))}</span></div>
     <h3>${drinkLink(c.name, "dl")}</h3>
     
     <div class="by"><a href="#/brand/${b.id}" style="color:var(--gold-2)">${esc(b.name)}</a>${isTH() && thName(b) ? ' · ' + esc(thName(b)) : ''}</div>
