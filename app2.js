@@ -414,8 +414,13 @@ function libTasteLine(c) {
   const isGarnish = p => /\b(mint|slice|twist|wheel|peel|wedge|sprig|zest|cherry|olive|leaf|leaves)\b/i.test(p.name);
   const poured = parts.filter(p => !isGarnish(p));
   const spirits = poured.filter(p => adjRoleWord(p.name) === 'spirit').sort((x, y) => y.ml - x.ml);
-  const biggest = poured.slice().sort((x, y) => y.ml - x.ml)[0];
-  const b = spirits[0] || biggest, s = by('sweet'), a = by('acid'), bi = by('bitter');
+  /* a ratio lists the spirit first, so the first poured part is the backbone when no part
+     matches the spirit vocabulary (Thai bottle names never do); the mixer is never the backbone */
+  const b = spirits[0] || poured[0];
+  const rest = parts.filter(p => p !== b);
+  const s = rest.filter(p => adjRoleWord(p.name) === 'sweet')[0];
+  const a = rest.filter(p => adjRoleWord(p.name) === 'acid')[0];
+  const bi = rest.filter(p => adjRoleWord(p.name) === 'bitter')[0];
   const segs = [];
   if (b) segs.push(g2(`${nm(b)} เป็นแกนหลักของแก้ว`, `${nm(b)} is the backbone`));
   if (s) segs.push(g2(`${nm(s)} เพิ่มเนื้อและความหวาน`, `${nm(s)} adds body and sweetness`));
