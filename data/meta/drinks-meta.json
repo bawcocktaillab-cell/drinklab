@@ -93,7 +93,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/954/hemingway-special-daiquiri-papa-doble",
     "https://en.wikipedia.org/wiki/Hemingway_special"
    ],
-   "name": "Hemingway Daiquiri"
+   "name": "Hemingway Daiquiri",
+   "history_th": "ไดกิริไม่ใส่น้ำตาลและใช้รัมสองเท่า ที่กงสตันเตทำให้เฮมิงเวย์ มารัสชิโนกับเกรปฟรุตมาเพิ่มทีหลังโดยอันโตนิโอ เมย์ลัน และทุกวันนี้มักใส่น้ำตาลกันแล้ว"
   },
   "hotel-nacional-special": {
    "era": "Classic",
@@ -137,7 +138,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/23036/rum-collins"
    ],
-   "name": "Rum Collins"
+   "name": "Rum Collins",
+   "history_th": "รัมคอลลินส์ที่คัดจากเมนูของ Sloppy Joe's ในฮาวานาปี 1932 อยู่ในตระกูลเดียวกับทอมคอลลินส์"
   },
   "mary-pickford": {
    "era": "Classic",
@@ -151,7 +153,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/1268/mary-pickford-cocktail"
    ],
-   "name": "Mary Pickford"
+   "name": "Mary Pickford",
+   "history_th": "คิดขึ้นที่ฮาวานาในยุคห้ามเหล้าให้ดาราภาพยนตร์เงียบ หนังสือของเบซิล วูน ปี 1928 บันทึกส่วนผสมว่ามีน้ำสับปะรด บาการ์ดี และเกรนาดีน ส่วนมารัสชิโนมาเพิ่มทีหลัง"
   },
   "thai-basil-highball": {
    "era": "not established",
@@ -163,7 +166,8 @@
    "garnish_basis": "not established",
    "history": "A house highball spec from the Thai bar list, no documented origin.",
    "sources": [],
-   "name": "Thai Basil Highball"
+   "name": "Thai Basil Highball",
+   "history_th": "สูตรไฮบอลของร้านจากลิสต์บาร์ไทย ไม่มีที่มาที่บันทึกไว้"
   },
   "coconut-daiquiri": {
    "era": "Classic",
@@ -178,7 +182,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/451/coconut-daiquiri"
    ],
    "era_note": "Era inherited from Daiquiri.",
-   "name": "Coconut Daiquiri"
+   "name": "Coconut Daiquiri",
+   "history_th": "เป็นสูตรที่ร้านตั้งชื่อเองหรือดัดแปลงจากไดกิริ ตัวสูตรเองไม่มีที่มาที่บันทึกไว้"
   },
   "rum-old-fashioned": {
    "era": "Modern classic",
@@ -365,7 +370,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/1712/rum-punch"
    ],
    "era_note": "Era inherited from Rum punch tradition.",
-   "name": "Rum Punch 1:2:3:4"
+   "name": "Rum Punch 1:2:3:4",
+   "history_th": "เป็นสูตรที่ร้านตั้งชื่อเองหรือดัดแปลงจากประเพณีรัมพันช์ ตัวสูตรเองไม่มีที่มาที่บันทึกไว้"
   },
   "navy-grog": {
    "era": "Classic",
@@ -410,7 +416,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/1082/jungle-bird",
     "https://en.wikipedia.org/wiki/Jungle_Bird"
    ],
-   "name": "Jungle Bird"
+   "name": "Jungle Bird",
+   "history_th": "สร้างขึ้นเป็นเครื่องดื่มต้อนรับงานเปิดโรงแรม Kuala Lumpur Hilton ปี 1973 โดยผู้จัดการเครื่องดื่มของโรงแรม ซาวร์ทิกิที่ใช้คัมปารีกับสับปะรดนี้กลับมาดังอีกครั้งเพราะหนังสือทิกิในยุคฟื้นตัว"
   },
   "tradewinds": {
    "era": "Modern classic",
@@ -438,7 +445,8 @@
    "garnish_basis": "not established",
    "history": "A brand serve of Mount Gay Eclipse with soda, not a named cocktail.",
    "sources": [],
-   "name": "Eclipse and Soda"
+   "name": "Eclipse and Soda",
+   "history_th": "เป็นวิธีเสิร์ฟของแบรนด์เมานต์เกย์อีคลิปส์กับโซดา ไม่ใช่ค็อกเทลที่มีชื่อ"
   },
   "dark-n-stormy": {
    "era": "Classic",
@@ -576,7 +584,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/354/caipirinha",
     "https://en.wikipedia.org/wiki/Caipirinha"
    ],
-   "name": "Caipirinha"
+   "name": "Caipirinha",
+   "history_th": "เครื่องดื่มประจำชาติบราซิล เชื่อกันว่าเกิดในพื้นที่ตอนในของเซาเปาโลราวปี 1918 จากยาที่ใช้มะนาว กระเทียม และน้ำผึ้งแก้หวัดกับไข้หวัดใหญ่"
   },
   "pi-a-colada": {
    "era": "Modern classic",
@@ -592,7 +601,8 @@
     "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
     "https://iba-world.com/iba-cocktail/pina-colada"
    ],
-   "name": "Pina Colada"
+   "name": "Pina Colada",
+   "history_th": "การิบีฮิลตันอ้างว่ามาร์เรโรปั่นขึ้นในปี 1954 เมื่อมีครีมมะพร้าวโคโค่โลเปซแล้ว ริคาร์โด การ์เซียอ้างว่าปี 1953 และบาร์ราจีนาอ้างว่ารามอน ปอร์ตัส มิงโกตทำในปี 1963"
   },
   "hemingway-daiquiri-papa-doble": {
    "era": "Classic",
@@ -607,7 +617,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/954/hemingway-special-daiquiri-papa-doble",
     "https://en.wikipedia.org/wiki/Hemingway_special"
    ],
-   "name": "Hemingway Daiquiri Papa Doble"
+   "name": "Hemingway Daiquiri Papa Doble",
+   "history_th": "ปาปาดอบเบลเป็นชื่อที่เอลโฟลริดีตาใช้เรียกไดกิริของเฮมิงเวย์ที่เพิ่มรัมเป็นสองเท่าและไม่ใส่น้ำตาล เสิร์ฟแบบปั่นที่บาร์ที่เขาเคยดื่ม"
   },
   "bacardi-cocktail-daiquiri-with-grenadine": {
    "era": "Classic",
@@ -621,7 +632,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/143/bacardi-cocktail"
    ],
-   "name": "Bacardi Cocktail"
+   "name": "Bacardi Cocktail",
+   "history_th": "ไดกิริที่ใส่เกรนาดีนและกลายเป็น 'เดอะบาการ์ดี' ในปี 1936 ศาลนิวยอร์กวินิจฉัยว่าบาการ์ดีค็อกเทลต้องทำด้วยบาการ์ดี"
   },
   "rum-and-tonic": {
    "era": "not established",
@@ -633,7 +645,8 @@
    "garnish_basis": "not established",
    "history": "A generic rum and tonic serve, no documented origin.",
    "sources": [],
-   "name": "Rum and Tonic"
+   "name": "Rum and Tonic",
+   "history_th": "รัมผสมโทนิกแบบทั่วไป ไม่มีที่มาที่บันทึกไว้"
   },
   "black-russian-rum": {
    "era": "Classic",
@@ -647,7 +660,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/236/black-russian"
    ],
-   "name": "Black Russian"
+   "name": "Black Russian",
+   "history_th": "แบล็กรัสเซียนที่ใช้รัมเป็นฐาน ต้นตำรับสร้างขึ้นที่บรัสเซลส์ในปี 1949 ให้แก่เพิร์ล เมสตา เอกอัครราชทูตอเมริกัน"
   },
   "neat-with-coffee": {
    "era": "not established",
@@ -659,7 +673,8 @@
    "garnish_basis": "not established",
    "history": "A serve, not a cocktail: the rum alongside a coffee.",
    "sources": [],
-   "name": "Neat with coffee"
+   "name": "Neat with coffee",
+   "history_th": "เป็นวิธีเสิร์ฟ ไม่ใช่ค็อกเทล คือรัมข้างกาแฟหนึ่งถ้วย"
   },
   "daiquiri-not-recommended": {
    "era": "Classic",
@@ -674,7 +689,8 @@
     "https://www.diffordsguide.com/cocktails/recipe/611/daiquiri-diffords-recipe"
    ],
    "era_note": "Era inherited from Daiquiri.",
-   "name": "Daiquiri"
+   "name": "Daiquiri",
+   "history_th": "เป็นสูตรที่ร้านตั้งชื่อเองหรือดัดแปลงจากไดกิริ ตัวสูตรเองไม่มีที่มาที่บันทึกไว้"
   },
   "neat-water-on-the-side": {
    "era": "not established",
@@ -686,7 +702,8 @@
    "garnish_basis": "not established",
    "history": "A serve, not a cocktail: spirit straight, water beside it.",
    "sources": [],
-   "name": "Neat"
+   "name": "Neat",
+   "history_th": "เป็นวิธีเสิร์ฟ ไม่ใช่ค็อกเทล คือเหล้าเพียว ๆ กับน้ำวางข้างแก้ว"
   },
   "test-pilot": {
    "era": "Classic",
@@ -732,7 +749,8 @@
    "sources": [
     "https://www.diffordsguide.com/cocktails/recipe/1334/missionarys-downfall"
    ],
-   "name": "Missionary's Downfall"
+   "name": "Missionary's Downfall",
+   "history_th": "เครื่องดื่มของบีชปลายทศวรรษ 1930 ที่ใช้รัม พีช มะนาว น้ำผึ้ง และมิ้นต์ ปั่นกับน้ำแข็งบดในยุคที่เครื่องปั่นยังไม่ค่อยมีหลังบาร์"
   },
   "nuclear-daiquiri": {
    "era": "Modern classic",
@@ -792,7 +810,8 @@
    "garnish_basis": "not established",
    "history": "A Jamaican serve of overproof Wray & Nephew with ginger ale, no documented origin.",
    "sources": [],
-   "name": "Wray and Ginger"
+   "name": "Wray and Ginger",
+   "history_th": "วิธีเสิร์ฟแบบจาเมกาที่ใช้ Wray & Nephew โอเวอร์พรูฟกับจินเจอร์เอล ไม่มีที่มาที่บันทึกไว้"
   },
   "rum-punch-party-batch": {
    "era": "Classic",
@@ -820,7 +839,8 @@
    "garnish_basis": "not established",
    "history": "A technique row, not a cocktail: an overproof rum floated on a drink.",
    "sources": [],
-   "name": "Overproof Float"
+   "name": "Overproof Float",
+   "history_th": "แถวนี้เป็นเทคนิค ไม่ใช่ค็อกเทล คือการรินรัมโอเวอร์พรูฟให้ลอยหน้าค็อกเทล"
   },
   "spiced-rum-punch": {
    "era": "Classic",
@@ -2233,5 +2253,5 @@
   "Liqueur": "ลิเคียว",
   "Thai spirit": "เหล้าไทย"
  },
- "era_rule_th": "คลาสสิก คือสูตรที่อยู่ในตำราก่อนราวปี 1950 (ยุคก่อน prohibition ยุค prohibition และยุคเซวอย) โมเดิร์นคลาสสิก คือสูตรที่เกิดระหว่างปี 1950-2009 และตอนนี้กลายเป็นของมาตรฐาน ครอบคลุมยุคทิกิและการฟื้นตัวช่วงทศวรรษ 1980-2009 คอนเทมโพรารี คือปี 2010 เป็นต้นมา หรือสูตรที่ไม่มีปีและไม่ได้อยู่ในตำราใด ถ้าแถวนั้นเป็นชื่อเรียกเฉพาะหรือ riff ของร้านบนค็อกเทลที่มีบันทึกไว้ ยุคจะสืบทอดจากเครื่องดื่มต้นทางและระบุไว้ใน era_note ส่วนปีและผู้สร้างของสูตรนั้นเองยังไม่ได้รับการยืนยัน"
+ "era_rule_th": "คลาสสิก คือสูตรที่อยู่ในตำราก่อนราวปี 1950 (ยุคก่อนการห้ามเหล้า ยุคห้ามเหล้า และยุคเซวอย) โมเดิร์นคลาสสิก คือสูตรที่เกิดระหว่างปี 1950-2009 และวันนี้กลายเป็นของมาตรฐาน ครอบคลุมยุคทิกิและการฟื้นตัวช่วงทศวรรษ 1980-2009 คอนเทมโพรารี คือปี 2010 เป็นต้นมา หรือสูตรที่ไม่มีปีกำกับและไม่ได้อยู่ในตำราเล่มใด ถ้าแถวไหนเป็นชื่อเรียกเฉพาะหรือสูตรดัดแปลงของร้านบนค็อกเทลที่มีบันทึกไว้ ยุคจะยึดตามเครื่องดื่มต้นทางและระบุไว้ในหมายเหตุยุค ส่วนปีและผู้สร้างของสูตรนั้นยังไม่ยืนยัน"
 }
