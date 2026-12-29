@@ -1049,3 +1049,83 @@ async function boot() {
   }
 }
 boot();
+
+/* ---------- "a new version is up" bar ----------
+   A phone that keeps the app open can still be running yesterday's files, and nothing on screen
+   says so. Once per build we show a thin bar just above the tab bar: it names the new version and
+   reloads into it on tap. It never blocks the page, never covers the tab bar, and once dismissed
+   for a version it does not come back for that version. */
+(function () {
+  var BUILD = (function () {
+    var tags = Array.prototype.slice.call(document.scripts);
+    for (var i = 0; i < tags.length; i++) {
+      var m = String(tags[i].src || '').match(/app\.js\?v=(\d+)/);
+      if (m) return Number(m[1]);
+    }
+    return 0;
+  })();
+  if (!BUILD || !document.body) return;
+
+  var KEY = 'dl.seenbuild';
+  function seen() { try { return Number(localStorage.getItem(KEY) || 0); } catch (e) { return 0; } }
+  function mark(v) { try { localStorage.setItem(KEY, String(v)); } catch (e) { } }
+
+  var bar = document.createElement('div');
+  bar.id = 'vbar';
+  bar.className = 'vbar';
+  bar.hidden = true;
+  document.body.appendChild(bar);
+
+  function paint() {
+    bar.innerHTML =
+      '<span class="vbar-msg">' + (isTH() ? 'มีเวอร์ชันใหม่ของแอป' : 'A newer version is available') + '</span>' +
+      '<button type="button" class="vbar-go">' + (isTH() ? 'อัปเดต' : 'Update') + '</button>' +
+      '<button type="button" class="vbar-x" aria-label="' + (isTH() ? 'ปิด' : 'Dismiss') + '">×</button>';
+    bar.querySelector('.vbar-go').addEventListener('click', function () { reload(Number(bar.dataset.v)); });
+    bar.querySelector('.vbar-x').addEventListener('click', function () {
+      mark(Number(bar.dataset.v)); bar.hidden = true;
+    });
+  }
+
+  function show(v) {
+    bar.dataset.v = v;
+    paint();
+    bar.hidden = false;
+  }
+
+  /* the reload has to drop the worker and its caches, or the phone re-opens the same old files */
+  function reload(v) {
+    mark(v);
+    try {
+      if (window.caches) caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); });
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+      }
+    } catch (e) { }
+    location.replace(location.pathname + '?fresh=' + v + (location.hash || ''));
+  }
+
+  function check() {
+    if (document.hidden || !navigator.onLine) return;
+    fetch('index.html?vcheck=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (t) {
+        var m = String(t || '').match(/app\.js\?v=(\d+)/);
+        if (!m) return;
+        var served = Number(m[1]);
+        if (served > BUILD && seen() < served) show(served);
+      })
+      .catch(function () { });
+  }
+
+  setTimeout(check, 8000);
+  setInterval(check, 15 * 60 * 1000);
+  var last = 0;
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) return;
+    var now = Date.now();
+    if (now - last < 5 * 60 * 1000) return;
+    last = now;
+    setTimeout(check, 2500);
+  });
+})();
