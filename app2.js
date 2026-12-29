@@ -341,10 +341,73 @@ function whyText(r) {
   if (!bits.length) bits.push('closest overall score among the remaining drinks');
   return bits.join(' · ');
 }
+/* Library cards print two prose bits: the adjustment note and (from v253) a tasting line.
+   Many adjustment notes are bare fragments ("10 ml raspberry syrup."), which read as if a word
+   went missing, so a bare quantity is turned into a sentence that names the ingredient and says
+   what it does. Notes that are already sentences are left exactly as written. */
+function adjRoleWord(name) {
+  const n = ' ' + String(name || '').toLowerCase() + ' ';
+  if (/\b(lime|lemon|grapefruit|juice|vinegar|citrus)\b/.test(n)) return 'acid';
+  if (/\b(bitters?|amaro|campari|absinthe|fernet|chinato)\b/.test(n)) return 'bitter';
+  if (/\b(syrup|sugar|honey|grenadine|liqueur|triple sec|curaçao|curacao|amaretto|vermouth|sherry|port|sloe)\b/.test(n)) return 'sweet';
+  if (/\b(soda|tonic|ginger|cola|beer|champagne|prosecco|water)\b/.test(n)) return 'fizz';
+  if (/\b(rum|gin|vodka|whisky|whiskey|tequila|mezcal|cognac|brandy|bourbon|rye|pisco|sake|soju|aquavit|akvavit)\b/.test(n)) return 'spirit';
+  return 'other';
+}
+function adjSentence(txt) {
+  const raw = String(txt || '').trim();
+  if (!raw) return '';
+  const t = raw.replace(/\.$/, '');
+  if (/[;:]|\b(is|are|keeps?|use|taste|reduce|swap|replace|without|must|needs?|stays?|turns?|lifts?|cuts?|lengthens?|rounds?|holds?|lets?|so|if|more|less)\b/i.test(t)) return raw;
+  const m = t.match(/^([\d.\/]+)\s*(ml|dash|dashes|tsp|tbsp)?\s*(.*)$/i);
+  if (!m || !m[3]) return raw;
+  const qty = m[1], unit = (m[2] || '').toLowerCase(), name = m[3].trim();
+  const role = adjRoleWord(name);
+  if (isTH()) {
+    const nm = ingTH(name);
+    const un = unit ? (UNITS[unit] || unit) : 'มล.';
+    const clause = role === 'sweet' ? 'ให้ความหวานเพิ่มโดยไม่ทำให้แก้วหนัก'
+      : role === 'spirit' ? 'เพิ่มความแรงและดันรสหลักให้ชัดขึ้น'
+      : role === 'acid' ? 'ให้ความสดและตัดความหวาน'
+      : role === 'bitter' ? 'ปิดท้ายด้วยความขมให้แก้วมีมิติ'
+      : role === 'fizz' ? 'ยืดแก้วให้ยาวขึ้นและคงความซ่า'
+      : 'ปิดท้ายให้แก้วสมบูรณ์';
+    return `เติม${nm} ${qty} ${un} ${clause}`;
+  }
+  const clause = role === 'sweet' ? 'adds sweetness without weighing the drink down'
+    : role === 'spirit' ? 'lifts the strength and keeps the base in front'
+    : role === 'acid' ? 'keeps the drink fresh and cuts the sweetness'
+    : role === 'bitter' ? 'closes with a bitter edge'
+    : role === 'fizz' ? 'lengthens the drink and keeps it lively'
+    : 'rounds out the build';
+  return `${qty}${unit ? ' ' + unit : ' ml'} ${name} ${clause}`;
+}
+/* the tasting line for a library card, built from that card's own ratio string */
+function libTasteLine(c) {
+  const head = String(c.ratio || '').split(';')[0];
+  const parts = head.split(/,\s*/).map(p => {
+    const m = p.match(/^\s*([\d.\/]+)\s*(ml|dash|dashes|tsp|tbsp)?\s*(.*)$/i);
+    return m ? { name: (m[3] || '').trim() } : { name: p.trim() };
+  }).filter(x => x.name);
+  if (parts.length < 2) return '';
+  const by = r => parts.filter(p => adjRoleWord(p.name) === r)[0];
+  const nm = p => isTH() ? ingTH(p.name) : p.name;
+  const b = by('spirit') || parts[0], s = by('sweet'), a = by('acid'), bi = by('bitter');
+  const segs = [];
+  if (b) segs.push(g2(`${nm(b)} เป็นแกนหลักของแก้ว`, `${nm(b)} is the backbone`));
+  if (s) segs.push(g2(`${nm(s)} เพิ่มเนื้อและความหวาน`, `${nm(s)} adds body and sweetness`));
+  if (a) segs.push(g2(`${nm(a)} ตัดความหวานให้สมดุล`, `${nm(a)} cuts the sweetness`));
+  if (bi) segs.push(g2(`${nm(bi)} ปิดท้ายด้วยความขม`, `${nm(bi)} closes with a bitter edge`));
+  if (segs.length < 2) return '';
+  return segs.join(g2(' · ', ', ')) + '.';
+}
 function resultCard(r, i) {
   const b = r.b, c = r.c;
   const nm = S.th.drinks[c.name];
   const raws = S.mixer.ings || [];
+  const adjPath = 'b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment';
+  const adjOut = c.adjustment ? (isTH() ? (S.th.fields[adjPath] || adjSentence(c.adjustment)) : adjSentence(c.adjustment)) : '';
+  const taste = libTasteLine(c);
   const mine = raws.length ? `<div class="hits">${esc(u('mixer.matchSome'))} <b>${r.hit}/${raws.length}</b>${r.hit ? ' · ' + raws.filter(raw => ingHitNames(r.a, raw).length).map(esc).join(', ') : ''}</div>` : '';
   return `<div class="result">
     <div class="rank"><span>#${i + 1} · ${esc(u('mixer.why'))} ${esc(u('intensity.' + r.dimUsed))}</span>
@@ -355,7 +418,8 @@ function resultCard(r, i) {
     <div class="ratio">${biText(ratioTH(c.ratio), c.ratio)}</div>
     <div class="line"><b>${esc(u('labels.method'))}</b>${biText(thOr(S.th.fields['b.' + b.id + '.method'], S.th.methods[c.method]) || ingTH(c.method), c.method)}</div>
     ${c.glass ? `<div class="line"><b>${esc(u('labels.glass'))}</b>${biText(thOr(S.th.fields['b.' + b.id + '.glass'], S.th.glasses[c.glass]) || glassTH(c.glass) || ingTH(c.glass), c.glass)}</div>` : ''}
-    ${c.adjustment ? `<div class="adj">${biText(thOr(S.th.fields['b.' + b.id + '.cocktails[' + b.cocktails.indexOf(c) + '].adjustment'], ingTH(c.adjustment)), c.adjustment)}</div>` : ''}
+    ${taste ? `<div class="line"><b>${esc(g2('\u0e23\u0e2a\u0e43\u0e19\u0e41\u0e01\u0e49\u0e27', 'In the glass'))}</b>${esc(taste)}</div>` : ''}
+    ${c.adjustment ? `<div class="adj">${esc(adjOut)}</div>` : ''}
     ${mine}
     <div class="why"><b>${esc(u('mixer.why'))}:</b> ${esc(whyText(r))}</div>
   </div>`;
