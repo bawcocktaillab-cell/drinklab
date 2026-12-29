@@ -711,7 +711,7 @@ function bars(b) {
 
 function sec(id, labelEn, titleKey, body) {
   return `<section class="sec" id="s-${id}">
-  <div class="sec-head">${labelEn ? `<span class="sec-label">${esc(lb(labelEn))}</span>` : ''}<h2>${biU(titleKey)}</h2>
+  <div class="sec-head">${(labelEn && lb(labelEn) !== (UI[titleKey] ? UI[titleKey][0] : '')) ? `<span class="sec-label">${esc(lb(labelEn))}</span>` : ''}<h2>${biU(titleKey)}</h2>
   <button class="en-chip" type="button" data-toggle-en aria-label="${isTH() ? 'English' : 'ไทย'}">${isTH() ? 'อังกฤษ' : 'ไทย'}</button></div>
   ${body}</section>`;
 }
