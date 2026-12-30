@@ -763,11 +763,119 @@ function rxSignature(r) {
 
 function famThOf(fam) { return { gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', agave: 'เตกีลา/เมซกัล', brandy: 'คอนยัค', vodka: 'วอดก้า', grappa: 'กราปปา' }[fam] || ''; }
 function famEnOf(fam) { return { gin: 'gin', rum: 'rum', whisky: 'whisky', agave: 'tequila/mezcal', brandy: 'cognac', vodka: 'vodka', grappa: 'grappa' }[fam] || ''; }
+
+/* ---------------- a name you could print on a menu ---------------- */
+const RX_SHORT = [
+  [/\bmezcal\b|เมซกัล/i, 'Mezcal', 'เมซกัล'],
+  [/\bpeat\w*\b|\bislay\b|พีต/i, 'Peated', 'พีต'],
+  [/\bbourbon\b|บอร์เบิน/i, 'Bourbon', 'บอร์เบิน'],
+  [/\brye\b|ไรย์/i, 'Rye', 'ไรย์'],
+  [/\bwhisk\w*\b|วิสกี้/i, 'Whisky', 'วิสกี้'],
+  [/\bgin\b|จิน/i, 'Gin', 'จิน'],
+  [/\brum\b|รัม/i, 'Rum', 'รัม'],
+  [/\btequila\b|เตกีลา/i, 'Tequila', 'เตกีลา'],
+  [/\bcognac\b|คอนยัค/i, 'Cognac', 'คอนยัค'],
+  [/\barmagnac\b|อาร์มาญัก/i, 'Armagnac', 'อาร์มาญัก'],
+  [/\bcalvados\b|กาลวาโดส/i, 'Calvados', 'กาลวาโดส'],
+  [/\bgrappa\b|กราปปา/i, 'Grappa', 'กราปปา'],
+  [/\bbrandy\b|บรั่นดี/i, 'Brandy', 'บรั่นดี'],
+  [/\bvodka\b|วอดก้า/i, 'Vodka', 'วอดก้า'],
+  [/\babsinthe\b|แอ็บซินธ์/i, 'Absinthe', 'แอ็บซินธ์'],
+  [/\bsake\b|สาเก/i, 'Sake', 'สาเก'],
+  [/\bsoju\b|โซจู/i, 'Soju', 'โซจู'],
+  [/\bshochu\b|โชจู/i, 'Shochu', 'โชจู'],
+  [/\bpisco\b|ปิสโก/i, 'Pisco', 'ปิสโก'],
+  [/\bcachac\w*\b|คาชาซา/i, 'Cachaca', 'Cachaca'],
+  [/\bamaro\b|อามาโร/i, 'Amaro', 'อามาโร'],
+  [/\bcampari\b|คัมปารี/i, 'Campari', 'คัมปารี'],
+  [/\bchartreuse\b|ชาร์ทรูส/i, 'Chartreuse', 'ชาร์ทรูส'],
+  [/\bsherry\b|เชอร์รี/i, 'Sherry', 'เชอร์รี'],
+  [/\bvermouth\b|เวอร์มุต/i, 'Vermouth', 'เวอร์มุต'],
+  [/\bcoffee\b|กาแฟ/i, 'Coffee', 'กาแฟ'],
+  [/\bcoconut\b|มะพร้าว/i, 'Coconut', 'มะพร้าว'],
+  [/\braspberr\w*\b|ราสป์เบอร์รี/i, 'Raspberry', 'ราสป์เบอร์รี'],
+  [/\bginger\b|ขิง/i, 'Ginger', 'ขิง'],
+  [/\bchill?i\b|พริก/i, 'Chilli', 'พริก']
+];
+function rxShortWord(p) {
+  const txt = ((p && (p.key || '')) + ' ' + (p && p.th || '') + ' ' + (p && p.en || ''));
+  for (let i = 0; i < RX_SHORT.length; i++) if (RX_SHORT[i][0].test(txt)) return { en: RX_SHORT[i][1], th: RX_SHORT[i][2] };
+  return null;
+}
+const RX_BASEW = { gin: ['Gin', 'จิน'], rum: ['Rum', 'รัม'], whisky: ['Whisky', 'วิสกี้'], agave: ['Tequila', 'เตกีลา'], brandy: ['Cognac', 'คอนยัค'], vodka: ['Vodka', 'วอดก้า'], grappa: ['Grappa', 'กราปปา'] };
+function rxBaseWord(fam, parts) {
+  /* the name he sees on the row decides the word, never the recipe's category key */
+  const w = parts && parts[0] ? rxShortWord({ th: parts[0].th, en: parts[0].en }) : null;
+  if (w) return w;
+  const b = RX_BASEW[fam];
+  return b ? { en: b[0], th: b[1] } : { en: 'Spirit', th: 'สปิริต' };
+}
+/* the style the glass actually is, read off what is in it */
+function rxStyleWord(parts) {
+  const txt = parts.slice(1).map(p => (p.th || '') + ' ' + (p.en || '')).join(' ');
+  const citrus = /มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้ม|orange|ยูซุ|yuzu|สับปะรด|pineapple|เสาวรส|passion|แครนเบอร์รี|cranberry|มะกรูด|bergamot/i.test(txt);
+  const sweet = /น้ำตาล|ไซรัป|น้ำเชื่อม|น้ำผึ้ง|honey|syrup|grenadine|เกรนาดีน|orgeat|ออร์แจ|ไข่ขาว|egg white|ลิ้นจี่|litchi|วานิลลา|vanilla|ช็อกโกแลต|chocolate/i.test(txt);
+  const top = /โซดา|soda|โทนิก|tonic|สปาร์กลิง|sparkling|แชมเปญ|champagne|โปรเซกโก|prosecco|จินเจอร์|ginger ale|ginger beer|โคล่า|cola/i.test(txt);
+  const vermouth = /เวอร์มุต|vermouth/i.test(txt);
+  if (citrus && top) return { en: 'Fizz', th: 'ฟิซซ์' };
+  if (citrus) return { en: 'Sour', th: 'เซาว์' };
+  if (top) return { en: 'Highball', th: 'ไฮบอล' };
+  if (vermouth && parts.length <= 2) return { en: 'Martini', th: 'มาร์ตินี' };
+  if (sweet) return { en: 'Old Fashioned', th: 'โอลด์แฟชั่น' };
+  return null;
+}
+/* a menu name: style + base, two to four words, never a bottle name */
+function rxMenuName(fam, parts, addedSpirit, dirs, modWord) {
+  const base = rxBaseWord(fam, parts);
+  const style = rxStyleWord(parts);
+  const w = addedSpirit ? rxShortWord(addedSpirit) : null;
+  let prefix = null;
+  if (addedSpirit) {
+    if (w && w.en === 'Peated') prefix = { en: 'Smoked', th: 'สโมคด์' };
+    else if (w && w.en === base.en) prefix = { en: 'Double', th: 'ดับเบิล' };
+    else if (w) prefix = w;
+  } else if ((dirs || []).indexOf('smoky') >= 0 || parts.some(p => p.smoke)) {
+    prefix = { en: 'Smoked', th: 'สโมคด์' };
+  }
+  const en = [], th = [];
+  if (style) {
+    if (prefix) { en.push(prefix.en); th.push(prefix.th); }
+    en.push(base.en); th.push(base.th);
+    if (modWord) { en.push(modWord.en); th.push(modWord.th); }
+    en.push(style.en); th.push(style.th);
+  } else if (w && w.en !== 'Peated' && w.en !== base.en) {
+    /* no style word fits: "[base] & [what was added]", short and still a name */
+    en.push(base.en, '&', w.en); th.push(base.th, '&', w.th);
+  } else {
+    if (prefix) { en.push(prefix.en); th.push(prefix.th); }
+    en.push(base.en); th.push(base.th);
+    if (modWord) { en.push(modWord.en); th.push(modWord.th); }
+  }
+  return { en: en.join(' '), th: th.join(' ') };
+}
+/* when the base itself is a different spirit from the one the book names, the classic name
+   stops being true: "Mezcal Negroni" with tequila in the glass is "Tequila Negroni" */
+function rxBaseRename(r, parts) {
+  const ownBase = (r.sp && r.sp[0] && r.sp[0][0]) || '';
+  if (!ownBase || !parts[0] || parts[0].th === ownBase) return null;
+  const oldW = rxShortWord({ th: ownBase, en: '' });
+  const newW = rxBaseWord(r.fam, parts);
+  if (!oldW || oldW.en === newW.en) return null;
+  let en = String(r.en || ''), th = String(r.th || '');
+  /* only when the name itself claims that spirit: a Boulevardier made with another whisky is
+     still a Boulevardier, but a Mezcal Negroni with tequila in it is not */
+  const claims = new RegExp('\\b' + oldW.en + '\\b', 'i').test(en) || th.indexOf(oldW.th) >= 0;
+  if (!claims) return null;
+  en = en.replace(new RegExp('\\b' + oldW.en + '\\b', 'i'), '').replace(/\s+/g, ' ').trim();
+  th = th.split(oldW.th).join('').trim();
+  return { en: (newW.en + ' ' + en).trim(), th: (newW.th + th).trim() };
+}
 function rxBuildCard(c, build, i) {
   const r = c.r;
   const parts = c.parts.map(p => Object.assign({}, p));
   const changes = [];
   let peatMissing = false;
+  let smokeSwap = null;
 
   /* the base the bartender typed, in place of the recipe's own */
   const typed = build.baseTh || '';
@@ -844,6 +952,7 @@ function rxBuildCard(c, build, i) {
       parts.push(added);
       swapped.push(added);
       changes.push({
+        dup: c.r === 'spirit',
         th: `เพิ่ม ${c.th} ${ml} มล. ตามที่พิมพ์`,
         en: `${c.en || c.th} ${ml} ml is added because you asked for it`
       });
@@ -854,11 +963,15 @@ function rxBuildCard(c, build, i) {
   if (build.dirs.indexOf('smoky') >= 0 && !r.smoke) {
     const sm = Object.assign({}, RX_SMOKE[r.fam]);
     sm.key = sm.th;                       /* the job follows the ingredient, not the bottle */
-    const islay = r.fam === 'whisky' ? rxIslayBottle(true) : null;
+    /* the bottle in the row has to be the spirit the card says it is: peated malt means a
+       real peated bottle, mezcal means a real mezcal, never a name the row contradicts */
+    const wantPeat = /peat/i.test(sm.en || '');
     let noSmokeBottle = false;
-    if (islay) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
-    else if (r.fam === 'whisky') { sm.th = 'วิสกี้พีตจาก Islay'; sm.en = 'peated Islay malt'; noSmokeBottle = true; }
-    else {
+    if (wantPeat) {
+      const islay = rxIslayBottle(true);
+      if (islay) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
+      else { sm.th = 'วิสกี้พีตจาก Islay'; sm.en = 'peated Islay malt'; noSmokeBottle = true; }
+    } else {
       const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false);
       if (mz) { sm.th = mz.name; sm.en = mz.name; sm.abv = mz.abv; }
       else noSmokeBottle = true;
@@ -868,7 +981,9 @@ function rxBuildCard(c, build, i) {
       parts[0].ml -= take;
       parts.splice(1, 0, { th: sm.th, en: sm.en, key: sm.key, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true, libBottle: !noSmokeBottle });
       if (noSmokeBottle) peatMissing = true;
+      smokeSwap = { ml: take, th: sm.th };
       changes.push({
+        dup: true,
         th: `แบ่ง ${typed || parts[0].th} ${take} มล. ออก แล้วใช้ ${sm.th} แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
         en: `${take} ml of the base is swapped for ${sm.en}, so the smoke arrives without dragging another spirit through the whole glass`
       });
@@ -976,15 +1091,15 @@ function rxBuildCard(c, build, i) {
     || null;
   const famTh2 = famThOf(r.fam), famEn2 = famEnOf(r.fam);
   if (addedSpirit) {
-    /* the name is the glass: the base, the spirit that changed it, and the part that
-       makes this drink what it is, so two different drinks can never share a name */
-    const rest = parts.slice(1).filter(p => p !== addedSpirit).slice(0, 1);
-    const nameParts = [parts[0], addedSpirit].concat(rest);
-    const nmTh = nameParts.map(p => p.th).join(' + ');
-    const nmEn = nameParts.map(p => p.en || p.th).join(' + ');
-    d.nameTh = nmTh;
-    d.name = nmEn;
+    /* a menu name, not a row of bottles: style + base, two to four words */
+    const nm = rxMenuName(r.fam, parts, addedSpirit, build.dirs, null);
+    d.nameTh = nm.th;
+    d.name = nm.en;
     d.renamed = true;
+    d.nameBits = { added: addedSpirit, fam: r.fam };
+  } else if (rxBaseRename(r, parts)) {
+    const nm = rxBaseRename(r, parts);
+    d.nameTh = nm.th; d.name = nm.en; d.renamed = true;
   } else if (changes.length) {
     d.nameTh = `${r.th} (ปรับ)`;
     d.name = `${r.en} (adjusted)`;
@@ -1002,15 +1117,21 @@ function rxBuildCard(c, build, i) {
     return t.trim();
   };
   const srcTh = cleanSrc(r.src[0], r.th), srcEn = cleanSrc(r.src[1], r.en);
+  /* one sentence, one story: when a second spirit is why the drink changed, the swap and the
+     rename are the same act, so they are told once */
   const whyRenamed = addedSpirit
     ? {
-      th: ` · เติม ${addedSpirit.th} ${addedSpirit.ml} มล. เข้าไปเป็นสปิริตที่สอง แก้วนี้จึงไม่ใช่${r.th} อีกแล้ว ชื่อบนการ์ดจึงตั้งจากของที่อยู่ในแก้ว`,
-      en: ` · ${addedSpirit.ml} ml of ${addedSpirit.en || addedSpirit.th} is a second spirit in the glass, so this is no longer a ${r.en}; the name on the card comes from what is actually in it`
+      th: ` · ${smokeSwap ? `แบ่ง ${parts[0].th} ${smokeSwap.ml} มล. ออกและเติม ${addedSpirit.th} ${smokeSwap.ml} มล. เป็นสปิริตที่สอง` : `เติม ${addedSpirit.th} ${addedSpirit.ml} มล. เป็นสปิริตที่สอง`} แก้วนี้จึงไม่ใช่${r.th} อีกแล้ว ชื่อจึงตั้งจากสไตล์และฐาน`,
+      en: ` · ${smokeSwap ? `${smokeSwap.ml} ml of the base is swapped for ${addedSpirit.en || addedSpirit.th}` : `${addedSpirit.ml} ml of ${addedSpirit.en || addedSpirit.th} goes in`} as a second spirit, so this is no longer a ${r.en}; the name comes from the style and the base`
     }
     : null;
+  if (whyRenamed) {
+    /* drop the change lines this sentence already covers */
+    for (let k = changes.length - 1; k >= 0; k--) if (changes[k].dup) changes.splice(k, 1);
+  }
   d.adapted = {
-    th: `ดัดแปลงจาก ${r.th}` + (srcTh ? ` (${srcTh})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร') + (whyRenamed ? whyRenamed.th : ''),
-    en: `Adapted from the ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : ' · straight from the book, nothing changed') + (whyRenamed ? whyRenamed.en : '')
+    th: `ดัดแปลงจาก ${r.th}` + (srcTh ? ` (${srcTh})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : (whyRenamed || d.renamed ? '' : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร')) + (whyRenamed ? whyRenamed.th : ''),
+    en: `Adapted from the ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : (whyRenamed || d.renamed ? '' : ' · straight from the book, nothing changed')) + (whyRenamed ? whyRenamed.en : '')
   };
   d.method = bothLangs(() => rxMethod(d, r.method));
   d.steps = rxSteps(d, r.method);
@@ -1198,6 +1319,31 @@ function invFromLibrary() {
   }
 
   const out = chosen.map((c, i) => rxBuildCard(c, build, i));
+
+  /* two cards may not carry the same menu name: the second one takes the ingredient that
+     sets it apart into its name ("Grappa Amaro Sour"), never a number */
+  const usedNames = {};
+  out.forEach(d => {
+    if (!d.renamed || !d.nameBits) { usedNames[d.name] = d; return; }
+    if (!usedNames[d.name]) { usedNames[d.name] = d; return; }
+    const skip = /มะนาว|เลมอน|lime|lemon|น้ำตาล|ไซรัป|น้ำเชื่อม|โซดา|soda|โทนิก|tonic|น้ำเปล่า/i;
+    const cands = d.parts.slice(1)
+      .filter(p => p !== d.nameBits.added && !skip.test((p.th || '') + ' ' + (p.en || '')))
+      .sort((a, b) => (b.ml || 0) - (a.ml || 0))
+      .map(p => rxShortWord({ th: p.th, en: p.en })).filter(Boolean);
+    const pick = cands[0];
+    if (pick) {
+      const nm = rxMenuName(d.nameBits.fam, d.parts, d.nameBits.added, build.dirs, pick);
+      d.name = nm.en; d.nameTh = nm.th;
+    }
+    if (usedNames[d.name]) {
+      /* last resort: the glass tells them apart, and it is still a name you can print */
+      const g = String(d.glass || 'Cocktail');
+      d.name = (d.name + ' ' + g).trim();
+      d.nameTh = (d.nameTh + ' ' + (glassTH(g) || g)).trim();
+    }
+    usedNames[d.name] = d;
+  });
 
   /* anything he typed that the source recipe does not use is left out, and the card says so
      rather than quietly dropping it */
