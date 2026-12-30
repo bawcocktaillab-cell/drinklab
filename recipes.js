@@ -236,13 +236,23 @@ const RX_SMOKE = {
   agave: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 }
 };
 
-/* an Islay malt from his own shelf carries the smoke, when the library holds one */
-function rxIslayBottle() {
-  const re = /lagavulin|laphroaig|ardbeg|caol\s?ila|bowmore|port\s?charlotte|kilchoman|islay|talisker|laphroaigh|peat/i;
-  const hit = (S.mix || []).filter(b => re.test(b.name || ''))[0];
-  if (!hit) return null;
-  return { name: hit.name, abv: invAbvOf(hit) };
+/* the smoke has to come off his own shelf: pick the peated bottle he actually stocks,
+   heaviest first when he asked for smoky. Nothing is invented if the shelf has none. */
+const RX_PEAT_RE = /lagavulin|laphroaig|ardbeg|caol\s?ila|bowmore|port\s?charlotte|kilchoman|octomore|ardnahoe|islay|talisker|longrow|peat/i;
+function rxPeatedBottles() {
+  return (S.mix || []).filter(b => RX_PEAT_RE.test(b.name || '') ||
+    /islay|peat/i.test(String((b.style_family || '') + ' ' + (b.hay || ''))));
 }
+function rxIslayBottle(wantHeavy) {
+  const list = rxPeatedBottles();
+  if (!list.length) return null;
+  const score = b => Number(((b.intensity_scores || {}).smoky) || 0);
+  const sorted = list.slice().sort((a, b) => wantHeavy ? score(b) - score(a) : score(a) - score(b));
+  const hit = sorted[0];
+  return { name: hit.name, abv: invAbvOf(hit), id: hit.id, smoky: score(hit) };
+}
+/* bottles he can buy here, for the card that has none in the shelf yet */
+const RX_PEAT_EXAMPLES = ['Lagavulin 16', 'Ardbeg 10', 'Laphroaig 10'];
 
 /* ---------------- maths over a spec ---------------- */
 function rxParts(r) {
@@ -345,6 +355,7 @@ function rxBuildCard(c, build, i) {
   const r = c.r;
   const parts = c.parts.map(p => Object.assign({}, p));
   const changes = [];
+  let peatMissing = false;
 
   /* the base the bartender typed, in place of the recipe's own */
   const typed = build.baseTh || '';
@@ -365,12 +376,15 @@ function rxBuildCard(c, build, i) {
   /* smoke: a whisky drink gets peated malt in place of part of its base, never mezcal */
   if (build.dirs.indexOf('smoky') >= 0 && !r.smoke) {
     const sm = Object.assign({}, RX_SMOKE[r.fam]);
-    const islay = r.fam === 'whisky' ? rxIslayBottle() : null;
+    const islay = r.fam === 'whisky' ? rxIslayBottle(true) : null;
+    let noSmokeBottle = false;
     if (islay) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
+    else if (r.fam === 'whisky') { sm.th = 'วิสกี้พีตจาก Islay'; sm.en = 'peated Islay malt'; noSmokeBottle = true; }
     if (sm.th) {
       const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
       parts[0].ml -= take;
       parts.splice(1, 0, { th: sm.th, en: sm.en, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true });
+      if (noSmokeBottle) peatMissing = true;
       changes.push({
         th: `แบ่ง${typed || parts[0].th} ${take} มล. ออกแล้วใช้${sm.th}แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
         en: `${take} ml of the base is swapped for ${sm.en}, so the smoke arrives without dragging another spirit through the whole glass`
@@ -446,6 +460,12 @@ function rxBuildCard(c, build, i) {
     en: parts.slice(1).map(p => p.en).join(' · ')
   };
   d.notes = { th: [], en: [] };
+  if (peatMissing) {
+    d.notes.th.push(`ยังไม่มีวิสกี้พีตในคลังของคุณ — สูตรนี้ต้องมี 1 ขวด ตัวอย่างที่หาได้ในไทย: ${RX_PEAT_EXAMPLES.join(' · ')}`);
+    d.notes.en.push(`No peated whisky on your shelf yet: this one needs one bottle. Examples you can buy here: ${RX_PEAT_EXAMPLES.join(' · ')}`);
+    d.need.th = d.need.th.replace('วิสกี้พีตจาก Islay', 'วิสกี้พีตจาก Islay (ยังไม่มีในคลัง)');
+    d.need.en = d.need.en.replace('peated Islay malt', 'peated Islay malt (not on the shelf yet)');
+  }
   return d;
 }
 
