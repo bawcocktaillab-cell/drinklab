@@ -238,7 +238,10 @@ const RX_SPIRIT = {
 const RX_SMOKE = {
   whisky: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 10, abv: 43 },
   rum: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 },
-  agave: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 }
+  agave: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 },
+  gin: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 8, abv: 43 },
+  brandy: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 8, abv: 43 },
+  vodka: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 8, abv: 43 }
 };
 
 
@@ -408,6 +411,19 @@ function rxCheck(parts, r) {
 
 /* a direction is a promise about the glass: if spicy is picked, the drink has to carry
    something hot or aromatic, or it is not an answer to this build */
+const RX_SPICE_RE = /พริก|ขิง|พริกไทย|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|chilli|chili|pepper|ginger|clove|cinnamon|cardamom|nutmeg|anise|spice/i;
+const RX_FAM_CATS = { gin: ['gin'], rum: ['rum'], whisky: ['whisky'], agave: ['tequila', 'mezcal'], brandy: ['cognac', 'brandy'], vodka: ['vodka'] };
+function rxSpicyBottle(fam) {
+  const cats = RX_FAM_CATS[fam] || [];
+  const bar = (S.bar || []).filter(b => cats.indexOf(String(b.cat || '').toLowerCase()) >= 0);
+  const hit = bar.filter(b => RX_SPICE_RE.test((b.bot || '') + ' ' + (b.style || '') + ' ' + (b.name || '')));
+  return hit[0] || null;
+}
+function rxSpiceAccent() {
+  /* a real bottle that carries heat for any spirit, bought for this purpose */
+  const b = rxPickBottle('ancho', /ancho reyes/i, false);
+  return b ? { name: b.name, abv: b.abv, libBottle: true } : { name: 'Ancho Reyes Clásico', abv: '40%', libBottle: false };
+}
 function rxHasDirection(r, parts, dir, extra) {
   if (extra && extra.length) {
     const ex = extra.map(c => (c.th || '') + ' ' + (c.raw || '') + ' ' + (c.en || '')).join(' ').toLowerCase();
@@ -448,7 +464,11 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv, extr
     const t = rxTotals(parts, r.dil);
     if (wantSpirit && !r.sf) return;
     /* every picked direction at once, not some of them */
-    if (dirs.some(d => !rxHasDirection(r, parts, d, extra))) return;
+    if (dirs.some(d => {
+      if (rxHasDirection(r, parts, d, extra)) return false;
+      if (d === 'spicy' && (rxSpicyBottle(fam) || rxSpiceAccent())) return false;
+      return true;
+    })) return;
     /* spirit-forward means no juice; a single measured spoon of syrup is still one
        identifiable sweet source, so it is allowed when the drink stays dry */
     if (r.syrup && wantSpirit && (t.sugar / Math.max(1, t.total) * 100) > 8) return;
@@ -511,17 +531,32 @@ function rxBuildCard(c, build, i) {
     parts[0].en = bn;
     parts[0].th = bn;
     if (build.bottle.abv) parts[0].abv = Number(build.bottle.abv) || parts[0].abv;
+    parts[0].libBottle = true;
   }
   /* every other row names a bottle from the same library, when the library holds one */
   parts.forEach((p, i) => {
-    if (i === 0 || p.smoke) return;
+    if (i === 0) return;
+    if (p.smoke) {
+      const sb = r.fam === 'agave'
+        ? rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false)
+        : (rxPickBottle('whisky', /islay|ardbeg|laphroaig|lagavulin|caol ila|port charlotte|peated/i, false) || rxIslayBottle(true));
+      if (sb) { p.th = sb.name; p.en = sb.name; p.abv = sb.abv; p.libBottle = true; }
+      return;
+    }
     if (/เวอร์มุตหวาน|เวอร์มุตแห้ง/.test(p.th)) {
       const v = rxVermouthBottle(/หวาน/.test(p.th));
       if (v) { p.th = v.name; p.en = v.name; p.libBottle = true; }
       return;
     }
+    if (/^เมซกัล$|^mezcal$/i.test(p.key || p.th)) {
+      const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false);
+      if (mz) { p.th = mz.name; p.en = mz.name; p.abv = mz.abv; p.libBottle = true; }
+      return;
+    }
     const b = rxBottleFor(p.key || p.th);
     if (b) { p.th = b.name; p.en = b.name; p.libBottle = true; }
+    else if (p.role === 'sweet' && !/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = 'น้ำเชื่อม' + p.th + ' (ทำเอง)'; p.libBottle = true; }
+    else if (/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = p.th + ' (ทำเอง)'; p.libBottle = true; }
   });
 
   /* everything he typed has to be in the glass: it replaces the recipe's own part of the
@@ -564,7 +599,7 @@ function rxBuildCard(c, build, i) {
     if (sm.th) {
       const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
       parts[0].ml -= take;
-      parts.splice(1, 0, { th: sm.th, en: sm.en, key: sm.key, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true });
+      parts.splice(1, 0, { th: sm.th, en: sm.en, key: sm.key, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true, libBottle: !noSmokeBottle });
       if (noSmokeBottle) peatMissing = true;
       changes.push({
         th: `แบ่ง${typed || parts[0].th} ${take} มล. ออกแล้วใช้${sm.th}แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
@@ -572,6 +607,51 @@ function rxBuildCard(c, build, i) {
       });
     }
   }
+
+  /* spicy: the heat has to be in the glass, from a bottle, and the card says which */
+  if (build.dirs.indexOf('spicy') >= 0 && !rxHasDirection({ fam: r.fam, sf: r.sf, dil: r.dil }, parts, 'spicy', [])) {
+    const sp = rxSpicyBottle(r.fam);
+    if (sp) {
+      const old = parts[0].th, oldEn = parts[0].en;
+      const abv = Number(String(sp.abv).replace('%', '')) || parts[0].abv;
+      parts[0].th = sp.name; parts[0].en = sp.name; parts[0].abv = abv;
+      changes.push({
+        th: `ใช้ ${sp.name} แทน${old} เพราะขวดนั้นมี${/ขิง|ginger/i.test((sp.bot || '') + (sp.style || '')) ? 'ขิง' : 'พริกไทย'}อยู่ในตัว ให้ความเผ็ดจริง`,
+        en: `${sp.name} takes the base from ${oldEn}, because that bottle carries ${/ginger/i.test((sp.bot || '') + (sp.style || '')) ? 'ginger' : 'pepper'} of its own`
+      });
+    } else {
+      const ac = rxSpiceAccent();
+      const ml = 10;
+      parts.splice(1, 0, { th: ac.name, en: ac.name, key: ac.name, ml: ml, abv: Number(String(ac.abv).replace('%', '')) || 0, sugar: 12, acid: 0, role: 'mod', libBottle: !!ac.libBottle, typed: true });
+      changes.push({
+        th: `เพิ่ม ${ac.name} ${ml} มล. ให้เผ็ดจริง` + (ac.libBottle ? '' : ' (ยังไม่มีขวดนี้ในบาร์ ต้องซื้อ)'),
+        en: `${ac.name} ${ml} ml goes in for real heat` + (ac.libBottle ? '' : ' (not on your shelf yet)')
+      });
+    }
+  }
+
+  /* last pass: no row may carry a category where a bottle exists on his shelf */
+  const bar = S.bar || [];
+  parts.forEach(p => {
+    if (p.libBottle) return;
+    const txt = (p.key || '') + ' ' + p.th + ' ' + (p.en || '');
+    let b = null;
+    if (/พีต|peat|islay|smoke/i.test(txt)) {
+      const cand = bar.filter(x => /peat|islay|smoke/i.test((x.style || '') + ' ' + (x.bot || '') + ' ' + (x.name || '')));
+      cand.sort((a, b2) => (/heavily|ardbeg|laphroaig|lagavulin|caol ila|port charlotte/i.test(JSON.stringify(b2)) ? 1 : 0) - (/heavily|ardbeg|laphroaig|lagavulin|caol ila|port charlotte/i.test(JSON.stringify(a)) ? 1 : 0));
+      b = cand[0] || null;
+    } else if (/เมซกัล|mezcal/i.test(txt)) {
+      b = bar.filter(x => /mezcal|espad[ií]n|tobala|tobalá/i.test((x.style || '') + ' ' + (x.name || '')))[0] || null;
+    } else {
+      b = rxBottleFor(p.key || p.th);
+    }
+    if (b) { p.th = b.name; p.en = b.name; p.abv = Number(String(b.abv || '').replace('%', '')) || p.abv; p.libBottle = true; return; }
+    if (/น้ำเชื่อม|syrup|เดเมอรารา|demerara|น้ำผึ้ง|honey|น้ำตาล|sugar/i.test(txt)) {
+      p.th = /ทำเอง/.test(p.th) ? p.th : p.th + ' (ทำเอง)';
+      p.en = /made at home/i.test(p.en || '') ? p.en : (p.en || p.th) + ' (made at home)';
+      p.libBottle = true;
+    }
+  });
 
   /* strength: nudge the base pour, never more than a fifth, and say so */
   const band = build.band;
@@ -835,9 +915,11 @@ function invFromLibrary() {
     const dTh = dirs.map(d => dirTh[d] || d).join(' + ');
     const dEn = dirs.map(d => dirEn[d] || d).join(' + ');
     const need = want - out.length;
+    const famTh = { gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', agave: 'เตกีลา/เมซคัล', brandy: 'คอนยัค', vodka: 'วอดก้า' }[fam] || '';
+    const famEn = { gin: 'gin', rum: 'rum', whisky: 'whisky', agave: 'tequila/mezcal', brandy: 'cognac', vodka: 'vodka' }[fam] || '';
     S.invShort = bothLangs(() => g2(
-      `ขอ ${want} ได้ ${out.length} — คลังมีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ ต้องเพิ่มสูตร${words.th}อีก ${need} สูตรถึงจะครบ`,
-      `You asked for ${want} and got ${out.length}: the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${dEn}). It needs ${need} more ${words.en} recipe${need === 1 ? '' : 's'} to fill the set`));
+      `ขอ ${want} ได้ ${out.length} — คลังมีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ ขาดสูตร${famTh}สาย${dTh}อีก ${need} สูตร`,
+      `You asked for ${want} and got ${out.length}: the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${dEn}). It needs ${need} more ${famEn} ${dEn} recipe${need === 1 ? '' : 's'} to fill the set`));
     const blocked = dirs.filter(d => !cands.some(c => rxHasDirection(c.r, c.parts, d, build.extra)));
     if (blocked.length) {
       const bTh = blocked.map(d => dirTh[d] || d).join(' + '), bEn = blocked.map(d => dirEn[d] || d).join(' + ');
