@@ -968,6 +968,29 @@ function rxBuildCard(c, build, i) {
   };
   d.bal = { sugar: t.sugar, acidEq: t.acidEq, eth: t.eth, vol: t.vol, total: t.total, abv: t.abv };
 
+  /* a drink's name must not lie: a second spirit in the glass is a different drink, and a
+     classic name on it would be a false claim. Only proportions or a single swapped
+     ingredient keep the name, and then it carries (ปรับ). */
+  const addedSpirit = parts.filter(p => p.role === 'spirit2' && (p.ml || 0) >= 8)[0]
+    || (build.extra || []).map(c => parts.filter(p => p.typed && p.th === c.th && c.r === 'spirit')[0]).filter(Boolean)[0]
+    || null;
+  const famTh2 = famThOf(r.fam), famEn2 = famEnOf(r.fam);
+  if (addedSpirit) {
+    /* the name is the glass: the base, the spirit that changed it, and the part that
+       makes this drink what it is, so two different drinks can never share a name */
+    const rest = parts.slice(1).filter(p => p !== addedSpirit).slice(0, 1);
+    const nameParts = [parts[0], addedSpirit].concat(rest);
+    const nmTh = nameParts.map(p => p.th).join(' + ');
+    const nmEn = nameParts.map(p => p.en || p.th).join(' + ');
+    d.nameTh = nmTh;
+    d.name = nmEn;
+    d.renamed = true;
+  } else if (changes.length) {
+    d.nameTh = `${r.th} (ปรับ)`;
+    d.name = `${r.en} (adjusted)`;
+    d.tweaked = true;
+  }
+
   /* the source string sometimes opens by naming the drink again: strip that, so the line
      reads "Adapted from the Smoky Martini (a modern Martini variant...)" and not the same
      words twice */
@@ -979,9 +1002,15 @@ function rxBuildCard(c, build, i) {
     return t.trim();
   };
   const srcTh = cleanSrc(r.src[0], r.th), srcEn = cleanSrc(r.src[1], r.en);
+  const whyRenamed = addedSpirit
+    ? {
+      th: ` · เติม${addedSpirit.th} ${addedSpirit.ml} มล. เข้าไปเป็นสปิริตที่สอง แก้วนี้จึงไม่ใช่${r.th} อีกแล้ว ชื่อบนการ์ดจึงตั้งจากของที่อยู่ในแก้ว`,
+      en: ` · ${addedSpirit.ml} ml of ${addedSpirit.en || addedSpirit.th} is a second spirit in the glass, so this is no longer a ${r.en}; the name on the card comes from what is actually in it`
+    }
+    : null;
   d.adapted = {
-    th: `ดัดแปลงจาก ${r.th}` + (srcTh ? ` (${srcTh})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร'),
-    en: `Adapted from the ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : ' · straight from the book, nothing changed')
+    th: `ดัดแปลงจาก ${r.th}` + (srcTh ? ` (${srcTh})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร') + (whyRenamed ? whyRenamed.th : ''),
+    en: `Adapted from the ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : ' · straight from the book, nothing changed') + (whyRenamed ? whyRenamed.en : '')
   };
   d.method = bothLangs(() => rxMethod(d, r.method));
   d.steps = rxSteps(d, r.method);
