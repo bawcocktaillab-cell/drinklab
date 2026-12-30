@@ -536,7 +536,9 @@ function buildSummary() {
   if (dirs.length) bits.push(dirs.map(d => u('mixer.dir.' + d)).join(' + '));
   if (strs.length) bits.push(strs.map(k => u('mixer.str.' + k)).join('–'));
   if (gl.length) bits.push(gl.map(g => (isTH() ? (glassTH(g) || g) : g)).join(' + '));
-  if (raws.length) bits.push(raws.join(', '));
+  /* the build line is read in the current language: a Thai ingredient name in an English
+     build line is the same leak as Thai prose anywhere else */
+  if (raws.length) bits.push(raws.map(r => isTH() ? r : (enOf(r) || r)).join(', '));
   return bits.join(' · ');
 }
 function viewMixer() {

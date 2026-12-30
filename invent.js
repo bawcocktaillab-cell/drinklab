@@ -274,6 +274,34 @@ const INV_STYLES = {
     slots: { acid: 0, sweet: 0, mod: 20, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
     why: 'เหล้ากับเวอร์มุตหวาน อมาโร และลิเคียวอีกตัว ปิดด้วยบิทเทอร์ คนแล้วกรองลงแก้ว'
   },
+  /* a rye or a whisky does not become a martini: its own three spirit-forward shapes are a
+     Manhattan, a Boulevardier and a smoky whisky on a rock, and they differ in what is in the
+     glass, not only in which vermouth went in. */
+  sf_manhattan: {
+    band: [25, 30], dil: 1.18, method: 'stir', glasses: ['Coupe', 'Copita'], base: [50, 55], sf: true, fam: 'whisky',
+    wine: 20, liq: 0, liq2: 0, bitter: 2, bitter2: 0,
+    wineDef: { th: 'เวอร์มุตหวาน', en: 'sweet vermouth', sugar: 16, abv: 16 },
+    slots: { acid: 0, sweet: 0, mod: 20, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
+    why: 'วิสกี้ เวอร์มุตหวาน และบิทเทอร์เท่านั้น โครงแมนฮัตตัน คนแล้วกรองลงแก้วแช่เย็น ไม่ใส่น้ำแข็ง'
+  },
+  sf_boulevardier: {
+    band: [24, 29], dil: 1.16, method: 'stir', glasses: ['Rocks'], base: [45, 50], sf: true, fam: 'whisky',
+    wine: 15, liq: 20, liq2: 0, bitter: 2, bitter2: 1,
+    wineDef: { th: 'เวอร์มุตหวาน', en: 'sweet vermouth', sugar: 16, abv: 16 },
+    liqDef: { th: 'คัมปารี', en: 'Campari', sugar: 20, abv: 25 },
+    bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
+    slots: { acid: 0, sweet: 0, mod: 15, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
+    why: 'วิสกี้ เวอร์มุตหวาน และอมาโรขม โครงบูลวาร์ดิเยร์ เสิร์ฟบนน้ำแข็งก้อนใหญ่'
+  },
+  sf_rye_rock: {
+    band: [28, 34], dil: 1.2, method: 'stir', glasses: ['Rocks'], base: [55, 60], sf: true, fam: 'whisky',
+    wine: 0, liq: 5, liq2: 0, bitter: 2, bitter2: 1, spirit2: 10,
+    liqDef: { th: 'อามาโร', en: 'amaro', sugar: 25, abv: 15 },
+    spirit2Def: { th: 'เมซคัล', en: 'mezcal', sugar: 0, abv: 45 },
+    bitter2Def: { th: 'ออเรนจ์บิตเทอร์ส', en: 'orange bitters' },
+    slots: { acid: 0, sweet: 0, mod: 5, juice: 0, fizz: 0, aroma: 0, bitter: 2 },
+    why: 'วิสกี้กับเมซคัลและอามาโรเล็กน้อย ไม่มีไวน์ปรุง คนแล้วเสิร์ฟบนน้ำแข็งก้อนใหญ่'
+  },
   tiki: {
     band: [11, 16], dil: 1.25, method: 'shake', glasses: ['Hurricane', 'Tiki mug', 'Collins'], base: [40, 65],
     slots: { acid: 20, sweet: 15, mod: 15, juice: 45, fizz: 0, aroma: 0, bitter: 0 },
@@ -291,8 +319,8 @@ const INV_STYLES = {
   }
 };
 const GLASS_CAP = { 'Coupe': 130, 'Copita': 100, 'Rocks': 200, 'Highball': 280, 'Collins': 330, 'Hurricane': 380, 'Tiki mug': 340, 'Copper mug': 280, 'Toddy': 200 };
-const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
-const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule' };
+const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', sf_manhattan: 'สปิริตฟอร์เวิร์ด แมนฮัตตัน', sf_boulevardier: 'สปิริตฟอร์เวิร์ด บูลวาร์ดิเยร์', sf_rye_rock: 'สปิริตฟอร์เวิร์ด รมควัน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
+const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', sf_manhattan: 'Spirit-forward, Manhattan', sf_boulevardier: 'Spirit-forward, Boulevardier', sf_rye_rock: 'Spirit-forward, smoky rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule' };
 
 /* ---------------- read the user's ingredients ---------------- */
 function invParse(raws) {
@@ -532,6 +560,11 @@ function invNamedBottle() {
 /* ---------------- assemble one drink ---------------- */
 function invPickStyles(band, glasses, dirs, comps) {
   const keys = Object.keys(INV_STYLES);
+  /* the base decides which spirit-forward shapes make sense: rye gets Manhattan, Boulevardier and
+     a smoky rock; gin keeps its own three. Without this a rye set is the gin set with a new label. */
+  const baseComp = comps.filter(c => c.r === 'base')[0];
+  const baseTxt = normIng(((baseComp && (baseComp.raw || '')) + ' ' + (baseComp ? baseComp.th || '' : '')));
+  const whiskyBase = /rye|whisk|bourbon|scotch|ไรย์|วิสกี้|เบอร์เบิน|สก็อต/.test(baseTxt);
   const hasAcid = comps.some(c => c.r === 'acid');
   const hasJuice = comps.some(c => c.r === 'juice') || comps.some(c => c.r === 'acid' && /passion|pineapple|orange|cranberry|mango|guava|tomato|tamarind|สับปะรด|เสาวรส|ส้ม|มะขาม/.test(c.raw + c.th));
   const hasBitter = comps.some(c => c.r === 'bitter') || comps.some(c => /campari|aperol|คัมปารี|อเพอรอล|bitter/.test(c.raw));
@@ -553,6 +586,8 @@ function invPickStyles(band, glasses, dirs, comps) {
     if (k === 'spritz' && !hasMod) s -= 2.5;
     if (dirs && dirs.indexOf('spirit') >= 0) s += (k === 'rocks' ? 1.2 : st.sf ? 2.2 : (k === 'collins' || k === 'sour' || k === 'tiki') ? -1.4 : 0);
     if (dirs && dirs.indexOf('fruity') >= 0) s += (k === 'tiki' || k === 'collins' ? 0.7 : 0);
+    if (st.fam === 'whisky') s += whiskyBase ? 3.2 : -5;
+    else if (st.sf && whiskyBase) s -= 1.5;
     return { k, s };
   }).sort((a, b) => b.s - a.s).map(x => x.k);
 }
@@ -615,17 +650,20 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const target = Math.min(st.band[1], Math.max(st.band[0], bandTarget));
 
   const parts = [];
+  const wantSmoke = (dirs || []).indexOf('smoky') >= 0;
   parts.push({ th: baseName, en: baseEn, ml: (st.base[0] + st.base[1]) / 2, role: 'base', abv: baseAbv });
-  parts.push({ th: wine.th, en: wine.en, ml: st.wine, role: 'mod', abv: wine.abv, sugar: wine.sugar, acid: 0.1 });
-  parts.push({ th: liq.th, en: liq.en, ml: st.liq, role: 'mod', abv: liq.abv, sugar: liq.sugar, acid: 0 });
-  if (liq2 && st.liq2) parts.push({ th: liq2.th, en: liq2.en, ml: st.liq2, role: 'mod', abv: liq2.abv, sugar: liq2.sugar, acid: 0 });
+  if (st.wine > 0) parts.push({ th: wine.th, en: wine.en, ml: st.wine, role: 'mod', abv: wine.abv, sugar: wine.sugar, acid: 0.1 });
+  if (st.liq > 0) parts.push({ th: liq.th, en: liq.en, ml: st.liq, role: 'mod', abv: liq.abv, sugar: liq.sugar, acid: 0 });
+  if (liq2 && st.liq2 > 0) parts.push({ th: liq2.th, en: liq2.en, ml: st.liq2, role: 'mod', abv: liq2.abv, sugar: liq2.sugar, acid: 0 });
   /* a five millilitre accent of a second spirit is what makes his first reference read the way
      it does: the base carries the drink, the accent sits behind it */
-  if (st.spirit2) {
+  /* when smoky is one of the directions, every card in the set has to carry smoke: one smoky
+     card out of three is not a smoky build, it is a set with a mistake in it */
+  if (st.spirit2 || wantSmoke) {
     const sp2 = st.spirit2Def || { th: 'เมซคัล', en: 'mezcal', sugar: 0, abv: 45 };
     const userSp2 = comps.filter(c => c.r === 'base')[1];
-    const acc = userSp2 ? { th: userSp2.th, en: userSp2.en || userSp2.th, abv: userSp2.abv || 40 } : sp2;
-    parts.push({ th: acc.th, en: acc.en, ml: st.spirit2, role: 'accent2', abv: acc.abv, sugar: 0, acid: 0 });
+    const acc = userSp2 ? { th: userSp2.th, en: userSp2.en || enOf(userSp2.th) || userSp2.th, abv: userSp2.abv || 40 } : sp2;
+    parts.push({ th: acc.th, en: acc.en, ml: st.spirit2 || 5, role: 'accent2', abv: acc.abv, sugar: 0, acid: 0 });
   }
   parts.push({ th: bit.th, en: bit.en, ml: st.bitter || 2, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
   if (st.bitter2) {
@@ -633,8 +671,8 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
     parts.push({ th: b2.th, en: b2.en, ml: st.bitter2, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
   }
 
-  return { styleKey, base, baseName, baseAbv, parts, target, glassWanted, seed,
-    sweetSource: 'none', sweetName: '', sf: true,
+  return { styleKey, base, baseName, baseEn, baseAbv, parts, target, glassWanted, seed,
+    sweetSource: 'none', sweetName: '', sf: true, smoky: wantSmoke,
     droppedJuice: comps.filter(c => c.r === 'acid' || c.r === 'juice').length > 0,
     droppedSweet: comps.filter(c => c.r === 'sweet').length > 0 };
 }
@@ -864,11 +902,17 @@ function invPick(pair) {
 }
 /* the English name of an ingredient we only hold in Thai */
 function enOf(th) {
+  /* the first key in the lexicon is often the Thai name, and handing that back as the English
+     name is how a Thai word ended up in the title of an English card. Take a Latin key when the
+     entry has one; if it has none, return nothing rather than passing Thai off as English. */
   try {
     const h = (typeof ilxFind === 'function') ? ilxFind(th)[0] : null;
-    if (h && h.e && h.e.keys && h.e.keys.length) return h.e.keys[0];
+    if (h && h.e && h.e.keys && h.e.keys.length) {
+      const lat = h.e.keys.filter(k => !/[\u0E00-\u0E7F]/.test(k));
+      if (lat.length) return lat.sort((a, b) => a.length - b.length)[0];
+    }
   } catch (e) { }
-  return th;
+  return /[\u0E00-\u0E7F]/.test(String(th || '')) ? '' : th;
 }
 function ingLabel(p) {
   if (isTH()) return p.th;
@@ -892,7 +936,10 @@ function invName(d, dirs) {
     const baseWord = d.base
       ? d.base.name.split(' ').filter(w => !/^[&+]/.test(w)).slice(0, 2).join(' ')
       : String(d.baseName || '').trim();
-    const en = invTitleWord(baseWord) + (wine ? ' ' + invTitleWord(wine.en || wine.th) : '');
+    /* the English title takes the English base word: "ไรย์ Sweet Vermouth" on an English card is
+       the same mistake as printing Thai prose in English mode */
+    const baseEnWord = d.base ? baseWord : (d.baseEn || enOf(baseWord) || baseWord);
+    const en = invTitleWord(baseEnWord) + (wine ? ' ' + invTitleWord(wine.en || enOf(wine.th) || wine.th) : '');
     const th = (baseWord || '') + (wine ? ' ' + wine.th : '');
     return { en: en.trim(), th: invThTitle(th.trim()) };
   }
@@ -949,6 +996,12 @@ function invGarnish(d) {
       'a lemon peel expressed over the top and discarded, so the sherry and maraschino stay clean');
     if (d.styleKey === 'sf_bitter') return g2('ผิวส้มบีบน้ำมันลงหน้าแก้วแล้วหย่อนลงไป พร้อมเชอร์รีเชื่อมหนึ่งลูก',
       'an orange peel expressed and dropped in, with one brandied cherry');
+    if (d.styleKey === 'sf_manhattan') return g2('เชอร์รีเชื่อมหนึ่งลูกหย่อนลงก้นแก้ว ไม่ต้องบีบผิว',
+      'one brandied cherry dropped to the bottom, no peel');
+    if (d.styleKey === 'sf_boulevardier') return g2('ผิวส้มบีบน้ำมันลงหน้าแก้วแล้ววางพาดปากแก้ว',
+      'an orange peel expressed over the top and laid across the rim');
+    if (d.styleKey === 'sf_rye_rock') return g2('ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้งเปลือก ไม่ใส่ผลไม้',
+      'a lemon peel expressed over the top and discarded, no fruit');
     return g2('ผิวส้มหรือเกรปฟรุตบีบน้ำมันลงหน้าแก้วแล้ววางพาดปากแก้ว ไม่ใส่ผลไม้',
       'an orange or grapefruit peel expressed and laid across the rim, no fruit');
   }
@@ -1125,8 +1178,20 @@ function invTastingLine(d) {
     const nm = p => (p ? (isTH() ? p.th : ingLabel(p)) : '');
     const base = g('base'), wine = mods[0], liq = mods[1], liq2 = mods[2];
     if (d.styleKey === 'sf_up') {
-      return g2(`${nm(base)} นำหน้า ${nm(wine)} ทำให้แห้งและเค็มกว่าмарตินี${liq ? ' ' + nm(liq) : ''}${liq2 ? ' กับ ' + nm(liq2) : ''}ปิดขอบให้กลม เสิร์ฟเย็นและไม่เจือจางจากน้ำแข็ง`,
+      return g2(`${nm(base)} นำหน้า ${nm(wine)} ทำให้แห้งและเค็มกว่ามารตินี${liq ? ' ' + nm(liq) : ''}${liq2 ? ' กับ ' + nm(liq2) : ''}ปิดขอบให้กลม เสิร์ฟเย็นและไม่เจือจางจากน้ำแข็ง`,
         `${nm(base)} leads, ${nm(wine)} makes it drier and saltier than a martini, ${nm(liq) || 'the liqueur'}${liq2 ? ' and ' + nm(liq2) : ''} round the edges, and it is served cold with no ice to keep it tight`);
+    }
+    if (d.styleKey === 'sf_manhattan') {
+      return g2(`${nm(base)} นำ ${nm(wine)} ตามมาทำให้กลมและหวานเบา ๆ บิทเทอร์ตัดปลายให้แห้ง เสิร์ฟเย็นจัดและไม่ใส่น้ำแข็ง`,
+        `${nm(base)} leads and ${nm(wine)} rounds it, the bitters keep the finish dry, and it is served cold with no ice`);
+    }
+    if (d.styleKey === 'sf_boulevardier') {
+      return g2(`${nm(base)} เป็นแกน ${nm(liq)} ให้ความขมติดปลายลิ้น ${nm(wine)} เป็นตัวกลางเชื่อมสองฝั่ง บนน้ำแข็งก้อนใหญ่จะค่อย ๆ เปิด`,
+        `${nm(base)} is the spine, ${nm(liq)} brings the bitter edge, ${nm(wine)} joins the two, and on a big rock it opens as it dilutes`);
+    }
+    if (d.styleKey === 'sf_rye_rock') {
+      return g2(`${nm(base)} กับ ${acc ? nm(acc) : 'เมซคัล'} อยู่ด้วยกันเป็นแกน ${nm(liq) ? nm(liq) + ' แตะความขมไว้ข้างหลัง ' : ''}บิทเทอร์สองตัวปิดท้าย ไม่มีไวน์ปรุงให้เจือจางรส`,
+        `${nm(base)} and ${acc ? nm(acc) : 'mezcal'} carry it together, ${liq ? nm(liq) + ' sits behind as a bitter note, ' : ''}and the two bitters close it, with no wine to soften the middle`);
     }
     if (d.styleKey === 'sf_bitter') {
       return g2(`${nm(base)} เป็นแกน ${nm(wine)} ให้เนื้อ ${nm(liq)}${liq2 ? ' กับ ' + nm(liq2) : ''} ซ้อนความขมบนความหวาน บนน้ำแข็งก้อนใหญ่จะเปิดขึ้นเมื่อเจือจาง`,
