@@ -1552,9 +1552,9 @@ function invFromLibrary() {
     const need = want - out.length;
     const famTh = { gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', agave: 'เตกีลา/เมซคัล', brandy: 'คอนยัค', vodka: 'วอดก้า' }[fam] || '';
     const famEn = { gin: 'gin', rum: 'rum', whisky: 'whisky', agave: 'tequila/mezcal', brandy: 'cognac', vodka: 'vodka' }[fam] || '';
-    S.invShort = bothLangs(() => g2(
-      `ขอ ${want} ได้ ${out.length} — คลังมีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ ขาดสูตร${famTh}สาย${dTh}อีก ${need} สูตร`,
-      `You asked for ${want} and got ${out.length}: the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${dEn}). It needs ${need} more ${famEn} ${dEn} recipe${need === 1 ? '' : 's'} to fill the set`));
+    /* filled in below, once the real cause is known: the header and the reason under it
+       have to name the same thing, or one of them is a guess */
+    S.invShort = null;
     /* say which condition actually stopped it, in the order the app checks them */
     const famRecipes = RX_LIB.filter(r => r.fam === fam);
     const partsOf = r => { const p = rxParts(r); if (build.baseTh && build.baseAbv) p[0] = Object.assign({}, p[0], { th: build.baseTh, abv: build.baseAbv }); return p; };
@@ -1613,6 +1613,22 @@ function invFromLibrary() {
     } else {
       linesTh.push(`ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dirs.map(d => dirTh[d] || d).join(' + ')})`);
       linesEn.push(`no recipe meets every condition at once (${dirs.map(d => dirEn[d] || d).join(' + ')})`);
+    }
+    if (!S.invShort) {
+      const nearestAbv = bandFits.length ? bandFits.slice().sort((a, b) => Math.abs(a.abv - (band.lo + band.hi) / 2) - Math.abs(b.abv - (band.lo + band.hi) / 2))[0].abv : 0;
+      const causeTh = missingDirs.length
+        ? `คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')} (ขาดอีก ${need} สูตร)`
+        : (passAll.length && !band.any && nearestAbv
+          ? `สูตรที่รสตรงกันมีดีกรีประมาณ ${nearestAbv.toFixed(0)}% ซึ่งไม่เข้าเกณฑ์ความแรงที่เลือก`
+          : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`);
+      const causeEn = missingDirs.length
+        ? `the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)} (${need} more needed)`
+        : (passAll.length && !band.any && nearestAbv
+          ? `the recipes with these tastes land around ${nearestAbv.toFixed(0)}%, outside the strength you picked`
+          : `no recipe meets every condition at once (${dEn})`);
+      S.invShort = bothLangs(() => g2(
+        `ขอ ${want} ได้ ${out.length} — ${causeTh}`,
+        `You asked for ${want} and got ${out.length} — ${causeEn}`));
     }
     if (linesTh.length) {
       const why = {
