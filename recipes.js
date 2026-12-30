@@ -254,9 +254,11 @@ async function ensureBar() {
   return S.bar;
 }
 function rxBar() { return S.bar || []; }
-function rxPickBottle(cat, re, preferHeavy, exclude) {
+function rxPickBottle(cat, re, preferHeavy, exclude, maxAbv) {
+  const abvOf = b => Number(String(b.abv || '40%').replace('%', '')) || 40;
   const list = rxBar().filter(b => (!cat || b.cat === cat) && re.test(((b.name || '') + ' ' + (b.style || '')))
-    && !(exclude && exclude.test((b.name || '') + ' ' + (b.style || ''))));
+    && !(exclude && exclude.test((b.name || '') + ' ' + (b.style || '')))
+    && !(maxAbv && abvOf(b) > maxAbv));
   if (!list.length) return null;
   const abv = b => Number(String(b.abv || '40%').replace('%', '')) || 40;
   const heavy = b => {
@@ -288,7 +290,11 @@ function rxBaseBottle(typedTh) {
   ];
   for (const [re, cat, sty, excl] of map) {
     if (!re.test(t) && !re.test(typedTh || '')) continue;
-    const hit = rxPickBottle(cat.indexOf('|') >= 0 ? null : cat, sty, false, excl) || rxPickBottle(cat, /./, false, excl);
+    /* a base pour is a normal-strength bottle: an overproof one would put every recipe
+       outside the strength band the bartender picked */
+    const hit = rxPickBottle(cat.indexOf('|') >= 0 ? null : cat, sty, false, excl, 50)
+      || rxPickBottle(cat, /./, false, excl, 50)
+      || rxPickBottle(cat, /./, false, excl);
     if (hit) return hit;
   }
   return null;
