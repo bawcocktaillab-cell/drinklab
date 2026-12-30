@@ -164,7 +164,7 @@ const RX_LIB = [
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['รัมบ่ม', 60, 40], ['เวอร์มุตหวาน', 20, 16, 14], ['ออเรนจ์บิทเทอร์ส', 2, 40, 0, 'd']] },
   { id: 'cornoil', th: 'คอร์นแอนด์ออยล์', en: 'Corn \u2019n\u2019 Oil', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Rocks', dil: 1.15,
-    tags: ['sweet', 'spicy'], src: ['บาร์เบโดส สูตรดั้งเดิม', 'Barbados, the old way'],
+    tags: ['sweet', 'spicy'], src: ['', ''],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['รัมบ่ม', 60, 40], ['ฟาเลอร์นัม', 15, 11, 40], ['มะนาว', 10, 0, 2.5, 1]] },
 
@@ -225,11 +225,11 @@ const RX_LIB = [
 
   /* ---------------- grappa ---------------- */
   { id: 'grappino', th: 'กรัปปิโน', en: 'Grappino', fam: 'grappa', spirit: 'grappa', method: 'build', glass: 'Rocks', dil: 1.02, sf: 1,
-    tags: ['boozy'], src: ['อิตาลี แก้วเล็กหลังอาหาร ธรรมเนียมดั้งเดิม', 'Italy: the small after-dinner glass, traditional'],
+    tags: ['boozy'], src: ['', ''],
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือเมล็ดกาแฟหนึ่งเมล็ด', 'a lemon peel expressed and discarded, or one coffee bean'],
     sp: [['กราปปา', 50, 40]] },
   { id: 'grappasour', th: 'กราปปาซาวร์', en: 'Grappa Sour', fam: 'grappa', spirit: 'grappa', method: 'shake', glass: 'Coupe', dil: 1.2,
-    tags: ['sour', 'sweet'], src: ['ซาวร์แบบอิตาลีที่ใช้กราปปาเป็นฐาน สูตรมาตรฐานของบาร์', 'the Italian sour template built on grappa, standard bar practice'],
+    tags: ['sour', 'sweet'], src: ['', ''],
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
     sp: [['กราปปา', 50, 40], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50]] },
   { id: 'resentin', th: 'เรเซนติน', en: 'Resentin', fam: 'grappa', spirit: 'grappa', method: 'build', glass: 'Rocks', dil: 1.05, sf: 1,
@@ -379,12 +379,12 @@ const RX_LIB = [
     gar: ['พริกเซอร์ราโนย่างหนึ่งแว่น', 'a grilled serrano slice'],
     sp: [['รัมขาว', 60, 40], ['มะนาว', 22.5, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50], ['พริก', 5, 0, 0, 0]] },
   { id: 'frenchmule', th: 'เฟรนช์มิวล์', en: 'French Mule', fam: 'brandy', spirit: 'cognac', method: 'build', glass: 'Mug', dil: 1.05,
-    tags: ['spicy', 'sour'], src: ['สูตรค็อกเทลของเรมี มาร์แตง (คอนยัค) คริสต์ศตวรรษที่ 21', "Remy Martin's own house recipe, 21st century"],
+    tags: ['spicy', 'sour'], src: ['สูตรของเรมี มาร์แตง ซึ่งทางแบรนด์เขียนว่าต้นตำรับคิดที่โรงแรมแชธัม นิวยอร์ก ยุค 1940', "Remy Martin's own recipe, which the brand says was created at the Chatham Hotel, New York, in the 1940s"],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['คอนยัค', 60, 40], ['มะนาว', 15, 0, 2.5, 1], ['ginger beer', 120, 0, 9, 0.1]] },
   { id: 'negroski', th: 'เนกรอสกี', en: 'Negroski', fam: 'vodka', spirit: 'vodka', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
     tags: ['bitter', 'boozy'], src: ['เนโกรนีที่เปลี่ยนจินเป็นวอดก้า สูตรจากคัมปารีเอง คริสต์ศตวรรษที่ 21', "the Negroni rebuilt on vodka, Campari's own recipe, 21st century"],
-    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้ว', 'an expressed lemon peel'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้ว', 'an expressed orange peel'],
     sp: [['วอดก้า', 30, 40], ['คัมปารี', 30, 25, 24], ['เวอร์มุตหวาน', 30, 16, 14]] },
 ];
 
@@ -488,6 +488,8 @@ const RX_SPIRIT_LABEL = {
   sake: ['ซาเก', 'sake'], soju: ['โซจู', 'soju']
 };
 /* how a smoky build is made without dragging agave into a whisky drink */
+/* set while a probe build runs: it must not offer a suggestion of its own */
+let RX_PROBE = false;
 const RX_SMOKE = {
   whisky: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 10, abv: 43 },
   rum: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 },
@@ -1290,10 +1292,15 @@ function rxBuildCard(c, build, i) {
     /* drop the change lines this sentence already covers */
     for (let k = changes.length - 1; k >= 0; k--) if (changes[k].dup) changes.splice(k, 1);
   }
-  d.adapted = {
-    th: `ดัดแปลงจาก ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : (whyRenamed || d.renamed ? '' : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร')) + (whyRenamed ? whyRenamed.th : ''),
-    en: `Adapted from the ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : (whyRenamed || d.renamed ? '' : ' · straight from the book, nothing changed')) + (whyRenamed ? whyRenamed.en : '')
-  };
+  /* no citable source means no source claim: the line keeps only what was changed */
+  const adTh = changes.length ? changes.map(x => x.th).join(' · ') : (whyRenamed ? whyRenamed.th : '');
+  const adEn = changes.length ? changes.map(x => x.en).join(' · ') : (whyRenamed ? whyRenamed.en : '');
+  d.adapted = srcEn
+    ? {
+      th: `ดัดแปลงจาก ${r.en}` + ` (${srcEn})` + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : (whyRenamed || d.renamed ? '' : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร')) + (whyRenamed ? whyRenamed.th : ''),
+      en: `Adapted from the ${r.en}` + ` (${srcEn})` + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : (whyRenamed || d.renamed ? '' : ' · straight from the book, nothing changed')) + (whyRenamed ? whyRenamed.en : '')
+    }
+    : (adTh || adEn ? { th: adTh.replace(/^ · /, ''), en: adEn.replace(/^ · /, '') } : null);
   d.method = bothLangs(() => rxMethod(d, r.method));
   d.steps = rxSteps(d, r.method);
   d.garnish = { th: r.gar[0], en: r.gar[1] };
@@ -1410,6 +1417,7 @@ function invFromLibrary() {
       if (v && typeof viewMixer === 'function') v.innerHTML = viewMixer();
     }).catch(() => { });
   }
+  S.invBandOffer = null;
   const dirs = (S.mixer.dirs || []).slice();
   const rawBand = strBand(S.mixer.strs);
   const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
@@ -1599,16 +1607,31 @@ function invFromLibrary() {
       linesEn.push(`the recipes with these tastes land around ${nearest.abv.toFixed(0)}%, outside the strength you picked`);
       const pickedKey = ['light', 'medium', 'strong'].find(k => { const b = strBand([k]); return !b.any && b.lo === band.lo && b.hi === band.hi; }) || '';
       /* the bands are points (9, 17, 27): a drink is offered the nearest strength it can reach */
-      const fits = ['light', 'medium', 'strong'].map(k => {
-        const b = strBand([k]);
-        const hit = bandFits.slice().sort((x, y) => Math.abs(x.abv - b.lo) - Math.abs(y.abv - b.lo))[0];
-        return (hit && Math.abs(hit.abv - b.lo) <= 5) ? { k, r: hit.r, abv: hit.abv } : null;
-      }).filter(Boolean).filter(x => x.k !== pickedKey);
+      /* a suggestion is a promise: the other strength is built here, and only a strength
+         that really returns a card is offered, with the name that card carries */
+      const probeBand = k => {
+        /* the real build for that band, so the name offered is the name he will see */
+        const saveStrs = S.mixer.strs;
+        let card = null;
+        try {
+          S.mixer.strs = [k]; RX_PROBE = true;
+          const alt = invFromLibrary() || [];
+          if (alt.length) card = alt[0];
+        } catch (e) { card = null; }
+        RX_PROBE = false; S.mixer.strs = saveStrs;
+        return card;
+      };
+      const center = (band.lo + band.hi) / 2;
+      const fits = RX_PROBE ? [] : ['light', 'medium', 'strong']
+        .filter(k => k !== pickedKey)
+        .map(k => { const card = probeBand(k); return card ? { k, card, abv: (card.bal && card.bal.abv) || 0 } : null; })
+        .filter(Boolean)
+        .sort((a, b) => Math.abs(a.abv - center) - Math.abs(b.abv - center));
       if (fits.length) {
         const f = fits[0];
-        S.invBandOffer = { band: f.k, label: bandName[f.k], name: f.r.en };
-        linesTh.push(`ถ้าเปลี่ยนเป็น ${bandName[f.k]} จะได้ ${f.r.en}`);
-        linesEn.push(`switch to ${bandName[f.k]} and ${f.r.en} comes back`);
+        S.invBandOffer = { band: f.k, label: bandName[f.k], name: f.card.name };
+        linesTh.push(`ถ้าเปลี่ยนเป็น ${bandName[f.k]} จะได้ ${f.card.name}`);
+        linesEn.push(`switch to ${bandName[f.k]} and ${f.card.name} comes back`);
       }
     } else {
       linesTh.push(`ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dirs.map(d => dirTh[d] || d).join(' + ')})`);
