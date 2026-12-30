@@ -358,7 +358,10 @@ function rxParts(r) {
     return {
       th: it[0], key: it[0], en: rxEnName(it[0]), ml: it[1], abv: it[2] || 0,
       sugar: it[3] || 0, dash: dash,
-      role: (dash && !/แอ็บซินธ์/.test(it[0])) ? 'bitter' : (i === 0 ? 'base' : (/เวอร์มุต|พุนเตเมส|เชอร์รี|พอร์ต|ลิลเลต์/.test(it[0]) ? 'wine' : 'mod'))
+      role: (dash && !/แอ็บซินธ์/.test(it[0])) ? 'bitter'
+        : i === 0 ? 'base'
+          : /วิสกี้|whisky|scotch|ไรย์|เบอร์เบิน|เมซกัล|เตกีลา|จิน|รัม|cognac|คอนยัค|brandy/i.test(it[0]) ? 'spirit2'
+            : /เวอร์มุต|พุนเตเมส|เชอร์รี|พอร์ต|ลิลเลต์/.test(it[0]) ? 'wine' : 'mod'
     };
   });
 }
@@ -403,6 +406,26 @@ function rxCheck(parts, r) {
   return bad;
 }
 
+/* a direction is a promise about the glass: if spicy is picked, the drink has to carry
+   something hot or aromatic, or it is not an answer to this build */
+function rxHasDirection(r, parts, dir) {
+  const txt = parts.map(p => (p.key || '') + ' ' + p.th + ' ' + (p.en || '')).join(' ').toLowerCase();
+  const t = rxTotals(parts, r.dil);
+  const bitterMl = parts.filter(p => /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|แอ็บซินธ์|campari|cynar|amaro|fernet|absinthe|bitter/i.test((p.key || '') + ' ' + p.th)).reduce((a, p) => a + p.ml, 0);
+  const dashes = parts.filter(p => p.dash).reduce((a, p) => a + p.ml, 0);
+  const per100 = t.sugar / Math.max(1, t.total) * 100;
+  switch (dir) {
+    case 'spirit': return !!r.sf;
+    case 'smoky': return !!(r.smoke || parts.some(p => p.smoke) || RX_SMOKE[r.fam]);
+    case 'bitter': return bitterMl >= 10 || dashes >= 2;
+    case 'spicy': return /ขิง|พริก|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|ginger|chilli|chili|pepper|clove|cinnamon|cardamom|nutmeg|anise|spice/i.test(txt);
+    case 'sour': return t.acidEq >= 3;
+    case 'sweet': return per100 >= 5;
+    case 'fruity': return t.acidEq >= 2 && /ส้ม|มะนาว|สับปะรด|เสาวรส|องุ่น|แอปเปิล|พีช|orange|lime|lemon|pineapple|passion|grape|apple|peach|cherry|berry|fruit/i.test(txt);
+  }
+  return true;
+}
+
 /* ---------------- search the library for this build ---------------- */
 function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv) {
   const wantSmoke = dirs.indexOf('smoky') >= 0;
@@ -416,6 +439,8 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv) {
     if (baseTh && baseAbv) parts[0] = Object.assign({}, parts[0], { th: baseTh, abv: baseAbv });
     const t = rxTotals(parts, r.dil);
     if (wantSpirit && !r.sf) return;
+    /* every picked direction at once, not some of them */
+    if (dirs.some(d => !rxHasDirection(r, parts, d))) return;
     /* spirit-forward means no juice; a single measured spoon of syrup is still one
        identifiable sweet source, so it is allowed when the drink stays dry */
     if (r.syrup && wantSpirit && (t.sugar / Math.max(1, t.total) * 100) > 8) return;
@@ -564,9 +589,20 @@ function rxBuildCard(c, build, i) {
   };
   d.bal = { sugar: t.sugar, acidEq: t.acidEq, eth: t.eth, vol: t.vol, total: t.total, abv: t.abv };
 
+  /* the source string sometimes opens by naming the drink again: strip that, so the line
+     reads "Adapted from the Smoky Martini (a modern Martini variant...)" and not the same
+     words twice */
+  const cleanSrc = (txt, name) => {
+    let t = String(txt || '').trim();
+    const n = String(name || '');
+    const re = new RegExp('^(the\\s+)?' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*[,:–—-]\\s*', 'i');
+    t = t.replace(re, '');
+    return t.trim();
+  };
+  const srcTh = cleanSrc(r.src[0], r.th), srcEn = cleanSrc(r.src[1], r.en);
   d.adapted = {
-    th: `ดัดแปลงจาก ${r.th} (${r.src[0]})` + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : ' · ไม่เปลี่ยนอะไร'),
-    en: `Adapted from the ${r.en} (${r.src[1]})` + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : ' · nothing changed')
+    th: `ดัดแปลงจาก ${r.th}` + (srcTh ? ` (${srcTh})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร'),
+    en: `Adapted from the ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : ' · straight from the book, nothing changed')
   };
   d.method = bothLangs(() => rxMethod(d, r.method));
   d.steps = rxSteps(d, r.method);
@@ -735,10 +771,32 @@ function invFromLibrary() {
   }
 
   const out = chosen.map((c, i) => rxBuildCard(c, build, i));
+
+  /* anything he typed that the source recipe does not use is left out, and the card says so
+     rather than quietly dropping it */
+  const extra = comps.filter(c => c.r && c.r !== 'base').map(c => c.th).filter(Boolean);
+  if (extra.length) {
+    out.forEach(d => {
+      const uniq = extra.filter((x, i, a) => a.indexOf(x) === i);
+      d.notes.th.push(`พิมพ์ ${uniq.join(' · ')} มา แต่สูตรต้นฉบับไม่มีส่วนนี้ ระบบจึงไม่ใส่ให้`);
+      d.notes.en.push(`You typed ${uniq.join(' · ')}, but the source recipe has no such part, so it is not in the glass`);
+    });
+  }
   S.invResults = out;
   S.invComps = comps;
   S.invGap = null;
+  /* the header has to say how many the library could actually answer, before the cards */
+  S.invShort = null;
   if (out.length < want) {
+    const words = rxBuildWords(build, dirs, band, glasses);
+    const dirTh = { sweet: 'หวาน', sour: 'เปรี้ยว', bitter: 'ขม', smoky: 'รมควัน', spicy: 'เผ็ด', fruity: 'ผลไม้', spirit: 'สปิริตฟอร์เวิร์ด' };
+    const dirEn = { sweet: 'sweet', sour: 'sour', bitter: 'bitter', smoky: 'smoky', spicy: 'spicy', fruity: 'fruity', spirit: 'spirit-forward' };
+    const dTh = dirs.map(d => dirTh[d] || d).join(' + ');
+    const dEn = dirs.map(d => dirEn[d] || d).join(' + ');
+    const need = want - out.length;
+    S.invShort = bothLangs(() => g2(
+      `ขอ ${want} ได้ ${out.length} — คลังมีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ ต้องเพิ่มสูตร${words.th}อีก ${need} สูตรถึงจะครบ`,
+      `You asked for ${want} and got ${out.length}: the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${dEn}). It needs ${need} more ${words.en} recipe${need === 1 ? '' : 's'} to fill the set`));
     const what = rxBuildWords(build, dirs, band, glasses);
     const msg = bothLangs(() => g2(
       `คลังมีสูตรที่เข้ากับ build นี้ ${out.length} สูตร จึงให้เท่าที่มี ไม่ได้ประกอบสูตรขึ้นเองให้ครบ ${want} แก้ว` + (out.length ? '' : ` — ยังไม่มีสูตร${what.th} ที่ผ่านกติกา ลองเปลี่ยนความแรงหรือแก้ว`),

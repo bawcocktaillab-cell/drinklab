@@ -1356,11 +1356,12 @@ function invCard(d, i) {
 }
 function invResultsHTML() {
   const list = S.invResults || [];
+  const short = (S.invShort && list.length) ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invShort.th : S.invShort.en)}</div>` : '';
   if (!list.length) {
     const gap = S.invGap ? invPick(S.invGap) : '';
     return `<div class="empty">${esc(gap || u('inv.empty'))}</div>`;
   }
-  return list.map(invCard).join('');
+  return short + list.map(invCard).join('');
 }
 
 /* ---------------- suggestions drawn from the bottle's own pairings ---------------- */
