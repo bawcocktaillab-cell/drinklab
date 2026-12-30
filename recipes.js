@@ -1228,7 +1228,11 @@ function rxBuildCard(c, build, i) {
   d.notes = { th: [], en: [] };
   /* the library covers spirits and vermouth, not liqueurs and bitters: say so instead of
      pretending the row is a bottle he can pick up */
-  const missing = parts.filter((p, i) => i > 0 && !p.smoke && !p.libBottle && !/เวอร์มุต/.test(p.th)
+  /* only a liqueur or a bitters belongs in this note: a syrup, a juice or a ginger beer is
+     not a missing category, and saying so would be a false claim */
+  const notALiqueur = /ออร์เจียต|orgeat|ไซรัป|syrup|น้ำเชื่อม|grenadine|เกรนาดีน|น้ำผึ้ง|honey|มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้ม|orange|โซดา|soda|โทนิก|tonic|ขิง|ginger|น้ำเปล่า|water|เวอร์มุต|vermouth/i;
+  const missing = parts.filter((p, i) => i > 0 && !p.smoke && !p.libBottle
+    && !notALiqueur.test((p.th || '') + ' ' + (p.en || ''))
     && (p.role === 'bitter' || p.role === 'mod' || /ลิเคียว|เหล้าหวาน|บิทเทอร์|bitter|liqueur|amaro|อามาโร|คัมปารี|campari|ชาร์ทรูส|chartreuse|แอ็บซินธ์|absinthe|คูราโซ|cura/i.test((p.th || '') + ' ' + (p.en || ''))))
     .map(p => p.en || p.th);
   if (!build.bottle && parts[0].th) {
