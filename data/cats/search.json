@@ -5674,6 +5674,630 @@
 "abv": "42.8%",
 "style": "วอดก้าธัญพืช",
 "cat": "vodka"
+},
+{
+"id": "bacardi-carta-blanca",
+"name": "Bacardi Carta Blanca (Superior)",
+"name_th": "",
+"abv": "37.5% (UK/EU label)",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "havana-club-3",
+"name": "Havana Club Añejo 3 Años",
+"name_th": "",
+"abv": "37.5% (EU label)",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "captain-morgan-original-spiced",
+"name": "Captain Morgan Original Spiced Gold",
+"name_th": "",
+"abv": "35%",
+"style": "Spiced / modern",
+"cat": "rum"
+},
+{
+"id": "malibu",
+"name": "Malibu Original (coconut rum liqueur)",
+"name_th": "",
+"abv": "21%",
+"style": "Spiced / modern",
+"cat": "rum"
+},
+{
+"id": "mount-gay-eclipse",
+"name": "Mount Gay Eclipse",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "appleton-estate-signature",
+"name": "Appleton Estate Signature Blend",
+"name_th": "",
+"abv": "40%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "diplomatico-reserva-exclusiva",
+"name": "Diplomatico Reserva Exclusiva",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "ron-zacapa-23",
+"name": "Ron Zacapa Centenario 23",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "wray-and-nephew-overproof",
+"name": "Wray & Nephew White Overproof Rum",
+"name_th": "",
+"abv": "63%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "chalong-bay-pure-series",
+"name": "Chalong Bay Pure Series (Original)",
+"name_th": "",
+"abv": "40%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "sangsom",
+"name": "SangSom Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Thai",
+"cat": "rum"
+},
+{
+"id": "phraya",
+"name": "Phraya Deep Matured Gold Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Thai",
+"cat": "rum"
+},
+{
+"id": "havana-club-7",
+"name": "Havana Club Añejo 7 Años",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "bacardi-reserva-ocho",
+"name": "Bacardi Reserva Ocho",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "flor-de-cana-7",
+"name": "Flor de Caña Gran Reserva 7",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "flor-de-cana-12",
+"name": "Flor de Caña 12 Year",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "santa-teresa-1796",
+"name": "Santa Teresa 1796",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "matusalem-gran-reserva-15",
+"name": "Matusalem Gran Reserva 15",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "smith-and-cross",
+"name": "Smith & Cross Traditional Jamaica Rum",
+"name_th": "",
+"abv": "57%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "appleton-estate-12",
+"name": "Appleton Estate 12 Year Old Rare Casks",
+"name_th": "",
+"abv": "43%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "hampden-hlcf",
+"name": "Hampden Estate HLCF Classic (Overproof)",
+"name_th": "",
+"abv": "60%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "rum-bar-gold",
+"name": "Rum-Bar Gold",
+"name_th": "",
+"abv": "40%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "mount-gay-xo",
+"name": "Mount Gay XO",
+"name_th": "",
+"abv": "43%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "pussers",
+"name": "Pusser's British Navy Rum (Blue Label, 40%)",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "goslings-black-seal",
+"name": "Gosling's Black Seal",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "myerss",
+"name": "Myers's Original Dark Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "lambs-navy",
+"name": "Lamb's Navy Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "el-dorado-12",
+"name": "El Dorado 12 Year Old",
+"name_th": "",
+"abv": "40%",
+"style": "Demeraran",
+"cat": "rum"
+},
+{
+"id": "el-dorado-15",
+"name": "El Dorado 15 Year Old",
+"name_th": "",
+"abv": "40%",
+"style": "Demeraran",
+"cat": "rum"
+},
+{
+"id": "lemon-hart-151",
+"name": "Lemon Hart 151",
+"name_th": "",
+"abv": "75.5%",
+"style": "Demeraran",
+"cat": "rum"
+},
+{
+"id": "clement-vsop",
+"name": "Rhum Clément V.S.O.P.",
+"name_th": "",
+"abv": "40%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "trois-rivieres-vsop",
+"name": "Trois Rivières VSOP Réserve Spéciale",
+"name_th": "",
+"abv": "40%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "neisson-vieux",
+"name": "Le Rhum Vieux par Neisson",
+"name_th": "",
+"abv": "45%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "rhum-jm-vsop",
+"name": "Rhum J.M V.S.O.P.",
+"name_th": "",
+"abv": "43%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "kraken",
+"name": "The Kraken Black Spiced Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Spiced / modern",
+"cat": "rum"
+},
+{
+"id": "sailor-jerry",
+"name": "Sailor Jerry Spiced Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Spiced / modern",
+"cat": "rum"
+},
+{
+"id": "dead-mans-fingers",
+"name": "Dead Man's Fingers Spiced Rum",
+"name_th": "",
+"abv": "37.5%",
+"style": "Spiced / modern",
+"cat": "rum"
+},
+{
+"id": "bumbu",
+"name": "Bumbu The Original",
+"name_th": "",
+"abv": "40% outside North America",
+"style": "Spiced / modern",
+"cat": "rum"
+},
+{
+"id": "mekhong",
+"name": "Mekhong Thai Spirit (Thai Flavoured Rum)",
+"name_th": "",
+"abv": "35%",
+"style": "Thai",
+"cat": "rum"
+},
+{
+"id": "ron-abuelo-7",
+"name": "Ron Abuelo 7 Años",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "ron-abuelo-12",
+"name": "Ron Abuelo 12 Años",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "pampero-aniversario",
+"name": "Pampero Aniversario",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "brugal-1888",
+"name": "Brugal 1888",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "barcelo-imperial",
+"name": "Ron Barceló Imperial",
+"name_th": "",
+"abv": "38%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "zacapa-xo",
+"name": "Ron Zacapa XO",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "ron-del-barrilito-3-stars",
+"name": "Ron del Barrilito 3 Stars",
+"name_th": "",
+"abv": "43%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "flor-de-cana-18",
+"name": "Flor de Caña 18 Year",
+"name_th": "",
+"abv": "40%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "appleton-estate-21",
+"name": "Appleton Estate 21 Year Old",
+"name_th": "",
+"abv": "43%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "worthy-park-109",
+"name": "Worthy Park 109",
+"name_th": "",
+"abv": "54.5%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "doorlys-12",
+"name": "Doorly's 12 Year Old",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "rum-fire",
+"name": "Rum Fire White Overproof",
+"name_th": "",
+"abv": "63%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "rum-bar-white-overproof",
+"name": "Rum-Bar White Overproof",
+"name_th": "",
+"abv": "63%",
+"style": "Jamaican",
+"cat": "rum"
+},
+{
+"id": "saint-nicholas-abbey-5",
+"name": "St Nicholas Abbey 5 Year Old",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "pussers-gunpowder-proof",
+"name": "Pusser's Gunpowder Proof (54.5%)",
+"name_th": "",
+"abv": "54.5%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "hamilton-151",
+"name": "Hamilton 151 Overproof Demerara Rum",
+"name_th": "",
+"abv": "75.5%",
+"style": "Demeraran",
+"cat": "rum"
+},
+{
+"id": "woods-100",
+"name": "Wood's 100 Old Navy Rum",
+"name_th": "",
+"abv": "57%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "angostura-1919",
+"name": "Angostura 1919",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "angostura-1824",
+"name": "Angostura 1824",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "scarlet-ibis",
+"name": "Scarlet Ibis Trinidad Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "cockspur-vsor",
+"name": "Cockspur VSOR 12 Year Old",
+"name_th": "",
+"abv": "43%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "mount-gay-black-barrel",
+"name": "Mount Gay Black Barrel",
+"name_th": "",
+"abv": "43%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "barbancourt-5-star",
+"name": "Barbancourt 5 Star (8 Year Old)",
+"name_th": "",
+"abv": "43%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "rhum-jm-xo",
+"name": "Rhum J.M X.O.",
+"name_th": "",
+"abv": "45%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "neisson-blanc-55",
+"name": "Le Rhum Blanc par Neisson (55%)",
+"name_th": "",
+"abv": "55%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "damoiseau-vsop",
+"name": "Damoiseau V.S.O.P. 4 Ans",
+"name_th": "",
+"abv": "42%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "saint-james-cuvee-1765",
+"name": "Saint James Cuvée 1765",
+"name_th": "",
+"abv": "42%",
+"style": "Agricole / cane juice",
+"cat": "rum"
+},
+{
+"id": "leblon-cachaca",
+"name": "Leblon Cachaça",
+"name_th": "",
+"abv": "40%",
+"style": "Brazilian / cachaça",
+"cat": "rum"
+},
+{
+"id": "novo-fogo-silver",
+"name": "Novo Fogo Silver Cachaça",
+"name_th": "",
+"abv": "40%",
+"style": "Brazilian / cachaça",
+"cat": "rum"
+},
+{
+"id": "don-papa",
+"name": "Don Papa Rum",
+"name_th": "",
+"abv": "40%",
+"style": "Spiced / modern",
+"cat": "rum"
+},
+{
+"id": "planteray-original-dark",
+"name": "Planteray Original Dark",
+"name_th": "",
+"abv": "40%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "planteray-oftd",
+"name": "Planteray O.F.T.D.",
+"name_th": "",
+"abv": "69%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "plantation-original-dark-overproof",
+"name": "Plantation Original Dark Overproof",
+"name_th": "",
+"abv": "73%",
+"style": "Bajan / British navy",
+"cat": "rum"
+},
+{
+"id": "havana-club-seleccion-de-maestros",
+"name": "Havana Club Selección de Maestros",
+"name_th": "",
+"abv": "45%",
+"style": "Cuban / Spanish",
+"cat": "rum"
+},
+{
+"id": "el-dorado-21",
+"name": "El Dorado Special Reserve 21 Year Old",
+"name_th": "",
+"abv": "43%",
+"style": "Demeraran",
+"cat": "rum"
+},
+{
+"id": "sikaew",
+"name": "Si Kaew (สีแก้ว)",
+"name_th": "สีแก้ว",
+"abv": "40% (red label) / 35% (black label)",
+"style": "Thai community",
+"cat": "rum"
+},
+{
+"id": "rueabaingoen",
+"name": "Ruea Baingoen Thai Rice Spirit",
+"name_th": "เรือใบเงิน สุราข้าว",
+"abv": "30%",
+"style": "Thai community",
+"cat": "rum"
+},
+{
+"id": "chaiyaphum",
+"name": "The Spirit of ChaiyaPhum",
+"name_th": "เดอะ สปิริต ออฟ ชัยภูมิ",
+"abv": "40%",
+"style": "Thai community",
+"cat": "rum"
+},
+{
+"id": "erawan",
+"name": "Erawan Thai Agricole Rum",
+"name_th": "เอราวัณ รัมอ้อย",
+"abv": "40%",
+"style": "Thai community",
+"cat": "rum"
 }
 ]
 }
