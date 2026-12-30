@@ -4,7 +4,7 @@
   "category_th": "ลิเคียว",
   "language": "th",
   "version": "1.0",
-  "brand_count": 12
+  "brand_count": 13
  },
  "styles": {
   "intro_th": "ลิเคียวคือเหล้าปรุงรสที่เติมน้ำตาลและกลิ่นลงในเหล้าฐาน ใช้เป็นตัวกลางในแก้ว ไม่ใช่ตัวนำ ใส่ 5-30 มล. เพื่อให้ความขม ความหวาน หรือกลิ่นเฉพาะ",
@@ -140,10 +140,19 @@
    "style": "Anise and fennel, high strength",
    "style_key": "anise",
    "cat": "liqueur"
+  },
+  {
+   "id": "pierre-ferrand-curacao",
+   "name": "Pierre Ferrand Dry Curaçao",
+   "name_th": "ปิแอร์ แฟร์รองด์ ดราย คูราโซ",
+   "abv": "40%",
+   "style": "Dry orange curaçao, brandy base",
+   "style_key": "fruit",
+   "cat": "liqueur"
   }
  ],
  "stats": {
-  "brands": 12,
+  "brands": 13,
   "groups": 4
  }
 }
