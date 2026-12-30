@@ -490,6 +490,9 @@ const RX_SPIRIT_LABEL = {
 /* how a smoky build is made without dragging agave into a whisky drink */
 /* set while a probe build runs: it must not offer a suggestion of its own */
 let RX_PROBE = false;
+/* true while a suggestion chip is being worked out: the probe may use nearest cards but
+   must not look for a chip of its own */
+let RX_IN_CHIP = false;
 const RX_SMOKE = {
   whisky: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 10, abv: 43 },
   rum: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 },
@@ -534,10 +537,17 @@ const RX_CAT_WORDS = [
   [/บิทเทอร์|bitters|แองกอสตูรา|angostura|เปย์โชด์|peychaud|ออเรนจ์บิทเทอร์ส|orange bitters/i, 'bitters']
 ];
 function rxBottleForCategoryWord(name) {
+  /* a word that names a mixer, a fruit or a beer is not a spirit category: "ginger beer"
+     used to match the gin pattern inside "ginger" and pour a bottle of gin */
+  if (/ขิง|ginger|เบียร์|beer|โซดา|soda|โทนิก|tonic|โคล่า|cola|น้ำ(?!แข็ง)|juice|เลมอนเนด|lemonade|แชมเปญ|champagne|prosecco|โปรเซกโก|ไวน์|wine|เชอร์รี|sherry|ไซรัป|syrup|น้ำเชื่อม|น้ำผึ้ง|honey|egg|ไข่|พริก|chilli|chili|เปเปอร์|pepper|สับปะรด|pineapple|มะนาว|lime|lemon|เลมอน|ส้ม|orange|เกรปฟรุต|grapefruit/i.test(String(name || ''))) return null;
   const aged = /บ่ม|aged|anejo|añejo|reserva|vintage|extra old|xo/i.test(name || '');
   const white = /ขาว|white|silver|blanco|light/i.test(name || '');
+  /* only a kind of spirit is a shelf you can point at: a liqueur or a bitter is one bottle,
+     and "cassis" must never come back as Campari */
+  const SPIRIT_CATS = { rum: 1, gin: 1, whisky: 1, tequila: 1, mezcal: 1, cognac: 1, brandy: 1, vodka: 1, grappa: 1, sake: 1, soju: 1, shochu: 1, vermouth: 1 };
   for (const [re, cat] of RX_CAT_WORDS) {
     if (!re.test(name || '')) continue;
+    if (!SPIRIT_CATS[cat]) return null;
     let hit = null;
     if (aged) hit = rxPickBottle(cat, /aged|anejo|añejo|reserva|vintage|extra old|xo|\d+\s*(yo|year)/i, false);
     else if (white) hit = rxPickBottle(cat, /white|silver|blanco|light/i, false);
@@ -1587,35 +1597,103 @@ function invFromLibrary() {
     const dirTh2 = { sweet: 'หวาน', sour: 'เปรี้ยว', bitter: 'ขม', smoky: 'รมควัน', spicy: 'เผ็ด', fruity: 'ผลไม้', spirit: 'สปิริตฟอร์เวิร์ด' };
     const dirEn2 = { sweet: 'sweet', sour: 'sour', bitter: 'bitter', smoky: 'smoky', spicy: 'spicy', fruity: 'fruity', spirit: 'spirit-forward' };
     let near = tryBuild(dirs, anyBand);
-    let note = null;
-    if (near.length && !band.any) {
-      const abv = (near[0].bal && near[0].bal.abv) || 0;
-      note = {
-        th: `ใกล้ที่สุด: ${near[0].name} ${abv.toFixed(1)}% ไม่ตรงแค่ความแรงที่เลือก`,
-        en: `nearest: ${near[0].name} at ${abv.toFixed(1)}%, it only misses the strength you picked`
-      };
-    }
     if (!near.length && dirs.length) {
-      for (const drop of ['fruity', 'sweet', 'spirit', 'bitter', 'sour', 'spicy', 'smoky']) {
-        if (dirs.indexOf(drop) < 0) continue;
+      const order = ['fruity', 'sweet', 'spirit', 'bitter', 'sour', 'spicy', 'smoky'].filter(d => dirs.indexOf(d) >= 0);
+      for (const drop of order) {
         near = tryBuild(dirs.filter(x => x !== drop), anyBand);
-        if (near.length) {
-          note = {
-            th: `ใกล้ที่สุด: ไม่มีสูตรที่ตรงทุกข้อ — ${near[0].name} ไม่มีรส${dirTh2[drop] || drop}`,
-            en: `nearest: nothing matches every box — ${near[0].name} carries no ${dirEn2[drop] || drop}`
-          };
-          break;
+        if (near.length) break;
+      }
+      /* three boxes at once can out-run a library this size: try taking two out, the least
+         specific first, before telling him nothing exists */
+      if (!near.length && order.length > 1) {
+        for (let i = 0; i < order.length && !near.length; i++) {
+          for (let j = i + 1; j < order.length && !near.length; j++) {
+            near = tryBuild(dirs.filter(x => x !== order[i] && x !== order[j]), anyBand);
+          }
         }
       }
     }
+    /* the line on a nearest card is about that card: every criterion it misses, computed
+       from its own glass, not from the first card of the set */
+    const missLines = card => {
+      const rec = RX_LIB.filter(x => x.id === card.rxId)[0] || {};
+      const abv = (card.bal && card.bal.abv) || 0;
+      const outTh = [], outEn = [];
+      if (!band.any && (abv < band.lo - 0.3 || abv > band.hi + 0.3)) {
+        outTh.push(`ความแรง ${abv.toFixed(1)}% อยู่นอกช่วง ${band.lo}-${band.hi}%`);
+        outEn.push(`strength ${abv.toFixed(1)}% sits outside ${band.lo}-${band.hi}%`);
+      }
+      dirs.forEach(d => {
+        if (!rxHasDirection({ fam: rec.fam, sf: rec.sf, dil: rec.dil }, card.parts, d, [])) {
+          outTh.push(`ไม่มีรส${dirTh2[d] || d}`);
+          outEn.push(`no ${dirEn2[d] || d}`);
+        }
+      });
+      return {
+        th: `ใกล้ที่สุด: ${card.name}${outTh.length ? ' — ไม่ตรง: ' + outTh.join(', ') : ''}`,
+        en: `nearest: ${card.name}${outEn.length ? ' — misses: ' + outEn.join(', ') : ''}`
+      };
+    };
     if (near.length) {
       near.forEach(card => {
+        const line = missLines(card);
         card.notes = card.notes || { th: [], en: [] };
-        card.notes.th.unshift(note.th);
-        card.notes.en.unshift(note.en);
+        card.notes.th.unshift(line.th);
+        card.notes.en.unshift(line.en);
         card.near = true;               /* it does not meet the build: the note says what it misses */
+        out.push(card);
       });
-      near.forEach(card => out.push(card));
+    }
+    /* nothing at all came back, not even a nearest glass: offer to take one taste out, and
+       only when that really returns a card */
+    S.invDirOffer = null;
+    if (!near.length && !RX_IN_CHIP && dirs.length) {
+      const order2 = ['fruity', 'sweet', 'spirit', 'bitter', 'sour', 'spicy', 'smoky'].filter(d => dirs.indexOf(d) >= 0);
+      const bandNow = band.any ? anyBand : band;
+      for (const drop of order2) {
+        const got = tryBuild(dirs.filter(x => x !== drop), bandNow);
+        if (got.length) {
+          S.invDirOffer = { dir: drop, labelTh: dirTh2[drop] || drop, labelEn: dirEn2[drop] || drop, name: got[0].name };
+          break;
+        }
+      }
+      if (!S.invDirOffer) {
+        /* five boxes at once can out-run the library: offer the single taste that does
+           return a glass, and say which one it is */
+        for (const one of order2) {
+          const got = tryBuild([one], anyBand);
+          if (got.length) { S.invDirOffer = { setDirs: one, labelTh: dirTh2[one] || one, labelEn: dirEn2[one] || one, name: got[0].name }; break; }
+        }
+      }
+      if (!S.invDirOffer) {
+        for (let i = 0; i < order2.length && !S.invDirOffer; i++) {
+          for (let j = i + 1; j < order2.length && !S.invDirOffer; j++) {
+            const got = tryBuild(dirs.filter(x => x !== order2[i] && x !== order2[j]), bandNow);
+            if (got.length) S.invDirOffer = { dir: order2[i], dir2: order2[j], labelTh: (dirTh2[order2[i]] || order2[i]) + ' กับ ' + (dirTh2[order2[j]] || order2[j]), labelEn: (dirEn2[order2[i]] || order2[i]) + ' and ' + (dirEn2[order2[j]] || order2[j]), name: got[0].name };
+          }
+        }
+      }
+    }
+    /* the suggestion chip belongs to any build that could not be answered exactly */
+    if (near.length && !S.invBandOffer && !RX_IN_CHIP) {
+      const pickedKey2 = ['light', 'medium', 'strong'].find(k => { const b = strBand([k]); return !b.any && b.lo === band.lo && b.hi === band.hi; }) || '';
+      for (const k of ['light', 'medium', 'strong']) {
+        if (k === pickedKey2) continue;
+        const saveStrs = S.mixer.strs, saveShort = S.invShort, saveGap = S.invGap, saveRes = S.invResults;
+        let alt = [];
+        RX_IN_CHIP = true;
+        try { S.mixer.strs = [k]; alt = invFromLibrary() || []; } catch (e) { alt = []; }
+        RX_IN_CHIP = false; S.mixer.strs = saveStrs;
+        S.invShort = saveShort; S.invGap = saveGap; S.invResults = saveRes; S.invBandOffer = null;
+        /* the chip has to lead somewhere: prefer a band that answers exactly, and fall
+           back to one that at least puts a glass on the table */
+        const exact = alt.filter(c => !c.near);
+        const pick = exact[0] || alt[0];
+        if (pick) {
+          S.invBandOffer = { band: k, label: (k === 'light' ? 'Light' : k === 'medium' ? 'Medium' : 'Strong'), name: pick.name };
+          break;
+        }
+      }
     }
   }
   S.invResults = out;
@@ -1666,7 +1744,6 @@ function invFromLibrary() {
     });
     const bandFits = passAll.map(r => ({ r, abv: rxTotals(partsOf(r), rxDilOf(r)).abv }));
     const bandName = { light: 'Light', medium: 'Medium', strong: 'Strong' };
-    S.invBandOffer = null;
     const linesTh = [], linesEn = [];
     /* what actually stopped it: build the recipes that carry the tastes and read the reason
        the card builder gave, instead of guessing a cause */
@@ -1684,7 +1761,6 @@ function invFromLibrary() {
     const dirFail = fails.filter(w => w.reason === 'dirs').length;
     const spiritFail = fails.filter(w => w.reason === 'spirits').length;
     const outside = bandFail.filter(w => w.abv < band.lo - 0.3 || w.abv > band.hi + 0.3);
-    S.invBandOffer = null;
     if (missingDirs.length) {
       linesTh.push(`คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')}`);
       linesEn.push(`the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)}`);

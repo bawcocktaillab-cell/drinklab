@@ -1438,6 +1438,11 @@ function invResultsHTML() {
     try { const r = invAll(); if (r && r.length) { list = r; S.invResults = r; } } catch (e) { }
   }
   const short = (S.invShort && list.length) ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invShort.th : S.invShort.en)}</div>` : '';
+  /* the strength suggestion belongs to the result set, not to the empty page: it shows
+     whenever the build could not be answered exactly, nearest cards included */
+  const offerChip = S.invBandOffer
+    ? `<div style="margin:0 0 12px"><button type="button" class="chip gold" data-setband="${esc(S.invBandOffer.band)}">${esc(g2('ลอง ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name, 'Try ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name))}</button></div>`
+    : '';
   if (!list.length) {
     const gap = S.invGap ? invPick(S.invGap) : (invHasInput() ? g2(
       'ไม่มีสูตรในคลังที่ผ่านทุกเงื่อนไขที่เลือกพร้อมกัน ลองเอาสักข้อออก หรือเปลี่ยนเหล้าฐาน',
@@ -1449,9 +1454,12 @@ function invResultsHTML() {
       ? `<div style="margin-top:12px"><button type="button" class="chip gold" data-setband="${esc(S.invBandOffer.band)}">${esc(g2('ลอง ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name, 'Try ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name))}</button></div>`
       : '';
     const box = picks ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">${picks}</div>` : '';
-    return `<div class="empty">${esc(gap || u('inv.empty'))}${box}${offer}</div>`;
+    const dirOffer = S.invDirOffer
+      ? `<div style="margin-top:12px"><button type="button" class="chip gold"${S.invDirOffer.setDirs ? ` data-setdirs="${esc(S.invDirOffer.setDirs)}"` : ` data-cleardir="${esc(S.invDirOffer.dir)}"${S.invDirOffer.dir2 ? ` data-cleardir2="${esc(S.invDirOffer.dir2)}"` : ''}`}>${esc(S.invDirOffer.setDirs ? g2('ลองเลือกแค่รส' + S.invDirOffer.labelTh + ' → ' + S.invDirOffer.name, 'Try just ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name) : g2('ลองเอารส' + S.invDirOffer.labelTh + 'ออก → ' + S.invDirOffer.name, 'Try it without ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name))}</button></div>`
+      : '';
+    return `<div class="empty">${esc(gap || u('inv.empty'))}${box}${offer}${dirOffer}</div>`;
   }
-  return short + list.map(invCard).join('');
+  return short + offerChip + list.map(invCard).join('');
 }
 
 /* ---------------- suggestions drawn from the bottle's own pairings ---------------- */

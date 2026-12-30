@@ -722,6 +722,23 @@ function onClick(e) {
     render();
     return;
   }
+  const setDirs = t.closest('[data-setdirs]');
+  if (setDirs) {
+    S.mixer.dirs = String(setDirs.dataset.setdirs || '').split(',').filter(Boolean);
+    S.invDirOffer = null;
+    S.invResults = invAll();
+    render();
+    return;
+  }
+  const clearDir = t.closest('[data-cleardir]');
+  if (clearDir) {
+    const d0 = clearDir.dataset.cleardir, d1 = clearDir.dataset.cleardir2 || '';
+    S.mixer.dirs = (S.mixer.dirs || []).filter(x => x !== d0 && x !== d1);
+    S.invDirOffer = null;
+    S.invResults = invAll();
+    render();
+    return;
+  }
   const setBand = t.closest('[data-setband]');
   if (setBand) {
     S.mixer.strs = [setBand.dataset.setband];
