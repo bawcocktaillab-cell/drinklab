@@ -618,7 +618,8 @@ const RX_BOTTLE_MAP = [
   [/เพย์โชด์|เปย์โชด์|peychaud/i, 'bitters', /peychaud/i],
   [/ทริปเปิลเซก|triple sec|กงโตว์|cointreau/i, 'liqueur', /cointreau|triple sec/i],
   [/พุนเตเมส|punt e mes/i, 'vermouth', /punt/i],
-  [/ลิลเลต์|lillet/i, 'liqueur', /lillet/i]
+  [/ลิลเลต์|lillet/i, 'liqueur', /lillet/i],
+  [/วิสกี้พีต|peated islay malt|peated/i, 'whisky', /peat|islay|ardbeg|laphroaig|lagavulin|caol ila|port charlotte|talisker|longrow/i]
 ];
 function rxBottleFor(nameTh) {
   for (const [re, cat, bottleRe] of RX_BOTTLE_MAP) {
@@ -999,7 +1000,6 @@ function rxBuildCard(c, build, i) {
     if (p.role === 'sweet' || p.role === 'acid' || p.role === 'egg' || !(p.abv > 0)) continue;
     p.unresolved = true;                 /* an alcohol row the index cannot name */
   }
-  if (parts.some(p => p.unresolved)) return null;
 
   /* everything he typed has to be in the glass: it replaces the recipe's own part of the
      same kind, or it is added at a measured amount, and the card says which */
@@ -1046,7 +1046,8 @@ function rxBuildCard(c, build, i) {
     const baseName0 = (build.bottle && build.bottle.name) || parts[0].th;
     const baseCat0 = (build.bottle && build.bottle.cat) || rxCatOfBottle(baseName0);
     const baseAlreadySmoky = (baseCat0 === 'mezcal') || (RX_PEAT_RE.test(baseName0) && /peat|islay/i.test(r.fam === 'whisky' ? 'peat' : 'peat'));
-    const baseExcl = new RegExp(String(baseName0).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+    const already = parts.map(p => String(p.th || '')).filter(Boolean);
+    const baseExcl = new RegExp(already.map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') || '\u0000', 'i');
     if (baseAlreadySmoky && !wantPeat) {
       sm.th = '';                       /* the glass is already smoky: no second row */
     } else if (wantPeat && RX_PEAT_RE.test(baseName0)) {
@@ -1164,6 +1165,10 @@ function rxBuildCard(c, build, i) {
     parts[j].ml = Math.round(((parts[j].ml || 0) + (a.ml || 0)) * 10) / 10;
     parts.splice(i, 1);
   }
+
+  /* a row the index still cannot name kills the card, checked after every pass that can
+     resolve a bottle */
+  if (parts.some(p => p.unresolved && !p.libBottle)) return null;
 
   const t = rxTotals(parts, r.dil);
   /* the band the bartender picked is a filter, not a suggestion: a card that lands outside
