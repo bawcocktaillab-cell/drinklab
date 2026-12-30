@@ -1,0 +1,580 @@
+/* ============================================================
+   DRINKLAB — RECIPES: a library of published drinks + the
+   Mixer's library-first builder.
+
+   The Mixer no longer assembles a spec from empty slots. It
+   searches this library for drinks that fit the build (spirit,
+   taste direction, strength, glass), states which published
+   recipe each card came from and what was changed, and says so
+   when the library has nothing that fits instead of forcing one.
+
+   Every ingredient carries a job, and every amount is written
+   down: a 5 ml pour that cannot be tasted is not in the library.
+   ============================================================ */
+
+/* what each ingredient is doing in the glass — one line, both languages */
+const RX_JOB = {
+  'ไรย์': ['ธัญพืชอบแห้งและความเผ็ดอ่อน ๆ เป็นแกนของแก้ว', 'baked grain and a light pepper: the spine of the glass'],
+  'เบอร์เบิน': ['ข้าวโพดให้ความหวานและวานิลลาจากถังไม้', 'corn gives sweetness and barrel vanilla'],
+  'วิสกี้': ['ธัญพืชและควันอ่อน ๆ ตามแหล่งผลิต', 'grain with a soft smoke from where it was made'],
+  'วิสกี้พีต': ['ควันพีตจากถ่านและไอทะเล แทนเหล้าฐานบางส่วน', 'peat smoke and sea air, standing in for part of the base'],
+  'จิน': ['จูนิเปอร์และเครื่องเทศเป็นแกนของแก้ว', 'juniper and botanicals carry the glass'],
+  'รัม': ['น้ำตาลอ้อยและกลิ่นผลไม้สุกเป็นแกน', 'cane sugar and ripe fruit carry it'],
+  'รัมบ่ม': ['น้ำตาลไหม้และวานิลลาจากถังไม้', 'burnt sugar and barrel vanilla'],
+  'เตกีลา': ['อากาเวอบให้กลิ่นหญ้าหวานและพริกไทย', 'baked agave: sweet grass and pepper'],
+  'เมซกัล': ['ควันจากหลุมเผามาพร้อมเนื้ออากาเว ไม่ใช่ควันเปล่า ๆ', 'pit smoke that arrives with agave body, not smoke alone'],
+  'คอนยัค': ['องุ่นและไม้โอ๊ก ให้เนื้อกลม', 'grape and oak give the body'],
+  'วอดก้า': ['สะอาด ไม่มีกลิ่นของตัวเอง เปิดทางให้ตัวอื่น', 'clean and neutral, so the rest can speak'],
+  'เวอร์มุตหวาน': ['ไวน์ปรุงให้ความหวานสมุนไพรและเนื้อ เชื่อมเหล้ากับของขม', 'fortified wine: herbal sweetness and body that joins spirit to bitter'],
+  'เวอร์มุตแห้ง': ['ไวน์แห้งให้ความเค็มอ่อนและทำให้แก้วบางลง', 'dry wine: a saline edge that thins the glass'],
+  'พุนเตเมส': ['เวอร์มุตหวานที่ขมกว่า ให้ทั้งความหวานและความขมสมุนไพร', 'a bitter sweet vermouth: sweetness and herbal bitterness at once'],
+  'คัมปารี': ['ความขมส้มและสีแดง ให้ปลายขมชัด', 'orange bitterness and colour: a clear bitter finish'],
+  'ชีนาร์': ['อาร์ติโชกให้ความขม earthy กลางแก้ว', 'artichoke: an earthy bitterness through the middle'],
+  'อามาโร': ['สมุนไพรขม ใช้ปิดปลายแก้ว', 'herbal bitterness that closes the finish'],
+  'มาราสคีโน': ['เชอร์รีสดและอัลมอนด์ ดึงผลไม้ขึ้นมา', 'fresh cherry and almond: it lifts the fruit'],
+  'ชาร์ทรูสเหลือง': ['สมุนไพรและน้ำผึ้ง เข้มข้น ใส่น้อยแต่ดัง', 'herbs and honey: concentrated, loud in small measure'],
+  'ชาร์ทรูสเขียว': ['สมุนไพรเข้มและความเผ็ดจากแอลกอฮอล์สูง', 'deep herbs and heat from its strength'],
+  'เบเนดิกทีน': ['น้ำผึ้งสมุนไพรและวานิลลา ให้ความกลม', 'herbal honey and vanilla round the middle'],
+  'เฟอร์เนต': ['ขมจัด เมนทอลและเครื่องเทศ ใส่ทีละน้อยแต่ถึง', 'fiercely bitter: menthol and spice, small but loud'],
+  'แอ็บซินธ์': ['โป๊ยกั้กและอนิศ ให้กลิ่นชั้นบนสุด', 'anise and fennel: the top note over everything'],
+  'เชอร์รีเฮอริ่ง': ['เชอร์รีดำและอัลมอนด์ ให้ผลไม้แดงเข้ม', 'dark cherry and almond: deep red fruit'],
+  'กงโตว์': ['เปลือกส้มสด ให้กลิ่นส้มที่ชัด', 'bright orange peel'],
+  'คูราโซ': ['ส้มและความหวาน ให้สีและกลิ่นส้ม', 'orange sweetness, colour and aroma'],
+  'เกรนาดีน': ['ทับทิมเปรี้ยวหวาน ให้สีแดงและความสด', 'pomegranate: red colour and a tart lift'],
+  'น้ำเชื่อม': ['ความหวานล้วน ไม่มีกลิ่นอื่น', 'pure sweetness, no other flavour'],
+  'เดเมอรารา': ['น้ำตาลอ้อยรสเข้ม ให้ความหวานที่มีรส', 'deep cane sugar: sweetness with a flavour of its own'],
+  'อากาเว': ['น้ำตาลอากาเว เข้ากับเหล้าฐานโดยตรง', 'agave syrup: sweetness that belongs to the spirit'],
+  'แองกอสตูรา': ['เครื่องเทศและความฝาด ปิดปลายให้แห้ง', 'spice and grip: dries the finish'],
+  'ออเรนจ์บิทเทอร์ส': ['ผิวส้มสด ๆ ลอยขึ้นมาจมูกตอนยกแก้ว', 'fresh citrus peel on the nose as you lift the glass'],
+  'เปย์โชด์': ['โป๊ยกั้กและเชอร์รี ให้กลิ่นหอมเฉพาะตัว', 'anise and cherry: a perfume of its own'],
+  'มะนาว': ['กรดสด ตัดความหวานให้สมดุล', 'fresh acid that cuts the sugar'],
+  'ฟาเลอร์นัม': ['กานพลูและขิง ให้ความหวานแบบเผ็ด', 'clove and ginger: spiced sweetness'],
+  'ออร์เจียต': ['อัลมอนด์ ให้ความหวานมัน', 'almond: nutty sweetness'],
+  'รัมขาว': ['น้ำตาลอ้อยและกลิ่นสะอาด เป็นแกนที่เปิดทางให้มะนาว', 'clean cane spirit: a neutral spine that lets the lime speak'],
+  'ทริปเปิลเซก': ['ส้มหวานและเปลือกส้ม เชื่อมเหล้ากับมะนาว', 'sweet orange that joins the spirit to the lime']
+};
+
+/* the English name of every ingredient the library uses, so an English card never
+   falls back to a Thai word or to an empty string */
+const RX_EN = {
+  'ไรย์': 'rye', 'เบอร์เบิน': 'bourbon', 'วิสกี้': 'scotch', 'วิสกี้พีต': 'peated Islay malt',
+  'จิน': 'gin', 'รัมบ่ม': 'aged rum', 'รัมขาว': 'white rum', 'เตกีลา': 'tequila', 'เมซกัล': 'mezcal',
+  'คอนยัค': 'cognac', 'วอดก้า': 'vodka',
+  'เวอร์มุตหวาน': 'sweet vermouth', 'เวอร์มุตแห้ง': 'dry vermouth', 'พุนเตเมส': 'Punt e Mes',
+  'คัมปารี': 'Campari', 'ชีนาร์': 'Cynar', 'อามาโร': 'amaro', 'มาราสคีโน': 'maraschino',
+  'ชาร์ทรูสเหลือง': 'yellow Chartreuse', 'ชาร์ทรูสเขียว': 'green Chartreuse',
+  'เบเนดิกทีน': 'B\u00e9n\u00e9dictine', 'เฟอร์เนต': 'Fernet', 'แอ็บซินธ์': 'absinthe',
+  'เชอร์รีเฮอริ่ง': 'Cherry Heering', 'คูราโซ': 'orange cura\u00e7ao', 'กงโตว์': 'Cointreau',
+  'เกรนาดีน': 'grenadine', 'น้ำเชื่อม': 'simple syrup', 'เดเมอรารา': 'demerara syrup',
+  'อากาเว': 'agave syrup', 'แองกอสตูรา': 'Angostura bitters', 'ออเรนจ์บิทเทอร์ส': 'orange bitters',
+  'เปย์โชด์': 'Peychaud\u2019s bitters', 'มะนาว': 'lime juice', 'ฟาเลอร์นัม': 'falernum',
+  'ออร์เจียต': 'orgeat', 'ทริปเปิลเซก': 'triple sec'
+};
+
+/* spec item: [name, ml, abv, sugar g/100ml, flags]
+   'd' = a dash, not a measured pour. The first item is the base spirit. */
+const RX_LIB = [
+  /* ---------------- whisky ---------------- */
+  { id: 'manhattan', th: 'แมนฮัตตัน', en: 'Manhattan', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['sweet', 'boozy'], src: ['แมนฮัตตันคลับ นิวยอร์ก ราวปี 1880', 'Manhattan Club, New York, c. 1880'],
+    gar: ['เชอร์รีเชื่อมหนึ่งลูกหย่อนลงก้นแก้ว', 'one brandied cherry dropped to the bottom'],
+    sp: [['ไรย์', 50, 45], ['เวอร์มุตหวาน', 20, 16, 12], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'greenpoint', th: 'กรีนพอยต์', en: 'Greenpoint', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['herbal', 'sweet', 'boozy'], src: ['ไมเคิล แมคอิลรอย บาร์มิลก์แอนด์ฮันนี่ นิวยอร์ก 2006', 'Michael McIlroy, Milk & Honey, New York, 2006'],
+    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
+    sp: [['ไรย์', 60, 45], ['ชาร์ทรูสเหลือง', 15, 40, 25], ['เวอร์มุตหวาน', 15, 16, 12], ['แองกอสตูรา', 1, 45, 0, 'd'], ['ออเรนจ์บิทเทอร์ส', 1, 40, 0, 'd']] },
+  { id: 'redhook', th: 'เรดฮุก', en: 'Red Hook', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['sweet', 'fruity', 'boozy'], src: ['วินเชนโซ เออร์ริโก บาร์มิลก์แอนด์ฮันนี่ 2005', 'Vincenzo Errico, Milk & Honey, 2005'],
+    gar: ['เชอร์รีเชื่อมหนึ่งลูก', 'one brandied cherry'],
+    sp: [['ไรย์', 60, 45], ['พุนเตเมส', 20, 16, 15], ['มาราสคีโน', 10, 32, 30]] },
+  { id: 'boulevardier', th: 'บูลวาร์ดิเยร์', en: 'Boulevardier', fam: 'whisky', spirit: 'bourbon', method: 'stir', glass: 'Rocks', dil: 1.16, sf: 1,
+    tags: ['bitter', 'sweet', 'boozy'], src: ['แฮร์รี แมคเอลโฮน บาร์แฮร์รีส์ ปารีส 1927', 'Harry MacElhone, Harry\u2019s New York Bar, Paris, 1927'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้ววางพาดปากแก้ว', 'an orange peel expressed and laid across the rim'],
+    sp: [['เบอร์เบิน', 45, 45], ['คัมปารี', 30, 25, 20], ['เวอร์มุตหวาน', 30, 16, 12]] },
+  { id: 'littleitaly', th: 'ลิตเติลอิตาลี', en: 'Little Italy', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['bitter', 'sweet', 'boozy'], src: ['ออเดรย์ ซอนเดอร์ส เปกูคลับ นิวยอร์ก 2005', 'Audrey Saunders, Pegu Club, New York, 2005'],
+    gar: ['เชอร์รีเชื่อมหนึ่งลูก หรือผิวมะนาว', 'a brandied cherry, or a lemon peel'],
+    sp: [['ไรย์', 45, 45], ['ชีนาร์', 15, 17, 10], ['เวอร์มุตหวาน', 30, 16, 12]] },
+  { id: 'delalouisiane', th: 'เดอลาลุยเซียน', en: 'De La Louisiane', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Copita', dil: 1.16, sf: 1, smokeOk: 0,
+    tags: ['herbal', 'sweet', 'boozy'], src: ['นิวออร์ลีนส์ ทศวรรษ 1930', 'New Orleans, 1930s'],
+    gar: ['เชอร์รีเชื่อมหนึ่งลูก', 'one brandied cherry'],
+    sp: [['ไรย์', 60, 45], ['เวอร์มุตหวาน', 20, 16, 12], ['เบเนดิกทีน', 5, 40, 30], ['แอ็บซินธ์', 5, 68, 3], ['เปย์โชด์', 3, 35, 0, 'd']] },
+  { id: 'vieuxcarre', th: 'วีเยอ กาเร', en: 'Vieux Carré', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Rocks', dil: 1.16, sf: 1, twoSpirit: 1,
+    tags: ['herbal', 'sweet', 'boozy'], src: ['วอลเตอร์ เบอร์เจอรอน โรงแรมมอนติลีโอน นิวออร์ลีนส์ 1938', 'Walter Bergeron, Hotel Monteleone, New Orleans, 1938'],
+    gar: ['ผิวมะนาวหรือเชอร์รี', 'a lemon peel or a cherry'],
+    sp: [['ไรย์', 30, 45], ['คอนยัค', 30, 40], ['เวอร์มุตหวาน', 30, 16, 12], ['เบเนดิกทีน', 5, 40, 30], ['เปย์โชด์', 2, 35, 0, 'd'], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'remembermaine', th: 'รีเมมเบอร์ เดอะ เมน', en: 'Remember the Maine', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1, smokeOk: 0,
+    tags: ['sweet', 'herbal', 'boozy'], src: ['ชาร์ลส เอช เบเกอร์ 1939', 'Charles H. Baker, 1939'],
+    gar: ['เชอร์รีเชื่อมหนึ่งลูก', 'one brandied cherry'],
+    sp: [['ไรย์', 60, 45], ['เวอร์มุตหวาน', 20, 16, 12], ['เชอร์รีเฮอริ่ง', 15, 24, 30], ['แอ็บซินธ์', 5, 68, 3], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'improved', th: 'อิมพรูฟว์ด วิสกี้ค็อกเทล', en: 'Improved Whiskey Cocktail', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Copita', dil: 1.18, sf: 1,
+    tags: ['boozy', 'herbal'], src: ['เจอร์รี โทมัส เดอะบาร์เทนเดอร์สไกด์ 1876', 'Jerry Thomas, The Bar-Tender\u2019s Guide, 1876'],
+    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
+    sp: [['ไรย์', 60, 45], ['มาราสคีโน', 5, 32, 30], ['แอ็บซินธ์', 1, 68, 3, 'd'], ['เปย์โชด์', 2, 35, 0, 'd'], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'robroy', th: 'ร็อบรอย', en: 'Rob Roy', fam: 'whisky', spirit: 'scotch', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['sweet', 'boozy'], src: ['ร็อบรอย นิวยอร์ก 1894', 'Rob Roy, New York, 1894'],
+    gar: ['เชอร์รีเชื่อมหนึ่งลูก', 'one brandied cherry'],
+    sp: [['วิสกี้', 50, 40], ['เวอร์มุตหวาน', 20, 16, 12], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'oldfashioned', th: 'โอลด์แฟชันด์', en: 'Old Fashioned', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Rocks', dil: 1.18, sf: 1, syrup: 1,
+    tags: ['sweet', 'boozy'], src: ['วิสกี้ค็อกเทล เพอร์รี 1862', 'Whiskey Cocktail, Jerry Thomas / Perry, 1862'],
+    gar: ['ผิวมะนาวหรือส้มบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a citrus peel expressed over the top and discarded'],
+    sp: [['ไรย์', 60, 45], ['เดเมอรารา', 5, 0, 67], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+
+  /* ---------------- gin ---------------- */
+  { id: 'martini', th: 'มาร์ตินี', en: 'Martini', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['boozy', 'herbal'], src: ['มาร์ตินี ราวปี 1900', 'Martini, c. 1900'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือมะกอกหนึ่งลูก', 'a lemon peel expressed and discarded, or one olive'],
+    sp: [['จิน', 60, 42], ['เวอร์มุตแห้ง', 10, 15, 3], ['ออเรนจ์บิทเทอร์ส', 1, 40, 0, 'd']] },
+  { id: 'smokymartini', th: 'สโมกี มาร์ตินี', en: 'Smoky Martini', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1, smoke: 1,
+    tags: ['smoky', 'boozy', 'herbal'], src: ['สโมกี มาร์ตินี สูตรที่ใช้วิสกี้พีตแทนเวอร์มุตบางส่วน', 'the Smoky Martini, where peated whisky replaces part of the vermouth'],
+    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
+    sp: [['จิน', 60, 42], ['เวอร์มุตแห้ง', 10, 15, 3], ['วิสกี้พีต', 5, 43]] },
+  { id: 'negroni', th: 'เนโกรนี', en: 'Negroni', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
+    tags: ['bitter', 'sweet'], src: ['กามิลโล เนโกรนี ฟลอเรนซ์ 1919', 'Camillo Negroni, Florence, 1919'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้ววางพาดปากแก้ว', 'an orange peel expressed and laid across the rim'],
+    sp: [['จิน', 30, 42], ['คัมปารี', 30, 25, 20], ['เวอร์มุตหวาน', 30, 16, 12]] },
+  { id: 'hankypanky', th: 'แฮงกีแพงกี', en: 'Hanky Panky', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['bitter', 'herbal', 'boozy'], src: ['เอดา โคลแมน เดอะซาวอย ลอนดอน 1903', 'Ada Coleman, The Savoy, London, 1903'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'an orange peel expressed and discarded'],
+    sp: [['จิน', 45, 42], ['เวอร์มุตหวาน', 45, 16, 12], ['เฟอร์เนต', 7.5, 40, 5]] },
+  { id: 'bijou', th: 'บีฌู', en: 'Bijou', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['herbal', 'sweet', 'boozy'], src: ['แฮร์รี จอห์นสัน 1900', 'Harry Johnson, 1900'],
+    gar: ['เชอร์รีเชื่อมหนึ่งลูกกับผิวมะนาว', 'a brandied cherry and a lemon peel'],
+    sp: [['จิน', 45, 42], ['เวอร์มุตหวาน', 30, 16, 12], ['ชาร์ทรูสเขียว', 15, 55, 25], ['ออเรนจ์บิทเทอร์ส', 1, 40, 0, 'd']] },
+  { id: 'martinez', th: 'มาร์ติเนซ', en: 'Martinez', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['sweet', 'herbal'], src: ['มาร์ติเนซ ซานฟรานซิสโก ทศวรรษ 1880', 'Martinez, San Francisco, 1880s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือเชอร์รีหนึ่งลูก', 'a lemon peel expressed and discarded, or a cherry'],
+    sp: [['จิน', 45, 42], ['เวอร์มุตหวาน', 30, 16, 12], ['มาราสคีโน', 7.5, 32, 30], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'alaska', th: 'อะแลสกา', en: 'Alaska', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Copita', dil: 1.18, sf: 1,
+    tags: ['herbal', 'boozy'], src: ['เจอร์รี โทมัส 1887', 'Jerry Thomas, 1887'],
+    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
+    sp: [['จิน', 45, 42], ['ชาร์ทรูสเหลือง', 15, 40, 25], ['ออเรนจ์บิทเทอร์ส', 2, 40, 0, 'd']] },
+
+  /* ---------------- rum ---------------- */
+  { id: 'elpresidente', th: 'เอลเปรซิเดนเต', en: 'El Presidente', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['sweet', 'fruity'], src: ['เอ็ดดี วูลแมน บาร์ฮาวานา คิวบา ทศวรรษ 1920', 'Eddie Woelmann, El Floridita, Havana, 1920s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือเชอร์รีหนึ่งลูก', 'a lemon peel expressed and discarded, or a cherry'],
+    sp: [['รัมบ่ม', 50, 40], ['เวอร์มุตแห้ง', 20, 15, 3], ['คูราโซ', 10, 20, 30], ['เกรนาดีน', 2.5, 0, 55]] },
+  { id: 'palmetto', th: 'พาลเมตโต', en: 'Palmetto', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['sweet', 'boozy'], src: ['พาลเมตโต ค็อกเทลจินเก่าแก่ที่เปลี่ยนจินเป็นรัม', 'the Palmetto, an old gin cocktail with rum in place of the gin'],
+    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
+    sp: [['รัมบ่ม', 60, 40], ['เวอร์มุตหวาน', 20, 16, 12], ['ออเรนจ์บิทเทอร์ส', 2, 40, 0, 'd']] },
+  { id: 'cornoil', th: 'คอร์นแอนด์ออยล์', en: 'Corn \u2019n\u2019 Oil', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Rocks', dil: 1.15,
+    tags: ['sweet', 'spicy'], src: ['บาร์เบโดส สูตรดั้งเดิม', 'Barbados, the old way'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['รัมบ่ม', 60, 40], ['ฟาเลอร์นัม', 15, 11, 40], ['มะนาว', 10, 0, 2.5, 1]] },
+
+  /* ---------------- agave ---------------- */
+  { id: 'oaxaca', th: 'โออาฮากาโอลด์แฟชันด์', en: 'Oaxaca Old Fashioned', fam: 'agave', spirit: 'tequila', method: 'stir', glass: 'Rocks', dil: 1.18, sf: 1, smoke: 1, syrup: 1,
+    tags: ['smoky', 'sweet', 'boozy'], src: ['ฟิล วอร์ด เดธแอนด์โค นิวยอร์ก 2007', 'Phil Ward, Death & Co, New York, 2007'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'an orange peel expressed and discarded'],
+    sp: [['เตกีลา', 45, 40], ['เมซกัล', 15, 45], ['อากาเว', 5, 0, 65], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'rosita', th: 'โรซิตา', en: 'Rosita', fam: 'agave', spirit: 'tequila', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
+    tags: ['bitter', 'sweet'], src: ['โรซิตา จากหนังสือค็อกเทลอเมริกัน ทศวรรษ 1980', 'the Rosita, from 1980s American cocktail books'],
+    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
+    sp: [['เตกีลา', 45, 40], ['คัมปารี', 15, 25, 20], ['เวอร์มุตหวาน', 15, 16, 12], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'mezcalnegroni', th: 'เมซกัลเนโกรนี', en: 'Mezcal Negroni', fam: 'agave', spirit: 'mezcal', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1, smoke: 1,
+    tags: ['smoky', 'bitter', 'boozy'], src: ['เนโกรนีที่เปลี่ยนจินเป็นเมซกัล', 'a Negroni with mezcal in place of the gin'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้ววางพาดปากแก้ว', 'an orange peel expressed and laid across the rim'],
+    sp: [['เมซกัล', 30, 45], ['คัมปารี', 30, 25, 20], ['เวอร์มุตหวาน', 30, 16, 12]] },
+
+  /* ---------------- brandy ---------------- */
+  { id: 'japanese', th: 'เจแปนีสค็อกเทล', en: 'Japanese Cocktail', fam: 'brandy', spirit: 'cognac', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['sweet', 'boozy'], src: ['เจอร์รี โทมัส 1862', 'Jerry Thomas, 1862'],
+    gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
+    sp: [['คอนยัค', 60, 40], ['ออร์เจียต', 7.5, 0, 45], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'brandycrusta', th: 'แบรนดีครัสตา', en: 'Brandy Crusta', fam: 'brandy', spirit: 'cognac', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sweet', 'fruity'], src: ['โจเซฟ ซานตินา นิวออร์ลีนส์ 1850', 'Joseph Santini, New Orleans, 1850'],
+    gar: ['ผิวมะนาวยาวรอบปากแก้วกับเชอร์รีหนึ่งลูก', 'a long lemon peel around the rim and one cherry'],
+    sp: [['คอนยัค', 50, 40], ['มาราสคีโน', 7.5, 32, 30], ['คูราโซ', 7.5, 20, 30], ['มะนาว', 15, 0, 2.5, 1], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+
+  /* ---------------- vodka ---------------- */
+  { id: 'vodkamartini', th: 'วอดก้ามาร์ตินี', en: 'Vodka Martini', fam: 'vodka', spirit: 'vodka', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
+    tags: ['boozy'], src: ['มาร์ตินีที่เปลี่ยนจินเป็นวอดก้า กลางศตวรรษที่ 20', 'a Martini with vodka, mid 20th century'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือมะกอกหนึ่งลูก', 'a lemon peel expressed and discarded, or one olive'],
+    sp: [['วอดก้า', 60, 40], ['เวอร์มุตแห้ง', 10, 15, 3]] },
+  /* ---------------- sours and long drinks ---------------- */
+  { id: 'whiskeysour', th: 'วิสกี้ซาวร์', en: 'Whiskey Sour', fam: 'whisky', spirit: 'bourbon', method: 'shake', glass: 'Rocks', dil: 1.2,
+    tags: ['sour', 'sweet'], src: ['วิสกี้ซาวร์ เจอร์รี โทมัส 1862', 'Whiskey Sour, Jerry Thomas, 1862'],
+    gar: ['มะนาวฝานหนึ่งแว่นกับเชอร์รีหนึ่งลูก', 'a lime wheel and a cherry'],
+    sp: [['เบอร์เบิน', 50, 45], ['มะนาว', 25, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50]] },
+  { id: 'daiquiri', th: 'ไดกิริ', en: 'Daiquiri', fam: 'rum', spirit: 'rum', method: 'shake', glass: 'Coupe', dil: 1.22,
+    tags: ['sour'], src: ['เจนนิงส์ ค็อกซ์ บาร์ลาโฟลริเดีย ฮาวานา ราวปี 1900', 'Jennings Cox, El Floridita, Havana, c. 1900'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['รัมขาว', 60, 40], ['มะนาว', 25, 0, 2.5, 1], ['น้ำเชื่อม', 12.5, 0, 50]] },
+  { id: 'margarita', th: 'มาร์การิตา', en: 'Margarita', fam: 'agave', spirit: 'tequila', method: 'shake', glass: 'Coupe', dil: 1.22,
+    tags: ['sour'], src: ['มาร์การิตา เม็กซิโก ทศวรรษ 1930', 'Margarita, Mexico, 1930s'],
+    gar: ['เกลือที่ปากแก้วครึ่งเดียวกับมะนาวฝาน', 'salt on half the rim and a lime wheel'],
+    sp: [['เตกีลา', 50, 40], ['มะนาว', 25, 0, 2.5, 1], ['ทริปเปิลเซก', 20, 30, 30]] },
+  { id: 'gimlet', th: 'กิมเลต', en: 'Gimlet', fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.22,
+    tags: ['sour'], src: ['กิมเลต ราชนาวีอังกฤษ ราวปี 1928', 'Gimlet, Royal Navy, c. 1928'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['จิน', 60, 42], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50]] }
+];
+
+/* the spirit families the Mixer can answer for */
+const RX_FAM = {
+  'ไรย์': 'whisky', 'วิสกี้': 'whisky', 'เบอร์เบิน': 'whisky', 'สก็อต': 'whisky', 'scotch': 'whisky', 'rye': 'whisky',
+  'จิน': 'gin', 'gin': 'gin',
+  'รัม': 'rum', 'rum': 'rum',
+  'เตกีลา': 'agave', 'เมซกัล': 'agave', 'tequila': 'agave', 'mezcal': 'agave',
+  'คอนยัค': 'brandy', 'บรั่นดี': 'brandy', 'cognac': 'brandy', 'brandy': 'brandy',
+  'วอดก้า': 'vodka', 'vodka': 'vodka'
+};
+/* the typed spirit, as a key the library uses */
+const RX_SPIRIT = {
+  'ไรย์': 'rye', 'rye': 'rye', 'เบอร์เบิน': 'bourbon', 'bourbon': 'bourbon',
+  'วิสกี้': 'scotch', 'สก็อต': 'scotch', 'scotch': 'scotch', 'whisky': 'scotch', 'whiskey': 'scotch',
+  'จิน': 'gin', 'gin': 'gin', 'รัม': 'rum', 'rum': 'rum', 'เตกีลา': 'tequila', 'tequila': 'tequila',
+  'เมซกัล': 'mezcal', 'mezcal': 'mezcal', 'คอนยัค': 'cognac', 'cognac': 'cognac',
+  'บรั่นดี': 'brandy', 'brandy': 'brandy', 'วอดก้า': 'vodka', 'vodka': 'vodka'
+};
+/* how a smoky build is made without dragging agave into a whisky drink */
+const RX_SMOKE = {
+  whisky: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 10, abv: 43 },
+  rum: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 },
+  agave: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 }
+};
+
+/* an Islay malt from his own shelf carries the smoke, when the library holds one */
+function rxIslayBottle() {
+  const re = /lagavulin|laphroaig|ardbeg|caol\s?ila|bowmore|port\s?charlotte|kilchoman|islay|talisker|laphroaigh|peat/i;
+  const hit = (S.mix || []).filter(b => re.test(b.name || ''))[0];
+  if (!hit) return null;
+  return { name: hit.name, abv: invAbvOf(hit) };
+}
+
+/* ---------------- maths over a spec ---------------- */
+function rxParts(r) {
+  return r.sp.map((it, i) => {
+    const dash = it[4] === 'd';
+    return {
+      th: it[0], en: rxEnName(it[0]), ml: it[1], abv: it[2] || 0,
+      sugar: it[3] || 0, dash: dash,
+      role: dash ? 'bitter' : (i === 0 ? 'base' : 'mod')
+    };
+  });
+}
+function rxEnName(th) {
+  return RX_EN[th] || (typeof enOf === 'function' ? (enOf(th) || th) : th);
+}
+function rxTotals(parts, dil) {
+  let sugar = 0, acid = 0, eth = 0, vol = 0;
+  parts.forEach(p => {
+    if (p.dash) return;
+    sugar += p.ml * (p.sugar || 0) / 100;
+    acid += p.ml * (p.acid || 0);
+    eth += p.ml * (p.abv || 0) / 100;
+    vol += p.ml;
+  });
+  const total = vol * dil;
+  return { sugar, acidEq: acid, eth, vol, total, abv: total > 0 ? eth / total * 100 : 0 };
+}
+
+
+/* ---------------- does this recipe pass his rules? ----------------
+   one: every part you can taste (nothing under 5 ml except a dash).
+   two: one identifiable sweet source carrying most of the sugar.
+   three: not sweet-led, and either acid or bitterness to lean on.
+   four: nothing on the spec that a bar cannot do on a shift. */
+function rxCheck(parts, r) {
+  const bad = [];
+  parts.forEach(p => { if (!p.dash && p.ml < 5) bad.push('small'); });
+  const sweeters = parts.filter(p => !p.dash && (p.sugar || 0) > 0)
+    .map(p => ({ p, g: p.ml * (p.sugar || 0) / 100 }))
+    .sort((a, b) => b.g - a.g);
+  const sugar = sweeters.reduce((a, x) => a + x.g, 0);
+  if (sweeters.length > 1 && sweeters[0].g / sugar < 0.6) bad.push('sweet');
+  const t = rxTotals(parts, r.dil);
+  const per100 = t.total > 0 ? sugar / t.total * 100 : 0;
+  if (per100 > 12) bad.push('sweet');
+  const bitterMl = parts.filter(p => /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|แอ็บซินธ์/.test(p.th)).reduce((a, p) => a + p.ml, 0);
+  const dashes = parts.filter(p => p.dash).reduce((a, p) => a + p.ml, 0);
+  /* a drink with almost no sugar needs nothing to lean on; a sweeter one does */
+  if (per100 >= 2 && !(bitterMl >= 10 || dashes >= 2 || t.acidEq >= 3)) bad.push('flat');
+  if (r.method === 'stir' && t.acidEq >= 3) bad.push('method');
+  return bad;
+}
+
+/* ---------------- search the library for this build ---------------- */
+function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv) {
+  const wantSmoke = dirs.indexOf('smoky') >= 0;
+  const wantSpirit = dirs.indexOf('spirit') >= 0;
+  const wantSour = dirs.indexOf('sour') >= 0 || dirs.indexOf('fruity') >= 0;
+  const out = [];
+  RX_LIB.forEach(r => {
+    if (r.fam !== fam) return;
+    const parts = rxParts(r);
+    /* judge the recipe with the bottle he actually typed, not the one in the book */
+    if (baseTh && baseAbv) parts[0] = Object.assign({}, parts[0], { th: baseTh, abv: baseAbv });
+    const t = rxTotals(parts, r.dil);
+    if (wantSpirit && !r.sf) return;
+    if (r.syrup && wantSpirit) return;          /* spirit-forward means no syrup */
+    if (wantSour && t.acidEq < 4) return;
+    if (band.any) { /* no band picked: anything goes */ }
+    else if (t.abv < band.lo - 0.6 || t.abv > band.hi + 0.6) return;
+    if (wantSmoke && !r.smoke && (!RX_SMOKE[fam] || r.smokeOk === 0)) return;
+    if (rxCheck(parts, r).length) return;        /* a recipe that breaks his rules is not an answer */
+    let s = 0;
+    if (!band.any) s += 0.4;
+    else {
+      const target = (band.lo + band.hi) / 2;
+      s += 3 - Math.abs(t.abv - target) * 0.5;
+    }
+    if (glasses.length) s += glasses.indexOf(r.glass) >= 0 ? 3 : -1.6;
+    if (wantSmoke) s += r.smoke ? 4 : 1.2;
+    if (dirs.indexOf('bitter') >= 0) s += (r.tags.indexOf('bitter') >= 0 ? 2.2 : -0.8);
+    if (dirs.indexOf('sweet') >= 0) s += (t.sugar >= 5 ? 1.6 : -0.5);
+    if (dirs.indexOf('spicy') >= 0) s += (r.tags.indexOf('spicy') >= 0 ? 2.2 : -0.4);
+    if (wantSour) s += t.acidEq > 6 ? 1.6 : -1;
+    if (r.twoSpirit) return;              /* it needs a bottle the build did not name */
+    if (spiritKey && r.spirit === spiritKey) s += 2.6;
+    else if (spiritKey) s -= 1.4;                 /* a real swap, and the card says so */
+    out.push({ r, s, t, parts });
+  });
+  return out.sort((a, b) => b.s - a.s);
+}
+
+/* three cards that differ in what is in the glass and in how it is served */
+function rxSignature(r) {
+  const mods = r.sp.slice(1).map(x => x[0]).filter(n => RX_JOB[n] && !/บิทเทอร์ส|แองกอสตูรา|เปย์โชด์/.test(n));
+  return mods.sort().join('+') + '|' + (r.spirit || '') + '|' + r.glass + '|' + r.method;
+}
+
+function rxBuildCard(c, build, i) {
+  const r = c.r;
+  const parts = c.parts.map(p => Object.assign({}, p));
+  const changes = [];
+
+  /* the base the bartender typed, in place of the recipe's own */
+  const typed = build.baseTh || '';
+  const typedKey = build.spiritKey;
+  if (typed && r.spirit && typedKey && r.spirit !== typedKey && parts[0].th !== typed) {
+    const old = parts[0].th;
+    const abv = build.baseAbv || parts[0].abv;
+    changes.push({ th: `เปลี่ยน${old}เป็น${typed} ${abv}%`, en: `${old} becomes ${typed} at ${abv}%` });
+    parts[0].th = typed;
+    parts[0].abv = abv;
+  } else if (typed) {
+    parts[0].th = typed;
+    if (build.baseAbv) parts[0].abv = build.baseAbv;
+  }
+
+  /* smoke: a whisky drink gets peated malt in place of part of its base, never mezcal */
+  if (build.dirs.indexOf('smoky') >= 0 && !r.smoke) {
+    const sm = Object.assign({}, RX_SMOKE[r.fam]);
+    const islay = r.fam === 'whisky' ? rxIslayBottle() : null;
+    if (islay) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
+    if (sm.th) {
+      const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
+      parts[0].ml -= take;
+      parts.splice(1, 0, { th: sm.th, en: sm.en, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'mod', smoke: true });
+      changes.push({
+        th: `แบ่ง${typed || parts[0].th} ${take} มล. ออกแล้วใช้${sm.th}แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
+        en: `${take} ml of the base is swapped for ${sm.en}, so the smoke arrives without dragging another spirit through the whole glass`
+      });
+    }
+  }
+
+  /* strength: nudge the base pour, never more than a fifth, and say so */
+  const band = build.band;
+  if (!band.any) {
+    const target = (band.lo + band.hi) / 2;
+    const before = rxTotals(parts, r.dil).abv;
+    if (before < band.lo) {
+      const basePart = parts.filter(p => p.role === 'base')[0];
+      const others = parts.filter(p => p !== basePart && !p.dash);
+      const fixedMl = others.reduce((a, p) => a + p.ml, 0);
+      const fixedEth = others.reduce((a, p) => a + p.ml * p.abv / 100, 0);
+      const t = target / 100;
+      const den = basePart.abv / 100 - t * r.dil;
+      if (den > 0.02) {
+        const need = (t * r.dil * fixedMl - fixedEth) / den;
+        const lo = Math.round(basePart.ml * 0.8), hi = Math.round(basePart.ml * 1.2);
+        const ml = Math.max(lo, Math.min(hi, Math.round(need)));
+        if (Math.abs(ml - basePart.ml) >= 2) {
+          const was = basePart.ml;
+          changes.push({
+            th: `ปรับ${basePart.th}จาก ${was} เป็น ${ml} มล. ให้ดีกรีลงช่วงที่เลือก`,
+            en: `${basePart.th} goes from ${was} to ${ml} ml so the strength lands in the band you picked`
+          });
+          basePart.ml = ml;
+        }
+      }
+    }
+  }
+
+  /* the glass the bartender asked for, when the drink can carry it */
+  let glass = r.glass;
+  if (build.glasses.length && build.glasses.indexOf(r.glass) < 0) {
+    const asked = build.glasses[0];
+    glass = asked;
+    changes.push({
+      th: `เปลี่ยนแก้วจาก${glassTH(r.glass) || r.glass}เป็น${glassTH(asked) || asked}ตามที่เลือก`,
+      en: `served in a ${asked.toLowerCase()} rather than the ${r.glass.toLowerCase()} the recipe uses`
+    });
+  }
+
+  const t = rxTotals(parts, r.dil);
+  const d = {
+    rxId: r.id, rxName: r.en, rxNameTh: r.th, styleKey: 'rx', sf: !!r.sf,
+    name: r.en, nameTh: r.th, baseName: parts[0].th, baseAbv: parts[0].abv, base: build.bottle || null,
+    parts, glass, dil: r.dil, index: i, method: null, garnish: null, steps: null,
+    why: null, jobs: null, notes: null, adapted: null, tasteLine: null
+  };
+  d.bal = { sugar: t.sugar, acidEq: t.acidEq, eth: t.eth, vol: t.vol, total: t.total, abv: t.abv };
+
+  d.adapted = {
+    th: `ดัดแปลงจาก ${r.th} (${r.src[0]})` + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : ' · ไม่เปลี่ยนอะไร'),
+    en: `Adapted from the ${r.en} (${r.src[1]})` + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : ' · nothing changed')
+  };
+  d.method = bothLangs(() => rxMethod(d, r.method));
+  d.steps = bothLangs(() => rxSteps(d, r.method));
+  d.garnish = { th: r.gar[0], en: r.gar[1] };
+  d.jobs = bothLangs(() => ({
+    th: parts.map(p => `${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} — ${(RX_JOB[p.th] || ['', ''])[0] || 'ให้กลิ่นและเนื้อกับแก้ว'}`),
+    en: parts.map(p => `${p.en} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} — ${(RX_JOB[p.th] || ['', ''])[1] || 'flavour and body'}`)
+  }));
+  d.tasteLine = rxTaste(parts, r);
+  d.styleLabel = (r.fam === 'whisky' ? 'วิสกี้' : r.fam === 'gin' ? 'จิน' : r.fam === 'rum' ? 'รัม' : r.fam === 'agave' ? 'อากาเว' : r.fam === 'brandy' ? 'บรั่นดี' : 'วอดก้า') + ' · ' + (r.method === 'stir' ? 'คน' : r.method === 'shake' ? 'เขย่า' : 'เท');
+  d.styleLabelEn = (r.fam.charAt(0).toUpperCase() + r.fam.slice(1)) + ' · ' + (r.method === 'stir' ? 'stirred' : r.method === 'shake' ? 'shaken' : 'built');
+  d.why = bothLangs(() => rxWhy(d, r, parts));
+  d.need = {
+    th: parts.slice(1).map(p => p.th).join(' · '),
+    en: parts.slice(1).map(p => p.en).join(' · ')
+  };
+  d.notes = { th: [], en: [] };
+  return d;
+}
+
+function rxMethod(d, method) {
+  if (method === 'shake') return g2('เขย่าแรงกับน้ำแข็ง 12 วินาที กรองสองชั้นลงแก้วที่แช่เย็น', 'Shake hard with ice for 12 s, then double strain into a chilled glass');
+  if (method === 'build') return g2('เติมน้ำแข็งเต็มแก้ว ตวงของเหลวเทลงไป คนเบา ๆ 1 ครั้ง', 'Fill the glass with ice, pour the measured liquids in and stir once');
+  if (d.glass === 'Rocks') return g2('คนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่มีน้ำแข็งก้อนใหญ่', 'Stir with ice for 20 s, then strain over one large cube');
+  return g2('คนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่แช่เย็น', 'Stir with ice for 20 s, strain into a chilled glass');
+}
+function rxSteps(d, method) {
+  if (method === 'shake') return {
+    th: ['แช่แก้วให้เย็น', 'ตวงทุกอย่างลงเชคเกอร์ตามลำดับ', 'เติมน้ำแข็งให้เต็ม 3/4', 'เขย่าแรง 12 วินาที', 'กรองสองชั้นลงแก้ว', 'ตกแต่งแล้วเสิร์ฟทันที'],
+    en: ['Chill the glass', 'Measure everything into the shaker in order', 'Fill the shaker three quarters with ice', 'Shake hard for 12 s', 'Double strain into the glass', 'Garnish and serve at once']
+  };
+  if (method === 'build') return {
+    th: ['เติมน้ำแข็งเต็มแก้ว', 'ตวงของเหลวเทลงไป', 'คนเบา ๆ 1 ครั้ง', 'ตกแต่งแล้วเสิร์ฟ'],
+    en: ['Fill the glass with ice', 'Pour in the measured liquids', 'Stir once', 'Garnish and serve']
+  };
+  const overRock = d.glass === 'Rocks';
+  return {
+    th: ['แช่แก้วให้เย็น', 'ตวงทุกอย่างลงแก้วผสมตามลำดับ', 'เติมน้ำแข็ง คน 20 วินาที', overRock ? 'กรองลงแก้วที่มีน้ำแข็งก้อนใหญ่' : 'กรองลงแก้วที่แช่เย็น', 'ตกแต่ง'],
+    en: ['Chill the glass', 'Measure everything into a mixing glass in order', 'Add ice and stir for 20 s', overRock ? 'Strain over one large cube' : 'Strain into the chilled glass', 'Garnish']
+  };
+}
+/* one sentence about the glass, built from what the two loudest parts do */
+function rxTaste(parts, r) {
+  const loud = parts.filter(p => !p.dash && p.role !== 'base').sort((a, b) => b.ml - a.ml).slice(0, 2);
+  const base = parts[0];
+  const pick = (p, i) => (RX_JOB[p.th] || ['', ''])[i] || '';
+  return {
+    th: `${base.th} เป็นแกน · ` + loud.map(p => `${p.th} — ${pick(p, 0)}`).join(' · '),
+    en: `${base.en} is the spine · ` + loud.map(p => `${p.en} — ${pick(p, 1)}`).join(' · ')
+  };
+}
+function rxWhy(d, r, parts) {
+  const t = d.bal;
+  const out = [];
+  if (t.acidEq >= 3) {
+    const rr = t.sugar / t.acidEq;
+    out.push(g2(`น้ำตาล ${t.sugar.toFixed(0)} กรัม ต่อกรดระดับมะนาว ${t.acidEq.toFixed(0)} มล. = ${rr.toFixed(2)} กรัม/มล.`,
+      `${t.sugar.toFixed(0)} g sugar to ${t.acidEq.toFixed(0)} ml lime-level acid = ${rr.toFixed(2)} g/ml`));
+  } else {
+    out.push(g2(`ไม่มีน้ำมะนาวในสูตร ความสมดุลจึงมาจากไวน์ปรุงกับบิทเทอร์ ไม่ได้มาจากน้ำตาล`,
+      `No lime here, so the balance comes from the fortified wine and the bitters, not from sugar`));
+  }
+  out.push(g2(`ทุกตัวมีปริมาณถึงระดับที่รับรู้ได้ ไม่มีตัวไหนใส่ให้ครบช่อง${parts.some(p => p.smoke) ? ' และควันมาจากวิสกี้พีตที่แทนเหล้าฐานบางส่วน ไม่ใช่ของตกแต่ง' : ''}`,
+    `Every part is at a level you can taste; nothing is in the glass just to fill a slot${parts.some(p => p.smoke) ? ', and the smoke comes from peated malt standing in for part of the base, not from a garnish' : ''}`));
+  out.push(g2(`เสิร์ฟในแก้ว${glassTH(d.glass) || d.glass} เพราะ${GLASS_WHY[d.glass] || 'เข้ากับสไตล์นี้'}`,
+    `Served in a ${String(d.glass).toLowerCase()} because ${GLASS_WHY_EN[d.glass] || 'it suits this shape'}`));
+  return out;
+}
+
+function rxBuildWords(build, dirs, band, glasses) {
+  const dirTh = { sweet: 'หวาน', sour: 'เปรี้ยว', bitter: 'ขม', smoky: 'รมควัน', spicy: 'เผ็ด', fruity: 'ผลไม้', spirit: 'สปิริตฟอร์เวิร์ด' };
+  const dirEn = { sweet: 'sweet', sour: 'sour', bitter: 'bitter', smoky: 'smoky', spicy: 'spicy', fruity: 'fruity', spirit: 'spirit-forward' };
+  const bandTh = band.any ? '' : (band.lo <= 10 ? ' ดีกรีเบา' : band.lo <= 20 ? ' ดีกรีกลาง' : ' ดีกรีแรง');
+  const bandEn = band.any ? '' : (band.lo <= 10 ? ' light' : band.lo <= 20 ? ' medium' : ' strong');
+  return {
+    th: (build.baseTh || '') + (dirs.length ? ' ' + dirs.map(d => dirTh[d] || d).join(' ') : '') + bandTh,
+    en: (build.baseTh ? (RX_EN[build.baseTh] || (typeof enOf === 'function' ? enOf(build.baseTh) : '') || build.baseTh) : '') + (dirs.length ? ' ' + dirs.map(d => dirEn[d] || d).join(' ') : '') + bandEn
+  };
+}
+
+/* ---------------- the Mixer's entry point ---------------- */
+function invFromLibrary() {
+  const dirs = (S.mixer.dirs || []).slice();
+  const rawBand = strBand(S.mixer.strs);
+  const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
+  let band = rawBand;
+  if (!rawBand.any) {
+    const zs = (S.mixer.strs || []).map(k => RX_ZONE[k]).filter(Boolean);
+    band = zs.length
+      ? { lo: Math.min.apply(null, zs.map(z => z[0])), hi: Math.max.apply(null, zs.map(z => z[1])), any: false }
+      : rawBand;
+  }
+  const glasses = (S.mixer.glass || []).slice();
+  const raws = invInputList();
+  const comps = invSlotsActive() ? invParseSlots().comps : invParse(raws).comps;
+  const want = S.mixer.count;
+  const spiritWord = invSpiritWord(comps);
+  const typedTh = spiritWord ? spiritWord.th : '';
+  const key = typedTh ? (RX_SPIRIT[normIng(typedTh)] || RX_SPIRIT[typedTh] || '') : '';
+  const fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
+  const named = invNamedBottle();
+
+  const build = {
+    dirs, band, glasses, spiritKey: key,
+    baseTh: named ? named.name : typedTh,
+    baseAbv: named ? invAbvOf(named) : (spiritWord ? (spiritWord.abv || 40) : 0),
+    bottle: named || null
+  };
+
+  if (!fam) {
+    S.invGap = bothLangs(() => g2('พิมพ์เหล้าฐานมาก่อน (ไรย์ วิสกี้ จิน รัม เตกีลา คอนยัค หรือวอดก้า) คลังสูตรจึงจะหาสูตรที่ตรงให้ได้',
+      'Name the base spirit first (rye, whisky, gin, rum, tequila, cognac or vodka) and the library can look for a recipe that fits'));
+    S.invResults = [];
+    return [];
+  }
+
+  const cands = rxCandidates(fam, key, dirs, glasses, band, build.baseTh, build.baseAbv);
+  const chosen = [];
+  const seen = [];
+  const seenGlass = [];
+  while (chosen.length < want) {
+    let best = null, bestS = -1e9;
+    cands.forEach(c => {
+      if (chosen.indexOf(c) >= 0) return;
+      if (seen.indexOf(rxSignature(c.r)) >= 0) return;
+      let s = c.s;
+      /* a set where every glass is served the same way reads as one drink three times */
+      if (seenGlass.indexOf(c.r.glass) >= 0) s -= 4.2;
+      if (chosen.length && chosen[0].r.method !== c.r.method) s -= 0.4;
+      if (s > bestS) { bestS = s; best = c; }
+    });
+    if (!best) break;
+    seen.push(rxSignature(best.r));
+    seenGlass.push(best.r.glass);
+    chosen.push(best);
+  }
+
+  const out = chosen.map((c, i) => rxBuildCard(c, build, i));
+  S.invResults = out;
+  S.invComps = comps;
+  S.invGap = null;
+  if (out.length < want) {
+    const what = rxBuildWords(build, dirs, band, glasses);
+    const msg = bothLangs(() => g2(
+      `คลังมีสูตรที่เข้ากับ build นี้ ${out.length} สูตร จึงให้เท่าที่มี ไม่ได้ประกอบสูตรขึ้นเองให้ครบ ${want} แก้ว` + (out.length ? '' : ` — ยังไม่มีสูตร${what.th} ที่ผ่านกติกา ลองเปลี่ยนความแรงหรือแก้ว`),
+      `The library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that fit this build, so that is what you get; nothing was invented to fill ${want} cards` + (out.length ? '' : ` — there is no ${what.en} recipe in it that passes the rules; try another strength or glass`)));
+    if (out.length) out[out.length - 1].notes = { th: [msg.th], en: [msg.en] };
+    else S.invGap = msg;
+  }
+  return out;
+}

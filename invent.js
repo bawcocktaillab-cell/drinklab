@@ -1225,6 +1225,9 @@ function invTastingLine(d) {
   return segs.join(g2(' · ', ', ')) + '.';
 }
 function invAll() {
+  /* the Mixer searches a library of published recipes first: a spec assembled out of empty
+     slots is how a 5 ml amaro and a rye-on-the-rocks ended up called cocktails */
+  if (typeof invFromLibrary === 'function') return invFromLibrary();
   const dirs = (S.mixer.dirs || []).slice();
   const band = strBand(S.mixer.strs);
   const glasses = (S.mixer.glass || []).slice();
@@ -1307,6 +1310,8 @@ function invText(d) {
     /* the copied text must read in one language: ingLabel() resolves an English name through the
        lexicon instead of falling back to the Thai one ("น้ำเชื่อมคาราเมล 15 ml (sweet)") */
     : `· ${ingLabel(p)} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} (${ROLE_EN[p.role] || ''})`));
+  if (d.adapted) L.push(g2('ที่มา: ', 'Adapted from: ') + (isTH() ? d.adapted.th : d.adapted.en));
+  if (d.jobs) invPick(d.jobs).forEach(x => L.push('· ' + x));
   L.push(g2('วิธี: ', 'Method: ') + invPick(d.method));
   L.push(g2('ตกแต่ง: ', 'Garnish: ') + invPick(d.garnish));
   if (d.tasteLine) L.push(g2('รสในแก้ว: ', 'In the glass: ') + (isTH() ? d.tasteLine.th : d.tasteLine.en));
@@ -1331,6 +1336,8 @@ function invCard(d, i) {
     <div class="line"><b>${esc(g2('วิธี', 'Method'))}</b>${esc(invPick(d.method))}</div>
     <div class="line"><b>${esc(g2('แก้ว', 'Glass'))}</b>${esc(g2(glassTH(d.glass) || d.glass, d.glass))}</div>
     <div class="line"><b>${esc(g2('ตกแต่ง', 'Garnish'))}</b>${esc(invPick(d.garnish))}</div>
+    ${d.need ? `<div class="line"><b>${esc(g2('ต้องมีในบาร์', 'The bar needs'))}</b>${esc(isTH() ? d.need.th : d.need.en)}</div>` : ''}
+    ${d.adapted ? `<div class="line"><b>${esc(g2('ที่มา', 'Adapted from'))}</b>${esc(isTH() ? d.adapted.th : d.adapted.en)}</div>` : ''}
     ${d.tasteLine ? `<div class="line"><b>${esc(g2('รสในแก้ว', 'In the glass'))}</b>${esc(isTH() ? d.tasteLine.th : d.tasteLine.en)}</div>` : ''}
     <div class="balance">
       <div><span>ABV</span><b>${b.abv.toFixed(1)}%</b></div>
@@ -1339,6 +1346,7 @@ function invCard(d, i) {
       <div><span>${esc(g2('สัดส่วน', 'Ratio'))}</span><b>${b.acidEq >= 1 ? (b.sugar / b.acidEq).toFixed(2) : '—'}</b></div>
       <div><span>${esc(g2('ปริมาณ', 'Volume'))}</span><b>${Math.round(b.total)} ${esc(g2('มล.', 'ml'))}</b></div>
     </div>
+    ${d.jobs ? `<div class="why"><b>${esc(g2('หน้าที่ของแต่ละตัว', 'What each part does'))}:</b><ul>${invPick(d.jobs).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
     <div class="why"><b>${esc(g2('ทำไมสูตรนี้', 'Why this works'))}:</b><ul>${why}</ul></div>
     <div class="subsec-label">${esc(g2('ขั้นตอน', 'Steps'))}</div>
     <ol class="steps">${steps}</ol>
@@ -1348,7 +1356,10 @@ function invCard(d, i) {
 }
 function invResultsHTML() {
   const list = S.invResults || [];
-  if (!list.length) return `<div class="empty">${esc(u('inv.empty'))}</div>`;
+  if (!list.length) {
+    const gap = S.invGap ? invPick(S.invGap) : '';
+    return `<div class="empty">${esc(gap || u('inv.empty'))}</div>`;
+  }
   return list.map(invCard).join('');
 }
 
