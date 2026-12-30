@@ -1074,8 +1074,11 @@ function catBottleCount(id) {
   return Object.keys(seen).length;
 }
 function bottleCount() {
+  /* the same number everywhere: distinct bottles in the index, and when a screen has not
+     loaded the index yet, the bar it drew from, counted the same way */
   const seen = {};
-  (CATS.search || []).forEach(b => { if (b && b.id && !seen[b.id]) seen[b.id] = 1; });
+  const src = (CATS.search && CATS.search.length) ? CATS.search : (S.bar || []);
+  src.forEach(b => { if (b && b.id && !seen[b.id]) seen[b.id] = 1; });
   return Object.keys(seen).length;
 }
 function viewSpirits() {
