@@ -795,6 +795,9 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv, extr
     if (dirs.some(d => {
       if (rxHasDirection(r, parts, d, extra)) return false;
       if (d === 'spicy' && rxSpiceAccent()) return false;
+      /* the app can add a smoky spirit to any family that has one (a mezcal split base for
+         rum, a peated float for whisky); the finished card is checked for the smoke */
+      if (d === 'smoky' && RX_SMOKE[fam]) return false;
       return true;
     })) return;
     /* spirit-forward means no juice; a single measured spoon of syrup is still one
