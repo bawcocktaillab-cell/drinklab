@@ -1398,7 +1398,11 @@ function invResultsHTML() {
   const short = (S.invShort && list.length) ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invShort.th : S.invShort.en)}</div>` : '';
   if (!list.length) {
     const gap = S.invGap ? invPick(S.invGap) : '';
-    return `<div class="empty">${esc(gap || u('inv.empty'))}</div>`;
+    /* an unreadable spirit word must not be a dead end: give him buttons, keep the rest */
+    const picks = (S.invSpiritPick || []).map(sp =>
+      `<button type="button" class="chip" data-pickspirit="${esc(sp)}">${esc(sp)}</button>`).join(' ');
+    const box = picks ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">${picks}</div>` : '';
+    return `<div class="empty">${esc(gap || u('inv.empty'))}${box}</div>`;
   }
   return short + list.map(invCard).join('');
 }

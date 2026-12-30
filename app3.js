@@ -717,6 +717,15 @@ function onClick(e) {
     render();
     return;
   }
+  const pickSpirit = t.closest('[data-pickspirit]');
+  if (pickSpirit) {
+    if (!S.mixer.slots) S.mixer.slots = {};
+    S.mixer.slots.base = pickSpirit.dataset.pickspirit;
+    S.invSpiritPick = null;
+    S.invResults = invAll();
+    render();
+    return;
+  }
   const copyBtn = t.closest('[data-copy]');
   if (copyBtn) { copyInv(Number(copyBtn.dataset.copy), copyBtn); return; }
   const dirBtn = t.closest('[data-dir]');

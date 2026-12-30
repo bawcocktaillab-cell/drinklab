@@ -370,17 +370,41 @@ function rxDist(a, b) {
   return prev[n];
 }
 function rxSpiritLookup(word) {
+  const raw = String(word == null ? '' : word).toLowerCase();
   const w = rxTone(word);
-  if (!w) return { key: '', near: [] };
+  if (!w) return { key: '', near: [], mod: '' };
+  /* what the modifier says about the bottle, never about whether the word can be read */
+  let mod = '';
+  const mods = [
+    [/ขาว|white|blanc|blanco|silver/, 'white'],
+    [/ดำ|dark|แก่|เก่า|บ่ม|aged|anejo|añejo|reserva/, 'aged'],
+    [/พีต|peat|รมควัน|smok/, 'peat'],
+    [/ลอนดอนดราย|london dry/, 'london'],
+    [/เบอร์เบิน|bourbon/, 'bourbon'],
+    [/ไรย์|rye/, 'rye']
+  ];
+  mods.forEach(m => { if (!mod && (m[0].test(raw) || m[0].test(w))) mod = m[1]; });
   const keys = Object.keys(RX_SPIRIT);
-  for (const k of keys) if (rxTone(k) === w) return { key: RX_SPIRIT[k], near: [] };
+  /* the head noun decides: รัมขาว is rum, วิสกี้พีต is whisky, จินลอนดอนดราย is gin */
+  const inside = keys.filter(k => {
+    const kk = rxTone(k);
+    if (!kk) return false;
+    if (w === kk) return true;
+    if (w.indexOf(kk) >= 0) return true;
+    return kk.indexOf(w) >= 0 && w.length >= 3;
+  });
+  if (inside.length) {
+    inside.sort((a, b) => rxTone(b).length - rxTone(a).length);
+    return { key: RX_SPIRIT[inside[0]], near: [], mod };
+  }
   const scored = keys.map(k => ({ k, d: rxDist(rxTone(k), w) })).sort((a, b) => a.d - b.d);
   const best = scored[0];
   const lim = w.length <= 4 ? 1 : 2;
-  if (best && best.d <= lim) return { key: RX_SPIRIT[best.k], near: [] };
+  if (best && best.d <= lim) return { key: RX_SPIRIT[best.k], near: [], mod };
   const near = scored.filter(x => x.d <= lim + 1).slice(0, 3).map(x => x.k);
-  return { key: '', near };
+  return { key: '', near, mod };
 }
+
 const RX_FAM = {
   'ไรย์': 'whisky', 'วิสกี้': 'whisky', 'เบอร์เบิน': 'whisky', 'สก็อต': 'whisky', 'scotch': 'whisky', 'rye': 'whisky',
   'จิน': 'gin', 'gin': 'gin',
@@ -445,8 +469,18 @@ function rxPickBottle(cat, re, preferHeavy, exclude, maxAbv) {
   return { name: pick.name, abv: abv(pick), id: pick.id, cat: pick.cat, style: pick.style };
 }
 /* the bottle a typed spirit word points at */
-function rxBaseBottle(typedTh) {
+function rxBaseBottle(typedTh, mod) {
   const t = normIng(typedTh || '');
+  const modRe = mod === 'white' ? /white|blanc|blanco|silver|clairin/i
+    : mod === 'aged' ? /aged|anejo|añejo|reserva|dark|7 year|12 year|gran/i
+      : mod === 'peat' ? /peat|islay|smoke/i : null;
+  const withMod = (cat, sty, excl) => {
+    if (modRe) {
+      const hit = rxPickBottle(cat, modRe, false, excl, 50) || rxPickBottle(cat, modRe, false, excl);
+      if (hit) return hit;
+    }
+    return rxPickBottle(cat, sty, false, excl, 50);
+  };
   const map = [
     [/ไรย์|rye/, 'whisky', /straight rye|rye whiskey|rye$/i],
     [/เบอร์เบิน|bourbon/, 'whisky', /bourbon/i],
@@ -463,7 +497,7 @@ function rxBaseBottle(typedTh) {
     if (!re.test(t) && !re.test(typedTh || '')) continue;
     /* a base pour is a normal-strength bottle: an overproof one would put every recipe
        outside the strength band the bartender picked */
-    const hit = rxPickBottle(cat.indexOf('|') >= 0 ? null : cat, sty, false, excl, 50)
+    const hit = withMod(cat.indexOf('|') >= 0 ? null : cat, sty, excl)
       || rxPickBottle(cat, /./, false, excl, 50)
       || rxPickBottle(cat, /./, false, excl);
     if (hit) return hit;
@@ -736,10 +770,13 @@ function rxBuildCard(c, build, i) {
 
   /* everything he typed has to be in the glass: it replaces the recipe's own part of the
      same kind, or it is added at a measured amount, and the card says which */
+  const swapped = [];
   (build.extra || []).forEach(c => {
     if (!c || !c.th) return;
     const role = c.r === 'sweet' ? 'sweet' : c.r === 'acid' || c.r === 'juice' ? 'acid' : c.r === 'bitter' ? 'bitter' : 'mod';
-    const same = parts.filter((p, i) => i > 0 && !p.smoke && (p.role === role || (role === 'acid' && p.role === 'wine')));
+    /* one typed ingredient takes one part: the next one of the same kind is added,
+       never stacked on top of the first, or two of his ingredients would collapse into one */
+    const same = parts.filter((p, i) => i > 0 && !p.smoke && swapped.indexOf(p) < 0 && (p.role === role || (role === 'acid' && p.role === 'wine')));
     const ml = role === 'acid' ? 15 : role === 'bitter' ? 2 : 10;
     if (same.length) {
       const t = same[0];
@@ -749,8 +786,11 @@ function rxBuildCard(c, build, i) {
       });
       t.th = c.th; t.en = c.en || c.th; t.key = c.th;
       t.abv = c.abv || 0; t.sugar = c.sugar || 0; t.acid = c.acid || 0; t.libBottle = true;
+      swapped.push(t);
     } else {
-      parts.push({ th: c.th, en: c.en || c.th, key: c.th, ml: ml, abv: c.abv || 0, sugar: c.sugar || 0, acid: c.acid || 0, role: role, libBottle: true, typed: true });
+      const added = { th: c.th, en: c.en || c.th, key: c.th, ml: ml, abv: c.abv || 0, sugar: c.sugar || 0, acid: c.acid || 0, role: role, libBottle: true, typed: true };
+      parts.push(added);
+      swapped.push(added);
       changes.push({
         th: `เพิ่ม${c.th} ${ml} มล. ตามที่พิมพ์`,
         en: `${c.en || c.th} ${ml} ml is added because you asked for it`
@@ -1021,7 +1061,7 @@ function invFromLibrary() {
   const look = typedTh ? rxSpiritLookup(typedTh) : { key: '', near: [] };
   const key = look.key;
   const fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
-  const named = invNamedBottle() || (key ? rxBaseBottle(typedTh) : null);
+  const named = invNamedBottle() || (key ? rxBaseBottle(typedTh, look.mod) : null);
 
   const build = {
     dirs, band, glasses, spiritKey: key, extra: comps.filter(c => c && c.r && c.r !== 'base'),
@@ -1032,10 +1072,11 @@ function invFromLibrary() {
 
   if (!fam) {
     const near = look.near.filter(x => RX_SPIRIT[x]);
+    S.invSpiritPick = ['จิน', 'รัม', 'วิสกี้', 'เตกีลา', 'เมซกัล', 'คอนยัค', 'วอดก้า'];
     S.invGap = typedTh
       ? bothLangs(() => g2(
-        `อ่าน "${typedTh}" เป็นชื่อเหล้าไม่ได้` + (near.length ? ` — หมายถึง ${near.join(' หรือ ')} ไหม` : ' — พิมพ์ชื่อเหล้าฐานอีกครั้ง (ไรย์ วิสกี้ จิน รัม เตกีลา เมซกัล คอนยัค วอดก้า)'),
-        `"${typedTh}" did not read as a spirit` + (near.length ? ` — did you mean ${near.join(' or ')}?` : ' — type the base spirit again (rye, whisky, gin, rum, tequila, mezcal, cognac, vodka)')))
+        `อ่าน "${typedTh}" เป็นชื่อเหล้าไม่ได้ เลือกจากปุ่มด้านล่างได้เลย ของที่ใส่ไว้ช่องอื่นยังอยู่ครบ ไม่ต้องกรอกใหม่`,
+        `"${typedTh}" did not read as a spirit. Pick one below and the rest of what you filled in stays as it is.`))
       : bothLangs(() => g2('พิมพ์เหล้าฐานมาก่อน (ไรย์ วิสกี้ จิน รัม เตกีลา คอนยัค หรือวอดก้า) คลังสูตรจึงจะหาสูตรที่ตรงให้ได้',
         'Name the base spirit first (rye, whisky, gin, rum, tequila, cognac or vodka) and the library can look for a recipe that fits'));
     S.invResults = [];
