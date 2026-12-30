@@ -1346,10 +1346,14 @@ function invCard(d, i) {
   const notes = notesArr.length ? `<div class="mixnote">${notesArr.map(esc).join('<br>')}</div>` : '';
   const steps = invPick(d.steps).map(x => `<li>${esc(x)}</li>`).join('');
   const b = d.bal;
+  const b0 = (d.parts && d.parts[0]) || {};
+  const byName = b0.th || (d.base && d.base.name) || d.baseName || '';
+  const byAbv = b0.abv || d.baseAbv;
+  const byLink = d.base && d.base.name === byName;
   return `<div class="result inv">
     <div class="rank"><span>#${i + 1} · ${esc(g2(d.styleLabel || STYLE_TH[d.styleKey], d.styleLabelEn || STYLE_EN[d.styleKey]))}</span><span class="abvtag">~${b.abv.toFixed(0)}% ABV</span></div>
     <h3>${biText(d.nameTh, d.name)}</h3>
-    <div class="by">${d.base ? `<a href="#/brand/${esc(d.base.id)}" style="color:var(--gold-2)">${esc(d.base.name)}</a> · ${d.baseAbv}%` : esc(isTH() ? d.baseName : enOf(d.baseName))}</div>
+    <div class="by">${byLink ? `<a href="#/brand/${esc(d.base.id)}" style="color:var(--gold-2)">${esc(byName)}</a> · ${byAbv}%` : esc(byName) + (byAbv ? ' · ' + byAbv + '%' : '')}</div>
     <table class="spec"><tbody>${rows}</tbody></table>
     <div class="line"><b>${esc(g2('วิธี', 'Method'))}</b>${esc(invPick(d.method))}</div>
     <div class="line"><b>${esc(g2('แก้ว', 'Glass'))}</b>${esc(g2(glassTH(d.glass) || d.glass, d.glass))}</div>
