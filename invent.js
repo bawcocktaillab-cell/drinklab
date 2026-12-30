@@ -1357,7 +1357,17 @@ function invAcidWord(b) {
 }
 function invCard(d, i) {
   const mlTxt = p => p.dash ? p.ml + g2(' แดช', ' dash') : p.ml + ' ' + g2('มล.', 'ml');
-  const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(ingLabel(p))}</td><td class="role">${esc(p.typed ? g2('ตามที่พิมพ์', 'as typed') : g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || ''))}</td></tr>`).join('');
+  /* the role column names what the thing is, not the slot it came from: orgeat and syrup are
+     sweeteners, not liqueurs, whatever part of the glass they fill */
+  const roleOf = p => {
+    if (p.typed) return g2('ตามที่พิมพ์', 'as typed');
+    const nm = (p.th || '') + ' ' + (p.en || '');
+    if (/ออร์เจียต|orgeat|ไซรัป|syrup|น้ำเชื่อม|grenadine|เกรนาดีน|ฮันนี่|honey|น้ำผึ้ง/i.test(nm)) return g2('น้ำเชื่อม', 'syrup');
+    if (/มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้ม|orange|ยูซุ|yuzu|น้ำผลไม้|juice/i.test(nm)) return g2('น้ำผลไม้', 'juice');
+    if (/โซดา|soda|โทนิก|tonic|ginger|ขิง|แชมเปญ|champagne|prosecco|โปรเซกโก/i.test(nm)) return g2('โซดา', 'mixer');
+    return g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || '');
+  };
+  const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(ingLabel(p))}</td><td class="role">${esc(roleOf(p))}</td></tr>`).join('');
   const why = invPick(d.why).map(x => `<li>${esc(x)}</li>`).join('');
   const notesArr = invPick(d.notes) || [];
   const notes = notesArr.length ? `<div class="mixnote">${notesArr.map(esc).join('<br>')}</div>` : '';
