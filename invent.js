@@ -1362,7 +1362,12 @@ function invCard(d, i) {
   const roleOf = p => {
     if (p.typed) return g2('ตามที่พิมพ์', 'as typed');
     const nm = (p.th || '') + ' ' + (p.en || '');
-    if (/ออร์เจียต|orgeat|ไซรัป|syrup|น้ำเชื่อม|grenadine|เกรนาดีน|ฮันนี่|honey|น้ำผึ้ง/i.test(nm)) return g2('น้ำเชื่อม', 'syrup');
+    /* bitters and liqueurs first: "orange bitters" is not orange juice, and Cherry Heering is
+       not a vermouth, whatever fruit the name carries */
+    if (/บิทเทอร์|bitters|แองกอสตูรา|angostura|เปย์โชด์|เพย์โชด์|peychaud/i.test(nm)) return g2('บิทเทอร์', 'bitters');
+    if (/ลิเคียว|liqueur|เฮอริ่ง|heering|คูราโซ|cura[cç]ao|มาราสคีโน|maraschino|ชาร์ทรูส|chartreuse|คัมปารี|campari|อามาโร|amaro|แอ็บซินธ์|absinthe|กงโตว์|cointreau|เบเนดิกทีน|b[eé]n[eé]dictine|เฟอร์เนต|fernet|ชีนาร์|cynar|อาเปโรล|aperol|ดรัมบี|drambuie/i.test(nm)) return g2('ลิเคียว', 'liqueur');
+    if (/ไวน์|wine|เวอร์มุต|vermouth|เชอร์รี|sherry|ลิลเลต์|lillet/i.test(nm)) return g2('ไวน์ปรุง', 'fortified wine');
+    if (/ออร์เจียต|orgeat|ไซรัป|syrup|น้ำเชื่อม|grenadine|เกรนาดีน|ฮันนี่|honey|น้ำผึ้ง|น้ำตาล|sugar|เดเมอรารา|demerara/i.test(nm)) return g2('น้ำเชื่อม', 'syrup');
     if (/มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้ม|orange|ยูซุ|yuzu|น้ำผลไม้|juice/i.test(nm)) return g2('น้ำผลไม้', 'juice');
     /* a finished drink is one ingredient, never a flavour plus soda */
     if (/ginger beer|ginger ale/i.test(nm)) return 'ginger beer';

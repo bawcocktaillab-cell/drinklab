@@ -585,7 +585,7 @@ function rxBaseBottle(typedTh, mod) {
 const RX_BOTTLE_MAP = [
   [/คัมปารี|campari/i, 'liqueur', /campari/i],
   [/ชีนาร์|cynar/i, 'liqueur', /cynar/i],
-  [/อเพอรอล|aperol/i, 'liqueur', /aperol/i],
+  [/อาเปโรล|อเพอรอล|แอปเปอโรล|aperol/i, 'liqueur', /aperol/i],
   [/เฟอร์เนต|fernet/i, 'liqueur', /fernet/i],
   [/ชาร์ทรูสเหลือง|yellow chartreuse/i, 'liqueur', /chartreuse jaune|yellow/i],
   [/ชาร์ทรูสเขียว|green chartreuse/i, 'liqueur', /chartreuse verte|green/i],
@@ -598,7 +598,10 @@ const RX_BOTTLE_MAP = [
   [/แอ็บซินธ์|absinthe/i, 'liqueur', /absinthe/i],
   [/แองกอสตูรา|angostura/i, 'bitters', /angostura aromatic/i],
   [/ออเรนจ์บิทเทอร์ส|orange bitters/i, 'bitters', /orange bitters/i],
-  [/เปย์โชด์|peychaud/i, 'bitters', /peychaud/i]
+  [/เพย์โชด์|เปย์โชด์|peychaud/i, 'bitters', /peychaud/i],
+  [/ทริปเปิลเซก|triple sec|กงโตว์|cointreau/i, 'liqueur', /cointreau|triple sec/i],
+  [/พุนเตเมส|punt e mes/i, 'vermouth', /punt/i],
+  [/ลิลเลต์|lillet/i, 'liqueur', /lillet/i]
 ];
 function rxBottleFor(nameTh) {
   for (const [re, cat, bottleRe] of RX_BOTTLE_MAP) {
@@ -735,7 +738,9 @@ function rxHasDirection(r, parts, dir, extra) {
     case 'spirit': return !!r.sf;
     case 'smoky': return !!(r.smoke || parts.some(p => p.smoke) || RX_SMOKE[r.fam]);
     case 'bitter': return bitterMl >= 10 || dashes >= 2;
-    case 'spicy': return /ขิง|พริก|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|ginger|chilli|chili|pepper|clove|cinnamon|cardamom|nutmeg|anise|spice/i.test(txt);
+    /* heat comes from what was put in the glass, not from the botanicals of the base bottle:
+       a peppery gin is not a spicy drink on its own */
+    case 'spicy': return /ขิง|พริก|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|ginger|chilli|chili|pepper|clove|cinnamon|cardamom|nutmeg|anise|spice/i.test(parts.slice(1).map(p => (p.th || '') + ' ' + (p.en || '')).join(' '));
     case 'sour': return t.acidEq >= 3;
     case 'sweet': return per100 >= 5;
     /* a squeeze of citrus is not a fruit drink: fruity means fruit beyond the lemon or lime */
@@ -948,40 +953,34 @@ function rxBuildCard(c, build, i) {
       const sb = r.fam === 'agave'
         ? rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false)
         : (rxPickBottle('whisky', /islay|ardbeg|laphroaig|lagavulin|caol ila|port charlotte|peated/i, false) || rxIslayBottle(true));
-      if (sb) { p.th = sb.name; p.en = sb.name; p.abv = sb.abv; p.libBottle = true; }
+      if (sb) { p.th = sb.name; p.en = sb.name; p.abv = Number(sb.abv) || p.abv; p.libBottle = true; }
       return;
     }
     if (/เวอร์มุตหวาน|เวอร์มุตแห้ง/.test(p.th)) {
       const v = rxVermouthBottle(/หวาน/.test(p.th));
-      if (v) { p.th = v.name; p.en = v.name; p.libBottle = true; }
+      if (v) { p.th = v.name; p.en = v.name; p.abv = Number(v.abv) || p.abv; p.libBottle = true; }
       return;
     }
     if (/^เมซกัล$|^mezcal$/i.test(p.key || p.th)) {
       const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false);
-      if (mz) { p.th = mz.name; p.en = mz.name; p.abv = mz.abv; p.libBottle = true; }
+      if (mz) { p.th = mz.name; p.en = mz.name; p.abv = Number(mz.abv) || p.abv; p.libBottle = true; }
       return;
     }
     const b = rxBottleFor(p.key || p.th);
-    if (b) { p.th = b.name; p.en = b.name; p.libBottle = true; }
+    if (b) { p.th = b.name; p.en = b.name; p.abv = Number(b.abv) || p.abv; p.libBottle = true; }
     else if (p.role === 'sweet' && !/น้ำเชื่อม|น้ำผึ้ง|syrup|honey/i.test(p.th)) { p.th = 'น้ำเชื่อม' + p.th + ' (ทำเอง)'; p.libBottle = true; }
     else if (/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = p.th + ' (ทำเอง)'; p.libBottle = true; }
   });
 
-  /* no row may be a category: every row is a bottle from the index. A part the index has no
-     bottle for is looked up by its shelf, and dropped when even that finds nothing */
-  for (let i = parts.length - 1; i >= 0; i--) {
+  /* no row may be a category and no ingredient may be swapped: every alcohol row is the
+     bottle the recipe itself names. If the index cannot name it, the card is not offered at
+     all - a White Lady with Campari in place of the triple sec is not a White Lady. */
+  for (let i = 1; i < parts.length; i++) {
     const p = parts[i];
-    if (i === 0 || p.libBottle || p.typed || p.smoke) continue;
-    /* only a part that carries alcohol has to be a bottle: a syrup, a juice or a ginger beer
-       is an ingredient, and naming it is not a false claim about a bottle */
+    if (p.libBottle || p.typed || p.smoke) continue;
     if (p.role === 'sweet' || p.role === 'acid' || p.role === 'egg' || !(p.abv > 0)) continue;
-    const b = rxBottleForCategoryWord(p.key || p.th);
-    if (b) { p.th = b.name; p.en = b.name; p.abv = b.abv || p.abv; p.libBottle = true; }
-    else if ((p.ml || 0) < 10) parts.splice(i, 1);   /* a dash with no bottle is left out; a real pour is not */
-    else p.unresolved = true;
+    p.unresolved = true;                 /* an alcohol row the index cannot name */
   }
-  /* a real pour with no bottle behind it means the card cannot name what is in the glass:
-     that recipe is not offered at all rather than shown with a hole in it */
   if (parts.some(p => p.unresolved)) return null;
 
   /* everything he typed has to be in the glass: it replaces the recipe's own part of the
@@ -1087,7 +1086,8 @@ function rxBuildCard(c, build, i) {
     const txt = (p.key || '') + ' ' + p.th + ' ' + (p.en || '');
     let b = null;
     if (/พีต|peat|islay|smoke/i.test(txt)) {
-      const cand = bar.filter(x => /peat|islay|smoke/i.test((x.style || '') + ' ' + (x.bot || '') + ' ' + (x.name || '')));
+      /* the row has to be a bottle that actually carries peat: a red-label blend is not smoke */
+      const cand = bar.filter(x => RX_PEAT_RE.test((x.name || '') + ' ' + (x.style || '')));
       cand.sort((a, b2) => (/heavily|ardbeg|laphroaig|lagavulin|caol ila|port charlotte/i.test(JSON.stringify(b2)) ? 1 : 0) - (/heavily|ardbeg|laphroaig|lagavulin|caol ila|port charlotte/i.test(JSON.stringify(a)) ? 1 : 0));
       b = cand[0] || null;
     } else if (/เมซกัล|mezcal/i.test(txt)) {
@@ -1146,6 +1146,7 @@ function rxBuildCard(c, build, i) {
      instead of opening a second one with the same name */
   for (let i = parts.length - 1; i > 0; i--) {
     const a = parts[i];
+    if (!a.typed) continue;              /* only what he typed folds into an existing row */
     const key = x => String(rxEnName(x.th || '') || x.th || '').toLowerCase().replace(/[^a-z0-9ก-๙]/g, '');
     const j = parts.findIndex((p, k) => k < i && p.th && a.th && key(p) === key(a));
     if (j < 0) continue;
