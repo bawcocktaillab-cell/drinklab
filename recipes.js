@@ -754,7 +754,17 @@ function rxHasDirection(r, parts, dir, extra) {
   const per100 = t.sugar / Math.max(1, t.total) * 100;
   switch (dir) {
     case 'spirit': return !!r.sf;
-    case 'smoky': return !!(r.smoke || parts.some(p => p.smoke) || RX_SMOKE[r.fam]);
+    /* smoke has to be in the glass: the recipe being a mezcal drink does not make a tequila
+       version smoky, and a swapped base takes the smoke out with it */
+    case 'smoky': {
+      if (parts.some(p => p.smoke)) return true;
+      const smokeTxt = parts.map(p => (p.key || '') + ' ' + (p.th || '') + ' ' + (p.en || '')).join(' ').toLowerCase();
+      if (/เมซกัล|mezcal|พีต|peat|islay|smok|chipotle|มีสกีต|lapsang/.test(smokeTxt)) return true;
+      return parts.some(p => {
+        const b = (S.bar || []).filter(x => x.name === p.th)[0];
+        return !!(b && /mezcal|peated/i.test((b.cat || '') + ' ' + (b.style || '')));
+      });
+    }
     case 'bitter': return bitterMl >= 10 || dashes >= 2;
     /* heat comes from what was put in the glass, not from the botanicals of the base bottle:
        a peppery gin is not a spicy drink on its own */
