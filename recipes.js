@@ -258,7 +258,14 @@ function rxPickBottle(cat, re, preferHeavy) {
   const list = rxBar().filter(b => (!cat || b.cat === cat) && re.test(((b.name || '') + ' ' + (b.style || ''))));
   if (!list.length) return null;
   const abv = b => Number(String(b.abv || '40%').replace('%', '')) || 40;
-  const heavy = b => /heavily peated|heavy peat|peated/i.test(b.style || '') ? 3 : /medium peat/i.test(b.style || '') ? 2 : /light peat/i.test(b.style || '') ? 1 : 0;
+  const heavy = b => {
+    const t = b.style || '';
+    if (/heavily peated|heavy peat/i.test(t)) return 3;
+    if (/medium peat/i.test(t)) return 2;
+    if (/light(ly)? peat/i.test(t)) return 1;
+    if (/peat/i.test(t)) return 2;
+    return 0;
+  };
   const sorted = list.slice().sort((a, b) => preferHeavy ? heavy(b) - heavy(a) : heavy(a) - heavy(b));
   const pick = sorted[0];
   return { name: pick.name, abv: abv(pick), id: pick.id, cat: pick.cat, style: pick.style };
