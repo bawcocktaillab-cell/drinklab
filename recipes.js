@@ -809,6 +809,14 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv, extr
     if (dirs.indexOf('spicy') >= 0) s += (r.tags.indexOf('spicy') >= 0 ? 2.2 : -0.4);
     if (wantSour) s += t.acidEq > 6 ? 1.6 : -1;
     if (r.twoSpirit) return;              /* it needs a bottle the build did not name */
+    /* a recipe that already holds what he typed is the better answer: a cognac + triple sec +
+       lime build should land on the Sidecar before a Sazerac */
+    if ((extra || []).length) {
+      const typed = (extra || []).map(c => String(c.th || ''));
+      const hits = parts.filter((p, i) => i > 0 && typed.some(n => n && (p.th === n || p.key === n))).length;
+      /* how much of the recipe he has already named, not just whether he named anything */
+      if (hits) s += (hits / Math.max(1, parts.length - 1)) * 9;
+    }
     if (spiritKey && r.spirit === spiritKey) s += 2.6;
     else if (spiritKey) s -= 1.4;                 /* a real swap, and the card says so */
     out.push({ r, s, t, parts });
@@ -1015,7 +1023,9 @@ function rxBuildCard(c, build, i) {
     const role = eggy ? 'egg' : c.r === 'sweet' ? 'sweet' : c.r === 'acid' || c.r === 'juice' ? 'acid' : c.r === 'bitter' ? 'bitter' : 'mod';
     /* one typed ingredient takes one part: the next one of the same kind is added,
        never stacked on top of the first, or two of his ingredients would collapse into one */
-    const same = parts.filter((p, i) => i > 0 && !p.smoke && swapped.indexOf(p) < 0 && (p.role === role || (role === 'acid' && p.role === 'wine')));
+    /* a dash is not a slot: bitters keep their dash and a typed ingredient is added, never
+       shrunk into one millilitre */
+    const same = parts.filter((p, i) => i > 0 && !p.smoke && !p.dash && swapped.indexOf(p) < 0 && (p.role === role || (role === 'acid' && p.role === 'wine')));
     const ml = eggy ? 20 : role === 'acid' ? 15 : role === 'bitter' ? 2 : 10;
     if (same.length) {
       const t = same[0];
@@ -1158,6 +1168,14 @@ function rxBuildCard(c, build, i) {
       en: `served in a ${asked.toLowerCase()} rather than the ${r.glass.toLowerCase()} the recipe uses`
     });
   }
+
+  /* a fermented chilli is not a fresh one: it brings salt and a little sourness, and the card
+     says so rather than letting the numbers move quietly */
+  const ferm = parts.filter(p => /พริกหมัก|fermented chill?i/i.test((p.th || '') + ' ' + (p.en || '')))[0];
+  if (ferm) changes.push({
+    th: `${ferm.th} ${ferm.ml} มล. ให้ความเค็มและเปรี้ยวเล็กน้อยต่างจากพริกสด ดีกรีไม่เปลี่ยน`,
+    en: `${ferm.th} at ${ferm.ml} ml brings salt and a little sourness that a fresh chilli does not; the strength does not change`
+  });
 
   /* one bottle, one row: a typed ingredient that is already in the glass tops up that row
      instead of opening a second one with the same name */

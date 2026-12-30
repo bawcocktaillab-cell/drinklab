@@ -156,6 +156,7 @@ aroma|0|0|0|ตะไคร้|lemongrass,ตะไคร้
 aroma|0|5|0|ขิง|ginger,ขิง
 aroma|0|3|0|ข่า|galangal,ข่า
 aroma|0|3|0|ขมิ้น|turmeric,ขมิ้น
+mod|0|2|0.4|พริกหมัก|fermented chilli,fermented chili,พริกหมัก,พริกดอง
 aroma|0|3|0|พริก|chilli,chili,พริก
 aroma|0|0|0|พริกไทย|pepper,พริกไทย
 aroma|0|2|0|อบเชย|cinnamon,อบเชย
@@ -1368,6 +1369,7 @@ function invCard(d, i) {
     if (/ลิเคียว|liqueur|เฮอริ่ง|heering|คูราโซ|cura[cç]ao|มาราสคีโน|maraschino|ชาร์ทรูส|chartreuse|คัมปารี|campari|อามาโร|amaro|แอ็บซินธ์|absinthe|กงโตว์|cointreau|เบเนดิกทีน|b[eé]n[eé]dictine|เฟอร์เนต|fernet|ชีนาร์|cynar|อาเปโรล|aperol|ดรัมบี|drambuie/i.test(nm)) return g2('ลิเคียว', 'liqueur');
     if (/ไวน์|wine|เวอร์มุต|vermouth|เชอร์รี|sherry|ลิลเลต์|lillet/i.test(nm)) return g2('ไวน์ปรุง', 'fortified wine');
     /* fresh produce and spice are neither a liqueur nor a syrup */
+    if (/พริกหมัก|fermented chill?i/i.test(nm)) return g2('พริกหมัก', 'fermented chilli');
     if (/พริก|ขิงสด|chilli|chili|jalape|habanero|chipotle|fresh ginger/i.test(nm)) return g2('เครื่องเทศ', 'spice');
     if (/ออร์เจียต|orgeat|ไซรัป|syrup|น้ำเชื่อม|grenadine|เกรนาดีน|ฮันนี่|honey|น้ำผึ้ง|น้ำตาล|sugar|เดเมอรารา|demerara/i.test(nm)) return g2('น้ำเชื่อม', 'syrup');
     if (/มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้ม|orange|ยูซุ|yuzu|น้ำผลไม้|juice/i.test(nm)) return g2('น้ำผลไม้', 'juice');
