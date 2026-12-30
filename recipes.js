@@ -251,7 +251,7 @@ function rxParts(r) {
     return {
       th: it[0], en: rxEnName(it[0]), ml: it[1], abv: it[2] || 0,
       sugar: it[3] || 0, dash: dash,
-      role: dash ? 'bitter' : (i === 0 ? 'base' : 'mod')
+      role: dash ? 'bitter' : (i === 0 ? 'base' : (/เวอร์มุต|พุนเตเมส|เชอร์รี|พอร์ต|ลิลเลต์/.test(it[0]) ? 'wine' : 'mod'))
     };
   });
 }
@@ -368,7 +368,7 @@ function rxBuildCard(c, build, i) {
     if (sm.th) {
       const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
       parts[0].ml -= take;
-      parts.splice(1, 0, { th: sm.th, en: sm.en, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'mod', smoke: true });
+      parts.splice(1, 0, { th: sm.th, en: sm.en, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true });
       changes.push({
         th: `แบ่ง${typed || parts[0].th} ${take} มล. ออกแล้วใช้${sm.th}แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
         en: `${take} ml of the base is swapped for ${sm.en}, so the smoke arrives without dragging another spirit through the whole glass`
@@ -429,7 +429,7 @@ function rxBuildCard(c, build, i) {
     en: `Adapted from the ${r.en} (${r.src[1]})` + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : ' · nothing changed')
   };
   d.method = bothLangs(() => rxMethod(d, r.method));
-  d.steps = bothLangs(() => rxSteps(d, r.method));
+  d.steps = rxSteps(d, r.method);
   d.garnish = { th: r.gar[0], en: r.gar[1] };
   d.jobs = {
     th: parts.map(p => `${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} — ${(RX_JOB[p.th] || ['', ''])[0] || 'ให้กลิ่นและเนื้อกับแก้ว'}`),
@@ -491,8 +491,9 @@ function rxWhy(d, r, parts) {
   }
   out.push(g2(`ทุกตัวมีปริมาณถึงระดับที่รับรู้ได้ ไม่มีตัวไหนใส่ให้ครบช่อง${parts.some(p => p.smoke) ? ' และควันมาจากวิสกี้พีตที่แทนเหล้าฐานบางส่วน ไม่ใช่ของตกแต่ง' : ''}`,
     `Every part is at a level you can taste; nothing is in the glass just to fill a slot${parts.some(p => p.smoke) ? ', and the smoke comes from peated malt standing in for part of the base, not from a garnish' : ''}`));
-  out.push(g2(`เสิร์ฟในแก้ว${glassTH(d.glass) || d.glass} เพราะ${GLASS_WHY[d.glass] || 'เข้ากับสไตล์นี้'}`,
-    `Served in a ${String(d.glass).toLowerCase()} because ${GLASS_WHY_EN[d.glass] || 'it suits this shape'}`));
+  const up = /Coupe|Copita/.test(d.glass);
+  out.push(g2(`เสิร์ฟในแก้ว${glassTH(d.glass) || d.glass} เพราะ` + (up ? 'ไม่มีน้ำแข็งในแก้ว ดีกรีและกลิ่นจึงอยู่ครบจนถึงแก้วสุดท้าย' : 'น้ำแข็งก้อนใหญ่ทำให้เย็นและเจือจางช้า ดีกรีจึงค่อย ๆ เปิด'),
+    `Served in a ${String(d.glass).toLowerCase()} because ` + (up ? 'there is no ice in the glass, so the strength and the aroma stay intact to the last sip' : 'a big rock keeps it cold and dilutes it slowly, so the strength opens as you drink')));
   return out;
 }
 

@@ -1073,8 +1073,8 @@ function invWhyList(d, bal, dirs, comps) {
 }
 
 /* ---------------- one drink, end to end ---------------- */
-const ROLE_TH = { base: 'ฐาน', acid: 'กรด', sweet: 'หวาน', mod: 'ลิเคียว', aroma: 'กลิ่น', accent: 'กลิ่น', accent2: 'กลิ่นเสริม', fizz: 'โซดา', bitter: 'ขม', juice: 'น้ำผลไม้', dairy: 'เนื้อ', egg: 'เนื้อ' };
-const ROLE_EN = { base: 'base', acid: 'acid', sweet: 'sweet', mod: 'liqueur', aroma: 'aroma', accent: 'accent', accent2: 'accent', fizz: 'soda', bitter: 'bitter', juice: 'juice', dairy: 'cream', egg: 'egg' };
+const ROLE_TH = { base: 'ฐาน', acid: 'กรด', sweet: 'หวาน', mod: 'ลิเคียว', wine: 'ไวน์ปรุง', spirit2: 'เหล้ารอง', aroma: 'กลิ่น', accent: 'กลิ่น', accent2: 'กลิ่นเสริม', fizz: 'โซดา', bitter: 'ขม', juice: 'น้ำผลไม้', dairy: 'เนื้อ', egg: 'เนื้อ' };
+const ROLE_EN = { base: 'base', acid: 'acid', sweet: 'sweet', mod: 'liqueur', wine: 'fortified wine', spirit2: 'second spirit', aroma: 'aroma', accent: 'accent', accent2: 'accent', fizz: 'soda', bitter: 'bitter', juice: 'juice', dairy: 'cream', egg: 'egg' };
 const GLASS_WHY = {
   'Coupe': 'เป็นซาวร์ที่ไม่มีน้ำแข็งในแก้ว ดื่มเร็วและไม่เจือจางเพิ่ม',
   'Rocks': 'มีน้ำแข็งก้อนใหญ่ในแก้ว เย็นต่อเนื่องและเจือจางช้า',
