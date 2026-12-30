@@ -1111,8 +1111,8 @@ function viewSpirits() {
     <a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a>
   </div>
   <div class="hint" style="margin:10px 0 4px">${esc(g2(
-    `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${catList().reduce((a, c) => a + (Number(c.brands) || 0), 0) + rumBrands.length} ขวด (รวมรัม) ไม่ใช่จำนวนสูตร`,
-    `The numbers here count every bottle in the index: ${catList().reduce((a, c) => a + (Number(c.brands) || 0), 0) + rumBrands.length} bottles including rum, not recipes`))}</div>
+    `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${((CATS.search || []).length + rumBrands.length)} ขวด (รวมรัม) ไม่ใช่จำนวนสูตร`,
+    `The numbers here count every bottle in the index: ${((CATS.search || []).length + rumBrands.length)} bottles including rum, not recipes`))}</div>
   <div class="cards">${rows}</div>
   ${mods.length ? `<div class="group-head" style="margin-top:26px"><h2>${esc(g2('ตัวปรับรส ไม่ใช่เหล้า', 'Modifiers, not spirits'))}</h2>
     <div class="group-meta"><span class="group-count">${esc(g2('ดีกรีต่ำ 15-16.5% · เก็บในตู้เย็นหลังเปิด', 'Low ABV 15-16.5% · fridge after opening'))}</span></div></div>
