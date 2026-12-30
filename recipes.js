@@ -205,6 +205,20 @@ const RX_LIB = [
     tags: ['sweet', 'boozy'], src: ['ฮาร์วาร์ด คลับนิวยอร์ก ทศวรรษ 1890', 'the Harvard, a New York club drink of the 1890s'],
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['คอนยัค', 45, 40], ['เวอร์มุตหวาน', 30, 16, 14], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+
+  /* ---------------- grappa ---------------- */
+  { id: 'grappino', th: 'กรัปปิโน', en: 'Grappino', fam: 'grappa', spirit: 'grappa', method: 'build', glass: 'Rocks', dil: 1.02, sf: 1,
+    tags: ['boozy'], src: ['อิตาลี แก้วเล็กหลังอาหาร ธรรมเนียมดั้งเดิม', 'Italy: the small after-dinner glass, traditional'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือเมล็ดกาแฟหนึ่งเมล็ด', 'a lemon peel expressed and discarded, or one coffee bean'],
+    sp: [['กราปปา', 50, 40]] },
+  { id: 'grappasour', th: 'กราปปาซาวร์', en: 'Grappa Sour', fam: 'grappa', spirit: 'grappa', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'sweet'], src: ['ซาวร์แบบอิตาลีที่ใช้กราปปาเป็นฐาน สูตรมาตรฐานของบาร์', 'the Italian sour template built on grappa, standard bar practice'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['กราปปา', 50, 40], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50]] },
+  { id: 'resentin', th: 'เรเซนติน', en: 'Resentin', fam: 'grappa', spirit: 'grappa', method: 'build', glass: 'Rocks', dil: 1.05, sf: 1,
+    tags: ['bitter', 'boozy'], src: ['เวนิส ธรรมเนียมล้างแก้วด้วยกราปปาและอามาโร', 'Venice: the glass rinsed with grappa and amaro'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['กราปปา', 30, 40], ['อามาโร', 30, 24, 20]] },
   /* ---------------- vodka ---------------- */
   { id: 'vodkamartini', th: 'วอดก้ามาร์ตินี', en: 'Vodka Martini', fam: 'vodka', spirit: 'vodka', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
     tags: ['boozy'], src: ['มาร์ตินีที่เปลี่ยนจินเป็นวอดก้า กลางศตวรรษที่ 20', 'a Martini with vodka, mid 20th century'],
@@ -411,6 +425,7 @@ const RX_FAM = {
   'รัม': 'rum', 'rum': 'rum',
   'เตกีลา': 'agave', 'เมซกัล': 'agave', 'tequila': 'agave', 'mezcal': 'agave',
   'คอนยัค': 'brandy', 'บรั่นดี': 'brandy', 'cognac': 'brandy', 'brandy': 'brandy',
+  'กราปปา': 'grappa', 'แกรปปา': 'grappa', 'grappa': 'grappa',
   'วอดก้า': 'vodka', 'vodka': 'vodka'
 };
 /* the typed spirit, as a key the library uses */
@@ -450,6 +465,7 @@ const RX_SMOKE = {
   agave: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 },
   gin: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 8, abv: 43 },
   brandy: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 8, abv: 43 },
+  grappa: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 8, abv: 43 },
   vodka: { th: 'วิสกี้พีต', en: 'peated Islay malt', ml: 8, abv: 43 }
 };
 
@@ -515,7 +531,8 @@ function rxBaseBottle(typedTh, mod) {
     [/เมซกัล|mezcal/, 'mezcal', /espadin|espadín|mezcal/i],
     [/คอนยัค|cognac/, 'cognac', /vsop|vs\b/i],
     [/บรั่นดี|brandy/, 'cognac', /brandy|cognac/i],
-    [/วอดก้า|vodka/, 'vodka', /vodka/i]
+    [/วอดก้า|vodka/, 'vodka', /vodka/i],
+    [/กราปปา|grappa/, 'grappa', /grappa/i]
   ];
   for (const [re, cat, sty, excl] of map) {
     if (!re.test(t) && !re.test(typedTh || '')) continue;
@@ -643,7 +660,7 @@ function rxCheck(parts, r) {
 /* a direction is a promise about the glass: if spicy is picked, the drink has to carry
    something hot or aromatic, or it is not an answer to this build */
 const RX_SPICE_RE = /พริก|ขิง|พริกไทย|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|chilli|chili|pepper|ginger|clove|cinnamon|cardamom|nutmeg|anise|spice/i;
-const RX_FAM_CATS = { gin: ['gin'], rum: ['rum'], whisky: ['whisky'], agave: ['tequila', 'mezcal'], brandy: ['cognac', 'brandy'], vodka: ['vodka'] };
+const RX_FAM_CATS = { gin: ['gin'], rum: ['rum'], whisky: ['whisky'], agave: ['tequila', 'mezcal'], brandy: ['cognac', 'brandy'], vodka: ['vodka'], grappa: ['grappa'] };
 function rxSpicyBottle(fam) {
   const cats = RX_FAM_CATS[fam] || [];
   const bar = (S.bar || []).filter(b => cats.indexOf(String(b.cat || '').toLowerCase()) >= 0);
@@ -744,8 +761,8 @@ function rxSignature(r) {
   return mods.sort().join('+') + '|' + (r.spirit || '') + '|' + r.glass + '|' + r.method;
 }
 
-function famThOf(fam) { return { gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', agave: 'เตกีลา/เมซกัล', brandy: 'คอนยัค', vodka: 'วอดก้า' }[fam] || ''; }
-function famEnOf(fam) { return { gin: 'gin', rum: 'rum', whisky: 'whisky', agave: 'tequila/mezcal', brandy: 'cognac', vodka: 'vodka' }[fam] || ''; }
+function famThOf(fam) { return { gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', agave: 'เตกีลา/เมซกัล', brandy: 'คอนยัค', vodka: 'วอดก้า', grappa: 'กราปปา' }[fam] || ''; }
+function famEnOf(fam) { return { gin: 'gin', rum: 'rum', whisky: 'whisky', agave: 'tequila/mezcal', brandy: 'cognac', vodka: 'vodka', grappa: 'grappa' }[fam] || ''; }
 function rxBuildCard(c, build, i) {
   const r = c.r;
   const parts = c.parts.map(p => Object.assign({}, p));
@@ -974,7 +991,7 @@ function rxBuildCard(c, build, i) {
     en: parts.map(p => `${p.en} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} — ${(RX_JOB[p.key || p.th] || ['', ''])[1] || 'flavour and body'}`)
   };
   d.tasteLine = rxTaste(parts, r);
-  d.styleLabel = (r.fam === 'whisky' ? 'วิสกี้' : r.fam === 'gin' ? 'จิน' : r.fam === 'rum' ? 'รัม' : r.fam === 'agave' ? 'อากาเว' : r.fam === 'brandy' ? 'บรั่นดี' : 'วอดก้า') + ' · ' + (r.method === 'stir' ? 'คน' : r.method === 'shake' ? 'เขย่า' : 'เท');
+  d.styleLabel = (r.fam === 'whisky' ? 'วิสกี้' : r.fam === 'gin' ? 'จิน' : r.fam === 'rum' ? 'รัม' : r.fam === 'agave' ? 'อากาเว' : r.fam === 'brandy' ? 'บรั่นดี' : r.fam === 'grappa' ? 'กราปปา' : 'วอดก้า') + ' · ' + (r.method === 'stir' ? 'คน' : r.method === 'shake' ? 'เขย่า' : 'เท');
   d.styleLabelEn = (r.fam.charAt(0).toUpperCase() + r.fam.slice(1)) + ' · ' + (r.method === 'stir' ? 'stirred' : r.method === 'shake' ? 'shaken' : 'built');
   d.why = bothLangs(() => rxWhy(d, r, parts));
   d.need = {
