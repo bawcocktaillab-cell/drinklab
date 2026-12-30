@@ -1029,7 +1029,9 @@ function rxBuildCard(c, build, i) {
     const ml = eggy ? 20 : role === 'acid' ? 15 : role === 'bitter' ? 2 : 10;
     if (same.length) {
       const t = same[0];
-      changes.push({
+      /* nothing changed when he typed what the recipe already uses: no line about it */
+      const sameThing = String(c.th) === String(t.th) || String(c.th) === String(t.key || '');
+      if (!sameThing) changes.push({
         th: `ใช้ ${c.th} ${t.ml} มล. แทน ${t.th} ตามที่พิมพ์`,
         en: `${c.en || c.th} ${t.ml} ml goes in where the ${t.en} was, because you asked for it`
       });
@@ -1173,8 +1175,8 @@ function rxBuildCard(c, build, i) {
      says so rather than letting the numbers move quietly */
   const ferm = parts.filter(p => /พริกหมัก|fermented chill?i/i.test((p.th || '') + ' ' + (p.en || '')))[0];
   if (ferm) changes.push({
-    th: `${ferm.th} ${ferm.ml} มล. ให้ความเค็มและเปรี้ยวเล็กน้อยต่างจากพริกสด ดีกรีไม่เปลี่ยน`,
-    en: `${ferm.th} at ${ferm.ml} ml brings salt and a little sourness that a fresh chilli does not; the strength does not change`
+    th: `${ferm.th} ${ferm.ml} มล. ให้ความเค็มและความเปรี้ยวจากการหมัก ซึ่งพริกสดไม่มี`,
+    en: `${ferm.ml} ml of fermented chilli brings the salt and sourness of the ferment, which a fresh chilli does not have`
   });
 
   /* one bottle, one row: a typed ingredient that is already in the glass tops up that row
