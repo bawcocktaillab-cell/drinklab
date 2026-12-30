@@ -623,7 +623,10 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const typedRaw = spiritWord ? String(spiritWord.raw || '').trim() : '';
   const baseName = base ? base.name : (typedRaw || 'จิน');
   const baseAbv = base ? invAbvOf(base) : (spiritWord ? (spiritWord.abv || 40) : 40);
-  const baseEn = base ? base.name : (typedRaw && !GENERIC_SPIRIT.test(typedRaw) ? typedRaw : (spiritWord ? (spiritWord.en || enOf(typedRaw)) : 'gin'));
+  const typedThai = /[\u0E00-\u0E7F]/.test(typedRaw);
+  const baseEn = base ? base.name
+    : typedThai ? (enOf(typedRaw) || typedRaw)
+      : (typedRaw && !GENERIC_SPIRIT.test(typedRaw) ? typedRaw : (spiritWord ? (spiritWord.en || 'gin') : 'gin'));
 
   const mods = comps.filter(c => c.r === 'mod');
   const wineRe = /vermouth|sherry|port|lillet|sake|เวอร์มุต|เชอร์รี|พอร์ต|ลิลเลต์|สาเก/i;
@@ -694,7 +697,10 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const baseAbv = base ? invAbvOf(base) : (spiritWord ? (spiritWord.abv || 40) : 40);
   /* a typed bottle name is a proper name: it reads the same in both languages. Only a generic
      spirit word gets translated, and only then does the ingredient lexicon get a say. */
-  const baseEn = base ? base.name : (typedRaw && !GENERIC_SPIRIT.test(typedRaw) ? typedRaw : (spiritWord ? (spiritWord.en || enOf(typedRaw)) : 'rum'));
+  const typedThai = /[\u0E00-\u0E7F]/.test(typedRaw);
+  const baseEn = base ? base.name
+    : typedThai ? (enOf(typedRaw) || typedRaw)
+      : (typedRaw && !GENERIC_SPIRIT.test(typedRaw) ? typedRaw : (spiritWord ? (spiritWord.en || 'rum') : 'rum'));
   let baseMl = (st.base[0] + st.base[1]) / 2;
 
   /* acid: a fruit juice on its own is not acid enough for a sour, so lime or
@@ -932,7 +938,10 @@ function invThTitle(t) {
 }
 function invName(d, dirs) {
   if (d.sf) {
-    const wine = d.parts.filter(p => p.role === 'mod')[0];
+    /* the part that carries the drink names it: a Manhattan and a Boulevardier over the same
+       vermouth were printing the same title */
+    const modsBySize = d.parts.filter(p => p.role === 'mod').sort((a, b) => b.ml - a.ml);
+    const wine = modsBySize[0] || d.parts.filter(p => p.role === 'accent2')[0];
     const baseWord = d.base
       ? d.base.name.split(' ').filter(w => !/^[&+]/.test(w)).slice(0, 2).join(' ')
       : String(d.baseName || '').trim();
