@@ -130,7 +130,7 @@ const RX_LIB = [
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือมะกอกหนึ่งลูก', 'a lemon peel expressed and discarded, or one olive'],
     sp: [['จิน', 60, 42], ['เวอร์มุตแห้ง', 10, 15, 3], ['ออเรนจ์บิทเทอร์ส', 1, 40, 0, 'd']] },
   { id: 'smokymartini', th: 'สโมกี มาร์ตินี', en: 'Smoky Martini', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1, smoke: 1,
-    tags: ['smoky', 'boozy', 'herbal'], src: ['มาร์ตินีแบบใหม่ที่ใช้วิสกี้พีตแทนจินบางส่วน', 'a modern Martini variant with peated whisky in place of part of the gin'],
+    tags: ['smoky', 'boozy', 'herbal'], src: ['Martini ที่ใช้วิสกี้พีตแทนจินบางส่วน ทศวรรษ 2000 — ไม่มีสูตรต้นตำรับเดียวที่ชี้ได้', 'a modern Martini variant with peated whisky in place of part of the gin, 2000s — no single published original'],
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['จิน', 60, 42], ['เวอร์มุตแห้ง', 10, 15, 3], ['วิสกี้พีต', 5, 43]] },
   { id: 'negroni', th: 'เนโกรนี', en: 'Negroni', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
@@ -183,7 +183,7 @@ const RX_LIB = [
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['เตกีลา', 45, 40], ['คัมปารี', 15, 25, 20], ['เวอร์มุตหวาน', 15, 16, 12], ['แองกอสตูรา', 2, 45, 0, 'd']] },
   { id: 'mezcalnegroni', th: 'เมซกัลเนโกรนี', en: 'Mezcal Negroni', fam: 'agave', spirit: 'mezcal', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1, smoke: 1,
-    tags: ['smoky', 'bitter', 'boozy'], src: ['เนโกรนีที่เปลี่ยนจินเป็นเมซกัล', 'a Negroni with mezcal in place of the gin'],
+    tags: ['smoky', 'bitter', 'boozy'], src: ['Negroni (ฟลอเรนซ์ 1919) ที่เปลี่ยนจินเป็นเมซกัล — สมัยนิยม mezcal ราวทศวรรษ 2010', 'a Negroni (Florence, 1919) with mezcal in place of the gin, a 2010s bar habit'],
     gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้ววางพาดปากแก้ว', 'an orange peel expressed and laid across the rim'],
     sp: [['เมซกัล', 30, 45], ['คัมปารี', 30, 25, 20], ['เวอร์มุตหวาน', 30, 16, 14]] },
 
@@ -216,7 +216,7 @@ const RX_LIB = [
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
     sp: [['กราปปา', 50, 40], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50]] },
   { id: 'resentin', th: 'เรเซนติน', en: 'Resentin', fam: 'grappa', spirit: 'grappa', method: 'build', glass: 'Rocks', dil: 1.05, sf: 1,
-    tags: ['bitter', 'boozy'], src: ['เวนิส ธรรมเนียมล้างแก้วด้วยกราปปาและอามาโร', 'Venice: the glass rinsed with grappa and amaro'],
+    tags: ['bitter', 'boozy'], src: ['เวนิส ราวทศวรรษ 1950 — ธรรมเนียมล้างแก้วด้วยกราปปาและอามาโร (ที่มาไม่ชัดเจน)', 'Venice, c. 1950s: the glass rinsed with grappa and amaro (the record is not settled)'],
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
     sp: [['กราปปา', 30, 40], ['อามาโร', 30, 24, 20]] },
   /* ---------------- vodka ---------------- */
@@ -235,7 +235,7 @@ const RX_LIB = [
 
   /* ---- sours and fruit drinks that fill the sweet, sour and fruity directions ---- */
   { id: 'beesknees', th: 'บีส์นีส', en: "Bee's Knees", fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
-    tags: ['sour', 'sweet'], src: ['ยุคโปรหิบิชัน สหรัฐอเมริกา', 'Prohibition era, United States'],
+    tags: ['sour', 'sweet'], src: ['ยุคโปรหิบิชัน สหรัฐอเมริกา 1920-1933', 'Prohibition era, United States, 1920-1933'],
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
     sp: [['จิน', 60, 44], ['มะนาว', 20, 0, 2.5, 1], ['น้ำผึ้ง', 15, 0, 75]] },
   { id: 'whitelady', th: 'ไวต์เลดี', en: 'White Lady', fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
@@ -243,7 +243,7 @@ const RX_LIB = [
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
     sp: [['จิน', 40, 44], ['ทริปเปิลเซก', 20, 20, 30], ['มะนาว', 20, 0, 2.5, 1]] },
   { id: 'pinklady', th: 'พิงก์เลดี', en: 'Pink Lady', fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
-    tags: ['sour', 'fruity'], src: ['นิวยอร์ก ก่อนยุคโปรหิบิชัน', 'New York, before Prohibition'],
+    tags: ['sour', 'fruity'], src: ['นิวยอร์ก ราวปี 1912 ก่อนยุคโปรหิบิชัน', 'New York, c. 1912, before Prohibition'],
     gar: ['เชอร์รีหนึ่งลูก', 'one cherry'],
     sp: [['จิน', 45, 44], ['มะนาว', 20, 0, 2.5, 1], ['เกรนาดีน', 15, 0, 60]] },
   { id: 'marypickford', th: 'แมรี พิกฟอร์ด', en: 'Mary Pickford', fam: 'rum', spirit: 'rum', method: 'shake', glass: 'Coupe', dil: 1.2,
@@ -299,7 +299,7 @@ const RX_LIB = [
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lime peel expressed and discarded'],
     sp: [['เมซกัล', 22.5, 45], ['อาเปโรล', 22.5, 11, 24], ['ชาร์ทรูสเหลือง', 22.5, 40, 25], ['มะนาว', 22.5, 0, 2.5, 1]] },
   { id: 'sidecar', th: 'ไซด์คาร์', en: 'Sidecar', fam: 'brandy', spirit: 'cognac', method: 'shake', glass: 'Coupe', dil: 1.2,
-    tags: ['sour'], src: ['ปารีสหรือลอนดอน ราวสงครามโลกครั้งที่หนึ่ง', 'Paris or London, around the First World War'],
+    tags: ['sour'], src: ['ปารีสหรือลอนดอน ราวปี 1919 (ที่มาไม่ชัดเจน)', 'Paris or London, c. 1919 (the record is not settled)'],
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
     sp: [['คอนยัค', 50, 40], ['ทริปเปิลเซก', 20, 20, 30], ['มะนาว', 20, 0, 2.5, 1]] },
   { id: 'betweensheets', th: 'บีทวีนเดอะชีตส์', en: 'Between the Sheets', fam: 'brandy', spirit: 'cognac', method: 'shake', glass: 'Coupe', dil: 1.2,
@@ -333,7 +333,7 @@ const RX_LIB = [
     sp: [['วอดก้า', 45, 40], ['แครนเบอร์รี', 90, 0, 12, 1], ['น้ำเกรปฟรุต', 45, 0, 8, 1]] },
 
   { id: 'cloverclub', th: 'โคลเวอร์คลับ', en: 'Clover Club', fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
-    tags: ['sour', 'fruity'], src: ['ฟิลาเดลเฟีย ก่อนยุคโปรหิบิชัน', 'Philadelphia, before Prohibition'],
+    tags: ['sour', 'fruity'], src: ['ฟิลาเดลเฟีย ราวปี 1910 ก่อนยุคโปรหิบิชัน', 'Philadelphia, c. 1910, before Prohibition'],
     gar: ['ราสป์เบอร์รีหนึ่งลูก', 'one raspberry'],
     sp: [['จิน', 45, 44], ['มะนาว', 20, 0, 2.5, 1], ['ราสป์เบอร์รี', 15, 0, 55]] },
   { id: 'fishhouse', th: 'ฟิชเฮาส์พันช์', en: 'Fish House Punch', fam: 'brandy', spirit: 'cognac', method: 'build', glass: 'Rocks', dil: 1.1,
@@ -704,9 +704,10 @@ function rxSpicyBottle(fam) {
   return hit[0] || null;
 }
 function rxSpiceAccent() {
-  /* a real bottle that carries heat for any spirit, bought for this purpose */
-  const b = rxPickBottle('ancho', /ancho reyes/i, false);
-  return b ? { name: b.name, abv: b.abv, libBottle: true } : { name: 'Ancho Reyes Clásico', abv: '40%', libBottle: false };
+  /* heat has to come off the shelf the app can name: no bottle in the index, no row */
+  const b = rxPickBottle('ancho', /ancho reyes/i, false)
+    || rxPickBottle('liqueur', /ancho|chili|พริก/i, false);
+  return b ? { name: b.name, abv: b.abv, libBottle: true } : null;
 }
 function rxHasDirection(r, parts, dir, extra) {
   if (extra && extra.length) {
@@ -1070,10 +1071,11 @@ function rxBuildCard(c, build, i) {
     } else {
       const ac = rxSpiceAccent();
       const ml = 10;
-      parts.splice(1, 0, { th: ac.name, en: ac.name, key: ac.name, ml: ml, abv: Number(String(ac.abv).replace('%', '')) || 0, sugar: 12, acid: 0, role: 'mod', libBottle: !!ac.libBottle, typed: true });
-      changes.push({
-        th: `เพิ่ม ${ac.name} ${ml} มล. ให้เผ็ดจริง` + (ac.libBottle ? '' : ' (ยังไม่มีขวดนี้ในบาร์ ต้องซื้อ)'),
-        en: `${ac.name} ${ml} ml goes in for real heat` + (ac.libBottle ? '' : ' (not on your shelf yet)')
+      if (!ac) { /* nothing on the shelf carries heat: no invented row, no heat */ }
+      else parts.splice(1, 0, { th: ac.name, en: ac.name, key: ac.name, ml: ml, abv: Number(String(ac.abv).replace('%', '')) || 0, sugar: 12, acid: 0, role: 'mod', libBottle: !!ac.libBottle, typed: true });
+      if (ac) changes.push({
+        th: `เพิ่ม ${ac.name} ${ml} มล. ให้เผ็ดจริง`,
+        en: `${ac.name} ${ml} ml goes in for real heat`
       });
     }
   }
@@ -1421,10 +1423,16 @@ function invFromLibrary() {
       d.name = nm.en; d.nameTh = nm.th;
     }
     if (usedNames[d.name]) {
-      /* last resort: the glass tells them apart, and it is still a name you can print */
-      const g = String(d.glass || 'Cocktail');
-      d.name = (d.name + ' ' + g).trim();
-      d.nameTh = (d.nameTh + ' ' + (glassTH(g) || g)).trim();
+      /* last resort: the ingredient that actually differs, never the glass (a shaken sour
+         called Highball is a name that lies about how it is made) */
+      const other = usedNames[d.name];
+      const mine = d.parts.map(p => (p.th || '') + ' ' + (p.en || '')).join(' ');
+      const theirs = other && other.parts ? other.parts.map(p => (p.th || '') + ' ' + (p.en || '')).join(' ') : '';
+      const diff = d.parts.filter(p => theirs.indexOf(p.th) < 0).map(p => rxShortWord({ th: p.th, en: p.en })).filter(Boolean)[0];
+      if (diff) {
+        d.name = (d.name + ' ' + diff.en).trim();
+        d.nameTh = (d.nameTh + ' ' + diff.th).trim();
+      }
     }
     usedNames[d.name] = d;
   });
