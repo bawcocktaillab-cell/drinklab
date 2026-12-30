@@ -717,6 +717,14 @@ function onClick(e) {
     render();
     return;
   }
+  const setBand = t.closest('[data-setband]');
+  if (setBand) {
+    S.mixer.strs = [setBand.dataset.setband];
+    S.invBandOffer = null;
+    S.invResults = invAll();
+    render();
+    return;
+  }
   const pickSpirit = t.closest('[data-pickspirit]');
   if (pickSpirit) {
     if (!S.mixer.slots) S.mixer.slots = {};

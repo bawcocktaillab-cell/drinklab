@@ -1404,8 +1404,11 @@ function invResultsHTML() {
     /* an unreadable spirit word must not be a dead end: give him buttons, keep the rest */
     const picks = (S.invSpiritPick || []).map(sp =>
       `<button type="button" class="chip" data-pickspirit="${esc(sp)}">${esc(sp)}</button>`).join(' ');
+    const offer = S.invBandOffer
+      ? `<div style="margin-top:12px"><button type="button" class="chip gold" data-setband="${esc(S.invBandOffer.band)}">${esc(g2('ลอง ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name, 'Try ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name))}</button></div>`
+      : '';
     const box = picks ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">${picks}</div>` : '';
-    return `<div class="empty">${esc(gap || u('inv.empty'))}${box}</div>`;
+    return `<div class="empty">${esc(gap || u('inv.empty'))}${box}${offer}</div>`;
   }
   return short + list.map(invCard).join('');
 }

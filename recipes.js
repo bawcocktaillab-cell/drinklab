@@ -636,10 +636,18 @@ function rxSpiceAccent() {
 function rxHasDirection(r, parts, dir, extra) {
   if (extra && extra.length) {
     const ex = extra.map(c => (c.th || '') + ' ' + (c.raw || '') + ' ' + (c.en || '')).join(' ').toLowerCase();
+    /* an ingredient he typed carries its own taste: raspberry is fruity whatever slot it
+       landed in, and telling him he typed nothing fruity would be a lie */
+    const FRUITY = /ราสป์เบอร์รี|สับปะรด|เสาวรส|ส้ม|เกรปฟรุต|แครนเบอร์รี|องุ่น|แอปเปิล|พีช|เชอร์รี|ทับทิม|กล้วย|มะพร้าว|มะม่วง|ลิ้นจี่|raspberry|pineapple|passion|orange|grapefruit|cranberry|grape|apple|peach|cherry|pomegranate|banana|coconut|mango|lychee/i;
+    const SOUR = /มะนาว|เลมอน|ส้ม|เกรปฟรุต|เสาวรส|สับปะรด|lime|lemon|orange|grapefruit|passion|pineapple|yuzu/i;
+    const SWEET = /น้ำเชื่อม|น้ำผึ้ง|เกรนาดีน|น้ำตาล|ราสป์เบอร์รี|ทับทิม|syrup|honey|grenadine|sugar|raspberry/i;
     if (dir === 'spicy' && /ขิง|พริก|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|ginger|chilli|chili|pepper|clove|cinnamon|cardamom|nutmeg|anise|spice/i.test(ex)) return true;
-    if (dir === 'sweet' && extra.some(c => c.r === 'sweet')) return true;
+    if (dir === 'sweet' && (SWEET.test(ex) || extra.some(c => c.r === 'sweet'))) return true;
     if (dir === 'bitter' && extra.some(c => c.r === 'bitter')) return true;
-    if ((dir === 'sour' || dir === 'fruity') && extra.some(c => c.r === 'acid' || c.r === 'juice')) return true;
+    /* an egg white is texture: it is neither sour nor fruit */
+    const wet = extra.filter(c => !/ไข่|egg/i.test((c.th || '') + ' ' + (c.raw || '') + ' ' + (c.en || '')));
+    if (dir === 'sour' && (SOUR.test(ex) || wet.some(c => c.r === 'acid' || c.r === 'juice'))) return true;
+    if (dir === 'fruity' && (FRUITY.test(ex) || wet.some(c => c.r === 'acid' || c.r === 'juice'))) return true;
     if (dir === 'smoky' && /เมซกัล|mezcal|พีต|peat|smok/i.test(ex)) return true;
   }
   const txt = parts.map(p => (p.key || '') + ' ' + p.th + ' ' + (p.en || '')).join(' ').toLowerCase();
@@ -714,6 +722,8 @@ function rxSignature(r) {
   return mods.sort().join('+') + '|' + (r.spirit || '') + '|' + r.glass + '|' + r.method;
 }
 
+function famThOf(fam) { return { gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', agave: 'เตกีลา/เมซกัล', brandy: 'คอนยัค', vodka: 'วอดก้า' }[fam] || ''; }
+function famEnOf(fam) { return { gin: 'gin', rum: 'rum', whisky: 'whisky', agave: 'tequila/mezcal', brandy: 'cognac', vodka: 'vodka' }[fam] || ''; }
 function rxBuildCard(c, build, i) {
   const r = c.r;
   const parts = c.parts.map(p => Object.assign({}, p));
@@ -775,11 +785,12 @@ function rxBuildCard(c, build, i) {
   const swapped = [];
   (build.extra || []).forEach(c => {
     if (!c || !c.th) return;
-    const role = c.r === 'sweet' ? 'sweet' : c.r === 'acid' || c.r === 'juice' ? 'acid' : c.r === 'bitter' ? 'bitter' : 'mod';
+    const eggy = /ไข่ขาว|ไข่แดง|egg white|egg yolk/i.test((c.th || '') + ' ' + (c.raw || '') + ' ' + (c.en || ''));
+    const role = eggy ? 'egg' : c.r === 'sweet' ? 'sweet' : c.r === 'acid' || c.r === 'juice' ? 'acid' : c.r === 'bitter' ? 'bitter' : 'mod';
     /* one typed ingredient takes one part: the next one of the same kind is added,
        never stacked on top of the first, or two of his ingredients would collapse into one */
     const same = parts.filter((p, i) => i > 0 && !p.smoke && swapped.indexOf(p) < 0 && (p.role === role || (role === 'acid' && p.role === 'wine')));
-    const ml = role === 'acid' ? 15 : role === 'bitter' ? 2 : 10;
+    const ml = eggy ? 20 : role === 'acid' ? 15 : role === 'bitter' ? 2 : 10;
     if (same.length) {
       const t = same[0];
       changes.push({
@@ -787,10 +798,10 @@ function rxBuildCard(c, build, i) {
         en: `${c.en || c.th} ${t.ml} ml goes in where the ${t.en} was, because you asked for it`
       });
       t.th = c.th; t.en = c.en || c.th; t.key = c.th; t.typed = true;
-      t.abv = c.abv || 0; t.sugar = c.sugar || 0; t.acid = c.acid || 0; t.libBottle = true;
+      t.abv = eggy ? 0 : (c.abv || 0); t.sugar = eggy ? 0 : (c.sugar || 0); t.acid = eggy ? 0 : (c.acid || 0); t.libBottle = true;
       swapped.push(t);
     } else {
-      const added = { th: c.th, en: c.en || c.th, key: c.th, ml: ml, abv: c.abv || 0, sugar: c.sugar || 0, acid: c.acid || 0, role: role, libBottle: true, typed: true };
+      const added = { th: c.th, en: c.en || c.th, key: c.th, ml: ml, abv: eggy ? 0 : (c.abv || 0), sugar: eggy ? 0 : (c.sugar || 0), acid: eggy ? 0 : (c.acid || 0), role: role, libBottle: true, typed: true };
       parts.push(added);
       swapped.push(added);
       changes.push({
@@ -1146,12 +1157,48 @@ function invFromLibrary() {
     S.invShort = bothLangs(() => g2(
       `ขอ ${want} ได้ ${out.length} — คลังมีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ ขาดสูตร${famTh}สาย${dTh}อีก ${need} สูตร`,
       `You asked for ${want} and got ${out.length}: the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${dEn}). It needs ${need} more ${famEn} ${dEn} recipe${need === 1 ? '' : 's'} to fill the set`));
-    const blocked = dirs.filter(d => !cands.some(c => rxHasDirection(c.r, c.parts, d, build.extra)));
-    if (blocked.length) {
-      const bTh = blocked.map(d => dirTh[d] || d).join(' + '), bEn = blocked.map(d => dirEn[d] || d).join(' + ');
-      const why = bothLangs(() => g2(
-        `ไม่ได้เพราะคลังไม่มีสูตรที่${bTh}ในหมวดนี้ และคุณไม่ได้ใส่วัตถุดิบที่ให้รสนั้นมาด้วย — ระบบจึงไม่ส่งใบที่ไม่ตรงเงื่อนไข`,
-        `Nothing came back because the library has no ${bEn} recipe for this spirit and you did not type an ingredient that carries that taste; a card that ignores the condition would be the wrong answer`));
+    /* say which condition actually stopped it, in the order the app checks them */
+    const famRecipes = RX_LIB.filter(r => r.fam === fam);
+    const partsOf = r => { const p = rxParts(r); if (build.baseTh && build.baseAbv) p[0] = Object.assign({}, p[0], { th: build.baseTh, abv: build.baseAbv }); return p; };
+    const missingDirs = dirs.filter(d => !famRecipes.some(r => rxHasDirection(r, partsOf(r), d, build.extra)));
+    const passAll = famRecipes.filter(r => {
+      const p = partsOf(r);
+      return dirs.every(d => rxHasDirection(r, p, d, build.extra)) && rxCheck(p, r).length === 0 && !(r.twoSpirit);
+    });
+    const bandFits = passAll.map(r => ({ r, abv: rxTotals(partsOf(r), r.dil).abv }));
+    const bandName = { light: 'Light', medium: 'Medium', strong: 'Strong' };
+    S.invBandOffer = null;
+    const linesTh = [], linesEn = [];
+    if (missingDirs.length) {
+      linesTh.push(`คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')}`);
+      linesEn.push(`the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)}`);
+    } else if (passAll.length && !band.any) {
+      /* every picked taste is available, only the strength is in the way: ask the app's own
+         band table which strength would fit, and name the drink that would come back */
+      const nearest = bandFits.slice().sort((a, b) => Math.abs(a.abv - (band.lo + band.hi) / 2) - Math.abs(b.abv - (band.lo + band.hi) / 2))[0];
+      linesTh.push(`สูตรที่รสตรงกันมีดีกรีประมาณ ${nearest.abv.toFixed(0)}% ซึ่งไม่เข้าเกณฑ์ความแรงที่เลือก`);
+      linesEn.push(`the recipes with these tastes land around ${nearest.abv.toFixed(0)}%, outside the strength you picked`);
+      const pickedKey = ['light', 'medium', 'strong'].find(k => { const b = strBand([k]); return !b.any && b.lo === band.lo && b.hi === band.hi; }) || '';
+      const fits = ['light', 'medium', 'strong'].map(k => {
+        const b = strBand([k]);
+        const hit = bandFits.find(x => !b.any && x.abv >= b.lo - 0.6 && x.abv <= b.hi + 0.6);
+        return hit ? { k, r: hit.r, abv: hit.abv } : null;
+      }).filter(Boolean).filter(x => x.k !== pickedKey);
+      if (fits.length) {
+        const f = fits[0];
+        S.invBandOffer = { band: f.k, label: bandName[f.k], name: f.r.en };
+        linesTh.push(`ถ้าเปลี่ยนเป็น ${bandName[f.k]} จะได้ ${f.r.en}`);
+        linesEn.push(`switch to ${bandName[f.k]} and ${f.r.en} comes back`);
+      }
+    } else {
+      linesTh.push(`ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dirs.map(d => dirTh[d] || d).join(' + ')})`);
+      linesEn.push(`no recipe meets every condition at once (${dirs.map(d => dirEn[d] || d).join(' + ')})`);
+    }
+    if (linesTh.length) {
+      const why = {
+        th: 'ไม่ได้เพราะ ' + linesTh.map((t, i) => `(${i + 1}) ${t}`).join(' '),
+        en: 'Nothing came back because ' + linesEn.map((t, i) => `(${i + 1}) ${t}`).join(' ')
+      };
       out.forEach(d => { d.notes.th.unshift(why.th); d.notes.en.unshift(why.en); });
       if (!out.length) S.invGap = why;
     }
@@ -1160,7 +1207,7 @@ function invFromLibrary() {
       `คลังมีสูตรที่เข้ากับ build นี้ ${out.length} สูตร จึงให้เท่าที่มี ไม่ได้ประกอบสูตรขึ้นเองให้ครบ ${want} แก้ว` + (out.length ? '' : ` — ยังไม่มีสูตร${what.th} ที่ผ่านกติกา ลองเปลี่ยนความแรงหรือแก้ว`),
       `The library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that fit this build, so that is what you get; nothing was invented to fill ${want} cards` + (out.length ? '' : ` — there is no ${what.en} recipe in it that passes the rules; try another strength or glass`)));
     if (out.length) out[out.length - 1].notes = { th: [msg.th], en: [msg.en] };
-    else if (!blocked.length) S.invGap = msg;
+    else if (!linesTh.length) S.invGap = msg;
   }
   return out;
 }
