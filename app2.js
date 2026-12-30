@@ -617,8 +617,8 @@ function viewMixer() {
       <button type="button" class="go" id="build">${esc(u(invent ? 'inv.build' : 'mixer.build'))}</button>
       ${invent ? `<button type="button" class="shufflebtn" data-shuffle="1">${esc(u('inv.shuffle'))}</button>` : ''}
       <div class="honest">${esc(invent ? u('inv.honest') : libHonest)}</div>
-      <div class="hint">${esc(g2(`Mixer หยิบใช้ได้ ${(S.bar || []).length} ขวด จากดัชนีเดียวกับหน้า Spirits`,
-        `The Mixer can pour ${(S.bar || []).length} bottles from the same index the Spirits pages use`))}</div>
+      <div class="hint">${esc(g2(`Mixer หยิบใช้ได้ ${(S.bar || []).length} ขวด = ขวดในดัชนี Spirits ไม่รวมรัม 78 ขวดที่อยู่หน้าแรก`,
+        `The Mixer can pour ${(S.bar || []).length} bottles: the Spirits index, without the 78 rum bottles that live on the home shelf`))}</div>
     </div>
     <div class="sec-head" style="margin-top:26px"><span class="sec-label">${esc(lb('RESULTS'))}</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
     ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
