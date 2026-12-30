@@ -12,7 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="DRINKLAB">
-<link rel="stylesheet" href="styles.css?v=377">
+<link rel="stylesheet" href="styles.css?v=378">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d0a08'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23c79a3f' font-family='Georgia'%3ED%3C/text%3E%3C/svg%3E">
 </head>
 <body data-lang="th">
@@ -51,13 +51,13 @@
   </a>
 </nav>
 
-<script src="thvocab.js?v=377"></script>
-<script src="techniques.js?v=377"></script>
-<script src="app.js?v=377"></script>
-<script src="app2.js?v=377"></script>
-<script src="app3.js?v=377"></script>
-<script src="invent.js?v=377"></script>
-<script src="recipes.js?v=377"></script>
+<script src="thvocab.js?v=378"></script>
+<script src="techniques.js?v=378"></script>
+<script src="app.js?v=378"></script>
+<script src="app2.js?v=378"></script>
+<script src="app3.js?v=378"></script>
+<script src="invent.js?v=378"></script>
+<script src="recipes.js?v=378"></script>
 <script>
   /* if the app shell cannot boot (a script or data read failed on a phone network), say so
      instead of leaving the "…" placeholder on screen forever */
@@ -83,9 +83,22 @@
   } catch (e) {}
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js').catch(function () {});
+      navigator.serviceWorker.register('sw.js').then(function (reg) {
+        /* a phone that already has the app must look for a new build every time it opens */
+        try { reg.update(); } catch (e) {}
+        if (reg.waiting) { try { reg.waiting.postMessage({ type: 'skip-waiting' }); } catch (e) {} }
+      }).catch(function () {});
     });
   }
+</script>
+<div id="buildtag" style="position:fixed;left:8px;bottom:64px;font-size:10px;letter-spacing:.06em;opacity:.55;color:var(--gold-2,#c79a3f);pointer-events:none;z-index:40"></div>
+<script>
+  (function () {
+    var tag = document.querySelector('script[src*="recipes.js?v="]');
+    var m = tag && tag.getAttribute('src').match(/v=(\d+)/);
+    var el = document.getElementById('buildtag');
+    if (el) el.textContent = 'v' + (m ? m[1] : '?');
+  })();
 </script>
 </body>
 </html>

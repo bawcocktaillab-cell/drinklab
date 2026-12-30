@@ -415,11 +415,33 @@ const RX_FAM = {
 };
 /* the typed spirit, as a key the library uses */
 const RX_SPIRIT = {
-  'ไรย์': 'rye', 'rye': 'rye', 'เบอร์เบิน': 'bourbon', 'bourbon': 'bourbon',
-  'วิสกี้': 'scotch', 'สก็อต': 'scotch', 'scotch': 'scotch', 'whisky': 'scotch', 'whiskey': 'scotch',
-  'จิน': 'gin', 'gin': 'gin', 'รัม': 'rum', 'rum': 'rum', 'เตกีลา': 'tequila', 'tequila': 'tequila',
-  'เมซกัล': 'mezcal', 'mezcal': 'mezcal', 'คอนยัค': 'cognac', 'cognac': 'cognac',
-  'บรั่นดี': 'brandy', 'brandy': 'brandy', 'วอดก้า': 'vodka', 'vodka': 'vodka'
+  /* Thai spellings, transliterations and the English words a bartender actually types.
+     Loose matching does the rest, so a dropped or swapped mark still lands here. */
+  'ไรย์': 'rye', 'rye': 'rye', 'เบอร์เบิน': 'bourbon', 'บูร์บง': 'bourbon', 'เบอร์บอน': 'bourbon', 'bourbon': 'bourbon',
+  'วิสกี้': 'scotch', 'วิสกี่': 'scotch', 'สก็อต': 'scotch', 'สก็อตช์': 'scotch', 'สกอต': 'scotch', 'scotch': 'scotch', 'whisky': 'scotch', 'whiskey': 'scotch',
+  'จิน': 'gin', 'gin': 'gin', 'รัม': 'rum', 'เหล้ารัม': 'rum', 'rum': 'rum', 'rhum': 'rum',
+  'เตกีลา': 'tequila', 'เตกีล่า': 'tequila', 'เตคีลา': 'tequila', 'tequila': 'tequila',
+  'เมซกัล': 'mezcal', 'เมซคัล': 'mezcal', 'เมสกัล': 'mezcal', 'mezcal': 'mezcal',
+  'คอนยัค': 'cognac', 'คอนญัก': 'cognac', 'คอนญัค': 'cognac', 'คอนยัก': 'cognac', 'คอนยาค': 'cognac', 'cognac': 'cognac',
+  'บรั่นดี': 'brandy', 'บรันดี': 'brandy', 'บรั่นดีร์': 'brandy', 'brandy': 'brandy',
+  'วอดก้า': 'vodka', 'วอดกา': 'vodka', 'vodka': 'vodka',
+  'กราปปา': 'grappa', 'แกรปปา': 'grappa', 'กรัปปา': 'grappa', 'กราปา': 'grappa', 'grappa': 'grappa',
+  'คาลวาโดส': 'calvados', 'คาลวาดอส': 'calvados', 'calvados': 'calvados',
+  'อาร์มักนัค': 'armagnac', 'อาร์มัญญัค': 'armagnac', 'อาร์มันยัค': 'armagnac', 'armagnac': 'armagnac',
+  'แชมเปญ': 'champagne', 'แชมเปน': 'champagne', 'แชมเปญญ': 'champagne', 'champagne': 'champagne',
+  'เชอร์รี': 'sherry', 'เชอร์รี่': 'sherry', 'เชอรี': 'sherry', 'sherry': 'sherry',
+  'พอร์ต': 'port', 'พอร์ท': 'port', 'port': 'port',
+  'แวร์มุท': 'vermouth', 'เวอร์มุท': 'vermouth', 'เวอร์มุธ': 'vermouth', 'แวร์มุธ': 'vermouth', 'vermouth': 'vermouth',
+  'อะบซินธ์': 'absinthe', 'แอ็บซินธ์': 'absinthe', 'อบซินธ์': 'absinthe', 'absinthe': 'absinthe',
+  'ซาเก': 'sake', 'สาเก': 'sake', 'sake': 'sake', 'โซจู': 'soju', 'โซชู': 'soju', 'soju': 'soju'
+};
+const RX_SPIRIT_LABEL = {
+  rye: ['ไรย์', 'rye'], bourbon: ['เบอร์เบิน', 'bourbon'], scotch: ['วิสกี้', 'whisky'], gin: ['จิน', 'gin'],
+  rum: ['รัม', 'rum'], tequila: ['เตกีลา', 'tequila'], mezcal: ['เมซกัล', 'mezcal'], cognac: ['คอนยัค', 'cognac'],
+  brandy: ['บรั่นดี', 'brandy'], vodka: ['วอดก้า', 'vodka'], grappa: ['กราปปา', 'grappa'], calvados: ['คาลวาโดส', 'calvados'],
+  armagnac: ['อาร์มักนัค', 'armagnac'], champagne: ['แชมเปญ', 'champagne'], sherry: ['เชอร์รี', 'sherry'],
+  port: ['พอร์ต', 'port'], vermouth: ['แวร์มุท', 'vermouth'], absinthe: ['อะบซินธ์', 'absinthe'],
+  sake: ['ซาเก', 'sake'], soju: ['โซจู', 'soju']
 };
 /* how a smoky build is made without dragging agave into a whisky drink */
 const RX_SMOKE = {
@@ -1085,6 +1107,16 @@ function invFromLibrary() {
     bottle: named || null
   };
 
+  if (!fam && key) {
+    /* the word was read, the library simply has no recipes for that spirit yet */
+    const lab = RX_SPIRIT_LABEL[key] || [key, key];
+    S.invSpiritPick = null;
+    S.invGap = bothLangs(() => g2(
+      `อ่าน "${typedTh}" ได้ว่า ${lab[0]} (${lab[1]}) แต่คลังสูตรยังไม่มีสูตร${lab[0]}เลย จึงยังสร้างให้ไม่ได้`,
+      `"${typedTh}" reads as ${lab[1]}, but the recipe library holds no ${lab[1]} drinks yet, so there is nothing to build from`));
+    S.invResults = [];
+    return [];
+  }
   if (!fam) {
     const near = look.near.filter(x => RX_SPIRIT[x]);
     S.invSpiritPick = ['จิน', 'รัม', 'วิสกี้', 'เตกีลา', 'เมซกัล', 'คอนยัค', 'วอดก้า'];

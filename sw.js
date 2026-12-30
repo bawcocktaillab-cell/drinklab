@@ -7,18 +7,18 @@
    - the cache is versioned and the previous one is deleted on activate
    Bump VERSION whenever you ship a change you want every phone to pick up immediately. */
 
-const VERSION = 'drinklab-v377';
+const VERSION = 'drinklab-v378';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=377',
-  './thvocab.js?v=377',
-  './techniques.js?v=377',
-  './app.js?v=377',
-  './app2.js?v=377',
-  './app3.js?v=377',
-  './invent.js?v=377',
-  './recipes.js?v=377',
+  './styles.css?v=378',
+  './thvocab.js?v=378',
+  './techniques.js?v=378',
+  './app.js?v=378',
+  './app2.js?v=378',
+  './app3.js?v=378',
+  './invent.js?v=378',
+  './recipes.js?v=378',
   './data/pool-en.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
@@ -49,6 +49,10 @@ self.addEventListener('activate', event => {
   );
 });
 
+self.addEventListener('message', event => {
+  if (event.data && event.data.type === 'skip-waiting') self.skipWaiting();
+});
+
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -70,16 +74,16 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  /* network first for every file: a phone that is online always gets the build that is
+     live, and the cache only answers when the network does not. Cache-first was why a fix
+     could ship and never reach the phone. */
   event.respondWith(
-    caches.match(req).then(hit => {
-      const network = fetch(req, { cache: 'no-cache' }).then(res => {
-        if (res && res.ok) {
-          const copy = res.clone();
-          caches.open(VERSION).then(cache => cache.put(req, copy));
-        }
-        return res;
-      }).catch(() => hit || matchIgnoringQuery(req));
-      return hit || network;
-    })
+    fetch(req, { cache: 'no-cache' }).then(res => {
+      if (res && res.ok) {
+        const copy = res.clone();
+        caches.open(VERSION).then(cache => cache.put(req, copy));
+      }
+      return res;
+    }).catch(() => caches.match(req).then(hit => hit || matchIgnoringQuery(req)))
   );
 });
