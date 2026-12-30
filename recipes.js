@@ -443,6 +443,7 @@ function rxBuildCard(c, build, i) {
   /* smoke: a whisky drink gets peated malt in place of part of its base, never mezcal */
   if (build.dirs.indexOf('smoky') >= 0 && !r.smoke) {
     const sm = Object.assign({}, RX_SMOKE[r.fam]);
+    sm.key = sm.th;                       /* the job follows the ingredient, not the bottle */
     const islay = r.fam === 'whisky' ? rxIslayBottle(true) : null;
     let noSmokeBottle = false;
     if (islay) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
@@ -450,7 +451,7 @@ function rxBuildCard(c, build, i) {
     if (sm.th) {
       const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
       parts[0].ml -= take;
-      parts.splice(1, 0, { th: sm.th, en: sm.en, key: sm.key || sm.th, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true });
+      parts.splice(1, 0, { th: sm.th, en: sm.en, key: sm.key, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true });
       if (noSmokeBottle) peatMissing = true;
       changes.push({
         th: `แบ่ง${typed || parts[0].th} ${take} มล. ออกแล้วใช้${sm.th}แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
