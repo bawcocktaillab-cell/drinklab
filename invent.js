@@ -395,6 +395,9 @@ function invParseSlots() {
     const en = e ? (e.keys[0] || e.th) : raw;
     let c = { raw, th, en, r: 'juice', abv: 0, sugar: 9, acid: 0.3, slot: k };
     if (e) c = { raw, th, en, r: e.r, abv: e.abv, sugar: e.sugar, acid: e.acid, e, slot: k };
+    /* keep what he actually typed: the lexicon may shorten วิสกี้พีต to วิสกี้, and the
+       modifier is what tells the app which bottle he means */
+    if (raw) c.typedRaw = raw;
     if (k === 'base') { c.r = 'base'; c.abv = e ? (e.abv || 40) : 40; }
     else if (k === 'sec') { c.r = 'mod'; c.abv = e ? (e.abv || 0) : 20; c.sugar = e ? e.sugar : 25; c.acid = e ? e.acid : 0; }
     else if (k === 'syrup') { c.r = 'sweet'; c.abv = e ? e.abv : 0; c.sugar = e ? e.sugar : 50; c.acid = e ? e.acid : 0; }

@@ -1059,7 +1059,7 @@ function invFromLibrary() {
   const comps = invSlotsActive() ? invParseSlots().comps : invParse(raws).comps;
   const want = S.mixer.count;
   const spiritWord = invSpiritWord(comps);
-  const typedTh = spiritWord ? spiritWord.th : '';
+  const typedTh = spiritWord ? (spiritWord.typedRaw || spiritWord.th) : '';
   const look = typedTh ? rxSpiritLookup(typedTh) : { key: '', near: [] };
   const key = look.key;
   const fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
