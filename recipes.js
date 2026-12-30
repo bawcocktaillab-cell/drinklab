@@ -179,7 +179,7 @@ const RX_LIB = [
     gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'an orange peel expressed and discarded'],
     sp: [['เตกีลา', 45, 40], ['เมซกัล', 15, 45], ['อากาเว', 5, 0, 65], ['แองกอสตูรา', 2, 45, 0, 'd']] },
   { id: 'rosita', th: 'โรซิตา', en: 'Rosita', fam: 'agave', spirit: 'tequila', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
-    tags: ['bitter', 'sweet'], src: ['โรซิตา จากหนังสือค็อกเทลอเมริกัน ทศวรรษ 1980', 'the Rosita, from 1980s American cocktail books'],
+    tags: ['bitter', 'sweet'], src: ['Mr. Boston Official Bartender\u2019s Guide, 1974; popularised by Gary Regan, 1991', 'Mr. Boston Official Bartender\u2019s Guide, 1974; popularised by Gary Regan, 1991'],
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['เตกีลา', 45, 40], ['คัมปารี', 15, 25, 20], ['เวอร์มุตหวาน', 15, 16, 12], ['แองกอสตูรา', 2, 45, 0, 'd']] },
   { id: 'mezcalnegroni', th: 'เมซกัลเนโกรนี', en: 'Mezcal Negroni', fam: 'agave', spirit: 'mezcal', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1, smoke: 1,
@@ -287,7 +287,7 @@ const RX_LIB = [
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['เตกีลา', 45, 40], ['ครีมเดอคาสซิส', 15, 15, 40], ['มะนาว', 15, 0, 2.5, 1], ['ขิง', 60, 0, 9, 0.1]] },
   { id: 'tiamia', th: 'เตีย เมีย', en: 'Tia Mia', fam: 'agave', spirit: 'mezcal', method: 'shake', glass: 'Rocks', dil: 1.2,
-    tags: ['sour', 'fruity', 'smoky'], src: ['ไอวี มิกซ์ นิวยอร์ก ทศวรรษ 2010', 'Ivy Mix, New York, 2010s'],
+    tags: ['sour', 'fruity', 'smoky'], src: ['Ivy Mix, Lani Kai, New York, 2010 — a mezcal Mai Tai', 'Ivy Mix, Lani Kai, New York, 2010 — a mezcal Mai Tai'],
     gar: ['สับปะรดหนึ่งชิ้น', 'a pineapple wedge'],
     sp: [['เมซกัล', 30, 45], ['รัมบ่ม', 30, 40], ['คูราโซ', 15, 20, 30], ['มะนาว', 20, 0, 2.5, 1], ['ออร์เจียต', 10, 0, 65]] },
   { id: 'divisionbell', th: 'ดิวิชันเบลล์', en: 'Division Bell', fam: 'agave', spirit: 'mezcal', method: 'shake', glass: 'Coupe', dil: 1.2,
@@ -1207,7 +1207,7 @@ function rxBuildCard(c, build, i) {
     for (let k = changes.length - 1; k >= 0; k--) if (changes[k].dup) changes.splice(k, 1);
   }
   d.adapted = {
-    th: `ดัดแปลงจาก ${r.th}` + (srcTh ? ` (${srcTh})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : (whyRenamed || d.renamed ? '' : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร')) + (whyRenamed ? whyRenamed.th : ''),
+    th: `ดัดแปลงจาก ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.th).join(' · ') : (whyRenamed || d.renamed ? '' : ' · ใช้สูตรเดิมไม่เปลี่ยนอะไร')) + (whyRenamed ? whyRenamed.th : ''),
     en: `Adapted from the ${r.en}` + (srcEn ? ` (${srcEn})` : '') + (changes.length ? ' · ' + changes.map(x => x.en).join(' · ') : (whyRenamed || d.renamed ? '' : ' · straight from the book, nothing changed')) + (whyRenamed ? whyRenamed.en : '')
   };
   d.method = bothLangs(() => rxMethod(d, r.method));
