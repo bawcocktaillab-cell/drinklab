@@ -745,9 +745,16 @@ function list(items, cls = 'clean') {
 
 /* ---------------- style groups ---------------- */
 function regionGroups() { return (S.en.regions && S.en.regions.groups) || S.en.groups || []; }
+/* compare group names without accents or case: "Brazilian / cachaca" and "Brazilian / cachaça"
+   are the same group, and a single missing cedilla must never make two bottles disappear */
+function foldGroupName(s) {
+  return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+}
 function groupIdxFor(b) {
   const gs = regionGroups();
-  for (let i = 0; i < gs.length; i++) if (gs[i].name.indexOf(b.rum_group || '') === 0) return i;
+  const key = foldGroupName(b.rum_group);
+  if (!key) return -1;
+  for (let i = 0; i < gs.length; i++) if (foldGroupName(gs[i].name).indexOf(key) === 0) return i;
   return -1;
 }
 function groupLabel(gi, g) { return fld('r.groups[' + gi + '].name', g.name, 'span', 'glabel'); }
@@ -775,6 +782,14 @@ function viewHome() {
     </div>
     <div class="cards">${blist.map(card).join('')}</div>`;
   }).join('');
+  /* a bottle whose rum_group matches no group still has to be on the shelf: the number in the
+     header counts every brand, so every brand must be somewhere the reader can see it */
+  const orphans = d.brands.filter(b => groupIdxFor(b) < 0);
+  const orphanBlock = orphans.length ? `<div class="group-head" id="g-other">
+      <h2>${esc(g2('ขวดที่ยังไม่จัดกลุ่ม', 'Not yet in a group'))}</h2>
+      <div class="group-meta"><span class="group-count">${orphans.length} ${esc(u('home.bottles'))}</span></div>
+    </div>
+    <div class="cards">${orphans.map(card).join('')}</div>` : '';
   return `
   <div class="hero">
     <div class="eyebrow">${esc(u('home.eyebrow'))}</div>
@@ -795,6 +810,7 @@ function viewHome() {
   </div>
   <div class="sec-head" id="shelfTop" style="margin-top:6px"><span class="sec-label">${esc(lb('THE SHELF'))}</span><h2>${biU('home.allRums')}</h2></div>
   ${blocks}
+  ${orphanBlock}
   <footer class="foot">${esc(u('home.cardHint'))} · DRINKLAB v8 · RUM DEEP v8</footer>`;
 }
 

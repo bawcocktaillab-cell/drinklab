@@ -1075,14 +1075,17 @@ function viewSpirits() {
   };
   const spirits = list.filter(c => c.kind !== 'modifier');
   const mods = list.filter(c => c.kind === 'modifier');
-  /* rum is the app's home shelf, so it is not in the category index: it leads this page */
-  const rumCount = (S.en && S.en.brands ? S.en.brands.length : 0) || 78;
+  /* rum is the app's home shelf, so it is not in the category index: it leads this page.
+     The cachaça bottles live on that shelf in their own group, so this row has to say so. */
+  const rumBrands = (S.en && S.en.brands) ? S.en.brands : [];
+  const nRumGroups = regionGroups().length;
+  const nCachaca = rumBrands.filter(b => foldGroupName(b.rum_group).indexOf('brazilian') === 0).length;
   const rumRow = `<a class="card catrow" href="#/">
     <div class="body">
       <h3>${esc(g2('รัม', 'Rum'))}</h3>
       <div class="th-name">${esc(isTH() ? 'Rum' : '')}</div>
-      <div class="meta">${esc(g2('เกาะและประเทศผู้ผลิต', 'islands and countries'))} · 9 ${esc(g2('กลุ่ม', 'groups'))}</div>
-      <div class="style">${esc(rumCount + ' ' + g2('ขวด', 'bottles'))}</div>
+      <div class="meta">${esc(g2('เกาะและประเทศผู้ผลิต', 'islands and countries'))}${nRumGroups ? ' · ' + nRumGroups + ' ' + esc(g2('กลุ่ม', 'groups')) : ''}</div>
+      <div class="style">${esc(rumBrands.length ? rumBrands.length + ' ' + g2('ขวด', 'bottles') : '—')}${nCachaca ? esc(isTH() ? ' · รวมกาชาซา ' + nCachaca + ' ขวด' : ' · includes ' + nCachaca + ' cachaça') : ''}</div>
     </div>
   </a>`;
   const rows = rumRow + spirits.map(row).join('');
