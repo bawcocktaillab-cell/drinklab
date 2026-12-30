@@ -1358,7 +1358,7 @@ function invCard(d, i) {
     <div class="line"><b>${esc(g2('วิธี', 'Method'))}</b>${esc(invPick(d.method))}</div>
     <div class="line"><b>${esc(g2('แก้ว', 'Glass'))}</b>${esc(g2(glassTH(d.glass) || d.glass, d.glass))}</div>
     <div class="line"><b>${esc(g2('ตกแต่ง', 'Garnish'))}</b>${esc(invPick(d.garnish))}</div>
-    ${d.need ? `<div class="line"><b>${esc(g2('ต้องมีในบาร์', 'The bar needs'))}</b>${esc(isTH() ? d.need.th : d.need.en)}</div>` : ''}
+    ${d.need ? `<div class="line"><b>${esc(g2('ต้องเตรียม', 'You need to have'))}</b>${esc(isTH() ? d.need.th : d.need.en)}</div>` : ''}
     ${d.adapted ? `<div class="line"><b>${esc(g2('ที่มา', 'Adapted from'))}</b>${esc(isTH() ? d.adapted.th : d.adapted.en)}</div>` : ''}
     ${d.tasteLine ? `<div class="line"><b>${esc(g2('รสในแก้ว', 'In the glass'))}</b>${esc(isTH() ? d.tasteLine.th : d.tasteLine.en)}</div>` : ''}
     <div class="balance">

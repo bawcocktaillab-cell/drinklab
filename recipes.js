@@ -218,6 +218,41 @@ const RX_LIB = [
 ];
 
 /* the spirit families the Mixer can answer for */
+/* he types fast and Thai on a phone keyboard drops and swaps marks: read the spirit
+   word by sound, not by exact spelling, and when it still does not match, say what it
+   might have meant instead of "unknown" */
+function rxTone(s) {
+  return String(s == null ? '' : s).toLowerCase()
+    .replace(/[\u0E47-\u0E4E]/g, '')      /* tone marks and diacritics */
+    .replace(/[\u0E31\u0E34-\u0E3A]/g, '')  /* above and below vowels */
+    .replace(/\s+/g, '')
+    .replace(/^เหลา?/, '');
+}
+function rxDist(a, b) {
+  const m = a.length, n = b.length;
+  if (!m) return n; if (!n) return m;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[n];
+}
+function rxSpiritLookup(word) {
+  const w = rxTone(word);
+  if (!w) return { key: '', near: [] };
+  const keys = Object.keys(RX_SPIRIT);
+  for (const k of keys) if (rxTone(k) === w) return { key: RX_SPIRIT[k], near: [] };
+  const scored = keys.map(k => ({ k, d: rxDist(rxTone(k), w) })).sort((a, b) => a.d - b.d);
+  const best = scored[0];
+  const lim = w.length <= 4 ? 1 : 2;
+  if (best && best.d <= lim) return { key: RX_SPIRIT[best.k], near: [] };
+  const near = scored.filter(x => x.d <= lim + 1).slice(0, 3).map(x => x.k);
+  return { key: '', near };
+}
 const RX_FAM = {
   'ไรย์': 'whisky', 'วิสกี้': 'whisky', 'เบอร์เบิน': 'whisky', 'สก็อต': 'whisky', 'scotch': 'whisky', 'rye': 'whisky',
   'จิน': 'gin', 'gin': 'gin',
@@ -843,7 +878,8 @@ function invFromLibrary() {
   const want = S.mixer.count;
   const spiritWord = invSpiritWord(comps);
   const typedTh = spiritWord ? spiritWord.th : '';
-  const key = typedTh ? (RX_SPIRIT[normIng(typedTh)] || RX_SPIRIT[typedTh] || '') : '';
+  const look = typedTh ? rxSpiritLookup(typedTh) : { key: '', near: [] };
+  const key = look.key;
   const fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
   const named = invNamedBottle() || (key ? rxBaseBottle(typedTh) : null);
 
@@ -855,8 +891,13 @@ function invFromLibrary() {
   };
 
   if (!fam) {
-    S.invGap = bothLangs(() => g2('พิมพ์เหล้าฐานมาก่อน (ไรย์ วิสกี้ จิน รัม เตกีลา คอนยัค หรือวอดก้า) คลังสูตรจึงจะหาสูตรที่ตรงให้ได้',
-      'Name the base spirit first (rye, whisky, gin, rum, tequila, cognac or vodka) and the library can look for a recipe that fits'));
+    const near = look.near.filter(x => RX_SPIRIT[x]);
+    S.invGap = typedTh
+      ? bothLangs(() => g2(
+        `อ่าน "${typedTh}" เป็นชื่อเหล้าไม่ได้` + (near.length ? ` — หมายถึง ${near.join(' หรือ ')} ไหม` : ' — พิมพ์ชื่อเหล้าฐานอีกครั้ง (ไรย์ วิสกี้ จิน รัม เตกีลา เมซกัล คอนยัค วอดก้า)'),
+        `"${typedTh}" did not read as a spirit` + (near.length ? ` — did you mean ${near.join(' or ')}?` : ' — type the base spirit again (rye, whisky, gin, rum, tequila, mezcal, cognac, vodka)')))
+      : bothLangs(() => g2('พิมพ์เหล้าฐานมาก่อน (ไรย์ วิสกี้ จิน รัม เตกีลา คอนยัค หรือวอดก้า) คลังสูตรจึงจะหาสูตรที่ตรงให้ได้',
+        'Name the base spirit first (rye, whisky, gin, rum, tequila, cognac or vodka) and the library can look for a recipe that fits'));
     S.invResults = [];
     return [];
   }
