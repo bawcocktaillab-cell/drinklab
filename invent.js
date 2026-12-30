@@ -1440,6 +1440,9 @@ function invResultsHTML() {
   const short = (S.invShort && list.length) ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invShort.th : S.invShort.en)}</div>` : '';
   /* the strength suggestion belongs to the result set, not to the empty page: it shows
      whenever the build could not be answered exactly, nearest cards included */
+  const bandNote = S.invBandNote
+    ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invBandNote.th : S.invBandNote.en)}</div>`
+    : '';
   const offerChip = S.invBandOffer
     ? `<div style="margin:0 0 12px"><button type="button" class="chip gold" data-setband="${esc(S.invBandOffer.band)}">${esc(g2('ลอง ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name, 'Try ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name))}</button></div>`
     : '';
@@ -1459,7 +1462,7 @@ function invResultsHTML() {
       : '';
     return `<div class="empty">${esc(gap || u('inv.empty'))}${box}${offer}${dirOffer}</div>`;
   }
-  return short + offerChip + list.map(invCard).join('');
+  return short + bandNote + offerChip + list.map(invCard).join('');
 }
 
 /* ---------------- suggestions drawn from the bottle's own pairings ---------------- */

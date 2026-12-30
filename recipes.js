@@ -1472,6 +1472,7 @@ function invFromLibrary() {
     }).catch(() => { });
   }
   S.invBandOffer = null;
+  S.invBandNote = null;
   const dirs = (S.mixer.dirs || []).slice();
   const rawBand = strBand(S.mixer.strs);
   const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
@@ -1659,6 +1660,13 @@ function invFromLibrary() {
       };
     };
     if (near.length) {
+      near = near.filter(card => {
+        const rec0 = RX_LIB.filter(x => x.id === card.rxId)[0] || {};
+        const abv0 = (card.bal && card.bal.abv) || 0;
+        const bandOk = band.any || (abv0 >= band.lo - 0.3 && abv0 <= band.hi + 0.3);
+        const dirsOk = dirs.every(d => rxHasDirection({ fam: rec0.fam, sf: rec0.sf, dil: rec0.dil }, card.parts, d, []));
+        return !(bandOk && dirsOk);        /* it meets the build: it is an exact card */
+      });
       near.forEach(card => {
         const line = missLines(card);
         card.notes = card.notes || { th: [], en: [] };
@@ -1675,7 +1683,7 @@ function invFromLibrary() {
       const order2 = ['fruity', 'sweet', 'spirit', 'bitter', 'sour', 'spicy', 'smoky'].filter(d => dirs.indexOf(d) >= 0);
       const bandNow = band.any ? anyBand : band;
       for (const drop of order2) {
-        const got = tryBuild(dirs.filter(x => x !== drop), bandNow);
+        const got = tryBuild(dirs.filter(x => x !== drop), bandNow).filter(c => !c.near);
         if (got.length) {
           S.invDirOffer = { dir: drop, labelTh: dirTh2[drop] || drop, labelEn: dirEn2[drop] || drop, name: got[0].name };
           break;
@@ -1685,14 +1693,14 @@ function invFromLibrary() {
         /* five boxes at once can out-run the library: offer the single taste that does
            return a glass, and say which one it is */
         for (const one of order2) {
-          const got = tryBuild([one], anyBand);
+          const got = tryBuild([one], anyBand).filter(c => !c.near);
           if (got.length) { S.invDirOffer = { setDirs: one, labelTh: dirTh2[one] || one, labelEn: dirEn2[one] || one, name: got[0].name }; break; }
         }
       }
       if (!S.invDirOffer) {
         for (let i = 0; i < order2.length && !S.invDirOffer; i++) {
           for (let j = i + 1; j < order2.length && !S.invDirOffer; j++) {
-            const got = tryBuild(dirs.filter(x => x !== order2[i] && x !== order2[j]), bandNow);
+            const got = tryBuild(dirs.filter(x => x !== order2[i] && x !== order2[j]), bandNow).filter(c => !c.near);
             if (got.length) S.invDirOffer = { dir: order2[i], dir2: order2[j], labelTh: (dirTh2[order2[i]] || order2[i]) + ' กับ ' + (dirTh2[order2[j]] || order2[j]), labelEn: (dirEn2[order2[i]] || order2[i]) + ' and ' + (dirEn2[order2[j]] || order2[j]), name: got[0].name };
           }
         }
@@ -1709,14 +1717,25 @@ function invFromLibrary() {
         try { S.mixer.strs = [k]; alt = invFromLibrary() || []; } catch (e) { alt = []; }
         RX_IN_CHIP = false; S.mixer.strs = saveStrs;
         S.invShort = saveShort; S.invGap = saveGap; S.invResults = saveRes; S.invBandOffer = null;
-        /* the chip has to lead somewhere: prefer a band that answers exactly, and fall
-           back to one that at least puts a glass on the table */
+        /* a chip promises an exact card: if the target band only brings a nearest card,
+           say so in words instead of drawing a button */
         const exact = alt.filter(c => !c.near);
-        const pick = exact[0] || alt[0];
-        if (pick) {
-          S.invBandOffer = { band: k, label: (k === 'light' ? 'Light' : k === 'medium' ? 'Medium' : 'Strong'), name: pick.name };
+        if (exact.length) {
+          S.invBandOffer = { band: k, label: (k === 'light' ? 'Light' : k === 'medium' ? 'Medium' : 'Strong'), name: exact[0].name };
           break;
         }
+        if (alt.length && !S.invBandNote) {
+          S.invBandNote = {
+            th: `เปลี่ยนเป็น ${k === 'light' ? 'เบา' : k === 'medium' ? 'กลาง' : 'แรง'} ได้แค่ใบใกล้ที่สุด (${alt[0].name}) ไม่ใช่ใบตรงเงื่อนไข`,
+            en: `switching to ${k} only brings a nearest card (${alt[0].name}), not one that meets every box`
+          };
+        }
+      }
+      if (!S.invBandOffer && !S.invBandNote && !band.any) {
+        S.invBandNote = {
+          th: 'เปลี่ยนระดับความแรงแล้วก็ยังไม่มีใบที่ผ่านทุกเงื่อนไข',
+          en: 'no other strength brings a card that meets every box either'
+        };
       }
     }
   }
