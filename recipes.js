@@ -254,8 +254,9 @@ async function ensureBar() {
   return S.bar;
 }
 function rxBar() { return S.bar || []; }
-function rxPickBottle(cat, re, preferHeavy) {
-  const list = rxBar().filter(b => (!cat || b.cat === cat) && re.test(((b.name || '') + ' ' + (b.style || ''))));
+function rxPickBottle(cat, re, preferHeavy, exclude) {
+  const list = rxBar().filter(b => (!cat || b.cat === cat) && re.test(((b.name || '') + ' ' + (b.style || '')))
+    && !(exclude && exclude.test((b.name || '') + ' ' + (b.style || ''))));
   if (!list.length) return null;
   const abv = b => Number(String(b.abv || '40%').replace('%', '')) || 40;
   const heavy = b => {
@@ -278,16 +279,16 @@ function rxBaseBottle(typedTh) {
     [/เบอร์เบิน|bourbon/, 'whisky', /bourbon/i],
     [/วิสกี้|scotch|whisky|whiskey/, 'whisky', /blended scotch|single malt/i],
     [/จิน|gin/, 'gin', /london dry/i],
-    [/รัม|rum/, 'rum', /rum|rhum| agricole|cacha/i],
+    [/รัม|rum/, 'rum', /rum|rhum|agricole|cacha/i, /coconut|malibu|liqueur|flavou?red|spiced|cream/i],
     [/เตกีลา|tequila/, 'tequila', /blanco|reposado/i],
     [/เมซกัล|mezcal/, 'mezcal', /espadin|espadín|mezcal/i],
     [/คอนยัค|cognac/, 'cognac', /vsop|vs\b/i],
     [/บรั่นดี|brandy/, 'cognac', /brandy|cognac/i],
     [/วอดก้า|vodka/, 'vodka', /vodka/i]
   ];
-  for (const [re, cat, sty] of map) {
+  for (const [re, cat, sty, excl] of map) {
     if (!re.test(t) && !re.test(typedTh || '')) continue;
-    const hit = rxPickBottle(cat.indexOf('|') >= 0 ? null : cat, sty, false) || rxPickBottle(cat, /./, false);
+    const hit = rxPickBottle(cat.indexOf('|') >= 0 ? null : cat, sty, false, excl) || rxPickBottle(cat, /./, false, excl);
     if (hit) return hit;
   }
   return null;
@@ -484,6 +485,11 @@ function rxBuildCard(c, build, i) {
     let noSmokeBottle = false;
     if (islay) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
     else if (r.fam === 'whisky') { sm.th = 'วิสกี้พีตจาก Islay'; sm.en = 'peated Islay malt'; noSmokeBottle = true; }
+    else {
+      const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false);
+      if (mz) { sm.th = mz.name; sm.en = mz.name; sm.abv = mz.abv; }
+      else noSmokeBottle = true;
+    }
     if (sm.th) {
       const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
       parts[0].ml -= take;
