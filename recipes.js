@@ -412,6 +412,9 @@ function rxParts(r) {
     return {
       th: it[0], key: it[0], en: rxEnName(it[0]), ml: it[1], abv: it[2] || 0,
       sugar: it[3] || 0, dash: dash,
+      /* the fifth slot is a flag ('d' for a dash) or, when it is a number, how acidic
+         the ingredient is against lime = 1; without this no sour could ever qualify */
+      acid: typeof it[4] === 'number' ? it[4] : 0,
       role: (dash && !/แอ็บซินธ์/.test(it[0])) ? 'bitter'
         : i === 0 ? 'base'
           : /วิสกี้|whisky|scotch|ไรย์|เบอร์เบิน|เมซกัล|เตกีลา|จิน|รัม|cognac|คอนยัค|brandy/i.test(it[0]) ? 'spirit2'
