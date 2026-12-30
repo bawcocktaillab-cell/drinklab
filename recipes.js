@@ -236,20 +236,71 @@ const RX_SMOKE = {
   agave: { th: 'เมซกัล', en: 'mezcal', ml: 10, abv: 45 }
 };
 
+
+/* ---------------- his bar: the same library the Spirits pages read ----------------
+   One source, no copy: data/cats/search.json is the flat index of every bottle the
+   app already shows under Spirits (whisky, gin, tequila, mezcal, cognac, vodka,
+   vermouth, sake, soju, ...). The Mixer reads it instead of the old rum-only pool,
+   so a card can name the bottle he would actually pick up. */
+async function ensureBar() {
+  if (S.bar) return S.bar;
+  const url = (typeof stamped === 'function') ? stamped('data/cats/search.json') : 'data/cats/search.json';
+  const res = await fetch(url, { cache: 'no-cache' });
+  if (!res.ok) throw new Error('bar ' + res.status);
+  const j = await res.json();
+  S.bar = (j && j.brands) || [];
+  S.barCounts = {};
+  S.bar.forEach(b => { const k = b.cat || 'other'; S.barCounts[k] = (S.barCounts[k] || 0) + 1; });
+  return S.bar;
+}
+function rxBar() { return S.bar || []; }
+function rxPickBottle(cat, re, preferHeavy) {
+  const list = rxBar().filter(b => (!cat || b.cat === cat) && re.test(((b.name || '') + ' ' + (b.style || ''))));
+  if (!list.length) return null;
+  const abv = b => Number(String(b.abv || '40%').replace('%', '')) || 40;
+  const heavy = b => /heavily peated|heavy peat|peated/i.test(b.style || '') ? 3 : /medium peat/i.test(b.style || '') ? 2 : /light peat/i.test(b.style || '') ? 1 : 0;
+  const sorted = list.slice().sort((a, b) => preferHeavy ? heavy(b) - heavy(a) : heavy(a) - heavy(b));
+  const pick = sorted[0];
+  return { name: pick.name, abv: abv(pick), id: pick.id, cat: pick.cat, style: pick.style };
+}
+/* the bottle a typed spirit word points at */
+function rxBaseBottle(typedTh) {
+  const t = normIng(typedTh || '');
+  const map = [
+    [/ไรย์|rye/, 'whisky', /straight rye|rye whiskey|rye$/i],
+    [/เบอร์เบิน|bourbon/, 'whisky', /bourbon/i],
+    [/วิสกี้|scotch|whisky|whiskey/, 'whisky', /blended scotch|single malt/i],
+    [/จิน|gin/, 'gin', /london dry/i],
+    [/รัม|rum/, 'thai-spirits|rum', /rum|rhum/i],
+    [/เตกีลา|tequila/, 'tequila', /blanco|reposado/i],
+    [/เมซกัล|mezcal/, 'mezcal', /espadin|espadín|mezcal/i],
+    [/คอนยัค|cognac/, 'cognac', /vsop|vs\b/i],
+    [/บรั่นดี|brandy/, 'cognac', /brandy|cognac/i],
+    [/วอดก้า|vodka/, 'vodka', /vodka/i]
+  ];
+  for (const [re, cat, sty] of map) {
+    if (!re.test(t) && !re.test(typedTh || '')) continue;
+    const hit = rxPickBottle(cat.indexOf('|') >= 0 ? null : cat, sty, false) || rxPickBottle(cat, /./, false);
+    if (hit) return hit;
+  }
+  return null;
+}
+/* a vermouth bottle for a wine slot */
+function rxVermouthBottle(sweet) {
+  return rxPickBottle('vermouth', sweet ? /sweet|rosso|rojo/i : /dry|extra dry|fino/i, false);
+}
+
 /* the smoke has to come off his own shelf: pick the peated bottle he actually stocks,
    heaviest first when he asked for smoky. Nothing is invented if the shelf has none. */
 const RX_PEAT_RE = /lagavulin|laphroaig|ardbeg|caol\s?ila|bowmore|port\s?charlotte|kilchoman|octomore|ardnahoe|islay|talisker|longrow|peat/i;
 function rxPeatedBottles() {
-  return (S.mix || []).filter(b => RX_PEAT_RE.test(b.name || '') ||
-    /islay|peat/i.test(String((b.style_family || '') + ' ' + (b.hay || ''))));
+  return rxBar().filter(b => RX_PEAT_RE.test((b.name || '') + ' ' + (b.style || '')));
 }
 function rxIslayBottle(wantHeavy) {
-  const list = rxPeatedBottles();
-  if (!list.length) return null;
-  const score = b => Number(((b.intensity_scores || {}).smoky) || 0);
-  const sorted = list.slice().sort((a, b) => wantHeavy ? score(b) - score(a) : score(a) - score(b));
-  const hit = sorted[0];
-  return { name: hit.name, abv: invAbvOf(hit), id: hit.id, smoky: score(hit) };
+  const hit = rxPickBottle('whisky', RX_PEAT_RE, wantHeavy);
+  if (hit) return hit;
+  const any = rxPeatedBottles();
+  return any.length ? { name: any[0].name, abv: Number(String(any[0].abv || '43%').replace('%', '')) || 43 } : null;
 }
 /* bottles he can buy here, for the card that has none in the shelf yet */
 const RX_PEAT_EXAMPLES = ['Lagavulin 16', 'Ardbeg 10', 'Laphroaig 10'];
@@ -373,6 +424,24 @@ function rxBuildCard(c, build, i) {
     if (build.baseAbv) parts[0].abv = build.baseAbv;
   }
 
+  /* the base row names the bottle he would pick up, not a spirit category */
+  if (build.bottle) {
+    const bn = build.bottle.name;
+    if (bn && bn !== parts[0].th) {
+      parts[0].en = bn;
+      parts[0].th = bn;
+      if (build.bottle.abv) parts[0].abv = Number(build.bottle.abv) || parts[0].abv;
+    }
+  }
+  /* a vermouth slot names a vermouth bottle from the same library */
+  parts.forEach((p, i) => {
+    if (i === 0) return;
+    if (/เวอร์มุตหวาน|เวอร์มุตแห้ง/.test(p.th)) {
+      const v = rxVermouthBottle(/หวาน/.test(p.th));
+      if (v) { p.th = v.name; p.en = v.name; p.libBottle = true; }
+    }
+  });
+
   /* smoke: a whisky drink gets peated malt in place of part of its base, never mezcal */
   if (build.dirs.indexOf('smoky') >= 0 && !r.smoke) {
     const sm = Object.assign({}, RX_SMOKE[r.fam]);
@@ -460,6 +529,19 @@ function rxBuildCard(c, build, i) {
     en: parts.slice(1).map(p => p.en).join(' · ')
   };
   d.notes = { th: [], en: [] };
+  /* the library covers spirits and vermouth, not liqueurs and bitters: say so instead of
+     pretending the row is a bottle he can pick up */
+  const missing = parts.filter((p, i) => i > 0 && !p.smoke && !p.libBottle && !/เวอร์มุต/.test(p.th))
+    .map(p => p.en || p.th);
+  if (!build.bottle && parts[0].th) {
+    d.notes.th.push(`คลังยังไม่มีขวด${parts[0].th} — แถวฐานจึงเป็นชื่อหมวด ไม่ใช่ขวดที่หยิบได้`);
+    d.notes.en.push(`The library holds no ${parts[0].en || parts[0].th} bottle yet, so the base row is a category, not a bottle you can pick up`);
+  }
+  if (missing.length) {
+    const uniq = missing.filter((x, i, a) => a.indexOf(x) === i);
+    d.notes.th.push(`คลังในแอปยังไม่มีหมวดลิเคียวและบิทเทอร์: ${uniq.join(' · ')} — สูตรนี้ต้องมีของพวกนี้ที่บาร์`);
+    d.notes.en.push(`The app's library has no liqueur or bitters category yet: ${uniq.join(' · ')} — the bar still needs them for this recipe`);
+  }
   if (peatMissing) {
     d.notes.th.push(`ยังไม่มีวิสกี้พีตในคลังของคุณ — สูตรนี้ต้องมี 1 ขวด ตัวอย่างที่หาได้ในไทย: ${RX_PEAT_EXAMPLES.join(' · ')}`);
     d.notes.en.push(`No peated whisky on your shelf yet: this one needs one bottle. Examples you can buy here: ${RX_PEAT_EXAMPLES.join(' · ')}`);
@@ -532,6 +614,16 @@ function rxBuildWords(build, dirs, band, glasses) {
 
 /* ---------------- the Mixer's entry point ---------------- */
 function invFromLibrary() {
+  /* the bar index is one fetch; if it is still on its way, build with what is here and
+     rebuild the cards the moment it lands */
+  if (!S.bar && typeof ensureBar === 'function') {
+    ensureBar().then(() => {
+      if (!S.invResults || !S.invResults.length) return;
+      S.invResults = invFromLibrary();
+      const v = document.getElementById('view');
+      if (v && typeof viewMixer === 'function') v.innerHTML = viewMixer();
+    }).catch(() => { });
+  }
   const dirs = (S.mixer.dirs || []).slice();
   const rawBand = strBand(S.mixer.strs);
   const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
@@ -550,12 +642,12 @@ function invFromLibrary() {
   const typedTh = spiritWord ? spiritWord.th : '';
   const key = typedTh ? (RX_SPIRIT[normIng(typedTh)] || RX_SPIRIT[typedTh] || '') : '';
   const fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
-  const named = invNamedBottle();
+  const named = invNamedBottle() || (key ? rxBaseBottle(typedTh) : null);
 
   const build = {
     dirs, band, glasses, spiritKey: key,
     baseTh: named ? named.name : typedTh,
-    baseAbv: named ? invAbvOf(named) : (spiritWord ? (spiritWord.abv || 40) : 0),
+    baseAbv: named ? (typeof named.abv === 'number' ? named.abv : invAbvOf(named)) : (spiritWord ? (spiritWord.abv || 40) : 0),
     bottle: named || null
   };
 

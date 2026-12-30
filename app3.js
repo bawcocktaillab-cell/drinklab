@@ -338,7 +338,7 @@ async function render() {
     }
     else if (seg0[0] === 'regions') await ensureRegions();
     else if (seg0[0] === 'compare') await ensureCompare();
-    else if (seg0[0] === 'mixer') await ensureMixer();
+    else if (seg0[0] === 'mixer') { await ensureMixer(); if (typeof ensureBar === 'function') await ensureBar(); }
     else if (seg0[0] === 'gin') { location.replace('#/cat/gin' + (seg0.length > 1 ? '/' + seg0.slice(1).join('/') : '')); return; }
     else if (seg0[0] === 'rum' && seg0[1] === 'cocktails') { await ensureRumCocktails(); }
     else if (seg0[0] === 'spirits') { await ensureCats(); }
