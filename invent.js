@@ -1303,8 +1303,8 @@ function invText(d) {
   const L = [];
   L.push(isTH() ? d.nameTh + ' / ' + d.name : d.name + ' / ' + d.nameTh);
   L.push(isTH()
-    ? `สไตล์ ${STYLE_TH[d.styleKey]} · แก้ว${glassTH(d.glass) || d.glass} · ~${d.bal.abv.toFixed(0)}% ABV · ${Math.round(d.bal.total)} มล.`
-    : `${STYLE_EN[d.styleKey]} · ${d.glass} · ~${d.bal.abv.toFixed(0)}% ABV · ${Math.round(d.bal.total)} ml`);
+    ? `สไตล์ ${d.styleLabel || STYLE_TH[d.styleKey] || ''} · แก้ว${glassTH(d.glass) || d.glass} · ~${d.bal.abv.toFixed(0)}% ABV · ${Math.round(d.bal.total)} มล.`
+    : `${d.styleLabelEn || STYLE_EN[d.styleKey] || ''} · ${d.glass} · ~${d.bal.abv.toFixed(0)}% ABV · ${Math.round(d.bal.total)} ml`);
   d.parts.forEach(p => L.push(isTH()
     ? `· ${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} (${ROLE_TH[p.role] || ''})`
     /* the copied text must read in one language: ingLabel() resolves an English name through the

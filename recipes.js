@@ -431,10 +431,10 @@ function rxBuildCard(c, build, i) {
   d.method = bothLangs(() => rxMethod(d, r.method));
   d.steps = bothLangs(() => rxSteps(d, r.method));
   d.garnish = { th: r.gar[0], en: r.gar[1] };
-  d.jobs = bothLangs(() => ({
+  d.jobs = {
     th: parts.map(p => `${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} — ${(RX_JOB[p.th] || ['', ''])[0] || 'ให้กลิ่นและเนื้อกับแก้ว'}`),
     en: parts.map(p => `${p.en} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} — ${(RX_JOB[p.th] || ['', ''])[1] || 'flavour and body'}`)
-  }));
+  };
   d.tasteLine = rxTaste(parts, r);
   d.styleLabel = (r.fam === 'whisky' ? 'วิสกี้' : r.fam === 'gin' ? 'จิน' : r.fam === 'rum' ? 'รัม' : r.fam === 'agave' ? 'อากาเว' : r.fam === 'brandy' ? 'บรั่นดี' : 'วอดก้า') + ' · ' + (r.method === 'stir' ? 'คน' : r.method === 'shake' ? 'เขย่า' : 'เท');
   d.styleLabelEn = (r.fam.charAt(0).toUpperCase() + r.fam.slice(1)) + ' · ' + (r.method === 'stir' ? 'stirred' : r.method === 'shake' ? 'shaken' : 'built');
