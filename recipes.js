@@ -383,7 +383,7 @@ const RX_LIB = [
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['คอนยัค', 60, 40], ['มะนาว', 15, 0, 2.5, 1], ['ginger beer', 120, 0, 9, 0.1]] },
   { id: 'negroski', th: 'เนกรอสกี', en: 'Negroski', fam: 'vodka', spirit: 'vodka', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
-    tags: ['bitter', 'boozy'], src: ['เนโกรนีที่เปลี่ยนจินเป็นวอดก้า สูตรจากคัมปารีเอง คริสต์ศตวรรษที่ 21', "the Negroni rebuilt on vodka, Campari's own recipe, 21st century"],
+    tags: ['bitter', 'boozy'], src: ['เนโกรนีที่เปลี่ยนจินเป็นวอดก้า สูตรของคัมปารี', "the Negroni rebuilt on vodka, Campari's own recipe"],
     gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้ว', 'an expressed orange peel'],
     sp: [['วอดก้า', 30, 40], ['คัมปารี', 30, 25, 24], ['เวอร์มุตหวาน', 30, 16, 14]] },
 ];
@@ -1610,8 +1610,9 @@ function invFromLibrary() {
       /* a suggestion is a promise: the other strength is built here, and only a strength
          that really returns a card is offered, with the name that card carries */
       const probeBand = k => {
-        /* the real build for that band, so the name offered is the name he will see */
-        const saveStrs = S.mixer.strs;
+        /* the real build for that band, so the name offered is the name he will see; its
+           notes belong to the probe, not to the build the user is looking at */
+        const saveStrs = S.mixer.strs, saveShort = S.invShort, saveGap = S.invGap, saveRes = S.invResults;
         let card = null;
         try {
           S.mixer.strs = [k]; RX_PROBE = true;
@@ -1619,10 +1620,11 @@ function invFromLibrary() {
           if (alt.length) card = alt[0];
         } catch (e) { card = null; }
         RX_PROBE = false; S.mixer.strs = saveStrs;
+        S.invShort = saveShort; S.invGap = saveGap; S.invResults = saveRes; S.invBandOffer = null;
         return card;
       };
       const center = (band.lo + band.hi) / 2;
-      const fits = RX_PROBE ? [] : ['light', 'medium', 'strong']
+      const fits = (RX_PROBE || out.length) ? [] : ['light', 'medium', 'strong']
         .filter(k => k !== pickedKey)
         .map(k => { const card = probeBand(k); return card ? { k, card, abv: (card.bal && card.bal.abv) || 0 } : null; })
         .filter(Boolean)
@@ -1639,21 +1641,26 @@ function invFromLibrary() {
     }
     if (!S.invShort) {
       const nearestAbv = bandFits.length ? bandFits.slice().sort((a, b) => Math.abs(a.abv - (band.lo + band.hi) / 2) - Math.abs(b.abv - (band.lo + band.hi) / 2))[0].abv : 0;
-      const causeTh = missingDirs.length
-        ? `คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')} (ขาดอีก ${need} สูตร)`
-        : (passAll.length && !band.any && nearestAbv
-          ? `สูตรที่รสตรงกันมีดีกรีประมาณ ${nearestAbv.toFixed(0)}% ซึ่งไม่เข้าเกณฑ์ความแรงที่เลือก`
-          : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`);
-      const causeEn = missingDirs.length
-        ? `the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)} (${need} more needed)`
-        : (passAll.length && !band.any && nearestAbv
-          ? `the recipes with these tastes land around ${nearestAbv.toFixed(0)}%, outside the strength you picked`
-          : `no recipe meets every condition at once (${dEn})`);
+      /* cards came back: the line counts them and says nothing about why they did not */
+      const causeTh = out.length
+        ? `คลังมีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ (ขาดอีก ${need} สูตร)`
+        : (missingDirs.length
+          ? `คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')} (ขาดอีก ${need} สูตร)`
+          : (passAll.length && !band.any && nearestAbv
+            ? `สูตรที่รสตรงกันมีดีกรีประมาณ ${nearestAbv.toFixed(0)}% ซึ่งไม่เข้าเกณฑ์ความแรงที่เลือก`
+            : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`));
+      const causeEn = out.length
+        ? `the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${need} more needed)`
+        : (missingDirs.length
+          ? `the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)} (${need} more needed)`
+          : (passAll.length && !band.any && nearestAbv
+            ? `the recipes with these tastes land around ${nearestAbv.toFixed(0)}%, outside the strength you picked`
+            : `no recipe meets every condition at once (${dEn})`));
       S.invShort = bothLangs(() => g2(
         `ขอ ${want} ได้ ${out.length} — ${causeTh}`,
         `You asked for ${want} and got ${out.length} — ${causeEn}`));
     }
-    if (linesTh.length) {
+    if (linesTh.length && !out.length) {
       const why = {
         th: 'ไม่ได้เพราะ ' + linesTh.map((t, i) => `(${i + 1}) ${t}`).join(' '),
         en: 'Nothing came back because ' + linesEn.map((t, i) => `(${i + 1}) ${t}`).join(' ')
