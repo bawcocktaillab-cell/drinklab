@@ -7,20 +7,31 @@
    - the cache is versioned and the previous one is deleted on activate
    Bump VERSION whenever you ship a change you want every phone to pick up immediately. */
 
-const VERSION = 'drinklab-v12q';
+const VERSION = 'drinklab-v405';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=12q',
-  './app.js',
-  './app.js?v=12q',
-  './data/index.json',
+  './styles.css?v=405',
+  './thvocab.js?v=405',
+  './techniques.js?v=405',
+  './app.js?v=405',
+  './app2.js?v=405',
+  './app3.js?v=405',
+  './invent.js?v=405',
+  './recipes.js?v=405',
+  './data/pool-en.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png'
 ];
+
+/* a version bump changes every asset URL, so a failed network read must still be able to fall
+   back to the copy cached under an older ?v= for the same path */
+function matchIgnoringQuery(req) {
+  return caches.match(req, { ignoreSearch: true }).then(hit => hit || Response.error());
+}
 
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -36,6 +47,10 @@ self.addEventListener('activate', event => {
       .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
+});
+
+self.addEventListener('message', event => {
+  if (event.data && event.data.type === 'skip-waiting') self.skipWaiting();
 });
 
 self.addEventListener('fetch', event => {
@@ -59,16 +74,16 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  /* network first for every file: a phone that is online always gets the build that is
+     live, and the cache only answers when the network does not. Cache-first was why a fix
+     could ship and never reach the phone. */
   event.respondWith(
-    caches.match(req).then(hit => {
-      const network = fetch(req, { cache: 'no-cache' }).then(res => {
-        if (res && res.ok) {
-          const copy = res.clone();
-          caches.open(VERSION).then(cache => cache.put(req, copy));
-        }
-        return res;
-      }).catch(() => hit);
-      return hit || network;
-    })
+    fetch(req, { cache: 'no-cache' }).then(res => {
+      if (res && res.ok) {
+        const copy = res.clone();
+        caches.open(VERSION).then(cache => cache.put(req, copy));
+      }
+      return res;
+    }).catch(() => caches.match(req).then(hit => hit || matchIgnoringQuery(req)))
   );
 });
