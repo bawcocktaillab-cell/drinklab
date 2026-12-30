@@ -1480,7 +1480,9 @@ function invFromLibrary() {
   }
   S.invBandOffer = null;
   S.invBandNote = null;
-  S.invDirOffer = null;
+  /* a probe build (a chip or a header count) must not wipe the suggestion the build on
+     screen has already earned */
+  if (!(RX_IN_CHIP || RX_PROBE)) S.invDirOffer = null;
   const dirs = (S.mixer.dirs || []).slice();
   const rawBand = strBand(S.mixer.strs);
   const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
@@ -1687,42 +1689,52 @@ function invFromLibrary() {
     /* nothing at all came back, not even a nearest glass: offer to take one taste out, and
        only when that really returns a card */
     S.invDirOffer = null;
-    if (!near.length && !RX_IN_CHIP && dirs.length) {
+    /* a taste chip is a promise: draw it only when the build it leads to hands back that
+       exact card at the strength on screen. Anything else stays words. */
+    const dirChipOK = cand => {
+      const saveDirs3 = S.mixer.dirs, saveRes = S.invResults, saveGap = S.invGap, saveShort = S.invShort;
+      const saveBand2 = S.invBandOffer, saveNote2 = S.invBandNote, saveDir2 = S.invDirOffer;
+      let ok = false;
+      RX_IN_CHIP = true;
+      try {
+        S.mixer.dirs = (cand.setDirs !== undefined) ? (cand.setDirs === '' ? [] : [cand.setDirs]) : dirs.filter(x => x !== cand.dir && x !== cand.dir2);
+        const got = invFromLibrary() || [];
+        ok = got.some(c => c.name === cand.name && !c.near);
+      } catch (e) { ok = false; }
+      RX_IN_CHIP = false;
+      S.mixer.dirs = saveDirs3; S.invResults = saveRes; S.invGap = saveGap; S.invShort = saveShort;
+      S.invBandOffer = saveBand2; S.invBandNote = saveNote2; S.invDirOffer = saveDir2;
+      return ok;
+    };
+    if (!out.length && !RX_IN_CHIP && dirs.length) {
       const order2 = ['fruity', 'sweet', 'spirit', 'bitter', 'sour', 'spicy', 'smoky'].filter(d => dirs.indexOf(d) >= 0);
       const bandNow = band.any ? anyBand : band;
+      const offerDir = cand => {
+        if (dirChipOK(cand)) { S.invDirOffer = cand; return true; }
+        return false;
+      };
       for (const drop of order2) {
         const got = tryBuild(dirs.filter(x => x !== drop), bandNow).filter(c => !c.near);
-        if (got.length) {
-          S.invDirOffer = { dir: drop, labelTh: dirTh2[drop] || drop, labelEn: dirEn2[drop] || drop, name: got[0].name };
-          break;
-        }
+        if (got.length && offerDir({ dir: drop, labelTh: dirTh2[drop] || drop, labelEn: dirEn2[drop] || drop, name: got[0].name })) break;
       }
       if (!S.invDirOffer) {
         /* five boxes at once can out-run the library: offer the single taste that does
-           return a glass, and say which one it is */
+           return a glass at this strength, and say which one it is */
         for (const one of order2) {
           const got = tryBuild([one], bandNow).filter(c => !c.near);
-          if (got.length) { S.invDirOffer = { setDirs: one, labelTh: dirTh2[one] || one, labelEn: dirEn2[one] || one, name: got[0].name }; break; }
-        }
-      }
-      if (!S.invDirOffer) {
-        /* even the picked strength may be the blocker: offer the single taste that works at
-           some strength, and the button says which taste it keeps */
-        for (const one of order2) {
-          const got = tryBuild([one], anyBand).filter(c => !c.near);
-          if (got.length) { S.invDirOffer = { setDirs: one, labelTh: dirTh2[one] || one, labelEn: dirEn2[one] || one, name: got[0].name }; break; }
+          if (got.length && offerDir({ setDirs: one, labelTh: dirTh2[one] || one, labelEn: dirEn2[one] || one, name: got[0].name })) break;
         }
       }
       if (!S.invDirOffer) {
         /* the boxes themselves may be the problem: offer the build with no taste picked */
         const got = tryBuild([], bandNow).filter(c => !c.near);
-        if (got.length) S.invDirOffer = { setDirs: '', labelTh: 'ไม่ระบุทิศทางรส', labelEn: 'no taste picked', name: got[0].name };
+        if (got.length) offerDir({ setDirs: '', labelTh: 'ไม่ระบุทิศทางรส', labelEn: 'no taste picked', name: got[0].name });
       }
       if (!S.invDirOffer) {
         for (let i = 0; i < order2.length && !S.invDirOffer; i++) {
           for (let j = i + 1; j < order2.length && !S.invDirOffer; j++) {
             const got = tryBuild(dirs.filter(x => x !== order2[i] && x !== order2[j]), bandNow).filter(c => !c.near);
-            if (got.length) S.invDirOffer = { dir: order2[i], dir2: order2[j], labelTh: (dirTh2[order2[i]] || order2[i]) + ' กับ ' + (dirTh2[order2[j]] || order2[j]), labelEn: (dirEn2[order2[i]] || order2[i]) + ' and ' + (dirEn2[order2[j]] || order2[j]), name: got[0].name };
+            if (got.length) offerDir({ dir: order2[i], dir2: order2[j], labelTh: (dirTh2[order2[i]] || order2[i]) + ' กับ ' + (dirTh2[order2[j]] || order2[j]), labelEn: (dirEn2[order2[i]] || order2[i]) + ' and ' + (dirEn2[order2[j]] || order2[j]), name: got[0].name });
           }
         }
       }
@@ -1786,11 +1798,11 @@ function invFromLibrary() {
     if (!card) { card = bTry([], bandNow2); if (card) offer = { setDirs: '', labelTh: 'ไม่ระบุทิศทางรส', labelEn: 'no taste picked', name: card.name }; }
     if (!card && keep.length) {
       for (const one of keep) {
-        card = bTry([one], anyB);
+        card = bTry([one], bandNow2);
         if (card) { offer = { setDirs: one, labelTh: DTH[one] || one, labelEn: DEN[one] || one, name: card.name }; break; }
       }
     }
-    if (offer) S.invDirOffer = offer;
+    if (offer && dirChipOK(offer)) S.invDirOffer = offer;
   }
   S.invResults = out;
   S.invComps = comps;
