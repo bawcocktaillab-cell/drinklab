@@ -1367,6 +1367,8 @@ function invCard(d, i) {
     if (/บิทเทอร์|bitters|แองกอสตูรา|angostura|เปย์โชด์|เพย์โชด์|peychaud/i.test(nm)) return g2('บิทเทอร์', 'bitters');
     if (/ลิเคียว|liqueur|เฮอริ่ง|heering|คูราโซ|cura[cç]ao|มาราสคีโน|maraschino|ชาร์ทรูส|chartreuse|คัมปารี|campari|อามาโร|amaro|แอ็บซินธ์|absinthe|กงโตว์|cointreau|เบเนดิกทีน|b[eé]n[eé]dictine|เฟอร์เนต|fernet|ชีนาร์|cynar|อาเปโรล|aperol|ดรัมบี|drambuie/i.test(nm)) return g2('ลิเคียว', 'liqueur');
     if (/ไวน์|wine|เวอร์มุต|vermouth|เชอร์รี|sherry|ลิลเลต์|lillet/i.test(nm)) return g2('ไวน์ปรุง', 'fortified wine');
+    /* fresh produce and spice are neither a liqueur nor a syrup */
+    if (/พริก|ขิงสด|chilli|chili|jalape|habanero|chipotle|fresh ginger/i.test(nm)) return g2('เครื่องเทศ', 'spice');
     if (/ออร์เจียต|orgeat|ไซรัป|syrup|น้ำเชื่อม|grenadine|เกรนาดีน|ฮันนี่|honey|น้ำผึ้ง|น้ำตาล|sugar|เดเมอรารา|demerara/i.test(nm)) return g2('น้ำเชื่อม', 'syrup');
     if (/มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้ม|orange|ยูซุ|yuzu|น้ำผลไม้|juice/i.test(nm)) return g2('น้ำผลไม้', 'juice');
     /* a finished drink is one ingredient, never a flavour plus soda */
