@@ -487,6 +487,42 @@ async function ensureBar() {
   return S.bar;
 }
 function rxBar() { return S.bar || []; }
+
+/* which shelf a bottle sits on, and the shelf a category word points at */
+function rxCatOfBottle(name) {
+  const hit = rxBar().filter(b => b.name === name)[0];
+  return hit ? hit.cat : '';
+}
+const RX_CAT_WORDS = [
+  [/เมซกัล|mezcal/i, 'mezcal'], [/เตกีลา|tequila/i, 'tequila'],
+  [/กราปปา|grappa/i, 'grappa'], [/คอนยัค|cognac|บรั่นดี|brandy/i, 'cognac'],
+  [/วิสกี้|whisk|บูร์บอน|bourbon|ไรย์|rye/i, 'whisky'], [/จิน|gin/i, 'gin'],
+  [/รัม|rum/i, 'rum'], [/วอดก้า|vodka/i, 'vodka'], [/เวอร์มุต|vermouth/i, 'vermouth'],
+  [/สาเก|sake/i, 'sake'], [/โซจู|soju/i, 'soju'], [/โชจู|shochu/i, 'shochu'],
+  [/อามาโร|amaro|ลิเคียว|liqueur|ชาร์ทรูส|chartreuse|คัมปารี|campari|แอปเปอโรล|aperol|คูราโซ|cura|คาสซิส|cassis|แอ็บซินธ์|absinthe|ทริปเปิลเซก|triple sec/i, 'liqueur'],
+  [/บิทเทอร์|bitters|แองกอสตูรา|angostura|เปย์โชด์|peychaud|ออเรนจ์บิทเทอร์ส|orange bitters/i, 'bitters']
+];
+function rxBottleForCategoryWord(name) {
+  const aged = /บ่ม|aged|anejo|añejo|reserva|vintage|extra old|xo/i.test(name || '');
+  const white = /ขาว|white|silver|blanco|light/i.test(name || '');
+  for (const [re, cat] of RX_CAT_WORDS) {
+    if (!re.test(name || '')) continue;
+    let hit = null;
+    if (aged) hit = rxPickBottle(cat, /aged|anejo|añejo|reserva|vintage|extra old|xo|\d+\s*(yo|year)/i, false);
+    else if (white) hit = rxPickBottle(cat, /white|silver|blanco|light/i, false);
+    if (!hit) hit = rxPickBottle(cat, /./, false);
+    if (hit) return hit;
+  }
+  return null;
+}
+/* the word a name uses for the base: read off the bottle's own shelf, so a mezcal bottle is
+   never called tequila just because the recipe file files it under agave */
+function rxWordFromBottle(name) {
+  const cat = rxCatOfBottle(name);
+  const map = { mezcal: ['Mezcal', 'เมซกัล'], tequila: ['Tequila', 'เตกีลา'], gin: ['Gin', 'จิน'], rum: ['Rum', 'รัม'], whisky: ['Whisky', 'วิสกี้'], cognac: ['Cognac', 'คอนยัค'], grappa: ['Grappa', 'กราปปา'], vodka: ['Vodka', 'วอดก้า'], sake: ['Sake', 'สาเก'], soju: ['Soju', 'โซจู'], shochu: ['Shochu', 'โชจู'], vermouth: ['Vermouth', 'เวอร์มุต'] };
+  const w = map[cat];
+  return w ? { en: w[0], th: w[1] } : null;
+}
 function rxPickBottle(cat, re, preferHeavy, exclude, maxAbv) {
   const abvOf = b => Number(String(b.abv || '40%').replace('%', '')) || 40;
   const list = rxBar().filter(b => (!cat || b.cat === cat) && re.test(((b.name || '') + ' ' + (b.style || '')))
@@ -735,6 +771,7 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv, extr
     else if (t.abv < band.lo - 0.6 || t.abv > band.hi + 0.6) return;
     if (wantSmoke && !r.smoke && (!RX_SMOKE[fam] || r.smokeOk === 0)) return;
     if (rxCheck(parts, r).length) return;        /* a recipe that breaks his rules is not an answer */
+
     let s = 0;
     if (!band.any) s += 0.4;
     else {
@@ -805,6 +842,8 @@ function rxShortWord(p) {
 const RX_BASEW = { gin: ['Gin', 'จิน'], rum: ['Rum', 'รัม'], whisky: ['Whisky', 'วิสกี้'], agave: ['Tequila', 'เตกีลา'], brandy: ['Cognac', 'คอนยัค'], vodka: ['Vodka', 'วอดก้า'], grappa: ['Grappa', 'กราปปา'] };
 function rxBaseWord(fam, parts) {
   /* the name he sees on the row decides the word, never the recipe's category key */
+  const byCat = parts && parts[0] ? rxWordFromBottle(parts[0].th) : null;
+  if (byCat) return byCat;
   const w = parts && parts[0] ? rxShortWord({ th: parts[0].th, en: parts[0].en }) : null;
   if (w) return w;
   const b = RX_BASEW[fam];
@@ -927,6 +966,23 @@ function rxBuildCard(c, build, i) {
     else if (/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = p.th + ' (ทำเอง)'; p.libBottle = true; }
   });
 
+  /* no row may be a category: every row is a bottle from the index. A part the index has no
+     bottle for is looked up by its shelf, and dropped when even that finds nothing */
+  for (let i = parts.length - 1; i >= 0; i--) {
+    const p = parts[i];
+    if (i === 0 || p.libBottle || p.typed || p.smoke) continue;
+    /* only a part that carries alcohol has to be a bottle: a syrup, a juice or a ginger beer
+       is an ingredient, and naming it is not a false claim about a bottle */
+    if (p.role === 'sweet' || p.role === 'acid' || p.role === 'egg' || !(p.abv > 0)) continue;
+    const b = rxBottleForCategoryWord(p.key || p.th);
+    if (b) { p.th = b.name; p.en = b.name; p.abv = b.abv || p.abv; p.libBottle = true; }
+    else if ((p.ml || 0) < 10) parts.splice(i, 1);   /* a dash with no bottle is left out; a real pour is not */
+    else p.unresolved = true;
+  }
+  /* a real pour with no bottle behind it means the card cannot name what is in the glass:
+     that recipe is not offered at all rather than shown with a hole in it */
+  if (parts.some(p => p.unresolved)) return null;
+
   /* everything he typed has to be in the glass: it replaces the recipe's own part of the
      same kind, or it is added at a measured amount, and the card says which */
   const swapped = [];
@@ -967,14 +1023,24 @@ function rxBuildCard(c, build, i) {
        real peated bottle, mezcal means a real mezcal, never a name the row contradicts */
     const wantPeat = /peat/i.test(sm.en || '');
     let noSmokeBottle = false;
-    if (wantPeat) {
-      const islay = rxIslayBottle(true);
-      if (islay) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
-      else { sm.th = 'วิสกี้พีตจาก Islay'; sm.en = 'peated Islay malt'; noSmokeBottle = true; }
+    /* the base may already be the smoky thing: a mezcal base needs no second mezcal, and a
+       peated whisky base needs no second peat. One bottle may never fill two rows. */
+    const baseName0 = (build.bottle && build.bottle.name) || parts[0].th;
+    const baseCat0 = (build.bottle && build.bottle.cat) || rxCatOfBottle(baseName0);
+    const baseAlreadySmoky = (baseCat0 === 'mezcal') || (RX_PEAT_RE.test(baseName0) && /peat|islay/i.test(r.fam === 'whisky' ? 'peat' : 'peat'));
+    const baseExcl = new RegExp(String(baseName0).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+    if (baseAlreadySmoky && !wantPeat) {
+      sm.th = '';                       /* the glass is already smoky: no second row */
+    } else if (wantPeat && RX_PEAT_RE.test(baseName0)) {
+      sm.th = '';
+    } else if (wantPeat) {
+      const islay = rxPickBottle('whisky', RX_PEAT_RE, true, baseExcl) || rxIslayBottle(true);
+      if (islay && !baseExcl.test(islay.name)) { sm.th = islay.name; sm.en = islay.name; sm.abv = islay.abv; }
+      else { sm.th = ''; }
     } else {
-      const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false);
-      if (mz) { sm.th = mz.name; sm.en = mz.name; sm.abv = mz.abv; }
-      else noSmokeBottle = true;
+      const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false, baseExcl);
+      if (mz && !baseExcl.test(mz.name)) { sm.th = mz.name; sm.en = mz.name; sm.abv = mz.abv; }
+      else { sm.th = ''; }
     }
     if (sm.th) {
       const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
@@ -1074,6 +1140,17 @@ function rxBuildCard(c, build, i) {
     });
   }
 
+  /* one bottle, one row: a typed ingredient that is already in the glass tops up that row
+     instead of opening a second one with the same name */
+  for (let i = parts.length - 1; i > 0; i--) {
+    const a = parts[i];
+    const key = x => String(rxEnName(x.th || '') || x.th || '').toLowerCase().replace(/[^a-z0-9ก-๙]/g, '');
+    const j = parts.findIndex((p, k) => k < i && p.th && a.th && key(p) === key(a));
+    if (j < 0) continue;
+    parts[j].ml = Math.round(((parts[j].ml || 0) + (a.ml || 0)) * 10) / 10;
+    parts.splice(i, 1);
+  }
+
   const t = rxTotals(parts, r.dil);
   const d = {
     rxId: r.id, rxName: r.en, rxNameTh: r.th, styleKey: 'rx', sf: !!r.sf,
@@ -1151,7 +1228,8 @@ function rxBuildCard(c, build, i) {
   d.notes = { th: [], en: [] };
   /* the library covers spirits and vermouth, not liqueurs and bitters: say so instead of
      pretending the row is a bottle he can pick up */
-  const missing = parts.filter((p, i) => i > 0 && !p.smoke && !p.libBottle && !/เวอร์มุต/.test(p.th))
+  const missing = parts.filter((p, i) => i > 0 && !p.smoke && !p.libBottle && !/เวอร์มุต/.test(p.th)
+    && (p.role === 'bitter' || p.role === 'mod' || /ลิเคียว|เหล้าหวาน|บิทเทอร์|bitter|liqueur|amaro|อามาโร|คัมปารี|campari|ชาร์ทรูส|chartreuse|แอ็บซินธ์|absinthe|คูราโซ|cura/i.test((p.th || '') + ' ' + (p.en || ''))))
     .map(p => p.en || p.th);
   if (!build.bottle && parts[0].th) {
     d.notes.th.push(`คลังยังไม่มีขวด${parts[0].th} — แถวฐานจึงเป็นชื่อหมวด ไม่ใช่ขวดที่หยิบได้`);
@@ -1320,7 +1398,7 @@ function invFromLibrary() {
     chosen.push(best);
   }
 
-  const out = chosen.map((c, i) => rxBuildCard(c, build, i));
+  const out = chosen.map((c, i) => rxBuildCard(c, build, i)).filter(Boolean);
 
   /* two cards may not carry the same menu name: the second one takes the ingredient that
      sets it apart into its name ("Grappa Amaro Sour"), never a number */
