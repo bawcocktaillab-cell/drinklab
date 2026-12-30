@@ -786,7 +786,7 @@ function rxBuildCard(c, build, i) {
         th: `ใช้${c.th} ${t.ml} มล. แทน${t.th} ตามที่พิมพ์`,
         en: `${c.en || c.th} ${t.ml} ml goes in where the ${t.en} was, because you asked for it`
       });
-      t.th = c.th; t.en = c.en || c.th; t.key = c.th;
+      t.th = c.th; t.en = c.en || c.th; t.key = c.th; t.typed = true;
       t.abv = c.abv || 0; t.sugar = c.sugar || 0; t.acid = c.acid || 0; t.libBottle = true;
       swapped.push(t);
     } else {
