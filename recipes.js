@@ -956,6 +956,11 @@ function rxBuildCard(c, build, i) {
     if (build.baseAbv) parts[0].abv = build.baseAbv;
   }
 
+  /* the base row's strength is the bottle's own, even when he typed the name himself */
+  if (!build.bottle) {
+    const b0 = (S.bar || []).filter(x => x.name === parts[0].th)[0];
+    if (b0 && b0.abv) parts[0].abv = Number(String(b0.abv).replace('%', '')) || parts[0].abv;
+  }
   /* the base row names the bottle he would pick up, not a spirit category */
   if (build.bottle && build.bottle.name) {
     const bn = build.bottle.name;
