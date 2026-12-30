@@ -1297,6 +1297,8 @@ function invFromLibrary() {
     return [];
   }
 
+  /* the base read fine, so the "pick a spirit" buttons are not an answer to this build */
+  S.invSpiritPick = null;
   const cands = rxCandidates(fam, key, dirs, glasses, band, build.baseTh, build.baseAbv, build.extra);
   const chosen = [];
   const seen = [];
