@@ -970,6 +970,7 @@ function rxBuildCard(c, build, i) {
     parts[0].abv = abv;
   } else if (typed) {
     parts[0].th = typed;
+    parts[0].key = typed;
     parts[0].en = RX_EN[typed] || (/[\u0E00-\u0E7F]/.test(typed) ? parts[0].en : typed);
     if (build.baseAbv) parts[0].abv = build.baseAbv;
   }
@@ -984,6 +985,9 @@ function rxBuildCard(c, build, i) {
     const bn = build.bottle.name;
     parts[0].en = bn;
     parts[0].th = bn;
+    /* the recipe's own category must not linger on the row: a tequila pour keeps the word
+       "mezcal" otherwise, and the card then claims smoke it does not have */
+    parts[0].key = bn;
     if (build.bottle.abv) parts[0].abv = Number(build.bottle.abv) || parts[0].abv;
     parts[0].libBottle = true;
   }
