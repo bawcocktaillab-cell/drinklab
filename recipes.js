@@ -317,6 +317,7 @@ const RX_BOTTLE_MAP = [
   [/มาราสคีโน|maraschino/i, 'liqueur', /maraschino/i],
   [/เชอร์รีเฮอริ่ง|cherry heering/i, 'liqueur', /heering/i],
   [/กงโตว์|cointreau/i, 'liqueur', /cointreau/i],
+  [/คูราโซ|cura[cç]ao/i, 'liqueur', /cura[cç]ao/i],
   [/แอ็บซินธ์|absinthe/i, 'liqueur', /absinthe/i],
   [/แองกอสตูรา|angostura/i, 'bitters', /angostura aromatic/i],
   [/ออเรนจ์บิทเทอร์ส|orange bitters/i, 'bitters', /orange bitters/i],
