@@ -1199,8 +1199,10 @@ function invTastingLine(d) {
         `${nm(base)} is the spine, ${nm(liq)} brings the bitter edge, ${nm(wine)} joins the two, and on a big rock it opens as it dilutes`);
     }
     if (d.styleKey === 'sf_rye_rock') {
-      return g2(`${nm(base)} กับ ${acc ? nm(acc) : 'เมซคัล'} อยู่ด้วยกันเป็นแกน ${nm(liq) ? nm(liq) + ' แตะความขมไว้ข้างหลัง ' : ''}บิทเทอร์สองตัวปิดท้าย ไม่มีไวน์ปรุงให้เจือจางรส`,
-        `${nm(base)} and ${acc ? nm(acc) : 'mezcal'} carry it together, ${liq ? nm(liq) + ' sits behind as a bitter note, ' : ''}and the two bitters close it, with no wine to soften the middle`);
+      /* this shape has one liqueur, not two: the note has to name the one that is actually there */
+      const one = mods[0];
+      return g2(`${nm(base)} กับ ${acc ? nm(acc) : 'เมซคัล'} อยู่ด้วยกันเป็นแกน ${one ? nm(one) + ' แตะความขมไว้ข้างหลัง ' : ''}บิทเทอร์สองตัวปิดท้าย ไม่มีไวน์ปรุงให้เจือจางรส`,
+        `${nm(base)} and ${acc ? nm(acc) : 'mezcal'} carry it together, ${one ? nm(one) + ' sits behind as a bitter note, ' : ''}and the two bitters close it, with no wine to soften the middle`);
     }
     if (d.styleKey === 'sf_bitter') {
       return g2(`${nm(base)} เป็นแกน ${nm(wine)} ให้เนื้อ ${nm(liq)}${liq2 ? ' กับ ' + nm(liq2) : ''} ซ้อนความขมบนความหวาน บนน้ำแข็งก้อนใหญ่จะเปิดขึ้นเมื่อเจือจาง`,
