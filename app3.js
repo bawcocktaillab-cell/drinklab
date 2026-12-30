@@ -820,6 +820,10 @@ async function boot() {
     S.en = await enRes.json();
     S.th = Object.assign({ fields: {}, drinks: {}, methods: {}, glasses: {} }, S.en.th || {});
     mergeTH(S.en.th);
+    /* the production group names for the last two groups live in the regions overlay, and the
+       home shelf draws those groups too: without this the cachaça header fell back to English
+       in Thai mode while every group above it was Thai */
+    try { mergeTH(await ensureJSON('data/th/regions.json')); } catch (e) { }
     syncCounts();
     try { S.chunks = await ensureJSON('data/meta/chunks.json'); } catch (e) { S.chunks = S.en.chunks || {}; }
     try {
