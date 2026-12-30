@@ -251,7 +251,7 @@ function rxParts(r) {
     return {
       th: it[0], en: rxEnName(it[0]), ml: it[1], abv: it[2] || 0,
       sugar: it[3] || 0, dash: dash,
-      role: dash ? 'bitter' : (i === 0 ? 'base' : (/เวอร์มุต|พุนเตเมส|เชอร์รี|พอร์ต|ลิลเลต์/.test(it[0]) ? 'wine' : 'mod'))
+      role: (dash && !/แอ็บซินธ์/.test(it[0])) ? 'bitter' : (i === 0 ? 'base' : (/เวอร์มุต|พุนเตเมส|เชอร์รี|พอร์ต|ลิลเลต์/.test(it[0]) ? 'wine' : 'mod'))
     };
   });
 }
@@ -354,9 +354,11 @@ function rxBuildCard(c, build, i) {
     const abv = build.baseAbv || parts[0].abv;
     changes.push({ th: `เปลี่ยน${old}เป็น${typed} ${abv}%`, en: `${old} becomes ${typed} at ${abv}%` });
     parts[0].th = typed;
+    parts[0].en = RX_EN[typed] || typed;
     parts[0].abv = abv;
   } else if (typed) {
     parts[0].th = typed;
+    parts[0].en = RX_EN[typed] || parts[0].en;
     if (build.baseAbv) parts[0].abv = build.baseAbv;
   }
 
