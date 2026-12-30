@@ -1338,6 +1338,20 @@ function invText(d) {
     : `Balance: ${d.bal.sugar.toFixed(0)} g sugar · ${d.bal.acidEq.toFixed(0)} ml acid · ${(d.bal.sugar / Math.max(1, d.bal.acidEq)).toFixed(2)} g/ml`);
   return L.join('\n');
 }
+function invSweetWord(b) {
+  const per100 = b.total > 0 ? b.sugar / b.total * 100 : 0;
+  if (per100 < 2) return g2('แทบไม่มี', 'barely any');
+  if (per100 < 6) return g2('หวานน้อย', 'lightly sweet');
+  if (per100 < 11) return g2('หวานกลาง', 'medium sweet');
+  return g2('หวานมาก', 'sweet');
+}
+function invAcidWord(b) {
+  const per100 = b.total > 0 ? b.acidEq / b.total * 100 : 0;
+  if (per100 < 1) return g2('ไม่มี', 'none');
+  if (per100 < 3) return g2('เปรี้ยวน้อย', 'a little');
+  if (per100 < 6) return g2('เปรี้ยวกลาง', 'medium');
+  return g2('เปรี้ยวมาก', 'sharp');
+}
 function invCard(d, i) {
   const mlTxt = p => p.dash ? p.ml + g2(' แดช', ' dash') : p.ml + ' ' + g2('มล.', 'ml');
   const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(ingLabel(p))}</td><td class="role">${esc(g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || ''))}</td></tr>`).join('');
@@ -1363,11 +1377,14 @@ function invCard(d, i) {
     ${d.tasteLine ? `<div class="line"><b>${esc(g2('รสในแก้ว', 'In the glass'))}</b>${esc(isTH() ? d.tasteLine.th : d.tasteLine.en)}</div>` : ''}
     <div class="balance">
       <div><span>ABV</span><b>${b.abv.toFixed(1)}%</b></div>
-      <div><span>${esc(g2('น้ำตาล', 'Sugar'))}</span><b>${b.sugar.toFixed(0)} ${esc(g2('ก.', 'g'))}</b></div>
-      <div><span>${esc(g2('กรด', 'Acid'))}</span><b>${b.acidEq.toFixed(0)} ${esc(g2('มล.', 'ml'))}</b></div>
+      <div><span>${esc(g2('ความหวาน', 'Sweetness'))}</span><b>${esc(invSweetWord(b))}</b></div>
+      <div><span>${esc(g2('ความเปรี้ยว', 'Acid'))}</span><b>${esc(invAcidWord(b))}</b></div>
       <div><span>${esc(g2('สัดส่วน', 'Ratio'))}</span><b>${b.acidEq >= 1 ? (b.sugar / b.acidEq).toFixed(2) : '—'}</b></div>
       <div><span>${esc(g2('ปริมาณ', 'Volume'))}</span><b>${Math.round(b.total)} ${esc(g2('มล.', 'ml'))}</b></div>
     </div>
+    <div class="mixnote" style="margin:6px 0 0">${esc(g2(
+      `ตัวเลขน้ำตาล ${b.sugar.toFixed(0)} ก. และกรด ${b.acidEq.toFixed(0)} มล. เป็นค่าอ้างอิงของชนิดวัตถุดิบ ไม่ใช่ค่าวัดจากขวดในบาร์`,
+      `The sugar (${b.sugar.toFixed(0)} g) and acid (${b.acidEq.toFixed(0)} ml) figures are reference values for the ingredient type, not a measurement of the bottle behind the bar`))}</div>
     ${d.jobs ? `<div class="why"><b>${esc(g2('หน้าที่ของแต่ละตัว', 'What each part does'))}:</b><ul>${invPick(d.jobs).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
     <div class="why"><b>${esc(g2('ทำไมสูตรนี้', 'Why this works'))}:</b><ul>${why}</ul></div>
     <div class="subsec-label">${esc(g2('ขั้นตอน', 'Steps'))}</div>
