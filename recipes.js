@@ -760,7 +760,7 @@ function rxHasDirection(r, parts, dir, extra) {
        a peppery gin is not a spicy drink on its own */
     case 'spicy': return /ขิง|พริก|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|ginger|chilli|chili|pepper|clove|cinnamon|cardamom|nutmeg|anise|spice/i.test(parts.slice(1).map(p => (p.th || '') + ' ' + (p.en || '')).join(' '));
     case 'sour': return t.acidEq >= 3;
-    case 'sweet': return per100 >= 5;
+    case 'sweet': return per100 >= 6;   /* the card calls below 6 "lightly sweet" */
     /* a squeeze of citrus is not a fruit drink: fruity means fruit beyond the lemon or lime */
     /* fruit means fruit: juice, or a fruit syrup or liqueur that actually tastes of the fruit */
     case 'fruity': return t.acidEq >= 2 && /ส้ม|สับปะรด|เกรปฟรุต|แครนเบอร์รี|เสาวรส|องุ่น|แอปเปิล|พีช|ราสป์เบอร์รี|เกรนาดีน|มาราสคีโน|เชอร์รี|คาสซิส|orange|pineapple|grapefruit|cranberry|passion|grape|apple|peach|raspberry|grenadine|maraschino|cherry|berry|cassis/i.test(txt);
@@ -1062,7 +1062,9 @@ function rxBuildCard(c, build, i) {
        peated whisky base needs no second peat. One bottle may never fill two rows. */
     const baseName0 = (build.bottle && build.bottle.name) || parts[0].th;
     const baseCat0 = (build.bottle && build.bottle.cat) || rxCatOfBottle(baseName0);
-    const baseAlreadySmoky = (baseCat0 === 'mezcal') || (RX_PEAT_RE.test(baseName0) && /peat|islay/i.test(r.fam === 'whisky' ? 'peat' : 'peat'));
+    /* a recipe that already carries a peated bottle needs no second peat */
+    const recipeHasPeat = parts.slice(1).some(p => RX_PEAT_RE.test((p.th || '') + ' ' + (p.en || '')) || p.smoke);
+    const baseAlreadySmoky = recipeHasPeat || (baseCat0 === 'mezcal') || RX_PEAT_RE.test(baseName0);
     const already = parts.map(p => String(p.th || '')).filter(Boolean);
     const baseExcl = new RegExp(already.map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') || '\u0000', 'i');
     if (baseAlreadySmoky && !wantPeat) {
@@ -1194,6 +1196,12 @@ function rxBuildCard(c, build, i) {
   /* a row the index still cannot name kills the card, checked after every pass that can
      resolve a bottle */
   if (parts.some(p => p.unresolved && !p.libBottle)) return null;
+  /* one base and one secondary spirit, no third */
+  if (parts.filter(p => p.role === 'base' || p.role === 'spirit2').length > 2) return null;
+  /* every direction he picked has to hold on the finished glass, judged by the app's own
+     rule for that direction - a tequila Negroni is not smoky just because the book used mezcal */
+  const dirsPicked = (build.dirs || []);
+  if (dirsPicked.some(d => !rxHasDirection({ fam: r.fam, sf: r.sf, dil: r.dil }, parts, d, build.extra || []))) return null;
 
   const t = rxTotals(parts, r.dil);
   /* the band the bartender picked is a filter, not a suggestion: a card that lands outside
