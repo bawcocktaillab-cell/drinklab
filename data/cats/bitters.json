@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "category": "bitters",
+  "category_th": "บิทเทอร์",
+  "language": "th",
+  "version": "1.0",
+  "brand_count": 5
+ },
+ "styles": {
+  "intro_th": "บิทเทอร์คือเหล้าสมุนไพรเข้มข้น ใส่เป็นแดช ไม่ใช่เป็นมิลลิลิตร หน้าที่คือปิดปลายแก้วและดึงกลิ่นขึ้นมา",
+  "intro_en": "Bitters are concentrated herbal spirits used by the dash, not the millilitre: they close the finish and lift the aroma.",
+  "groups": [
+   {
+    "id": "aromatic",
+    "name": "Aromatic bitters",
+    "name_th": "บิทเทอร์อะโรมาติก"
+   },
+   {
+    "id": "orange",
+    "name": "Orange bitters",
+    "name_th": "ออเรนจ์บิทเทอร์ส"
+   }
+  ]
+ },
+ "brands": [
+  {
+   "id": "angostura-bitters",
+   "name": "Angostura aromatic bitters",
+   "name_th": "แองกอสตูรา บิทเทอร์ส",
+   "abv": "44.7%",
+   "style": "Gentian and spice aromatic bitters",
+   "style_key": "aromatic",
+   "cat": "bitters"
+  },
+  {
+   "id": "peychauds",
+   "name": "Peychaud's bitters",
+   "name_th": "เปย์โชด์ บิทเทอร์ส",
+   "abv": "35%",
+   "style": "Anise and cherry aromatic bitters",
+   "style_key": "aromatic",
+   "cat": "bitters"
+  },
+  {
+   "id": "angostura-orange",
+   "name": "Angostura orange bitters",
+   "name_th": "แองสตูรา ออเรนจ์ บิทเทอร์ส",
+   "abv": "28%",
+   "style": "Orange peel bitters, dry",
+   "style_key": "orange",
+   "cat": "bitters"
+  },
+  {
+   "id": "regans-orange",
+   "name": "Regans' orange bitters No.6",
+   "name_th": "รีแกนส์ ออเรนจ์ บิทเทอร์ส",
+   "abv": "5%",
+   "style": "Orange bitters with cardamom",
+   "style_key": "orange",
+   "cat": "bitters"
+  },
+  {
+   "id": "fee-orange",
+   "name": "Fee Brothers West Indian Orange",
+   "name_th": "ฟีบราเธอส์ ออเรนจ์",
+   "abv": "4.5%",
+   "style": "Glycerin-based orange bitters",
+   "style_key": "orange",
+   "cat": "bitters"
+  }
+ ],
+ "stats": {
+  "brands": 5,
+  "groups": 2
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "category": "liqueur",
+  "category_th": "ลิเคียว",
+  "language": "th",
+  "version": "1.0",
+  "brand_count": 12
+ },
+ "styles": {
+  "intro_th": "ลิเคียวคือเหล้าปรุงรสที่เติมน้ำตาลและกลิ่นลงในเหล้าฐาน ใช้เป็นตัวกลางในแก้ว ไม่ใช่ตัวนำ ใส่ 5-30 มล. เพื่อให้ความขม ความหวาน หรือกลิ่นเฉพาะ",
+  "intro_en": "A liqueur is a sweetened, flavoured spirit: it sits in the middle of the glass rather than leading it, 5-30 ml at a time.",
+  "groups": [
+   {
+    "id": "amaro",
+    "name": "Amaro and bitter liqueurs",
+    "name_th": "อามาโรและลิเคียวขม"
+   },
+   {
+    "id": "herbal",
+    "name": "Herbal liqueurs",
+    "name_th": "ลิเคียวสมุนไพร"
+   },
+   {
+    "id": "fruit",
+    "name": "Fruit and nut liqueurs",
+    "name_th": "ลิเคียวผลไม้และถั่ว"
+   },
+   {
+    "id": "anise",
+    "name": "Anise and absinthe",
+    "name_th": "โป๊ยกั้กและแอ็บซินธ์"
+   }
+  ]
+ },
+ "brands": [
+  {
+   "id": "campari",
+   "name": "Campari",
+   "name_th": "คัมปารี",
+   "abv": "25%",
+   "style": "Bitter red aperitivo, orange and rhubarb",
+   "style_key": "amaro",
+   "cat": "liqueur"
+  },
+  {
+   "id": "cynar",
+   "name": "Cynar",
+   "name_th": "ชีนาร์",
+   "abv": "16.5%",
+   "style": "Artichoke amaro, earthy bitter",
+   "style_key": "amaro",
+   "cat": "liqueur"
+  },
+  {
+   "id": "aperol",
+   "name": "Aperol",
+   "name_th": "อเพอรอล",
+   "abv": "11%",
+   "style": "Light bitter aperitivo, orange and rhubarb",
+   "style_key": "amaro",
+   "cat": "liqueur"
+  },
+  {
+   "id": "fernet-branca",
+   "name": "Fernet-Branca",
+   "name_th": "เฟอร์เนต-บรานกา",
+   "abv": "39%",
+   "style": "Intense menthol and spice amaro",
+   "style_key": "amaro",
+   "cat": "liqueur"
+  },
+  {
+   "id": "chartreuse-verte",
+   "name": "Chartreuse Verte",
+   "name_th": "ชาร์ทรูสเขียว",
+   "abv": "55%",
+   "style": "Green herbal liqueur, 130 botanicals",
+   "style_key": "herbal",
+   "cat": "liqueur"
+  },
+  {
+   "id": "chartreuse-jaune",
+   "name": "Chartreuse Jaune",
+   "name_th": "ชาร์ทรูสเหลือง",
+   "abv": "40%",
+   "style": "Yellow herbal liqueur, honeyed and milder",
+   "style_key": "herbal",
+   "cat": "liqueur"
+  },
+  {
+   "id": "benedictine",
+   "name": "Bénédictine",
+   "name_th": "เบเนดิกทีน",
+   "abv": "40%",
+   "style": "Herbal honey liqueur, vanilla and saffron",
+   "style_key": "herbal",
+   "cat": "liqueur"
+  },
+  {
+   "id": "drambuie",
+   "name": "Drambuie",
+   "name_th": "แดรมบอย",
+   "abv": "40%",
+   "style": "Honey and herb liqueur on Scotch",
+   "style_key": "herbal",
+   "cat": "liqueur"
+  },
+  {
+   "id": "maraschino-luxardo",
+   "name": "Luxardo Maraschino",
+   "name_th": "มาราสคีโน ลูซาร์โด",
+   "abv": "32%",
+   "style": "Cherry and almond liqueur, dry finish",
+   "style_key": "fruit",
+   "cat": "liqueur"
+  },
+  {
+   "id": "cherry-heering",
+   "name": "Cherry Heering",
+   "name_th": "เชอร์รี เฮอริ่ง",
+   "abv": "24%",
+   "style": "Dark cherry liqueur with almond",
+   "style_key": "fruit",
+   "cat": "liqueur"
+  },
+  {
+   "id": "cointreau",
+   "name": "Cointreau",
+   "name_th": "กงโตว์",
+   "abv": "40%",
+   "style": "Triple sec, bright orange peel",
+   "style_key": "fruit",
+   "cat": "liqueur"
+  },
+  {
+   "id": "pernod-absinthe",
+   "name": "Pernod Absinthe",
+   "name_th": "แอ็บซินธ์ แปร์โนด์",
+   "abv": "68%",
+   "style": "Anise and fennel, high strength",
+   "style_key": "anise",
+   "cat": "liqueur"
+  }
+ ],
+ "stats": {
+  "brands": 12,
+  "groups": 4
+ }
+}

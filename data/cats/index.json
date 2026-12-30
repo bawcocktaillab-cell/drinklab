@@ -375,8 +375,8 @@
      "name_th": "เยเนเวอร์"
     }
    ],
-   "brand_count": 250,
-   "count": 250
+   "brand_count": 251,
+   "count": 251
   },
   {
    "id": "eau-de-vie",
@@ -623,6 +623,62 @@
      "name_th": "บรั่นดีไทย"
     }
    ]
+  },
+  {
+   "id": "liqueur",
+   "name": "Liqueur",
+   "name_th": "ลิเคียว",
+   "axis_en": "Sweetening and bittering agent",
+   "axis_th": "ตัวกลางความหวานและความขม",
+   "status": "ready",
+   "brands": 12,
+   "groups": [
+    {
+     "id": "amaro",
+     "name": "Amaro and bitter liqueurs",
+     "name_th": "อามาโรและลิเคียวขม"
+    },
+    {
+     "id": "herbal",
+     "name": "Herbal liqueurs",
+     "name_th": "ลิเคียวสมุนไพร"
+    },
+    {
+     "id": "fruit",
+     "name": "Fruit and nut liqueurs",
+     "name_th": "ลิเคียวผลไม้และถั่ว"
+    },
+    {
+     "id": "anise",
+     "name": "Anise and absinthe",
+     "name_th": "โป๊ยกั้กและแอ็บซินธ์"
+    }
+   ],
+   "brand_count": 12,
+   "count": 12
+  },
+  {
+   "id": "bitters",
+   "name": "Bitters",
+   "name_th": "บิทเทอร์",
+   "axis_en": "Seasoning by the dash",
+   "axis_th": "เครื่องปรุงที่ใส่เป็นแดช",
+   "status": "ready",
+   "brands": 5,
+   "groups": [
+    {
+     "id": "aromatic",
+     "name": "Aromatic bitters",
+     "name_th": "บิทเทอร์อะโรมาติก"
+    },
+    {
+     "id": "orange",
+     "name": "Orange bitters",
+     "name_th": "ออเรนจ์บิทเทอร์ส"
+    }
+   ],
+   "brand_count": 5,
+   "count": 5
   }
  ]
 }
