@@ -686,8 +686,15 @@ function rxParts(r) {
 function rxEnName(th) {
   return RX_EN[th] || (typeof enOf === 'function' ? (enOf(th) || th) : th);
 }
-/* dilution stays the recipe's own number for now: raising it to a method model changed
-   how the builder picks cards, so it is a separate change with its own pass */
+/* how much water the ice adds, by the way the drink is made: a shaken sour lands at
+   25-30% dilution, a stirred drink at about 20%, a built drink a little over 10%. The
+   recipe's own number is a floor, so a drink may dilute more, never less. */
+const RX_DIL_MODEL = { shake: 1.30, stir: 1.20, build: 1.12 };
+function rxDilOf(r) {
+  const base = Number(r && r.dil) || 1.15;
+  const model = RX_DIL_MODEL[r && r.method] || base;
+  return Math.max(base, model);
+}
 function rxTotals(parts, dil) {
   let sugar = 0, acid = 0, eth = 0, vol = 0;
   parts.forEach(p => {
@@ -719,7 +726,7 @@ function rxCheck(parts, r) {
      and a drink with real acid in it is balanced by that acid, not by one sweet source */
   const acidNow = parts.reduce((a, p) => a + p.ml * (p.acid || 0), 0);
   if (sweeters.length > 1 && sweeters[0].g / sugar < 0.5 && acidNow < 10) bad.push('sweet');
-  const t = rxTotals(parts, r.dil);
+  const t = rxTotals(parts, rxDilOf(r));
   const per100 = t.total > 0 ? sugar / t.total * 100 : 0;
   if (per100 > 12) bad.push('sweet');
   const bitterMl = parts.filter(p => /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|แอ็บซินธ์|campari|cynar|amaro|fernet|absinthe/i.test((p.key || '') + ' ' + p.th)).reduce((a, p) => a + p.ml, 0);
@@ -764,7 +771,7 @@ function rxHasDirection(r, parts, dir, extra) {
     if (dir === 'smoky' && /เมซกัล|mezcal|พีต|peat|smok/i.test(ex)) return true;
   }
   const txt = parts.map(p => (p.key || '') + ' ' + p.th + ' ' + (p.en || '')).join(' ').toLowerCase();
-  const t = rxTotals(parts, r.dil);
+  const t = rxTotals(parts, rxDilOf(r));
   const bitterMl = parts.filter(p => /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|แอ็บซินธ์|campari|cynar|amaro|fernet|absinthe|bitter/i.test((p.key || '') + ' ' + p.th)).reduce((a, p) => a + p.ml, 0);
   const dashes = parts.filter(p => p.dash).reduce((a, p) => a + p.ml, 0);
   const per100 = t.sugar / Math.max(1, t.total) * 100;
@@ -805,7 +812,7 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv, extr
     const parts = rxParts(r);
     /* judge the recipe with the bottle he actually typed, not the one in the book */
     if (baseTh && baseAbv) parts[0] = Object.assign({}, parts[0], { th: baseTh, abv: baseAbv });
-    const t = rxTotals(parts, r.dil);
+    const t = rxTotals(parts, rxDilOf(r));
     if (wantSpirit && !r.sf) return;
     /* every picked direction at once, not some of them */
     if (dirs.some(d => {
@@ -1173,7 +1180,7 @@ function rxBuildCard(c, build, i, why) {
   const band = build.band;
   if (!band.any) {
     const target = (band.lo + band.hi) / 2;
-    const before = rxTotals(parts, r.dil).abv;
+    const before = rxTotals(parts, rxDilOf(r)).abv;
     if (before < band.lo) {
       const basePart = parts.filter(p => p.role === 'base')[0];
       const others = parts.filter(p => p !== basePart && !p.dash);
@@ -1244,7 +1251,7 @@ function rxBuildCard(c, build, i, why) {
     return null;
   }
 
-  const t = rxTotals(parts, r.dil);
+  const t = rxTotals(parts, rxDilOf(r));
   /* the band the bartender picked is a filter, not a suggestion: a card that lands outside
      it is not offered */
   if (!build.band.any && (t.abv < build.band.lo - 0.3 || t.abv > build.band.hi + 0.3)) {
@@ -1657,7 +1664,7 @@ function invFromLibrary() {
       const p = partsOf(r);
       return dirs.every(d => rxHasDirection(r, p, d, build.extra)) && rxCheck(p, r).length === 0 && !(r.twoSpirit);
     });
-    const bandFits = passAll.map(r => ({ r, abv: rxTotals(partsOf(r), r.dil).abv }));
+    const bandFits = passAll.map(r => ({ r, abv: rxTotals(partsOf(r), rxDilOf(r)).abv }));
     const bandName = { light: 'Light', medium: 'Medium', strong: 'Strong' };
     S.invBandOffer = null;
     const linesTh = [], linesEn = [];
@@ -1668,7 +1675,7 @@ function invFromLibrary() {
       passAll.slice(0, 8).forEach(r => {
         const parts = partsOf(r);
         const why = {};
-        rxBuildCard({ r, s: 0, t: rxTotals(parts, r.dil), parts }, Object.assign({}, build, { dirs: dirs.slice() }), 0, why);
+        rxBuildCard({ r, s: 0, t: rxTotals(parts, rxDilOf(r)), parts }, Object.assign({}, build, { dirs: dirs.slice() }), 0, why);
         if (why.reason) fails.push(why);
       });
     }
