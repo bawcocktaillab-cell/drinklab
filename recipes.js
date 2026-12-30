@@ -387,23 +387,23 @@ const RX_LIB = [
     gar: ['มะนาวฝานหนึ่งแว่นกับเชอร์รี', 'a lemon wheel and a cherry'],
     sp: [['จิน', 45, 42], ['มะนาว', 30, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50], ['โซดา', 60, 0, 0, 0]] },
   { id: 'whiskyhighball', th: 'วิสกี้ไฮบอล', en: 'Whisky Highball', fam: 'whisky', spirit: 'whisky', method: 'build', glass: 'Highball', dil: 1.12,
-    tags: ['boozy'], src: ['ไฮบอลแบบญี่ปุ่น แพร่หลายราวทศวรรษ 1950', 'the Japanese highball, widespread from the 1950s'],
+    tags: ['boozy'], src: ['', ''],
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้ว', 'an expressed lemon peel'],
     sp: [['วิสกี้', 45, 43], ['โซดา', 120, 0, 0, 0]] },
   { id: 'cubalibre', th: 'คิวบา ลีเบร', en: 'Cuba Libre', fam: 'rum', spirit: 'rum', method: 'build', glass: 'Highball', dil: 1.12,
-    tags: ['sweet', 'sour'], src: ['ฮาวานา ราวปี 1900', 'Havana, c. 1900'],
+    tags: ['sweet', 'sour'], src: ['', ''],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['รัมขาว', 45, 40], ['โคล่า', 120, 0, 10.6, 0.1], ['มะนาว', 10, 0, 2.5, 1]] },
   { id: 'darknstormy', th: 'ดาร์กแอนด์สตอร์มี', en: 'Dark \u2019n\u2019 Stormy', fam: 'rum', spirit: 'rum', method: 'build', glass: 'Highball', dil: 1.12,
-    tags: ['spicy', 'sour'], src: ['เบอร์มิวดา ทศวรรษ 1920 (กอสลิงส์)', "Bermuda, the 1920s (Gosling's)"],
+    tags: ['spicy', 'sour'], src: ['', ''],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['รัมบ่ม', 45, 40], ['ginger beer', 100, 0, 9, 0.1], ['มะนาว', 10, 0, 2.5, 1]] },
   { id: 'mojito', th: 'โมฮีโต', en: 'Mojito', fam: 'rum', spirit: 'rum', method: 'build', glass: 'Collins', dil: 1.12,
-    tags: ['sour', 'sweet'], src: ['ฮาวานา ทศวรรษ 1930', 'Havana, 1930s'],
+    tags: ['sour', 'sweet'], src: ['', ''],
     gar: ['สะระแหน่หนึ่งกิ่ง', 'a mint sprig'],
     sp: [['รัมขาว', 45, 40], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50], ['โซดา', 60, 0, 0, 0]] },
   { id: 'ginandtonic', th: 'จินแอนด์โทนิก', en: 'Gin & Tonic', fam: 'gin', spirit: 'gin', method: 'build', glass: 'Highball', dil: 1.12,
-    tags: ['bitter', 'sour'], src: ['อินเดียสมัยอาณานิคม คริสต์ศตวรรษที่ 19', 'British India, 19th century'],
+    tags: ['bitter', 'sour'], src: ['', ''],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['จิน', 45, 42], ['โทนิก', 120, 0, 9, 0.2], ['มะนาว', 10, 0, 2.5, 1]] },
   { id: 'negroski', th: 'เนกรอสกี', en: 'Negroski', fam: 'vodka', spirit: 'vodka', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
@@ -566,6 +566,10 @@ function rxBottleForCategoryWord(name) {
   if (/ขิง|ginger|เบียร์|beer|โซดา|soda|โทนิก|tonic|โคล่า|cola|น้ำ(?!แข็ง)|juice|เลมอนเนด|lemonade|แชมเปญ|champagne|prosecco|โปรเซกโก|ไวน์|wine|เชอร์รี|sherry|ไซรัป|syrup|น้ำเชื่อม|น้ำผึ้ง|honey|egg|ไข่|พริก|chilli|chili|เปเปอร์|pepper|สับปะรด|pineapple|มะนาว|lime|lemon|เลมอน|ส้ม|orange|เกรปฟรุต|grapefruit/i.test(String(name || ''))) return null;
   const aged = /บ่ม|aged|anejo|añejo|reserva|vintage|extra old|xo/i.test(name || '');
   const white = /ขาว|white|silver|blanco|light/i.test(name || '');
+  /* "aged rum" is not "any rum": the bottle has to show its age on the label, and when no
+     bottle does, the row has no answer rather than a fresh agricole standing in for it */
+  const AGED_RE = /aged|anejo|añejo|reserva|vintage|extra old|\bxo\b|\bvsop\b|\bvs\b|\d+\s*(yo|year|años|anos)/i;
+  const WHITE_RE = /white|silver|blanco|light|clairin|blanc/i;
   /* only a kind of spirit is a shelf you can point at: a liqueur or a bitter is one bottle,
      and "cassis" must never come back as Campari */
   const SPIRIT_CATS = { rum: 1, gin: 1, whisky: 1, tequila: 1, mezcal: 1, cognac: 1, brandy: 1, vodka: 1, grappa: 1, sake: 1, soju: 1, shochu: 1, vermouth: 1 };
@@ -573,9 +577,9 @@ function rxBottleForCategoryWord(name) {
     if (!re.test(name || '')) continue;
     if (!SPIRIT_CATS[cat]) return null;
     let hit = null;
-    if (aged) hit = rxPickBottle(cat, /aged|anejo|añejo|reserva|vintage|extra old|xo|\d+\s*(yo|year)/i, false);
-    else if (white) hit = rxPickBottle(cat, /white|silver|blanco|light/i, false);
-    if (!hit) hit = rxPickBottle(cat, /./, false);
+    if (aged) { hit = rxPickBottle(cat, AGED_RE, false); if (!hit) return null; }
+    else if (white) { hit = rxPickBottle(cat, WHITE_RE, false); if (!hit) return null; }
+    else hit = rxPickBottle(cat, /./, false);
     if (hit) return hit;
   }
   return null;
@@ -1074,7 +1078,10 @@ function rxBuildCard(c, build, i, why) {
     }
     /* a row that names a kind of spirit (aged rum, white rum) is a real bottle on the shelf:
        resolve it the same way a typed spirit word is resolved */
-    const b = rxBottleFor(p.key || p.th) || rxBottleForCategoryWord(p.key || p.th);
+    /* a row that names a kind with a modifier ("aged rum", "white rum") is answered by that
+       shelf first: the plain word map would pour any rum at all */
+    const modWord = /บ่ม|ขาว|aged|white/i.test(p.key || p.th);
+    const b = (modWord ? rxBottleForCategoryWord(p.key || p.th) : null) || rxBottleFor(p.key || p.th) || rxBottleForCategoryWord(p.key || p.th);
     if (b) { p.th = b.name; p.en = b.name; p.abv = Number(b.abv) || p.abv; p.libBottle = true; }
     else if (p.role === 'sweet' && !/น้ำเชื่อม|น้ำผึ้ง|syrup|honey/i.test(p.th)) { p.th = 'น้ำเชื่อม' + p.th + ' (ทำเอง)'; p.libBottle = true; }
     else if (/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = p.th + ' (ทำเอง)'; p.libBottle = true; }
@@ -1473,6 +1480,7 @@ function invFromLibrary() {
   }
   S.invBandOffer = null;
   S.invBandNote = null;
+  S.invDirOffer = null;
   const dirs = (S.mixer.dirs || []).slice();
   const rawBand = strBand(S.mixer.strs);
   const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
@@ -1693,9 +1701,22 @@ function invFromLibrary() {
         /* five boxes at once can out-run the library: offer the single taste that does
            return a glass, and say which one it is */
         for (const one of order2) {
+          const got = tryBuild([one], bandNow).filter(c => !c.near);
+          if (got.length) { S.invDirOffer = { setDirs: one, labelTh: dirTh2[one] || one, labelEn: dirEn2[one] || one, name: got[0].name }; break; }
+        }
+      }
+      if (!S.invDirOffer) {
+        /* even the picked strength may be the blocker: offer the single taste that works at
+           some strength, and the button says which taste it keeps */
+        for (const one of order2) {
           const got = tryBuild([one], anyBand).filter(c => !c.near);
           if (got.length) { S.invDirOffer = { setDirs: one, labelTh: dirTh2[one] || one, labelEn: dirEn2[one] || one, name: got[0].name }; break; }
         }
+      }
+      if (!S.invDirOffer) {
+        /* the boxes themselves may be the problem: offer the build with no taste picked */
+        const got = tryBuild([], bandNow).filter(c => !c.near);
+        if (got.length) S.invDirOffer = { setDirs: '', labelTh: 'ไม่ระบุทิศทางรส', labelEn: 'no taste picked', name: got[0].name };
       }
       if (!S.invDirOffer) {
         for (let i = 0; i < order2.length && !S.invDirOffer; i++) {
@@ -1738,6 +1759,38 @@ function invFromLibrary() {
         };
       }
     }
+  }
+  /* an empty page always carries one suggestion it can keep: the simplest build that
+     really returns an exact card, checked here before it is offered */
+  if (!out.length && !S.invDirOffer && !RX_PROBE) {
+    const anyB = { lo: 0, hi: 99, any: true };
+    const bTry = (d2, band2) => {
+      const b2 = Object.assign({}, build, { dirs: d2, band: band2 });
+      const cs = rxCandidates(fam, key, d2, glasses, band2, build.baseTh, build.baseAbv, build.extra) || [];
+      for (let i = 0; i < cs.length; i++) {
+        const card = rxBuildCard(cs[i], b2, i);
+        if (card && !card.near) return card;
+      }
+      return null;
+    };
+    const DTH = { sweet: 'หวาน', sour: 'เปรี้ยว', bitter: 'ขม', smoky: 'รมควัน', spicy: 'เผ็ด', fruity: 'ผลไม้', spirit: 'สปิริตฟอร์เวิร์ด' };
+    const DEN = { sweet: 'sweet', sour: 'sour', bitter: 'bitter', smoky: 'smoky', spicy: 'spicy', fruity: 'fruity', spirit: 'spirit-forward' };
+    const bandNow2 = band.any ? anyB : band;
+    let card = null, offer = null;
+    const keep = (dirs || []).slice();
+    for (let i = keep.length - 1; i >= 0 && !card; i--) {
+      const d2 = keep.filter((x, j) => j !== i);
+      card = bTry(d2, bandNow2);
+      if (card) offer = { dir: keep[i], labelTh: DTH[keep[i]] || keep[i], labelEn: DEN[keep[i]] || keep[i], name: card.name };
+    }
+    if (!card) { card = bTry([], bandNow2); if (card) offer = { setDirs: '', labelTh: 'ไม่ระบุทิศทางรส', labelEn: 'no taste picked', name: card.name }; }
+    if (!card && keep.length) {
+      for (const one of keep) {
+        card = bTry([one], anyB);
+        if (card) { offer = { setDirs: one, labelTh: DTH[one] || one, labelEn: DEN[one] || one, name: card.name }; break; }
+      }
+    }
+    if (offer) S.invDirOffer = offer;
   }
   S.invResults = out;
   S.invComps = comps;
