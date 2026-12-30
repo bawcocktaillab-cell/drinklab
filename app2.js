@@ -1073,6 +1073,14 @@ function catBottleCount(id) {
   (CATS.search || []).forEach(b => { if (b && b.cat === id && b.id && !seen[b.id]) seen[b.id] = 1; });
   return Object.keys(seen).length;
 }
+/* the rum shelf has two lists: the index every screen counts, and the rum page's own brand
+   file. The number shown is the index count, and when the page lists more it says so */
+function rumIndexCount() { return catBottleCount('rum'); }
+function rumIndexCachaca() {
+  const seen = {};
+  (CATS.search || []).forEach(b => { if (b && b.cat === 'rum' && b.id && !seen[b.id]) seen[b.id] = b; });
+  return Object.keys(seen).filter(k => /cacha/i.test((seen[k].name || '') + ' ' + (seen[k].bot || '') + ' ' + (seen[k].style || ''))).length;
+}
 function bottleCount() {
   /* the same number everywhere: distinct bottles in the index, and when a screen has not
      loaded the index yet, the bar it drew from, counted the same way */
@@ -1111,7 +1119,7 @@ function viewSpirits() {
       <h3>${esc(g2('รัม', 'Rum'))}</h3>
       <div class="th-name">${esc(isTH() ? 'Rum' : '')}</div>
       <div class="meta">${esc(g2('เกาะและประเทศผู้ผลิต', 'islands and countries'))}${nRumGroups ? ' · ' + nRumGroups + ' ' + esc(g2('กลุ่ม', 'groups')) : ''}</div>
-      <div class="style">${esc(rumBrands.length ? rumBrands.length + ' ' + g2('ขวด', 'bottles') : '—')}${nCachaca ? esc(isTH() ? ' · รวมกาชาซา ' + nCachaca + ' ขวด' : ' · includes ' + nCachaca + ' cachaça') : ''}</div>
+      <div class="style">${esc(rumIndexCount() + ' ' + g2('ขวด', 'bottles'))}${rumIndexCachaca() ? esc(isTH() ? ' · รวมกาชาซา ' + rumIndexCachaca() + ' ขวด' : ' · includes ' + rumIndexCachaca() + ' cachaça') : ''}${rumBrands.length && rumBrands.length !== rumIndexCount() ? esc(isTH() ? ' · หน้าหรัมมี ' + rumBrands.length + ' รายการ' : ' · the rum page lists ' + rumBrands.length) : ''}</div>
     </div>
   </a>`;
   const rows = rumRow + spirits.map(row).join('');
@@ -1127,8 +1135,8 @@ function viewSpirits() {
     <a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a>
   </div>
   <div class="hint" style="margin:10px 0 4px">${esc(g2(
-    `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${bottleCount()} ขวด (รวมรัม ${catBottleCount('rum')} ขวด) ไม่ใช่จำนวนสูตร`,
-    `The numbers here count every bottle in the index: ${bottleCount()} bottles, ${catBottleCount('rum')} of them rum, not recipes`))}</div>
+    `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${bottleCount()} ขวด ในนั้นเป็นหมวดรัม ${rumIndexCount()} ขวด (รวมกาชาซา ${rumIndexCachaca()} ขวด) ไม่ใช่จำนวนสูตร`,
+    `The numbers here count every bottle in the index: ${bottleCount()} bottles, ${rumIndexCount()} of them in the rum category (${rumIndexCachaca()} of those cachaça), not recipes`))}</div>
   <div class="cards">${rows}</div>
   ${mods.length ? `<div class="group-head" style="margin-top:26px"><h2>${esc(g2('ตัวปรับรส ไม่ใช่เหล้า', 'Modifiers, not spirits'))}</h2>
     <div class="group-meta"><span class="group-count">${esc(g2('ดีกรีต่ำ 15-16.5% · เก็บในตู้เย็นหลังเปิด', 'Low ABV 15-16.5% · fridge after opening'))}</span></div></div>
