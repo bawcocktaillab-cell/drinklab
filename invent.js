@@ -346,13 +346,14 @@ function invParse(raws) {
   return { comps, notes };
 }
 /* ---------------- five labelled slots ---------------- */
-const SLOT_KEYS = ['base', 'sec', 'juice', 'syrup', 'puree'];
+const SLOT_KEYS = ['base', 'sec', 'juice', 'syrup', 'puree', 'bitter'];
 const SLOT_DEFS = [
   { k: 'base', th: 'เหล้าหลัก', en: 'Primary spirit', ph: 'เช่น Havana 3, จิน, รัม', phEn: 'e.g. Havana 3, gin, rum' },
   { k: 'sec', th: 'เหล้ารอง', en: 'Secondary spirit or liqueur', ph: 'เช่น คัมปารี, กูราโซ, วิสกี้', phEn: 'e.g. Campari, curaçao, whisky' },
   { k: 'juice', th: 'น้ำผลไม้หรือสมุนไพร', en: 'Juice or herb', ph: 'เช่น มะนาว, เสาวรส, สะระแหน่', phEn: 'e.g. lime, passion fruit, mint' },
   { k: 'syrup', th: 'น้ำเชื่อม', en: 'Syrup', ph: 'เช่น น้ำเชื่อม, ออร์เจียต, น้ำผึ้ง', phEn: 'e.g. simple syrup, orgeat, honey' },
-  { k: 'puree', th: 'เพียวเร่', en: 'Puree', ph: 'เช่น เพียวเร่เสาวรส, เพียวเร่มะม่วง', phEn: 'e.g. passion fruit puree, mango puree' }
+  { k: 'puree', th: 'เพียวเร่', en: 'Puree', ph: 'เช่น เพียวเร่เสาวรส, เพียวเร่มะม่วง', phEn: 'e.g. passion fruit puree, mango puree' },
+  { k: 'bitter', th: 'บิทเทอร์', en: 'Bitters', ph: 'เช่น แองกอสตูรา, ออเรนจ์บิทเทอร์ส', phEn: 'e.g. Angostura, orange bitters' }
 ];
 function invSlotsActive() {
   const s = S.mixer.slots || {};
@@ -380,6 +381,16 @@ function invParseSlots() {
     const hits = ilxFind(raw);
     const e = hits.length ? hits[0].e : null;
     const th = e ? e.th : raw;
+    /* the field decides the kind: a syrup typed into the liqueur field is not used */
+    const allowed = invSlotKindRoles(k);
+    if (e && allowed && allowed.indexOf(e.r) < 0) {
+      notes.push({ k: 'wrongkind', raw, slot: k, got: e.r });
+      return;
+    }
+    if (k === 'syrup' && e && !(e.own || /^น้ำเชื่อม$/.test(e.th))) {
+      notes.push({ k: 'notinstock', raw, slot: k });
+      return;
+    }
     if (comps.some(c => c.th === th)) return;
     const en = e ? (e.keys[0] || e.th) : raw;
     let c = { raw, th, en, r: 'juice', abv: 0, sugar: 9, acid: 0.3, slot: k };
@@ -426,6 +437,7 @@ function invSlotKindRoles(k) {
   if (k === 'syrup') return ['sweet'];
   if (k === 'juice') return ['acid', 'juice', 'aroma'];
   if (k === 'puree') return ['juice', 'acid', 'aroma'];
+  if (k === 'bitter') return ['bitter'];
   return null;                       /* other: everything */
 }
 function invSlotItems(k) {
@@ -440,7 +452,10 @@ function invSlotItems(k) {
   if (!roles || roles.indexOf('base') >= 0) {
     (S.mix || []).forEach(b => push(b.name, b.name, [b.name]));
   }
-  ILX.filter(e => !roles || roles.indexOf(e.r) >= 0).forEach(e => {
+  ILX.filter(e => !roles || roles.indexOf(e.r) >= 0)
+    /* his own syrup list is the base for the syrup field: nothing outside it is offered */
+    .filter(e => k !== 'syrup' || e.own || /^น้ำเชื่อม$/.test(e.th))
+    .forEach(e => {
     const en = (e.keys && e.keys[0]) || e.th;
     push(e.th, isTH() ? e.th : en, [e.th, en].concat(e.keys || []), e.own, isTH() ? e.noteTh : e.noteEn);
   });
@@ -487,7 +502,10 @@ function invSlotHTML() {
     if (e.keys[0] && e.keys[0] !== e.th) out.push(e.keys[0]);
     return out;
   }).reduce((a, b) => a.concat(b), []).filter((x, i, a) => a.indexOf(x) === i);
-  return `<div class="slots">${rows}</div>
+  const syrupNote = `<div class="hint" style="margin-top:6px">${esc(g2(
+    `ช่องน้ำเชื่อมเสนอเฉพาะ ${ownSyrups().length} รายการที่อยู่ในคลังของแอป ซึ่งยังไม่ได้ยืนยันกับสต็อกจริงของคุณ — พิมพ์เฉพาะที่มีจริง ถ้าไม่มีให้เว้นว่าง`,
+    `The syrup field offers only the ${ownSyrups().length} syrups in the app's list, which is not yet confirmed against your real stock. Type only what you actually have; leave it empty if you have none`))}</div>`;
+  return `<div class="slots">${rows}</div>${syrupNote}
     <div class="pick-label">${esc(g2('อื่น ๆ', 'Other'))}</div>
     <div class="ingadd">
       <input id="othering" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="${esc(g2('พิมพ์อะไรก็ได้ แล้วกดเพิ่ม', 'Type anything, then add'))}">

@@ -774,6 +774,23 @@ function invFromLibrary() {
 
   /* anything he typed that the source recipe does not use is left out, and the card says so
      rather than quietly dropping it */
+  /* a value that was the wrong kind for its field is refused, and the card says why */
+  const bad = (typeof invParseSlots === 'function' ? invParseSlots().notes : []).filter(n => n.k === 'wrongkind' || n.k === 'notinstock');
+  if (bad.length) {
+    out.forEach(d => {
+      bad.forEach(n => {
+        const slotTh = { base: 'เหล้าหลัก', sec: 'เหล้ารอง/ลิเคียว', juice: 'น้ำผลไม้', syrup: 'น้ำเชื่อม', puree: 'เพียวเร่', bitter: 'บิทเทอร์' }[n.slot] || n.slot;
+        const slotEn = { base: 'primary spirit', sec: 'secondary spirit or liqueur', juice: 'juice', syrup: 'syrup', puree: 'puree', bitter: 'bitters' }[n.slot] || n.slot;
+        if (n.k === 'wrongkind') {
+          d.notes.th.push(`"${n.raw}" ไม่ใช่ชนิดของช่อง${slotTh} จึงไม่ถูกใช้ในสูตร`);
+          d.notes.en.push(`"${n.raw}" is not a ${slotEn}, so it is not used in this recipe`);
+        } else {
+          d.notes.th.push(`"${n.raw}" ไม่อยู่ในรายการน้ำเชื่อมของคุณ จึงไม่ถูกใช้`);
+          d.notes.en.push(`"${n.raw}" is not on your syrup list, so it is not used`);
+        }
+      });
+    });
+  }
   const extra = comps.filter(c => c.r && c.r !== 'base').map(c => c.th).filter(Boolean);
   if (extra.length) {
     out.forEach(d => {
