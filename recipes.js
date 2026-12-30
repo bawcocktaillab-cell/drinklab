@@ -310,7 +310,7 @@ function rxParts(r) {
   return r.sp.map((it, i) => {
     const dash = it[4] === 'd';
     return {
-      th: it[0], en: rxEnName(it[0]), ml: it[1], abv: it[2] || 0,
+      th: it[0], key: it[0], en: rxEnName(it[0]), ml: it[1], abv: it[2] || 0,
       sugar: it[3] || 0, dash: dash,
       role: (dash && !/แอ็บซินธ์/.test(it[0])) ? 'bitter' : (i === 0 ? 'base' : (/เวอร์มุต|พุนเตเมส|เชอร์รี|พอร์ต|ลิลเลต์/.test(it[0]) ? 'wine' : 'mod'))
     };
@@ -349,7 +349,7 @@ function rxCheck(parts, r) {
   const t = rxTotals(parts, r.dil);
   const per100 = t.total > 0 ? sugar / t.total * 100 : 0;
   if (per100 > 12) bad.push('sweet');
-  const bitterMl = parts.filter(p => /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|แอ็บซินธ์/.test(p.th)).reduce((a, p) => a + p.ml, 0);
+  const bitterMl = parts.filter(p => /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|แอ็บซินธ์|campari|cynar|amaro|fernet|absinthe/i.test((p.key || '') + ' ' + p.th)).reduce((a, p) => a + p.ml, 0);
   const dashes = parts.filter(p => p.dash).reduce((a, p) => a + p.ml, 0);
   /* a drink with almost no sugar needs nothing to lean on; a sweeter one does */
   if (per100 >= 2 && !(bitterMl >= 10 || dashes >= 2 || t.acidEq >= 3)) bad.push('flat');
@@ -450,7 +450,7 @@ function rxBuildCard(c, build, i) {
     if (sm.th) {
       const take = Math.min(sm.ml, Math.max(8, Math.round(parts[0].ml * 0.2)));
       parts[0].ml -= take;
-      parts.splice(1, 0, { th: sm.th, en: sm.en, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true });
+      parts.splice(1, 0, { th: sm.th, en: sm.en, key: sm.key || sm.th, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true });
       if (noSmokeBottle) peatMissing = true;
       changes.push({
         th: `แบ่ง${typed || parts[0].th} ${take} มล. ออกแล้วใช้${sm.th}แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
@@ -515,8 +515,8 @@ function rxBuildCard(c, build, i) {
   d.steps = rxSteps(d, r.method);
   d.garnish = { th: r.gar[0], en: r.gar[1] };
   d.jobs = {
-    th: parts.map(p => `${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} — ${(RX_JOB[p.th] || ['', ''])[0] || 'ให้กลิ่นและเนื้อกับแก้ว'}`),
-    en: parts.map(p => `${p.en} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} — ${(RX_JOB[p.th] || ['', ''])[1] || 'flavour and body'}`)
+    th: parts.map(p => `${p.th} ${p.dash ? p.ml + ' แดช' : p.ml + ' มล.'} — ${(RX_JOB[p.key || p.th] || ['', ''])[0] || 'ให้กลิ่นและเนื้อกับแก้ว'}`),
+    en: parts.map(p => `${p.en} ${p.dash ? p.ml + ' dash' : p.ml + ' ml'} — ${(RX_JOB[p.key || p.th] || ['', ''])[1] || 'flavour and body'}`)
   };
   d.tasteLine = rxTaste(parts, r);
   d.styleLabel = (r.fam === 'whisky' ? 'วิสกี้' : r.fam === 'gin' ? 'จิน' : r.fam === 'rum' ? 'รัม' : r.fam === 'agave' ? 'อากาเว' : r.fam === 'brandy' ? 'บรั่นดี' : 'วอดก้า') + ' · ' + (r.method === 'stir' ? 'คน' : r.method === 'shake' ? 'เขย่า' : 'เท');
@@ -574,7 +574,7 @@ function rxSteps(d, method) {
 function rxTaste(parts, r) {
   const loud = parts.filter(p => !p.dash && p.role !== 'base').sort((a, b) => b.ml - a.ml).slice(0, 2);
   const base = parts[0];
-  const pick = (p, i) => (RX_JOB[p.th] || ['', ''])[i] || '';
+  const pick = (p, i) => (RX_JOB[p.key || p.th] || ['', ''])[i] || '';
   return {
     th: `${base.th} เป็นแกน · ` + loud.map(p => `${p.th} — ${pick(p, 0)}`).join(' · '),
     en: `${base.en} is the spine · ` + loud.map(p => `${p.en} — ${pick(p, 1)}`).join(' · ')
