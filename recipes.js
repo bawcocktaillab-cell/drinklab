@@ -292,6 +292,32 @@ function rxBaseBottle(typedTh) {
   }
   return null;
 }
+/* liqueurs and bitters now live in the library too: a row names the bottle, not the style */
+const RX_BOTTLE_MAP = [
+  [/คัมปารี|campari/i, 'liqueur', /campari/i],
+  [/ชีนาร์|cynar/i, 'liqueur', /cynar/i],
+  [/อเพอรอล|aperol/i, 'liqueur', /aperol/i],
+  [/เฟอร์เนต|fernet/i, 'liqueur', /fernet/i],
+  [/ชาร์ทรูสเหลือง|yellow chartreuse/i, 'liqueur', /chartreuse jaune|yellow/i],
+  [/ชาร์ทรูสเขียว|green chartreuse/i, 'liqueur', /chartreuse verte|green/i],
+  [/ชาร์ทรูส|chartreuse/i, 'liqueur', /chartreuse/i],
+  [/เบเนดิกทีน|b[eé]n[eé]dictine/i, 'liqueur', /b[eé]n[eé]dictine/i],
+  [/มาราสคีโน|maraschino/i, 'liqueur', /maraschino/i],
+  [/เชอร์รีเฮอริ่ง|cherry heering/i, 'liqueur', /heering/i],
+  [/กงโตว์|cointreau/i, 'liqueur', /cointreau/i],
+  [/แอ็บซินธ์|absinthe/i, 'liqueur', /absinthe/i],
+  [/แองกอสตูรา|angostura/i, 'bitters', /angostura aromatic/i],
+  [/ออเรนจ์บิทเทอร์ส|orange bitters/i, 'bitters', /orange bitters/i],
+  [/เปย์โชด์|peychaud/i, 'bitters', /peychaud/i]
+];
+function rxBottleFor(nameTh) {
+  for (const [re, cat, bottleRe] of RX_BOTTLE_MAP) {
+    if (!re.test(nameTh || '')) continue;
+    const hit = rxPickBottle(cat, bottleRe, false);
+    if (hit) return hit;
+  }
+  return null;
+}
 /* a vermouth bottle for a wine slot */
 function rxVermouthBottle(sweet) {
   return rxPickBottle('vermouth', sweet ? /sweet|rosso|rojo/i : /dry|extra dry|fino/i, false);
@@ -438,13 +464,16 @@ function rxBuildCard(c, build, i) {
     parts[0].th = bn;
     if (build.bottle.abv) parts[0].abv = Number(build.bottle.abv) || parts[0].abv;
   }
-  /* a vermouth slot names a vermouth bottle from the same library */
+  /* every other row names a bottle from the same library, when the library holds one */
   parts.forEach((p, i) => {
-    if (i === 0) return;
+    if (i === 0 || p.smoke) return;
     if (/เวอร์มุตหวาน|เวอร์มุตแห้ง/.test(p.th)) {
       const v = rxVermouthBottle(/หวาน/.test(p.th));
       if (v) { p.th = v.name; p.en = v.name; p.libBottle = true; }
+      return;
     }
+    const b = rxBottleFor(p.key || p.th);
+    if (b) { p.th = b.name; p.en = b.name; p.libBottle = true; }
   });
 
   /* smoke: a whisky drink gets peated malt in place of part of its base, never mezcal */

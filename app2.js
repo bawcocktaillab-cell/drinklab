@@ -64,6 +64,9 @@ function viewCompare() {
       <div class="sec-head"><span class="sec-label">${esc(cnt(unmatched.length, 'รัม', 'RUMS'))}</span><h2>${esc(isTH() ? 'อื่น ๆ' : 'Other')}</h2></div>
       ${cmpTable(unmatched, ri)}
     </section>` : '';
+  const cmpLabel = `<div class="hint" style="margin:10px 0 4px">${esc(g2(
+    `ตัวเลขในหน้านี้ = เฉพาะขวดที่มีข้อมูลเทียบ ${t.rows.length} ขวด ไม่ใช่ทั้งคลัง`,
+    `The numbers here count only the ${t.rows.length} bottles that have comparison data, not the whole library`))}</div>`;
   const toggle = `<button type="button" class="chip gold cmptoggle" data-toggle-all>${esc(S.cmpAll ? u('compare.allHide') : u('compare.all'))} · ${t.rows.length}</button>`;
   const all = S.cmpAll ? `<section class="sec" id="cmpall">
       <div class="sec-head"><span class="sec-label">${esc(isTH() ? 'ทั้งหมด ' + t.rows.length : 'ALL ' + t.rows.length)}</span><h2>${biU('compare.all')}</h2></div>
@@ -77,6 +80,7 @@ function viewCompare() {
       <h1 style="font-size:30px">${biU('compare.title')}</h1>
       <p>${esc(u('compare.lead'))}</p>
       <div class="heroacts" style="margin-top:14px">${toggle}</div>
+      ${cmpLabel}
     </div>
     ${sections}
     ${extra}
@@ -613,6 +617,8 @@ function viewMixer() {
       <button type="button" class="go" id="build">${esc(u(invent ? 'inv.build' : 'mixer.build'))}</button>
       ${invent ? `<button type="button" class="shufflebtn" data-shuffle="1">${esc(u('inv.shuffle'))}</button>` : ''}
       <div class="honest">${esc(invent ? u('inv.honest') : libHonest)}</div>
+      <div class="hint">${esc(g2(`Mixer หยิบใช้ได้ ${(S.bar || []).length} ขวด จากดัชนีเดียวกับหน้า Spirits`,
+        `The Mixer can pour ${(S.bar || []).length} bottles from the same index the Spirits pages use`))}</div>
     </div>
     <div class="sec-head" style="margin-top:26px"><span class="sec-label">${esc(lb('RESULTS'))}</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
     ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
@@ -1104,6 +1110,9 @@ function viewSpirits() {
     <a class="chip gold" href="#/techniques">${esc(g2('เทคนิคบาร์ 12 วิธี', 'Twelve bar techniques'))} →</a>
     <a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a>
   </div>
+  <div class="hint" style="margin:10px 0 4px">${esc(g2(
+    `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${catList().reduce((a, c) => a + (Number(c.brands) || 0), 0) + rumBrands.length} ขวด (รวมรัม) ไม่ใช่จำนวนสูตร`,
+    `The numbers here count every bottle in the index: ${catList().reduce((a, c) => a + (Number(c.brands) || 0), 0) + rumBrands.length} bottles including rum, not recipes`))}</div>
   <div class="cards">${rows}</div>
   ${mods.length ? `<div class="group-head" style="margin-top:26px"><h2>${esc(g2('ตัวปรับรส ไม่ใช่เหล้า', 'Modifiers, not spirits'))}</h2>
     <div class="group-meta"><span class="group-count">${esc(g2('ดีกรีต่ำ 15-16.5% · เก็บในตู้เย็นหลังเปิด', 'Low ABV 15-16.5% · fridge after opening'))}</span></div></div>
