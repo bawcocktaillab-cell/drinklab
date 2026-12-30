@@ -564,7 +564,7 @@ function viewMixer() {
   const invent = S.mixer.mode === 'invent';
   const nLib = libPoolCount();
   const modeHint = g2(`คิดสูตรใหม่ = สร้างสูตรใหม่จากที่เลือก · เลือกจากคลัง = หาสูตรเดิมในคลัง ${nLib} สูตรที่ใกล้ที่สุด`,
-    `Invent = build a new spec from your choices · From library = the closest existing drinks among the ${nLib} in the app`);
+    `Invent = build from the recipe library · From library = the closest of the ${nLib} cocktails already in the app`);
   const libHonest = g2(`เครื่องมือนี้เลือกจากค็อกเทล ${nLib} สูตรที่อยู่ในคลังของแอป ไม่ได้คิดสูตรใหม่ขึ้นมา และเลือกจากคะแนนรสของรัมแต่ละขวดกับวัตถุดิบในสูตร ไม่ได้สุ่ม`,
     `This picks from the ${nLib} cocktails already in the library. It does not invent new drinks, and it chooses from each rum's taste scores and the ingredients in the spec, not at random.`);
   const results = invent
@@ -617,8 +617,8 @@ function viewMixer() {
       <button type="button" class="go" id="build">${esc(u(invent ? 'inv.build' : 'mixer.build'))}</button>
       ${invent ? `<button type="button" class="shufflebtn" data-shuffle="1">${esc(u('inv.shuffle'))}</button>` : ''}
       <div class="honest">${esc(invent ? u('inv.honest') : libHonest)}</div>
-      <div class="hint">${esc(g2(`Mixer หยิบใช้ได้ ${(S.bar || []).length} ขวด = ขวดในดัชนี Spirits ไม่รวมรัม 78 ขวดที่อยู่หน้าแรก`,
-        `The Mixer can pour ${(S.bar || []).length} bottles: the Spirits index, without the 78 rum bottles that live on the home shelf`))}</div>
+      <div class="hint">${esc(g2(`Mixer หยิบใช้ได้ ${(S.bar || []).length} ขวด = ขวดในดัชนีเดียวกับหน้า Spirits (รวมรัม)`,
+        `The Mixer can pour ${(S.bar || []).length} bottles: the same index the Spirits pages read, rum included`))}</div>
     </div>
     <div class="sec-head" style="margin-top:26px"><span class="sec-label">${esc(lb('RESULTS'))}</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
     ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
@@ -1111,8 +1111,8 @@ function viewSpirits() {
     <a class="chip gold" href="#/nophoto">${esc(g2('ขวดที่ยังไม่มีรูป', 'Bottles with no image yet'))} →</a>
   </div>
   <div class="hint" style="margin:10px 0 4px">${esc(g2(
-    `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${((CATS.search || []).length + rumBrands.length)} ขวด (รวมรัม) ไม่ใช่จำนวนสูตร`,
-    `The numbers here count every bottle in the index: ${((CATS.search || []).length + rumBrands.length)} bottles including rum, not recipes`))}</div>
+    `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${(CATS.search || []).length} ขวด (รวมรัม 78 ขวด) ไม่ใช่จำนวนสูตร`,
+    `The numbers here count every bottle in the index: ${(CATS.search || []).length} bottles, rum included, not recipes`))}</div>
   <div class="cards">${rows}</div>
   ${mods.length ? `<div class="group-head" style="margin-top:26px"><h2>${esc(g2('ตัวปรับรส ไม่ใช่เหล้า', 'Modifiers, not spirits'))}</h2>
     <div class="group-meta"><span class="group-count">${esc(g2('ดีกรีต่ำ 15-16.5% · เก็บในตู้เย็นหลังเปิด', 'Low ABV 15-16.5% · fridge after opening'))}</span></div></div>

@@ -278,7 +278,7 @@ function rxBaseBottle(typedTh) {
     [/เบอร์เบิน|bourbon/, 'whisky', /bourbon/i],
     [/วิสกี้|scotch|whisky|whiskey/, 'whisky', /blended scotch|single malt/i],
     [/จิน|gin/, 'gin', /london dry/i],
-    [/รัม|rum/, 'thai-spirits|rum', /rum|rhum/i],
+    [/รัม|rum/, 'rum', /rum|rhum| agricole|cacha/i],
     [/เตกีลา|tequila/, 'tequila', /blanco|reposado/i],
     [/เมซกัล|mezcal/, 'mezcal', /espadin|espadín|mezcal/i],
     [/คอนยัค|cognac/, 'cognac', /vsop|vs\b/i],
