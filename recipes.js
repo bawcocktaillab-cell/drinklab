@@ -730,7 +730,7 @@ function rxBuildCard(c, build, i) {
     }
     const b = rxBottleFor(p.key || p.th);
     if (b) { p.th = b.name; p.en = b.name; p.libBottle = true; }
-    else if (p.role === 'sweet' && !/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = 'น้ำเชื่อม' + p.th + ' (ทำเอง)'; p.libBottle = true; }
+    else if (p.role === 'sweet' && !/น้ำเชื่อม|น้ำผึ้ง|syrup|honey/i.test(p.th)) { p.th = 'น้ำเชื่อม' + p.th + ' (ทำเอง)'; p.libBottle = true; }
     else if (/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = p.th + ' (ทำเอง)'; p.libBottle = true; }
   });
 
