@@ -71,7 +71,7 @@ const RX_EN = {
   'ออร์เจียต': 'orgeat', 'ทริปเปิลเซก': 'triple sec',
   'น้ำผึ้ง': 'honey syrup', 'น้ำสับปะรด': 'pineapple juice', 'น้ำส้ม': 'orange juice',
   'น้ำเกรปฟรุต': 'grapefruit juice', 'แครนเบอร์รี': 'cranberry juice', 'อาเปโรล': 'Aperol',
-  'ครีมเดอคาสซิส': 'crème de cassis', 'เกรปฟรุตโซดา': 'grapefruit soda', 'ขิง': 'ginger beer',
+  'ครีมเดอคาสซิส': 'crème de cassis', 'เกรปฟรุตโซดา': 'grapefruit soda', 'ขิง': 'ginger beer', 'ginger beer': 'ginger beer',
   'ราสป์เบอร์รี': 'raspberry syrup', 'พีชแบรนดี': 'peach brandy'
 };
 
@@ -285,7 +285,7 @@ const RX_LIB = [
   { id: 'eldiablo', th: 'เอลเดียโบล', en: 'El Diablo', fam: 'agave', spirit: 'tequila', method: 'build', glass: 'Highball', dil: 1.1,
     tags: ['fruity', 'sweet'], src: ['เม็กซิโก ทศวรรษ 1940', 'Mexico, 1940s'],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
-    sp: [['เตกีลา', 45, 40], ['ครีมเดอคาสซิส', 15, 15, 40], ['มะนาว', 15, 0, 2.5, 1], ['ขิง', 60, 0, 9, 0.1]] },
+    sp: [['เตกีลา', 45, 40], ['ครีมเดอคาสซิส', 15, 15, 40], ['มะนาว', 15, 0, 2.5, 1], ['ginger beer', 60, 0, 9, 0.1]] },
   { id: 'tiamia', th: 'เตีย เมีย', en: 'Tia Mia', fam: 'agave', spirit: 'mezcal', method: 'shake', glass: 'Rocks', dil: 1.2,
     tags: ['sour', 'fruity', 'smoky'], src: ['Ivy Mix, Lani Kai, New York, 2010 — a mezcal Mai Tai', 'Ivy Mix, Lani Kai, New York, 2010 — a mezcal Mai Tai'],
     gar: ['สับปะรดหนึ่งชิ้น', 'a pineapple wedge'],
@@ -326,7 +326,7 @@ const RX_LIB = [
   { id: 'moscowmule', th: 'มอสโกมูน', en: 'Moscow Mule', fam: 'vodka', spirit: 'vodka', method: 'build', glass: 'Highball', dil: 1.1,
     tags: ['sour', 'spicy'], src: ['สหรัฐอเมริกา ทศวรรษ 1940', 'United States, 1940s'],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
-    sp: [['วอดก้า', 45, 40], ['มะนาว', 15, 0, 2.5, 1], ['ขิง', 90, 0, 9, 0.1]] },
+    sp: [['วอดก้า', 45, 40], ['มะนาว', 15, 0, 2.5, 1], ['ginger beer', 90, 0, 9, 0.1]] },
   { id: 'seabreeze', th: 'ซีบรีซ', en: 'Sea Breeze', fam: 'vodka', spirit: 'vodka', method: 'build', glass: 'Highball', dil: 1.1,
     tags: ['sour', 'fruity'], src: ['สหรัฐอเมริกา กลางศตวรรษที่ 20', 'United States, mid 20th century'],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],

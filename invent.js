@@ -1364,7 +1364,9 @@ function invCard(d, i) {
     const nm = (p.th || '') + ' ' + (p.en || '');
     if (/ออร์เจียต|orgeat|ไซรัป|syrup|น้ำเชื่อม|grenadine|เกรนาดีน|ฮันนี่|honey|น้ำผึ้ง/i.test(nm)) return g2('น้ำเชื่อม', 'syrup');
     if (/มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้ม|orange|ยูซุ|yuzu|น้ำผลไม้|juice/i.test(nm)) return g2('น้ำผลไม้', 'juice');
-    if (/โซดา|soda|โทนิก|tonic|ginger|ขิง|แชมเปญ|champagne|prosecco|โปรเซกโก/i.test(nm)) return g2('โซดา', 'mixer');
+    /* a finished drink is one ingredient, never a flavour plus soda */
+    if (/ginger beer|ginger ale/i.test(nm)) return 'ginger beer';
+    if (/โซดา|soda|โทนิก|tonic|แชมเปญ|champagne|prosecco|โปรเซกโก|โคล่า|cola|เลมอนเนด|lemonade/i.test(nm)) return g2('โซดา', 'mixer');
     return g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || '');
   };
   const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(ingLabel(p))}</td><td class="role">${esc(roleOf(p))}</td></tr>`).join('');
