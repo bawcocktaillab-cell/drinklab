@@ -529,6 +529,9 @@ function rxParts(r) {
       acid: typeof it[4] === 'number' ? it[4] : 0,
       role: (dash && !/แอ็บซินธ์/.test(it[0])) ? 'bitter'
         : i === 0 ? 'base'
+          : /มะนาว|น้ำส้ม|น้ำเกรปฟรุต|น้ำสับปะรด|แครนเบอร์รี|ราสป์เบอร์รี|lime|lemon|juice/i.test(it[0]) ? 'acid'
+            : /น้ำเชื่อม|น้ำผึ้ง|เกรนาดีน|เดเมอรารา|อากาเว|syrup|honey|grenadine/i.test(it[0]) ? 'sweet'
+              : /โซดา|ขิง|soda|beer/i.test(it[0]) ? 'fizz'
           : /วิสกี้|whisky|scotch|ไรย์|เบอร์เบิน|เมซกัล|เตกีลา|จิน|รัม|cognac|คอนยัค|brandy/i.test(it[0]) ? 'spirit2'
             : /เวอร์มุต|พุนเตเมส|เชอร์รี|พอร์ต|ลิลเลต์/.test(it[0]) ? 'wine' : 'mod'
     };
