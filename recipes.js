@@ -68,7 +68,11 @@ const RX_EN = {
   'เกรนาดีน': 'grenadine', 'น้ำเชื่อม': 'simple syrup', 'เดเมอรารา': 'demerara syrup',
   'อากาเว': 'agave syrup', 'แองกอสตูรา': 'Angostura bitters', 'ออเรนจ์บิทเทอร์ส': 'orange bitters',
   'เปย์โชด์': 'Peychaud\u2019s bitters', 'มะนาว': 'lime juice', 'ฟาเลอร์นัม': 'falernum',
-  'ออร์เจียต': 'orgeat', 'ทริปเปิลเซก': 'triple sec'
+  'ออร์เจียต': 'orgeat', 'ทริปเปิลเซก': 'triple sec',
+  'น้ำผึ้ง': 'honey syrup', 'น้ำสับปะรด': 'pineapple juice', 'น้ำส้ม': 'orange juice',
+  'น้ำเกรปฟรุต': 'grapefruit juice', 'แครนเบอร์รี': 'cranberry juice', 'อาเปโรล': 'Aperol',
+  'ครีมเดอคาสซิส': 'crème de cassis', 'เกรปฟรุตโซดา': 'grapefruit soda', 'ขิง': 'ginger beer',
+  'ราสป์เบอร์รี': 'raspberry syrup', 'พีชแบรนดี': 'peach brandy'
 };
 
 /* spec item: [name, ml, abv, sugar g/100ml, flags]
@@ -214,6 +218,114 @@ const RX_LIB = [
     tags: ['boozy'], src: ['แคงการู ชื่อเดิมของวอดก้ามาร์ตินี กลางศตวรรษที่ 20', 'the Kangaroo, the vodka Martini under its older name, mid 20th century'],
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['วอดก้า', 50, 40], ['เวอร์มุตแห้ง', 20, 15, 3]] },
+
+  /* ---- sours and fruit drinks that fill the sweet, sour and fruity directions ---- */
+  { id: 'beesknees', th: 'บีส์นีส', en: "Bee's Knees", fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'sweet'], src: ['ยุคโปรหิบิชัน สหรัฐอเมริกา', 'Prohibition era, United States'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['จิน', 60, 44], ['มะนาว', 20, 0, 2.5, 1], ['น้ำผึ้ง', 15, 0, 75]] },
+  { id: 'whitelady', th: 'ไวต์เลดี', en: 'White Lady', fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour'], src: ['แฮร์รี แม็คเอลโฮน ปารีส ทศวรรษ 1920', 'Harry MacElhone, Paris, 1920s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['จิน', 40, 44], ['ทริปเปิลเซก', 20, 20, 30], ['มะนาว', 20, 0, 2.5, 1]] },
+  { id: 'pinklady', th: 'พิงก์เลดี', en: 'Pink Lady', fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'fruity'], src: ['นิวยอร์ก ก่อนยุคโปรหิบิชัน', 'New York, before Prohibition'],
+    gar: ['เชอร์รีหนึ่งลูก', 'one cherry'],
+    sp: [['จิน', 45, 44], ['มะนาว', 20, 0, 2.5, 1], ['เกรนาดีน', 15, 0, 60]] },
+  { id: 'marypickford', th: 'แมรี พิกฟอร์ด', en: 'Mary Pickford', fam: 'rum', spirit: 'rum', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sweet', 'fruity'], src: ['ฮาวานา ทศวรรษ 1920', 'Havana, 1920s'],
+    gar: ['เชอร์รีหนึ่งลูก', 'one cherry'],
+    sp: [['รัมขาว', 60, 40], ['น้ำสับปะรด', 40, 0, 10, 0.7], ['เกรนาดีน', 7.5, 0, 60], ['มาราสคีโน', 7.5, 32, 30]] },
+  { id: 'hemingway', th: 'เฮมิงเวย์ ไดกิริ', en: 'Hemingway Daiquiri', fam: 'rum', spirit: 'rum', method: 'shake', glass: 'Coupe', dil: 1.22,
+    tags: ['sour', 'fruity'], src: ['เอล ฟลอริดิตา ฮาวานา ทศวรรษ 1930', 'El Floridita, Havana, 1930s'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['รัมขาว', 60, 40], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเกรปฟรุต', 15, 0, 8, 1], ['มาราสคีโน', 7.5, 32, 30]] },
+  { id: 'junglebird', th: 'จังเกิลเบิร์ด', en: 'Jungle Bird', fam: 'rum', spirit: 'rum', method: 'shake', glass: 'Rocks', dil: 1.22,
+    tags: ['sweet', 'bitter', 'fruity'], src: ['โรงแรมฮิลตัน กัวลาลัมเปอร์ ราวปี 1978', 'the Kuala Lumpur Hilton, c. 1978'],
+    gar: ['สับปะรดหนึ่งชิ้น', 'a pineapple wedge'],
+    sp: [['รัมบ่ม', 45, 40], ['คัมปารี', 15, 25, 20], ['น้ำสับปะรด', 45, 0, 10, 0.7], ['มะนาว', 15, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50]] },
+  { id: 'kingstonnegroni', th: 'คิงส์ตัน เนโกรนี', en: 'Kingston Negroni', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
+    tags: ['bitter', 'sweet'], src: ['โฮอากิน ซีโม เดธแอนด์โค นิวยอร์ก ทศวรรษ 2010', 'Joaquín Simó, Death & Co, New York, 2010s'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้ว', 'an orange peel expressed over the top'],
+    sp: [['รัมบ่ม', 30, 43], ['คัมปารี', 30, 25, 20], ['เวอร์มุตหวาน', 30, 16, 14]] },
+  { id: 'goldrush', th: 'โกลด์รัช', en: 'Gold Rush', fam: 'whisky', spirit: 'bourbon', method: 'shake', glass: 'Rocks', dil: 1.22,
+    tags: ['sour', 'sweet'], src: ['มิลค์แอนด์ฮันนี่ นิวยอร์ก ต้นทศวรรษ 2000', 'Milk & Honey, New York, early 2000s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['เบอร์เบิน', 60, 45], ['มะนาว', 20, 0, 2.5, 1], ['น้ำผึ้ง', 15, 0, 75]] },
+  { id: 'penicillin', th: 'เพนิซิลลิน', en: 'Penicillin', fam: 'whisky', spirit: 'scotch', method: 'shake', glass: 'Rocks', dil: 1.22,
+    tags: ['sour', 'sweet', 'spicy'], src: ['แซม รอสส์ มิลค์แอนด์ฮันนี่ นิวยอร์ก ราวปี 2005', 'Sam Ross, Milk & Honey, New York, c. 2005'],
+    gar: ['ขิงเชื่อมหนึ่งแผ่น', 'a piece of candied ginger'],
+    sp: [['วิสกี้', 60, 43], ['มะนาว', 20, 0, 2.5, 1], ['น้ำผึ้ง', 20, 0, 75], ['วิสกี้พีต', 7.5, 43]] },
+  { id: 'bloodandsand', th: 'บลัดแอนด์แซนด์', en: 'Blood and Sand', fam: 'whisky', spirit: 'scotch', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['fruity', 'sweet'], src: ['ตั้งชื่อตามภาพยนตร์ปี 1922', 'named for the 1922 film'],
+    gar: ['ผิวส้มบีบน้ำมันแล้ววางพาดปากแก้ว', 'an orange peel laid across the rim'],
+    sp: [['วิสกี้', 25, 43], ['น้ำส้ม', 25, 0, 9, 0.8], ['เวอร์มุตหวาน', 25, 16, 14], ['เชอร์รีเฮอริ่ง', 25, 24, 25]] },
+  { id: 'scofflaw', th: 'สกอฟลอว์', en: 'Scofflaw', fam: 'whisky', spirit: 'rye', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'fruity'], src: ['ปารีส ราวปี 1924', 'Paris, c. 1924'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['ไรย์', 50, 45], ['เวอร์มุตแห้ง', 20, 15, 3], ['มะนาว', 20, 0, 2.5, 1], ['เกรนาดีน', 10, 0, 60]] },
+  { id: 'paloma', th: 'ปาโลมา', en: 'Paloma', fam: 'agave', spirit: 'tequila', method: 'build', glass: 'Highball', dil: 1.1,
+    tags: ['sour', 'fruity'], src: ['เม็กซิโก กลางศตวรรษที่ 20', 'Mexico, mid 20th century'],
+    gar: ['มะนาวฝานหนึ่งแว่นกับเกลือรอบปากแก้ว', 'a lime wheel and a salt rim'],
+    sp: [['เตกีลา', 50, 40], ['มะนาว', 15, 0, 2.5, 1], ['เกรปฟรุตโซดา', 90, 0, 8, 0.3]] },
+  { id: 'eldiablo', th: 'เอลเดียโบล', en: 'El Diablo', fam: 'agave', spirit: 'tequila', method: 'build', glass: 'Highball', dil: 1.1,
+    tags: ['fruity', 'sweet'], src: ['เม็กซิโก ทศวรรษ 1940', 'Mexico, 1940s'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['เตกีลา', 45, 40], ['ครีมเดอคาสซิส', 15, 15, 40], ['มะนาว', 15, 0, 2.5, 1], ['ขิง', 60, 0, 9, 0.1]] },
+  { id: 'tiamia', th: 'เตีย เมีย', en: 'Tia Mia', fam: 'agave', spirit: 'mezcal', method: 'shake', glass: 'Rocks', dil: 1.2,
+    tags: ['sour', 'fruity', 'smoky'], src: ['ไอวี มิกซ์ นิวยอร์ก ทศวรรษ 2010', 'Ivy Mix, New York, 2010s'],
+    gar: ['สับปะรดหนึ่งชิ้น', 'a pineapple wedge'],
+    sp: [['เมซกัล', 30, 45], ['รัมบ่ม', 30, 40], ['คูราโซ', 15, 20, 30], ['มะนาว', 20, 0, 2.5, 1], ['ออร์เจียต', 10, 0, 65]] },
+  { id: 'divisionbell', th: 'ดิวิชันเบลล์', en: 'Division Bell', fam: 'agave', spirit: 'mezcal', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'bitter', 'smoky'], src: ['ฟิล วอร์ด เดธแอนด์โค นิวยอร์ก ทศวรรษ 2010', 'Phil Ward, Death & Co, New York, 2010s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lime peel expressed and discarded'],
+    sp: [['เมซกัล', 30, 45], ['อาเปโรล', 20, 11, 24], ['ชาร์ทรูสเหลือง', 20, 40, 25], ['มะนาว', 20, 0, 2.5, 1]] },
+  { id: 'nakedfamous', th: 'เนกิดแอนด์เฟมัส', en: 'Naked and Famous', fam: 'agave', spirit: 'mezcal', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'fruity', 'smoky'], src: ['โฮอากิน ซีโม เดธแอนด์โค นิวยอร์ก ทศวรรษ 2010', 'Joaquín Simó, Death & Co, New York, 2010s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lime peel expressed and discarded'],
+    sp: [['เมซกัล', 22.5, 45], ['อาเปโรล', 22.5, 11, 24], ['ชาร์ทรูสเหลือง', 22.5, 40, 25], ['มะนาว', 22.5, 0, 2.5, 1]] },
+  { id: 'sidecar', th: 'ไซด์คาร์', en: 'Sidecar', fam: 'brandy', spirit: 'cognac', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour'], src: ['ปารีสหรือลอนดอน ราวสงครามโลกครั้งที่หนึ่ง', 'Paris or London, around the First World War'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['คอนยัค', 50, 40], ['ทริปเปิลเซก', 20, 20, 30], ['มะนาว', 20, 0, 2.5, 1]] },
+  { id: 'betweensheets', th: 'บีทวีนเดอะชีตส์', en: 'Between the Sheets', fam: 'brandy', spirit: 'cognac', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'sweet'], src: ['ปารีส ทศวรรษ 1920', 'Paris, 1920s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['คอนยัค', 30, 40], ['รัมขาว', 30, 40], ['ทริปเปิลเซก', 20, 20, 30], ['มะนาว', 20, 0, 2.5, 1]] },
+  { id: 'champselysees', th: 'ช็องเซลีเซ', en: 'Champs-Élysées', fam: 'brandy', spirit: 'cognac', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'fruity'], src: ['ปารีส ทศวรรษ 1930', 'Paris, 1930s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง', 'a lemon peel expressed and discarded'],
+    sp: [['คอนยัค', 45, 40], ['ชาร์ทรูสเหลือง', 15, 40, 25], ['มะนาว', 15, 0, 2.5, 1], ['แองกอสตูรา', 2, 45, 0, 'd']] },
+  { id: 'kamikaze', th: 'คามิคาเซ', en: 'Kamikaze', fam: 'vodka', spirit: 'vodka', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour'], src: ['สหรัฐอเมริกา ทศวรรษ 1970', 'United States, 1970s'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['วอดก้า', 30, 40], ['ทริปเปิลเซก', 30, 20, 30], ['มะนาว', 30, 0, 2.5, 1]] },
+  { id: 'cosmopolitan', th: 'คอสโมโพลิทัน', en: 'Cosmopolitan', fam: 'vodka', spirit: 'vodka', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'fruity', 'sweet'], src: ['สหรัฐอเมริกา ทศวรรษ 1980-90', 'United States, 1980s-90s'],
+    gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือมะนาวฝาน', 'a lemon peel expressed, or a lime wheel'],
+    sp: [['วอดก้า', 40, 40], ['ทริปเปิลเซก', 15, 20, 30], ['แครนเบอร์รี', 30, 0, 12, 1], ['มะนาว', 15, 0, 2.5, 1]] },
+
+  { id: 'planterspunch', th: 'แพลนเทอส์พันช์', en: "Planter's Punch", fam: 'rum', spirit: 'rum', method: 'shake', glass: 'Highball', dil: 1.18,
+    tags: ['sweet', 'sour', 'fruity'], src: ['จาเมกา คริสต์ศตวรรษที่ 19', 'Jamaica, 19th century'],
+    gar: ['ส้มฝานหนึ่งแว่นกับเชอร์รี', 'an orange slice and a cherry'],
+    sp: [['รัมบ่ม', 60, 43], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50], ['เกรนาดีน', 10, 0, 60], ['น้ำส้ม', 30, 0, 9, 0.8]] },
+  { id: 'moscowmule', th: 'มอสโกมูน', en: 'Moscow Mule', fam: 'vodka', spirit: 'vodka', method: 'build', glass: 'Highball', dil: 1.1,
+    tags: ['sour', 'spicy'], src: ['สหรัฐอเมริกา ทศวรรษ 1940', 'United States, 1940s'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['วอดก้า', 45, 40], ['มะนาว', 15, 0, 2.5, 1], ['ขิง', 90, 0, 9, 0.1]] },
+  { id: 'seabreeze', th: 'ซีบรีซ', en: 'Sea Breeze', fam: 'vodka', spirit: 'vodka', method: 'build', glass: 'Highball', dil: 1.1,
+    tags: ['sour', 'fruity'], src: ['สหรัฐอเมริกา กลางศตวรรษที่ 20', 'United States, mid 20th century'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['วอดก้า', 45, 40], ['แครนเบอร์รี', 90, 0, 12, 1], ['น้ำเกรปฟรุต', 45, 0, 8, 1]] },
+
+  { id: 'cloverclub', th: 'โคลเวอร์คลับ', en: 'Clover Club', fam: 'gin', spirit: 'gin', method: 'shake', glass: 'Coupe', dil: 1.2,
+    tags: ['sour', 'fruity'], src: ['ฟิลาเดลเฟีย ก่อนยุคโปรหิบิชัน', 'Philadelphia, before Prohibition'],
+    gar: ['ราสป์เบอร์รีหนึ่งลูก', 'one raspberry'],
+    sp: [['จิน', 45, 44], ['มะนาว', 20, 0, 2.5, 1], ['ราสป์เบอร์รี', 15, 0, 55]] },
+  { id: 'fishhouse', th: 'ฟิชเฮาส์พันช์', en: 'Fish House Punch', fam: 'brandy', spirit: 'cognac', method: 'build', glass: 'Rocks', dil: 1.1,
+    tags: ['sweet', 'sour', 'fruity'], src: ['ฟิลาเดลเฟีย ราวปี 1732', 'Philadelphia, c. 1732'],
+    gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
+    sp: [['คอนยัค', 45, 40], ['รัมบ่ม', 15, 43], ['พีชแบรนดี', 15, 20, 20], ['มะนาว', 20, 0, 2.5, 1], ['น้ำเชื่อม', 10, 0, 50]] },
   /* ---------------- sours and long drinks ---------------- */
   { id: 'whiskeysour', th: 'วิสกี้ซาวร์', en: 'Whiskey Sour', fam: 'whisky', spirit: 'bourbon', method: 'shake', glass: 'Rocks', dil: 1.2,
     tags: ['sour', 'sweet'], src: ['วิสกี้ซาวร์ เจอร์รี โทมัส 1862', 'Whiskey Sour, Jerry Thomas, 1862'],
@@ -447,12 +559,15 @@ function rxTotals(parts, dil) {
 function rxCheck(parts, r) {
   const bad = [];
   parts.forEach(p => { if (!p.dash && p.ml < 5) bad.push('small'); });
-  const sweeters = parts.filter(p => !p.dash && (p.sugar || 0) > 0)
+  const juiceRe = /น้ำส้ม|น้ำสับปะรด|น้ำเกรปฟรุต|แครนเบอร์รี|เกรปฟรุตโซดา|ขิง|juice|soda|beer/i;
+  const sweeters = parts.filter(p => !p.dash && (p.sugar || 0) > 0 && !juiceRe.test((p.key || '') + ' ' + p.th))
     .map(p => ({ p, g: p.ml * (p.sugar || 0) / 100 }))
     .sort((a, b) => b.g - a.g);
   const sugar = sweeters.reduce((a, x) => a + x.g, 0);
-  /* a bitter liqueur and a sweet vermouth are meant to share the sugar: half is enough */
-  if (sweeters.length > 1 && sweeters[0].g / sugar < 0.5) bad.push('sweet');
+  /* a bitter liqueur and a sweet vermouth are meant to share the sugar: half is enough,
+     and a drink with real acid in it is balanced by that acid, not by one sweet source */
+  const acidNow = parts.reduce((a, p) => a + p.ml * (p.acid || 0), 0);
+  if (sweeters.length > 1 && sweeters[0].g / sugar < 0.5 && acidNow < 10) bad.push('sweet');
   const t = rxTotals(parts, r.dil);
   const per100 = t.total > 0 ? sugar / t.total * 100 : 0;
   if (per100 > 12) bad.push('sweet');
@@ -500,7 +615,9 @@ function rxHasDirection(r, parts, dir, extra) {
     case 'spicy': return /ขิง|พริก|อบเชย|กานพลู|กระวาน|จันทน์เทศ|โป๊ยกั้ก|ginger|chilli|chili|pepper|clove|cinnamon|cardamom|nutmeg|anise|spice/i.test(txt);
     case 'sour': return t.acidEq >= 3;
     case 'sweet': return per100 >= 5;
-    case 'fruity': return t.acidEq >= 2 && /ส้ม|มะนาว|สับปะรด|เสาวรส|องุ่น|แอปเปิล|พีช|orange|lime|lemon|pineapple|passion|grape|apple|peach|cherry|berry|fruit/i.test(txt);
+    /* a squeeze of citrus is not a fruit drink: fruity means fruit beyond the lemon or lime */
+    /* fruit means fruit: juice, or a fruit syrup or liqueur that actually tastes of the fruit */
+    case 'fruity': return t.acidEq >= 2 && /ส้ม|สับปะรด|เกรปฟรุต|แครนเบอร์รี|เสาวรส|องุ่น|แอปเปิล|พีช|ราสป์เบอร์รี|เกรนาดีน|มาราสคีโน|เชอร์รี|คาสซิส|orange|pineapple|grapefruit|cranberry|passion|grape|apple|peach|raspberry|grenadine|maraschino|cherry|berry|cassis/i.test(txt);
   }
   return true;
 }
