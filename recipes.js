@@ -420,18 +420,16 @@ function rxBuildCard(c, build, i) {
     parts[0].abv = abv;
   } else if (typed) {
     parts[0].th = typed;
-    parts[0].en = RX_EN[typed] || parts[0].en;
+    parts[0].en = RX_EN[typed] || (/[\u0E00-\u0E7F]/.test(typed) ? parts[0].en : typed);
     if (build.baseAbv) parts[0].abv = build.baseAbv;
   }
 
   /* the base row names the bottle he would pick up, not a spirit category */
-  if (build.bottle) {
+  if (build.bottle && build.bottle.name) {
     const bn = build.bottle.name;
-    if (bn && bn !== parts[0].th) {
-      parts[0].en = bn;
-      parts[0].th = bn;
-      if (build.bottle.abv) parts[0].abv = Number(build.bottle.abv) || parts[0].abv;
-    }
+    parts[0].en = bn;
+    parts[0].th = bn;
+    if (build.bottle.abv) parts[0].abv = Number(build.bottle.abv) || parts[0].abv;
   }
   /* a vermouth slot names a vermouth bottle from the same library */
   parts.forEach((p, i) => {
