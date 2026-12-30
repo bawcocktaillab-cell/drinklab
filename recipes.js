@@ -1063,7 +1063,9 @@ function invFromLibrary() {
   const look = typedTh ? rxSpiritLookup(typedTh) : { key: '', near: [] };
   const key = look.key;
   const fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
-  const named = invNamedBottle() || (key ? rxBaseBottle(typedTh, look.mod) : null);
+  /* when he said which kind (ขาว, ดำ, พีต), that decides the bottle before any name match */
+  const modBottle = (key && look.mod) ? rxBaseBottle(typedTh, look.mod) : null;
+  const named = modBottle || invNamedBottle() || (key ? rxBaseBottle(typedTh) : null);
 
   const build = {
     dirs, band, glasses, spiritKey: key, extra: comps.filter(c => c && c.r && c.r !== 'base'),
