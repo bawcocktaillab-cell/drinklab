@@ -1354,7 +1354,7 @@ function invAcidWord(b) {
 }
 function invCard(d, i) {
   const mlTxt = p => p.dash ? p.ml + g2(' แดช', ' dash') : p.ml + ' ' + g2('มล.', 'ml');
-  const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(ingLabel(p))}</td><td class="role">${esc(g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || ''))}</td></tr>`).join('');
+  const rows = d.parts.map(p => `<tr><td class="ml">${esc(mlTxt(p))}</td><td class="ing">${esc(ingLabel(p))}</td><td class="role">${esc(p.typed ? g2('ตามที่พิมพ์', 'as typed') : g2(ROLE_TH[p.role] || '', ROLE_EN[p.role] || ''))}</td></tr>`).join('');
   const why = invPick(d.why).map(x => `<li>${esc(x)}</li>`).join('');
   const notesArr = invPick(d.notes) || [];
   const notes = notesArr.length ? `<div class="mixnote">${notesArr.map(esc).join('<br>')}</div>` : '';

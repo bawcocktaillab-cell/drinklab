@@ -476,7 +476,9 @@ function rxBaseBottle(typedTh, mod) {
       : mod === 'peat' ? /peat|islay|smoke/i : null;
   const withMod = (cat, sty, excl) => {
     if (modRe) {
-      const hit = rxPickBottle(cat, modRe, false, excl, 50) || rxPickBottle(cat, modRe, false, excl);
+      /* "peated" must land on the peated bottle, not on the lightest one on the shelf */
+      const heavy = mod === 'peat';
+      const hit = rxPickBottle(cat, modRe, heavy, excl, 50) || rxPickBottle(cat, modRe, heavy, excl);
       if (hit) return hit;
     }
     return rxPickBottle(cat, sty, false, excl, 50);
