@@ -116,7 +116,7 @@ const RX_LIB = [
     gar: ['เชอร์รีเชื่อมหนึ่งลูก', 'one brandied cherry'],
     sp: [['วิสกี้', 50, 40], ['เวอร์มุตหวาน', 20, 16, 12], ['แองกอสตูรา', 2, 45, 0, 'd']] },
   { id: 'oldfashioned', th: 'โอลด์แฟชันด์', en: 'Old Fashioned', fam: 'whisky', spirit: 'rye', method: 'stir', glass: 'Rocks', dil: 1.18, sf: 1, syrup: 1,
-    tags: ['sweet', 'boozy'], src: ['วิสกี้ค็อกเทล เพอร์รี 1862', 'Whiskey Cocktail, Jerry Thomas / Perry, 1862'],
+    tags: ['sweet', 'boozy'], src: ['วิสกี้ค็อกเทล เจอร์รี โทมัส 1862', 'Whiskey Cocktail, Jerry Thomas, 1862'],
     gar: ['ผิวมะนาวหรือส้มบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a citrus peel expressed over the top and discarded'],
     sp: [['ไรย์', 60, 45], ['เดเมอรารา', 5, 0, 67], ['แองกอสตูรา', 2, 45, 0, 'd']] },
 
@@ -126,7 +126,7 @@ const RX_LIB = [
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือมะกอกหนึ่งลูก', 'a lemon peel expressed and discarded, or one olive'],
     sp: [['จิน', 60, 42], ['เวอร์มุตแห้ง', 10, 15, 3], ['ออเรนจ์บิทเทอร์ส', 1, 40, 0, 'd']] },
   { id: 'smokymartini', th: 'สโมกี มาร์ตินี', en: 'Smoky Martini', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1, smoke: 1,
-    tags: ['smoky', 'boozy', 'herbal'], src: ['สโมกี มาร์ตินี สูตรที่ใช้วิสกี้พีตแทนเวอร์มุตบางส่วน', 'the Smoky Martini, where peated whisky replaces part of the vermouth'],
+    tags: ['smoky', 'boozy', 'herbal'], src: ['มาร์ตินีแบบใหม่ที่ใช้วิสกี้พีตแทนจินบางส่วน', 'a modern Martini variant with peated whisky in place of part of the gin'],
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['จิน', 60, 42], ['เวอร์มุตแห้ง', 10, 15, 3], ['วิสกี้พีต', 5, 43]] },
   { id: 'negroni', th: 'เนโกรนี', en: 'Negroni', fam: 'gin', spirit: 'gin', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
@@ -154,15 +154,20 @@ const RX_LIB = [
   { id: 'elpresidente', th: 'เอลเปรซิเดนเต', en: 'El Presidente', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
     tags: ['sweet', 'fruity'], src: ['เอ็ดดี วูลแมน บาร์ฮาวานา คิวบา ทศวรรษ 1920', 'Eddie Woelmann, El Floridita, Havana, 1920s'],
     gar: ['ผิวมะนาวบีบน้ำมันแล้วทิ้ง หรือเชอร์รีหนึ่งลูก', 'a lemon peel expressed and discarded, or a cherry'],
-    sp: [['รัมบ่ม', 50, 40], ['เวอร์มุตแห้ง', 20, 15, 3], ['คูราโซ', 10, 20, 30], ['เกรนาดีน', 2.5, 0, 55]] },
+    sp: [['รัมบ่ม', 50, 40], ['เวอร์มุตแห้ง', 20, 15, 3], ['คูราโซ', 10, 20, 30]] },
   { id: 'palmetto', th: 'พาลเมตโต', en: 'Palmetto', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Coupe', dil: 1.18, sf: 1,
-    tags: ['sweet', 'boozy'], src: ['พาลเมตโต ค็อกเทลจินเก่าแก่ที่เปลี่ยนจินเป็นรัม', 'the Palmetto, an old gin cocktail with rum in place of the gin'],
+    tags: ['sweet', 'boozy'], src: ['พาลเมตโต ค็อกเทลตระกูลแมนฮัตตันที่ใช้รัมแทนวิสกี้ ต้นตำรับอเมริกันต้นศตวรรษที่ 20', 'the Palmetto: a rum Manhattan from early 20th-century American bartending'],
     gar: ['ผิวมะนาวบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'a lemon peel expressed over the top and discarded'],
     sp: [['รัมบ่ม', 60, 40], ['เวอร์มุตหวาน', 20, 16, 12], ['ออเรนจ์บิทเทอร์ส', 2, 40, 0, 'd']] },
   { id: 'cornoil', th: 'คอร์นแอนด์ออยล์', en: 'Corn \u2019n\u2019 Oil', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Rocks', dil: 1.15,
     tags: ['sweet', 'spicy'], src: ['บาร์เบโดส สูตรดั้งเดิม', 'Barbados, the old way'],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['รัมบ่ม', 60, 40], ['ฟาเลอร์นัม', 15, 11, 40], ['มะนาว', 10, 0, 2.5, 1]] },
+
+  { id: 'rumoldfashioned', th: 'รัมโอลด์แฟชันด์', en: 'Rum Old Fashioned', fam: 'rum', spirit: 'rum', method: 'stir', glass: 'Rocks', dil: 1.18, sf: 1, syrup: 1,
+    tags: ['sweet', 'boozy'], src: ['วิสกี้ค็อกเทลปี 1862 ที่ใช้รัมบ่มแทนวิสกี้', 'the 1862 whiskey cocktail with aged rum in place of the whiskey'],
+    gar: ['ผิวส้มบีบน้ำมันลงหน้าแก้วแล้วทิ้ง', 'an orange peel expressed over the top and discarded'],
+    sp: [['รัมบ่ม', 60, 40], ['เดเมอรารา', 5, 0, 67], ['แองกอสตูรา', 2, 45, 0, 'd']] },
 
   /* ---------------- agave ---------------- */
   { id: 'oaxaca', th: 'โออาฮากาโอลด์แฟชันด์', en: 'Oaxaca Old Fashioned', fam: 'agave', spirit: 'tequila', method: 'stir', glass: 'Rocks', dil: 1.18, sf: 1, smoke: 1, syrup: 1,
@@ -199,7 +204,7 @@ const RX_LIB = [
     gar: ['มะนาวฝานหนึ่งแว่นกับเชอร์รีหนึ่งลูก', 'a lime wheel and a cherry'],
     sp: [['เบอร์เบิน', 50, 45], ['มะนาว', 25, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50]] },
   { id: 'daiquiri', th: 'ไดกิริ', en: 'Daiquiri', fam: 'rum', spirit: 'rum', method: 'shake', glass: 'Coupe', dil: 1.22,
-    tags: ['sour'], src: ['เจนนิงส์ ค็อกซ์ บาร์ลาโฟลริเดีย ฮาวานา ราวปี 1900', 'Jennings Cox, El Floridita, Havana, c. 1900'],
+    tags: ['sour'], src: ['เจนนิงส์ ค็อกซ์ เมืองไดกิรี คิวบา ราวปี 1898', 'Jennings Cox, Daiquirí, Cuba, c. 1898'],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['รัมขาว', 60, 40], ['มะนาว', 25, 0, 2.5, 1], ['น้ำเชื่อม', 12.5, 0, 50]] },
   { id: 'margarita', th: 'มาร์การิตา', en: 'Margarita', fam: 'agave', spirit: 'tequila', method: 'shake', glass: 'Coupe', dil: 1.22,
@@ -392,7 +397,7 @@ function rxCheck(parts, r) {
   const bitterMl = parts.filter(p => /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|แอ็บซินธ์|campari|cynar|amaro|fernet|absinthe/i.test((p.key || '') + ' ' + p.th)).reduce((a, p) => a + p.ml, 0);
   const dashes = parts.filter(p => p.dash).reduce((a, p) => a + p.ml, 0);
   /* a drink with almost no sugar needs nothing to lean on; a sweeter one does */
-  if (per100 >= 2 && !(bitterMl >= 10 || dashes >= 2 || t.acidEq >= 3)) bad.push('flat');
+  if (per100 >= 4 && !(bitterMl >= 10 || dashes >= 2 || t.acidEq >= 3)) bad.push('flat');
   if (r.method === 'stir' && t.acidEq >= 3) bad.push('method');
   return bad;
 }
@@ -410,7 +415,9 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv) {
     if (baseTh && baseAbv) parts[0] = Object.assign({}, parts[0], { th: baseTh, abv: baseAbv });
     const t = rxTotals(parts, r.dil);
     if (wantSpirit && !r.sf) return;
-    if (r.syrup && wantSpirit) return;          /* spirit-forward means no syrup */
+    /* spirit-forward means no juice; a single measured spoon of syrup is still one
+       identifiable sweet source, so it is allowed when the drink stays dry */
+    if (r.syrup && wantSpirit && (t.sugar / Math.max(1, t.total) * 100) > 8) return;
     if (wantSour && t.acidEq < 4) return;
     if (band.any) { /* no band picked: anything goes */ }
     else if (t.abv < band.lo - 0.6 || t.abv > band.hi + 0.6) return;
