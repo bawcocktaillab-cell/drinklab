@@ -833,7 +833,7 @@ function rxBuildCard(c, build, i) {
     if (same.length) {
       const t = same[0];
       changes.push({
-        th: `ใช้${c.th} ${t.ml} มล. แทน${t.th} ตามที่พิมพ์`,
+        th: `ใช้ ${c.th} ${t.ml} มล. แทน ${t.th} ตามที่พิมพ์`,
         en: `${c.en || c.th} ${t.ml} ml goes in where the ${t.en} was, because you asked for it`
       });
       t.th = c.th; t.en = c.en || c.th; t.key = c.th; t.typed = true;
@@ -844,7 +844,7 @@ function rxBuildCard(c, build, i) {
       parts.push(added);
       swapped.push(added);
       changes.push({
-        th: `เพิ่ม${c.th} ${ml} มล. ตามที่พิมพ์`,
+        th: `เพิ่ม ${c.th} ${ml} มล. ตามที่พิมพ์`,
         en: `${c.en || c.th} ${ml} ml is added because you asked for it`
       });
     }
@@ -869,7 +869,7 @@ function rxBuildCard(c, build, i) {
       parts.splice(1, 0, { th: sm.th, en: sm.en, key: sm.key, ml: take, abv: sm.abv, sugar: 0, acid: 0, role: 'spirit2', smoke: true, libBottle: !noSmokeBottle });
       if (noSmokeBottle) peatMissing = true;
       changes.push({
-        th: `แบ่ง${typed || parts[0].th} ${take} มล. ออกแล้วใช้${sm.th}แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
+        th: `แบ่ง ${typed || parts[0].th} ${take} มล. ออก แล้วใช้ ${sm.th} แทน เพื่อให้ได้ควันโดยไม่พากลิ่นอื่นเข้ามาทั้งแก้ว`,
         en: `${take} ml of the base is swapped for ${sm.en}, so the smoke arrives without dragging another spirit through the whole glass`
       });
     }
@@ -883,7 +883,7 @@ function rxBuildCard(c, build, i) {
       const abv = Number(String(sp.abv).replace('%', '')) || parts[0].abv;
       parts[0].th = sp.name; parts[0].en = sp.name; parts[0].abv = abv;
       changes.push({
-        th: `ใช้ ${sp.name} แทน${old} เพราะขวดนั้นมี${/ขิง|ginger/i.test((sp.bot || '') + (sp.style || '')) ? 'ขิง' : 'พริกไทย'}อยู่ในตัว ให้ความเผ็ดจริง`,
+        th: `ใช้ ${sp.name} แทน ${old} เพราะขวดนั้นมี${/ขิง|ginger/i.test((sp.bot || '') + (sp.style || '')) ? 'ขิง' : 'พริกไทย'}อยู่ในตัว ให้ความเผ็ดจริง`,
         en: `${sp.name} takes the base from ${oldEn}, because that bottle carries ${/ginger/i.test((sp.bot || '') + (sp.style || '')) ? 'ginger' : 'pepper'} of its own`
       });
     } else {
@@ -1004,7 +1004,7 @@ function rxBuildCard(c, build, i) {
   const srcTh = cleanSrc(r.src[0], r.th), srcEn = cleanSrc(r.src[1], r.en);
   const whyRenamed = addedSpirit
     ? {
-      th: ` · เติม${addedSpirit.th} ${addedSpirit.ml} มล. เข้าไปเป็นสปิริตที่สอง แก้วนี้จึงไม่ใช่${r.th} อีกแล้ว ชื่อบนการ์ดจึงตั้งจากของที่อยู่ในแก้ว`,
+      th: ` · เติม ${addedSpirit.th} ${addedSpirit.ml} มล. เข้าไปเป็นสปิริตที่สอง แก้วนี้จึงไม่ใช่${r.th} อีกแล้ว ชื่อบนการ์ดจึงตั้งจากของที่อยู่ในแก้ว`,
       en: ` · ${addedSpirit.ml} ml of ${addedSpirit.en || addedSpirit.th} is a second spirit in the glass, so this is no longer a ${r.en}; the name on the card comes from what is actually in it`
     }
     : null;
