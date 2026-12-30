@@ -1179,10 +1179,11 @@ function invFromLibrary() {
       linesTh.push(`สูตรที่รสตรงกันมีดีกรีประมาณ ${nearest.abv.toFixed(0)}% ซึ่งไม่เข้าเกณฑ์ความแรงที่เลือก`);
       linesEn.push(`the recipes with these tastes land around ${nearest.abv.toFixed(0)}%, outside the strength you picked`);
       const pickedKey = ['light', 'medium', 'strong'].find(k => { const b = strBand([k]); return !b.any && b.lo === band.lo && b.hi === band.hi; }) || '';
+      /* the bands are points (9, 17, 27): a drink is offered the nearest strength it can reach */
       const fits = ['light', 'medium', 'strong'].map(k => {
         const b = strBand([k]);
-        const hit = bandFits.find(x => !b.any && x.abv >= b.lo - 0.6 && x.abv <= b.hi + 0.6);
-        return hit ? { k, r: hit.r, abv: hit.abv } : null;
+        const hit = bandFits.slice().sort((x, y) => Math.abs(x.abv - b.lo) - Math.abs(y.abv - b.lo))[0];
+        return (hit && Math.abs(hit.abv - b.lo) <= 5) ? { k, r: hit.r, abv: hit.abv } : null;
       }).filter(Boolean).filter(x => x.k !== pickedKey);
       if (fits.length) {
         const f = fits[0];
