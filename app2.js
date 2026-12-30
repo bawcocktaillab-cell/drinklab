@@ -618,7 +618,7 @@ function viewMixer() {
       ${invent ? `<button type="button" class="shufflebtn" data-shuffle="1">${esc(u('inv.shuffle'))}</button>` : ''}
       <div class="honest">${esc(invent ? u('inv.honest') : libHonest)}</div>
       <div class="hint">${esc(g2(`Mixer หยิบใช้ได้ ${bottleCount()} ขวด = ขวดในดัชนีเดียวกับหน้า Spirits (รวมรัม)`,
-        `The Mixer can pour ${(S.bar || []).length} bottles: the same index the Spirits pages read, rum included`))}</div>
+        `The Mixer can pour ${bottleCount()} bottles: the same index the Spirits pages read, rum included`))}</div>
     </div>
     <div class="sec-head" style="margin-top:26px"><span class="sec-label">${esc(lb('RESULTS'))}</span><h2>${biU(invent ? 'inv.results' : 'mixer.results')}</h2></div>
     ${summary ? `<div class="buildline">${esc(u('mixer.buildLine'))}: <b>${esc(summary)}</b></div>` : ''}
@@ -1128,7 +1128,7 @@ function viewSpirits() {
   </div>
   <div class="hint" style="margin:10px 0 4px">${esc(g2(
     `ตัวเลขบนหน้านี้ = ขวดในดัชนีทั้งหมด ${bottleCount()} ขวด (รวมรัม ${catBottleCount('rum')} ขวด) ไม่ใช่จำนวนสูตร`,
-    `The numbers here count every bottle in the index: ${bottleCount()} bottles, rum included, not recipes`))}</div>
+    `The numbers here count every bottle in the index: ${bottleCount()} bottles, ${catBottleCount('rum')} of them rum, not recipes`))}</div>
   <div class="cards">${rows}</div>
   ${mods.length ? `<div class="group-head" style="margin-top:26px"><h2>${esc(g2('ตัวปรับรส ไม่ใช่เหล้า', 'Modifiers, not spirits'))}</h2>
     <div class="group-meta"><span class="group-count">${esc(g2('ดีกรีต่ำ 15-16.5% · เก็บในตู้เย็นหลังเปิด', 'Low ABV 15-16.5% · fridge after opening'))}</span></div></div>

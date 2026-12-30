@@ -1396,11 +1396,29 @@ function invCard(d, i) {
     <button type="button" class="chip gold copybtn" data-copy="${i}">${esc(u('inv.copy'))}</button>
   </div>`;
 }
+/* anything the bartender has already put in: a taste, a spirit, an ingredient. The empty
+   state has to tell "you have not chosen anything yet" apart from "you chose, nothing fits" */
+function invHasInput() {
+  const m = S.mixer || {};
+  if ((m.dirs || []).length || (m.ings || []).length || (m.glass || []).length) return true;
+  const s = m.slots || {};
+  return Object.keys(s).some(k => {
+    const v = s[k];
+    return Array.isArray(v) ? v.filter(Boolean).length > 0 : String(v == null ? '' : v).trim() !== '';
+  });
+}
 function invResultsHTML() {
-  const list = S.invResults || [];
+  let list = S.invResults || [];
+  /* the panel can be drawn before anything ran: run it now rather than telling a bartender
+     who has already filled the form to go and fill the form */
+  if (!list.length && !S.invGap && invHasInput() && typeof invAll === 'function') {
+    try { const r = invAll(); if (r && r.length) { list = r; S.invResults = r; } } catch (e) { }
+  }
   const short = (S.invShort && list.length) ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invShort.th : S.invShort.en)}</div>` : '';
   if (!list.length) {
-    const gap = S.invGap ? invPick(S.invGap) : '';
+    const gap = S.invGap ? invPick(S.invGap) : (invHasInput() ? g2(
+      'ไม่มีสูตรในคลังที่ผ่านทุกเงื่อนไขที่เลือกพร้อมกัน ลองเอาสักข้อออก หรือเปลี่ยนเหล้าฐาน',
+      'No recipe in the library meets every condition you picked at once. Take one condition out, or change the base spirit') : '');
     /* an unreadable spirit word must not be a dead end: give him buttons, keep the rest */
     const picks = (S.invSpiritPick || []).map(sp =>
       `<button type="button" class="chip" data-pickspirit="${esc(sp)}">${esc(sp)}</button>`).join(' ');

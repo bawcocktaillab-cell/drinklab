@@ -437,20 +437,25 @@ function applyLang(l) {
   try { localStorage.setItem('dl-lang', l); } catch (e) { }
   /* switching language used to throw the results away: rebuild them in the new language instead (v252) */
   if (S.en) {
-    if (S.mixer.mode === 'invent') { if (S.invResults) S.invResults = invAll(); }
+    if (S.mixer.mode === 'invent') { if (invWantsRun()) S.invResults = invAll(); }
     else if (S.mixerResults) S.mixerResults = generate();
     render();
   }
 }
 
 /* ---------------- events ---------------- */
+/* a panel with inputs in it always recomputes: an empty result list is still an answer, and
+   it must never fall back to the "nothing chosen yet" message */
+function invWantsRun() {
+  return S.invResults || (typeof invHasInput === 'function' && invHasInput());
+}
 function mixerChanged() {
-  if (S.mixer.mode === 'invent') { if (S.invResults) S.invResults = invAll(); }
+  if (S.mixer.mode === 'invent') { if (invWantsRun()) S.invResults = invAll(); }
   else if (S.mixerResults) S.mixerResults = generate();
   render();
 }
 function invRefresh() {
-  if (S.mixer.mode === 'invent') { if (S.invResults) S.invResults = invAll(); }
+  if (S.mixer.mode === 'invent') { if (invWantsRun()) S.invResults = invAll(); }
   else S.mixerResults = generate();
 }
 /* After Invent, take the reader to the first card itself, not to the empty top of the
