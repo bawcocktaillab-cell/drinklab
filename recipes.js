@@ -379,7 +379,7 @@ const RX_LIB = [
     gar: ['พริกเซอร์ราโนย่างหนึ่งแว่น', 'a grilled serrano slice'],
     sp: [['รัมขาว', 60, 40], ['มะนาว', 22.5, 0, 2.5, 1], ['น้ำเชื่อม', 15, 0, 50], ['พริก', 5, 0, 0, 0]] },
   { id: 'frenchmule', th: 'เฟรนช์มิวล์', en: 'French Mule', fam: 'brandy', spirit: 'cognac', method: 'build', glass: 'Mug', dil: 1.05,
-    tags: ['spicy', 'sour'], src: ['สูตรของเรมี มาร์แตง ที่ทางคอนยัคอ้างว่ามาจากโรงแรมแชแทม นิวยอร์ก ทศวรรษ 1940', "Remy Martin's own recipe, which the house traces to New York's Chatham Hotel, 1940s"],
+    tags: ['spicy', 'sour'], src: ['สูตรค็อกเทลของเรมี มาร์แตง (คอนยัค) คริสต์ศตวรรษที่ 21', "Remy Martin's own house recipe, 21st century"],
     gar: ['มะนาวฝานหนึ่งแว่น', 'a lime wheel'],
     sp: [['คอนยัค', 60, 40], ['มะนาว', 15, 0, 2.5, 1], ['ginger beer', 120, 0, 9, 0.1]] },
   { id: 'negroski', th: 'เนกรอสกี', en: 'Negroski', fam: 'vodka', spirit: 'vodka', method: 'stir', glass: 'Rocks', dil: 1.15, sf: 1,
