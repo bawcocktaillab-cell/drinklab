@@ -212,7 +212,9 @@ function ilxFind(txt) {
     if (k.length < 3 && !/[ก-๙]/.test(k)) return;
     if (t.indexOf(k) < 0) return;
     if (out.some(o => o.e === e)) return;
-    if (out.some(o => o.k.length >= k.length && o.k.indexOf(k) >= 0 && o.e.r === e.r)) return;
+    /* a longer match wins outright: "พริกหมัก" is not also plain "พริก", whatever the role */
+    if (out.some(o => o.k.length >= k.length && o.k.indexOf(k) >= 0)) return;
+    for (let i = out.length - 1; i >= 0; i--) if (k.length > out[i].k.length && k.indexOf(out[i].k) >= 0) out.splice(i, 1);
     out.push({ k, e });
   });
   return out;
