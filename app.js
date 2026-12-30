@@ -238,8 +238,8 @@ const UI = {
   'inv.clear': ['ลบ', 'Clear'],
   'inv.shuffle': ['สลับชุด', 'Another set'],
   'inv.sug': ['ลองใส่อันนี้', 'Try one of these'],
-  'inv.honest': ['สูตรนี้คำนวณสดจากวัตถุดิบ ทิศทางรส ความแรง และแก้วที่เลือก ไม่ได้ดึงจากคลัง — สัดส่วนคำนวณจากตารางน้ำตาล/กรดของวัตถุดิบแต่ละตัว ดีกรีที่แสดงเป็นค่าประมาณรวมการเจือจางจากน้ำแข็งแล้ว ไม่ได้วัดจากแก้วจริง',
-                 'This spec is computed from your ingredients, direction, strength and glass, not taken from the library. Proportions come from each ingredient\'s sugar and acid figures; ABV is an estimate that includes ice dilution, not a lab measurement.'],
+  'inv.honest': ['สูตรที่ได้คือสูตรที่ตีพิมพ์ไว้จริง แต่ละใบเขียนว่าดัดแปลงจากสูตรไหนและเปลี่ยนอะไร วัตถุดิบทุกตัวมีชื่อขวดจากคลังของบาร์ ไม่ใช่ชื่อหมวด สัดส่วนที่แสดงคำนวณจากตารางน้ำตาล/กรดของวัตถุดิบแต่ละตัว และดีกรีเป็นค่าประมาณที่รวมการเจือจางจากน้ำแข็งแล้ว ไม่ได้วัดจากแก้วจริง',
+    'Every card starts from a published recipe, says which one and what changed, and names a bottle from your own library rather than a category. The proportions are computed from each ingredient\u2019s sugar and acid figures, and the ABV is an estimate that includes ice dilution, not a measurement'],
   'inv.copy': ['คัดลอกสูตร', 'Copy the spec'],
   'inv.copied': ['คัดลอกแล้ว', 'Copied'],
 
