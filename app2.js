@@ -225,10 +225,17 @@ function glassKey(g) {
   if (/copita/i.test(g)) return 'Copita';
   return '';
 }
+/* a strength pick is a range, not a point: Light 5-12, Medium 14-24, Strong 25-35.
+   A single target let a 25% card answer a Medium request, which is not what the words mean. */
+const STR_RANGE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
 function strBand(strs) {
-  const vals = (strs || []).map(k => STR_TARGET[k]).filter(v => v !== undefined);
+  const vals = (strs || []).map(k => STR_RANGE[k]).filter(Boolean);
   if (!vals.length) return { lo: 0, hi: 99, any: true };
-  return { lo: Math.min.apply(null, vals), hi: Math.max.apply(null, vals), any: false };
+  return {
+    lo: Math.min.apply(null, vals.map(v => v[0])),
+    hi: Math.max.apply(null, vals.map(v => v[1])),
+    any: false
+  };
 }
 /* ingredient text -> match terms. Thai input is mapped back through the LEX
    lexicon so "มะนาว" finds "lime juice"; anything unmatched stays as-is and is

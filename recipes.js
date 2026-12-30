@@ -766,7 +766,7 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv, extr
     /* every picked direction at once, not some of them */
     if (dirs.some(d => {
       if (rxHasDirection(r, parts, d, extra)) return false;
-      if (d === 'spicy' && (rxSpicyBottle(fam) || rxSpiceAccent())) return false;
+      if (d === 'spicy' && rxSpiceAccent()) return false;
       return true;
     })) return;
     /* spirit-forward means no juice; a single measured spoon of syrup is still one
@@ -962,7 +962,8 @@ function rxBuildCard(c, build, i) {
       return;
     }
     if (/^เมซกัล$|^mezcal$/i.test(p.key || p.th)) {
-      const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false);
+      const baseNm = String(parts[0].th || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const mz = rxPickBottle('mezcal', /mezcal|espad[ií]n|tobala|tobalá/i, false, new RegExp(baseNm, 'i'));
       if (mz) { p.th = mz.name; p.en = mz.name; p.abv = Number(mz.abv) || p.abv; p.libBottle = true; }
       return;
     }
@@ -1058,16 +1059,9 @@ function rxBuildCard(c, build, i) {
 
   /* spicy: the heat has to be in the glass, from a bottle, and the card says which */
   if (build.dirs.indexOf('spicy') >= 0 && !rxHasDirection({ fam: r.fam, sf: r.sf, dil: r.dil }, parts, 'spicy', [])) {
-    const sp = rxSpicyBottle(r.fam);
-    if (sp) {
-      const old = parts[0].th, oldEn = parts[0].en;
-      const abv = Number(String(sp.abv).replace('%', '')) || parts[0].abv;
-      parts[0].th = sp.name; parts[0].en = sp.name; parts[0].abv = abv;
-      changes.push({
-        th: `ใช้ ${sp.name} แทน ${old} เพราะขวดนั้นมี${/ขิง|ginger/i.test((sp.bot || '') + (sp.style || '')) ? 'ขิง' : 'พริกไทย'}อยู่ในตัว ให้ความเผ็ดจริง`,
-        en: `${sp.name} takes the base from ${oldEn}, because that bottle carries ${/ginger/i.test((sp.bot || '') + (sp.style || '')) ? 'ginger' : 'pepper'} of its own`
-      });
-    } else {
+    /* heat has to be an ingredient in the glass. Swapping the base for a bottle whose
+       botanicals read peppery is not heat, and saying so on the card was a false claim. */
+    {
       const ac = rxSpiceAccent();
       const ml = 10;
       if (!ac) { /* nothing on the shelf carries heat: no invented row, no heat */ }
@@ -1155,6 +1149,9 @@ function rxBuildCard(c, build, i) {
   }
 
   const t = rxTotals(parts, r.dil);
+  /* the band the bartender picked is a filter, not a suggestion: a card that lands outside
+     it is not offered */
+  if (!build.band.any && (t.abv < build.band.lo - 0.3 || t.abv > build.band.hi + 0.3)) return null;
   const d = {
     rxId: r.id, rxName: r.en, rxNameTh: r.th, styleKey: 'rx', sf: !!r.sf,
     name: r.en, nameTh: r.th, baseName: parts[0].th, baseAbv: parts[0].abv, base: build.bottle || null,
