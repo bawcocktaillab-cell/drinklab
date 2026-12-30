@@ -1078,7 +1078,9 @@ function viewSpirits() {
   /* rum is the app's home shelf, so it is not in the category index: it leads this page.
      The cachaça bottles live on that shelf in their own group, so this row has to say so. */
   const rumBrands = (S.en && S.en.brands) ? S.en.brands : [];
-  const nRumGroups = regionGroups().length;
+  /* count only the groups that actually hold a bottle: the shelf skips an empty group, so
+     naming a group the reader cannot find would be a number that does not match the page */
+  const nRumGroups = regionGroups().filter((g, gi) => rumBrands.some(b => groupIdxFor(b) === gi)).length;
   const nCachaca = rumBrands.filter(b => foldGroupName(b.rum_group).indexOf('brazilian') === 0).length;
   const rumRow = `<a class="card catrow" href="#/">
     <div class="body">
