@@ -1715,7 +1715,11 @@ function invResultsHTML() {
     ? `<div style="margin:0 0 12px"><button type="button" class="chip gold" data-setband="${esc(S.invBandOffer.band)}">${esc(g2('ลอง ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name, 'Try ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name))}</button></div>`
     : '';
   if (!list.length) {
-    const gap = S.invGap ? invPick(S.invGap) : (invHasInput() ? g2(
+    const acidNeed = S.invAcidNeed;
+    const gap = acidNeed
+      ? g2(`สูตรที่ตรงกับที่เลือกต้องใช้${acidNeed.need} แต่ช่องกรดมี${acidNeed.has} — แอปไม่สลับวัตถุดิบให้ กดเพิ่ม${acidNeed.need}แล้วสร้างใหม่`,
+        `The recipe that fits needs ${acidNeed.needEn || acidNeed.need}, and the acid slot holds ${acidNeed.has}. Nothing is swapped: add ${acidNeed.needEn || acidNeed.need} and rebuild`)
+      : S.invGap ? invPick(S.invGap) : (invHasInput() ? g2(
       'ไม่มีสูตรในคลังที่ผ่านทุกเงื่อนไขที่เลือกพร้อมกัน ลองเอาสักข้อออก หรือเปลี่ยนเหล้าฐาน',
       'No recipe in the library meets every condition you picked at once. Take one condition out, or change the base spirit') : '');
     /* an unreadable spirit word must not be a dead end: give him buttons, keep the rest */
@@ -1728,7 +1732,10 @@ function invResultsHTML() {
     const dirOffer = S.invDirOffer
       ? `<div style="margin-top:12px"><button type="button" class="chip gold"${(S.invDirOffer.setDirs !== undefined && S.invDirOffer.setDirs !== null) ? ` data-setdirs="${esc(S.invDirOffer.setDirs)}"` : ` data-cleardir="${esc(S.invDirOffer.dir)}"${S.invDirOffer.dir2 ? ` data-cleardir2="${esc(S.invDirOffer.dir2)}"` : ''}`}>${esc(S.invDirOffer.setDirs !== undefined && S.invDirOffer.setDirs !== null ? (S.invDirOffer.setDirs === '' ? g2('ลอง' + S.invDirOffer.labelTh + ' → ' + S.invDirOffer.name, 'Try it with ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name) : g2('ลองเลือกแค่รส' + S.invDirOffer.labelTh + ' → ' + S.invDirOffer.name, 'Try just ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name)) : g2('ลองเอารส' + S.invDirOffer.labelTh + 'ออก → ' + S.invDirOffer.name, 'Try it without ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name))}</button></div>`
       : '';
-    return `<div class="empty">${esc(gap || u('inv.empty'))}${box}${offer}${dirOffer}</div>`;
+    const acidBox = acidNeed
+      ? `<div style="margin-top:12px"><button type="button" class="chip gold" data-addother="${esc(acidNeed.need)}">${esc(g2('เพิ่ม' + acidNeed.need + ' แล้วสร้างใหม่', 'Add ' + (acidNeed.needEn || acidNeed.need) + ' and rebuild'))}</button></div>`
+      : '';
+    return `<div class="empty">${esc(gap || u('inv.empty'))}${acidBox}${box}${offer}${dirOffer}</div>`;
   }
   /* a set can answer with a hundred cards now: draw a page at a time, never the whole list */
   const page = Math.max(12, Number(S.invShown) || 12);
