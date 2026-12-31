@@ -612,6 +612,42 @@ function rxPickBottle(cat, re, preferHeavy, exclude, maxAbv) {
   return { name: pick.name, abv: abv(pick), id: pick.id, cat: pick.cat, style: pick.style };
 }
 /* the bottle a typed spirit word points at */
+/* The index holds every bottle the app knows. A name typed by hand has to find its bottle
+   even with accents (Añejo), a house spelling, or only part of the name. normIng already
+   folds diacritics and case, so the work here is the shape of the match: the whole name,
+   then a contained name, then every word, then any word. One bottle is used outright;
+   several are handed back so the screen can ask which one he meant. */
+function rxIndexMatch(text) {
+  const t = normIng(text || '');
+  if (!t) return { bottle: null, hits: [] };
+  const src = ((typeof CATS !== 'undefined' && CATS && CATS.search && CATS.search.length) ? CATS.search : (S.bar || []));
+  const seen = {};
+  const all = [];
+  src.forEach(b => {
+    if (!b || !b.name) return;
+    const k = b.id || b.name;
+    if (seen[k]) return;
+    seen[k] = 1;
+    all.push({ b, n: normIng(b.name) });
+  });
+  if (!all.length) return { bottle: null, hits: [] };
+  let hits = all.filter(x => x.n === t);
+  if (!hits.length) hits = all.filter(x => x.n.indexOf(t) >= 0 || (t.length >= 4 && t.indexOf(x.n) >= 0));
+  if (!hits.length) {
+    const words = t.split(' ').filter(w => w.length >= 3);
+    if (words.length > 1) hits = all.filter(x => words.every(w => x.n.indexOf(w) >= 0));
+  }
+  if (!hits.length) {
+    const words = t.split(' ').filter(w => w.length >= 3);
+    hits = all.filter(x => words.some(w => x.n.indexOf(w) >= 0))
+      .sort((a, b) => a.n.length - b.n.length);
+  }
+  /* the shortest name that contains the text is the closest thing to an exact hit */
+  hits.sort((a, b) => a.n.length - b.n.length);
+  const uniq = [];
+  hits.forEach(h => { if (!uniq.some(u => u.b.id === h.b.id)) uniq.push(h); });
+  return { bottle: uniq.length === 1 ? uniq[0].b : null, hits: uniq.slice(0, 6).map(h => h.b) };
+}
 function rxBaseBottle(typedTh, mod) {
   const t = normIng(typedTh || '');
   const modRe = mod === 'white' ? /white|blanc|blanco|silver|clairin/i
@@ -1544,7 +1580,7 @@ function invFromLibrary() {
   let fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
   /* when he said which kind (ขาว, ดำ, พีต), that decides the bottle before any name match */
   const modBottle = (key && look.mod) ? rxBaseBottle(typedTh, look.mod) : null;
-  const named = modBottle || invNamedBottle() || (key ? rxBaseBottle(typedTh) : null);
+  let named = modBottle || invNamedBottle() || (key ? rxBaseBottle(typedTh) : null);
   /* a bottle picked by its own name ("Havana Club Añejo 3 Años") carries no spirit word, so the
      family comes from the bottle's own category instead of from the text */
   const BOTTLE_CAT_FAM = { rum: 'rum', gin: 'gin', whisky: 'whisky', tequila: 'agave', mezcal: 'agave', cognac: 'brandy', 'eau-de-vie': 'brandy', grappa: 'grappa', vodka: 'vodka', 'thai-spirits': 'rum', soju: 'soju', shochu: 'shochu', sake: 'sake' };
@@ -1563,12 +1599,32 @@ function invFromLibrary() {
   /* names with accents or a house spelling ("Avión Silver") miss the text lookup, so the shelf
      itself is asked: the bottle he picked knows what it is */
   if (!fam && typedTh) {
-    const tn = normIng(typedTh);
-    const hit = (S.mix || []).filter(b => {
-      const bn = normIng(b.name);
-      return bn === tn || (tn.length >= 5 && bn.indexOf(tn) >= 0) || (bn.length >= 5 && tn.indexOf(bn) >= 0);
-    })[0];
-    if (hit && hit.cat) fam = BOTTLE_CAT_FAM[hit.cat] || '';
+    /* the index is asked first: every bottle in it knows its own category and strength */
+    const m = rxIndexMatch(typedTh);
+    const cand = m.bottle || null;
+    if (cand) {
+      const f = BOTTLE_CAT_FAM[cand.cat] || '';
+      if (f) { fam = f; if (!named) named = cand; }
+      else if (cand.cat) {
+        /* a liqueur or a vermouth is a modifier, not a base: say what it is, with its number */
+        const lab = { liqueur: ['ลิเคียว', 'a liqueur'], vermouth: ['เวอร์มุธ', 'a vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[cand.cat] || [cand.cat, cand.cat];
+        const ab = (typeof cand.abv === 'number' ? cand.abv : invAbvOf(cand));
+        S.invSpiritPick = null;
+        S.invGap = bothLangs(() => g2(
+          `อ่าน "${typedTh}" ได้คือ ${cand.name} ${ab}% แต่เป็น${lab[0]} ใช้เป็นตัวกลางในแก้ว ไม่ใช่เหล้าหลัก เลือกเหล้าหลักก่อนแล้วใส่ขวดนี้ช่องวัตถุดิบอื่น`,
+          `"${typedTh}" reads as ${cand.name} at ${ab}% — that is ${lab[1]}, a modifier rather than a base spirit. Pick the base first, then put this bottle in the other ingredients`));
+        S.invResults = [];
+        return [];
+      }
+    } else if (m.hits.length > 1) {
+      /* several bottles answer to the same text: ask, do not guess */
+      S.invSpiritPick = m.hits.map(b => b.name);
+      S.invGap = bothLangs(() => g2(
+        `"${typedTh}" ตรงกับหลายขวด เลือกขวดที่ต้องการได้เลย ของที่ใส่ไว้ช่องอื่นยังอยู่ครบ`,
+        `"${typedTh}" matches more than one bottle. Pick the one you mean below; the rest of what you filled in stays as it is`));
+      S.invResults = [];
+      return [];
+    }
   }
   if (!fam && key) {
     /* the word was read, the library simply has no recipes for that spirit yet */
@@ -1579,6 +1635,25 @@ function invFromLibrary() {
       `"${typedTh}" reads as ${lab[1]}, but the recipe library holds no ${lab[1]} drinks yet, so there is nothing to build from`));
     S.invResults = [];
     return [];
+  }
+  if (!fam) {
+    /* no base word was read, but a typed line may still name a bottle from the index:
+       either it is a spirit that becomes the base, or a modifier that must be named as one */
+    let idxHit = null;
+    (raws || []).forEach(r => { if (!idxHit) { const m = rxIndexMatch(r); if (m.bottle) idxHit = m.bottle; } });
+    if (idxHit && BOTTLE_CAT_FAM[idxHit.cat]) {
+      fam = BOTTLE_CAT_FAM[idxHit.cat];
+      if (!named) named = idxHit;
+    } else if (idxHit && idxHit.cat) {
+      const lab2 = { liqueur: ['ลิเคียว', 'a liqueur'], vermouth: ['เวอร์มุธ', 'a vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[idxHit.cat] || [idxHit.cat, idxHit.cat];
+      const ab2 = (typeof idxHit.abv === 'number' ? idxHit.abv : invAbvOf(idxHit));
+      S.invSpiritPick = null;
+      S.invGap = bothLangs(() => g2(
+        `อ่าน "${idxHit.name}" ได้ ${ab2}% แต่เป็น${lab2[0]} ใช้เป็นตัวกลางในแก้ว ไม่ใช่เหล้าหลัก เลือกเหล้าหลักก่อนแล้วใส่ขวดนี้ช่องวัตถุดิบอื่น`,
+        `"${idxHit.name}" reads as ${ab2}% — that is ${lab2[1]}, a modifier rather than a base spirit. Pick the base first, then put this bottle in the other ingredients`));
+      S.invResults = [];
+      return [];
+    }
   }
   if (!fam) {
     const near = look.near.filter(x => RX_SPIRIT[x]);
