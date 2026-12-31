@@ -1923,6 +1923,52 @@ function invFromLibrary() {
         }
       }
     }
+    /* last resort: a bottle whose family has no published recipe at all (a soju, a sake, a
+       bottle outside the book) came back with a blank page. Compose the plainest drink that
+       bottle can carry, say which of his picks it could not honour, and never leave the
+       screen empty (v442). */
+    if (!out.length && !RX_PROBE && typeof invMake === 'function') {
+      const baseObj2 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv } : { name: build.baseTh, abv: build.baseAbv };
+      const ST_TH = { rocks: 'ร็อกส์', sf_float: 'สปิริตฟอร์เวิร์ด', highball: 'ไฮบอล', sour: 'ซาวร์' };
+      const ST_EN = { rocks: 'Rocks', sf_float: 'Spirit-forward', highball: 'Highball', sour: 'Sour' };
+      const SP_TH = { soju: 'โซจู', sake: 'สาเก', shochu: 'โชจู', vodka: 'วอดก้า', gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', whiskey: 'วิสกี้', tequila: 'เตกีลา', mezcal: 'เมซกัล', cognac: 'คอนยัค', brandy: 'บรั่นดี', grappa: 'กรัปปา', pisco: 'ปิสโก' };
+      let card = null, sk = '';
+      for (const k of ['rocks', 'sf_float', 'highball', 'sour']) {
+        let c2 = null;
+        try { c2 = invMake(0, k, baseObj2, comps, [], { lo: 0, hi: 99, any: true }, glasses, 11); } catch (e) { c2 = null; }
+        if (c2 && c2.parts && c2.parts.filter(p => p.ml > 0).length >= 2) { card = c2; sk = k; break; }
+      }
+      if (card) {
+        /* the title is the drink, not the bottle: the bottle is on the line under it */
+        const bnm = String((build.bottle && build.bottle.name) || build.baseTh || '');
+        const spKey = bnm.toLowerCase().split(/\s+/).filter(w => SP_TH[w])[0]
+          || String((build.bottle && build.bottle.cat) || '').toLowerCase();
+        const spTh = SP_TH[spKey] || '';
+        const spEn = spKey ? spKey.charAt(0).toUpperCase() + spKey.slice(1) : '';
+        card.name = (spEn + ' ' + (ST_EN[sk] || '')).trim();
+        card.nameTh = ((spTh + ' ' + (ST_TH[sk] || '')).trim()) || card.nameTh;
+        card.near = true;
+        card.notes = card.notes || { th: [], en: [] };
+        const missTh = dirs.map(d => 'ไม่มีรส' + (dirTh2[d] || d));
+        const missEn = dirs.map(d => 'no ' + (dirEn2[d] || d));
+        const abvCard = (card.bal && card.bal.abv) || 0;
+        const bandOut = !band.any && (abvCard < band.lo - 0.3 || abvCard > band.hi + 0.3);
+        const headTh = ['ใกล้ที่สุด: ' + card.name].concat(bandOut ? [`ความแรง ${abvCard.toFixed(1)}% อยู่นอกช่วง ${band.lo}-${band.hi}%`] : []).concat(missTh);
+        const headEn = ['nearest: ' + card.name].concat(bandOut ? [`strength ${abvCard.toFixed(1)}% sits outside ${band.lo}-${band.hi}%`] : []).concat(missEn);
+        card.notes.th.unshift(headTh.join(' — '));
+        card.notes.en.unshift(headEn.join(' — '));
+        if (!band.any && !S.invBandOffer && !S.invBandNote && !RX_IN_CHIP) {
+          S.invBandNote = {
+            th: 'เปลี่ยนระดับความแรงแล้วก็ยังไม่มีใบที่ผ่านทุกเงื่อนไข',
+            en: 'no other strength brings a card that meets every box either'
+          };
+        }
+        /* a composed glass carries no source recipe, so it may not claim a fruit it does not
+           pour: no garnish rather than a peel that is not in the drink */
+        card.garnish = '';
+        out.push(card);
+      }
+    }
     /* the suggestion chip belongs to any build that could not be answered exactly */
     if (near.length && !S.invBandOffer && !RX_IN_CHIP) {
       const pickedKey2 = ['light', 'medium', 'strong'].find(k => { const b = strBand([k]); return !b.any && b.lo === band.lo && b.hi === band.hi; }) || '';
@@ -2169,8 +2215,11 @@ function invFromLibrary() {
     if (!S.invShort) {
       const nearestAbv = bandFits.length ? bandFits.slice().sort((a, b) => Math.abs(a.abv - (band.lo + band.hi) / 2) - Math.abs(b.abv - (band.lo + band.hi) / 2))[0].abv : 0;
       /* cards came back: the line counts them and says nothing about why they did not */
+      const allNear = out.length && out.every(c => c.near);
       const causeTh = out.length
-        ? `มีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ (ขาดอีก ${need} สูตร)`
+        ? (allNear
+          ? 'ยังไม่มีสูตรที่ผ่านทุกเงื่อนไขในชุดนี้ — ที่เห็นคือใบที่ใกล้ที่สุด พร้อมบอกว่าขาดอะไร'
+          : `มีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ (ขาดอีก ${need} สูตร)`)
         : (missingDirs.length && lacksAll
           ? `${lacks.map(x => x.th).join(' และ')}`
           : (missingDirs.length
@@ -2181,7 +2230,9 @@ function invFromLibrary() {
               ? `ไม่มีสูตรที่ใช้แค่วัตถุดิบที่เลือก (${comps.filter(c => c && c.r !== 'base').map(c => c.th).join(' + ')}) สูตรที่เหลือต้องเพิ่มอย่างอื่น`
               : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`))));
       const causeEn = out.length
-        ? `${out.length} recipe${out.length === 1 ? '' : 's'} meet every condition (${need} more needed)`
+        ? (allNear
+          ? 'nothing in this set meets every box yet; the card below is the nearest one and says what it misses'
+          : `${out.length} recipe${out.length === 1 ? '' : 's'} meet every condition (${need} more needed)`)
         : (missingDirs.length && lacksAll
           ? `${lacks.map(x => x.en).join(' and ')}`
           : (missingDirs.length
