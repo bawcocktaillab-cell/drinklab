@@ -1609,8 +1609,8 @@ function rxLowBaseCard(bottle, comps, dirs, band, glasses) {
       if (p === baseP) return true;
       let same = false;
       try {
-        const m = rxIndexMatch(String(p.th || ''));
-        same = !!(m && m.bottle && ((m.bottle.id && bottle.id && m.bottle.id === bottle.id) || m.bottle.name === bottle.name));
+        const b2 = (typeof rxBottleFor === 'function') ? rxBottleFor(String(p.th || '')) : null;
+        same = !!(b2 && ((b2.id && bottle.id && b2.id === bottle.id) || b2.name === bottle.name));
       } catch (e) { same = false; }
       if (!same) return true;
       baseP.ml = Math.round((baseP.ml + p.ml) * 10) / 10;
