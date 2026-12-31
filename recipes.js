@@ -2205,11 +2205,14 @@ function invFromLibrary() {
     }
     const what = rxBuildWords(build, dirs, band, glasses);
     const msg = bothLangs(() => g2(
-      `คลังมีสูตรที่เข้ากับ build นี้ ${out.length} สูตร จึงให้เท่าที่มี ไม่ได้ประกอบสูตรขึ้นเองให้ครบ ${want} แก้ว` + (out.length ? '' : ` — ยังไม่มีสูตร${what.th} ที่ผ่านกติกา ลองเปลี่ยนความแรงหรือแก้ว`),
+      `มีสูตรที่เข้ากับชุดนี้ ${out.length} สูตร จึงให้เท่าที่มี ไม่ได้ประกอบสูตรขึ้นเองให้ครบ ${want} แก้ว` + (out.length ? '' : ` — ยังไม่มีสูตร${what.th} ที่ผ่านกติกา ลองเปลี่ยนความแรงหรือแก้ว`),
       `The library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that fit this build, so that is what you get; nothing was invented to fill ${want} cards` + (out.length ? '' : ` — there is no ${what.en} recipe in it that passes the rules; try another strength or glass`)));
     /* a nearest card keeps its own line about what it misses */
-    if (out.length && !out[out.length - 1].near) out[out.length - 1].notes = { th: [msg.th], en: [msg.en] };
-    else if (!linesTh.length) S.invGap = msg;
+    /* the count line belongs to a card that came from the book; a composed card keeps its own
+       notes, which say what the glass actually holds */
+    const lastCard = out[out.length - 1];
+    if (lastCard && !lastCard.near && lastCard.rxId) lastCard.notes = { th: [msg.th], en: [msg.en] };
+    else if (!out.length && !linesTh.length) S.invGap = msg;
   }
   return out;
 }
