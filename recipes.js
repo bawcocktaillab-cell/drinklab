@@ -1597,6 +1597,7 @@ function invFromLibrary() {
   S.invBandOffer = null;
   S.invBandNote = null;
   S.invAcidNeed = null;
+  S.invAddOffer = null;
   /* a probe build (a chip or a header count) must not wipe the suggestion the build on
      screen has already earned */
   if (!(RX_IN_CHIP || RX_PROBE)) S.invDirOffer = null;
@@ -2061,6 +2062,26 @@ function invFromLibrary() {
       return ok;
     };
     const missingDirs = dirs.filter(d => !probeDir(d));
+    /* The reason has to be about the ingredients he put in, not about the shelf. Each taste
+       the set cannot carry names the thing that is missing and offers it as a button. */
+    const setText = (((build.extra || []).map(c => (c.th || '') + ' ' + (c.raw || '') + ' ' + (c.en || '')).join(' ')) + ' '
+      + (raws || []).join(' ') + ' '
+      + String(build.baseTh || '') + ' ' + String((build.bottle && build.bottle.name) || '')).toLowerCase();
+    const LACK = {
+      smoky: { re: /เมซกัล|mezcal|พีต|peat|islay|smoke|รมควัน|chipotle|มีสกีต/, th: 'ไม่มีอะไรให้กลิ่นควันในชุดนี้', en: 'nothing in this set brings smoke', add: [{ th: 'เมซกัล', en: 'mezcal' }, { th: 'วิสกี้พีต', en: 'peated whisky' }] },
+      spicy: { re: /ขิง|พริก|ginger|chilli|chili|pepper|อบเชย|cinnamon|จันทน์เทศ|nutmeg/, th: 'ไม่มีอะไรให้ความเผ็ดในชุดนี้', en: 'nothing in this set brings heat', add: [{ th: 'ขิง', en: 'ginger' }, { th: 'พริก', en: 'chilli' }] },
+      fruity: { re: RX_REAL_FRUIT, th: 'ไม่มีผลไม้ในชุดนี้', en: 'there is no fruit in this set', add: [{ th: 'น้ำสับปะรด', en: 'pineapple juice' }, { th: 'น้ำส้ม', en: 'orange juice' }] },
+      sour: { re: /มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|เสาวรส|passion/, th: 'ไม่มีน้ำเปรี้ยวในชุดนี้', en: 'there is no citrus in this set', add: [{ th: 'มะนาว', en: 'lime' }, { th: 'เลมอน', en: 'lemon' }] },
+      sweet: { re: /น้ำเชื่อม|น้ำผึ้ง|เกรนาดิน|เกรนาดีน|syrup|honey|grenadine|น้ำตาล|sugar/, th: 'ไม่มีน้ำเชื่อมหรือของหวานในชุดนี้', en: 'there is no syrup in this set', add: [{ th: 'น้ำเชื่อม', en: 'simple syrup' }] },
+      bitter: { re: /คัมปารี|ชีนาร์|อามาโร|เฟอร์เนต|บิทเทอร์|campari|cynar|amaro|fernet|bitter/, th: 'ไม่มีอะไรให้ความขมในชุดนี้', en: 'nothing in this set is bitter', add: [{ th: 'คัมปารี', en: 'Campari' }] }
+    };
+    /* only the tastes that come from an ingredient can be "missing from the set"; a shape
+       like spirit-forward is not an ingredient, so it never counts as a lack */
+    const lackDirs = missingDirs.filter(d => LACK[d]);
+    const lacks = lackDirs.map(d => LACK[d]).filter(x => !x.re.test(setText));
+    const lacksAll = lackDirs.length > 0 && lacks.length === lackDirs.length;
+    if (lacksAll) S.invAddOffer = [];
+
     const passAll = famRecipes.filter(r => {
       const p = partsOf(r);
       return dirs.every(d => rxHasDirection(r, p, d, build.extra)) && rxCheck(p, r).length === 0 && !(r.twoSpirit);
@@ -2084,9 +2105,13 @@ function invFromLibrary() {
     const dirFail = fails.filter(w => w.reason === 'dirs').length;
     const spiritFail = fails.filter(w => w.reason === 'spirits').length;
     const outside = bandFail.filter(w => w.abv < band.lo - 0.3 || w.abv > band.hi + 0.3);
-    if (missingDirs.length) {
-      linesTh.push(`คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')}`);
-      linesEn.push(`the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)}`);
+    if (missingDirs.length && lacksAll) {
+      /* the set itself cannot carry the taste: say that, and offer the ingredient */
+      linesTh.push(`${lacks.map(x => x.th).join(' และ')}`);
+      linesEn.push(`${lacks.map(x => x.en).join(' and ')}`);
+    } else if (missingDirs.length) {
+      linesTh.push(`ยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')}`);
+      linesEn.push(`there is no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)} yet`);
     } else if (missingBottle) {
       linesTh.push(`สูตรที่รสตรงกันมี แต่สร้างไม่ได้เพราะยังไม่มี "${missingBottle}" ในดัชนี`);
       linesEn.push(`the recipes with these tastes need "${missingBottle}", which the index does not have`);
@@ -2135,23 +2160,27 @@ function invFromLibrary() {
       const nearestAbv = bandFits.length ? bandFits.slice().sort((a, b) => Math.abs(a.abv - (band.lo + band.hi) / 2) - Math.abs(b.abv - (band.lo + band.hi) / 2))[0].abv : 0;
       /* cards came back: the line counts them and says nothing about why they did not */
       const causeTh = out.length
-        ? `คลังมีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ (ขาดอีก ${need} สูตร)`
-        : (missingDirs.length
-          ? `คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')} (ขาดอีก ${need} สูตร)`
+        ? `มีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ (ขาดอีก ${need} สูตร)`
+        : (missingDirs.length && lacksAll
+          ? `${lacks.map(x => x.th).join(' และ')}`
+          : (missingDirs.length
+          ? `ยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')} (ขาดอีก ${need} สูตร)`
           : (passAll.length && !band.any && nearestAbv
             ? `สูตรที่รสตรงกันมีดีกรีประมาณ ${nearestAbv.toFixed(0)}% ซึ่งไม่เข้าเกณฑ์ความแรงที่เลือก`
             : (RX_SET.length && RX_SET_DROPS
-              ? `ไม่มีสูตรในคลังที่ใช้แค่วัตถุดิบที่เลือก (${comps.filter(c => c && c.r !== 'base').map(c => c.th).join(' + ')}) สูตรที่เหลือต้องเพิ่มอย่างอื่น`
-              : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`)));
+              ? `ไม่มีสูตรที่ใช้แค่วัตถุดิบที่เลือก (${comps.filter(c => c && c.r !== 'base').map(c => c.th).join(' + ')}) สูตรที่เหลือต้องเพิ่มอย่างอื่น`
+              : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`))));
       const causeEn = out.length
-        ? `the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${need} more needed)`
-        : (missingDirs.length
-          ? `the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)} (${need} more needed)`
+        ? `${out.length} recipe${out.length === 1 ? '' : 's'} meet every condition (${need} more needed)`
+        : (missingDirs.length && lacksAll
+          ? `${lacks.map(x => x.en).join(' and ')}`
+          : (missingDirs.length
+          ? `there is no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)} yet (${need} more needed)`
           : (passAll.length && !band.any && nearestAbv
             ? `the recipes with these tastes land around ${nearestAbv.toFixed(0)}%, outside the strength you picked`
             : (RX_SET.length && RX_SET_DROPS
               ? `no recipe uses only the ingredients you picked (${comps.filter(c => c && c.r !== 'base').map(c => c.th).join(', ')}) — every other recipe needs something more`
-              : `no recipe meets every condition at once (${dEn})`)));
+              : `no recipe meets every condition at once (${dEn})`))));
       S.invShort = bothLangs(() => g2(
         `ขอ ${want} ได้ ${out.length} — ${causeTh}`,
         `You asked for ${want} and got ${out.length} — ${causeEn}`));

@@ -1732,10 +1732,14 @@ function invResultsHTML() {
     const dirOffer = S.invDirOffer
       ? `<div style="margin-top:12px"><button type="button" class="chip gold"${(S.invDirOffer.setDirs !== undefined && S.invDirOffer.setDirs !== null) ? ` data-setdirs="${esc(S.invDirOffer.setDirs)}"` : ` data-cleardir="${esc(S.invDirOffer.dir)}"${S.invDirOffer.dir2 ? ` data-cleardir2="${esc(S.invDirOffer.dir2)}"` : ''}`}>${esc(S.invDirOffer.setDirs !== undefined && S.invDirOffer.setDirs !== null ? (S.invDirOffer.setDirs === '' ? g2('ลอง' + S.invDirOffer.labelTh + ' → ' + S.invDirOffer.name, 'Try it with ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name) : g2('ลองเลือกแค่รส' + S.invDirOffer.labelTh + ' → ' + S.invDirOffer.name, 'Try just ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name)) : g2('ลองเอารส' + S.invDirOffer.labelTh + 'ออก → ' + S.invDirOffer.name, 'Try it without ' + S.invDirOffer.labelEn + ' → ' + S.invDirOffer.name))}</button></div>`
       : '';
+    const addOffer = (S.invAddOffer || []);
+    const addBox = addOffer.length
+      ? `<div style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px">${addOffer.map(x => `<button type="button" class="chip gold" data-addother="${esc(x.th)}">${esc(g2('เพิ่ม' + x.th, 'Add ' + (x.en || x.th)))}</button>`).join('')}</div>`
+      : '';
     const acidBox = acidNeed
       ? `<div style="margin-top:12px"><button type="button" class="chip gold" data-addother="${esc(acidNeed.need)}">${esc(g2('เพิ่ม' + acidNeed.need + ' แล้วสร้างใหม่', 'Add ' + (acidNeed.needEn || acidNeed.need) + ' and rebuild'))}</button></div>`
       : '';
-    return `<div class="empty">${esc(gap || u('inv.empty'))}${acidBox}${box}${offer}${dirOffer}</div>`;
+    return `<div class="empty">${esc(gap || u('inv.empty'))}${acidBox}${addBox}${box}${offer}${dirOffer}</div>`;
   }
   /* a set can answer with a hundred cards now: draw a page at a time, never the whole list */
   const page = Math.max(12, Number(S.invShown) || 12);
