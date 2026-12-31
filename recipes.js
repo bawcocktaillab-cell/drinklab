@@ -652,6 +652,11 @@ function rxBaseBottle(typedTh, mod) {
 }
 /* liqueurs and bitters now live in the library too: a row names the bottle, not the style */
 const RX_BOTTLE_MAP = [
+  [/ฟาเลอร์นัม|falernum/i, 'liqueur', /falernum/i],
+  [/ลิลเลต์|lillet/i, 'liqueur', /lillet/i],
+  [/ครีมเดอคาซิส|ครีมเดอคาสซิส|cassis/i, 'liqueur', /cassis/i],
+  [/อามาโร|amaro/i, 'liqueur', /montenegro|amaro/i],
+  [/พีชแบรนดี|peach brandy/i, 'liqueur', /peach brandy/i],
   [/คัมปารี|campari/i, 'liqueur', /campari/i],
   [/ชีนาร์|cynar/i, 'liqueur', /cynar/i],
   [/อาเปโรล|อเพอรอล|แอปเปอโรล|aperol/i, 'liqueur', /aperol/i],
