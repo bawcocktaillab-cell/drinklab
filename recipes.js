@@ -1583,6 +1583,40 @@ function rxBuildWords(build, dirs, band, glasses) {
 }
 
 /* ---------------- the Mixer's entry point ---------------- */
+
+/* A bottle that is not a base spirit still makes a real glass: a vermouth is a Martini's
+   body, an amaro is an aperitivo, bitters carry a house aperitif. The shapes are the light
+   ones, and the strength is whatever that bottle can actually reach (v444). */
+function rxLowBaseCard(bottle, comps, dirs, band, glasses) {
+  if (typeof invMake !== 'function' || !bottle) return null;
+  const abv = (typeof bottle.abv === 'number' ? bottle.abv : invAbvOf(bottle));
+  const baseObj = { name: bottle.name, abv: abv };
+  const ST_TH = { sf_float: 'อเพอริทิฟ', spritz: 'สปริตซ์', highball: 'ไฮบอล', rocks: 'ร็อกส์' };
+  const ST_EN = { sf_float: 'Aperitif', spritz: 'Spritz', highball: 'Highball', rocks: 'Rocks' };
+  let card = null, sk = '';
+  for (const k of ['sf_float', 'spritz', 'highball', 'rocks']) {
+    let c2 = null;
+    try { c2 = invMake(0, k, baseObj, comps, [], { lo: 0, hi: 99, any: true }, glasses, 5); } catch (e) { c2 = null; }
+    if (c2 && c2.parts && c2.parts.filter(p => p.ml > 0).length >= 2) { card = c2; sk = k; break; }
+  }
+  if (!card) return null;
+  const lab = { liqueur: ['ลิเคียว', 'liqueur'], vermouth: ['เวอร์มุธ', 'vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[bottle.cat] || [bottle.cat || '', bottle.cat || ''];
+  card.name = (bottle.name + ' ' + (ST_EN[sk] || '')).trim();
+  card.nameTh = (bottle.name + ' ' + (ST_TH[sk] || '')).trim();
+  card.near = true;
+  card.garnish = '';
+  card.notes = card.notes || { th: [], en: [] };
+  card.notes.th.unshift(`ใกล้ที่สุด: ${card.name} — สร้างรอบขวดนี้โดยตรง เพราะเป็น${lab[0]} ${abv}% จึงเป็นเหล้าหลักของแก้วเบา ๆ อย่าง${ST_TH[sk] || ''} ไม่ใช่ของเหล้าหลักปกติ`);
+  card.notes.en.unshift(`nearest: ${card.name} — built around this bottle: at ${abv}% it is ${lab[1]}, so it leads a light ${(ST_EN[sk] || '').toLowerCase()} rather than a full-strength base`);
+  if (!band || band.any || !S.invBandNote) {
+    if (band && !band.any) S.invBandNote = {
+      th: 'ขวดนี้ให้ดีกรีได้เท่าที่มันมี ระดับความแรงที่เลือกจึงทำได้ไม่เต็ม',
+      en: 'this bottle can only reach its own strength, so the band you picked is not fully reachable'
+    };
+  }
+  return card;
+}
+
 function invFromLibrary() {
   /* the bar index is one fetch; if it is still on its way, build with what is here and
      rebuild the cards the moment it lands */
@@ -1661,6 +1695,8 @@ function invFromLibrary() {
         /* a liqueur or a vermouth is a modifier, not a base: say what it is, with its number */
         const lab = { liqueur: ['ลิเคียว', 'a liqueur'], vermouth: ['เวอร์มุธ', 'a vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[cand.cat] || [cand.cat, cand.cat];
         const ab = (typeof cand.abv === 'number' ? cand.abv : invAbvOf(cand));
+        const low = rxLowBaseCard(cand, comps, dirs, band, glasses);
+        if (low) { S.invSpiritPick = null; S.invResults = [low]; S.invShort = null; return [low]; }
         S.invSpiritPick = null;
         S.invGap = bothLangs(() => g2(
           `อ่าน "${typedTh}" ได้คือ ${cand.name} ${ab}% แต่เป็น${lab[0]} ใช้เป็นตัวกลางในแก้ว ไม่ใช่เหล้าหลัก เลือกเหล้าหลักก่อนแล้วใส่ขวดนี้ช่องวัตถุดิบอื่น`,
@@ -1699,6 +1735,8 @@ function invFromLibrary() {
     } else if (idxHit && idxHit.cat) {
       const lab2 = { liqueur: ['ลิเคียว', 'a liqueur'], vermouth: ['เวอร์มุธ', 'a vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[idxHit.cat] || [idxHit.cat, idxHit.cat];
       const ab2 = (typeof idxHit.abv === 'number' ? idxHit.abv : invAbvOf(idxHit));
+      const low2 = rxLowBaseCard(idxHit, comps, dirs, band, glasses);
+      if (low2) { S.invSpiritPick = null; S.invResults = [low2]; S.invShort = null; return [low2]; }
       S.invSpiritPick = null;
       S.invGap = bothLangs(() => g2(
         `อ่าน "${idxHit.name}" ได้ ${ab2}% แต่เป็น${lab2[0]} ใช้เป็นตัวกลางในแก้ว ไม่ใช่เหล้าหลัก เลือกเหล้าหลักก่อนแล้วใส่ขวดนี้ช่องวัตถุดิบอื่น`,
