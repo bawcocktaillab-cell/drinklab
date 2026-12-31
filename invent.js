@@ -843,6 +843,7 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const parts = [];
   const wantSmoke = (dirs || []).indexOf('smoky') >= 0;
   parts.push({ th: baseName, en: baseEn, ml: (st.base[0] + st.base[1]) / 2, role: 'base', abv: baseAbv });
+ 
   if (st.wine > 0) parts.push({ th: wine.th, en: wine.en, ml: st.wine, role: 'mod', abv: wine.abv, sugar: wine.sugar, acid: 0.1 });
   if (st.liq > 0) parts.push({ th: liq.th, en: liq.en, ml: st.liq, role: 'mod', abv: liq.abv, sugar: liq.sugar, acid: 0 });
   if (liq2 && st.liq2 > 0) parts.push({ th: liq2.th, en: liq2.en, ml: st.liq2, role: 'mod', abv: liq2.abv, sugar: liq2.sugar, acid: 0 });
@@ -855,6 +856,7 @@ function invBuildSF(styleKey, base, comps, dirs, band, glassWanted, seed) {
     const userSp2 = comps.filter(c => c.r === 'base')[1];
     const acc = userSp2 ? { th: userSp2.th, en: userSp2.en || enOf(userSp2.th) || userSp2.th, abv: userSp2.abv || 40 } : sp2;
     parts.push({ th: acc.th, en: acc.en, ml: st.spirit2 || 5, role: 'accent2', abv: acc.abv, sugar: 0, acid: 0 });
+   
   }
   parts.push({ th: bit.th, en: bit.en, ml: st.bitter || 2, role: 'bitter', dash: true, sugar: 0, acid: 0, abv: 0 });
   if (st.bitter2) {
@@ -1366,8 +1368,38 @@ function invMergeParts(d) {
   if (!d || !d.parts) return d;
   const out = [];
   const idx = {};
+  /* one bottle fills one row: the base poured again under its category word ("สาเก" beside a
+     Dassai base) is the same bottle, so the amounts are folded together (v452) */
+  const bkey = p => {
+    try {
+      const bb = (typeof rxBottleFor === 'function') ? (rxBottleFor(String(p.th || '')) || rxBottleForCategoryWord(String(p.th || ''))) : null;
+      if (bb && bb.name) return 'b:' + bb.name;
+    } catch (e) { }
+    return '';
+  };
+  const catOf = q => {
+    if (typeof rxBottleFor !== 'function') return '';
+    const bb = rxBottleFor(String(q || '')) || rxBottleForCategoryWord(String(q || ''))
+      || (S.bar || []).filter(x => normIng(x.name) === normIng(String(q || '')))[0] || null;
+    return bb && bb.cat ? bb.cat : '';
+  };
+  const keyOf = q => {
+    const bk = bkey(q);
+    if (bk) return bk;
+    const c = catOf(q);
+    return c ? ('cat:' + c) : '';
+  };
+  const baseKey = d.parts[0] ? keyOf(d.parts[0].th) : '';
   d.parts.forEach(p => {
     const k = normIng(p.th);
+    if (baseKey && p !== d.parts[0] && out.length) {
+      const bk = keyOf(p.th);
+      if (bk && bk === baseKey) {
+        const first = out[0];
+        first.ml = Math.round((first.ml + p.ml) * 10) / 10;
+        return;
+      }
+    }
     if (idx[k] === undefined) { idx[k] = out.length; out.push(Object.assign({}, p)); return; }
     const q = out[idx[k]];
     q.ml = Math.round((q.ml + p.ml) * 10) / 10;
@@ -1472,7 +1504,8 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps) {
   const JUICE_NAME = ({ rum: 'สับปะรด', gin: 'ส้ม', whisky: 'ส้ม', vodka: 'สับปะรด', agave: 'เกรปฟรุต', brandy: 'ส้ม', sake: 'ส้ม', soju: 'ส้ม', grappa: 'องุ่น' })[fam] || 'ส้ม';
   const JUICE = mk(JUICE_NAME, 'juice') || (ILX_JUICE_POOL.mid[0] ? { th: ILX_JUICE_POOL.mid[0].th, raw: ILX_JUICE_POOL.mid[0].th, r: 'juice', abv: 0, sugar: ILX_JUICE_POOL.mid[0].sugar || 0, acid: ILX_JUICE_POOL.mid[0].acid || 0 } : null);
   const SWEET = mk('น้ำเชื่อม', 'sweet');
-  const HEAT = mk('ขิง', 'aroma') || mk('พริก', 'aroma');
+  /* chilli, not ginger: a bare "ขิง" row with soda is a flavour word, not a finished drink */
+  const HEAT = mk('พริก', 'aroma') || mk('ขิง', 'aroma');
   const base = (extraComps || []).filter(c => c && c.r === 'base')[0];
   /* a second spirit he named belongs in the glass too: it pours as a measured partner */
   const given = (extraComps || []).filter(c => c && c.r !== 'base')
@@ -1488,10 +1521,12 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps) {
     return out;
   };
   /* four shapes at most: this runs on every build that came up short, so it has to stay cheap */
-  const order = has('spirit') ? ['sf_float', 'sf_rocks', 'rocks', 'highball']
+  /* no spirit-forward style here unless he asked for it: those pour a vermouth or an amaro by
+     category name ("เวอร์มุตหวาน"), and a row the index cannot name is not a row he can pour */
+  const order = has('spirit') ? ['sf_float', 'rocks', 'highball', 'collins']
     : has('fruity') ? ['tiki', 'v_tiki_juice', 'sour', 'highball']
       : has('sour') ? ['sour', 'v_sour_up', 'collins', 'highball']
-        : has('bitter') ? ['sf_bitter', 'spritz', 'highball', 'rocks']
+        : has('bitter') ? ['spritz', 'highball', 'rocks', 'collins']
           : ['rocks', 'highball', 'collins', 'tiki'];
   const sugarPer100 = c => { const t = c.bal || {}; const total = t.total || 0; return total ? ((t.sugar || 0) / total) * 100 : 0; };
   const okCard = c => {
@@ -1515,6 +1550,15 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps) {
       let c = null;
       try { c = invMake(0, k, baseObj, compsFor(v[0], v[1], v[2]), D, band, glasses, seed++); } catch (e) { c = null; }
       if (!okCard(c)) continue;
+      /* a row has to name a bottle he can pour: the style's own slot says "คัมปารี" where the
+         index says "Campari", so the index name wins (v452) */
+      try {
+        (c.parts || []).forEach(pp => {
+          if (!pp || !pp.th) return;
+          const bb = (typeof rxBottleFor === 'function') ? rxBottleFor(String(pp.th)) : null;
+          if (bb && bb.name && normIng(bb.name) !== normIng(pp.th)) { pp.th = bb.name; if (bb.abv) pp.abv = bb.abv; }
+        });
+      } catch (e) { }
       const sig = c.name + '|' + c.parts.map(p => p.th + p.ml).join(',');
       if (seen.has(sig)) continue;
       seen.add(sig);

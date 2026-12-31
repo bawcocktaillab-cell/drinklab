@@ -1518,6 +1518,43 @@ function rxBuildCard(c, build, i, why) {
     d.notes.th.push(`คลังในแอปยังไม่มีหมวดลิเคียวและบิทเทอร์: ${uniq.join(' · ')} — สูตรนี้ต้องมีของพวกนี้ที่บาร์`);
     d.notes.en.push(`The app's library has no liqueur or bitters category yet: ${uniq.join(' · ')} — the bar still needs them for this recipe`);
   }
+  /* one bottle fills one row, whatever role it was given: a sake poured as the base and again
+     as a 10 ml "flavour" is the same bottle twice, so the amounts are folded together (v452) */
+  try {
+    const bkey = nm => {
+      const q = String(nm || '');
+      /* exact bottle only: the category fallback hands the same bottle to orange bitters and
+         to aromatic bitters, and folding two different bottles together is worse than a repeat */
+      const bb = (typeof rxBottleFor === 'function') ? rxBottleFor(q) : null;
+      return bb && bb.name ? bb.name : '';
+    };
+    /* narrow on purpose: only a row that is the SAME bottle as the base is folded into it.
+       Folding any two rows that resolve alike once swallowed an orange bitters row and left
+       the card without an ingredient the recipe names. */
+    const baseBottle = (typeof rxBottleFor === 'function' && parts[0]) ? rxBottleFor(String(parts[0].th || '')) : null;
+    const baseKey = baseBottle && baseBottle.name ? baseBottle.name : '';
+    const merged = [];
+    (d.parts || []).forEach((p, i) => {
+      if (i > 0 && baseKey) {
+        const bb = (typeof rxBottleFor === 'function') ? (rxBottleFor(String(p.th || '')) || rxBottleForCategoryWord(String(p.th || ''))) : null;
+        const sameKind = bb && baseBottle && bb.name === baseKey;
+        /* a category word that names the base's own kind ("สาเก" for a Dassai base) is the same
+           bottle again; a liqueur or a bitters is never folded into a spirit */
+        const sameCat = bb && baseBottle && bb.cat && baseBottle.cat && bb.cat === baseBottle.cat
+          && ['liqueur', 'bitters', 'vermouth'].indexOf(bb.cat) < 0;
+        if (sameKind || sameCat) {
+          const first = merged[0];
+          if (first) { first.ml = Math.round((first.ml + p.ml) * 10) / 10; return; }
+        }
+      }
+      merged.push(p);
+    });
+    if (merged.length !== (d.parts || []).length) {
+      d.parts = merged;
+      const tt = rxTotals(merged, rxDilOf(r));
+      d.bal = { sugar: tt.sugar, acidEq: tt.acid, eth: tt.eth, vol: tt.vol, total: tt.total, abv: tt.abv };
+    }
+  } catch (e) { }
   if (peatMissing) {
     d.notes.th.push(`ยังไม่มีวิสกี้พีตในคลังของคุณ — สูตรนี้ต้องมี 1 ขวด ตัวอย่างที่หาได้ในไทย: ${RX_PEAT_EXAMPLES.join(' · ')}`);
     d.notes.en.push(`No peated whisky on your shelf yet: this one needs one bottle. Examples you can buy here: ${RX_PEAT_EXAMPLES.join(' · ')}`);
