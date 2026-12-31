@@ -391,7 +391,10 @@ function mixerNotes() {
     unmatched = (S.mixer.ings || []).filter(x => glass.indexOf(normIng(x)) < 0);
     ingRelaxed = false;
     const want = S.mixer.count || 0;
-    shortBy = inv.length < want ? { got: inv.length, want: want } : null;
+    /* a nearest card does not "fit the choice": the line above the cards already says it is
+       the closest one and what it misses (v443) */
+    const allNear = inv.every(c => c.near);
+    shortBy = (!allNear && inv.length < want) ? { got: inv.length, want: want } : null;
   }
   if (n.glassRelaxed) out.push(esc(u('mixer.glassRelaxed')));
   if (ingRelaxed) out.push(esc(u('mixer.ingRelaxed')));
