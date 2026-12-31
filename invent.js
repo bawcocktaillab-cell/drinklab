@@ -710,6 +710,41 @@ function invPickStyles(band, glasses, dirs, comps) {
   const hasJuice = comps.some(c => c.r === 'juice') || comps.some(c => c.r === 'acid' && /passion|pineapple|orange|cranberry|mango|guava|tomato|tamarind|สับปะรด|เสาวรส|ส้ม|มะขาม/.test(c.raw + c.th));
   const hasBitter = comps.some(c => c.r === 'bitter') || comps.some(c => /campari|aperol|คัมปารี|อเพอรอล|bitter/.test(c.raw));
   const hasMod = comps.some(c => c.r === 'mod') || (dirs && dirs.indexOf('bitter') >= 0);
+  /* the bottle decides which shapes a bartender would reach for: gin goes to a Martini and a
+     Negroni, rum to a tiki glass, sake to a highball. Without this every bottle returned the
+     same three shapes and two bottles of different kinds made the same drink (v447). */
+  /* a shelf name rarely says what it is ("Dassai 45 Junmai Daiginjo", "Johnnie Walker Red
+     Label"), so the index answers: the bottle's own category decides the shapes */
+  let bcat = '';
+  try {
+    const q = String((baseComp && (baseComp.raw || baseComp.th)) || '');
+    const bb = (typeof rxBottleFor === 'function' ? rxBottleFor(q) : null)
+      || (S.bar || []).filter(x => normIng(x.name) === normIng(q))[0]
+      || null;
+    bcat = (bb && bb.cat) || '';
+  } catch (e) { bcat = ''; }
+  const CATFAM = { gin: 'gin', rum: 'rum', tequila: 'agave', mezcal: 'agave', whisky: 'whisky', whiskey: 'whisky', bourbon: 'whisky', rye: 'whisky', cognac: 'brandy', brandy: 'brandy', armagnac: 'brandy', vodka: 'vodka', sake: 'sake', soju: 'soju', shochu: 'soju', grappa: 'grappa', 'eau-de-vie': 'grappa', liqueur: 'liqueur', vermouth: 'vermouth', bitters: 'bitters' };
+  const famKey = CATFAM[bcat] || (/gin|จิน/.test(baseTxt) ? 'gin'
+    : /rum|รัม/.test(baseTxt) ? 'rum'
+    : /tequila|mezcal|เตกีลา|เมซกัล/.test(baseTxt) ? 'agave'
+    : /cognac|brandy|บรั่นดี|คอนยัค|อาร์มักนยัค/.test(baseTxt) ? 'brandy'
+    : /vodka|วอดก้า/.test(baseTxt) ? 'vodka'
+    : /sake|สาเก/.test(baseTxt) ? 'sake'
+    : /soju|โซจู|shochu|โชจู/.test(baseTxt) ? 'soju'
+    : /grappa|กรัปปา|eau-de-vie|ปัวร์|เคียร์ช/.test(baseTxt) ? 'grappa'
+    : whiskyBase ? 'whisky' : '');
+  const FAV = {
+    gin: { sf_up: 2.2, sf_bitter: 1.8, collins: 1.2, sour: 1.2, highball: 0.6, tiki: -2.2, julep: -1.6 },
+    rum: { tiki: 2.6, collins: 1.2, julep: 1.6, sour: 1.0, sf_manhattan: -2.2, sf_up: -1.2 },
+    agave: { sf_rocks: 1.6, sour: 1.6, tiki: 1.0, highball: 0.8, mule: -1.0 },
+    brandy: { sf_up: 1.6, tiki: 1.0, sour: 1.0, rocks: 0.8, mule: -1.2 },
+    vodka: { collins: 1.6, mule: 2.2, sf_up: 1.6, highball: 0.8, tiki: -1.6 },
+    sake: { highball: 2.4, rocks: 1.6, sf_up: -1.6, sf_manhattan: -1.6, tiki: -1.2 },
+    soju: { highball: 2.2, rocks: 1.6, collins: 1.0, sf_manhattan: -1.6, sf_boulevardier: -1.2 },
+    grappa: { sf_up: 1.4, sour: 1.2, rocks: 1.0, tiki: -1.2 },
+    whisky: { sf_rocks: 2.2, sf_manhattan: 1.8, sf_boulevardier: 1.4, tiki: -2.0 }
+  };
+  const fav = FAV[famKey] || {};
   return keys.map(k => {
     const st = INV_STYLES[k];
     let s = 0;
@@ -729,6 +764,7 @@ function invPickStyles(band, glasses, dirs, comps) {
     if (dirs && dirs.indexOf('fruity') >= 0) s += (k === 'tiki' || k === 'collins' ? 0.7 : 0);
     if (st.fam === 'whisky') s += whiskyBase ? 3.2 : -5;
     else if (st.sf && whiskyBase) s -= 1.5;
+    if (fav[k]) s += fav[k];
     return { k, s };
   }).sort((a, b) => b.s - a.s).map(x => x.k);
 }
