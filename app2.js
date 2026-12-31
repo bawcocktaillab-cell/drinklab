@@ -375,26 +375,26 @@ function mixerNotes() {
   const out = [];
   /* these lines are written from the library pool, so they can contradict a card that was
      built from the set: the pool has no popcorn drink, yet the composed card under the line
-     pours 15 ml of popcorn syrup. With a composed card on screen, judge the glass (v435). */
+     pours 15 ml of popcorn syrup. With a composed card on screen, judge the glass (v436). */
   const inv = (S.mixer.mode === 'invent' && S.invResults && S.invResults.length) ? S.invResults : null;
   let unmatched = (n.unmatched || []).slice();
   let ingRelaxed = n.ingRelaxed;
+  let shortBy = n.shortBy;
   if (inv) {
     const glass = normIng(inv.map(d => {
-      const nm = [d.th && d.th.name, d.name, d.en && d.en.name].filter(Boolean).join(' ');
-      const parts = (d.parts || []).map(p => [p.th, p.en, p.name].filter(Boolean).join(' ')).join(' ');
-      const nt = ((d.notes && d.notes.th) || []).concat((d.notes && d.notes.en) || []).join(' ');
-      return nm + ' ' + parts + ' ' + nt;
+      const nm = [d.th && d.th.name, d.name, d.en && d.en.name, d.baseName].filter(Boolean).join(' ');
+      return nm + ' ' + JSON.stringify(d.parts || []) + ' ' + ((d.notes && d.notes.th) || []).join(' ') + ' ' + ((d.notes && d.notes.en) || []).join(' ');
     }).join(' '));
-    unmatched = unmatched.filter(x => glass.indexOf(normIng(x)) < 0);
-    const ings = S.mixer.ings || [];
-    if (ings.length && ings.every(x => glass.indexOf(normIng(x)) >= 0)) ingRelaxed = false;
+    unmatched = (S.mixer.ings || []).filter(x => glass.indexOf(normIng(x)) < 0);
+    ingRelaxed = false;
+    const want = S.mixer.count || 0;
+    shortBy = inv.length < want ? { got: inv.length, want: want } : null;
   }
   if (n.glassRelaxed) out.push(esc(u('mixer.glassRelaxed')));
   if (ingRelaxed) out.push(esc(u('mixer.ingRelaxed')));
-  unmatched.forEach(x => out.push(esc(u('mixer.noIng')) + ' "' + esc(x) + '"'));;
-  if (n.shortBy) out.push(esc(g2(`มีสูตรที่เข้ากับตัวเลือกนี้ ${n.shortBy.got} สูตร จาก ${n.shortBy.want} ที่ขอ`,
-    `only ${n.shortBy.got} drinks fit this build, of the ${n.shortBy.want} you asked for`)));
+  unmatched.forEach(x => out.push(esc(u('mixer.noIng')) + ' "' + esc(x) + '"'));
+  if (shortBy) out.push(esc(g2(`มีสูตรที่เข้ากับตัวเลือกนี้ ${shortBy.got} สูตร จาก ${shortBy.want} ที่ขอ`,
+    `only ${shortBy.got} drinks fit this build, of the ${shortBy.want} you asked for`)));
   return out.length ? `<div class="mixnote">${out.join('<br>')}</div>` : '';
 }
 function whyText(r) {
