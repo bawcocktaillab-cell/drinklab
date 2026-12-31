@@ -17,34 +17,34 @@ acid|0|2|0.8|มะกรูด|kaffir lime,kaffir,มะกรูด
 acid|0|20|0.5|มะขาม|tamarind,น้ำมะขาม,มะขาม
 acid|0|3|1.2|น้ำส้มสายชู|vinegar,shrub,น้ำส้มสายชู
 acid|0|11|0.5|เสาวรส|passion fruit,passionfruit,เสาวรส,น้ำเสาวรส
-acid|0|10|0.28|สับปะรด|pineapple,สับปะรด
-acid|0|12|0.4|แครนเบอร์รี|cranberry,แครนเบอร์รี
-acid|0|9|0.25|ส้ม|orange juice,orange,ส้ม
-acid|0|9|0.3|ส้มแมนดาริน|mandarin,tangerine,ส้มแมนดาริน
-acid|0|9|0.3|ส้มเลือดหมู|blood orange,ส้มเลือดหมู
-acid|0|14|0.07|มะม่วง|mango,มะม่วง
-acid|0|15|0.05|ลิ้นจี่|lychee,ลิ้นจี่
-acid|0|9|0.15|ฝรั่ง|guava,ฝรั่ง
-acid|0|15|0.05|กล้วย|banana,กล้วย
-acid|0|10|0.3|แอปเปิล|apple,แอปเปิล
-acid|0|15|0.2|องุ่น|grape,องุ่น
-acid|0|6|0.05|แตงโม|watermelon,แตงโม
+juice|0|10|0.28|สับปะรด|pineapple,สับปะรด
+juice|0|12|0.4|แครนเบอร์รี|cranberry,แครนเบอร์รี
+juice|0|9|0.25|ส้ม|orange juice,orange,ส้ม
+juice|0|9|0.3|ส้มแมนดาริน|mandarin,tangerine,ส้มแมนดาริน
+juice|0|9|0.3|ส้มเลือดหมู|blood orange,ส้มเลือดหมู
+juice|0|14|0.07|มะม่วง|mango,มะม่วง
+juice|0|15|0.05|ลิ้นจี่|lychee,ลิ้นจี่
+juice|0|9|0.15|ฝรั่ง|guava,ฝรั่ง
+juice|0|15|0.05|กล้วย|banana,กล้วย
+juice|0|10|0.3|แอปเปิล|apple,แอปเปิล
+juice|0|15|0.2|องุ่น|grape,องุ่น
+juice|0|6|0.05|แตงโม|watermelon,แตงโม
 acid|0|2|0.02|แตงกวา|cucumber,แตงกวา
-acid|0|3|0.02|น้ำมะพร้าว|coconut water,น้ำมะพร้าว
-acid|0|3|0.1|มะเขือเทศ|tomato,มะเขือเทศ
-acid|0|5|0.05|แครอท|carrot,แครอท
-acid|0|7|0.05|บีทรูท|beetroot,beet,บีทรูท
-acid|0|7|0.4|สตรอว์เบอร์รี|strawberry,สตรอว์เบอร์รี
+juice|0|3|0.02|น้ำมะพร้าว|coconut water,น้ำมะพร้าว
+juice|0|3|0.1|มะเขือเทศ|tomato,มะเขือเทศ
+juice|0|5|0.05|แครอท|carrot,แครอท
+juice|0|7|0.05|บีทรูท|beetroot,beet,บีทรูท
+juice|0|7|0.4|สตรอว์เบอร์รี|strawberry,สตรอว์เบอร์รี
 acid|0|5|0.5|ราสเบอร์รี|raspberry,ราสเบอร์รี
-acid|0|10|0.3|บลูเบอร์รี|blueberry,บลูเบอร์รี
-acid|0|5|0.4|แบล็กเบอร์รี|blackberry,แบล็กเบอร์รี
-acid|0|9|0.2|พีช|peach,พีช
-acid|0|9|0.3|แอปริคอต|apricot,แอปริคอต
-acid|0|10|0.2|แพร์|pear,แพร์
-acid|0|9|0.1|แก้วมังกร|dragon fruit,dragonfruit,แก้วมังกร
-acid|0|15|0.05|ลำไย|longan,ลำไย
-acid|0|12|0.3|กระท้อน|santol,กระท้อน
-acid|0|7|0.05|ชมพู่|rose apple,ชมพู่
+juice|0|10|0.3|บลูเบอร์รี|blueberry,บลูเบอร์รี
+juice|0|5|0.4|แบล็กเบอร์รี|blackberry,แบล็กเบอร์รี
+juice|0|9|0.2|พีช|peach,พีช
+juice|0|9|0.3|แอปริคอต|apricot,แอปริคอต
+juice|0|10|0.2|แพร์|pear,แพร์
+juice|0|9|0.1|แก้วมังกร|dragon fruit,dragonfruit,แก้วมังกร
+juice|0|15|0.05|ลำไย|longan,ลำไย
+juice|0|12|0.3|กระท้อน|santol,กระท้อน
+juice|0|7|0.05|ชมพู่|rose apple,ชมพู่
 sweet|0|50|0|น้ำเชื่อม|simple syrup,simple,น้ำเชื่อม
 sweet|0|67|0|น้ำเชื่อมเข้มข้น|rich syrup,rich,n​้ำเชื่อมเข้มข้น
 sweet|0|50|0|น้ำเชื่อมดีเมอารา|demerara syrup,demerara,น้ำเชื่อมดีเมอารา
@@ -201,6 +201,17 @@ const ILX = ILX_RAW.trim().split('\n').map(line => {
     own: f[6] === 'own', noteTh: f[7] || '', noteEn: f[8] || ''
   };
 });
+/* A fruit juice is not a souring agent: the vocabulary filed 26 of them as "acid", which
+   broke the fruity direction. They are reclassified, and grouped here once so a build picks
+   from a short profile list instead of walking every juice in every shape (v451). */
+const ILX_JUICE_POOL = (() => {
+  const js = ILX.filter(e => e.r === 'juice');
+  const sharp = js.filter(e => (e.acid || 0) >= 0.35);
+  const sweet = js.filter(e => (e.sugar || 0) >= 12 && (e.acid || 0) < 0.35);
+  const mid = js.filter(e => (e.acid || 0) < 0.35 && (e.sugar || 0) < 12);
+  const take = (a, n) => a.slice(0, n);
+  return { sharp: take(sharp, 4), sweet: take(sweet, 4), mid: take(mid, 4), all: js };
+})();
 const ILX_KEYS = [];
 ILX.forEach(e => e.keys.forEach(k => ILX_KEYS.push({ k: normIng(k), e })));
 ILX_KEYS.sort((a, b) => b.k.length - a.k.length);
@@ -1442,6 +1453,77 @@ function invPairOK(juiceTh, syrupTh) {
   if (PAIR_VEG.test(j) && /อบเชย|cinnamon|กานพลู|clove/.test(y)) return false;
   return true;
 }
+
+
+
+/* Compose from the shape, not from the shelf: when he picks tastes and a strength but no
+   ingredients, the shape decides what the glass has to contain, then the app fills it from
+   the short profile pools. The card has to pass the same rules as any other (v451). */
+function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps) {
+  if (typeof invMake !== 'function' || typeof ilxFind !== 'function') return [];
+  const D = dirs || [];
+  const has = d => D.indexOf(d) >= 0;
+  const mk = (name, role) => {
+    const h = ilxFind(name).filter(x => x.e.r === role)[0];
+    if (!h) return null;
+    return { th: h.e.th, raw: name, r: role, abv: h.e.abv || 0, sugar: h.e.sugar || 0, acid: h.e.acid || 0, e: h.e };
+  };
+  const ACID = mk('มะนาว', 'acid') || mk('เลมอน', 'acid');
+  const JUICE_NAME = ({ rum: 'สับปะรด', gin: 'ส้ม', whisky: 'ส้ม', vodka: 'สับปะรด', agave: 'เกรปฟรุต', brandy: 'ส้ม', sake: 'ส้ม', soju: 'ส้ม', grappa: 'องุ่น' })[fam] || 'ส้ม';
+  const JUICE = mk(JUICE_NAME, 'juice') || (ILX_JUICE_POOL.mid[0] ? { th: ILX_JUICE_POOL.mid[0].th, raw: ILX_JUICE_POOL.mid[0].th, r: 'juice', abv: 0, sugar: ILX_JUICE_POOL.mid[0].sugar || 0, acid: ILX_JUICE_POOL.mid[0].acid || 0 } : null);
+  const SWEET = mk('น้ำเชื่อม', 'sweet');
+  const HEAT = mk('ขิง', 'aroma') || mk('พริก', 'aroma');
+  const base = (extraComps || []).filter(c => c && c.r === 'base')[0];
+  /* a second spirit he named belongs in the glass too: it pours as a measured partner */
+  const given = (extraComps || []).filter(c => c && c.r !== 'base')
+    .concat((extraComps || []).filter(c => c && c.r === 'base' && c !== base).map(c => Object.assign({}, c, { r: 'mod' })));
+  const compsFor = (withAcid, withJuice, withHeat) => {
+    const out = base ? [base] : [];
+    given.forEach(c => { if (out.indexOf(c) < 0) out.push(c); });
+    const haveRole = r => out.some(c => c.r === r);
+    if (withAcid && ACID && !haveRole('acid') && !haveRole('juice')) out.push(ACID);
+    if (withJuice && JUICE && !haveRole('juice')) out.push(withJuice === 2 && JUICE2 ? { th: JUICE2.th, raw: JUICE2.th, r: 'juice', abv: 0, sugar: JUICE2.sugar || 0, acid: JUICE2.acid || 0 } : JUICE);
+    if (withHeat && HEAT && !haveRole('aroma')) out.push(HEAT);
+    if (SWEET && !haveRole('sweet')) out.push(SWEET);
+    return out;
+  };
+  /* four shapes at most: this runs on every build that came up short, so it has to stay cheap */
+  const order = has('spirit') ? ['sf_float', 'sf_rocks', 'rocks', 'highball']
+    : has('fruity') ? ['tiki', 'v_tiki_juice', 'sour', 'highball']
+      : has('sour') ? ['sour', 'v_sour_up', 'collins', 'highball']
+        : has('bitter') ? ['sf_bitter', 'spritz', 'highball', 'rocks']
+          : ['rocks', 'highball', 'collins', 'tiki'];
+  const sugarPer100 = c => { const t = c.bal || {}; const total = t.total || 0; return total ? ((t.sugar || 0) / total) * 100 : 0; };
+  const okCard = c => {
+    if (!c || !c.parts || c.parts.filter(p => p.ml > 0).length < 2) return false;
+    if (!band.any && c.bal && (c.bal.abv < band.lo - 0.3 || c.bal.abv > band.hi + 0.3)) return false;
+    if (D.some(d => !rxHasDirection({ fam: fam, sf: !!c.sf, dil: c.dil }, c.parts, d, []))) return false;
+    if (has('sweet') && sugarPer100(c) < 6) return false;
+    if ((c.bal.acidEq || 0) > 12 && sugarPer100(c) < 3) return false;
+    if (has('spicy') && !c.parts.some(p => /ขิง|พริก|ginger|chilli|chili|pepper/i.test(String(p.th || '') + ' ' + String(p.en || '')))) return false;
+    return true;
+  };
+  const out = [];
+  const seen = new Set();
+  let seed = 5;
+  /* a second juice makes a second drink: two fruits are two different glasses, not a copy */
+  const JUICE2 = (ILX_JUICE_POOL.sharp.concat(ILX_JUICE_POOL.mid)).filter(e => !JUICE || normIng(e.th) !== normIng(JUICE.th))[0];
+  const variants = [[true, has('fruity'), has('spicy')], [true, 2, has('spicy')], [true, false, has('spicy')]];
+  for (const k of order) {
+    for (const v of variants) {
+      if (out.length >= want) return out;
+      let c = null;
+      try { c = invMake(0, k, baseObj, compsFor(v[0], v[1], v[2]), D, band, glasses, seed++); } catch (e) { c = null; }
+      if (!okCard(c)) continue;
+      const sig = c.name + '|' + c.parts.map(p => p.th + p.ml).join(',');
+      if (seen.has(sig)) continue;
+      seen.add(sig);
+      out.push(c);
+    }
+  }
+  return out;
+}
+
 function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
   const fams = ['v_sour_up', 'v_sour_egg', 'v_sour_rocks', 'v_sour_spice', 'v_juice_sour', 'v_tiki_juice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sour', 'smash', 'julep', 'rocks', 'tiki', 'collins', 'fizz', 'highball', 'mule', 'rickey'];
   const isLime = c => /^มะนาว$|^lime$/i.test(String((c && (c.th || c.raw)) || ''));
@@ -1462,7 +1544,18 @@ function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
     if (sl.acid > 0 && !limes.length && !juices.length) continue;
     if (sl.juice > 0 && !juices.length) continue;
     if (sl.aroma > 0 && !spices.length) continue;
-    const juiceList = juices.length ? juices : [null];
+    /* bounded on purpose: the profile pools hold a handful of juices each, so the shape is
+       not explored against every fruit in the vocabulary (v451) */
+    const profileJuices = (() => {
+      const picked = [];
+      const add = arr => arr.forEach(e => { const hit = juices.filter(c => normIng(c.th) === normIng(e.th))[0]; if (hit && picked.indexOf(hit) < 0) picked.push(hit); });
+      if (dirs && (dirs.indexOf('sour') >= 0)) add(ILX_JUICE_POOL.sharp);
+      if (dirs && (dirs.indexOf('sweet') >= 0)) add(ILX_JUICE_POOL.sweet);
+      add(ILX_JUICE_POOL.mid);
+      add(juices);
+      return picked.slice(0, 4);
+    })();
+    const juiceList = profileJuices.length ? profileJuices : [null];
     const spiceList = spices.length ? spices : [null];
     for (const j of juiceList) {
       for (const sp of spiceList) {

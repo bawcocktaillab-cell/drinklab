@@ -2152,6 +2152,12 @@ function invFromLibrary() {
     S.invResults = saveRes2; S.invGap = saveGap2; S.invShort = saveShort2;
     if (withSoda > out.length) S.invSodaOffer = { now: out.length, withSoda };
   }
+  /* a card outside the strength he picked is not an answer when a card inside it exists:
+     the nearest glass only stands when nothing else can be poured (v451) */
+  if (!band.any && out.length > 1) {
+    const inBand = out.filter(c => !c.bal || (c.bal.abv >= band.lo - 0.3 && c.bal.abv <= band.hi + 0.3));
+    if (inBand.length && inBand.length < out.length) { out.length = 0; inBand.forEach(c => out.push(c)); }
+  }
   S.invResults = out;
   S.invShown = 12;                       /* a new build starts on the first page */
   S.invComps = comps;
