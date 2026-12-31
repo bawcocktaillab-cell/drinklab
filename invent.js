@@ -652,6 +652,14 @@ function invAbvOf(b) { return b ? brandAbv(b) : 40; }
 const BOTTLE_STOP = ['rum', 'rhum', 'white', 'dark', 'black', 'gold', 'spiced', 'aged', 'overproof', 'silver', 'original', 'classic', 'reserve', 'blend', 'estate', 'year', 'years', 'old', 'the', 'and', 'signature', 'tradition', 'traditional', 'premium', 'extra'];
 function invNamedBottle() {
   const txt = ' ' + invInputList().map(normIng).join(' ') + ' ';
+  /* an exact name wins outright: "Hayman's Old Tom Gin" and "Hayman's Sloe Gin" share two
+     words, and word overlap alone handed the wrong bottle to the build */
+  const typed = invInputList().map(normIng).filter(Boolean);
+  const exact = (S.mix || []).filter(b => {
+    const bn = normIng(b.name);
+    return bn && typed.some(t => t === bn || (t.length >= bn.length && t.indexOf(bn) >= 0));
+  }).sort((a, b) => normIng(b.name).length - normIng(a.name).length)[0];
+  if (exact) return exact;
   let best = null;
   (S.mix || []).forEach(b => {
     const nm = normIng(b.name);
@@ -1339,9 +1347,32 @@ function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
         if (sp && !hasPart(sp)) continue;
         if (typeof rxPartAllowed === 'function' && d.parts.some((p, i) => i > 0 && !rxPartAllowed(p))) continue;
         const abv = (d.bal && d.bal.abv) || 0;
-        /* the card has to sit in the family's band; a strong bottle may land a little over it
-           because the spirit is what carries the strength, and that is still the same drink */
-        if (abv < st.band[0] - 2.2 || abv > st.band[1] + 2.2) continue;
+        /* the card has to sit in the family's band. A bottle that is much stronger or weaker
+           than the usual one is fixed by pouring less or more of it, never by adding an
+           ingredient that is not in the set. */
+        const off = abv < st.band[0] - 1.2 ? -1 : (abv > st.band[1] + 1.2 ? 1 : 0);
+        if (off) {
+          const target = (st.band[0] + st.band[1]) / 2;
+          const curMl = d.baseMl || (st.base && st.base[0]) || 50;
+          const wantMl = Math.max(15, Math.min(150, Math.round(curMl * (target / Math.max(1, abv)) / 5) * 5));
+          const st2 = Object.assign({}, st, { base: [wantMl, wantMl] });
+          INV_STYLES.__scaled = st2;
+          /* the scaled build keeps the family's own name and label, not the internal key */
+          STYLE_TH.__scaled = STYLE_TH[k];
+          STYLE_EN.__scaled = STYLE_EN[k];
+          let d2 = null;
+          try { d2 = invMake(out.length, '__scaled', base, use, dirs, band, glasses, out.length); } catch (e) { d2 = null; }
+          delete INV_STYLES.__scaled;
+          delete STYLE_TH.__scaled;
+          delete STYLE_EN.__scaled;
+          if (d2) { d2.styleKey = k; d2.family = k; }
+          if (d2 && d2.parts && d2.parts.length) {
+            const abv2 = (d2.bal && d2.bal.abv) || 0;
+            if (abv2 >= st.band[0] - 1.2 && abv2 <= st.band[1] + 1.2) d = d2;
+          }
+          const abvNow = (d.bal && d.bal.abv) || 0;
+          if (abvNow < st.band[0] - 1.2 || abvNow > st.band[1] + 1.2) continue;
+        }
         /* a sour with a lot of acid and nothing sweet in it is not balanced */
         if (d.bal && d.bal.acidEq > 25 && d.bal.sugar < 4) continue;
         /* and a syrup is only paired with a juice it belongs with */
@@ -1354,6 +1385,9 @@ function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
             d.bal.vol = (d.bal.vol || 0) + 15;
             d.bal.abv = d.bal.eth ? d.bal.eth / d.bal.total * 100 : d.bal.abv;
           }
+          d.notes = d.notes || { th: [], en: [] };
+          d.notes.th.unshift('แอปเติมไข่ขาวให้ 15 มล. เพื่อให้เนื้อนุ่มและมีฟองหนา เป็นของที่บาร์มีอยู่แล้ว ไม่ต้องซื้อเพิ่ม');
+          d.notes.en.unshift('The app added 15 ml of egg white for body and a thick foam; it is a bar staple, not an ingredient you picked');
           d.name = String(d.name || '').replace(/Egg white sour/i, 'Egg White Sour');
           d.nameTh = String(d.nameTh || '').replace(/ไข่ขาว/, 'ไข่ขาว');
           d.family = 'v_sour_egg';
@@ -1633,6 +1667,13 @@ function invResultsHTML() {
     try { const r = invAll(); if (r && r.length) { list = r; S.invResults = r; } } catch (e) { }
   }
   const short = (S.invShort && list.length) ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invShort.th : S.invShort.en)}</div>` : '';
+  /* the bottle is too weak for the sour shapes: say the number and offer the way out */
+  const sodaOffer = S.invSodaOffer
+    ? `<div class="mixnote" style="margin:0 0 12px">${esc(g2(
+      `ขวดนี้ดีกรีต่ำ ทำได้ ${S.invSodaOffer.now} สูตรในชุดนี้ ถ้าเพิ่มโซดาจะได้ ${S.invSodaOffer.withSoda}`,
+      `This bottle is low in alcohol: ${S.invSodaOffer.now} drinks from this set, and ${S.invSodaOffer.withSoda} if you add soda`))}
+      <div style="margin-top:8px"><button type="button" class="chip gold" data-addother="โซดา">${esc(g2('เพิ่มโซดา', 'Add soda'))}</button></div></div>`
+    : '';
   /* the strength suggestion belongs to the result set, not to the empty page: it shows
      whenever the build could not be answered exactly, nearest cards included */
   const bandNote = S.invBandNote
@@ -1663,7 +1704,7 @@ function invResultsHTML() {
   const more = list.length > shownList.length
     ? `<div style="margin:14px 0 0"><button type="button" class="chip gold" data-more="${Math.min(list.length, shownList.length + 12)}">${esc(g2('โหลดอีก 12 ใบ (แสดง ' + shownList.length + ' จาก ' + list.length + ')', 'Load 12 more (' + shownList.length + ' of ' + list.length + ')'))}</button></div>`
     : '';
-  return short + bandNote + offerChip + shownList.map(invCard).join('') + more;
+  return short + sodaOffer + bandNote + offerChip + shownList.map(invCard).join('') + more;
 }
 
 /* ---------------- suggestions drawn from the bottle's own pairings ---------------- */

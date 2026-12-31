@@ -1542,8 +1542,7 @@ function invFromLibrary() {
   /* a bottle picked by its own name ("Havana Club Añejo 3 Años") carries no spirit word, so the
      family comes from the bottle's own category instead of from the text */
   const BOTTLE_CAT_FAM = { rum: 'rum', gin: 'gin', whisky: 'whisky', tequila: 'agave', mezcal: 'agave', cognac: 'brandy', 'eau-de-vie': 'brandy', grappa: 'grappa', vodka: 'vodka', 'thai-spirits': 'rum', soju: 'soju', shochu: 'shochu', sake: 'sake' };
-  const famFromBottle = named && named.cat ? (BOTTLE_CAT_FAM[named.cat] || '') : '';
-  if (!fam && famFromBottle) fam = famFromBottle;
+
 
   const build = {
     dirs, band, glasses, spiritKey: key, extra: comps.filter(c => c && c.r && c.r !== 'base'),
@@ -1552,6 +1551,19 @@ function invFromLibrary() {
     bottle: named || null
   };
 
+  /* a bottle picked from the shelf by its own name ("Avión Silver") carries no spirit word in
+     the text, so the family comes from the bottle's category before any gap is reported */
+  if (!fam && named && named.cat) fam = BOTTLE_CAT_FAM[named.cat] || '';
+  /* names with accents or a house spelling ("Avión Silver") miss the text lookup, so the shelf
+     itself is asked: the bottle he picked knows what it is */
+  if (!fam && typedTh) {
+    const tn = normIng(typedTh);
+    const hit = (S.mix || []).filter(b => {
+      const bn = normIng(b.name);
+      return bn === tn || (tn.length >= 5 && bn.indexOf(tn) >= 0) || (bn.length >= 5 && tn.indexOf(bn) >= 0);
+    })[0];
+    if (hit && hit.cat) fam = BOTTLE_CAT_FAM[hit.cat] || '';
+  }
   if (!fam && key) {
     /* the word was read, the library simply has no recipes for that spirit yet */
     const lab = RX_SPIRIT_LABEL[key] || [key, key];
@@ -1853,6 +1865,21 @@ function invFromLibrary() {
     let composed = [];
     try { composed = invComposeSet(want - out.length, baseObj, comps, dirs, glasses, usedSig) || []; } catch (e) { composed = []; }
     composed.forEach(c => out.push(c));
+  }
+  /* a bottle under 30% cannot reach the sour bands with five ingredients: say so, and offer
+     the one thing that opens them (a soda), instead of leaving him with an empty page */
+  S.invSodaOffer = null;
+  if (build.baseAbv && build.baseAbv < 30 && out.length < 9 && typeof invComposeSet === 'function') {
+    const sodaComp = { th: 'โซดา', en: 'soda', raw: 'โซดา', r: 'fizz', abv: 0, sugar: 0, acid: 0 };
+    const saveSet = RX_SET ? RX_SET.slice() : [];
+    let withSoda = 0;
+    try {
+      RX_SET = saveSet.concat(['โซดา', 'soda']);
+      const baseObj2 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv } : { name: build.baseTh, abv: build.baseAbv };
+      withSoda = (invComposeSet(Math.max(12, want), baseObj2, comps.concat([sodaComp]), dirs, glasses, {}) || []).length;
+    } catch (e) { withSoda = 0; }
+    RX_SET = saveSet;
+    if (withSoda > out.length) S.invSodaOffer = { now: out.length, withSoda };
   }
   S.invResults = out;
   S.invShown = 12;                       /* a new build starts on the first page */

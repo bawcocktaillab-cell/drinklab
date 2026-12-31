@@ -747,6 +747,17 @@ function onClick(e) {
     render();
     return;
   }
+  const addOther = t.closest('[data-addother]');
+  if (addOther) {
+    if (!S.mixer.slots) S.mixer.slots = {};
+    S.mixer.slots.other = (S.mixer.slots.other || []).slice();
+    const v = addOther.dataset.addother;
+    if (S.mixer.slots.other.indexOf(v) < 0) S.mixer.slots.other.push(v);
+    S.invResults = null; S.invGap = null; S.invShort = null; S.invBandOffer = null; S.invDirOffer = null; S.invSodaOffer = null;
+    S.invResults = invAll();
+    render();
+    return;
+  }
   const moreBtn = t.closest('[data-more]');
   if (moreBtn) {
     S.invShown = Math.max(12, Number(moreBtn.dataset.more) || 12);
