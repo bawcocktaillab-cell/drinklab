@@ -218,6 +218,17 @@ function ilxFind(txt) {
     for (let i = out.length - 1; i >= 0; i--) if (k.length > out[i].k.length && k.indexOf(out[i].k) >= 0) out.splice(i, 1);
     out.push({ k, e });
   });
+  /* the other direction: he typed the short name of a syrup the app lists by its full name
+     ("ป๊อปคอร์น" for "น้ำเชื่อมป๊อปคอร์น Monin"). One clear answer is taken, several are not. */
+  if (t.length >= 4) {
+    const rev = [];
+    ILX_KEYS.forEach(({ k, e }) => { if (k.indexOf(t) >= 0 && !rev.some(o => o.e === e)) rev.push({ k, e }); });
+    /* a full-name match beats a short fragment: "ครีมบรูเล" is the crème brûlée syrup, not cream */
+    if (rev.length === 1 && (!out.length || rev[0].k.length > (out[0].k || '').length)) {
+      out.length = 0;
+      out.push(rev[0]);
+    }
+  }
   return out;
 }
 
@@ -340,6 +351,15 @@ const INV_STYLES = {
   },
   /* shapes the composer uses when the set carries no soda and no bitters: the seven subsets
      the rule names, each with its own strength band, so nine drinks exist for every set */
+  /* a spirit-forward glass built from the base plus one small helper that carries the taste
+     he picked: the bar rule allows up to 10 ml of a helper, never a substitute for the base
+     or the acid. The card says what went in and why. */
+  sf_float: {
+    band: [28, 42], dil: 1.12, method: 'stir', glasses: ['Rocks'], base: [55, 65],
+    slots: { acid: 0, sweet: 0, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 },
+    float: true,
+    why: 'สปิริตฟอร์เวิร์ดล้วน: เหล้าฐานกับตัวช่วยกลิ่นไม่กี่มิลลิลิตร คนกับน้ำแข็งก้อนใหญ่'
+  },
   v_sour_up: {
     band: [16, 21], dil: 1.22, method: 'shake', glasses: ['Coupe'], base: [45, 65],
     slots: { acid: 22, sweet: 16, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 }, composeOnly: true,
@@ -905,6 +925,20 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   const target = Math.min(st.band[1], Math.max(st.band[0], bandTarget));
 
   add(baseName, baseMl, 'base', { abv: baseAbv, en: baseEn });
+  /* the direction helper: at most 10 ml, only for a taste he asked for, and the card says so */
+  if (st.float) {
+    const FLOAT = {
+      smoky: { th: 'เมซกัล', en: 'mezcal', ml: 5, abv: 45, why: 'เพื่อให้ได้กลิ่นควันตามที่เลือก', whyEn: 'for the smoke you picked' },
+      spicy: { th: 'พริก', en: 'fresh chilli', ml: 3, abv: 0, why: 'เพื่อให้ได้ความเผ็ดตามที่เลือก', whyEn: 'for the heat you picked' },
+      bitter: { th: 'บิตเทอร์ส', en: 'bitters', ml: 2, abv: 45, why: 'เพื่อให้ได้ความขมตามที่เลือก', whyEn: 'for the bitterness you picked' },
+      sweet: { th: 'น้ำเชื่อม', en: 'simple syrup', ml: 5, abv: 0, why: 'เพื่อให้ได้ความหวานตามที่เลือก', whyEn: 'for the sweetness you picked' },
+      sour: { th: 'มะนาว', en: 'lime juice', ml: 5, abv: 0, why: 'เพื่อให้ได้ความเปรี้ยวตามที่เลือก', whyEn: 'for the sourness you picked' }
+    };
+    const pick = (dirs || []).map(d => FLOAT[d]).filter(Boolean)[0];
+    if (!pick) return null;
+    add(pick.th, pick.ml, pick.th === 'มะนาว' ? 'acid' : (pick.th === 'น้ำเชื่อม' ? 'sweet' : 'mod'),
+      { abv: pick.abv, en: pick.en, helper: true, helperWhy: pick.why, helperWhyEn: pick.whyEn });
+  }
   if (acidName) { add(acidName, invRound(acidMl), 'acid', acidMeta); if (acidAuto) parts[parts.length - 1].auto = true; }
   if (supportMl) add(supportName, invRound(supportMl), 'acid', { sugar: 2.5, acid: 1, abv: 0, en: supportName === 'เลมอน' ? 'lemon juice' : 'lime juice' });
   juiceExtra.forEach(j => {
@@ -1080,6 +1114,12 @@ function invName(d, dirs) {
     const en = invTitleWord(baseEnWord) + (wine ? ' ' + invTitleWord(wine.en || enOf(wine.th) || wine.th) : '');
     const th = (baseWord || '') + (wine ? ' ' + wine.th : '');
     return { en: en.trim(), th: invThTitle(th.trim()) };
+  }
+  if (d.styleKey === 'sf_float') {
+    const bp = d.parts.filter(p => p.role === 'base')[0];
+    const baseTh = bp ? String(bp.th || '') : String(d.baseName || '');
+    const baseEn = bp ? String(bp.en || bp.th || '') : baseTh;
+    return { en: (invTitleWord(baseEn) + ' ' + (STYLE_EN[d.styleKey] || '')).trim(), th: invThTitle((baseTh + ' ' + ((STYLE_TH[d.styleKey] || '').split(' ')[0])).trim()) };
   }
   const named = d.parts.filter(p => !p.auto);
   const aroma = named.filter(p => p.role === 'aroma' || p.role === 'accent')[0];
@@ -1308,6 +1348,13 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   const sweetPart0 = d.parts.filter(p => p.role === 'sweet')[0];
   d.sweetEn = sweetPart0 ? (sweetPart0.en || sweetPart0.th) : d.sweetName;
   d.garnish = bothLangs(() => invGarnish(d));
+  /* a helper is never silent: the card says what went in, how much, and why */
+  const helper = (d.parts || []).filter(p => p.helper)[0];
+  if (helper) {
+    d.notes = d.notes || { th: [], en: [] };
+    d.notes.th.push(`เติม${helper.th} ${helper.ml} มล. ${helper.helperWhy || ''}`.trim());
+    d.notes.en.push(`adds ${helper.ml} ml of ${helper.en || helper.th} ${helper.helperWhyEn || ''}`.trim());
+  }
   d.steps = bothLangs(() => invSteps(d));
   d.tasteLine = bothLangs(() => invTastingLine(d));
   d.why = bothLangs(() => invWhyList(d, bal, dirs, comps));

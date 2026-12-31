@@ -1998,6 +1998,16 @@ function invFromLibrary() {
     let composed = [];
     try { composed = invComposeSet(want - out.length, baseObj, comps, dirs, glasses, usedSig) || []; } catch (e) { composed = []; }
     composed.forEach(c => out.push(c));
+    /* the bar rule: a helper of up to 10 ml may carry a taste he picked. When nothing else
+       can be built and he asked for a spirit-forward glass with a taste the set cannot give,
+       the float shape answers it, and the card says what went in and why. */
+    if (!out.length && dirs.indexOf('spirit') >= 0 && typeof invMake === 'function') {
+      const bandNow = build.band;
+      try {
+        const fl = invMake(0, 'sf_float', baseObj, comps, dirs, bandNow, glasses, 7);
+        if (fl && fl.parts && fl.parts.length >= 2 && !fl.near) out.push(fl);
+      } catch (e) { }
+    }
   }
   /* a bottle under 30% cannot reach the sour bands with five ingredients: say so, and offer
      the one thing that opens them (a soda), instead of leaving him with an empty page */
