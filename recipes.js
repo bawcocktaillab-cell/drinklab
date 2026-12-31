@@ -795,6 +795,7 @@ function rxSpiceAccent() {
    every row of it is inside this set: picked ingredients are filters, not hints. */
 let RX_SET = null;
 let RX_SET_DROPS = 0;
+let RX_SODA_PROBE = false;
 /* bar staples the app may add on its own: an egg white is not an ingredient the guest picks,
    it is a texture the bar keeps behind the counter */
 const RX_STAPLE = /ไข่ขาว|egg white/i;
@@ -1869,16 +1870,21 @@ function invFromLibrary() {
   /* a bottle under 30% cannot reach the sour bands with five ingredients: say so, and offer
      the one thing that opens them (a soda), instead of leaving him with an empty page */
   S.invSodaOffer = null;
-  if (build.baseAbv && build.baseAbv < 30 && out.length < 9 && typeof invComposeSet === 'function') {
-    const sodaComp = { th: 'โซดา', en: 'soda', raw: 'โซดา', r: 'fizz', abv: 0, sugar: 0, acid: 0 };
-    const saveSet = RX_SET ? RX_SET.slice() : [];
+  if (build.baseAbv && build.baseAbv < 30 && out.length < 9 && !RX_SODA_PROBE) {
+    /* the number on the button has to be the number he gets: run the same build with a soda
+       added, then put his set back exactly as it was */
+    const saveOther = (S.mixer.slots && S.mixer.slots.other) ? S.mixer.slots.other.slice() : null;
+    const saveRes2 = out.slice(), saveGap2 = S.invGap, saveShort2 = S.invShort;
     let withSoda = 0;
+    RX_SODA_PROBE = true;
     try {
-      RX_SET = saveSet.concat(['โซดา', 'soda']);
-      const baseObj2 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv } : { name: build.baseTh, abv: build.baseAbv };
-      withSoda = (invComposeSet(Math.max(12, want), baseObj2, comps.concat([sodaComp]), dirs, glasses, {}) || []).length;
+      if (!S.mixer.slots) S.mixer.slots = {};
+      S.mixer.slots.other = (saveOther || []).concat(['โซดา']);
+      withSoda = (invFromLibrary() || []).length;
     } catch (e) { withSoda = 0; }
-    RX_SET = saveSet;
+    RX_SODA_PROBE = false;
+    if (S.mixer.slots) S.mixer.slots.other = saveOther || [];
+    S.invResults = saveRes2; S.invGap = saveGap2; S.invShort = saveShort2;
     if (withSoda > out.length) S.invSodaOffer = { now: out.length, withSoda };
   }
   S.invResults = out;
