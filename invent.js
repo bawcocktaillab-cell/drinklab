@@ -1120,8 +1120,10 @@ function invName(d, dirs) {
        bottle, not a menu line. The bottle stays on the line under the title (v437). */
     const SPIRIT_TH = { vodka: 'วอดก้า', gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', whiskey: 'วิสกี้', bourbon: 'เบอร์เบิน', rye: 'ไรย์', tequila: 'เตกีลา', mezcal: 'เมซกัล', brandy: 'บรั่นดี', cognac: 'คอนยัค', pisco: 'ปิสโก', soju: 'โซจู', sake: 'สาเก' };
     const bp = d.parts.filter(p => p.role === 'base')[0];
-    const bname = String(d.baseName || (bp && bp.en) || (bp && bp.th) || '');
-    const last = bname.split(/\s+/).filter(Boolean).pop() || '';
+    const bname = String((bp && bp.en) || d.baseName || (bp && bp.th) || '');
+    let last = bname.split(/\s+/).filter(Boolean).pop() || '';
+    /* the base may arrive named in Thai ("วอดก้า"): the English title needs the English word */
+    if (/[\u0e00-\u0e7f]/.test(last)) last = Object.keys(SPIRIT_TH).filter(k => SPIRIT_TH[k] === last)[0] || '';
     const spTh = SPIRIT_TH[last.toLowerCase()] || '';
     /* the English title must not borrow the Thai title map: invTitleWord('Vodka') returns
        'วอดก้า' in Thai mode, which put Thai letters on an EN card (v440) */
