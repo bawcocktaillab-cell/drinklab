@@ -907,7 +907,15 @@ function invBuild(styleKey, base, comps, dirs, band, glassWanted, seed) {
   add(baseName, baseMl, 'base', { abv: baseAbv, en: baseEn });
   if (acidName) { add(acidName, invRound(acidMl), 'acid', acidMeta); if (acidAuto) parts[parts.length - 1].auto = true; }
   if (supportMl) add(supportName, invRound(supportMl), 'acid', { sugar: 2.5, acid: 1, abv: 0, en: supportName === 'เลมอน' ? 'lemon juice' : 'lime juice' });
-  juiceExtra.forEach(j => add(j.th, 30, 'juice', { sugar: j.sugar, acid: j.acid, abv: j.abv || 0, en: j.puree ? (j.en + ' puree') : (j.en || j.th) }));
+  juiceExtra.forEach(j => {
+    /* when the juice he named is the same fruit as the acid, the acid row IS that juice:
+       one pour at the juice's volume, not an acid row plus a juice row of the same thing */
+    if (acidName && normIng(j.th) === normIng(acidName)) {
+      const row = parts.slice().reverse().filter(p => p.role === 'acid' && normIng(p.th) === normIng(acidName))[0];
+      if (row) { row.ml = invRound(30); row.auto = false; row.role = 'acid'; return; }
+    }
+    add(j.th, 30, 'juice', { sugar: j.sugar, acid: j.acid, abv: j.abv || 0, en: j.puree ? (j.en + ' puree') : (j.en || j.th) });
+  });
   if (sweetMl > 0 && (styleKey !== 'mule' || sweetSource === 'user')) add(sweetComp.th, invRound(sweetMl), 'sweet', sweetMeta);
   if (modName) add(modName, invRound(modMl), 'mod', modMeta);
   if (aromaMl > 0) aromas.slice(0, 2).forEach(a => add(a.th, invRound(aromaMl / Math.min(2, aromas.length)), a.r === 'accent' ? 'accent' : 'aroma', { sugar: a.sugar, acid: a.acid, abv: a.abv || 0, en: a.en || a.th }));
@@ -1243,6 +1251,26 @@ function invGlassFor(styleKey, glasses) {
   }
   return st.glasses[0];
 }
+/* One ingredient, one row. The composer can reach the same bottle from two directions (lime
+   as the acid and lime as the juice, a syrup that is also the sweet), and a card that lists
+   มะนาว three times reads as three ingredients. The rounds are added up into a single row
+   instead, and the row keeps the first role it was given. */
+function invMergeParts(d) {
+  if (!d || !d.parts) return d;
+  const out = [];
+  const idx = {};
+  d.parts.forEach(p => {
+    const k = normIng(p.th);
+    if (idx[k] === undefined) { idx[k] = out.length; out.push(Object.assign({}, p)); return; }
+    const q = out[idx[k]];
+    q.ml = Math.round((q.ml + p.ml) * 10) / 10;
+    if (!q.sugar && p.sugar) q.sugar = p.sugar;
+    if (!q.acid && p.acid) q.acid = p.acid;
+    if (!q.abv && p.abv) q.abv = p.abv;
+  });
+  d.parts = out;
+  return d;
+}
 function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   const d = invBuild(styleKey, base, comps, dirs, band, glasses, seed);
   d.glass = invGlassFor(styleKey, glasses);
@@ -1267,6 +1295,7 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
     invTuneSweet(d, dirs);
   }
   invResolve(d);
+  invMergeParts(d);
   const shrunk = invFitGlass(d);
   const bal = invBalance(d, dirs);
   d.bal = bal;
