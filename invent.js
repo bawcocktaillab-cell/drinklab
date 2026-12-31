@@ -655,13 +655,16 @@ function invNamedBottle() {
   /* an exact name wins outright: "Hayman's Old Tom Gin" and "Hayman's Sloe Gin" share two
      words, and word overlap alone handed the wrong bottle to the build */
   const typed = invInputList().map(normIng).filter(Boolean);
-  const exact = (S.mix || []).filter(b => {
+  /* the shelf is the user's own list; the catalogue is every bottle the app knows. A bottle
+     typed by name must still get its real strength, even when it is not on his shelf */
+  const shelf = (S.mix && S.mix.length) ? S.mix.concat(S.bar || []) : (S.bar || []);
+  const exact = shelf.filter(b => {
     const bn = normIng(b.name);
     return bn && typed.some(t => t === bn || (t.length >= bn.length && t.indexOf(bn) >= 0));
   }).sort((a, b) => normIng(b.name).length - normIng(a.name).length)[0];
   if (exact) return exact;
   let best = null;
-  (S.mix || []).forEach(b => {
+  shelf.forEach(b => {
     const nm = normIng(b.name);
     const words = nm.split(' ').filter(w => w.length >= 4 && BOTTLE_STOP.indexOf(w) < 0);
     if (!words.length) return;
@@ -1316,9 +1319,9 @@ function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
   const fizzes = comps.filter(c => c && c.r === 'fizz');
   const seen = Object.assign({}, usedSig || {});
   const out = [];
-  /* nine is the floor for the smallest set, never a ceiling: a set that carries more
-     ingredients gets more cards, so the ceiling is only there to stop a runaway loop */
-  const limit = Math.max(9, want) + fams.length * 4;
+  /* nine is the floor for the smallest set, never a ceiling: every drink the set can make is
+     returned, and the page pages the display instead of trimming the list */
+  const limit = Infinity;
   for (const k of fams) {
     const st = INV_STYLES[k];
     if (!st || st.sf) continue;
