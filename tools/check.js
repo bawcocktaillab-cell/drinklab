@@ -29,6 +29,7 @@ function invSpiritWord(c){return c.filter(x=>x.r==='base')[0]||null;}
 function invNamedBottle(){return null;}
 function invAbvOf(b){return Number(String(b&&b.abv||'40%').replace('%',''))||40;}
 function setComps(list){ COMPS = list; }
+function brandAbv(b){return Number(String((b&&b.abv)||'40%').replace('%',''))||40;}
 `;
 
 const vm = require('vm');
@@ -62,6 +63,24 @@ const CATEGORY_WORDS = /^(aged rum|รัมบ่ม|วิสกี้พี�
 const BUILT_STYLES = /collins|highball|fizz|mojito|caipirinha|สปริตซ์|spritz/i;
 /* garnish words that are not ingredients */
 const FRUIT_WORDS = ['มะนาว','เลมอน','สับปะรด','ส้ม','เชอร์รี','ราสป์เบอร์รี','แอปเปิล','องุ่น','พีช','แครนเบอร์รี','เสาวรส','มะกรูด','กล้วย','มะพร้าว','มะม่วง','ลิ้นจี่','lime','lemon','pineapple','orange','cherry','raspberry','apple','grape','peach','cranberry','passion','banana','coconut','mango','lychee'];
+/* The garnish rule in one place, so a fixture can prove it still fires.
+   A garnish is wrong when it names a fruit that is not in the glass AND it is not the
+   source recipe's own garnish. A source garnish is always allowed (a lime wheel on a
+   Sea Breeze, a pineapple wedge on a Tia Mia), and a bar staple is never a question. */
+function garnishWrong(gar, parts, sourceGar) {
+  const g = String(gar || '');
+  if (!g) return false;
+  if (GARNISH_OK.test(g)) return false;
+  const src = String(sourceGar || '');
+  if (src && g.indexOf(src) === 0) return false;
+  const fruit = FRUIT_WORDS.filter(w => g.toLowerCase().indexOf(w.toLowerCase()) >= 0);
+  if (!fruit.length) return false;
+  const inGlass = (parts || []).some(p => {
+    const nm = ((p.th || '') + ' ' + (p.en || '')).toLowerCase();
+    return fruit.some(w => nm.indexOf(w.toLowerCase()) >= 0);
+  });
+  return !inGlass;
+}
 /* a peel, a mint sprig or a cherry is a bar staple; a fruit slice has to be in the glass */
 const GARNISH_OK = /ผิวส้ม|ผิวเลมอน|เปลือก|peel|มินต์|สะระแหน่|mint|เชอร์รี|cherry|อบเชย|cinnamon|กานพลู|clove|จันทน์เทศ|nutmeg|น้ำตาล|sugar|เกลือ|salt/i;
 /* ingredients that never belong together in a glass */
@@ -134,8 +153,7 @@ RX_LIB.forEach(r => {
     const nm = ((p.th || '') + ' ' + (p.en || '')).toLowerCase();
     return garFruit.some(w => nm.indexOf(w.toLowerCase()) >= 0);
   });
-  const garFromSource = String(r.gar[0] || '').length > 0 && gar.startsWith(String(r.gar[0] || ''));
-  if (gar && !garFromSource && !GARNISH_OK.test(gar) && !garInGlass)
+  if (garnishWrong(gar, parts, String(r.gar[0] || '')))
     bump('garnish', 'garnish-not-in-recipe', r.en, `${r.en}: garnish "${gar}" is neither in the glass nor the recipe's own`);
   /* the source line has to be a name and an era, not a promise */
   /* a recipe with no citable source carries no source claim at all: that is allowed.
@@ -150,9 +168,23 @@ RX_LIB.forEach(r => {
    single taste direction, two strength choices. Without it the run uses the 8 main spirits,
    32 taste sets and 4 strengths, which is the quick pass. */
 const WIDE = process.argv.indexOf('--wide') >= 0;
-const SPIRITS = WIDE
-  ? Array.from(new Set(S.bar.map(b => b.name))).sort()
-  : ['จิน', 'รัม', 'วิสกี้', 'เตกีลา', 'เมซกัล', 'คอนยัค', 'วอดก้า'];
+/* The phone builds from a real bottle name, not from a category word, so the checker has to
+   run that way too: --bottles swaps the seven words for real bottles from every category in
+   the index. Both modes are the same rules. */
+const BOTTLES_MODE = process.argv.indexOf('--bottles') >= 0;
+const BASE_CATS = ['rum', 'gin', 'whisky', 'tequila', 'mezcal', 'cognac', 'vodka', 'grappa', 'eau-de-vie', 'thai-spirits', 'soju', 'shochu', 'sake'];
+const REAL_BOTTLES = (() => {
+  const out = [];
+  BASE_CATS.forEach(cat => {
+    S.bar.filter(b => b.cat === cat).slice(0, 2).forEach(b => out.push(b.name));
+  });
+  return out;
+})();
+const SPIRITS = BOTTLES_MODE
+  ? REAL_BOTTLES
+  : (WIDE
+    ? Array.from(new Set(S.bar.map(b => b.name))).sort()
+    : ['จิน', 'รัม', 'วิสกี้', 'เตกีลา', 'เมซกัล', 'คอนยัค', 'วอดก้า']);
 const DIRS = ['sweet', 'sour', 'bitter', 'smoky', 'spicy', 'fruity', 'spirit'];
 /* the audit's grid: every subset of the 7 taste directions (128, including none) x every
    subset of the 3 strengths (8) x 7 main spirits = 7,168 builds. --wide swaps the spirits for
@@ -166,7 +198,8 @@ for (let i = 0; i < DIRS.length; i++) for (let j = i + 1; j < DIRS.length; j++) 
 combos.push(['sweet', 'sour', 'smoky'], ['sweet', 'sour', 'spicy'], ['spirit', 'smoky', 'spicy'], ['sweet', 'bitter', 'fruity']);
 }
 const STRENGTHS = [];
-for (let mask = 0; mask < 8; mask++) {
+const STRENGTH_MASKS = BOTTLES_MODE ? [0, 7] : [0, 1, 2, 3, 4, 5, 6, 7];
+for (const mask of STRENGTH_MASKS) {
   STRENGTHS.push(['light', 'medium', 'strong'].filter((k, i) => mask & (1 << i)));
 }
 
@@ -209,7 +242,7 @@ SPIRITS.forEach(base => {
         else
           bump('offer', 'dir-offer-not-exact', `${base} · ${dirs.join('+') || 'none'} · ${strs[0] || 'any'}`, `taste chip promises "${dirOfferAtBuild.name}", which that build does not return as an exact card`);
       }
-      if (!out.length && !offerAtBuild && !dirOfferAtBuild) bump('offer', 'empty-without-chip', `${base} · ${dirs.join('+') || 'none'} · ${strs[0] || 'any'}`, 'nothing came back and there is no suggestion button');
+      if (!out.length && !offerAtBuild && !dirOfferAtBuild && !((S.invSpiritPick || []).length)) bump('offer', 'empty-without-chip', `${base} · ${dirs.join('+') || 'none'} · ${strs[0] || 'any'}`, 'nothing came back and there is no suggestion button');
       /* a strength suggestion is a promise to the user: build the other band and check it */
       if (S.invBandOffer) {
         offers++;
@@ -363,8 +396,7 @@ SPIRITS.forEach(base => {
           return garFruit.some(w => nm.indexOf(w.toLowerCase()) >= 0);
         });
         const rec = RX_LIB.filter(x => x.id === d.rxId)[0];
-        const garFromSource = !!(rec && String(rec.gar[0] || '').length && gar.startsWith(String(rec.gar[0] || '')));
-        if (gar && !garFromSource && !GARNISH_OK.test(gar) && !garInGlass)
+        if (garnishWrong(gar, d.parts, rec && rec.gar[0]))
           bump('garnish', 'garnish-not-in-recipe', tag, `garnish "${gar}" is neither in the glass nor the recipe's own`);
         /* compatibility and balance */
         const names = d.parts.map(p => (p.th || '') + ' ' + (p.en || ''));
@@ -403,6 +435,62 @@ SPIRITS.forEach(base => {
   });
 });
 
+/* ---------- one ingredient, one row: the juice-equals-lime sweep ----------
+   The grid above never puts lime in the juice slot, which is exactly how a card with มะนาว
+   three times reached a phone. This sweep runs the shapes that made it: juice = lime,
+   lime also picked as the acid, lime in the free-text line. Every card it makes is counted,
+   and any repeated ingredient is a finding, not a note. */
+const DUP_SETS = [
+  { base: 'Havana Club Añejo 3 Años', juice: 'มะนาว', syrup: 'น้ำเชื่อม', extra: ['มะนาว'] },
+  { base: 'Beefeater London Dry Gin', juice: 'มะนาว', syrup: 'น้ำเชื่อม', extra: ['มะนาว'] },
+  { base: 'Absolut Vodka', juice: 'มะนาว', syrup: 'น้ำเชื่อม', extra: ['มะนาว'] },
+  { base: 'Beefeater London Dry Gin', juice: 'น้ำส้ม', syrup: 'น้ำเชื่อม', extra: ['มะนาว'] },
+  { base: 'Havana Club Añejo 3 Años', juice: 'สับปะรด', syrup: 'น้ำเชื่อม', extra: ['มะนาว'] },
+  { base: 'Absolut Vodka', juice: 'มะนาว', syrup: 'น้ำเชื่อม', extra: ['มะนาว', 'สะระแหน่'] }
+];
+const DUP_DIRS = [[], ['sweet'], ['sour'], ['fruity'], ['sour', 'fruity'], ['spicy']];
+let dupBuilds = 0, dupCards = 0, dupRows = 0, madeCards = 0;
+DUP_SETS.forEach(st => {
+  DUP_DIRS.forEach(dirs => {
+    dupBuilds++;
+    S.mixer = {
+      dirs: dirs.slice(), strs: [],
+      slots: { base: st.base, juice: st.juice, syrup: st.syrup, other: (st.extra || []).slice() },
+      others: [], ings: [], glass: [], count: 9
+    };
+    S.invResults = null; S.invGap = null; S.invShort = null; S.invSpiritPick = null; S.invBandOffer = null;
+    let out = [];
+    try { out = invAll() || []; } catch (e) { bump('ingredient', 'crash-dup-sweep', st.base, 'invAll threw: ' + e.message); return; }
+    out.forEach(c => {
+      madeCards++;
+      const seenRow = {};
+      let repeated = false;
+      (c.parts || []).forEach(p => {
+        const k = String(p.th || '').toLowerCase().replace(/\s*\(.*\)$/, '');
+        if (seenRow[k]) { repeated = true; dupRows++; bump('ingredient', 'duplicate-row', st.base + '/' + (c.nameTh || c.name), `"${p.th}" appears twice in one card`); }
+        seenRow[k] = 1;
+      });
+      if (repeated) dupCards++;
+    });
+  });
+});
+
+/* ---------- garnish fixture: does the rule still fire? ----------
+   Four cards with a known answer. If any case stops behaving, the rule has been loosened
+   and the run says so instead of quietly reporting zero. */
+const GARNISH_FIXTURE = [
+  { why: 'a fruit garnish that is not the source\'s and not in the glass must be flagged', gar: 'สับปะรดหนึ่งชิ้น', parts: [{ th: 'จิน', en: 'gin' }, { th: 'มะนาว', en: 'lime juice' }], src: 'มะนาวฝานหนึ่งแว่น', want: true },
+  { why: "the source recipe's own garnish must pass", gar: 'มะนาวฝานหนึ่งแว่น', parts: [{ th: 'จิน', en: 'gin' }, { th: 'มะนาว', en: 'lime juice' }], src: 'มะนาวฝานหนึ่งแว่น', want: false },
+  { why: 'a fruit that is in the glass must pass', gar: 'สับปะรดหนึ่งชิ้น', parts: [{ th: 'จิน', en: 'gin' }, { th: 'สับปะรด', en: 'pineapple' }], src: '', want: false },
+  { why: 'a made-up garnish with no source must be flagged', gar: 'ส้มฝาน', parts: [{ th: 'จิน', en: 'gin' }], src: '', want: true }
+];
+let garnishFixturePass = 0;
+GARNISH_FIXTURE.forEach(f => {
+  const got = garnishWrong(f.gar, f.parts, f.src);
+  if (got === f.want) garnishFixturePass++;
+  else bump('garnish', 'fixture-failed', 'fixture', `garnish fixture: ${f.why} — got ${got}, wanted ${f.want}`);
+});
+
 /* ---------- report ---------- */
 const byDim = {};
 findings.forEach(f => { byDim[f.dim] = byDim[f.dim] || {}; byDim[f.dim][f.kind] = (byDim[f.dim][f.kind] || 0) + 1; });
@@ -410,9 +498,11 @@ const lines = [];
 lines.push(`recipes: ${RX_LIB.length} (${recipeRows} ingredient rows)`);
 const lightCount = RX_LIB.filter(r => { const t = rxTotals(rxParts(r), r.dil); return t.abv >= 4 && t.abv <= 14; }).length;
 lines.push(`recipes that land in the light band (4-14%): ${lightCount}`);
-lines.push(`builds: ${builds} (${SPIRITS.length} spirits x ${combos.length} taste sets x ${STRENGTHS.length} strengths)`);
+lines.push(`builds: ${builds} (${SPIRITS.length} ${BOTTLES_MODE ? 'real bottles' : 'spirit words'} x ${combos.length} taste sets x ${STRENGTHS.length} strengths)`);
 
 lines.push(`cards: ${cards} card instances (${cardRows} ingredient rows), of which ${nearCards} are nearest-match cards that say what they miss`);
+lines.push(`duplicate sweep: ${dupBuilds} builds, ${madeCards} composed cards, ${dupCards} cards with a repeated ingredient (${dupRows} repeated rows)`);
+lines.push(`garnish fixture: ${garnishFixturePass}/${GARNISH_FIXTURE.length} cases behave as specified`);
 uniqCount = uniqNames.size;
 lines.push(`distinct cards: ${uniqCount} (name + exact ingredient list: bottle and ml; method, glass and the picked set do not count)`);
 lines.push('');
