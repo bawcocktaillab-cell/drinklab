@@ -1124,8 +1124,9 @@ function invName(d, dirs) {
     const last = bname.split(/\s+/).filter(Boolean).pop() || '';
     const spTh = SPIRIT_TH[last.toLowerCase()] || '';
     const spEn = last ? invTitleWord(last) : '';
-    const sweetRaw = String(d.sweetName || '');
-    const sweetEnRaw = String(d.sweetEn || '');
+    const sweetPart = d.parts.filter(p => p.role === 'sweet')[0];
+    const sweetRaw = String(d.sweetName || (sweetPart && sweetPart.th) || '');
+    const sweetEnRaw = String(d.sweetEn || (sweetPart && sweetPart.en) || '');
     const sweetTh = sweetRaw.replace(/^น้ำเชื่อม/, '').replace(/\s*Monin\s*$/i, '').trim();
     const sweetEn = sweetEnRaw.replace(/^Monin\s+/i, '').replace(/\s+[Ss]yrup$/, '').trim();
     const modPart = d.parts.filter(p => p.role === 'mod')[0];
