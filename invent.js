@@ -1116,10 +1116,24 @@ function invName(d, dirs) {
     return { en: en.trim(), th: invThTitle(th.trim()) };
   }
   if (d.styleKey === 'sf_float') {
+    /* the title is the drink, not the bottle on the shelf: a card titled "Absolut Vodka" is a
+       bottle, not a menu line. The bottle stays on the line under the title (v437). */
+    const SPIRIT_TH = { vodka: 'วอดก้า', gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', whiskey: 'วิสกี้', bourbon: 'เบอร์เบิน', rye: 'ไรย์', tequila: 'เตกีลา', mezcal: 'เมซกัล', brandy: 'บรั่นดี', cognac: 'คอนยัค', pisco: 'ปิสโก', soju: 'โซจู', sake: 'สาเก' };
     const bp = d.parts.filter(p => p.role === 'base')[0];
-    const baseTh = bp ? String(bp.th || '') : String(d.baseName || '');
-    const baseEn = bp ? String(bp.en || bp.th || '') : baseTh;
-    return { en: (invTitleWord(baseEn) + ' ' + (STYLE_EN[d.styleKey] || '')).trim(), th: invThTitle((baseTh + ' ' + ((STYLE_TH[d.styleKey] || '').split(' ')[0])).trim()) };
+    const bname = String(d.baseName || (bp && bp.en) || (bp && bp.th) || '');
+    const last = bname.split(/\s+/).filter(Boolean).pop() || '';
+    const spTh = SPIRIT_TH[last.toLowerCase()] || '';
+    const spEn = last ? invTitleWord(last) : '';
+    const sweetRaw = String(d.sweetName || '');
+    const sweetEnRaw = String(d.sweetEn || '');
+    const sweetTh = sweetRaw.replace(/^น้ำเชื่อม/, '').replace(/\s*Monin\s*$/i, '').trim();
+    const sweetEn = sweetEnRaw.replace(/^Monin\s+/i, '').replace(/\s+[Ss]yrup$/, '').trim();
+    const modPart = d.parts.filter(p => p.role === 'mod')[0];
+    const tagTh = sweetTh || (modPart ? String(modPart.th || '') : '');
+    const tagEn = sweetEn || (modPart ? String(modPart.en || modPart.th || '') : '');
+    const en = [spEn, invTitleWord(tagEn), 'Old Fashioned'].filter(Boolean).join(' ').trim();
+    const th = [spTh || String((bp && bp.th) || ''), tagTh, 'โอลด์แฟชั่น'].filter(Boolean).join(' ').trim();
+    return { en: en, th: invThTitle(th) };
   }
   const named = d.parts.filter(p => !p.auto);
   const aroma = named.filter(p => p.role === 'aroma' || p.role === 'accent')[0];
@@ -1699,7 +1713,7 @@ function invCard(d, i) {
   const byAbv = b0.abv || d.baseAbv;
   const byLink = d.base && d.base.name === byName;
   return `<div class="result inv">
-    <div class="rank"><span>#${i + 1} · ${esc(g2(d.styleLabel || STYLE_TH[d.styleKey], d.styleLabelEn || STYLE_EN[d.styleKey]))}</span><span class="abvtag">~${b.abv.toFixed(0)}% ABV</span></div>
+    <div class="rank"><span>#${i + 1} · ${esc(g2(d.styleLabel || STYLE_TH[d.styleKey], d.styleLabelEn || STYLE_EN[d.styleKey]))}</span><span class="abvtag">~${b.abv.toFixed(1)}% ABV</span></div>
     <h3>${biText(d.nameTh, d.name)}</h3>
     <div class="by">${byLink ? `<a href="#/brand/${esc(d.base.id)}" style="color:var(--gold-2)">${esc(byName)}</a> · ${byAbv}%` : esc(byName) + (byAbv ? ' · ' + byAbv + '%' : '')}</div>
     <table class="spec"><tbody>${rows}</tbody></table>

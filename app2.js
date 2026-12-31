@@ -263,7 +263,10 @@ function partHas(name, term) {
   const p = normIng(name);
   if (!p) return false;
   if (p.indexOf(term) >= 0) return true;
-  if (term.length >= 4 && p.length >= 3 && term.indexOf(p) >= 0) return true;
+  /* the typed name may be longer than the part's own name ("... Monin"), but a part that is
+     only "น้ำเชื่อม" is not what he typed when he typed the popcorn syrup: a reverse match has
+     to carry most of the name it is standing in for (v437) */
+  if (term.length >= 4 && p.length >= 6 && term.indexOf(p) >= 0 && p.length >= term.length - 8) return true;
   return false;
 }
 function ingHitNames(a, raw) {
