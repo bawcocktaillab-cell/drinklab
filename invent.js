@@ -345,6 +345,11 @@ const INV_STYLES = {
     slots: { acid: 22, sweet: 16, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 }, composeOnly: true,
     why: 'ซาวร์ขึ้นแก้ว เขย่ากับน้ำแข็งแล้วกรอง ไม่ใส่น้ำแข็งในแก้ว'
   },
+  v_sour_egg: {
+    band: [14, 20], dil: 1.22, method: 'shake', glasses: ['Coupe', 'Rocks'], base: [45, 60],
+    slots: { acid: 20, sweet: 13, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 }, eggWhite: true, composeOnly: true,
+    why: 'ซาวร์ใส่ไข่ขาว เขย่าแห้งก่อนแล้วเขย่าซ้ำกับน้ำแข็ง เนื้อจึงนุ่มและมีฟองหนา'
+  },
   v_sour_rocks: {
     band: [14, 20], dil: 1.24, method: 'shake', glasses: ['Rocks'], base: [45, 60],
     slots: { acid: 20, sweet: 14, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 }, composeOnly: true,
@@ -393,10 +398,10 @@ const INV_STYLES = {
 };
 const GLASS_CAP = { 'Coupe': 130, 'Copita': 100, 'Rocks': 200, 'Highball': 280, 'Collins': 330, 'Hurricane': 380, 'Tiki mug': 340, 'Copper mug': 280, 'Toddy': 200 };
 const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', sf_manhattan: 'สปิริตฟอร์เวิร์ด แมนฮัตตัน', sf_boulevardier: 'สปิริตฟอร์เวิร์ด บูลวาร์ดิเยร์', sf_rye_rock: 'สปิริตฟอร์เวิร์ด รมควัน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล', fizz: 'ฟิซซ์', smash: 'สแมช', rickey: 'ริคกี้', julep: 'จูเลป',
-  v_sour_up: 'ซาวร์ ขึ้นแก้ว', v_sour_rocks: 'ซาวร์ บนน้ำแข็ง', v_sour_spice: 'ซาวร์ ใส่สไปซ์', v_juice_sour: 'ซาวร์ น้ำผลไม้',
+  v_sour_up: 'ซาวร์ ขึ้นแก้ว', v_sour_egg: 'ซาวร์ ไข่ขาว', v_sour_rocks: 'ซาวร์ บนน้ำแข็ง', v_sour_spice: 'ซาวร์ ใส่สไปซ์', v_juice_sour: 'ซาวร์ น้ำผลไม้',
   v_tiki_juice: 'ติกิ น้ำผลไม้', v_spice_lime: 'มะนาวกับสไปซ์', v_spice_syrup: 'สไปซ์กับน้ำเชื่อม', v_spice_only: 'เหล้ากับสไปซ์', v_juice_only: 'เหล้ากับน้ำผลไม้' };
 const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', sf_manhattan: 'Spirit-forward, Manhattan', sf_boulevardier: 'Spirit-forward, Boulevardier', sf_rye_rock: 'Spirit-forward, smoky rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule', fizz: 'Fizz', smash: 'Smash', rickey: 'Rickey', julep: 'Julep',
-  v_sour_up: 'Sour, up', v_sour_rocks: 'Sour on the rocks', v_sour_spice: 'Sour with spice', v_juice_sour: 'Juice sour',
+  v_sour_up: 'Sour, up', v_sour_egg: 'Egg white sour', v_sour_rocks: 'Sour on the rocks', v_sour_spice: 'Sour with spice', v_juice_sour: 'Juice sour',
   v_tiki_juice: 'Tiki juice', v_spice_lime: 'Lime and spice', v_spice_syrup: 'Spice and syrup', v_spice_only: 'Spirit and spice', v_juice_only: 'Spirit and juice' };
 
 /* ---------------- read the user's ingredients ---------------- */
@@ -1295,7 +1300,7 @@ function invPairOK(juiceTh, syrupTh) {
   return true;
 }
 function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
-  const fams = ['v_sour_up', 'v_sour_rocks', 'v_sour_spice', 'v_juice_sour', 'v_tiki_juice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sour', 'smash', 'julep', 'rocks', 'tiki', 'collins', 'fizz', 'highball', 'mule', 'rickey'];
+  const fams = ['v_sour_up', 'v_sour_egg', 'v_sour_rocks', 'v_sour_spice', 'v_juice_sour', 'v_tiki_juice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sour', 'smash', 'julep', 'rocks', 'tiki', 'collins', 'fizz', 'highball', 'mule', 'rickey'];
   const isLime = c => /^มะนาว$|^lime$/i.test(String((c && (c.th || c.raw)) || ''));
   const limes = comps.filter(c => c && isLime(c));
   const juices = comps.filter(c => c && (c.r === 'juice' || (c.r === 'acid' && !isLime(c))));
@@ -1334,11 +1339,25 @@ function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
         if (sp && !hasPart(sp)) continue;
         if (typeof rxPartAllowed === 'function' && d.parts.some((p, i) => i > 0 && !rxPartAllowed(p))) continue;
         const abv = (d.bal && d.bal.abv) || 0;
-        if (abv < st.band[0] - 1.2 || abv > st.band[1] + 1.2) continue;
+        /* the card has to sit in the family's band; a strong bottle may land a little over it
+           because the spirit is what carries the strength, and that is still the same drink */
+        if (abv < st.band[0] - 2.2 || abv > st.band[1] + 2.2) continue;
         /* a sour with a lot of acid and nothing sweet in it is not balanced */
         if (d.bal && d.bal.acidEq > 25 && d.bal.sugar < 4) continue;
         /* and a syrup is only paired with a juice it belongs with */
         if (j && !invPairOK(j.th, (comps.filter(c => c && c.r === 'sweet')[0] || {}).th)) continue;
+        if (st.eggWhite) {
+          /* the bar keeps egg white behind the counter: it is texture, not something he picked */
+          d.parts.splice(1, 0, { th: 'ไข่ขาว', en: 'egg white', ml: 15, role: 'egg', abv: 0, sugar: 0, acid: 0 });
+          if (d.bal) {
+            d.bal.total = (d.bal.total || 0) + 15;
+            d.bal.vol = (d.bal.vol || 0) + 15;
+            d.bal.abv = d.bal.eth ? d.bal.eth / d.bal.total * 100 : d.bal.abv;
+          }
+          d.name = String(d.name || '').replace(/Egg white sour/i, 'Egg White Sour');
+          d.nameTh = String(d.nameTh || '').replace(/ไข่ขาว/, 'ไข่ขาว');
+          d.family = 'v_sour_egg';
+        }
         const sig = d.name + '|' + d.parts.map(p => p.th + p.ml).join(',');
         if (seen[sig]) continue;
         seen[sig] = 1;

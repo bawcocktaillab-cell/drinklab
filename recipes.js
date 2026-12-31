@@ -795,8 +795,12 @@ function rxSpiceAccent() {
    every row of it is inside this set: picked ingredients are filters, not hints. */
 let RX_SET = null;
 let RX_SET_DROPS = 0;
+/* bar staples the app may add on its own: an egg white is not an ingredient the guest picks,
+   it is a texture the bar keeps behind the counter */
+const RX_STAPLE = /ไข่ขาว|egg white/i;
 function rxPartAllowed(p) {
   if (!RX_SET || !RX_SET.length) return true;
+  if (RX_STAPLE.test(String((p.th || '') + ' ' + (p.en || '')))) return true;
   const t = normIng((p.th || '') + ' ' + (p.en || ''));
   if (!t) return true;
   return RX_SET.some(a => a && (t.indexOf(a) >= 0 || a.indexOf(t) >= 0));
