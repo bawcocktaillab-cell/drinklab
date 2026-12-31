@@ -355,7 +355,7 @@ const INV_STYLES = {
      he picked: the bar rule allows up to 10 ml of a helper, never a substitute for the base
      or the acid. The card says what went in and why. */
   sf_float: {
-    band: [28, 42], dil: 1.12, method: 'stir', glasses: ['Rocks'], base: [55, 65],
+    band: [26, 42], dil: 1.20, method: 'stir', glasses: ['Rocks'], base: [55, 65],
     slots: { acid: 0, sweet: 0, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 },
     float: true,
     why: 'สปิริตฟอร์เวิร์ดล้วน: เหล้าฐานกับตัวช่วยกลิ่นไม่กี่มิลลิลิตร คนกับน้ำแข็งก้อนใหญ่'
