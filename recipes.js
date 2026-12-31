@@ -457,7 +457,11 @@ function rxSpiritLookup(word) {
     const kk = rxTone(k);
     if (!kk) return false;
     if (w === kk) return true;
-    if (w.indexOf(kk) >= 0) return true;
+    /* a Latin spirit word has to be its own word: "Daiginjo" is not a gin and a bottle of
+       sake was being poured as a Gimlet because "gin" sat inside it (v448) */
+    if (/^[a-z]+$/.test(kk)) {
+      if (new RegExp('(^|[^a-z])' + kk + '($|[^a-z])').test(w)) return true;
+    } else if (w.indexOf(kk) >= 0) return true;
     return kk.indexOf(w) >= 0 && w.length >= 3;
   });
   if (inside.length) {
@@ -552,13 +556,15 @@ function rxCatOfBottle(name) {
   return hit ? hit.cat : '';
 }
 const RX_CAT_WORDS = [
-  [/เมซกัล|mezcal/i, 'mezcal'], [/เตกีลา|tequila/i, 'tequila'],
-  [/กราปปา|grappa/i, 'grappa'], [/คอนยัค|cognac|บรั่นดี|brandy/i, 'cognac'],
-  [/วิสกี้|whisk|บูร์บอน|bourbon|ไรย์|rye/i, 'whisky'], [/จิน|gin/i, 'gin'],
-  [/รัม|rum/i, 'rum'], [/วอดก้า|vodka/i, 'vodka'], [/เวอร์มุต|vermouth/i, 'vermouth'],
-  [/สาเก|sake/i, 'sake'], [/โซจู|soju/i, 'soju'], [/โชจู|shochu/i, 'shochu'],
-  [/อามาโร|amaro|ลิเคียว|liqueur|ชาร์ทรูส|chartreuse|คัมปารี|campari|แอปเปอโรล|aperol|คูราโซ|cura|คาสซิส|cassis|แอ็บซินธ์|absinthe|ทริปเปิลเซก|triple sec/i, 'liqueur'],
-  [/บิทเทอร์|bitters|แองกอสตูรา|angostura|เปย์โชด์|peychaud|ออเรนจ์บิทเทอร์ส|orange bitters/i, 'bitters']
+  /* the Latin words take word boundaries: "Dassai 45 Junmai Daiginjo" is a sake, not a gin,
+     and it was being poured as a Gimlet because "gin" sits inside "Daiginjo" (v448) */
+  [/เมซกัล|\bmezcal\b/i, 'mezcal'], [/เตกีลา|\btequila\b/i, 'tequila'],
+  [/กราปปา|\bgrappa\b/i, 'grappa'], [/คอนยัค|บรั่นดี|\bcognac\b|\bbrandy\b/i, 'cognac'],
+  [/วิสกี้|\bwhisk|\bbourbon\b|ไรย์|\brye\b/i, 'whisky'], [/จิน|\bgin\b/i, 'gin'],
+  [/รัม|\brum\b/i, 'rum'], [/วอดก้า|\bvodka\b/i, 'vodka'], [/เวอร์มุต|\bvermouth\b/i, 'vermouth'],
+  [/สาเก|\bsake\b/i, 'sake'], [/โซจู|\bsoju\b/i, 'soju'], [/โชจู|\bshochu\b/i, 'shochu'],
+  [/อามาโร|\bamaro\b|ลิเคียว|\bliqueur\b|ชาร์ทรูส|\bchartreuse\b|คัมปารี|\bcampari\b|แอปเปอโรล|\baperol\b|คูราโซ|\bcura|คาสซิส|\bcassis\b|แอ็บซินธ์|\babsinthe\b|ทริปเปิลเซก|\btriple sec\b/i, 'liqueur'],
+  [/บิทเทอร์|\bbitters\b|แองกอสตูรา|\bangostura\b|เปย์โชด์|\bpeychaud|ออเรนจ์บิทเทอร์ส|\borange bitters\b/i, 'bitters']
 ];
 function rxBottleForCategoryWord(name) {
   /* a word that names a mixer, a fruit or a beer is not a spirit category: "ginger beer"
