@@ -1601,8 +1601,30 @@ function rxLowBaseCard(bottle, comps, dirs, band, glasses) {
   }
   if (!card) return null;
   const lab = { liqueur: ['ลิเคียว', 'liqueur'], vermouth: ['เวอร์มุธ', 'vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[bottle.cat] || [bottle.cat || '', bottle.cat || ''];
-  card.name = (bottle.name + ' ' + (ST_EN[sk] || '')).trim();
-  card.nameTh = (bottle.name + ' ' + (ST_TH[sk] || '')).trim();
+  /* one bottle fills one row: the style's own slot can pour the same bottle again under its
+     generic name (Campari 35 and คัมปารี 30 in one glass), so the repeat is folded in (v445) */
+  const baseP = (card.parts || []).filter(p => p.role === 'base')[0];
+  if (baseP) {
+    card.parts = (card.parts || []).filter(p => {
+      if (p === baseP) return true;
+      let same = false;
+      try {
+        const m = rxIndexMatch(String(p.th || ''));
+        same = !!(m && m.bottle && ((m.bottle.id && bottle.id && m.bottle.id === bottle.id) || m.bottle.name === bottle.name));
+      } catch (e) { same = false; }
+      if (!same) return true;
+      baseP.ml = Math.round((baseP.ml + p.ml) * 10) / 10;
+      return false;
+    });
+  }
+  /* the title names the kind of drink, not the bottle on the shelf: a single-word house name
+     that the drink is called by stays (Campari Spritz is the drink's name), a long shelf
+     label does not ("Angostura aromatic bitters Spritz") */
+  const single = String(bottle.name || '').trim().split(/\s+/).length === 1;
+  const kindEn = single ? bottle.name : (bottle.cat === 'vermouth' ? 'Vermouth' : bottle.cat === 'bitters' ? 'Bitters' : (String(bottle.name || '').trim().split(/\s+/)[0]));
+  const kindTh = single ? bottle.name : (bottle.cat === 'vermouth' ? 'เวอร์มุธ' : bottle.cat === 'bitters' ? 'บิตเทอร์ส' : (lab[0] || ''));
+  card.name = (kindEn + ' ' + (ST_EN[sk] || '')).trim();
+  card.nameTh = (kindTh + ' ' + (ST_TH[sk] || '')).trim();
   card.near = true;
   card.garnish = '';
   card.notes = card.notes || { th: [], en: [] };
