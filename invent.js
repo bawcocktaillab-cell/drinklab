@@ -1123,7 +1123,10 @@ function invName(d, dirs) {
     const bname = String(d.baseName || (bp && bp.en) || (bp && bp.th) || '');
     const last = bname.split(/\s+/).filter(Boolean).pop() || '';
     const spTh = SPIRIT_TH[last.toLowerCase()] || '';
-    const spEn = last ? invTitleWord(last) : '';
+    /* the English title must not borrow the Thai title map: invTitleWord('Vodka') returns
+       'วอดก้า' in Thai mode, which put Thai letters on an EN card (v440) */
+    const cap = w => String(w || '').split(/\s+/).filter(Boolean).map(x => x.charAt(0).toUpperCase() + x.slice(1)).join(' ');
+    const spEn = last ? cap(last) : '';
     const sweetPart = d.parts.filter(p => p.role === 'sweet')[0];
     const sweetRaw = String(d.sweetName || (sweetPart && sweetPart.th) || '');
     const sweetEnRaw = String(d.sweetEn || (sweetPart && sweetPart.en) || '');
@@ -1132,7 +1135,7 @@ function invName(d, dirs) {
     const modPart = d.parts.filter(p => p.role === 'mod')[0];
     const tagTh = sweetTh || (modPart ? String(modPart.th || '') : '');
     const tagEn = sweetEn || (modPart ? String(modPart.en || modPart.th || '') : '');
-    const en = [spEn, invTitleWord(tagEn), 'Old Fashioned'].filter(Boolean).join(' ').trim();
+    const en = [spEn, cap(tagEn), 'Old Fashioned'].filter(Boolean).join(' ').trim();
     const th = [spTh || String((bp && bp.th) || ''), tagTh, 'โอลด์แฟชั่น'].filter(Boolean).join(' ').trim();
     return { en: en, th: invThTitle(th) };
   }
