@@ -1645,6 +1645,11 @@ function rxLowBaseCard(bottle, comps, dirs, band, glasses) {
   return card;
 }
 
+
+/* The count he asked for is a floor: if the book and the composer together come up short,
+   the app keeps building from the set until the count is met, with the shapes a bartender
+   would use for that spirit and those tastes (v451). A card that misses the strength band or
+   one of his tastes is not a top-up, it is a wrong answer. */
 function invFromLibrary() {
   /* the bar index is one fetch; if it is still on its way, build with what is here and
      rebuild the cards the moment it lands */
@@ -1690,7 +1695,7 @@ function invFromLibrary() {
     if (RX_SET.indexOf(n) < 0) RX_SET.push(n);
   });
   const look = typedTh ? rxSpiritLookup(typedTh) : { key: '', near: [] };
-  const key = look.key;
+  let key = look.key;
   let fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
   /* when he said which kind (ขาว, ดำ, พีต), that decides the bottle before any name match */
   const modBottle = (key && look.mod) ? rxBaseBottle(typedTh, look.mod) : null;
@@ -1741,6 +1746,12 @@ function invFromLibrary() {
       S.invResults = [];
       return [];
     }
+  }
+  /* the bottle the index recognises outranks a word guess: "Dassai 45 Junmai Daiginjo" was
+     read as a gin (the "gin" inside Daiginjo) and poured as a Gimlet on the live site (v449) */
+  if (named && named.cat && BOTTLE_CAT_FAM[named.cat] && BOTTLE_CAT_FAM[named.cat] !== fam) {
+    fam = BOTTLE_CAT_FAM[named.cat];
+    key = '';
   }
   if (!fam && key) {
     /* the word was read, the library simply has no recipes for that spirit yet */

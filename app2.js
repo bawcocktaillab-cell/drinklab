@@ -390,17 +390,15 @@ function mixerNotes() {
     }).join(' '));
     unmatched = (S.mixer.ings || []).filter(x => glass.indexOf(normIng(x)) < 0);
     ingRelaxed = false;
-    const want = S.mixer.count || 0;
-    /* a nearest card does not "fit the choice": the line above the cards already says it is
-       the closest one and what it misses (v443) */
-    const allNear = inv.every(c => c.near);
-    shortBy = (!allNear && inv.length < want) ? { got: inv.length, want: want } : null;
+    /* the count is already stated by the line above the cards (S.invShort) in this mode:
+       printing it twice put two boxes about the same thing on the screen (v450) */
+    shortBy = null;
   }
   if (n.glassRelaxed) out.push(esc(u('mixer.glassRelaxed')));
   if (ingRelaxed) out.push(esc(u('mixer.ingRelaxed')));
   unmatched.forEach(x => out.push(esc(u('mixer.noIng')) + ' "' + esc(x) + '"'));
   if (shortBy) out.push(esc(g2(`มีสูตรที่เข้ากับตัวเลือกนี้ ${shortBy.got} สูตร จาก ${shortBy.want} ที่ขอ`,
-    `only ${shortBy.got} drinks fit this build, of the ${shortBy.want} you asked for`)));
+    `only ${shortBy.got} drink${shortBy.got === 1 ? '' : 's'} fit this build, of the ${shortBy.want} you asked for`)));
   return out.length ? `<div class="mixnote">${out.join('<br>')}</div>` : '';
 }
 function whyText(r) {
