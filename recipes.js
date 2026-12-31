@@ -791,6 +791,24 @@ function rxSpiceAccent() {
     || rxPickBottle('liqueur', /ancho|chili|พริก/i, false);
   return b ? { name: b.name, abv: b.abv, libBottle: true } : null;
 }
+/* the ingredients the user actually put in the mixer. A library card may only come back when
+   every row of it is inside this set: picked ingredients are filters, not hints. */
+let RX_SET = null;
+let RX_SET_DROPS = 0;
+function rxPartAllowed(p) {
+  if (!RX_SET || !RX_SET.length) return true;
+  const t = normIng((p.th || '') + ' ' + (p.en || ''));
+  if (!t) return true;
+  return RX_SET.some(a => a && (t.indexOf(a) >= 0 || a.indexOf(t) >= 0));
+}
+function rxSetFromComps(comps) {
+  const out = [];
+  (comps || []).forEach(c => {
+    if (!c || (c.r === 'base')) return;
+    [c.raw, c.th, c.en].forEach(x => { const n = normIng(x || ''); if (n && out.indexOf(n) < 0) out.push(n); });
+  });
+  return out;
+}
 function rxHasDirection(r, parts, dir, extra) {
   if (extra && extra.length) {
     const ex = extra.map(c => (c.th || '') + ' ' + (c.raw || '') + ' ' + (c.en || '')).join(' ').toLowerCase();
@@ -850,6 +868,8 @@ function rxCandidates(fam, spiritKey, dirs, glasses, band, baseTh, baseAbv, extr
     const parts = rxParts(r);
     /* judge the recipe with the bottle he actually typed, not the one in the book */
     if (baseTh && baseAbv) parts[0] = Object.assign({}, parts[0], { th: baseTh, abv: baseAbv });
+    /* an ingredient he did not put in the mixer is not an ingredient he gets */
+    if (parts.some((p, i) => i > 0 && !rxPartAllowed(p))) { RX_SET_DROPS++; return; }
     const t = rxTotals(parts, rxDilOf(r));
     if (wantSpirit && !r.sf) return;
     /* every picked direction at once, not some of them */
@@ -1497,14 +1517,29 @@ function invFromLibrary() {
   const raws = invInputList();
   const comps = invSlotsActive() ? invParseSlots().comps : invParse(raws).comps;
   const want = S.mixer.count;
+  /* the picked ingredients are filters for the whole build, library cards included */
+  RX_SET = rxSetFromComps(comps);
+  RX_SET_DROPS = 0;
   const spiritWord = invSpiritWord(comps);
   const typedTh = spiritWord ? (spiritWord.typedRaw || spiritWord.th) : '';
+  /* anything typed outside the slots counts too: lime, a herb, a soda. It is part of the set
+     he gave, so a card may use it, and a card that needs something else still may not. */
+  (raws || []).forEach(x => {
+    const n = normIng(x || '');
+    if (!n || n === normIng(typedTh || '')) return;
+    if (RX_SET.indexOf(n) < 0) RX_SET.push(n);
+  });
   const look = typedTh ? rxSpiritLookup(typedTh) : { key: '', near: [] };
   const key = look.key;
-  const fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
+  let fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
   /* when he said which kind (ขาว, ดำ, พีต), that decides the bottle before any name match */
   const modBottle = (key && look.mod) ? rxBaseBottle(typedTh, look.mod) : null;
   const named = modBottle || invNamedBottle() || (key ? rxBaseBottle(typedTh) : null);
+  /* a bottle picked by its own name ("Havana Club Añejo 3 Años") carries no spirit word, so the
+     family comes from the bottle's own category instead of from the text */
+  const BOTTLE_CAT_FAM = { rum: 'rum', gin: 'gin', whisky: 'whisky', tequila: 'agave', mezcal: 'agave', cognac: 'brandy', 'eau-de-vie': 'brandy', grappa: 'grappa', vodka: 'vodka', 'thai-spirits': 'rum', soju: 'soju', shochu: 'shochu', sake: 'sake' };
+  const famFromBottle = named && named.cat ? (BOTTLE_CAT_FAM[named.cat] || '') : '';
+  if (!fam && famFromBottle) fam = famFromBottle;
 
   const build = {
     dirs, band, glasses, spiritKey: key, extra: comps.filter(c => c && c.r && c.r !== 'base'),
@@ -1804,7 +1839,19 @@ function invFromLibrary() {
     }
     if (offer && dirChipOK(offer)) S.invDirOffer = offer;
   }
+  /* the library answers with published recipes first; whatever it cannot answer, the app
+     composes from the set itself, and the card says so in words */
+  out.forEach(c => { if (!c.invented) c.classic = true; });
+  if (RX_SET && RX_SET.length && out.length < want && typeof invComposeSet === 'function') {
+    const usedSig = {};
+    out.forEach(c => { usedSig[c.name + '|' + c.parts.map(p => p.th + p.ml).join(',')] = 1; });
+    const baseObj = build.bottle ? { name: build.bottle.name, abv: build.baseAbv } : { name: build.baseTh, abv: build.baseAbv };
+    let composed = [];
+    try { composed = invComposeSet(want - out.length, baseObj, comps, dirs, glasses, usedSig) || []; } catch (e) { composed = []; }
+    composed.forEach(c => out.push(c));
+  }
   S.invResults = out;
+  S.invShown = 12;                       /* a new build starts on the first page */
   S.invComps = comps;
   S.invGap = null;
   /* the header has to say how many the library could actually answer, before the cards */
@@ -1925,14 +1972,18 @@ function invFromLibrary() {
           ? `คลังยังไม่มีสูตร${famThOf(fam)}ที่${missingDirs.map(d => dirTh[d]).join(' + ')} (ขาดอีก ${need} สูตร)`
           : (passAll.length && !band.any && nearestAbv
             ? `สูตรที่รสตรงกันมีดีกรีประมาณ ${nearestAbv.toFixed(0)}% ซึ่งไม่เข้าเกณฑ์ความแรงที่เลือก`
-            : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`));
+            : (RX_SET.length && RX_SET_DROPS
+              ? `ไม่มีสูตรในคลังที่ใช้แค่วัตถุดิบที่เลือก (${comps.filter(c => c && c.r !== 'base').map(c => c.th).join(' + ')}) สูตรที่เหลือต้องเพิ่มอย่างอื่น`
+              : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`)));
       const causeEn = out.length
         ? `the library holds ${out.length} recipe${out.length === 1 ? '' : 's'} that meet every condition (${need} more needed)`
         : (missingDirs.length
           ? `the library holds no ${missingDirs.map(d => dirEn[d]).join(' + ')} recipe for ${famEnOf(fam)} (${need} more needed)`
           : (passAll.length && !band.any && nearestAbv
             ? `the recipes with these tastes land around ${nearestAbv.toFixed(0)}%, outside the strength you picked`
-            : `no recipe meets every condition at once (${dEn})`));
+            : (RX_SET.length && RX_SET_DROPS
+              ? `no recipe uses only the ingredients you picked (${comps.filter(c => c && c.r !== 'base').map(c => c.th).join(', ')}) — every other recipe needs something more`
+              : `no recipe meets every condition at once (${dEn})`)));
       S.invShort = bothLangs(() => g2(
         `ขอ ${want} ได้ ${out.length} — ${causeTh}`,
         `You asked for ${want} and got ${out.length} — ${causeEn}`));

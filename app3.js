@@ -382,7 +382,7 @@ function renderNow() {
       if (qs) S.mixer.strs = qs.split(',').map(x => x.trim()).filter(x => STR_TARGET[x] !== undefined);
       if (q.get('ing')) S.mixer.ings = q.get('ing').split(',').map(x => x.trim()).filter(Boolean);
       if (q.get('glass')) S.mixer.glass = q.get('glass').split(',').map(x => x.trim()).filter(x => GLASSES.indexOf(x) >= 0);
-      if (q.get('n')) S.mixer.count = Math.max(1, Math.min(5, parseInt(q.get('n'), 10) || 3));
+      if (q.get('n')) S.mixer.count = Math.max(1, Math.min(12, parseInt(q.get('n'), 10) || 3));
       if (q.get('mode')) S.mixer.mode = q.get('mode') === 'library' ? 'library' : 'invent';
       /* a syrup picked from the stock page lands in the syrup slot and the results are rebuilt */
       if (q.get('syrup')) S.mixer.slots.syrup = q.get('syrup');
@@ -747,6 +747,12 @@ function onClick(e) {
     render();
     return;
   }
+  const moreBtn = t.closest('[data-more]');
+  if (moreBtn) {
+    S.invShown = Math.max(12, Number(moreBtn.dataset.more) || 12);
+    render();
+    return;
+  }
   const pickSpirit = t.closest('[data-pickspirit]');
   if (pickSpirit) {
     if (!S.mixer.slots) S.mixer.slots = {};
@@ -769,7 +775,7 @@ function onClick(e) {
   if (t.closest('#inggo')) { addIngredient(); return; }
   const step = t.closest('[data-step]');
   if (step) {
-    S.mixer.count = Math.max(1, Math.min(5, S.mixer.count + Number(step.dataset.step)));
+    S.mixer.count = Math.max(1, Math.min(12, S.mixer.count + Number(step.dataset.step)));
     if (S.mixerResults) S.mixerResults = generate();
     render();
     return;

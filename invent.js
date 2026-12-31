@@ -133,6 +133,7 @@ mod|5|3|0|เบียร์|beer,เบียร์
 mod|5|6|0.2|ไซเดอร์|cider,ไซเดอร์
 mod|68|0|0|แอ็บซินธ์|absinthe,แอ็บซินธ์
 fizz|0|0|0|โซดา|soda,soda water,sparkling water,น้ำโซดา,โซดา
+fizz|0|10|0.15|สไปรท์|sprite,สไปรท์,น้ำสไปรท์
 fizz|0|9|0.1|จินเจอร์เบียร์|ginger beer,จินเจอร์เบียร์
 fizz|0|9|0.05|จินเจอร์เอล|ginger ale,จินเจอร์เอล
 fizz|0|10.6|0.1|โคล่า|cola,coke,โคล่า
@@ -315,6 +316,75 @@ const INV_STYLES = {
     slots: { acid: 0, sweet: 0, mod: 30, juice: 0, fizz: 60, aroma: 0, bitter: 0 },
     why: 'สปริตซ์อาศัยความขมของลิเคียวกับฟองโซดา ไม่ต้องใช้น้ำเชื่อม'
   },
+  /* the four shapes the composed set needs; they are only used by the composer, so the
+     library picker keeps behaving exactly as it did */
+  fizz: {
+    band: [8, 13], dil: 1.08, method: 'shake', glasses: ['Collins', 'Highball'], base: [40, 55],
+    slots: { acid: 20, sweet: 15, mod: 0, juice: 0, fizz: 60, aroma: 0, bitter: 0 }, composeOnly: true,
+    why: 'ฟิซซ์คือซาวร์ที่เติมโซดาแรงดันสูงตอนเสิร์ฟ เขย่าส่วนที่เหลือแล้วเติมโซดาให้เต็มแก้ว'
+  },
+  smash: {
+    band: [18, 24], dil: 1.2, method: 'shake', glasses: ['Rocks'], base: [50, 65],
+    slots: { acid: 15, sweet: 12, mod: 0, juice: 0, fizz: 0, aroma: 1, bitter: 0 }, composeOnly: true,
+    why: 'สแมชคือซาวร์ที่โขลกสมุนไพรหรือสไปซ์กับน้ำเชื่อมในแก้ว แล้วเขย่ากับเหล้าและมะนาว'
+  },
+  rickey: {
+    band: [10, 15], dil: 1.05, method: 'build', glasses: ['Highball', 'Collins'], base: [45, 55],
+    slots: { acid: 20, sweet: 0, mod: 0, juice: 0, fizz: 60, aroma: 0, bitter: 0 }, noSweet: true, composeOnly: true,
+    why: 'ริคกี้คือเหล้ากับมะนาวและโซดา ไม่ใส่น้ำเชื่อม จึงแห้งและสั้นกว่ารสอื่น'
+  },
+  julep: {
+    band: [22, 30], dil: 1.15, method: 'build', glasses: ['Julep cup', 'Rocks'], base: [60, 70],
+    slots: { acid: 0, sweet: 10, mod: 0, juice: 0, fizz: 0, aroma: 1, bitter: 0 }, composeOnly: true,
+    why: 'จูเลปคือเหล้ากับน้ำเชื่อมและสมุนไพรบนน้ำแข็งบด คนให้เย็นจัด ไม่เจือจางเร็ว'
+  },
+  /* shapes the composer uses when the set carries no soda and no bitters: the seven subsets
+     the rule names, each with its own strength band, so nine drinks exist for every set */
+  v_sour_up: {
+    band: [16, 21], dil: 1.22, method: 'shake', glasses: ['Coupe'], base: [45, 65],
+    slots: { acid: 22, sweet: 16, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 }, composeOnly: true,
+    why: 'ซาวร์ขึ้นแก้ว เขย่ากับน้ำแข็งแล้วกรอง ไม่ใส่น้ำแข็งในแก้ว'
+  },
+  v_sour_rocks: {
+    band: [14, 20], dil: 1.24, method: 'shake', glasses: ['Rocks'], base: [45, 60],
+    slots: { acid: 20, sweet: 14, mod: 0, juice: 0, fizz: 0, aroma: 0, bitter: 0 }, composeOnly: true,
+    why: 'ซาวร์เสิร์ฟบนน้ำแข็งก้อนใหญ่ เจือจางช้ากว่าและดื่มได้นานกว่า'
+  },
+  v_sour_spice: {
+    band: [15, 21], dil: 1.22, method: 'shake', glasses: ['Coupe', 'Rocks'], base: [45, 60],
+    slots: { acid: 20, sweet: 14, mod: 0, juice: 0, fizz: 0, aroma: 1, bitter: 0 }, composeOnly: true,
+    why: 'ซาวร์ที่ใส่สมุนไพรหรือสไปซ์ลงไปเขย่าด้วย กลิ่นจึงมาจากของจริง ไม่ใช่จากไซรัป'
+  },
+  v_juice_sour: {
+    band: [13, 19], dil: 1.25, method: 'shake', glasses: ['Coupe', 'Rocks'], base: [45, 60],
+    slots: { acid: 15, sweet: 12, mod: 0, juice: 30, fizz: 0, aroma: 0, bitter: 0 }, composeOnly: true,
+    why: 'เหล้า มะนาว น้ำผลไม้ และน้ำเชื่อม เขย่าให้เย็น เป็นโครงเดียวกับซาวร์ที่ยาวขึ้น'
+  },
+  v_tiki_juice: {
+    band: [11, 16], dil: 1.25, method: 'shake', glasses: ['Hurricane', 'Collins'], base: [40, 55],
+    slots: { acid: 20, sweet: 15, mod: 0, juice: 45, fizz: 0, aroma: 0, bitter: 0 }, composeOnly: true,
+    why: 'น้ำผลไม้เป็นตัวนำ ใส่เหล้าน้อยลงเพื่อให้ดีกรีอยู่ในช่วงที่ดื่มได้'
+  },
+  v_spice_lime: {
+    band: [16, 24], dil: 1.2, method: 'shake', glasses: ['Coupe', 'Rocks'], base: [50, 65],
+    slots: { acid: 15, sweet: 0, mod: 0, juice: 0, fizz: 0, aroma: 1, bitter: 0 }, noSweet: true, composeOnly: true,
+    why: 'มะนาวกับสไปซ์ ไม่มีน้ำเชื่อม จึงแห้งและคม'
+  },
+  v_spice_syrup: {
+    band: [20, 28], dil: 1.18, method: 'stir', glasses: ['Rocks'], base: [55, 70],
+    slots: { acid: 0, sweet: 10, mod: 0, juice: 0, fizz: 0, aroma: 1, bitter: 0 }, composeOnly: true,
+    why: 'เหล้า สไปซ์ และน้ำเชื่อม คนบนน้ำแข็ง เป็นแก้วสั้นที่ไม่มีกรด'
+  },
+  v_spice_only: {
+    band: [30, 40], dil: 1.16, method: 'stir', glasses: ['Rocks'], base: [60, 75],
+    slots: { acid: 0, sweet: 0, mod: 0, juice: 0, fizz: 0, aroma: 1, bitter: 0 }, noSweet: true, composeOnly: true,
+    why: 'เหล้ากับสไปซ์เท่านั้น สั้นและแรงที่สุดในชุด'
+  },
+  v_juice_only: {
+    band: [9, 15], dil: 1.15, method: 'build', glasses: ['Highball', 'Collins'], base: [45, 60],
+    slots: { acid: 0, sweet: 0, mod: 0, juice: 60, fizz: 0, aroma: 0, bitter: 0 }, noSweet: true, composeOnly: true,
+    why: 'เหล้ากับน้ำผลไม้ ไม่มีกรดและน้ำเชื่อม เป็นแก้วยาวที่เบาที่สุด'
+  },
   mule: {
     band: [8, 12], dil: 1.08, method: 'build', glasses: ['Copper mug', 'Highball'], base: [40, 55],
     slots: { acid: 15, sweet: 0, mod: 0, juice: 0, fizz: 90, aroma: 0, bitter: 0 },
@@ -322,8 +392,12 @@ const INV_STYLES = {
   }
 };
 const GLASS_CAP = { 'Coupe': 130, 'Copita': 100, 'Rocks': 200, 'Highball': 280, 'Collins': 330, 'Hurricane': 380, 'Tiki mug': 340, 'Copper mug': 280, 'Toddy': 200 };
-const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', sf_manhattan: 'สปิริตฟอร์เวิร์ด แมนฮัตตัน', sf_boulevardier: 'สปิริตฟอร์เวิร์ด บูลวาร์ดิเยร์', sf_rye_rock: 'สปิริตฟอร์เวิร์ด รมควัน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล' };
-const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', sf_manhattan: 'Spirit-forward, Manhattan', sf_boulevardier: 'Spirit-forward, Boulevardier', sf_rye_rock: 'Spirit-forward, smoky rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule' };
+const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', sf_manhattan: 'สปิริตฟอร์เวิร์ด แมนฮัตตัน', sf_boulevardier: 'สปิริตฟอร์เวิร์ด บูลวาร์ดิเยร์', sf_rye_rock: 'สปิริตฟอร์เวิร์ด รมควัน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล', fizz: 'ฟิซซ์', smash: 'สแมช', rickey: 'ริคกี้', julep: 'จูเลป',
+  v_sour_up: 'ซาวร์ ขึ้นแก้ว', v_sour_rocks: 'ซาวร์ บนน้ำแข็ง', v_sour_spice: 'ซาวร์ ใส่สไปซ์', v_juice_sour: 'ซาวร์ น้ำผลไม้',
+  v_tiki_juice: 'ติกิ น้ำผลไม้', v_spice_lime: 'มะนาวกับสไปซ์', v_spice_syrup: 'สไปซ์กับน้ำเชื่อม', v_spice_only: 'เหล้ากับสไปซ์', v_juice_only: 'เหล้ากับน้ำผลไม้' };
+const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', sf_manhattan: 'Spirit-forward, Manhattan', sf_boulevardier: 'Spirit-forward, Boulevardier', sf_rye_rock: 'Spirit-forward, smoky rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule', fizz: 'Fizz', smash: 'Smash', rickey: 'Rickey', julep: 'Julep',
+  v_sour_up: 'Sour, up', v_sour_rocks: 'Sour on the rocks', v_sour_spice: 'Sour with spice', v_juice_sour: 'Juice sour',
+  v_tiki_juice: 'Tiki juice', v_spice_lime: 'Lime and spice', v_spice_syrup: 'Spice and syrup', v_spice_only: 'Spirit and spice', v_juice_only: 'Spirit and juice' };
 
 /* ---------------- read the user's ingredients ---------------- */
 function invParse(raws) {
@@ -390,7 +464,10 @@ function invParseSlots() {
       notes.push({ k: 'wrongkind', raw, slot: k, got: e.r });
       return;
     }
-    if (k === 'syrup' && e && !(e.own || /^น้ำเชื่อม$/.test(e.th))) {
+    /* every syrup the app knows can build a drink; the user's stock list is a reminder of what
+       the bar holds, not a reason to throw a real syrup away. Only a syrup the app does not
+       know at all is refused, and then it says so. */
+    if (k === 'syrup' && !e) {
       notes.push({ k: 'notinstock', raw, slot: k });
       return;
     }
@@ -398,6 +475,8 @@ function invParseSlots() {
     const en = e ? (e.keys[0] || e.th) : raw;
     let c = { raw, th, en, r: 'juice', abv: 0, sugar: 9, acid: 0.3, slot: k };
     if (e) c = { raw, th, en, r: e.r, abv: e.abv, sugar: e.sugar, acid: e.acid, e, slot: k };
+    /* the field decides the kind: a fruit juice typed into the juice field is the juice,
+       even though the lexicon files every fruit under acid */
     /* keep what he actually typed: the lexicon may shorten วิสกี้พีต to วิสกี้, and the
        modifier is what tells the app which bottle he means */
     if (raw) c.typedRaw = raw;
@@ -405,7 +484,9 @@ function invParseSlots() {
     else if (k === 'sec') { c.r = 'mod'; c.abv = e ? (e.abv || 0) : 20; c.sugar = e ? e.sugar : 25; c.acid = e ? e.acid : 0; }
     else if (k === 'syrup') { c.r = 'sweet'; c.abv = e ? e.abv : 0; c.sugar = e ? e.sugar : 50; c.acid = e ? e.acid : 0; }
     else if (k === 'puree') { c.r = 'juice'; c.abv = e ? e.abv : 0; c.sugar = (e ? e.sugar : 12) + 5; c.acid = e ? e.acid : 0.15; c.puree = true; c.th = e ? e.th + ' (เพียวเร่)' : raw; }
-    else if (k === 'juice' && e) c.r = e.r === 'aroma' ? 'aroma' : (e.r === 'acid' || e.r === 'juice' ? e.r : 'juice');
+    /* a fruit juice typed into the juice field is the juice of the drink, even though the
+       lexicon files every fruit under acid; the field decides the kind */
+    else if (k === 'juice' && e) c.r = e.r === 'aroma' ? 'aroma' : 'juice';
     if (!e) notes.push({ k: 'unknown', raw, r: c.r, slot: k });
     comps.push(c);
   });
@@ -583,7 +664,7 @@ function invNamedBottle() {
 
 /* ---------------- assemble one drink ---------------- */
 function invPickStyles(band, glasses, dirs, comps) {
-  const keys = Object.keys(INV_STYLES);
+  const keys = Object.keys(INV_STYLES).filter(k => !INV_STYLES[k].composeOnly);
   /* the base decides which spirit-forward shapes make sense: rye gets Manhattan, Boulevardier and
      a smoky rock; gin keeps its own three. Without this a rye set is the gin set with a new label. */
   const baseComp = comps.filter(c => c.r === 'base')[0];
@@ -978,7 +1059,11 @@ function invName(d, dirs) {
   }
   const named = d.parts.filter(p => !p.auto);
   const aroma = named.filter(p => p.role === 'aroma' || p.role === 'accent')[0];
-  const fruit = named.filter(p => p.role === 'acid' || p.role === 'juice')[0];
+  /* the title has to name the fruit that is actually in the glass: the lime is the acid every
+     sour carries, so it only names the drink when there is no other fruit in it */
+  const fruit = named.filter(p => p.role === 'juice')[0]
+    || named.filter(p => (p.role === 'acid') && !/^มะนาว$|^lime$/i.test(String(p.th || p.en || '')))[0]
+    || named.filter(p => p.role === 'acid')[0];
   const mod = named.filter(p => p.role === 'mod')[0];
   const pickEn = [], pickTh = [];
   if (aroma) { pickEn.push(invTitleWord(aroma.en || aroma.th)); pickTh.push(aroma.th); }
@@ -1158,7 +1243,13 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
       ? 'a big rock keeps it cold and dilutes it slowly, so the strength opens as you drink'
       : 'served with no ice in a chilled glass, so the strength and the aroma stay intact to the last sip';
   }
-  invTuneSweet(d, dirs);
+  if (INV_STYLES[styleKey] && INV_STYLES[styleKey].noSweet) {
+    /* a rickey is dry by definition: it may not gain syrup to balance it */
+    d.parts = d.parts.filter(p => p.role !== 'sweet');
+    d.sweetSource = 'none';
+  } else {
+    invTuneSweet(d, dirs);
+  }
   invResolve(d);
   const shrunk = invFitGlass(d);
   const bal = invBalance(d, dirs);
@@ -1177,6 +1268,87 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   d.why = bothLangs(() => invWhyList(d, bal, dirs, comps));
   d.index = i;
   return d;
+}
+/* ---------- compose a set into distinct drinks, one per family ----------
+   The parent's rule: one bottle + lime + a fruit juice + a spice + a syrup has to answer with
+   nine drinks, and they have to differ in structure, not in name. Each family carries its own
+   strength band and slot volumes, so the proportions come from the sugar and acid numbers of
+   the ingredients, never from a random pick. Every part must be inside the set the user gave. */
+/* Syrup and juice have to belong together. The rule is deliberately conservative: a pairing
+   is refused when the two carry the same fruit, when a dessert syrup meets a vegetable or a
+   sharp citrus, and otherwise allowed. A refusal is never replaced with another ingredient. */
+const PAIR_DESSERT = /คุกกี้|cookie|ชีสเค้ก|cheesecake|ป๊อปคอร์น|popcorn|บัตเตอร์สก็อตช์|butterscotch|ทิรามิสุ|tiramisu|บรูเล|br[uû]l[eé]e|ไวต์ช็อกโกแลต|white chocolate|บับเบิลกัม|bubble ?gum|แอปเปิลพาย|apple pie|ฟรอสต์มินต์|frost ?mint|ช็อกโกแลต|chocolate|กาแฟ|coffee|ทอฟฟี่|toffee|สโมกโอ๊ค|smoked oak/;
+const PAIR_SHARP = /มะนาว|เลมอน|lime|lemon|เกรปฟรุต|grapefruit|ส้มโอ|pomelo|ยูซุ|yuzu|มะกรูด|kaffir|มะขาม|tamarind|แครนเบอร์รี|cranberry|ราสเบอร์รี|raspberry|บลูเบอร์รี|blueberry|แบล็กเบอร์รี|blackberry|น้ำส้มสายชู|vinegar/;
+const PAIR_VEG = /แตงกวา|cucumber|มะเขือเทศ|tomato|แครอท|carrot|บีทรูท|beet|ผักชี|coriander|ขึ้นฉ่าย|celery/;
+const PAIR_DESSERT_FRIEND = /สับปะรด|pineapple|กล้วย|banana|มะพร้าว|coconut|กาแฟ|coffee|ช็อกโกแลต|chocolate|ส้ม|orange|วานิลลา|vanilla/;
+function invPairOK(juiceTh, syrupTh) {
+  const j = String(juiceTh || ''), y = String(syrupTh || '');
+  if (!j || !y) return true;
+  /* the same fruit twice is a duplicate, not a pairing */
+  const jn = j.replace(/^น้ำ/, ''), yn = y.replace(/^น้ำเชื่อม/, '').replace(/^ไซรัป/, '');
+  if (jn && yn && (jn.indexOf(yn) >= 0 || yn.indexOf(jn) >= 0)) return false;
+  if (PAIR_DESSERT.test(y)) {
+    if (PAIR_VEG.test(j) || PAIR_SHARP.test(j)) return false;
+    return PAIR_DESSERT_FRIEND.test(j);
+  }
+  if (PAIR_VEG.test(j) && /อบเชย|cinnamon|กานพลู|clove/.test(y)) return false;
+  return true;
+}
+function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
+  const fams = ['v_sour_up', 'v_sour_rocks', 'v_sour_spice', 'v_juice_sour', 'v_tiki_juice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sour', 'smash', 'julep', 'rocks', 'tiki', 'collins', 'fizz', 'highball', 'mule', 'rickey'];
+  const isLime = c => /^มะนาว$|^lime$/i.test(String((c && (c.th || c.raw)) || ''));
+  const limes = comps.filter(c => c && isLime(c));
+  const juices = comps.filter(c => c && (c.r === 'juice' || (c.r === 'acid' && !isLime(c))));
+  const spices = comps.filter(c => c && (c.r === 'aroma' || c.r === 'other'));
+  const fizzes = comps.filter(c => c && c.r === 'fizz');
+  const seen = Object.assign({}, usedSig || {});
+  const out = [];
+  /* nine is the floor for the smallest set, never a ceiling: a set that carries more
+     ingredients gets more cards, so the ceiling is only there to stop a runaway loop */
+  const limit = Math.max(9, want) + fams.length * 4;
+  for (const k of fams) {
+    const st = INV_STYLES[k];
+    if (!st || st.sf) continue;
+    const sl = st.slots || {};
+    if (sl.fizz > 0 && !fizzes.length) continue;
+    if (sl.acid > 0 && !limes.length && !juices.length) continue;
+    if (sl.juice > 0 && !juices.length) continue;
+    if (sl.aroma > 0 && !spices.length) continue;
+    const juiceList = juices.length ? juices : [null];
+    const spiceList = spices.length ? spices : [null];
+    for (const j of juiceList) {
+      for (const sp of spiceList) {
+        if (out.length >= limit) return out;
+        const use = comps.filter(c => c && (c.r === 'base' || c.r === 'sweet' || isLime(c)))
+          .concat(j ? [j] : [])
+          .concat(sp ? [sp] : [])
+          .concat(sl.fizz > 0 ? fizzes : []);
+        const band = { lo: st.band[0], hi: st.band[1], any: false };
+        let d = null;
+        try { d = invMake(out.length, k, base, use, dirs, band, glasses, out.length); } catch (e) { d = null; }
+        if (!d || !d.parts || !d.parts.length) continue;
+        /* the card has to use the juice and the spice it was built for, or it is the same
+           drink as the previous one with a different label */
+        const hasPart = p => d.parts.some(x => normIng(x.th) === normIng(p.th));
+        if (j && !hasPart(j)) continue;
+        if (sp && !hasPart(sp)) continue;
+        if (typeof rxPartAllowed === 'function' && d.parts.some((p, i) => i > 0 && !rxPartAllowed(p))) continue;
+        const abv = (d.bal && d.bal.abv) || 0;
+        if (abv < st.band[0] - 1.2 || abv > st.band[1] + 1.2) continue;
+        /* a sour with a lot of acid and nothing sweet in it is not balanced */
+        if (d.bal && d.bal.acidEq > 25 && d.bal.sugar < 4) continue;
+        /* and a syrup is only paired with a juice it belongs with */
+        if (j && !invPairOK(j.th, (comps.filter(c => c && c.r === 'sweet')[0] || {}).th)) continue;
+        const sig = d.name + '|' + d.parts.map(p => p.th + p.ml).join(',');
+        if (seen[sig]) continue;
+        seen[sig] = 1;
+        d.invented = true;
+        d.family = k;
+        out.push(d);
+      }
+    }
+  }
+  return out;
 }
 function invNoteText(d, band, comps) {
   const out = [];
@@ -1360,6 +1532,10 @@ function invAcidWord(b) {
 }
 function invCard(d, i) {
   const mlTxt = p => p.dash ? p.ml + g2(' แดช', ' dash') : p.ml + ' ' + g2('มล.', 'ml');
+  /* a drink this app assembled is never called a classic, and a published recipe says so */
+  const originBadge = d.invented
+    ? `<div class="mixnote" style="margin:0 0 6px"><span class="chip gold">${esc(g2('สูตรที่แอปคิด', 'Composed by the app'))}</span> <span class="chip">${esc(g2(STYLE_TH[d.family] || '', STYLE_EN[d.family] || ''))}</span></div>`
+    : (d.classic ? `<div class="mixnote" style="margin:0 0 6px"><span class="chip">${esc(g2('คลาสสิกที่ตรงเงื่อนไข', 'Classic that fits'))}</span></div>` : '');
   /* the role column names what the thing is, not the slot it came from: orgeat and syrup are
      sweeteners, not liqueurs, whatever part of the glass they fill */
   const roleOf = p => {
@@ -1462,7 +1638,13 @@ function invResultsHTML() {
       : '';
     return `<div class="empty">${esc(gap || u('inv.empty'))}${box}${offer}${dirOffer}</div>`;
   }
-  return short + bandNote + offerChip + list.map(invCard).join('');
+  /* a set can answer with a hundred cards now: draw a page at a time, never the whole list */
+  const page = Math.max(12, Number(S.invShown) || 12);
+  const shownList = list.length > page ? list.slice(0, page) : list;
+  const more = list.length > shownList.length
+    ? `<div style="margin:14px 0 0"><button type="button" class="chip gold" data-more="${Math.min(list.length, shownList.length + 12)}">${esc(g2('โหลดอีก 12 ใบ (แสดง ' + shownList.length + ' จาก ' + list.length + ')', 'Load 12 more (' + shownList.length + ' of ' + list.length + ')'))}</button></div>`
+    : '';
+  return short + bandNote + offerChip + shownList.map(invCard).join('') + more;
 }
 
 /* ---------------- suggestions drawn from the bottle's own pairings ---------------- */
