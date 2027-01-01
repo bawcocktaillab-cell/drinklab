@@ -440,7 +440,7 @@ SPIRITS.forEach((base, bi) => {
         try { S.mixer.strs = [off.band]; alt = invAll() || []; } catch (e) { alt = []; }
         S.mixer.strs = saveStrs;
         if (!alt.length) bump('offer', 'offer-empty', `${base} · ${dirs.join('+') || 'none'} · ${strs[0] || 'any'}`, `suggests ${off.label} but that band returns nothing`);
-        else if (!alt.some(c => c.name === off.name)) bump('offer', 'offer-wrong-name', `${base} · ${dirs.join('+') || 'none'} · ${strs[0] || 'any'}`, `suggests "${off.name}", which that band does not return`);
+        else if (!alt.some(c => c.name === off.name)) { if (process.env.OFFERDBG) console.log('ODBG band=' + off.band + ' want=' + off.name + ' got=' + JSON.stringify(alt.map(c => c.name + (c.near ? '(near)' : '')))); bump('offer', 'offer-wrong-name', `${base} · ${dirs.join('+') || 'none'} · ${strs[0] || 'any'}`, `suggests "${off.name}", which that band does not return`); }
       }
       /* the line above the cards has to count the cards under it */
       if (shortLine && !RX_PROBE_LINE(shortLine.th, out.length))

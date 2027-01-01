@@ -1606,8 +1606,8 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
   const cached = RX_SPREAD_MEMO[mkKey];
   if (cached) return cached.slice(0, Math.max(1, want));
   const D = dirs || [];
-  const target = Math.min(cap && cap > 0 ? cap : 40, Math.max(1, want));
-  const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา'];
+  const target = Math.min(cap && cap > 0 ? cap : 60, Math.max(1, want));
+  const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา', 'น้ำเชื่อมราสเบอร์รี', 'น้ำเชื่อมมะขาม'];
   const CUTS = ['โซดา', 'โทนิก', 'จินเจอร์เบียร์', 'สไปรท์'];
   const pick = (name, role) => {
     const h = ilxFind(name).filter(x => x.e.r === role)[0];
@@ -1616,10 +1616,10 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
   };
   const sweetObjs = SWEETS.map(n => pick(n, 'sweet')).filter(Boolean);
   const cutObjs = CUTS.map(n => pick(n, 'fizz')).filter(Boolean);
-  const acids = ['มะนาว', 'เลมอน', 'มะนาวควาย', 'มะกรูด'].map(n => pick(n, 'acid')).filter(Boolean);
+  const acids = ['มะนาว', 'เลมอน', 'มะนาวควาย', 'มะกรูด', 'ยูซุ'].map(n => pick(n, 'acid')).filter(Boolean);
   const juices = ILX_JUICE_POOL.sharp.concat(ILX_JUICE_POOL.mid, ILX_JUICE_POOL.sweet)
     .map(e => ({ th: e.th, raw: e.th, r: 'juice', abv: 0, sugar: e.sugar || 0, acid: e.acid || 0 }))
-    .slice(0, 16);
+    .slice(0, 20);
   const shapes = ['rocks', 'sour', 'highball', 'collins', 'fizz', 'mule', 'rickey', 'smash',
     'julep', 'tiki', 'spritz', 'v_sour_up', 'v_sour_rocks', 'v_tiki_juice', 'v_juice_sour', 'sf_float',
     'v_sour_egg', 'v_sour_spice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sf_up'];
@@ -1638,12 +1638,14 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
     if (out.length >= target) break;
     const st = INV_STYLES[shape];
     if (!st) continue;
+    let shapeTries = 0;
     for (const juice of (st.slots && st.slots.juice > 0 ? juices : [null])) {
       if (out.length >= target) break;
       for (const sweet of sweetObjs) {
         if (out.length >= target) break;
         for (const cut of (st.slots && st.slots.fizz > 0 ? cutObjs : [null])) {
-          if (out.length >= target) break;
+          if (out.length >= target || shapeTries >= 34) break;
+          shapeTries++;
           if (tries >= Math.max(24, 20 * target)) break;
           const comps = [Object.assign({}, baseObj, { r: 'base' })];
           (extraComps || []).forEach(c => { if (c && c.r !== 'base') comps.push(c); });
@@ -1669,7 +1671,7 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
           /* two cards with the same menu name are one card with a different splash: the list
              is meant to read as different drinks, so a name is used once (v455) */
           if (usedNames[c.name]) continue;
-          if ((perShape[shape] || 0) >= 4) continue;
+          if ((perShape[shape] || 0) >= 6) continue;
           seen[sig] = 1;
           usedNames[c.name] = 1;
           perShape[shape] = (perShape[shape] || 0) + 1;

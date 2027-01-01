@@ -518,6 +518,7 @@ const RX_SPIRIT_LABEL = {
 /* how a smoky build is made without dragging agave into a whisky drink */
 /* set while a probe build runs: it must not offer a suggestion of its own */
 let RX_PROBE = false;
+let RX_OFFER = false;   /* an offer probe: build like the page does, but do not set an offer */
 /* true while a suggestion chip is being worked out: the probe may use nearest cards but
    must not look for a chip of its own */
 let RX_IN_CHIP = false;
@@ -1752,7 +1753,7 @@ function invFromLibrary() {
   S.invAddOffer = null;
   /* a probe build (a chip or a header count) must not wipe the suggestion the build on
      screen has already earned */
-  if (!(RX_IN_CHIP || RX_PROBE)) S.invDirOffer = null;
+  if (!(RX_IN_CHIP || RX_PROBE || RX_OFFER)) S.invDirOffer = null;
   const dirs = (S.mixer.dirs || []).slice();
   const rawBand = strBand(S.mixer.strs);
   const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
@@ -2067,8 +2068,12 @@ function invFromLibrary() {
       RX_IN_CHIP = true;
       try {
         S.mixer.dirs = (cand.setDirs !== undefined) ? (cand.setDirs === '' ? [] : [cand.setDirs]) : dirs.filter(x => x !== cand.dir && x !== cand.dir2);
-        const got = invFromLibrary() || [];
-        ok = got.some(c => c.name === cand.name && !c.near);
+        /* the target build is asked through invAll, so the chip carries the same name the
+           page will print after the title guard has run (v458) */
+        const got = (typeof invAll === 'function' ? invAll() : invFromLibrary()) || [];
+        const hit = got.filter(c => c && !c.near && c.name === cand.name)[0] || got.filter(c => c && !c.near)[0];
+        if (hit) cand.name = hit.name;
+        ok = !!hit;
       } catch (e) { ok = false; }
       RX_IN_CHIP = false;
       S.mixer.dirs = saveDirs3; S.invResults = saveRes; S.invGap = saveGap; S.invShort = saveShort;
@@ -2189,7 +2194,7 @@ function invFromLibrary() {
   }
   /* an empty page always carries one suggestion it can keep: the simplest build that
      really returns an exact card, checked here before it is offered */
-  if (!out.length && !S.invDirOffer && !RX_PROBE) {
+  if (!out.length && !S.invDirOffer && !RX_PROBE && !RX_OFFER) {
     const anyB = { lo: 0, hi: 99, any: true };
     const bTry = (d2, band2) => {
       const b2 = Object.assign({}, build, { dirs: d2, band: band2 });
@@ -2226,7 +2231,7 @@ function invFromLibrary() {
      must contain, then the app fills it (v453) */
   const bareBuild = comps.filter(Boolean).every(c => c.r === 'base' || c.r === 'mod');
   /* a bottle and nothing else is not a three-card question: the page offers the spread */
-  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 40);
+  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 60);
   if (bareBuild && out.length < bareTarget && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
     try {
       const hasBase0 = comps.some(c => c && c.r === 'base');
@@ -2238,7 +2243,7 @@ function invFromLibrary() {
       if (hasBase0 && !twoBases && spreadOn && typeof rxShelfSpread === 'function') {
         /* one bottle typed: the shelf answers with a long list, not one card */
         const boS = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
-        const spread = rxShelfSpread(Math.max(want - out.length, 40), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
+        const spread = rxShelfSpread(Math.max(want - out.length, 60), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
         spread.forEach(c => out.push(c));
       } else if (hasBase0) {
         const baseObj0 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
@@ -2418,11 +2423,13 @@ function invFromLibrary() {
       const saveStrs = S.mixer.strs, saveShort = S.invShort, saveGap = S.invGap, saveRes = S.invResults;
       let card = null;
       try {
-        S.mixer.strs = [k]; RX_PROBE = true;
-        const alt = invFromLibrary() || [];
-        if (alt.length) card = alt[0];
+        S.mixer.strs = [k]; RX_OFFER = true;
+        /* the strength chip carries the name the page will print, guard included, and the
+           probe must build the same cards the page builds (v458) */
+        const alt = (typeof invAll === 'function' ? invAll() : invFromLibrary()) || [];
+        if (alt.length) card = alt.filter(c => c && !c.near)[0] || null;
       } catch (e) { card = null; }
-      RX_PROBE = false; S.mixer.strs = saveStrs;
+      RX_OFFER = false; S.mixer.strs = saveStrs;
       S.invShort = saveShort; S.invGap = saveGap; S.invResults = saveRes; S.invBandOffer = null;
       return card;
     };
