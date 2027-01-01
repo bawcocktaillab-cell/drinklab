@@ -1822,6 +1822,29 @@ function invFromLibrary() {
     }
   }
   if (!fam) {
+    /* no bottle named at all: the taste and the strength are the whole build, so every bottle
+       on the shelf that fits the profile gets its own glass (v453) */
+    if (!typedTh && !named && !comps.some(c => c && c.r === 'base') && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined' && S.bar && S.bar.length) {
+      const outN = [], seenN = {};
+      try {
+        /* round robin by family, so the page shows whisky, gin, rum and the rest side by side
+           instead of nine whiskies in a row */
+        const bucket = {};
+        S.bar.forEach(bN => { const fN = BOTTLE_CAT_FAM[bN.cat] || ''; if (fN) { (bucket[fN] = bucket[fN] || []).push(bN); } });
+        const famsN = ['vodka', 'gin', 'rum', 'whisky', 'agave', 'brandy', 'sake', 'soju', 'grappa'].filter(f => bucket[f]);
+        let rot = 0;
+        for (let round = 0; outN.length < want && round < 4; round++) {
+          for (const fN of famsN) {
+            if (outN.length >= want) break;
+            const bN = bucket[fN][round];
+            if (!bN) continue;
+            const boN = { name: bN.name, abv: (typeof bN.abv === 'number' ? bN.abv : invAbvOf(bN)), bottle: true };
+            (rxComposeShape(want - outN.length, fN, boN, dirs, band, glasses, comps, rot++) || []).forEach(c => { const sg = c.name + '|' + (c.parts || []).map(p => p.th + p.ml).join(','); if (!seenN[sg]) { seenN[sg] = 1; outN.push(c); } });
+          }
+        }
+      } catch (e) { }
+      if (outN.length) { S.invSpiritPick = null; S.invGap = null; S.invResults = outN; return outN; }
+    }
     const near = look.near.filter(x => RX_SPIRIT[x]);
     S.invSpiritPick = ['จิน', 'รัม', 'วิสกี้', 'เตกีลา', 'เมซกัล', 'คอนยัค', 'วอดก้า'];
     S.invGap = typedTh
@@ -2151,6 +2174,31 @@ function invFromLibrary() {
   /* the library answers with published recipes first; whatever it cannot answer, the app
      composes from the set itself, and the card says so in words */
   out.forEach(c => { if (!c.invented) c.classic = true; });
+  /* a build of taste + strength + bottle is a build too: the shape decides what the glass
+     must contain, then the app fills it (v453) */
+  const bareBuild = comps.filter(Boolean).every(c => c.r === 'base' || c.r === 'mod');
+  
+  if (bareBuild && out.length < want && (out.length === 0 || comps.some(c => c && c.r === 'mod')) && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
+    try {
+      const hasBase0 = comps.some(c => c && c.r === 'base');
+      if (hasBase0) {
+        const baseObj0 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
+        (rxComposeShape(want - out.length, fam, baseObj0, dirs, band, glasses, comps) || []).forEach(c => out.push(c));
+      } else if (S.bar && S.bar.length) {
+        /* no bottle typed: every bottle on the shelf that fits the profile gets its own glass */
+        const seenN0 = {};
+        out.forEach(c => { seenN0[c.name] = 1; });
+        for (const b0 of S.bar) {
+          if (out.length >= want) break;
+          const f0 = BOTTLE_CAT_FAM[b0.cat] || '';
+          if (!f0) continue;
+          const bo = { name: b0.name, abv: (typeof b0.abv === 'number' ? b0.abv : invAbvOf(b0)), bottle: true };
+          const made0 = rxComposeShape(want - out.length, f0, bo, dirs, band, glasses, comps) || [];
+          made0.forEach(c => { if (!seenN0[c.name]) { seenN0[c.name] = 1; out.push(c); } });
+        }
+      }
+    } catch (e) { }
+  }
   if (RX_SET && RX_SET.length && out.length < want && typeof invComposeSet === 'function') {
     const usedSig = {};
     out.forEach(c => { usedSig[c.name + '|' + c.parts.map(p => p.th + p.ml).join(',')] = 1; });
