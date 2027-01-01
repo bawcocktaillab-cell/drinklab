@@ -1539,11 +1539,22 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps, rot
   const HEAT = RX_SHAPE_CONST.HEAT;
   const base = (extraComps || []).filter(c => c && c.r === 'base')[0];
   /* a second spirit he named belongs in the glass too: it pours as a measured partner */
+  /* a second spirit he typed is a second spirit in the glass, not a liqueur, and it is poured
+     from a real bottle of its own kind (v466) */
   const given = (extraComps || []).filter(c => c && c.r !== 'base')
-    .concat((extraComps || []).filter(c => c && c.r === 'base' && c !== base).map(c => Object.assign({}, c, { r: 'mod' })));
+    .concat((extraComps || []).filter(c => c && c.r === 'base' && c !== base).map(c => Object.assign({}, c, { r: 'spirit2' })));
+  /* the row is poured from a real bottle of its own kind, and the name check reads that row */
+  const resolveGiven = c => {
+    try {
+      const bb = (typeof rxBottleForWord === 'function') ? rxBottleForWord(c.th || c.raw) : null;
+      if (bb && bb.bottle) return Object.assign({}, c, { th: bb.bottle.name, en: bb.bottle.name, abv: Number(bb.bottle.abv) || c.abv || 40 });
+    } catch (e) { }
+    return c;
+  };
+  const givenRows = given.map(resolveGiven);
   const compsFor = (b, withAcid, withJuice, withHeat) => {
     const out = b ? [b] : [];
-    given.forEach(c => { if (out.indexOf(c) < 0) out.push(c); });
+    givenRows.forEach(c => { if (out.indexOf(c) < 0) out.push(c); });
     const haveRole = r => out.some(c => c.r === r);
     if (withAcid && ACID && !haveRole('acid') && !haveRole('juice')) out.push(ACID);
     if (withJuice && JUICE && !haveRole('juice')) out.push(withJuice === 2 && JUICE2 ? JUICE2 : JUICE);
@@ -1566,7 +1577,7 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps, rot
     if ((c.bal.acidEq || 0) > 12 && sugarPer100(c) < 3) return false;
     if (has('spicy') && !c.parts.some(p => /ขิง|พริก|ginger|chilli|chili|pepper/i.test(String(p.th || '') + ' ' + String(p.en || '')))) return false;
     /* every spirit he named has to be in the glass: a second base he typed may not vanish */
-    const needNames = given.map(c => normIng(c.th));
+    const needNames = givenRows.map(c => normIng(c.th));
     const have = normIng((c.parts || []).map(p => p.th + ' ' + (p.en || '')).join(' '));
     if (needNames.some(n => n && have.indexOf(n) < 0)) return false;
     return true;
