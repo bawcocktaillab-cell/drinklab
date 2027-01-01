@@ -133,6 +133,7 @@ mod|5|3|0|เบียร์|beer,เบียร์
 mod|5|6|0.2|ไซเดอร์|cider,ไซเดอร์
 mod|68|0|0|แอ็บซินธ์|absinthe,แอ็บซินธ์
 fizz|0|0|0|โซดา|soda,soda water,sparkling water,น้ำโซดา,โซดา
+fizz|0|0|0|น้ำร้อน|hot water,น้ำร้อน,น้ำอุ่น|own|น้ำร้อนเจือจางและทำให้อุ่น ใช้ในเครื่องดื่มร้อน|Hot water dilutes and warms; it is what makes a drink hot
 fizz|0|10|0.15|สไปรท์|sprite,สไปรท์,น้ำสไปรท์
 fizz|0|9|0.1|จินเจอร์เบียร์|ginger beer,จินเจอร์เบียร์
 fizz|0|9|0.05|จินเจอร์เอล|ginger ale,จินเจอร์เอล
@@ -425,13 +426,19 @@ const INV_STYLES = {
     band: [8, 12], dil: 1.08, method: 'build', glasses: ['Copper mug', 'Highball'], base: [40, 55],
     slots: { acid: 15, sweet: 0, mod: 0, juice: 0, fizz: 90, aroma: 0, bitter: 0 },
     why: 'จินเจอร์เบียร์ให้น้ำตาลและความเผ็ดเอง จึงไม่ต้องเติมน้ำเชื่อม'
+  },
+  /* the hot one: spirit, lemon, honey and hot water in a heat-proof glass (v462) */
+  toddy: {
+    band: [9, 14], dil: 1.05, method: 'build', glasses: ['Toddy'], base: [40, 60], hot: true,
+    slots: { acid: 15, sweet: 20, mod: 0, juice: 0, fizz: 90, aroma: 0, bitter: 0 },
+    why: 'ท็อดดี้คือเหล้า น้ำผึ้ง มะนาว และน้ำร้อน เติมน้ำร้อนเป็นอย่างสุดท้ายเพื่อไม่ให้กลิ่นเหล้าหาย'
   }
 };
 const GLASS_CAP = { 'Coupe': 130, 'Copita': 100, 'Rocks': 200, 'Highball': 280, 'Collins': 330, 'Hurricane': 380, 'Tiki mug': 340, 'Copper mug': 280, 'Toddy': 200 };
-const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', sf_manhattan: 'สปิริตฟอร์เวิร์ด แมนฮัตตัน', sf_boulevardier: 'สปิริตฟอร์เวิร์ด บูลวาร์ดิเยร์', sf_rye_rock: 'สปิริตฟอร์เวิร์ด รมควัน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล', fizz: 'ฟิซซ์', smash: 'สแมช', rickey: 'ริคกี้', julep: 'จูเลป',
+const STYLE_TH = { sour: 'ซาวร์ เขย่า', collins: 'คอลลินส์ ยาว', highball: 'ไฮบอล', rocks: 'ร็อกส์ คน', sf_rocks: 'สปิริตฟอร์เวิร์ด ร็อกส์', sf_up: 'สปิริตฟอร์เวิร์ด อัพ', sf_bitter: 'สปิริตฟอร์เวิร์ด ขม', sf_manhattan: 'สปิริตฟอร์เวิร์ด แมนฮัตตัน', sf_boulevardier: 'สปิริตฟอร์เวิร์ด บูลวาร์ดิเยร์', sf_rye_rock: 'สปิริตฟอร์เวิร์ด รมควัน', tiki: 'ติกิ ปั่น', spritz: 'สปริตซ์', mule: 'มู้ล', fizz: 'ฟิซซ์', smash: 'สแมช', rickey: 'ริคกี้', julep: 'จูเลป', toddy: 'ท็อดดี้ ร้อน',
   v_sour_up: 'ซาวร์ ขึ้นแก้ว', v_sour_egg: 'ซาวร์ ไข่ขาว', v_sour_rocks: 'ซาวร์ บนน้ำแข็ง', v_sour_spice: 'ซาวร์ ใส่สไปซ์', v_juice_sour: 'ซาวร์ น้ำผลไม้',
   v_tiki_juice: 'ติกิ น้ำผลไม้', v_spice_lime: 'มะนาวกับสไปซ์', v_spice_syrup: 'สไปซ์กับน้ำเชื่อม', v_spice_only: 'เหล้ากับสไปซ์', v_juice_only: 'เหล้ากับน้ำผลไม้' };
-const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', sf_manhattan: 'Spirit-forward, Manhattan', sf_boulevardier: 'Spirit-forward, Boulevardier', sf_rye_rock: 'Spirit-forward, smoky rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule', fizz: 'Fizz', smash: 'Smash', rickey: 'Rickey', julep: 'Julep',
+const STYLE_EN = { sour: 'Sour', collins: 'Collins', highball: 'Highball', rocks: 'Rocks', sf_rocks: 'Spirit-forward, rocks', sf_up: 'Spirit-forward, up', sf_bitter: 'Spirit-forward, bitter', sf_manhattan: 'Spirit-forward, Manhattan', sf_boulevardier: 'Spirit-forward, Boulevardier', sf_rye_rock: 'Spirit-forward, smoky rocks', tiki: 'Tiki Punch', spritz: 'Spritz', mule: 'Mule', fizz: 'Fizz', smash: 'Smash', rickey: 'Rickey', julep: 'Julep', toddy: 'Toddy',
   v_sour_up: 'Sour, up', v_sour_egg: 'Egg white sour', v_sour_rocks: 'Sour on the rocks', v_sour_spice: 'Sour with spice', v_juice_sour: 'Juice sour',
   v_tiki_juice: 'Tiki juice', v_spice_lime: 'Lime and spice', v_spice_syrup: 'Spice and syrup', v_spice_only: 'Spirit and spice', v_juice_only: 'Spirit and juice' };
 
@@ -1235,6 +1242,11 @@ function invMethodText(d) {
       'Stir with ice for 20 s, then strain over one large cube');
     return g2('คนกับน้ำแข็ง 20 วินาที กรองลงแก้วที่แช่เย็น', 'Stir with ice for 20 s, strain into a chilled glass');
   }
+  /* a hot drink is built with hot water, never with ice or soda */
+  if (st.hot || d.parts.some(p => /น้ำร้อน|hot water/i.test(p.th || ''))) {
+    return g2('อุ่นแก้วด้วยน้ำร้อนก่อน เทเหล้าและน้ำผึ้งลงไป คนให้ละลาย เติมน้ำร้อนครั้งสุดท้าย แล้วบีบมะนาว',
+      'Warm the glass first, pour in the spirit and honey, stir to dissolve, top with hot water last and squeeze the lemon in');
+  }
   /* a built drink only talks about soda when soda is actually in the list */
   const hasFizz = d.parts.some(p => p.role === 'fizz' && p.ml > 0);
   if (!hasFizz) return g2('เติมน้ำแข็งเต็มแก้ว ตวงของเหลวเทลงไป คนเบา ๆ 1 ครั้ง',
@@ -1621,6 +1633,7 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
   const target = Math.min(cap && cap > 0 ? cap : 80, Math.max(1, want));
   const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา', 'น้ำเชื่อมราสเบอร์รี', 'น้ำเชื่อมมะขาม'];
   const CUTS = ['โซดา', 'โทนิก', 'จินเจอร์เบียร์', 'สไปรท์'];
+  const HOT = ['น้ำร้อน'];
   const pick = (name, role) => {
     const h = ilxFind(name).filter(x => x.e.r === role)[0];
     if (!h) return null;
@@ -1633,7 +1646,7 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
     .map(e => ({ th: e.th, raw: e.th, r: 'juice', abv: 0, sugar: e.sugar || 0, acid: e.acid || 0 }))
     .slice(0, 20);
   const shapes = ['rocks', 'sour', 'highball', 'collins', 'fizz', 'mule', 'rickey', 'smash',
-    'julep', 'tiki', 'spritz', 'v_sour_up', 'v_sour_rocks', 'v_tiki_juice', 'v_juice_sour', 'sf_float',
+    'julep', 'tiki', 'spritz', 'toddy', 'v_sour_up', 'v_sour_rocks', 'v_tiki_juice', 'v_juice_sour', 'sf_float',
     'v_sour_egg', 'v_sour_spice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sf_up'];
   const out = [], seen = {}, usedNames = {}, perShape = {};
   let tries = 0;
@@ -1655,7 +1668,7 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
       if (out.length >= target) break;
       for (const sweet of sweetObjs) {
         if (out.length >= target) break;
-        for (const cut of (st.slots && st.slots.fizz > 0 ? cutObjs : [null])) {
+        for (const cut of (st.slots && st.slots.fizz > 0 ? (st.hot ? HOT.map(n => pick(n, 'fizz')).filter(Boolean) : cutObjs) : [null])) {
           if (out.length >= target || shapeTries >= 40) break;
           shapeTries++;
           if (tries >= Math.max(24, 26 * target)) break;
