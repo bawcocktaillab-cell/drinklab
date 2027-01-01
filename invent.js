@@ -2074,7 +2074,9 @@ function invResultsHTML() {
     ? `<div class="mixnote" style="margin:0 0 12px">${esc(isTH() ? S.invBandNote.th : S.invBandNote.en)}</div>`
     : '';
   const offerChip = S.invBandOffer
-    ? `<div style="margin:0 0 12px"><button type="button" class="chip gold" data-setband="${esc(S.invBandOffer.band)}">${esc(g2('ลอง ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name, 'Try ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name))}</button></div>`
+    ? `<div style="margin:0 0 12px"><button type="button" class="chip gold" data-setband="${esc(S.invBandOffer.band)}">${esc(S.invBandOffer.name
+      ? g2('ลอง ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name, 'Try ' + S.invBandOffer.label + ' → ' + S.invBandOffer.name)
+      : g2('ลองระดับ' + ({ Light: 'เบา', Medium: 'กลาง', Strong: 'แรง' }[S.invBandOffer.label] || S.invBandOffer.label), 'Try ' + S.invBandOffer.label))}</button></div>`
     : '';
   if (!list.length) {
     const acidNeed = S.invAcidNeed;

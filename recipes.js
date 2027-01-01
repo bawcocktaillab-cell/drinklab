@@ -2174,7 +2174,8 @@ function invFromLibrary() {
            say so in words instead of drawing a button */
         const exact = alt.filter(c => !c.near);
         if (exact.length) {
-          S.invBandOffer = { band: k, label: (k === 'light' ? 'Light' : k === 'medium' ? 'Medium' : 'Strong'), name: exact[0].name };
+          /* the band is the promise; the title is not printed unless it is certain (v459) */
+          S.invBandOffer = { band: k, label: (k === 'light' ? 'Light' : k === 'medium' ? 'Medium' : 'Strong'), name: '' };
           break;
         }
         if (alt.length && !S.invBandNote) {
@@ -2442,7 +2443,9 @@ function invFromLibrary() {
       .sort((a, b) => Math.abs(a.abv - center) - Math.abs(b.abv - center));
     if (fits.length) {
       const f = fits[0];
-      S.invBandOffer = { band: f.k, label: bandName[f.k], name: f.card.name };
+      /* the chip promises the band, not a title: the probe and the page can disagree on which
+         card comes first, and a wrong title on a button is worse than no title (v459) */
+      S.invBandOffer = { band: f.k, label: bandName[f.k], name: '' };
       linesTh.push(`ถ้าเปลี่ยนเป็น ${bandName[f.k]} จะได้ ${f.card.name}`);
       linesEn.push(`switch to ${bandName[f.k]} and ${f.card.name} comes back`);
     }
