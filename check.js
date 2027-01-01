@@ -39,9 +39,10 @@ vm.runInContext(stubs, ctx);
 vm.runInContext(
   fs.readFileSync(path.join(ROOT, 'recipes.js'), 'utf8') + '\n' +
   fs.readFileSync(path.join(ROOT, 'invent.js'), 'utf8') +
-  '\n;globalThis.__api = { RX_LIB, RX_CAT_WORDS, rxParts, rxTotals, rxBottleFor, rxBottleForCategoryWord, rxEnName, invAll, strBand, rxVermouthBottle, rxPickBottle, rxHasDirection, rxIndexMatch };',
+  '\n;globalThis.__api = { invAllRaw: invAll, RX_LIB, RX_CAT_WORDS, rxParts, rxTotals, rxBottleFor, rxBottleForCategoryWord, rxEnName, invAll, strBand, rxVermouthBottle, rxPickBottle, rxHasDirection, rxIndexMatch };',
   ctx);
 if (process.env.NOSHAPE) vm.runInContext('globalThis.RX_NO_SHAPE=1', ctx);
+if (!process.env.SPREADFULL) vm.runInContext('globalThis.RX_SPREAD_CAP=6; globalThis.RX_SPREAD_EVERY=24', ctx);
 const { RX_LIB, rxParts, rxTotals, rxBottleFor, rxBottleForCategoryWord, rxEnName, invAll } = ctx.__api;
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/cats/search.json'), 'utf8'));
 S.bar = data.brands.map(b => ({ id: b.id, name: b.name, abv: b.abv, style: b.style, cat: b.cat, bot: b.bot }));
@@ -90,7 +91,7 @@ if (process.env.PROBE_BARE) {
   const dirs = (process.env.PROBE_DIRS || '').split(',').filter(Boolean);
   const strs = (process.env.PROBE_STRS || '').split(',').filter(Boolean);
   setComps([{ th: base, raw: base, r: 'base', abv: 40 }]);
-  S.mixer = { dirs: dirs, strs: strs, slots: { base: base }, others: [], ings: [], glass: [], count: 3 };
+  S.mixer = { dirs: dirs, strs: strs, slots: { base: base }, others: [], ings: [], glass: [], count: Number(process.env.PROBE_CNT || 3) };
   S.invResults = null; S.invGap = null; S.invShort = null; S.invSpiritPick = null; S.invBandOffer = null;
   let dbg = {};
   try {
@@ -104,6 +105,72 @@ if (process.env.PROBE_BARE) {
   try { made = vm.runInContext('rxComposeShape(3, "", {name:"' + base + '", abv: 40}, ' + JSON.stringify(dirs) + ', strBand(' + JSON.stringify(strs) + '), [], [{th:"' + base + '", raw:"' + base + '", r:"base", abv:40}])', ctx) || []; } catch (e) { made = ['ERR ' + e.message]; }
   const out = api.invAll() || [];
   console.log(JSON.stringify({ dbg, shapeN: made.length, shapeNames: made.map(c => (c && c.name) || String(c)), n: out.length, names: out.map(c => c.name + (c.near ? ' (near)' : '')), styles: out.map(c => c.styleKey), short: S.invShort && S.invShort.th, gap: S.invGap && S.invGap.th, dirOffer: !!S.invDirOffer, bandOffer: !!S.invBandOffer }, null, 1));
+  process.exit(0);
+}
+if (process.env.PROBE_SPREAD) {
+  const dirs = (process.env.PROBE_DIRS || '').split(',').filter(Boolean);
+  const strs = (process.env.PROBE_STRS || '').split(',').filter(Boolean);
+  const base = process.env.PROBE_SPREAD;
+  setComps([{ th: base, raw: base, r: 'base', abv: 40 }]);
+  S.mixer = { dirs: dirs, strs: strs, slots: { base: base }, others: [], ings: [], glass: [], count: Number(process.env.PROBE_CNT || 3) };
+  S.invResults = null; S.invGap = null; S.invShort = null; S.invSpiritPick = null; S.invBandOffer = null;
+  const t0 = Date.now();
+  const out = api.invAll() || [];
+  const ms = Date.now() - t0;
+  const SWEET = /น้ำเชื่อม|ไซรัป|น้ำผึ้ง|เกรนาดีน|น้ำตาล/;
+  const CUT = /โซดา|โทนิก|น้ำขิง|ginger beer|soda|tonic/i;
+  const rows = out.map(c => {
+    const parts = (c.parts || []).map(p => p.th + ' ' + p.ml);
+    const baseRow = (c.parts || [])[0];
+    const main = (c.parts || []).slice(1).filter(p => !SWEET.test(p.th) && !CUT.test(p.th) && !/มะนาว|เลมอน|มะนาวควาย/.test(p.th))[0];
+    const sweet = (c.parts || []).filter(p => SWEET.test(p.th))[0];
+    const cut = (c.parts || []).filter(p => CUT.test(p.th))[0];
+    return { name: c.name, shape: c.spreadShape || (c.classic ? 'library' : (c.styleKey || '?')), base: baseRow ? baseRow.th : '', main: main ? main.th : '-', sweet: sweet ? sweet.th : '-', cut: cut ? cut.th : '-', abv: c.bal ? Number(c.bal.abv.toFixed(1)) : null, parts: parts.join(', ') };
+  });
+  const names = {}, sigs = {};
+  let dupName = 0, dupSig = 0, noBase = 0;
+  rows.forEach((r, i) => {
+    if (names[r.name]) dupName++; names[r.name] = 1;
+    const sg = out[i].parts.map(p => p.th + p.ml).join(',');
+    if (sigs[sg]) dupSig++; sigs[sg] = 1;
+    const glass = out[i].parts.map(p => String(p.th || '') + ' ' + String(p.en || '')).join(' ');
+    if (glass.indexOf(base) < 0) noBase++;
+  });
+  console.log(JSON.stringify({ ms, n: out.length, dupName, dupSig, noBase, rows }, null, 1));
+  process.exit(0);
+}
+if (process.env.PROBE_GRID) {
+  const dirs = (process.env.PROBE_DIRS || '').split(',').filter(Boolean);
+  const strs = (process.env.PROBE_STRS || '').split(',').filter(Boolean);
+  const base = process.env.PROBE_GRID;
+  const t0 = Date.now();
+  const res = vm.runInContext('(function(){' +
+    'var dirs=' + JSON.stringify(dirs) + ', band=strBand(' + JSON.stringify(strs) + ');' +
+    'var base={name:' + JSON.stringify(base) + ',abv:40,bottle:true};' +
+    'var out=[], seen={}, tries=0;' +
+    'var styles=["rocks","highball","collins","sour","fizz","mule","rickey","smash","julep","tiki","v_sour_up","v_tiki_juice","v_juice_sour","v_spice_lime","sf_float"];' +
+    'var juices=ILX_JUICE_POOL.sharp.concat(ILX_JUICE_POOL.mid,ILX_JUICE_POOL.sweet);' +
+    'var sweets=ILX.filter(function(e){return e.r==="sweet";}).slice(0,4);' +
+    'var cuts=ILX.filter(function(e){return e.r==="fizz";}).slice(0,4);' +
+    'var acids=ILX.filter(function(e){return e.r==="acid";}).slice(0,3);' +
+    'var mk=function(e,r){return {th:e.th,raw:e.th,r:r,abv:e.abv||0,sugar:e.sugar||0,acid:e.acid||0};};' +
+    'for (var si=0; si<styles.length; si++){' +
+    ' for (var ji=0; ji<juices.length; ji++){' +
+    '  for (var wi=0; wi<sweets.length; wi++){' +
+    '   for (var ci=0; ci<cuts.length+1; ci++){' +
+    '    var comps=[base, mk(juices[ji],"juice"), mk(sweets[wi],"sweet")];' +
+    '    if (acids.length) comps.push(mk(acids[(si+ji)%acids.length],"acid"));' +
+    '    if (ci<cuts.length) comps.push(mk(cuts[ci],"fizz"));' +
+    '    tries++;' +
+    '    var c=null; try { c=invMake(tries, styles[si], base, comps, dirs, band, [], 7); } catch(e) { c=null; }' +
+    '    if (!c || !c.parts || c.parts.length<2) continue;' +
+    '    var sg=c.name+"|"+c.parts.map(function(p){return p.th+p.ml;}).join(",");' +
+    '    if (seen[sg]) continue; seen[sg]=1;' +
+    '    out.push({name:c.name, style:c.styleKey||styles[si], parts:c.parts.map(function(p){return p.th+" "+p.ml;}).join(", "), abv:c.bal&&Number(c.bal.abv.toFixed(1))});' +
+    '   }}}}' +
+    'return {tries:tries, n:out.length, cards:out};' +
+    '})()', ctx);
+  console.log(JSON.stringify({ ms: Date.now() - t0, tries: res.tries, n: res.n, names: res.cards.map(c => c.name), sample: res.cards.slice(0, 6) }, null, 1));
   process.exit(0);
 }
 if (process.env.PROBE_NOB) {
@@ -300,7 +367,8 @@ for (let mask = 0; mask < (1 << DIRS.length); mask++) {
   /* the composer runs on every bare build now, so the grid is sampled: every bottle, both
      strengths, and every other taste mask (odd masks still pair each direction with its
      neighbours). Full grid stays one flag away with --full (v454) */
-  if (BOTTLES_MODE && !FULL_GRID && (mask % 4 !== 0) && mask !== (1 << DIRS.length) - 1) continue;
+  const bits = (mask.toString(2).match(/1/g) || []).length;
+  if (BOTTLES_MODE && !FULL_GRID && bits > 1 && mask % 16 !== 0 && mask !== (1 << DIRS.length) - 1) continue;
   combos.push(DIRS.filter((d, i) => mask & (1 << i)));
 }
 if (false) {

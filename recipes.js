@@ -2177,11 +2177,22 @@ function invFromLibrary() {
   /* a build of taste + strength + bottle is a build too: the shape decides what the glass
      must contain, then the app fills it (v453) */
   const bareBuild = comps.filter(Boolean).every(c => c.r === 'base' || c.r === 'mod');
-  
-  if (bareBuild && out.length < want && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
+  /* a bottle and nothing else is not a three-card question: the page offers the spread */
+  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 24);
+  if (bareBuild && out.length < bareTarget && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
     try {
       const hasBase0 = comps.some(c => c && c.r === 'base');
-      if (hasBase0) {
+      const twoBases = comps.filter(c => c && c.r === 'base').length > 1 || comps.some(c => c && c.r === 'mod');
+      /* the check samples the spread instead of running it on all 1,700 builds: the full
+         spread is validated by its own probe, and the grid still meets it regularly */
+      const spreadOn = (typeof RX_SPREAD_EVERY !== 'number' || RX_SPREAD_EVERY <= 1) ? true
+        : (((globalThis.__SPREADN = (globalThis.__SPREADN || 0) + 1) % RX_SPREAD_EVERY) === 0);
+      if (hasBase0 && !twoBases && spreadOn && typeof rxShelfSpread === 'function') {
+        /* one bottle typed: the shelf answers with a long list, not one card */
+        const boS = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
+        const spread = rxShelfSpread(Math.max(want - out.length, 24), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
+        spread.forEach(c => out.push(c));
+      } else if (hasBase0) {
         const baseObj0 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
         (rxComposeShape(want - out.length, fam, baseObj0, dirs, band, glasses, comps) || []).forEach(c => out.push(c));
       } else if (S.bar && S.bar.length) {

@@ -1593,6 +1593,94 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps, rot
   return memoPut(out);
 }
 
+/* One bottle, one glass after another: the shelf itself is the source of a long list.
+   Every card here pours the bottle the bartender named, and the next card differs from the
+   one before it in shape, in its main non-spirit ingredient, in how it is sweetened, or in
+   what lengthens it (v455). */
+let RX_SPREAD_MEMO = {};
+function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap) {
+  if (typeof invMake !== 'function' || !baseObj || !baseObj.name) return [];
+  const mkKey = [fam, baseObj.name, (dirs || []).join('+'), (band && (band.lo + '-' + band.hi)) || '', (glasses || []).join('+'), (extraComps || []).map(c => c && c.th).join('+'), cap || 0].join('|');
+  const cached = RX_SPREAD_MEMO[mkKey];
+  if (cached) return cached.slice(0, Math.max(1, want));
+  const D = dirs || [];
+  const target = Math.min(cap && cap > 0 ? cap : 24, Math.max(1, want));
+  const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมขิง'];
+  const CUTS = ['โซดา', 'โทนิก', 'จินเจอร์เบียร์', 'สไปรท์'];
+  const pick = (name, role) => {
+    const h = ilxFind(name).filter(x => x.e.r === role)[0];
+    if (!h) return null;
+    return { th: h.e.th, raw: name, r: role, abv: h.e.abv || 0, sugar: h.e.sugar || 0, acid: h.e.acid || 0, e: h.e };
+  };
+  const sweetObjs = SWEETS.map(n => pick(n, 'sweet')).filter(Boolean);
+  const cutObjs = CUTS.map(n => pick(n, 'fizz')).filter(Boolean);
+  const acids = ['มะนาว', 'เลมอน', 'มะนาวควาย'].map(n => pick(n, 'acid')).filter(Boolean);
+  const juices = ILX_JUICE_POOL.sharp.concat(ILX_JUICE_POOL.mid, ILX_JUICE_POOL.sweet)
+    .map(e => ({ th: e.th, raw: e.th, r: 'juice', abv: 0, sugar: e.sugar || 0, acid: e.acid || 0 }))
+    .slice(0, 10);
+  const shapes = ['rocks', 'sour', 'highball', 'collins', 'fizz', 'mule', 'rickey', 'smash',
+    'julep', 'tiki', 'spritz', 'v_sour_up', 'v_sour_rocks', 'v_tiki_juice', 'v_juice_sour', 'sf_float',
+    'v_sour_egg', 'v_sour_spice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sf_up'];
+  const out = [], seen = {}, usedNames = {}, perShape = {};
+  let tries = 0;
+  const baseName = normIng(baseObj.name);
+  const keep = c => {
+    if (!c || !c.parts || c.parts.filter(p => p.ml > 0).length < 2) return false;
+    const glass = normIng((c.parts || []).map(p => p.th + ' ' + (p.en || '')).join(' '));
+    if (glass.indexOf(baseName) < 0) return false;
+    if (!band.any && c.bal && (c.bal.abv < band.lo - 0.3 || c.bal.abv > band.hi + 0.3)) return false;
+    if (D.some(d => !rxHasDirection({ fam: fam, sf: !!c.sf, dil: c.dil }, c.parts, d, []))) return false;
+    return true;
+  };
+  for (const shape of shapes) {
+    if (out.length >= target) break;
+    const st = INV_STYLES[shape];
+    if (!st) continue;
+    for (const juice of (st.slots && st.slots.juice > 0 ? juices : [null])) {
+      if (out.length >= target) break;
+      for (const sweet of sweetObjs) {
+        if (out.length >= target) break;
+        for (const cut of (st.slots && st.slots.fizz > 0 ? cutObjs : [null])) {
+          if (out.length >= target) break;
+          if (tries >= Math.max(24, 20 * target)) break;
+          const comps = [Object.assign({}, baseObj, { r: 'base' })];
+          (extraComps || []).forEach(c => { if (c && c.r !== 'base') comps.push(c); });
+          if (juice) comps.push(juice);
+          if (st.slots && st.slots.acid > 0 && acids.length) comps.push(acids[(tries + 1) % acids.length]);
+          comps.push(sweet);
+          if (cut) comps.push(cut);
+          tries++;
+          let c = null;
+          try { c = invMake(tries, shape, baseObj, comps, D, band, glasses, 7 + tries); } catch (e) { c = null; }
+          if (!keep(c)) continue;
+          try {
+            (c.parts || []).forEach(pp => {
+              if (!pp || !pp.th) return;
+              const bb = (typeof rxBottleFor === 'function') ? rxBottleFor(String(pp.th)) : null;
+              if (bb && bb.name && normIng(bb.name) !== normIng(pp.th)) { pp.th = bb.name; if (bb.abv) pp.abv = bb.abv; }
+            });
+          } catch (e) { }
+          /* the glass is what makes a card different: same ingredients poured into a
+             different shape is a rename, not a second drink (v455) */
+          const sig = c.parts.map(p => p.th + p.ml).sort().join(',');
+          if (seen[sig]) continue;
+          /* two cards with the same menu name are one card with a different splash: the list
+             is meant to read as different drinks, so a name is used once (v455) */
+          if (usedNames[c.name]) continue;
+          if ((perShape[shape] || 0) >= 4) continue;
+          seen[sig] = 1;
+          usedNames[c.name] = 1;
+          perShape[shape] = (perShape[shape] || 0) + 1;
+          c.spreadShape = shape;
+          out.push(c);
+        }
+      }
+    }
+  }
+  RX_SPREAD_MEMO[mkKey] = out;
+  return out;
+}
+
 function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
   const fams = ['v_sour_up', 'v_sour_egg', 'v_sour_rocks', 'v_sour_spice', 'v_juice_sour', 'v_tiki_juice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sour', 'smash', 'julep', 'rocks', 'tiki', 'collins', 'fizz', 'highball', 'mule', 'rickey'];
   const isLime = c => /^มะนาว$|^lime$/i.test(String((c && (c.th || c.raw)) || ''));
