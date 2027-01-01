@@ -457,7 +457,11 @@ function rxSpiritLookup(word) {
     const kk = rxTone(k);
     if (!kk) return false;
     if (w === kk) return true;
-    if (w.indexOf(kk) >= 0) return true;
+    /* a Latin spirit word has to be its own word: "Daiginjo" is not a gin and a bottle of
+       sake was being poured as a Gimlet because "gin" sat inside it (v448) */
+    if (/^[a-z]+$/.test(kk)) {
+      if (new RegExp('(^|[^a-z])' + kk + '($|[^a-z])').test(w)) return true;
+    } else if (w.indexOf(kk) >= 0) return true;
     return kk.indexOf(w) >= 0 && w.length >= 3;
   });
   if (inside.length) {
@@ -514,6 +518,7 @@ const RX_SPIRIT_LABEL = {
 /* how a smoky build is made without dragging agave into a whisky drink */
 /* set while a probe build runs: it must not offer a suggestion of its own */
 let RX_PROBE = false;
+let RX_OFFER = false;   /* an offer probe: build like the page does, but do not set an offer */
 /* true while a suggestion chip is being worked out: the probe may use nearest cards but
    must not look for a chip of its own */
 let RX_IN_CHIP = false;
@@ -552,13 +557,15 @@ function rxCatOfBottle(name) {
   return hit ? hit.cat : '';
 }
 const RX_CAT_WORDS = [
-  [/เมซกัล|mezcal/i, 'mezcal'], [/เตกีลา|tequila/i, 'tequila'],
-  [/กราปปา|grappa/i, 'grappa'], [/คอนยัค|cognac|บรั่นดี|brandy/i, 'cognac'],
-  [/วิสกี้|whisk|บูร์บอน|bourbon|ไรย์|rye/i, 'whisky'], [/จิน|gin/i, 'gin'],
-  [/รัม|rum/i, 'rum'], [/วอดก้า|vodka/i, 'vodka'], [/เวอร์มุต|vermouth/i, 'vermouth'],
-  [/สาเก|sake/i, 'sake'], [/โซจู|soju/i, 'soju'], [/โชจู|shochu/i, 'shochu'],
-  [/อามาโร|amaro|ลิเคียว|liqueur|ชาร์ทรูส|chartreuse|คัมปารี|campari|แอปเปอโรล|aperol|คูราโซ|cura|คาสซิส|cassis|แอ็บซินธ์|absinthe|ทริปเปิลเซก|triple sec/i, 'liqueur'],
-  [/บิทเทอร์|bitters|แองกอสตูรา|angostura|เปย์โชด์|peychaud|ออเรนจ์บิทเทอร์ส|orange bitters/i, 'bitters']
+  /* the Latin words take word boundaries: "Dassai 45 Junmai Daiginjo" is a sake, not a gin,
+     and it was being poured as a Gimlet because "gin" sits inside "Daiginjo" (v448) */
+  [/เมซกัล|\bmezcal\b/i, 'mezcal'], [/เตกีลา|\btequila\b/i, 'tequila'],
+  [/กราปปา|\bgrappa\b/i, 'grappa'], [/คอนยัค|บรั่นดี|\bcognac\b|\bbrandy\b/i, 'cognac'],
+  [/วิสกี้|\bwhisk|\bbourbon\b|ไรย์|\brye\b/i, 'whisky'], [/จิน|\bgin\b/i, 'gin'],
+  [/รัม|\brum\b/i, 'rum'], [/วอดก้า|\bvodka\b/i, 'vodka'], [/เวอร์มุต|\bvermouth\b/i, 'vermouth'],
+  [/สาเก|\bsake\b/i, 'sake'], [/โซจู|\bsoju\b/i, 'soju'], [/โชจู|\bshochu\b/i, 'shochu'],
+  [/อามาโร|\bamaro\b|ลิเคียว|\bliqueur\b|ชาร์ทรูส|\bchartreuse\b|คัมปารี|\bcampari\b|แอปเปอโรล|\baperol\b|คูราโซ|\bcura|คาสซิส|\bcassis\b|แอ็บซินธ์|\babsinthe\b|ทริปเปิลเซก|\btriple sec\b/i, 'liqueur'],
+  [/บิทเทอร์|\bbitters\b|แองกอสตูรา|\bangostura\b|เปย์โชด์|\bpeychaud|ออเรนจ์บิทเทอร์ส|\borange bitters\b/i, 'bitters']
 ];
 function rxBottleForCategoryWord(name) {
   /* a word that names a mixer, a fruit or a beer is not a spirit category: "ginger beer"
@@ -1103,6 +1110,43 @@ function rxBaseRename(r, parts) {
   th = th.split(oldW.th).join('').trim();
   return { en: (newW.en + ' ' + en).trim(), th: (newW.th + th).trim() };
 }
+/* What a row asks for decides which bottle may fill it. A recipe that says cognac is poured
+   from a cognac; if the index holds none, the row stays empty and the card is not offered.
+   Filling it with the nearest brandy is a substitution, and a substitution is not allowed
+   (v457). */
+const RX_WORD_CAT = [
+  [/พีชแบรนดี|peach brandy/i, ['liqueur', 'brandy', 'eau-de-vie'], /peach/i],
+  [/คอนยัค|cognac/i, ['cognac'], /cognac/i],
+  [/อาร์มักนยัค|armagnac/i, ['armagnac', 'cognac'], /armagnac|cognac/i],
+  [/แบรนดี|brandy/i, ['brandy', 'cognac', 'eau-de-vie'], /brandy|cognac|eau-de-vie/i],
+  [/ไรย์|^rye$|rye whiskey/i, ['whisky'], /rye/i],
+  [/เบอร์เบิน|bourbon/i, ['whisky'], /bourbon/i],
+  [/วิสกี้|whisky|whiskey|scotch|สกอตช์/i, ['whisky'], /./i],
+  [/รัม|rum/i, ['rum', 'thai-spirits'], /./i],
+  [/จิน|gin/i, ['gin'], /./i],
+  [/เตกีลา|tequila/i, ['tequila'], /./i],
+  [/วอดก้า|vodka/i, ['vodka'], /./i],
+  [/สาเก|sake/i, ['sake'], /./i],
+  [/โซจู|soju/i, ['soju', 'shochu'], /./i],
+  [/กรัปปา|grappa/i, ['grappa'], /./i]
+];
+function rxWordCats(word) {
+  const w = String(word || '');
+  if (!w) return null;
+  /* "ginger beer" and "จินเจอร์เบียร์" carry the letters of gin and are not gin */
+  if (/จินเจอร์|ginger|ขิง/i.test(w)) return null;
+  const hit = RX_WORD_CAT.filter(x => x[0].test(w))[0];
+  return hit ? { cats: hit[1], re: hit[2] } : null;
+}
+function rxBottleForWord(word) {
+  const spec = rxWordCats(word);
+  if (!spec) return { bottle: null, asked: false };
+  for (const c0 of spec.cats) {
+    const hit = rxPickBottle(c0, spec.re, false);
+    if (hit) return { bottle: hit, asked: true };
+  }
+  return { bottle: null, asked: true };
+}
 function rxBuildCard(c, build, i, why) {
   const r = c.r;
   const parts = c.parts.map(p => Object.assign({}, p));
@@ -1169,7 +1213,17 @@ function rxBuildCard(c, build, i, why) {
     /* a row that names a kind with a modifier ("aged rum", "white rum") is answered by that
        shelf first: the plain word map would pour any rum at all */
     const modWord = /บ่ม|ขาว|aged|white/i.test(p.key || p.th);
-    const b = (modWord ? rxBottleForCategoryWord(p.key || p.th) : null) || rxBottleFor(p.key || p.th) || rxBottleForCategoryWord(p.key || p.th);
+    let b = (modWord ? rxBottleForCategoryWord(p.key || p.th) : null)
+      || rxBottleFor(p.key || p.th) || rxBottleForCategoryWord(p.key || p.th);
+    /* the row's own word decides which kind may fill it: a cognac row is poured from a cognac.
+       When the nearest match belongs to another category, the row is empty and the card is not
+       offered - a peach brandy is not a cognac (v457) */
+    const spec = rxWordCats(p.key || p.th);
+    if (spec && (!b || spec.cats.indexOf(b.cat) < 0)) {
+      b = null;
+      for (const c0 of spec.cats) { const hit = rxPickBottle(c0, spec.re, false); if (hit) { b = hit; break; } }
+      if (!b) { p.unresolved = true; return; }
+    }
     if (b) { p.th = b.name; p.en = b.name; p.abv = Number(b.abv) || p.abv; p.libBottle = true; }
     else if (p.role === 'sweet' && !/น้ำเชื่อม|น้ำผึ้ง|syrup|honey/i.test(p.th)) { p.th = 'น้ำเชื่อม' + p.th + ' (ทำเอง)'; p.libBottle = true; }
     else if (/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = p.th + ' (ทำเอง)'; p.libBottle = true; }
@@ -1512,6 +1566,43 @@ function rxBuildCard(c, build, i, why) {
     d.notes.th.push(`คลังในแอปยังไม่มีหมวดลิเคียวและบิทเทอร์: ${uniq.join(' · ')} — สูตรนี้ต้องมีของพวกนี้ที่บาร์`);
     d.notes.en.push(`The app's library has no liqueur or bitters category yet: ${uniq.join(' · ')} — the bar still needs them for this recipe`);
   }
+  /* one bottle fills one row, whatever role it was given: a sake poured as the base and again
+     as a 10 ml "flavour" is the same bottle twice, so the amounts are folded together (v452) */
+  try {
+    const bkey = nm => {
+      const q = String(nm || '');
+      /* exact bottle only: the category fallback hands the same bottle to orange bitters and
+         to aromatic bitters, and folding two different bottles together is worse than a repeat */
+      const bb = (typeof rxBottleFor === 'function') ? rxBottleFor(q) : null;
+      return bb && bb.name ? bb.name : '';
+    };
+    /* narrow on purpose: only a row that is the SAME bottle as the base is folded into it.
+       Folding any two rows that resolve alike once swallowed an orange bitters row and left
+       the card without an ingredient the recipe names. */
+    const baseBottle = (typeof rxBottleFor === 'function' && parts[0]) ? rxBottleFor(String(parts[0].th || '')) : null;
+    const baseKey = baseBottle && baseBottle.name ? baseBottle.name : '';
+    const merged = [];
+    (d.parts || []).forEach((p, i) => {
+      if (i > 0 && baseKey) {
+        const bb = (typeof rxBottleFor === 'function') ? (rxBottleFor(String(p.th || '')) || rxBottleForCategoryWord(String(p.th || ''))) : null;
+        const sameKind = bb && baseBottle && bb.name === baseKey;
+        /* a category word that names the base's own kind ("สาเก" for a Dassai base) is the same
+           bottle again; a liqueur or a bitters is never folded into a spirit */
+        const sameCat = bb && baseBottle && bb.cat && baseBottle.cat && bb.cat === baseBottle.cat
+          && ['liqueur', 'bitters', 'vermouth'].indexOf(bb.cat) < 0;
+        if (sameKind || sameCat) {
+          const first = merged[0];
+          if (first) { first.ml = Math.round((first.ml + p.ml) * 10) / 10; return; }
+        }
+      }
+      merged.push(p);
+    });
+    if (merged.length !== (d.parts || []).length) {
+      d.parts = merged;
+      const tt = rxTotals(merged, rxDilOf(r));
+      d.bal = { sugar: tt.sugar, acidEq: tt.acid, eth: tt.eth, vol: tt.vol, total: tt.total, abv: tt.abv };
+    }
+  } catch (e) { }
   if (peatMissing) {
     d.notes.th.push(`ยังไม่มีวิสกี้พีตในคลังของคุณ — สูตรนี้ต้องมี 1 ขวด ตัวอย่างที่หาได้ในไทย: ${RX_PEAT_EXAMPLES.join(' · ')}`);
     d.notes.en.push(`No peated whisky on your shelf yet: this one needs one bottle. Examples you can buy here: ${RX_PEAT_EXAMPLES.join(' · ')}`);
@@ -1583,6 +1674,68 @@ function rxBuildWords(build, dirs, band, glasses) {
 }
 
 /* ---------------- the Mixer's entry point ---------------- */
+
+/* A bottle that is not a base spirit still makes a real glass: a vermouth is a Martini's
+   body, an amaro is an aperitivo, bitters carry a house aperitif. The shapes are the light
+   ones, and the strength is whatever that bottle can actually reach (v444). */
+function rxLowBaseCard(bottle, comps, dirs, band, glasses) {
+  if (typeof invMake !== 'function' || !bottle) return null;
+  const abv = (typeof bottle.abv === 'number' ? bottle.abv : invAbvOf(bottle));
+  const baseObj = { name: bottle.name, abv: abv };
+  const ST_TH = { sf_float: 'อเพอริทิฟ', spritz: 'สปริตซ์', highball: 'ไฮบอล', rocks: 'ร็อกส์' };
+  const ST_EN = { sf_float: 'Aperitif', spritz: 'Spritz', highball: 'Highball', rocks: 'Rocks' };
+  let card = null, sk = '';
+  for (const k of ['sf_float', 'spritz', 'highball', 'rocks']) {
+    let c2 = null;
+    try { c2 = invMake(0, k, baseObj, comps, [], { lo: 0, hi: 99, any: true }, glasses, 5); } catch (e) { c2 = null; }
+    if (c2 && c2.parts && c2.parts.filter(p => p.ml > 0).length >= 2) { card = c2; sk = k; break; }
+  }
+  if (!card) return null;
+  const lab = { liqueur: ['ลิเคียว', 'liqueur'], vermouth: ['เวอร์มุธ', 'vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[bottle.cat] || [bottle.cat || '', bottle.cat || ''];
+  /* one bottle fills one row: the style's own slot can pour the same bottle again under its
+     generic name (Campari 35 and คัมปารี 30 in one glass), so the repeat is folded in (v445) */
+  const baseP = (card.parts || []).filter(p => p.role === 'base')[0];
+  if (baseP) {
+    card.parts = (card.parts || []).filter(p => {
+      if (p === baseP) return true;
+      let same = false;
+      try {
+        const b2 = (typeof rxBottleFor === 'function') ? rxBottleFor(String(p.th || '')) : null;
+        same = !!(b2 && ((b2.id && bottle.id && b2.id === bottle.id) || b2.name === bottle.name));
+      } catch (e) { same = false; }
+      if (!same) return true;
+      baseP.ml = Math.round((baseP.ml + p.ml) * 10) / 10;
+      return false;
+    });
+  }
+  /* the title names the kind of drink, not the bottle on the shelf: a single-word house name
+     that the drink is called by stays (Campari Spritz is the drink's name), a long shelf
+     label does not ("Angostura aromatic bitters Spritz") */
+  const single = String(bottle.name || '').trim().split(/\s+/).length === 1;
+  const kindEn = single ? bottle.name : (bottle.cat === 'vermouth' ? 'Vermouth' : bottle.cat === 'bitters' ? 'Bitters' : (String(bottle.name || '').trim().split(/\s+/)[0]));
+  const kindTh = single ? bottle.name : (bottle.cat === 'vermouth' ? 'เวอร์มุธ' : bottle.cat === 'bitters' ? 'บิตเทอร์ส' : (lab[0] || ''));
+  card.name = (kindEn + ' ' + (ST_EN[sk] || '')).trim();
+  card.nameTh = (kindTh + ' ' + (ST_TH[sk] || '')).trim();
+  card.near = true;
+  card.garnish = '';
+  card.notes = card.notes || { th: [], en: [] };
+  card.notes.th.unshift(`ใกล้ที่สุด: ${card.name} — สร้างรอบขวดนี้โดยตรง เพราะเป็น${lab[0]} ${abv}% จึงเป็นเหล้าหลักของแก้วเบา ๆ อย่าง${ST_TH[sk] || ''} ไม่ใช่ของเหล้าหลักปกติ`);
+  card.notes.en.unshift(`nearest: ${card.name} — built around this bottle: at ${abv}% it is ${lab[1]}, so it leads a light ${(ST_EN[sk] || '').toLowerCase()} rather than a full-strength base`);
+  if (!band || band.any || !S.invBandNote) {
+    if (band && !band.any) S.invBandNote = {
+      th: 'ขวดนี้ให้ดีกรีได้เท่าที่มันมี ระดับความแรงที่เลือกจึงทำได้ไม่เต็ม',
+      en: 'this bottle can only reach its own strength, so the band you picked is not fully reachable'
+    };
+  }
+  /* a name that claims a spirit the glass does not hold is a wrong title, whatever built it */
+  return (typeof invNameGuard === 'function') ? invNameGuard(card) : card;
+}
+
+
+/* The count he asked for is a floor: if the book and the composer together come up short,
+   the app keeps building from the set until the count is met, with the shapes a bartender
+   would use for that spirit and those tastes (v451). A card that misses the strength band or
+   one of his tastes is not a top-up, it is a wrong answer. */
 function invFromLibrary() {
   /* the bar index is one fetch; if it is still on its way, build with what is here and
      rebuild the cards the moment it lands */
@@ -1600,7 +1753,7 @@ function invFromLibrary() {
   S.invAddOffer = null;
   /* a probe build (a chip or a header count) must not wipe the suggestion the build on
      screen has already earned */
-  if (!(RX_IN_CHIP || RX_PROBE)) S.invDirOffer = null;
+  if (!(RX_IN_CHIP || RX_PROBE || RX_OFFER)) S.invDirOffer = null;
   const dirs = (S.mixer.dirs || []).slice();
   const rawBand = strBand(S.mixer.strs);
   const RX_ZONE = { light: [4, 14], medium: [14, 24], strong: [24, 40] };
@@ -1628,7 +1781,7 @@ function invFromLibrary() {
     if (RX_SET.indexOf(n) < 0) RX_SET.push(n);
   });
   const look = typedTh ? rxSpiritLookup(typedTh) : { key: '', near: [] };
-  const key = look.key;
+  let key = look.key;
   let fam = key ? (RX_FAM[key] || RX_FAM[typedTh] || '') : '';
   /* when he said which kind (ขาว, ดำ, พีต), that decides the bottle before any name match */
   const modBottle = (key && look.mod) ? rxBaseBottle(typedTh, look.mod) : null;
@@ -1661,6 +1814,8 @@ function invFromLibrary() {
         /* a liqueur or a vermouth is a modifier, not a base: say what it is, with its number */
         const lab = { liqueur: ['ลิเคียว', 'a liqueur'], vermouth: ['เวอร์มุธ', 'a vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[cand.cat] || [cand.cat, cand.cat];
         const ab = (typeof cand.abv === 'number' ? cand.abv : invAbvOf(cand));
+        const low = rxLowBaseCard(cand, comps, dirs, band, glasses);
+        if (low) { S.invSpiritPick = null; S.invResults = [low]; S.invShort = null; return [low]; }
         S.invSpiritPick = null;
         S.invGap = bothLangs(() => g2(
           `อ่าน "${typedTh}" ได้คือ ${cand.name} ${ab}% แต่เป็น${lab[0]} ใช้เป็นตัวกลางในแก้ว ไม่ใช่เหล้าหลัก เลือกเหล้าหลักก่อนแล้วใส่ขวดนี้ช่องวัตถุดิบอื่น`,
@@ -1677,6 +1832,12 @@ function invFromLibrary() {
       S.invResults = [];
       return [];
     }
+  }
+  /* the bottle the index recognises outranks a word guess: "Dassai 45 Junmai Daiginjo" was
+     read as a gin (the "gin" inside Daiginjo) and poured as a Gimlet on the live site (v449) */
+  if (named && named.cat && BOTTLE_CAT_FAM[named.cat] && BOTTLE_CAT_FAM[named.cat] !== fam) {
+    fam = BOTTLE_CAT_FAM[named.cat];
+    key = '';
   }
   if (!fam && key) {
     /* the word was read, the library simply has no recipes for that spirit yet */
@@ -1699,6 +1860,8 @@ function invFromLibrary() {
     } else if (idxHit && idxHit.cat) {
       const lab2 = { liqueur: ['ลิเคียว', 'a liqueur'], vermouth: ['เวอร์มุธ', 'a vermouth'], bitters: ['บิตเทอร์ส', 'bitters'] }[idxHit.cat] || [idxHit.cat, idxHit.cat];
       const ab2 = (typeof idxHit.abv === 'number' ? idxHit.abv : invAbvOf(idxHit));
+      const low2 = rxLowBaseCard(idxHit, comps, dirs, band, glasses);
+      if (low2) { S.invSpiritPick = null; S.invResults = [low2]; S.invShort = null; return [low2]; }
       S.invSpiritPick = null;
       S.invGap = bothLangs(() => g2(
         `อ่าน "${idxHit.name}" ได้ ${ab2}% แต่เป็น${lab2[0]} ใช้เป็นตัวกลางในแก้ว ไม่ใช่เหล้าหลัก เลือกเหล้าหลักก่อนแล้วใส่ขวดนี้ช่องวัตถุดิบอื่น`,
@@ -1708,6 +1871,29 @@ function invFromLibrary() {
     }
   }
   if (!fam) {
+    /* no bottle named at all: the taste and the strength are the whole build, so every bottle
+       on the shelf that fits the profile gets its own glass (v453) */
+    if (!typedTh && !named && !comps.some(c => c && c.r === 'base') && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined' && S.bar && S.bar.length) {
+      const outN = [], seenN = {};
+      try {
+        /* round robin by family, so the page shows whisky, gin, rum and the rest side by side
+           instead of nine whiskies in a row */
+        const bucket = {};
+        S.bar.forEach(bN => { const fN = BOTTLE_CAT_FAM[bN.cat] || ''; if (fN) { (bucket[fN] = bucket[fN] || []).push(bN); } });
+        const famsN = ['vodka', 'gin', 'rum', 'whisky', 'agave', 'brandy', 'sake', 'soju', 'grappa'].filter(f => bucket[f]);
+        let rot = 0;
+        for (let round = 0; outN.length < want && round < 4; round++) {
+          for (const fN of famsN) {
+            if (outN.length >= want) break;
+            const bN = bucket[fN][round];
+            if (!bN) continue;
+            const boN = { name: bN.name, abv: (typeof bN.abv === 'number' ? bN.abv : invAbvOf(bN)), bottle: true };
+            (rxComposeShape(want - outN.length, fN, boN, dirs, band, glasses, comps, rot++) || []).forEach(c => { const sg = c.name + '|' + (c.parts || []).map(p => p.th + p.ml).join(','); if (!seenN[sg]) { seenN[sg] = 1; outN.push(c); } });
+          }
+        }
+      } catch (e) { }
+      if (outN.length) { S.invSpiritPick = null; S.invGap = null; S.invResults = outN; return outN; }
+    }
     const near = look.near.filter(x => RX_SPIRIT[x]);
     S.invSpiritPick = ['จิน', 'รัม', 'วิสกี้', 'เตกีลา', 'เมซกัล', 'คอนยัค', 'วอดก้า'];
     S.invGap = typedTh
@@ -1882,8 +2068,12 @@ function invFromLibrary() {
       RX_IN_CHIP = true;
       try {
         S.mixer.dirs = (cand.setDirs !== undefined) ? (cand.setDirs === '' ? [] : [cand.setDirs]) : dirs.filter(x => x !== cand.dir && x !== cand.dir2);
-        const got = invFromLibrary() || [];
-        ok = got.some(c => c.name === cand.name && !c.near);
+        /* the target build is asked through invAll, so the chip carries the same name the
+           page will print after the title guard has run (v458) */
+        const got = (typeof invAll === 'function' ? invAll() : invFromLibrary()) || [];
+        const hit = got.filter(c => c && !c.near && c.name === cand.name)[0] || got.filter(c => c && !c.near)[0];
+        if (hit) cand.name = hit.name;
+        ok = !!hit;
       } catch (e) { ok = false; }
       RX_IN_CHIP = false;
       S.mixer.dirs = saveDirs3; S.invResults = saveRes; S.invGap = saveGap; S.invShort = saveShort;
@@ -1923,6 +2113,52 @@ function invFromLibrary() {
         }
       }
     }
+    /* last resort: a bottle whose family has no published recipe at all (a soju, a sake, a
+       bottle outside the book) came back with a blank page. Compose the plainest drink that
+       bottle can carry, say which of his picks it could not honour, and never leave the
+       screen empty (v442). */
+    if (!out.length && !RX_PROBE && typeof invMake === 'function') {
+      const baseObj2 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv } : { name: build.baseTh, abv: build.baseAbv };
+      const ST_TH = { rocks: 'ร็อกส์', sf_float: 'สปิริตฟอร์เวิร์ด', highball: 'ไฮบอล', sour: 'ซาวร์' };
+      const ST_EN = { rocks: 'Rocks', sf_float: 'Spirit-forward', highball: 'Highball', sour: 'Sour' };
+      const SP_TH = { soju: 'โซจู', sake: 'สาเก', shochu: 'โชจู', vodka: 'วอดก้า', gin: 'จิน', rum: 'รัม', whisky: 'วิสกี้', whiskey: 'วิสกี้', tequila: 'เตกีลา', mezcal: 'เมซกัล', cognac: 'คอนยัค', brandy: 'บรั่นดี', grappa: 'กรัปปา', pisco: 'ปิสโก' };
+      let card = null, sk = '';
+      for (const k of ['rocks', 'sf_float', 'highball', 'sour']) {
+        let c2 = null;
+        try { c2 = invMake(0, k, baseObj2, comps, [], { lo: 0, hi: 99, any: true }, glasses, 11); } catch (e) { c2 = null; }
+        if (c2 && c2.parts && c2.parts.filter(p => p.ml > 0).length >= 2) { card = c2; sk = k; break; }
+      }
+      if (card) {
+        /* the title is the drink, not the bottle: the bottle is on the line under it */
+        const bnm = String((build.bottle && build.bottle.name) || build.baseTh || '');
+        const spKey = bnm.toLowerCase().split(/\s+/).filter(w => SP_TH[w])[0]
+          || String((build.bottle && build.bottle.cat) || '').toLowerCase();
+        const spTh = SP_TH[spKey] || '';
+        const spEn = spKey ? spKey.charAt(0).toUpperCase() + spKey.slice(1) : '';
+        card.name = (spEn + ' ' + (ST_EN[sk] || '')).trim();
+        card.nameTh = ((spTh + ' ' + (ST_TH[sk] || '')).trim()) || card.nameTh;
+        card.near = true;
+        card.notes = card.notes || { th: [], en: [] };
+        const missTh = dirs.map(d => 'ไม่มีรส' + (dirTh2[d] || d));
+        const missEn = dirs.map(d => 'no ' + (dirEn2[d] || d));
+        const abvCard = (card.bal && card.bal.abv) || 0;
+        const bandOut = !band.any && (abvCard < band.lo - 0.3 || abvCard > band.hi + 0.3);
+        const headTh = ['ใกล้ที่สุด: ' + card.name].concat(bandOut ? [`ความแรง ${abvCard.toFixed(1)}% อยู่นอกช่วง ${band.lo}-${band.hi}%`] : []).concat(missTh);
+        const headEn = ['nearest: ' + card.name].concat(bandOut ? [`strength ${abvCard.toFixed(1)}% sits outside ${band.lo}-${band.hi}%`] : []).concat(missEn);
+        card.notes.th.unshift(headTh.join(' — '));
+        card.notes.en.unshift(headEn.join(' — '));
+        if (!band.any && !S.invBandOffer && !S.invBandNote && !RX_IN_CHIP) {
+          S.invBandNote = {
+            th: 'เปลี่ยนระดับความแรงแล้วก็ยังไม่มีใบที่ผ่านทุกเงื่อนไข',
+            en: 'no other strength brings a card that meets every box either'
+          };
+        }
+        /* a composed glass carries no source recipe, so it may not claim a fruit it does not
+           pour: no garnish rather than a peel that is not in the drink */
+        card.garnish = '';
+        out.push(card);
+      }
+    }
     /* the suggestion chip belongs to any build that could not be answered exactly */
     if (near.length && !S.invBandOffer && !RX_IN_CHIP) {
       const pickedKey2 = ['light', 'medium', 'strong'].find(k => { const b = strBand([k]); return !b.any && b.lo === band.lo && b.hi === band.hi; }) || '';
@@ -1938,7 +2174,8 @@ function invFromLibrary() {
            say so in words instead of drawing a button */
         const exact = alt.filter(c => !c.near);
         if (exact.length) {
-          S.invBandOffer = { band: k, label: (k === 'light' ? 'Light' : k === 'medium' ? 'Medium' : 'Strong'), name: exact[0].name };
+          /* the band is the promise; the title is not printed unless it is certain (v459) */
+          S.invBandOffer = { band: k, label: (k === 'light' ? 'Light' : k === 'medium' ? 'Medium' : 'Strong'), name: '' };
           break;
         }
         if (alt.length && !S.invBandNote) {
@@ -1958,7 +2195,7 @@ function invFromLibrary() {
   }
   /* an empty page always carries one suggestion it can keep: the simplest build that
      really returns an exact card, checked here before it is offered */
-  if (!out.length && !S.invDirOffer && !RX_PROBE) {
+  if (!out.length && !S.invDirOffer && !RX_PROBE && !RX_OFFER) {
     const anyB = { lo: 0, hi: 99, any: true };
     const bTry = (d2, band2) => {
       const b2 = Object.assign({}, build, { dirs: d2, band: band2 });
@@ -1991,6 +2228,46 @@ function invFromLibrary() {
   /* the library answers with published recipes first; whatever it cannot answer, the app
      composes from the set itself, and the card says so in words */
   out.forEach(c => { if (!c.invented) c.classic = true; });
+  /* a build of taste + strength + bottle is a build too: the shape decides what the glass
+     must contain, then the app fills it (v453) */
+  const bareBuild = comps.filter(Boolean).every(c => c.r === 'base' || c.r === 'mod');
+  /* a bottle and nothing else is not a three-card question: the page offers the spread */
+  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 80);
+  if (bareBuild && out.length < bareTarget && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
+    try {
+      const hasBase0 = comps.some(c => c && c.r === 'base');
+      const twoBases = comps.filter(c => c && c.r === 'base').length > 1 || comps.some(c => c && c.r === 'mod');
+      /* the check samples the spread instead of running it on all 1,700 builds: the full
+         spread is validated by its own probe, and the grid still meets it regularly */
+      const spreadOn = (typeof RX_SPREAD_EVERY !== 'number' || RX_SPREAD_EVERY <= 1) ? true
+        : (((globalThis.__SPREADN = (globalThis.__SPREADN || 0) + 1) % RX_SPREAD_EVERY) === 0);
+      if (hasBase0 && !twoBases && spreadOn && typeof rxShelfSpread === 'function') {
+        /* one bottle typed: the shelf answers with a long list, not one card */
+        const boS = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
+        const spread = rxShelfSpread(Math.max(want - out.length, 80), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
+        /* a composed glass may not repeat a card the library already put on the page (v460) */
+        const sigOf = c => c.name + '|' + (c.parts || []).map(p => p.th + p.ml).join(',');
+        const seenOut = {};
+        out.forEach(c => { seenOut[sigOf(c)] = 1; });
+        spread.forEach(c => { const sg = sigOf(c); if (!seenOut[sg]) { seenOut[sg] = 1; out.push(c); } });
+      } else if (hasBase0) {
+        const baseObj0 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
+        (rxComposeShape(want - out.length, fam, baseObj0, dirs, band, glasses, comps) || []).forEach(c => out.push(c));
+      } else if (S.bar && S.bar.length) {
+        /* no bottle typed: every bottle on the shelf that fits the profile gets its own glass */
+        const seenN0 = {};
+        out.forEach(c => { seenN0[c.name] = 1; });
+        for (const b0 of S.bar) {
+          if (out.length >= want) break;
+          const f0 = BOTTLE_CAT_FAM[b0.cat] || '';
+          if (!f0) continue;
+          const bo = { name: b0.name, abv: (typeof b0.abv === 'number' ? b0.abv : invAbvOf(b0)), bottle: true };
+          const made0 = rxComposeShape(want - out.length, f0, bo, dirs, band, glasses, comps) || [];
+          made0.forEach(c => { if (!seenN0[c.name]) { seenN0[c.name] = 1; out.push(c); } });
+        }
+      }
+    } catch (e) { }
+  }
   if (RX_SET && RX_SET.length && out.length < want && typeof invComposeSet === 'function') {
     const usedSig = {};
     out.forEach(c => { usedSig[c.name + '|' + c.parts.map(p => p.th + p.ml).join(',')] = 1; });
@@ -2029,12 +2306,30 @@ function invFromLibrary() {
     S.invResults = saveRes2; S.invGap = saveGap2; S.invShort = saveShort2;
     if (withSoda > out.length) S.invSodaOffer = { now: out.length, withSoda };
   }
+  /* a card outside the strength he picked is not an answer when a card inside it exists:
+     the nearest glass only stands when nothing else can be poured (v451) */
+  if (!band.any && out.length > 1) {
+    const inBand = out.filter(c => !c.bal || (c.bal.abv >= band.lo - 0.3 && c.bal.abv <= band.hi + 0.3));
+    if (inBand.length && inBand.length < out.length) { out.length = 0; inBand.forEach(c => out.push(c)); }
+  }
   S.invResults = out;
   S.invShown = 12;                       /* a new build starts on the first page */
   S.invComps = comps;
   S.invGap = null;
   /* the header has to say how many the library could actually answer, before the cards */
   S.invShort = null;
+  /* one name, one card: five glasses called "เลมอน ซาวร์" read as the same recipe printed
+     five times, whatever the glass. Done here, before the page counts its cards (v464) */
+  (function () {
+    const seenNm = {}, keep = [];
+    out.forEach(c => {
+      const nm = String(c.name || '') + '|' + String(c.nameTh || '');
+      if (seenNm[nm]) return;
+      seenNm[nm] = 1;
+      keep.push(c);
+    });
+    if (keep.length !== out.length) { out.length = 0; keep.forEach(c => out.push(c)); }
+  })();
   if (out.length < want) {
     const words = rxBuildWords(build, dirs, band, glasses);
     const dirTh = { sweet: 'หวาน', sour: 'เปรี้ยว', bitter: 'ขม', smoky: 'รมควัน', spicy: 'เผ็ด', fruity: 'ผลไม้', spirit: 'สปิริตฟอร์เวิร์ด' };
@@ -2145,11 +2440,13 @@ function invFromLibrary() {
       const saveStrs = S.mixer.strs, saveShort = S.invShort, saveGap = S.invGap, saveRes = S.invResults;
       let card = null;
       try {
-        S.mixer.strs = [k]; RX_PROBE = true;
-        const alt = invFromLibrary() || [];
-        if (alt.length) card = alt[0];
+        S.mixer.strs = [k]; RX_OFFER = true;
+        /* the strength chip carries the name the page will print, guard included, and the
+           probe must build the same cards the page builds (v458) */
+        const alt = (typeof invAll === 'function' ? invAll() : invFromLibrary()) || [];
+        if (alt.length) card = alt.filter(c => c && !c.near)[0] || null;
       } catch (e) { card = null; }
-      RX_PROBE = false; S.mixer.strs = saveStrs;
+      RX_OFFER = false; S.mixer.strs = saveStrs;
       S.invShort = saveShort; S.invGap = saveGap; S.invResults = saveRes; S.invBandOffer = null;
       return card;
     };
@@ -2162,15 +2459,20 @@ function invFromLibrary() {
       .sort((a, b) => Math.abs(a.abv - center) - Math.abs(b.abv - center));
     if (fits.length) {
       const f = fits[0];
-      S.invBandOffer = { band: f.k, label: bandName[f.k], name: f.card.name };
+      /* the chip promises the band, not a title: the probe and the page can disagree on which
+         card comes first, and a wrong title on a button is worse than no title (v459) */
+      S.invBandOffer = { band: f.k, label: bandName[f.k], name: '' };
       linesTh.push(`ถ้าเปลี่ยนเป็น ${bandName[f.k]} จะได้ ${f.card.name}`);
       linesEn.push(`switch to ${bandName[f.k]} and ${f.card.name} comes back`);
     }
     if (!S.invShort) {
       const nearestAbv = bandFits.length ? bandFits.slice().sort((a, b) => Math.abs(a.abv - (band.lo + band.hi) / 2) - Math.abs(b.abv - (band.lo + band.hi) / 2))[0].abv : 0;
       /* cards came back: the line counts them and says nothing about why they did not */
+      const allNear = out.length && out.every(c => c.near);
       const causeTh = out.length
-        ? `มีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ (ขาดอีก ${need} สูตร)`
+        ? (allNear
+          ? 'ยังไม่มีสูตรที่ผ่านทุกเงื่อนไขในชุดนี้ — ที่เห็นคือใบที่ใกล้ที่สุด พร้อมบอกว่าขาดอะไร'
+          : `มีสูตรที่ผ่านเงื่อนไขทั้งหมด ${out.length} ใบ (ขาดอีก ${need} สูตร)`)
         : (missingDirs.length && lacksAll
           ? `${lacks.map(x => x.th).join(' และ')}`
           : (missingDirs.length
@@ -2181,7 +2483,9 @@ function invFromLibrary() {
               ? `ไม่มีสูตรที่ใช้แค่วัตถุดิบที่เลือก (${comps.filter(c => c && c.r !== 'base').map(c => c.th).join(' + ')}) สูตรที่เหลือต้องเพิ่มอย่างอื่น`
               : `ไม่มีสูตรที่ผ่านทุกเงื่อนไขพร้อมกัน (${dTh})`))));
       const causeEn = out.length
-        ? `${out.length} recipe${out.length === 1 ? '' : 's'} meet every condition (${need} more needed)`
+        ? (allNear
+          ? 'nothing in this set meets every box yet; the card below is the nearest one and says what it misses'
+          : `${out.length} recipe${out.length === 1 ? '' : 's'} meet every condition (${need} more needed)`)
         : (missingDirs.length && lacksAll
           ? `${lacks.map(x => x.en).join(' and ')}`
           : (missingDirs.length
