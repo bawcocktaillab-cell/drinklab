@@ -1261,10 +1261,12 @@ function invGarnish(d) {
   if (has(/เสาวรส|passion/)) return g2('เสาวรสผ่าครึ่งวางบนปากแก้ว', 'half a passion fruit on the rim');
   if (has(/สับปะรด|pineapple/)) return g2('ใบสับปะรดหนึ่งใบเสียบข้างแก้ว', 'one pineapple frond in the side of the glass');
   if (has(/มะนาว|lime/)) return g2('มะนาวฝานหรือผิวมะนาวบีบน้ำมันลงหน้าแก้ว', 'a lime wheel, or a lime peel expressed over the top');
-  if (has(/ส้ม|orange/)) return g2('ผิวมะนาวหรือส้มบีบน้ำมันลงหน้าแก้ว', 'a citrus peel expressed over the top');
+  if (has(/ส้ม|orange/)) return g2('ผิวส้มบีบน้ำมันลงหน้าแก้ว', 'an orange peel expressed over the top');
   if (has(/พริก|chilli/)) return g2('พริกหนึ่งแว่นวางบนน้ำแข็ง', 'one chilli slice on the ice');
   if (has(/มะกรูด|kaffir|ตะไคร้|lemongrass/)) return g2('ใบมะกรูดฉีกหนึ่งใบหรือตะไคร้ทุบ', 'a torn kaffir lime leaf or a bruised lemongrass stick');
-  return g2('ผิวมะนาวบีบน้ำมันลงหน้าแก้ว', 'a lime peel expressed over the top');
+  /* nothing in the glass earns a garnish: a lime peel on a drink with no lime is decoration
+     the bartender cannot explain (v457) */
+  return '';
 }
 function invSteps(d) {
   const st = INV_STYLES[d.styleKey];
@@ -1605,7 +1607,7 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
   if (cached) return cached.slice(0, Math.max(1, want));
   const D = dirs || [];
   const target = Math.min(cap && cap > 0 ? cap : 40, Math.max(1, want));
-  const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมขิง', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา'];
+  const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา'];
   const CUTS = ['โซดา', 'โทนิก', 'จินเจอร์เบียร์', 'สไปรท์'];
   const pick = (name, role) => {
     const h = ilxFind(name).filter(x => x.e.r === role)[0];

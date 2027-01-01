@@ -1109,6 +1109,43 @@ function rxBaseRename(r, parts) {
   th = th.split(oldW.th).join('').trim();
   return { en: (newW.en + ' ' + en).trim(), th: (newW.th + th).trim() };
 }
+/* What a row asks for decides which bottle may fill it. A recipe that says cognac is poured
+   from a cognac; if the index holds none, the row stays empty and the card is not offered.
+   Filling it with the nearest brandy is a substitution, and a substitution is not allowed
+   (v457). */
+const RX_WORD_CAT = [
+  [/พีชแบรนดี|peach brandy/i, ['liqueur', 'brandy', 'eau-de-vie'], /peach/i],
+  [/คอนยัค|cognac/i, ['cognac'], /cognac/i],
+  [/อาร์มักนยัค|armagnac/i, ['armagnac', 'cognac'], /armagnac|cognac/i],
+  [/แบรนดี|brandy/i, ['brandy', 'cognac', 'eau-de-vie'], /brandy|cognac|eau-de-vie/i],
+  [/ไรย์|^rye$|rye whiskey/i, ['whisky'], /rye/i],
+  [/เบอร์เบิน|bourbon/i, ['whisky'], /bourbon/i],
+  [/วิสกี้|whisky|whiskey|scotch|สกอตช์/i, ['whisky'], /./i],
+  [/รัม|rum/i, ['rum', 'thai-spirits'], /./i],
+  [/จิน|gin/i, ['gin'], /./i],
+  [/เตกีลา|tequila/i, ['tequila'], /./i],
+  [/วอดก้า|vodka/i, ['vodka'], /./i],
+  [/สาเก|sake/i, ['sake'], /./i],
+  [/โซจู|soju/i, ['soju', 'shochu'], /./i],
+  [/กรัปปา|grappa/i, ['grappa'], /./i]
+];
+function rxWordCats(word) {
+  const w = String(word || '');
+  if (!w) return null;
+  /* "ginger beer" and "จินเจอร์เบียร์" carry the letters of gin and are not gin */
+  if (/จินเจอร์|ginger|ขิง/i.test(w)) return null;
+  const hit = RX_WORD_CAT.filter(x => x[0].test(w))[0];
+  return hit ? { cats: hit[1], re: hit[2] } : null;
+}
+function rxBottleForWord(word) {
+  const spec = rxWordCats(word);
+  if (!spec) return { bottle: null, asked: false };
+  for (const c0 of spec.cats) {
+    const hit = rxPickBottle(c0, spec.re, false);
+    if (hit) return { bottle: hit, asked: true };
+  }
+  return { bottle: null, asked: true };
+}
 function rxBuildCard(c, build, i, why) {
   const r = c.r;
   const parts = c.parts.map(p => Object.assign({}, p));
@@ -1175,7 +1212,17 @@ function rxBuildCard(c, build, i, why) {
     /* a row that names a kind with a modifier ("aged rum", "white rum") is answered by that
        shelf first: the plain word map would pour any rum at all */
     const modWord = /บ่ม|ขาว|aged|white/i.test(p.key || p.th);
-    const b = (modWord ? rxBottleForCategoryWord(p.key || p.th) : null) || rxBottleFor(p.key || p.th) || rxBottleForCategoryWord(p.key || p.th);
+    let b = (modWord ? rxBottleForCategoryWord(p.key || p.th) : null)
+      || rxBottleFor(p.key || p.th) || rxBottleForCategoryWord(p.key || p.th);
+    /* the row's own word decides which kind may fill it: a cognac row is poured from a cognac.
+       When the nearest match belongs to another category, the row is empty and the card is not
+       offered - a peach brandy is not a cognac (v457) */
+    const spec = rxWordCats(p.key || p.th);
+    if (spec && (!b || spec.cats.indexOf(b.cat) < 0)) {
+      b = null;
+      for (const c0 of spec.cats) { const hit = rxPickBottle(c0, spec.re, false); if (hit) { b = hit; break; } }
+      if (!b) { p.unresolved = true; return; }
+    }
     if (b) { p.th = b.name; p.en = b.name; p.abv = Number(b.abv) || p.abv; p.libBottle = true; }
     else if (p.role === 'sweet' && !/น้ำเชื่อม|น้ำผึ้ง|syrup|honey/i.test(p.th)) { p.th = 'น้ำเชื่อม' + p.th + ' (ทำเอง)'; p.libBottle = true; }
     else if (/น้ำเชื่อม|syrup/i.test(p.th)) { p.th = p.th + ' (ทำเอง)'; p.libBottle = true; }
