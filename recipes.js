@@ -1679,7 +1679,8 @@ function rxLowBaseCard(bottle, comps, dirs, band, glasses) {
       en: 'this bottle can only reach its own strength, so the band you picked is not fully reachable'
     };
   }
-  return card;
+  /* a name that claims a spirit the glass does not hold is a wrong title, whatever built it */
+  return (typeof invNameGuard === 'function') ? invNameGuard(card) : card;
 }
 
 
@@ -2178,7 +2179,7 @@ function invFromLibrary() {
      must contain, then the app fills it (v453) */
   const bareBuild = comps.filter(Boolean).every(c => c.r === 'base' || c.r === 'mod');
   /* a bottle and nothing else is not a three-card question: the page offers the spread */
-  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 24);
+  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 40);
   if (bareBuild && out.length < bareTarget && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
     try {
       const hasBase0 = comps.some(c => c && c.r === 'base');
@@ -2190,7 +2191,7 @@ function invFromLibrary() {
       if (hasBase0 && !twoBases && spreadOn && typeof rxShelfSpread === 'function') {
         /* one bottle typed: the shelf answers with a long list, not one card */
         const boS = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
-        const spread = rxShelfSpread(Math.max(want - out.length, 24), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
+        const spread = rxShelfSpread(Math.max(want - out.length, 40), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
         spread.forEach(c => out.push(c));
       } else if (hasBase0) {
         const baseObj0 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };

@@ -358,6 +358,14 @@ const SPIRITS = BOTTLES_MODE
   : (WIDE
     ? Array.from(new Set(S.bar.map(b => b.name))).sort()
     : ['จิน', 'รัม', 'วิสกี้', 'เตกีลา', 'เมซกัล', 'คอนยัค', 'วอดก้า']);
+/* the full grid does not fit one run: --chunk 0/4 runs a quarter of the bottles, and the
+   four runs are added together */
+const CHUNK = (() => {
+  const a = process.argv.indexOf('--chunk');
+  if (a < 0 || !process.argv[a + 1]) return null;
+  const m = String(process.argv[a + 1]).split('/').map(Number);
+  return (m.length === 2 && m[1] > 0) ? { k: m[0], n: m[1] } : null;
+})();
 const DIRS = ['sweet', 'sour', 'bitter', 'smoky', 'spicy', 'fruity', 'spirit'];
 /* the audit's grid: every subset of the 7 taste directions (128, including none) x every
    subset of the 3 strengths (8) x 7 main spirits = 7,168 builds. --wide swaps the spirits for
@@ -390,7 +398,8 @@ SPIRITS.forEach(sp => { smokyBySpirit[sp] = { n: 0, u: new Set() }; });
 DIRS.forEach(d => { dirCards[d] = 0; dirUnique[d] = new Set(); });
 const uniqNames = new Set();
 const seenCard = {};
-SPIRITS.forEach(base => {
+SPIRITS.forEach((base, bi) => {
+  if (CHUNK && (bi % CHUNK.n) !== CHUNK.k) return;
   combos.forEach(dirs => {
     STRENGTHS.forEach(strs => {
       builds++;

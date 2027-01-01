@@ -1458,7 +1458,7 @@ function invMake(i, styleKey, base, comps, dirs, band, glasses, seed) {
   d.tasteLine = bothLangs(() => invTastingLine(d));
   d.why = bothLangs(() => invWhyList(d, bal, dirs, comps));
   d.index = i;
-  return d;
+  return (typeof invNameGuard === 'function') ? invNameGuard(d) : d;
 }
 /* ---------- compose a set into distinct drinks, one per family ----------
    The parent's rule: one bottle + lime + a fruit juice + a spice + a syrup has to answer with
@@ -1604,8 +1604,8 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
   const cached = RX_SPREAD_MEMO[mkKey];
   if (cached) return cached.slice(0, Math.max(1, want));
   const D = dirs || [];
-  const target = Math.min(cap && cap > 0 ? cap : 24, Math.max(1, want));
-  const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมขิง'];
+  const target = Math.min(cap && cap > 0 ? cap : 40, Math.max(1, want));
+  const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมขิง', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา'];
   const CUTS = ['โซดา', 'โทนิก', 'จินเจอร์เบียร์', 'สไปรท์'];
   const pick = (name, role) => {
     const h = ilxFind(name).filter(x => x.e.r === role)[0];
@@ -1614,10 +1614,10 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
   };
   const sweetObjs = SWEETS.map(n => pick(n, 'sweet')).filter(Boolean);
   const cutObjs = CUTS.map(n => pick(n, 'fizz')).filter(Boolean);
-  const acids = ['มะนาว', 'เลมอน', 'มะนาวควาย'].map(n => pick(n, 'acid')).filter(Boolean);
+  const acids = ['มะนาว', 'เลมอน', 'มะนาวควาย', 'มะกรูด'].map(n => pick(n, 'acid')).filter(Boolean);
   const juices = ILX_JUICE_POOL.sharp.concat(ILX_JUICE_POOL.mid, ILX_JUICE_POOL.sweet)
     .map(e => ({ th: e.th, raw: e.th, r: 'juice', abv: 0, sugar: e.sugar || 0, acid: e.acid || 0 }))
-    .slice(0, 10);
+    .slice(0, 16);
   const shapes = ['rocks', 'sour', 'highball', 'collins', 'fizz', 'mule', 'rickey', 'smash',
     'julep', 'tiki', 'spritz', 'v_sour_up', 'v_sour_rocks', 'v_tiki_juice', 'v_juice_sour', 'sf_float',
     'v_sour_egg', 'v_sour_spice', 'v_spice_lime', 'v_spice_syrup', 'v_spice_only', 'v_juice_only', 'sf_up'];
@@ -1861,7 +1861,12 @@ function invTastingLine(d) {
 function invAll() {
   /* the Mixer searches a library of published recipes first: a spec assembled out of empty
      slots is how a 5 ml amaro and a rye-on-the-rocks ended up called cocktails */
-  if (typeof invFromLibrary === 'function') return invFromLibrary();
+  if (typeof invFromLibrary === 'function') {
+    const r = invFromLibrary() || [];
+    /* one place that sees every card: a title may not claim a spirit the glass does not hold */
+    if (typeof invNameGuard === 'function') r.forEach(c => { try { invNameGuard(c); } catch (e) { } });
+    return r;
+  }
   const dirs = (S.mixer.dirs || []).slice();
   const band = strBand(S.mixer.strs);
   const glasses = (S.mixer.glass || []).slice();
