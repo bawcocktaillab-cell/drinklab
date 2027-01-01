@@ -1218,7 +1218,9 @@ function invName(d, dirs) {
 function invMethodText(d) {
   const st = INV_STYLES[d.styleKey];
   const acidMl = d.parts.filter(p => p.role === 'acid' || p.role === 'juice').reduce((a, p) => a + p.ml, 0);
-  if (st.method === 'stir' && acidMl >= 8) return g2('มีน้ำมะนาวและน้ำผลไม้ในสูตรนี้ จึงเขย่าแรงกับน้ำแข็ง 12 วินาทีแทนการคน แล้วกรองลงแก้วที่มีน้ำแข็งก้อนใหญ่',
+  /* a glass that holds a sparkling drink is built, never shaken: the soda would go flat (v460) */
+  const glassFizz = d.parts.some(p => p.role === 'fizz' && p.ml > 0);
+  if (st.method === 'stir' && acidMl >= 8 && !glassFizz) return g2('มีน้ำมะนาวและน้ำผลไม้ในสูตรนี้ จึงเขย่าแรงกับน้ำแข็ง 12 วินาทีแทนการคน แล้วกรองลงแก้วที่มีน้ำแข็งก้อนใหญ่',
     'This one carries citrus and juice, so shake it hard for 12 s instead of stirring, then strain over a big rock');
   if (st.method === 'shake') {
     const cream = d.parts.some(p => /นม|ครีม|ไข่ขาว/.test(p.th));
@@ -1600,11 +1602,21 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps, rot
    one before it in shape, in its main non-spirit ingredient, in how it is sweetened, or in
    what lengthens it (v455). */
 let RX_SPREAD_MEMO = {};
+/* a card handed out twice must be two cards: the page mutates what it is given (notes, near,
+   the title guard), and a shared object turns that into a card that repeats itself (v460) */
+function rxCloneCard(c) {
+  if (!c) return c;
+  const o = Object.assign({}, c);
+  o.parts = (c.parts || []).map(p => Object.assign({}, p));
+  if (c.bal) o.bal = Object.assign({}, c.bal);
+  if (c.notes) o.notes = { th: (c.notes.th || []).slice(), en: (c.notes.en || []).slice() };
+  return o;
+}
 function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap) {
   if (typeof invMake !== 'function' || !baseObj || !baseObj.name) return [];
   const mkKey = [fam, baseObj.name, (dirs || []).join('+'), (band && (band.lo + '-' + band.hi)) || '', (glasses || []).join('+'), (extraComps || []).map(c => c && c.th).join('+'), cap || 0].join('|');
   const cached = RX_SPREAD_MEMO[mkKey];
-  if (cached) return cached.slice(0, Math.max(1, want));
+  if (cached) return cached.slice(0, Math.max(1, want)).map(rxCloneCard);
   const D = dirs || [];
   const target = Math.min(cap && cap > 0 ? cap : 60, Math.max(1, want));
   const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา', 'น้ำเชื่อมราสเบอร์รี', 'น้ำเชื่อมมะขาม'];
@@ -1681,8 +1693,8 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
       }
     }
   }
-  RX_SPREAD_MEMO[mkKey] = out;
-  return out;
+  RX_SPREAD_MEMO[mkKey] = out.map(rxCloneCard);
+  return out.map(rxCloneCard);
 }
 
 function invComposeSet(want, base, comps, dirs, glasses, usedSig) {
@@ -1869,7 +1881,26 @@ function invAll() {
     const r = invFromLibrary() || [];
     /* one place that sees every card: a title may not claim a spirit the glass does not hold */
     if (typeof invNameGuard === 'function') r.forEach(c => { try { invNameGuard(c); } catch (e) { } });
-    return r;
+    /* a glass with soda in it is built, whatever path wrote the method line (v460) */
+    r.forEach(c => {
+      try {
+        const hasFizz0 = (c.parts || []).some(p => p.role === 'fizz' && p.ml > 0);
+        const mt = String((c.method && (c.method.th || c.method.en)) || '');
+        if (hasFizz0 && /เขย่า|shake/i.test(mt)) {
+          c.method = { th: 'เติมน้ำแข็งเต็มแก้ว ตวงของเหลวเทลงไป เติมโซดาช้า ๆ คนเบา ๆ 1 ครั้ง', en: 'Fill the glass with ice, pour the liquids in, top with soda slowly and stir once' };
+        }
+      } catch (e) { }
+    });
+    /* one glass, one card: two paths may reach the same drink, and the page may not print it
+       twice (v460) */
+    const seenCard0 = {}, uniq = [];
+    r.forEach(c => {
+      const sg = (c.name || '') + '|' + (c.parts || []).map(p => p.th + p.ml).join(',');
+      if (seenCard0[sg]) return;
+      seenCard0[sg] = 1;
+      uniq.push(c);
+    });
+    return uniq;
   }
   const dirs = (S.mixer.dirs || []).slice();
   const band = strBand(S.mixer.strs);

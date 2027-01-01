@@ -2245,7 +2245,11 @@ function invFromLibrary() {
         /* one bottle typed: the shelf answers with a long list, not one card */
         const boS = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
         const spread = rxShelfSpread(Math.max(want - out.length, 60), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
-        spread.forEach(c => out.push(c));
+        /* a composed glass may not repeat a card the library already put on the page (v460) */
+        const sigOf = c => c.name + '|' + (c.parts || []).map(p => p.th + p.ml).join(',');
+        const seenOut = {};
+        out.forEach(c => { seenOut[sigOf(c)] = 1; });
+        spread.forEach(c => { const sg = sigOf(c); if (!seenOut[sg]) { seenOut[sg] = 1; out.push(c); } });
       } else if (hasBase0) {
         const baseObj0 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
         (rxComposeShape(want - out.length, fam, baseObj0, dirs, band, glasses, comps) || []).forEach(c => out.push(c));

@@ -453,7 +453,7 @@ SPIRITS.forEach((base, bi) => {
         if (d.near) nearCards++;
         const tag = `${base} · ${dirs.join('+') || 'none'} · ${strs[0] || 'any'} · ${d.name}`;
         const sig = base + '|' + dirs.join('+') + '|' + strs.join('+') + '|' + d.name + '|' + d.parts.map(p => p.th + p.ml).join(',');
-        if (seenCard[sig]) bump('name', 'same-card-twice', tag, 'the same card came back twice in one build');
+        if (seenCard[sig]) { if (process.env.DUP) console.log('DUP ' + tag + ' :: ' + JSON.stringify(out.map(c => (c.name || '') + ' [' + (c.parts || []).map(p => p.th + p.ml).join(',') + ']'))); bump('name', 'same-card-twice', tag, 'the same card came back twice in one build'); }
         seenCard[sig] = 1;
         /* the audit's rule: a card is its name plus its exact ingredients (bottle and ml).
            Method, glass and which boxes were ticked do not make a new card. */
