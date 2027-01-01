@@ -1492,6 +1492,7 @@ function invPairOK(juiceTh, syrupTh) {
    ingredients, the shape decides what the glass has to contain, then the app fills it from
    the short profile pools. The card has to pass the same rules as any other (v451). */
 let RX_SHAPE_MEMO = {};
+let RX_SHAPE_CONST = null;
 function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps, rot) {
   if (typeof invMake !== 'function' || typeof ilxFind !== 'function') return [];
   const memoKey = [fam, baseObj && baseObj.name, baseObj && baseObj.bottle ? 1 : 0, (dirs || []).join('+'), (band && (band.lo + '-' + band.hi)) || '', (glasses || []).join('+'), JSON.stringify((extraComps || []).map(c => c && (c.th + ':' + c.r)))].join('|');
@@ -1500,18 +1501,26 @@ function rxComposeShape(want, fam, baseObj, dirs, band, glasses, extraComps, rot
   const memoPut = arr => { if (arr.length) RX_SHAPE_MEMO[memoKey] = arr; return arr; };
   const D = dirs || [];
   const has = d => D.indexOf(d) >= 0;
-  const mk = (name, role) => {
-    const h = ilxFind(name).filter(x => x.e.r === role)[0];
-    if (!h) return null;
-    return { th: h.e.th, raw: name, r: role, abv: h.e.abv || 0, sugar: h.e.sugar || 0, acid: h.e.acid || 0, e: h.e };
-  };
-  const ACID = mk('มะนาว', 'acid') || mk('เลมอน', 'acid');
-  const JUICE_NAME = ({ rum: 'สับปะรด', gin: 'ส้ม', whisky: 'ส้ม', vodka: 'สับปะรด', agave: 'เกรปฟรุต', brandy: 'ส้ม', sake: 'ส้ม', soju: 'ส้ม', grappa: 'องุ่น' })[fam] || 'ส้ม';
-  const JUICE = mk(JUICE_NAME, 'juice') || (ILX_JUICE_POOL.mid[0] ? { th: ILX_JUICE_POOL.mid[0].th, raw: ILX_JUICE_POOL.mid[0].th, r: 'juice', abv: 0, sugar: ILX_JUICE_POOL.mid[0].sugar || 0, acid: ILX_JUICE_POOL.mid[0].acid || 0 } : null);
+  /* the lookup tables are built once: ilxFind walks the whole vocabulary, and the composer is
+     called for every bare build in the check (v454) */
+  if (!RX_SHAPE_CONST) {
+    const mk0 = (name, role) => {
+      const h = ilxFind(name).filter(x => x.e.r === role)[0];
+      if (!h) return null;
+      return { th: h.e.th, raw: name, r: role, abv: h.e.abv || 0, sugar: h.e.sugar || 0, acid: h.e.acid || 0, e: h.e };
+    };
+    const JN = { rum: 'สับปะรด', gin: 'ส้ม', whisky: 'ส้ม', vodka: 'สับปะรด', agave: 'เกรปฟรุต', brandy: 'ส้ม', sake: 'ส้ม', soju: 'ส้ม', grappa: 'องุ่น' };
+    const ju = {};
+    Object.keys(JN).forEach(f => { ju[f] = mk0(JN[f], 'juice'); });
+    const fallback = ILX_JUICE_POOL.mid[0] ? { th: ILX_JUICE_POOL.mid[0].th, raw: ILX_JUICE_POOL.mid[0].th, r: 'juice', abv: 0, sugar: ILX_JUICE_POOL.mid[0].sugar || 0, acid: ILX_JUICE_POOL.mid[0].acid || 0 } : null;
+    RX_SHAPE_CONST = { ACID: mk0('มะนาว', 'acid') || mk0('เลมอน', 'acid'), JUICE_BY_FAM: ju, JUICE_FB: fallback, SWEET: mk0('น้ำเชื่อม', 'sweet'), HEAT: mk0('พริก', 'aroma') || mk0('ขิง', 'aroma') };
+  }
+  const ACID = RX_SHAPE_CONST.ACID;
+  const JUICE = RX_SHAPE_CONST.JUICE_BY_FAM[fam] || RX_SHAPE_CONST.JUICE_FB;
   const J2E = (ILX_JUICE_POOL.sharp.concat(ILX_JUICE_POOL.mid)).filter(e => !JUICE || normIng(e.th) !== normIng(JUICE.th))[0];
   const JUICE2 = J2E ? { th: J2E.th, raw: J2E.th, r: 'juice', abv: 0, sugar: J2E.sugar || 0, acid: J2E.acid || 0 } : null;
-  const SWEET = mk('น้ำเชื่อม', 'sweet');
-  const HEAT = mk('พริก', 'aroma') || mk('ขิง', 'aroma');
+  const SWEET = RX_SHAPE_CONST.SWEET;
+  const HEAT = RX_SHAPE_CONST.HEAT;
   const base = (extraComps || []).filter(c => c && c.r === 'base')[0];
   /* a second spirit he named belongs in the glass too: it pours as a measured partner */
   const given = (extraComps || []).filter(c => c && c.r !== 'base')

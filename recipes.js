@@ -2178,7 +2178,7 @@ function invFromLibrary() {
      must contain, then the app fills it (v453) */
   const bareBuild = comps.filter(Boolean).every(c => c.r === 'base' || c.r === 'mod');
   
-  if (bareBuild && out.length < want && (out.length === 0 || comps.some(c => c && c.r === 'mod')) && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
+  if (bareBuild && out.length < want && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
     try {
       const hasBase0 = comps.some(c => c && c.r === 'base');
       if (hasBase0) {
