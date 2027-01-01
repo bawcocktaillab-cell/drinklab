@@ -2252,7 +2252,17 @@ function invFromLibrary() {
         spread.forEach(c => { const sg = sigOf(c); if (!seenOut[sg]) { seenOut[sg] = 1; out.push(c); } });
       } else if (hasBase0) {
         const baseObj0 = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
-        (rxComposeShape(want - out.length, fam, baseObj0, dirs, band, glasses, comps) || []).forEach(c => out.push(c));
+        /* the second spirit he typed keeps the second-spirit role on the card (v468) */
+        const secComp = comps.filter(c => c && c.r === 'base')[1] || comps.filter(c => c && c.r === 'mod')[0];
+        let secName = secComp ? String(secComp.th || secComp.raw || '') : '';
+        try {
+          const sb = secName ? (typeof rxBottleForWord === 'function' ? rxBottleForWord(secName) : null) : null;
+          if (sb && sb.bottle) secName = sb.bottle.name;
+        } catch (e) { }
+        (rxComposeShape(want - out.length, fam, baseObj0, dirs, band, glasses, comps) || []).forEach(c => {
+          if (secName) (c.parts || []).forEach(p => { if (normIng(p.th) === normIng(secName)) p.role = 'spirit2'; });
+          out.push(c);
+        });
       } else if (S.bar && S.bar.length) {
         /* no bottle typed: every bottle on the shelf that fits the profile gets its own glass */
         const seenN0 = {};
