@@ -2232,7 +2232,7 @@ function invFromLibrary() {
      must contain, then the app fills it (v453) */
   const bareBuild = comps.filter(Boolean).every(c => c.r === 'base' || c.r === 'mod');
   /* a bottle and nothing else is not a three-card question: the page offers the spread */
-  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 60);
+  const bareTarget = (typeof RX_SPREAD_CAP === 'number' && RX_SPREAD_CAP > 0) ? Math.min(want, RX_SPREAD_CAP) : Math.max(want, 80);
   if (bareBuild && out.length < bareTarget && typeof rxComposeShape === 'function' && !RX_PROBE && typeof RX_NO_SHAPE === 'undefined') {
     try {
       const hasBase0 = comps.some(c => c && c.r === 'base');
@@ -2244,7 +2244,7 @@ function invFromLibrary() {
       if (hasBase0 && !twoBases && spreadOn && typeof rxShelfSpread === 'function') {
         /* one bottle typed: the shelf answers with a long list, not one card */
         const boS = build.bottle ? { name: build.bottle.name, abv: build.baseAbv, bottle: true } : { name: build.baseTh, abv: build.baseAbv };
-        const spread = rxShelfSpread(Math.max(want - out.length, 60), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
+        const spread = rxShelfSpread(Math.max(want - out.length, 80), fam, boS, dirs, band, glasses, comps, (typeof RX_SPREAD_CAP === 'number' ? RX_SPREAD_CAP : 0)) || [];
         /* a composed glass may not repeat a card the library already put on the page (v460) */
         const sigOf = c => c.name + '|' + (c.parts || []).map(p => p.th + p.ml).join(',');
         const seenOut = {};

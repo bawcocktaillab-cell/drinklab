@@ -1618,7 +1618,7 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
   const cached = RX_SPREAD_MEMO[mkKey];
   if (cached) return cached.slice(0, Math.max(1, want)).map(rxCloneCard);
   const D = dirs || [];
-  const target = Math.min(cap && cap > 0 ? cap : 60, Math.max(1, want));
+  const target = Math.min(cap && cap > 0 ? cap : 80, Math.max(1, want));
   const SWEETS = ['น้ำเชื่อม', 'น้ำผึ้ง', 'เกรนาดีน', 'น้ำเชื่อมดีเมอารา', 'น้ำเชื่อมเสาวรส', 'น้ำเชื่อมมะพร้าว', 'น้ำเชื่อมวานิลลา', 'น้ำเชื่อมราสเบอร์รี', 'น้ำเชื่อมมะขาม'];
   const CUTS = ['โซดา', 'โทนิก', 'จินเจอร์เบียร์', 'สไปรท์'];
   const pick = (name, role) => {
@@ -1656,18 +1656,30 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
       for (const sweet of sweetObjs) {
         if (out.length >= target) break;
         for (const cut of (st.slots && st.slots.fizz > 0 ? cutObjs : [null])) {
-          if (out.length >= target || shapeTries >= 34) break;
+          if (out.length >= target || shapeTries >= 40) break;
           shapeTries++;
-          if (tries >= Math.max(24, 20 * target)) break;
-          const comps = [Object.assign({}, baseObj, { r: 'base' })];
-          (extraComps || []).forEach(c => { if (c && c.r !== 'base') comps.push(c); });
-          if (juice) comps.push(juice);
-          if (st.slots && st.slots.acid > 0 && acids.length) comps.push(acids[(tries + 1) % acids.length]);
-          comps.push(sweet);
-          if (cut) comps.push(cut);
-          tries++;
+          if (tries >= Math.max(24, 26 * target)) break;
+          /* three ways to fill the same shape: the plain glass, a second sweetener, and a
+             second fruit. Each is a different drink, not a rename (v461) */
+          const sweet2 = sweetObjs.filter(x => x !== sweet)[(tries + 2) % Math.max(1, sweetObjs.length - 1)];
+          const juice2 = (st.slots && st.slots.juice > 0 && juices.length > 1) ? juices.filter(x => x !== juice)[(tries + 3) % (juices.length - 1)] : null;
+          const variants2 = [null];
           let c = null;
-          try { c = invMake(tries, shape, baseObj, comps, D, band, glasses, 7 + tries); } catch (e) { c = null; }
+          for (const vv of variants2) {
+            if (out.length >= target) break;
+            if (tries >= Math.max(24, 20 * target)) break;
+            const comps = [Object.assign({}, baseObj, { r: 'base' })];
+            (extraComps || []).forEach(x => { if (x && x.r !== 'base') comps.push(x); });
+            if (juice) comps.push(juice);
+            if (st.slots && st.slots.acid > 0 && acids.length) comps.push(acids[(tries + 1) % acids.length]);
+            comps.push(sweet);
+            if (vv === sweet2 && sweet2) comps.push(sweet2);
+            if (vv === juice2 && juice2) comps.push(juice2);
+            if (cut) comps.push(cut);
+            tries++;
+            try { c = invMake(tries, shape, baseObj, comps, D, band, glasses, 7 + tries); } catch (e) { c = null; }
+            if (keep(c)) break;
+          }
           if (!keep(c)) continue;
           try {
             (c.parts || []).forEach(pp => {
@@ -1683,7 +1695,7 @@ function rxShelfSpread(want, fam, baseObj, dirs, band, glasses, extraComps, cap)
           /* two cards with the same menu name are one card with a different splash: the list
              is meant to read as different drinks, so a name is used once (v455) */
           if (usedNames[c.name]) continue;
-          if ((perShape[shape] || 0) >= 6) continue;
+          if ((perShape[shape] || 0) >= 10) continue;
           seen[sig] = 1;
           usedNames[c.name] = 1;
           perShape[shape] = (perShape[shape] || 0) + 1;
